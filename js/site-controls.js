@@ -12,6 +12,7 @@
     'Fuentes': 'Sources',
     'Opinión': 'Opinion',
     'Contacto': 'Contact',
+    'Blog': 'Blog',
     'Inicio': 'Home',
     'Modo claro': 'Light mode',
     'Modo oscuro': 'Dark mode',
@@ -84,6 +85,9 @@
   const attributeTranslations = {
     'Abrir controles': 'Open controls',
     'Cerrar controles': 'Close controls',
+    'Abrir menú': 'Open menu',
+    'Cerrar menú': 'Close menu',
+    'Menú de navegación y ajustes': 'Navigation and settings menu',
     'Controles del sitio': 'Site controls',
     'Idiomas': 'Languages',
     'Tema': 'Theme',
@@ -175,8 +179,8 @@
     controlsMenuToggle.setAttribute(
       'aria-label',
       open
-        ? (document.documentElement.lang === 'en' ? 'Close controls' : 'Cerrar controles')
-        : (document.documentElement.lang === 'en' ? 'Open controls' : 'Abrir controles')
+        ? (document.documentElement.lang === 'en' ? 'Close menu' : 'Cerrar menú')
+        : (document.documentElement.lang === 'en' ? 'Open menu' : 'Abrir menú')
     );
   }
 
