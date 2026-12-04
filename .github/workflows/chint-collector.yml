@@ -32,6 +32,11 @@ jobs:
         run: npm test
       - name: Validar contenido editorial
         run: npm run validate
+      - name: Smoke test real de proveedores bibliográficos
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          CHINT_SMOKE_QUERY: "machine learning healthcare systematic review"
+        run: npm run smoke:providers
       - name: Recopilar novedades académicas y editoriales
         run: npm run collect
       - name: Analizar candidatos con Cloudflare Workers AI
