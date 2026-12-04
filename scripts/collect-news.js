@@ -89,6 +89,13 @@ function getNextFieldCursor(rotation, failures, fieldsLength) {
     : (rotation.startIndex + firstFailedIndex) % fieldsLength;
 }
 
+function pruneUnretainedProcessed(processed, newlyProcessedIds, retainedIds) {
+  for (const id of newlyProcessedIds) {
+    if (!retainedIds.has(id)) delete processed[id];
+  }
+  return processed;
+}
+
 function reconstructAbstract(invertedIndex) {
   if (!invertedIndex || typeof invertedIndex !== 'object') return '';
   const words = [];
@@ -255,6 +262,7 @@ async function main() {
   const failures = [];
   let collectedCount = 0;
   let successfulRssSources = 0;
+  const newlyProcessedIds = [];
 
   for (const source of (config.sources || []).filter(item => item.enabled)) {
     try {
@@ -265,6 +273,7 @@ async function main() {
         candidate.priorityScore = scoreCandidate(candidate, now);
         existing.set(candidate.id, candidate);
         state.processed[candidate.id] = { sourceId: candidate.sourceId, firstSeenAt: now.toISOString() };
+        newlyProcessedIds.push(candidate.id);
         collectedCount++;
       }
       console.log('[CHINT collector] ' + source.id + ': ' + candidates.length + ' resultados');
@@ -282,6 +291,7 @@ async function main() {
       candidate.priorityScore = scoreCandidate(candidate, now);
       existing.set(candidate.id, candidate);
       state.processed[candidate.id] = { sourceId: candidate.sourceId, firstSeenAt: now.toISOString() };
+      newlyProcessedIds.push(candidate.id);
       collectedCount++;
     }
     failures.push(...openAlexSummary.failures.map(item => ({ sourceId: 'openalex:' + item.field, message: item.message })));
@@ -293,6 +303,8 @@ async function main() {
   const candidates = [...existing.values()]
     .sort((a, b) => (b.priorityScore || 0) - (a.priorityScore || 0) || new Date(b.publishedAt || b.collectedAt) - new Date(a.publishedAt || a.collectedAt))
     .slice(0, MAX_INBOX_ITEMS);
+  const retainedIds = new Set(candidates.map(candidate => candidate.id));
+  pruneUnretainedProcessed(state.processed, newlyProcessedIds, retainedIds);
   state.lastRunAt = now.toISOString();
   state.openAlex = {
     fieldsChecked: openAlexSummary?.fieldsChecked || [],
@@ -322,5 +334,5 @@ if (require.main === module) main().catch(error => {
 
 module.exports = {
   normalizeUrl, cleanText, inferCategory, candidateFromRss, candidateFromOpenAlex,
-  reconstructAbstract, scoreCandidate, selectFieldBatch, getNextFieldCursor, collectOpenAlex
+  reconstructAbstract, scoreCandidate, selectFieldBatch, getNextFieldCursor, pruneUnretainedProcessed, collectOpenAlex
 };
