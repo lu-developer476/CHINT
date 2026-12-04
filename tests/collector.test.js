@@ -49,3 +49,22 @@ test('scores candidates for triage without treating score as verification', () =
   const candidate={sourceType:'academic',publishedAt:'2026-12-04T11:00:00.000Z',excerpt:'A detailed research abstract '.repeat(8),category:'ciencia',suggestedTopics:['Engineering']};
   assert.ok(scoreCandidate(candidate,new Date('2026-12-04T12:00:00.000Z'))>50);
 });
+
+test('rotates through every OpenAlex field without skipping disciplines', () => {
+  const fields = Array.from({ length: 26 }, (_, index) => ({ id: index, display_name: 'Field ' + index }));
+  let cursor = 0;
+  const visited = [];
+  for (let run = 0; run < 7; run++) {
+    const batch = require('../scripts/collect-news').selectFieldBatch(fields, cursor, 4);
+    visited.push(...batch.selected.map(field => field.id));
+    cursor = batch.nextCursor;
+  }
+  assert.deepEqual(visited.slice(0, 26), Array.from({ length: 26 }, (_, index) => index));
+  assert.equal(new Set(visited.slice(0, 26)).size, 26);
+});
+test('wraps OpenAlex field rotation at the end of the field catalogue', () => {
+  const fields = Array.from({ length: 6 }, (_, index) => ({ id: index }));
+  const batch = require('../scripts/collect-news').selectFieldBatch(fields, 4, 4);
+  assert.deepEqual(batch.selected.map(field => field.id), [4, 5, 0, 1]);
+  assert.equal(batch.nextCursor, 2);
+});
