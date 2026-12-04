@@ -38,7 +38,7 @@ function parseJsonResponse(raw) {
       const char = text[index];
       if (inString) {
         if (escaped) escaped = false;
-        else if (char === '\\\\') escaped = true;
+        else if (char === '\\') escaped = true;
         else if (char === '"') inString = false;
         continue;
       }
@@ -91,11 +91,8 @@ async function runModel(candidate) {
   });
   const payload = await response.json();
   if (!response.ok || payload.success === false) throw new Error('Cloudflare Workers AI: HTTP ' + response.status + ' ' + JSON.stringify(payload.errors || []));
-  const raw = extractResponse(payload).trim();
-  const jsonText = raw.replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/, '');
-  let research;
-  try { research = JSON.parse(jsonText); }
-  catch (_) { throw new Error('El modelo devolvió una respuesta que no es JSON válido.'); }
+  const raw = extractResponse(payload);
+  const research = parseJsonResponse(raw);
   const schemaErrors = validateResearchBrief(research);
   if (schemaErrors.length) throw new Error('Brief de investigación inválido: ' + schemaErrors.join(' '));
   return { model: MODEL, analyzedAt: new Date().toISOString(), research };
