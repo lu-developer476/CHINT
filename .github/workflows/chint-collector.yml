@@ -1,0 +1,51 @@
+name: CHINT — Recopilación editorial
+
+on:
+  schedule:
+    - cron: "0 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: chint-collector
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+          persist-credentials: true
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Instalar dependencias
+        run: npm install --no-audit --no-fund
+
+      - name: Ejecutar pruebas
+        run: npm test
+
+      - name: Recopilar novedades
+        run: npm run collect
+
+      - name: Guardar bandeja de investigación
+        run: |
+          if git diff --quiet -- content/inbox.json content/collector-state.json; then
+            echo "No hay cambios nuevos para guardar."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/inbox.json content/collector-state.json
+          git commit -m "chore(editorial): actualizar bandeja de novedades"
+          git push
