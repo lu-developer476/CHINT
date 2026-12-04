@@ -6,7 +6,8 @@
   "type": "commonjs",
   "scripts": {
     "collect": "node scripts/collect-news.js",
-    "test": "node --test"
+    "test": "node --test",
+    "validate": "node scripts/validate-content.js"
   },
   "dependencies": {
     "rss-parser": "^3.13.0"
