@@ -37,8 +37,8 @@ La rotación es una estrategia de cobertura, no una garantía de que cada discip
 4. Priorización: heurística de triage; no representa verificación factual.
 5. Investigación IA: Cloudflare Workers AI prepara un brief estructurado, identifica preguntas, afirmaciones a verificar y limitaciones. Por defecto analiza un candidato por ciclo.
 6. Descubrimiento de evidencia: busca literatura relacionada en OpenAlex para hasta tres afirmaciones por brief y guarda DOI, autores, revista/fuente, fecha, resumen disponible y enlace. Los resultados quedan pendientes de evaluación: una coincidencia bibliográfica no verifica ni refuta una afirmación.
-7. Redacción: etapa pendiente; no se autoriza aún generación de artículos publicables.
-8. Validación y publicación: desactivadas hasta completar pruebas.
+7. Redacción: genera borradores en español solo si existe aprobación editorial explícita, la etapa de evidencia está marcada como revisada y todas las afirmaciones tienen evaluación y fecha de revisión. Cada sección debe citar IDs de registros aprobados; los borradores quedan en `content/drafts.json` con estado `draft_pending_editorial_review`.
+8. Validación y publicación: los borradores no se publican ni se incorporan automáticamente al blog. La validación editorial final y publicación siguen desactivadas hasta completar pruebas.
 
 ## Cloudflare Workers AI
 
@@ -53,4 +53,5 @@ El consumo real de Neurons depende del modelo y del tamaño de entrada/salida. E
 - Configurar los secretos Cloudflare por parte del propietario.
 - Evaluar semánticamente la evidencia recuperada, incorporar fuentes primarias oficiales y contrastar resultados contradictorios; la búsqueda bibliográfica actual es solo una etapa de descubrimiento.
 - Añadir un presupuesto/contador preventivo basado en consumo real de Neurons.
+- Revisar manualmente los borradores generados antes de cualquier publicación.
 - Ejecutar simulaciones antes de habilitar publicación automática.
