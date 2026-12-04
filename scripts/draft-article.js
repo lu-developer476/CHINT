@@ -1,7 +1,7 @@
 const fs = require('node:fs/promises');
 const path = require('node:path');
 const ROOT = path.resolve(__dirname, '..');
-const MODEL = process.env.CLOUDFLARE_AI_MODEL || '@cf/meta/llama-3.1-8b-instruct';
+const MODEL = process.env.CLOUDFLARE_AI_MODEL || '@cf/google/gemma-4-26b-a4b-it';
 const MAX_TOKENS = Math.max(500, Math.min(1800, Number(process.env.CHINT_DRAFT_MAX_TOKENS || 1200)));
 const MAX_DRAFTS = Math.max(1, Math.min(2, Number(process.env.CHINT_DRAFT_MAX_ITEMS || 1)));
 const CATEGORIES = ['inteligencia-artificial', 'ciencia', 'tecnologia', 'biotecnologia', 'humanidad', 'futuro'];
