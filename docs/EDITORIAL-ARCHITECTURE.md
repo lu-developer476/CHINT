@@ -2,79 +2,54 @@
 
 ## Objetivo
 
-Incorporar un blog dinámico al sitio estático actual sin eliminar ni reemplazar las cinco páginas HTML existentes:
+Blog dinámico y flujo editorial autónomo en español, conservando las cinco páginas HTML originales.
 
-- `index.html`
-- `pages/assessment.html`
-- `pages/bibliography.html`
-- `pages/contact.html`
-- `pages/gallery.html`
+## Decisiones
 
-El blog consume datos estructurados desde `content/articles.json` y `content/categories.json`. La interfaz no necesita editarse para incorporar nuevos artículos compatibles con el esquema.
+- Autonomía: automática.
+- Frecuencia: cada tres horas.
+- Profundidad de investigación: deep, con selección de candidatos y análisis por etapas.
+- Idioma: español.
+- Fuente académica central: OpenAlex.
+- IA: Cloudflare Workers AI, dentro de la cuota gratuita disponible.
+- Presupuesto de APIs comerciales: US$0.
+- Publicación automática: desactivada hasta completar pruebas editoriales y de extremo a extremo.
 
-## Decisiones editoriales
+## OpenAlex: cobertura multidisciplinaria
 
-- Idioma de publicación: español.
-- Recopilación planificada: cada 3 horas.
-- Extensión objetivo: 1.200–2.000 palabras, ajustada a la evidencia disponible.
-- Fuentes: científicas, oficiales, tecnológicas, medios y académicas.
-- Publicación: automática únicamente tras superar validaciones obligatorias.
-- Categorías: inteligencia artificial, ciencia, tecnología, biotecnología, humanidad y futuro.
+OpenAlex es el índice académico central. El recolector consulta el endpoint `/fields` y rota cuatro de sus campos por ejecución. Con 26 campos y una ejecución cada tres horas, recorre el conjunto completo en aproximadamente siete ejecuciones (21 horas). Para cada campo obtiene trabajos recientes y conserva, cuando están disponibles:
 
-## Componentes
+- Título, fecha, tipo de trabajo y DOI.
+- Autores e instituciones afiliadas.
+- Revista/repositorio o fuente primaria.
+- Resumen reconstruido desde `abstract_inverted_index`.
+- Temas, subcampo, campo y dominio.
+- Conteo de citas y referencias bibliográficas enlazadas.
+- Indicadores y URL de acceso abierto.
 
-1. **Recolector:** obtiene metadatos y documentos desde RSS y APIs autorizadas.
-2. **Normalizador:** unifica fechas, URL, autores, títulos y tipos de fuente.
-3. **Deduplicador:** evita procesar repetidamente la misma noticia o investigación.
-4. **Investigador:** contrasta las afirmaciones con documentos originales y fuentes independientes.
-5. **Redactor:** produce artículos originales en español con referencias.
-6. **Validador:** comprueba fuentes, enlaces, coherencia, originalidad, seguridad y política editorial.
-7. **Publicador:** incorpora solo artículos aprobados al repositorio.
-8. **Despliegue:** Netlify publica los cambios desde la rama configurada.
+La rotación es una estrategia de cobertura, no una garantía de que cada disciplina publique novedades en cada ciclo. OpenAlex aporta metadatos y enlaces; no garantiza el texto completo de cada publicación. Se conservan RSS adicionales para medios, tecnología y fuentes oficiales, áreas que no equivalen a literatura académica.
 
-## Modelo de artículo (schemaVersion 1)
+## Flujo
 
-Cada elemento de `articles.json` deberá incluir:
+1. Descubrimiento: OpenAlex multidisciplinario + RSS complementarios.
+2. Normalización: fechas, DOI, autores, instituciones, temas y enlaces.
+3. Deduplicación: identificador OpenAlex, DOI o URL normalizada.
+4. Priorización: heurística de triage; no representa verificación factual.
+5. Investigación IA: Cloudflare Workers AI prepara un brief estructurado, identifica preguntas, afirmaciones a verificar y limitaciones. Por defecto analiza un candidato por ciclo.
+6. Verificación: etapa pendiente; exige contraste con documentos y fuentes originales.
+7. Redacción: etapa pendiente; no se autoriza aún generación de artículos publicables.
+8. Validación y publicación: desactivadas hasta completar pruebas.
 
-- `id`: identificador estable.
-- `slug`: identificador URL único.
-- `title`: título.
-- `excerpt`: bajada.
-- `category`: slug de una categoría existente.
-- `tags`: lista de etiquetas.
-- `publishedAt`: fecha ISO 8601.
-- `status`: `draft`, `published` o `rejected`.
-- `readingMinutes`: estimación de lectura.
-- `sections`: secciones con encabezado y párrafos.
-- `sources`: título y URL de las fuentes consultadas.
-- `coverImage` y `coverAlt`: opcionales.
+## Cloudflare Workers AI
 
-El frontend solo muestra artículos con `status: "published"`. El renderizado utiliza nodos DOM y `textContent`, no HTML arbitrario proveniente de fuentes externas.
+El workflow espera dos secretos de GitHub Actions: `CLOUDFLARE_ACCOUNT_ID` y `CLOUDFLARE_API_TOKEN`. El token debe tener permisos mínimos de Workers AI. El modelo inicial es configurable mediante `CLOUDFLARE_AI_MODEL`; se propone `@cf/meta/llama-3.1-8b-instruct`.
 
-## Automatización prevista
-
-GitHub Actions ejecutará el flujo cada tres horas (cron UTC) y permitirá ejecuciones manuales. Las credenciales se guardarán en GitHub Actions Secrets. El workflow tendrá permisos mínimos y no podrá modificar las cinco páginas originales ni archivos de configuración del sitio.
-
-## Política de publicación
-
-La puntuación editorial orientativa será:
-
-- Credibilidad de fuentes: 25 puntos.
-- Verificabilidad: 25 puntos.
-- Actualidad y relevancia: 15 puntos.
-- Calidad de redacción: 15 puntos.
-- Originalidad: 10 puntos.
-- Referencias funcionales: 10 puntos.
-
-Solo serán candidatos a publicación los artículos con 85/100 o más y sin fallos críticos. Una fuente inexistente, una afirmación central no respaldada, una cita incorrecta o una infracción de derechos de autor bloqueará la publicación independientemente de la puntuación.
+El consumo real de Neurons depende del modelo y del tamaño de entrada/salida. El workflow limita el análisis a un candidato por ciclo y a 650 tokens de salida como punto de partida. Esto no garantiza que la cuota diaria nunca se agote; si Cloudflare devuelve un error de cuota, se registra y se detiene el análisis de esa ejecución. No se activa facturación de APIs comerciales.
 
 ## Próximas etapas
 
-1. Completar y validar el frontend del blog.
-2. Implementar adaptadores RSS/API y persistencia del estado de recopilación.
-3. Integrar proveedor de IA mediante variables secretas.
-4. Implementar investigación, generación y validación.
-5. Implementar publicación segura y workflow de tres horas.
-6. Probar en modo simulación antes de habilitar la publicación automática.
-
-La automatización no debe activarse hasta que las credenciales, límites de uso, permisos del repositorio y validaciones hayan sido probados.
+- Probar la recopilación real y revisar errores/duplicados.
+- Configurar los secretos Cloudflare por parte del propietario.
+- Implementar verificación multi-fuente y redacción controlada.
+- Añadir un presupuesto/contador preventivo basado en consumo real de Neurons.
+- Ejecutar simulaciones antes de habilitar publicación automática.
