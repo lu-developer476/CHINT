@@ -93,12 +93,31 @@ function buildClaimEvidence(claim, records, searchedAt = new Date().toISOString(
 async function readJson(file) { return JSON.parse(await fs.readFile(path.join(ROOT, file), 'utf8')); }
 async function writeJson(file, value) { await fs.writeFile(path.join(ROOT, file), JSON.stringify(value, null, 2) + '\n', 'utf8'); }
 async function fetchJson(url, provider) {
-  const response = await fetch(url, {
-    headers: { 'user-agent': USER_AGENT, accept: 'application/json' },
-    signal: AbortSignal.timeout(30000)
-  });
-  if (!response.ok) throw new Error(provider + ' respondió HTTP ' + response.status);
-  return response.json();
+  let lastError;
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      const response = await fetch(url, {
+        headers: { 'user-agent': USER_AGENT, accept: 'application/json' },
+        signal: AbortSignal.timeout(25000)
+      });
+      if (response.ok) return response.json();
+      const retryable = [429, 500, 502, 503, 504].includes(response.status);
+      const error = new Error(provider + ' respondió HTTP ' + response.status);
+      if (!retryable || attempt === 2) throw error;
+      const retryAfter = Number(response.headers.get('retry-after'));
+      const delay = Number.isFinite(retryAfter) && retryAfter > 0
+        ? Math.min(10000, Math.max(1000, retryAfter * 1000))
+        : Math.min(8000, 1000 * (2 ** attempt));
+      await new Promise(resolve => setTimeout(resolve, delay));
+      lastError = error;
+    } catch (error) {
+      lastError = error;
+      const retryableNetworkError = error.name === 'TimeoutError' || error.name === 'AbortError' || error instanceof TypeError;
+      if (!retryableNetworkError || attempt === 2) throw error;
+      await new Promise(resolve => setTimeout(resolve, Math.min(8000, 1000 * (2 ** attempt))));
+    }
+  }
+  throw lastError || new Error(provider + ': solicitud fallida tras varios intentos.');
 }
 async function searchOpenAlex(claim) {
   const params = new URLSearchParams({
