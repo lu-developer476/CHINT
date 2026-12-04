@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { normalizeUrl, cleanText, inferCategory, candidateFromRss, candidateFromOpenAlex, reconstructAbstract, scoreCandidate } = require('../scripts/collect-news');
+const { normalizeUrl, cleanText, inferCategory, candidateFromRss, candidateFromOpenAlex, reconstructAbstract, scoreCandidate, selectFieldBatch, getNextFieldCursor } = require('../scripts/collect-news');
 
 test('normalizes tracking parameters and URL fragments', () => {
   assert.equal(normalizeUrl('https://Example.org/article?utm_source=newsletter&id=42#section'), 'https://example.org/article?id=42');
@@ -67,4 +67,25 @@ test('wraps OpenAlex field rotation at the end of the field catalogue', () => {
   const batch = require('../scripts/collect-news').selectFieldBatch(fields, 4, 4);
   assert.deepEqual(batch.selected.map(field => field.id), [4, 5, 0, 1]);
   assert.equal(batch.nextCursor, 2);
+});
+
+
+test('retries the first failed OpenAlex field instead of skipping it', () => {
+  const fields = Array.from({ length: 26 }, (_, index) => ({ id: 'F' + index }));
+  const rotation = selectFieldBatch(fields, 8, 4);
+  assert.deepEqual(rotation.selected.map(field => field.id), ['F8', 'F9', 'F10', 'F11']);
+  assert.equal(getNextFieldCursor(rotation, [{ fieldId: 'F10', field: 'Field 10' }], fields.length), 10);
+});
+
+test('keeps normal OpenAlex rotation when every selected field succeeds', () => {
+  const fields = Array.from({ length: 26 }, (_, index) => ({ id: 'F' + index }));
+  const rotation = selectFieldBatch(fields, 8, 4);
+  assert.equal(getNextFieldCursor(rotation, [], fields.length), 12);
+});
+
+test('retries from the earliest failed field when multiple OpenAlex queries fail', () => {
+  const fields = Array.from({ length: 6 }, (_, index) => ({ id: 'F' + index }));
+  const rotation = selectFieldBatch(fields, 4, 4);
+  assert.deepEqual(rotation.selected.map(field => field.id), ['F4', 'F5', 'F0', 'F1']);
+  assert.equal(getNextFieldCursor(rotation, [{ fieldId: 'F5' }, { fieldId: 'F1' }], fields.length), 5);
 });
