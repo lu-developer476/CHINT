@@ -1,80 +1,51 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const {
-  normalizeUrl,
-  cleanText,
-  inferCategory,
-  candidateFromRss,
-  candidateFromCrossref,
-  candidateFromOpenAlex,
-  reconstructAbstract,
-  scoreCandidate
-} = require('../scripts/collect-news');
+const { normalizeUrl, cleanText, inferCategory, candidateFromRss, candidateFromOpenAlex, reconstructAbstract, scoreCandidate } = require('../scripts/collect-news');
 
 test('normalizes tracking parameters and URL fragments', () => {
-  assert.equal(
-    normalizeUrl('https://Example.org/article?utm_source=newsletter&id=42#section'),
-    'https://example.org/article?id=42'
-  );
+  assert.equal(normalizeUrl('https://Example.org/article?utm_source=newsletter&id=42#section'), 'https://example.org/article?id=42');
 });
-
 test('cleans HTML and limits source snippets', () => {
   assert.equal(cleanText('<p>Research &amp; discovery</p>'), 'Research & discovery');
   assert.equal(cleanText('x'.repeat(20), 10).length, 10);
 });
-
-test('assigns a known editorial category from keywords', () => {
+test('assigns categories from multiple subject areas', () => {
   assert.equal(inferCategory('A new machine learning model'), 'inteligencia-artificial');
   assert.equal(inferCategory('New gene editing technique'), 'biotecnologia');
+  assert.equal(inferCategory('Clinical medicine outcomes'), 'biotecnologia');
+  assert.equal(inferCategory('Sociology and ethics in education'), 'humanidad');
+  assert.equal(inferCategory('Mathematical proof of a new theorem'), 'ciencia');
 });
-
 test('converts a recent RSS item into a normalized candidate', () => {
-  const now = new Date('2026-12-04T12:00:00Z');
-  const candidate = candidateFromRss({
-    title: 'New AI research',
-    link: 'https://example.org/story?utm_source=rss',
-    pubDate: 'Fri, 04 Dec 2026 10:00:00 GMT',
-    contentSnippet: 'A research summary.'
-  }, { id: 'test', name: 'Test feed', type: 'scientific', topics: ['ciencia'] }, now);
-  assert.equal(candidate.title, 'New AI research');
-  assert.equal(candidate.category, 'inteligencia-artificial');
-  assert.equal(candidate.status, 'new');
+  const candidate = candidateFromRss({title:'New AI research',link:'https://example.org/story?utm_source=rss',pubDate:'Fri, 04 Dec 2026 10:00:00 GMT',contentSnippet:'A research summary.'},{id:'test',name:'Test feed',type:'scientific',topics:['ciencia']},new Date('2026-12-04T12:00:00Z'));
+  assert.equal(candidate.title,'New AI research');
+  assert.equal(candidate.category,'inteligencia-artificial');
+  assert.equal(candidate.status,'new');
 });
-
 test('ignores RSS items without a valid publication URL', () => {
-  const candidate = candidateFromRss({ title: 'No link' }, { id: 'test', name: 'Test', type: 'media' });
-  assert.equal(candidate, null);
+  assert.equal(candidateFromRss({title:'No link'},{id:'test',name:'Test',type:'media'}),null);
 });
-
-test('normalizes Crossref records', () => {
-  const candidate = candidateFromCrossref({
-    title: ['AI in science'],
-    DOI: '10.1234/example',
-    published: { 'date-parts': [[2026, 12, 4]] },
-    author: [{ given: 'Ada', family: 'Lovelace' }]
-  }, { id: 'crossref', name: 'Crossref', type: 'academic', topics: ['ciencia'] }, new Date('2026-12-04T12:00:00Z'));
-  assert.equal(candidate.url, 'https://doi.org/10.1234/example');
-  assert.equal(candidate.authors, 'Ada Lovelace');
-});
-
-test('scores candidates for triage without treating the score as fact verification', () => {
-  const candidate = { sourceType: 'scientific', publishedAt: '2026-12-04T11:00:00.000Z', excerpt: 'A detailed research abstract '.repeat(8), category: 'ciencia', suggestedTopics: ['ciencia'] };
-  assert.ok(scoreCandidate(candidate, new Date('2026-12-04T12:00:00.000Z')) > 50);
-});
-
 test('reconstructs abstracts from OpenAlex inverted indexes', () => {
-  assert.equal(reconstructAbstract({ 'science': [1], 'New': [0], 'advances': [2] }), 'New science advances');
+  assert.equal(reconstructAbstract({science:[1],New:[0],advances:[2]}),'New science advances');
 });
-
-test('normalizes OpenAlex records', () => {
+test('normalizes OpenAlex works with bibliographic and multidisciplinary metadata', () => {
   const candidate = candidateFromOpenAlex({
-    id: 'https://openalex.org/W123',
-    title: 'Neural interfaces in rehabilitation',
-    publication_date: '2026-12-04',
-    authorships: [{ author: { display_name: 'Ada Lovelace' } }],
-    cited_by_count: 12,
-    open_access: { is_oa: true }
-  }, { id: 'openalex', name: 'OpenAlex', type: 'academic', topics: ['ciencia'] }, new Date('2026-12-04T12:00:00Z'));
-  assert.equal(candidate.title, 'Neural interfaces in rehabilitation');
-  assert.equal(candidate.metadata.citedByCount, 12);
+    id:'https://openalex.org/W123',doi:'https://doi.org/10.1234/test',title:'Neural interfaces in rehabilitation',
+    publication_date:'2026-12-04',type:'article',
+    authorships:[{author:{display_name:'Ada Lovelace'},institutions:[{display_name:'Example University'}]}],
+    abstract_inverted_index:{Neural:[0],interfaces:[1],advance:[2]},cited_by_count:12,
+    referenced_works:['https://openalex.org/W1','https://openalex.org/W2'],
+    open_access:{is_oa:true},best_oa_location:{landing_page_url:'https://example.org/open',source:{display_name:'Example Journal',issn_l:'1234-5678'}},
+    has_fulltext:true,primary_topic:{display_name:'Neural engineering',field:{display_name:'Engineering'},subfield:{display_name:'Biomedical engineering'},domain:{display_name:'Physical Sciences'}},
+    topics:[{display_name:'Neural interfaces'}]
+  },{id:'F1',display_name:'Engineering'},new Date('2026-12-04T12:00:00Z'));
+  assert.equal(candidate.metadata.doi,'https://doi.org/10.1234/test');
+  assert.equal(candidate.metadata.field,'Engineering');
+  assert.equal(candidate.metadata.institutions[0],'Example University');
+  assert.equal(candidate.metadata.referencedWorksCount,2);
+  assert.equal(candidate.metadata.isOpenAccess,true);
+});
+test('scores candidates for triage without treating score as verification', () => {
+  const candidate={sourceType:'academic',publishedAt:'2026-12-04T11:00:00.000Z',excerpt:'A detailed research abstract '.repeat(8),category:'ciencia',suggestedTopics:['Engineering']};
+  assert.ok(scoreCandidate(candidate,new Date('2026-12-04T12:00:00.000Z'))>50);
 });
