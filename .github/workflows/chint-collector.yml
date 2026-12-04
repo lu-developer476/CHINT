@@ -44,14 +44,22 @@ jobs:
         run: npm run research
       - name: Descubrir literatura relacionada con las afirmaciones
         run: npm run verify:claims
+      - name: Redactar borradores con evidencia aprobada
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_AI_MODEL: "@cf/meta/llama-3.1-8b-instruct"
+          CHINT_DRAFT_MAX_ITEMS: "1"
+          CHINT_DRAFT_MAX_TOKENS: "1200"
+        run: npm run draft
       - name: Guardar bandeja de investigación
         run: |
-          if git diff --quiet -- content/inbox.json content/collector-state.json; then
+          if git diff --quiet -- content/inbox.json content/collector-state.json content/drafts.json; then
             echo "No hay cambios nuevos para guardar."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add content/inbox.json content/collector-state.json
+          git add content/inbox.json content/collector-state.json content/drafts.json
           git commit -m "chore(editorial): actualizar bandeja de investigación"
           git push
