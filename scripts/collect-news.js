@@ -7,7 +7,9 @@ const ROOT = path.resolve(__dirname, '..');
 const parser = new Parser({ timeout: 20000 });
 const MAX_INBOX_ITEMS = 500;
 const LOOKBACK_DAYS = 7;
-const USER_AGENT = 'CHINT-ResearchCollector/0.1 (+https://github.com/lu-developer476/CHINT)';
+const OPENALEX_FIELDS_PER_RUN = 4;
+const OPENALEX_RESULTS_PER_FIELD = 25;
+const USER_AGENT = 'CHINT-ResearchCollector/0.2 (+https://github.com/lu-developer476/CHINT)';
 
 function hash(value) {
   return crypto.createHash('sha256').update(String(value)).digest('hex');
@@ -46,7 +48,7 @@ function inferCategory(text, fallbackTopics = []) {
   const value = String(text || '').toLowerCase();
   const rules = [
     ['inteligencia-artificial', /\bai\b|artificial intelligence|machine learning|deep learning|neural network|generative ai|large language model|inteligencia artificial|aprendizaje autom[aá]tico/],
-    ['biotecnologia', /biotechnolog|genom|gene editing|gene-editing|crispr|biomechan|prosthe|neuroscien|biolog|biomedical|biotecnolog[ií]a|neurociencia/],
+    ['biotecnologia', /biotechnolog|genom|gene editing|gene-editing|crispr|biomechan|prosthe|neuroscien|biolog|biomedical|biotecnolog[ií]a|neurociencia|medicine|medical|clinical|health/],
     ['futuro', /space|astronom|planet|mars|moon|climate|quantum|espacio|astronom[ií]a|cu[aá]ntic/],
     ['tecnologia', /software|hardware|semiconductor|robot|chip|cyber|comput|technology|tecnolog[ií]a/],
     ['humanidad', /societ|human|ethic|education|psycholog|sociedad|humanidad|[eé]tica|educaci[oó]n/]
@@ -62,46 +64,11 @@ function candidateFromRss(item, source, now = new Date()) {
   if (publishedAt && new Date(publishedAt).getTime() < now.getTime() - LOOKBACK_DAYS * 86400000) return null;
   const title = cleanText(item.title, 300);
   const excerpt = cleanText(item.contentSnippet || item.summary || item.content || item.description, 1200);
-  const category = inferCategory(title + ' ' + excerpt, source.topics);
   return {
-    id: hash(url).slice(0, 20),
-    sourceId: source.id,
-    sourceName: source.name,
-    sourceType: source.type,
-    title,
-    url,
-    excerpt,
-    authors: cleanText(item.creator || item.author || '', 300),
-    publishedAt,
-    collectedAt: now.toISOString(),
-    category,
-    suggestedTopics: source.topics || [],
-    status: 'new'
-  };
-}
-
-function candidateFromCrossref(item, source, now = new Date()) {
-  const title = cleanText((item.title || [])[0], 300);
-  const url = normalizeUrl(item.URL || (item.DOI ? 'https://doi.org/' + item.DOI : ''));
-  if (!title || !url) return null;
-  const dateParts = item.published?.['date-parts']?.[0] || item.created?.['date-parts']?.[0];
-  const publishedAt = dateParts ? parseDate(new Date(Date.UTC(dateParts[0], (dateParts[1] || 1) - 1, dateParts[2] || 1))) : null;
-  if (publishedAt && new Date(publishedAt).getTime() < now.getTime() - LOOKBACK_DAYS * 86400000) return null;
-  const authors = (item.author || []).slice(0, 8).map(a => [a.given, a.family].filter(Boolean).join(' ')).join(', ');
-  return {
-    id: hash(url).slice(0, 20),
-    sourceId: source.id,
-    sourceName: source.name,
-    sourceType: source.type,
-    title,
-    url,
-    excerpt: cleanText(item.abstract || '', 1200),
-    authors,
-    publishedAt,
-    collectedAt: now.toISOString(),
-    category: inferCategory(title + ' ' + (item.abstract || ''), source.topics),
-    suggestedTopics: source.topics || [],
-    status: 'new'
+    id: hash(url).slice(0, 20), sourceId: source.id, sourceName: source.name, sourceType: source.type,
+    title, url, excerpt, authors: cleanText(item.creator || item.author || '', 300), publishedAt,
+    collectedAt: now.toISOString(), category: inferCategory(title + ' ' + excerpt, source.topics),
+    suggestedTopics: source.topics || [], status: 'new'
   };
 }
 
@@ -114,32 +81,42 @@ function reconstructAbstract(invertedIndex) {
   return words.filter(Boolean).join(' ');
 }
 
-function candidateFromOpenAlex(item, source, now = new Date()) {
-  const title = cleanText(item.title, 300);
-  const url = normalizeUrl(item.primary_location?.landing_page_url || item.doi || item.id);
+function candidateFromOpenAlex(item, field, now = new Date()) {
+  const title = cleanText(item.title, 400);
+  const doi = item.doi || item.ids?.doi || null;
+  const landing = item.best_oa_location?.landing_page_url || item.primary_location?.landing_page_url ||
+    item.best_oa_location?.pdf_url || item.primary_location?.pdf_url || doi || item.id;
+  const url = normalizeUrl(landing);
   if (!title || !url) return null;
   const publishedAt = parseDate(item.publication_date);
   if (publishedAt && new Date(publishedAt).getTime() < now.getTime() - LOOKBACK_DAYS * 86400000) return null;
-  const authors = (item.authorships || []).slice(0, 8).map(a => a.author?.display_name).filter(Boolean).join(', ');
-  const abstract = cleanText(reconstructAbstract(item.abstract_inverted_index), 1200);
+  const authors = (item.authorships || []).slice(0, 30).map(a => a.author?.display_name).filter(Boolean).join(', ');
+  const abstract = cleanText(reconstructAbstract(item.abstract_inverted_index), 2400);
+  const topics = (item.topics || []).slice(0, 8).map(t => t.display_name).filter(Boolean);
+  const primary = item.primary_topic || {};
+  const topicField = primary.field?.display_name || field.display_name;
+  const suggestedTopics = [...new Set([topicField, ...topics])];
+  const category = inferCategory(title + ' ' + abstract + ' ' + suggestedTopics.join(' '));
+  const institutions = [...new Set((item.authorships || []).flatMap(a => (a.institutions || []).map(i => i.display_name).filter(Boolean)))].slice(0, 20);
+  const source = item.primary_location?.source || item.best_oa_location?.source || {};
   return {
-    id: hash(url).slice(0, 20),
-    sourceId: source.id,
-    sourceName: source.name,
-    sourceType: source.type,
-    title,
-    url,
-    excerpt: abstract,
-    authors,
-    publishedAt,
-    collectedAt: now.toISOString(),
-    category: inferCategory(title, source.topics),
-    suggestedTopics: source.topics || [],
-    status: 'new',
+    id: hash(item.id || doi || url).slice(0, 20),
+    sourceId: 'openalex-field-' + field.id,
+    sourceName: 'OpenAlex — ' + field.display_name,
+    sourceType: 'academic',
+    title, url, excerpt: abstract, authors, publishedAt, collectedAt: now.toISOString(),
+    category, suggestedTopics, status: 'new',
     metadata: {
-      citedByCount: item.cited_by_count || 0,
-      openAlexId: item.id || null,
-      isOpenAccess: Boolean(item.open_access?.is_oa)
+      openAlexId: item.id || null, doi, type: item.type || null, citedByCount: item.cited_by_count || 0,
+      referencedWorks: (item.referenced_works || []).slice(0, 30),
+      referencedWorksCount: (item.referenced_works || []).length,
+      isOpenAccess: Boolean(item.open_access?.is_oa),
+      openAccessUrl: item.best_oa_location?.landing_page_url || item.best_oa_location?.pdf_url || null,
+      hasFulltext: Boolean(item.has_fulltext), primarySource: source.display_name || null,
+      journalIssn: source.issn_l || null, institutions,
+      primaryTopic: primary.display_name || null, field: topicField,
+      subfield: primary.subfield?.display_name || null, domain: primary.domain?.display_name || null,
+      topics
     }
   };
 }
@@ -147,7 +124,7 @@ function candidateFromOpenAlex(item, source, now = new Date()) {
 async function fetchJson(url) {
   const response = await fetch(url, {
     headers: { 'user-agent': USER_AGENT, accept: 'application/json' },
-    signal: AbortSignal.timeout(25000)
+    signal: AbortSignal.timeout(30000)
   });
   if (!response.ok) throw new Error('HTTP ' + response.status + ' al consultar ' + new URL(url).hostname);
   return response.json();
@@ -159,58 +136,56 @@ function scoreCandidate(candidate, now = new Date()) {
   const ageHours = Math.max(0, (now.getTime() - published) / 3600000);
   const recency = Math.max(0, 25 * (1 - ageHours / (LOOKBACK_DAYS * 24)));
   const evidenceContext = Math.min(20, Math.ceil((candidate.excerpt || '').length / 60));
-  const topicFit = (candidate.suggestedTopics || []).includes(candidate.category) ? 10 : 0;
-  const scholarlySignal = candidate.metadata
-    ? Math.min(10, Math.ceil((candidate.metadata.citedByCount || 0) / 10))
-    : 0;
+  const topicFit = (candidate.suggestedTopics || []).length ? 10 : 0;
+  const scholarlySignal = candidate.metadata ? Math.min(10, Math.ceil((candidate.metadata.citedByCount || 0) / 10)) : 0;
   return Math.round((sourceWeights[candidate.sourceType] || 10) + recency + evidenceContext + topicFit + scholarlySignal);
 }
 
 async function collectSource(source, now = new Date()) {
-  if (source.kind === 'rss') {
-    const response = await fetch(source.url, {
-      headers: { 'user-agent': USER_AGENT, accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml' },
-      signal: AbortSignal.timeout(25000)
-    });
-    if (!response.ok) throw new Error('HTTP ' + response.status + ' al consultar ' + source.name);
-    const feed = await parser.parseString(await response.text());
-    return (feed.items || []).map(item => candidateFromRss(item, source, now)).filter(Boolean);
-  }
+  if (source.kind !== 'rss') throw new Error('Tipo de fuente no soportado: ' + source.kind);
+  const response = await fetch(source.url, {
+    headers: { 'user-agent': USER_AGENT, accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml' },
+    signal: AbortSignal.timeout(25000)
+  });
+  if (!response.ok) throw new Error('HTTP ' + response.status + ' al consultar ' + source.name);
+  const feed = await parser.parseString(await response.text());
+  return (feed.items || []).map(item => candidateFromRss(item, source, now)).filter(Boolean);
+}
 
+async function collectOpenAlex(now = new Date()) {
   const since = new Date(now.getTime() - LOOKBACK_DAYS * 86400000).toISOString().slice(0, 10);
-  if (source.kind === 'crossref') {
-    const params = new URLSearchParams({
-      query: source.query,
-      filter: 'from-pub-date:' + since,
-      rows: '25',
-      sort: 'published',
-      order: 'desc'
-    });
-    const data = await fetchJson('https://api.crossref.org/works?' + params);
-    return (data.message?.items || []).map(item => candidateFromCrossref(item, source, now)).filter(Boolean);
-  }
+  const fieldsData = await fetchJson('https://api.openalex.org/fields?per-page=50&select=id,display_name,works_count');
+  const fields = (fieldsData.results || []).filter(field => field.id && field.display_name);
+  if (!fields.length) throw new Error('OpenAlex no devolvió campos de estudio.');
 
-  if (source.kind === 'openalex') {
-    const params = new URLSearchParams({
-      search: source.query,
-      filter: 'from_publication_date:' + since,
-      sort: 'publication_date:desc',
-      'per-page': '25'
-    });
-    const data = await fetchJson('https://api.openalex.org/works?' + params);
-    return (data.results || []).map(item => candidateFromOpenAlex(item, source, now)).filter(Boolean);
+  // Rotación determinista: los 26 campos se recorren en ciclos de siete ejecuciones (21 horas).
+  const slot = Math.floor(now.getTime() / (3 * 60 * 60 * 1000));
+  const start = (slot * OPENALEX_FIELDS_PER_RUN) % fields.length;
+  const selected = Array.from({ length: Math.min(OPENALEX_FIELDS_PER_RUN, fields.length) }, (_, index) => fields[(start + index) % fields.length]);
+  const results = [];
+  const failures = [];
+  for (const field of selected) {
+    try {
+      const params = new URLSearchParams({
+        filter: 'from_publication_date:' + since + ',topics.field.id:' + field.id,
+        sort: 'publication_date:desc',
+        'per-page': String(OPENALEX_RESULTS_PER_FIELD),
+        select: 'id,doi,ids,title,publication_date,type,authorships,abstract_inverted_index,cited_by_count,referenced_works,open_access,best_oa_location,primary_location,has_fulltext,primary_topic,topics'
+      });
+      const data = await fetchJson('https://api.openalex.org/works?' + params);
+      results.push(...(data.results || []).map(item => candidateFromOpenAlex(item, field, now)).filter(Boolean));
+      console.log('[CHINT OpenAlex] ' + field.display_name + ': ' + (data.results || []).length + ' resultados');
+    } catch (error) {
+      failures.push({ field: field.display_name, message: error.message });
+      console.error('[CHINT OpenAlex] Falló ' + field.display_name + ': ' + error.message);
+    }
   }
-
-  throw new Error('Tipo de fuente no soportado: ' + source.kind);
+  return { candidates: results, fieldsChecked: selected.map(field => field.display_name), failures, totalFields: fields.length };
 }
 
 async function readJson(file, fallback) {
-  try {
-    return JSON.parse(await fs.readFile(path.join(ROOT, file), 'utf8'));
-  } catch (error) {
-    if (error.code === 'ENOENT') return fallback;
-    throw error;
-  }
+  try { return JSON.parse(await fs.readFile(path.join(ROOT, file), 'utf8')); }
+  catch (error) { if (error.code === 'ENOENT') return fallback; throw error; }
 }
 
 async function writeJson(file, value) {
@@ -224,7 +199,7 @@ async function main() {
   const config = await readJson('content/sources.json', { sources: [] });
   const inbox = await readJson('content/inbox.json', { schemaVersion: 1, candidates: [] });
   const state = await readJson('content/collector-state.json', { schemaVersion: 1, processed: {}, lastRunAt: null });
-
+  state.processed ||= {};
   const existing = new Map((inbox.candidates || []).map(item => [item.id, item]));
   const failures = [];
   let collectedCount = 0;
@@ -236,10 +211,7 @@ async function main() {
         if (!candidate || existing.has(candidate.id) || state.processed[candidate.id]) continue;
         candidate.priorityScore = scoreCandidate(candidate, now);
         existing.set(candidate.id, candidate);
-        state.processed[candidate.id] = {
-          sourceId: candidate.sourceId,
-          firstSeenAt: now.toISOString()
-        };
+        state.processed[candidate.id] = { sourceId: candidate.sourceId, firstSeenAt: now.toISOString() };
         collectedCount++;
       }
       console.log('[CHINT collector] ' + source.id + ': ' + candidates.length + ' resultados');
@@ -249,44 +221,44 @@ async function main() {
     }
   }
 
+  let openAlexSummary = null;
+  try {
+    openAlexSummary = await collectOpenAlex(now);
+    for (const candidate of openAlexSummary.candidates) {
+      if (existing.has(candidate.id) || state.processed[candidate.id]) continue;
+      candidate.priorityScore = scoreCandidate(candidate, now);
+      existing.set(candidate.id, candidate);
+      state.processed[candidate.id] = { sourceId: candidate.sourceId, firstSeenAt: now.toISOString() };
+      collectedCount++;
+    }
+    failures.push(...openAlexSummary.failures.map(item => ({ sourceId: 'openalex:' + item.field, message: item.message })));
+  } catch (error) {
+    failures.push({ sourceId: 'openalex', message: error.message });
+    console.error('[CHINT OpenAlex] Error: ' + error.message);
+  }
+
   const candidates = [...existing.values()]
     .sort((a, b) => (b.priorityScore || 0) - (a.priorityScore || 0) || new Date(b.publishedAt || b.collectedAt) - new Date(a.publishedAt || a.collectedAt))
     .slice(0, MAX_INBOX_ITEMS);
-
   state.lastRunAt = now.toISOString();
+  state.openAlex = { fieldsChecked: openAlexSummary?.fieldsChecked || [], totalFields: openAlexSummary?.totalFields || 0 };
   inbox.updatedAt = now.toISOString();
   inbox.candidates = candidates;
-
   await writeJson('content/inbox.json', inbox);
   await writeJson('content/collector-state.json', state);
-
   console.log(JSON.stringify({
-    runAt: now.toISOString(),
-    enabledSources: config.sources.filter(item => item.enabled).length,
-    newCandidates: collectedCount,
-    inboxSize: candidates.length,
-    failedSources: failures
+    runAt: now.toISOString(), enabledRssSources: config.sources.filter(item => item.enabled).length,
+    openAlexFieldsChecked: openAlexSummary?.fieldsChecked || [], openAlexTotalFields: openAlexSummary?.totalFields || 0,
+    newCandidates: collectedCount, inboxSize: candidates.length, failedSources: failures
   }, null, 2));
-
-  if (failures.length === config.sources.filter(item => item.enabled).length) {
-    throw new Error('Todas las fuentes habilitadas fallaron; no se considera una ejecución exitosa.');
+  if (failures.length === config.sources.filter(item => item.enabled).length + 1) {
+    throw new Error('Todas las fuentes habilitadas, incluido OpenAlex, fallaron; ejecución no válida.');
   }
 }
 
-if (require.main === module) {
-  main().catch(error => {
-    console.error('[CHINT collector] Error fatal:', error);
-    process.exitCode = 1;
-  });
-}
+if (require.main === module) main().catch(error => {
+  console.error('[CHINT collector] Error fatal:', error);
+  process.exitCode = 1;
+});
 
-module.exports = {
-  normalizeUrl,
-  cleanText,
-  inferCategory,
-  candidateFromRss,
-  candidateFromCrossref,
-  candidateFromOpenAlex,
-  reconstructAbstract,
-  scoreCandidate
-};
+module.exports = { normalizeUrl, cleanText, inferCategory, candidateFromRss, candidateFromOpenAlex, reconstructAbstract, scoreCandidate, collectOpenAlex };
