@@ -105,6 +105,15 @@ function candidateFromCrossref(item, source, now = new Date()) {
   };
 }
 
+function reconstructAbstract(invertedIndex) {
+  if (!invertedIndex || typeof invertedIndex !== 'object') return '';
+  const words = [];
+  for (const [word, positions] of Object.entries(invertedIndex)) {
+    for (const position of positions || []) words[position] = word;
+  }
+  return words.filter(Boolean).join(' ');
+}
+
 function candidateFromOpenAlex(item, source, now = new Date()) {
   const title = cleanText(item.title, 300);
   const url = normalizeUrl(item.primary_location?.landing_page_url || item.doi || item.id);
@@ -112,7 +121,7 @@ function candidateFromOpenAlex(item, source, now = new Date()) {
   const publishedAt = parseDate(item.publication_date);
   if (publishedAt && new Date(publishedAt).getTime() < now.getTime() - LOOKBACK_DAYS * 86400000) return null;
   const authors = (item.authorships || []).slice(0, 8).map(a => a.author?.display_name).filter(Boolean).join(', ');
-  const abstract = item.abstract_inverted_index ? 'Resumen disponible en la publicación original.' : '';
+  const abstract = cleanText(reconstructAbstract(item.abstract_inverted_index), 1200);
   return {
     id: hash(url).slice(0, 20),
     sourceId: source.id,
@@ -263,5 +272,6 @@ module.exports = {
   inferCategory,
   candidateFromRss,
   candidateFromCrossref,
-  candidateFromOpenAlex
+  candidateFromOpenAlex,
+  reconstructAbstract
 };
