@@ -29,12 +29,12 @@ test('rejects incomplete or malformed research briefs', () => {
 });
 
 test('parses JSON when the model adds explanatory text around it', () => {
-  assert.deepEqual(parseJsonResponse('Resultado:\\n{"confidence":"high","summary":"ok"}\\nFin.'), {
+  assert.deepEqual(parseJsonResponse('Resultado:\n{"confidence":"high","summary":"ok"}\nFin.'), {
     confidence: 'high', summary: 'ok'
   });
 });
 test('parses JSON wrapped in a Markdown code fence', () => {
-  assert.deepEqual(parseJsonResponse('```json\\n{"confidence":"medium"}\\n```'), { confidence: 'medium' });
+  assert.deepEqual(parseJsonResponse('```json\n{"confidence":"medium"}\n```'), { confidence: 'medium' });
 });
 test('respects braces inside JSON strings while extracting the object', () => {
   assert.deepEqual(parseJsonResponse('Output: {"summary":"A {nested-looking} phrase","confidence":"low"}'), {
