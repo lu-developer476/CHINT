@@ -17,15 +17,18 @@
 <header>
   <nav class="main-nav">
     <ul>
+ 
+      <div class="site-controls" aria-label="Menú de navegación y ajustes" data-site-controls>
+        <button class="control-button menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation-menu" aria-label="Abrir menú" data-controls-menu-toggle>☰</button>
+        <div class="controls-menu" id="site-navigation-menu" data-controls-menu>
+          <ul class="navigation-links" aria-label="Secciones del sitio">
       <li><a href="/pages/gallery.html">Galería</a></li>
       <li><a href="/pages/bibliography.html">Fuentes</a></li>
       <li><a href="/pages/assessment.html">Opinión</a></li>
       <li><a href="/pages/contact.html">Contacto</a></li>
-    </ul>
-    <div class="site-controls" aria-label="Controles del sitio" data-site-controls>
-      <button class="control-button menu-toggle" type="button" aria-expanded="false" aria-label="Abrir controles" data-controls-menu-toggle>☰</button>
-      <div class="controls-menu" data-controls-menu>
-        <div class="controls-menu-group" aria-label="Idiomas">
+      <li><a href="/blog/">Blog</a></li>
+</ul>
+          <div class="controls-menu-group" aria-label="Idiomas">
           <span class="controls-menu-title">Idiomas</span>
           <button class="control-button" type="button" data-language-toggle>🇪🇸/🇺🇸</button>
         </div>
@@ -33,9 +36,9 @@
           <span class="controls-menu-title">Modo</span>
           <button class="control-button" type="button" data-theme-toggle>Modo claro</button>
         </div>
+        </div>
       </div>
-    </div>
-  </nav>
+    
 </header>
 
 <main>
