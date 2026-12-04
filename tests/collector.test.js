@@ -78,11 +78,11 @@ test('retries failed OpenAlex fields while continuing the full field rotation', 
 
   const second = selectFieldsWithRetries(fields, first.nextCursor, 4, ['F10']);
   assert.deepEqual(second.selected.map(field => field.id), ['F10', 'F12', 'F13', 'F14']);
-  assert.equal(second.nextCursor, 16);
+  assert.equal(second.nextCursor, 15);
 
   const third = selectFieldsWithRetries(fields, second.nextCursor, 4, ['F10']);
-  assert.deepEqual(third.selected.map(field => field.id), ['F10', 'F16', 'F17', 'F18']);
-  assert.equal(third.nextCursor, 20);
+  assert.deepEqual(third.selected.map(field => field.id), ['F10', 'F15', 'F16', 'F17']);
+  assert.equal(third.nextCursor, 18);
 });
 
 test('retries multiple failed OpenAlex fields before filling remaining slots sequentially', () => {
