@@ -211,7 +211,7 @@ async function main() {
     try {
       const candidates = await collectSource(source, now);
       for (const candidate of candidates) {
-        if (!candidate || existing.has(candidate.id)) continue;
+        if (!candidate || existing.has(candidate.id) || state.processed[candidate.id]) continue;
         existing.set(candidate.id, candidate);
         state.processed[candidate.id] = {
           sourceId: candidate.sourceId,
