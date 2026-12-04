@@ -1,0 +1,17 @@
+{
+  "name": "chint-editorial",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Autonomous editorial collection and publishing pipeline for CHINT",
+  "type": "commonjs",
+  "scripts": {
+    "collect": "node scripts/collect-news.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "rss-parser": "^3.13.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
