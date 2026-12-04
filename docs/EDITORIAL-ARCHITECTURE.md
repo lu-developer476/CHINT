@@ -36,7 +36,7 @@ La rotación es una estrategia de cobertura, no una garantía de que cada discip
 3. Deduplicación: identificador OpenAlex, DOI o URL normalizada.
 4. Priorización: heurística de triage; no representa verificación factual.
 5. Investigación IA: Cloudflare Workers AI prepara un brief estructurado, identifica preguntas, afirmaciones a verificar y limitaciones. Por defecto analiza un candidato por ciclo.
-6. Verificación: etapa pendiente; exige contraste con documentos y fuentes originales.
+6. Descubrimiento de evidencia: busca literatura relacionada en OpenAlex para hasta tres afirmaciones por brief y guarda DOI, autores, revista/fuente, fecha, resumen disponible y enlace. Los resultados quedan pendientes de evaluación: una coincidencia bibliográfica no verifica ni refuta una afirmación.
 7. Redacción: etapa pendiente; no se autoriza aún generación de artículos publicables.
 8. Validación y publicación: desactivadas hasta completar pruebas.
 
@@ -49,7 +49,8 @@ El consumo real de Neurons depende del modelo y del tamaño de entrada/salida. E
 ## Próximas etapas
 
 - Probar la recopilación real y revisar errores/duplicados.
+- Ejecutar la nueva etapa de descubrimiento de evidencia y revisar relevancia de resultados, DOI y trazabilidad.
 - Configurar los secretos Cloudflare por parte del propietario.
-- Implementar verificación multi-fuente y redacción controlada.
+- Evaluar semánticamente la evidencia recuperada, incorporar fuentes primarias oficiales y contrastar resultados contradictorios; la búsqueda bibliográfica actual es solo una etapa de descubrimiento.
 - Añadir un presupuesto/contador preventivo basado en consumo real de Neurons.
 - Ejecutar simulaciones antes de habilitar publicación automática.
