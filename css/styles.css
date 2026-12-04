@@ -503,37 +503,45 @@ footer {
 
 
 /* ================================= */
-/* NAVBAR: LINKS 2x2 + CONTROLES A LA DERECHA */
+/* NAVBAR: CUATRO ENLACES EN FILA + MENÚ HAMBURGUESA */
 /* ================================= */
 
 header nav {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
+  justify-content: center;
+  gap: 0.65rem;
   width: min(100% - 2rem, 900px);
   margin: 0 auto;
 }
 
 header nav ul {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.45rem;
-  width: min(100%, 25rem);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(0.35rem, 1.5vw, 0.8rem);
+  width: 100%;
   margin: 0;
-  flex: 0 1 25rem;
+  padding: 0;
+  list-style: none;
 }
 
 header nav li {
+  flex: 0 1 auto;
   min-width: 0;
-  padding: 0.5rem 0.65rem;
+  padding: 0.55rem clamp(0.35rem, 1.2vw, 0.75rem);
+  text-align: center;
 }
 
 header nav a {
-  font-size: 0.72rem;
-  letter-spacing: 0.45px;
+  display: block;
+  white-space: nowrap;
+  font-size: clamp(0.62rem, 1.1vw, 0.78rem);
+  letter-spacing: 0.35px;
   line-height: 1.3;
-  overflow-wrap: anywhere;
 }
 
 header nav .site-controls {
@@ -541,7 +549,7 @@ header nav .site-controls {
   display: flex;
   flex: 0 0 auto;
   align-items: center;
-  justify-content: flex-end;
+  justify-content: center;
   margin: 0;
 }
 
@@ -558,7 +566,7 @@ header nav .menu-toggle {
 header nav .controls-menu {
   position: absolute;
   top: calc(100% + 0.55rem);
-  right: 0;
+  right: 50%;
   z-index: 20;
   display: none;
   width: min(15rem, calc(100vw - 2rem));
@@ -567,7 +575,7 @@ header nav .controls-menu {
   border: 1px solid var(--border-color);
   border-radius: var(--radius);
   box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
-  transform: none;
+  transform: translateX(50%);
 }
 
 header nav .site-controls.menu-open .controls-menu {
@@ -600,51 +608,21 @@ header nav .controls-menu .control-button {
   letter-spacing: 0.45px;
 }
 
-@media (max-width: 480px) {
+@media (max-width: 380px) {
   header nav {
-    width: calc(100% - 1.25rem);
-    gap: 0.55rem;
+    width: calc(100% - 0.75rem);
   }
 
-  /* El grupo de navegación conserva su ancho y forma una cuadrícula real. */
   header nav ul {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    flex: 1 1 auto;
-    width: auto;
-    max-width: 25rem;
-    min-width: 0;
-    gap: 0.4rem;
-    padding: 0.45rem;
-    margin: 0;
-    background: var(--bg-card);
-    border: 1px solid var(--border-color);
-    border-radius: 12px;
+    gap: 0.25rem;
   }
 
   header nav li {
-    min-width: 0;
-    padding: 0.55rem 0.4rem;
-    border-radius: 7px;
+    padding: 0.45rem 0.25rem;
   }
 
   header nav a {
-    display: block;
-    white-space: nowrap;
-    overflow-wrap: normal;
-    font-size: 0.68rem;
-    letter-spacing: 0.25px;
-    line-height: 1.25;
-  }
-
-  header nav .site-controls {
-    flex: 0 0 auto;
-    margin: 0;
-  }
-
-  header nav .menu-toggle {
-    min-width: 2.5rem;
-    min-height: 2.5rem;
-    padding: 0.35rem 0.5rem;
+    font-size: 0.58rem;
+    letter-spacing: 0;
   }
 }
