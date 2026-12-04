@@ -1,11 +1,12 @@
 {
   "name": "chint-editorial",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
-  "description": "Autonomous editorial collection and publishing pipeline for CHINT",
+  "description": "Autonomous editorial collection and research pipeline for CHINT",
   "type": "commonjs",
   "scripts": {
     "collect": "node scripts/collect-news.js",
+    "research": "node scripts/enrich-with-ai.js",
     "test": "node --test",
     "validate": "node scripts/validate-content.js"
   },
