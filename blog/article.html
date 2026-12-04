@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Investigación y análisis de CHINT.">
+  <title>Artículo | CHINT</title>
+  <link rel="icon" href="../images/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/blog.css">
+</head>
+<body class="blog-page">
+  <header class="blog-header">
+    <a class="blog-brand" href="../index.html" aria-label="CHINT, volver al inicio">CHINT</a>
+    <div class="site-controls" aria-label="Controles del sitio" data-site-controls>
+      <button class="control-button menu-toggle" type="button" aria-expanded="false" aria-label="Abrir controles" data-controls-menu-toggle>☰</button>
+      <div class="controls-menu" data-controls-menu>
+        <div class="controls-menu-group" aria-label="Idiomas">
+          <span class="controls-menu-title">Idiomas</span>
+          <button class="control-button" type="button" data-language-toggle>🇪🇸/🇺🇸</button>
+        </div>
+        <div class="controls-menu-group" aria-label="Tema">
+          <span class="controls-menu-title">Modo</span>
+          <button class="control-button" type="button" data-theme-toggle>Modo claro</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-shell article-shell">
+    <a class="blog-back-link" href="index.html">← Volver a publicaciones</a>
+    <article class="article-view" data-article-view aria-live="polite">
+      <p class="blog-loading">Cargando investigación…</p>
+    </article>
+    <p class="blog-error" data-error-state hidden>No encontramos esta publicación o no fue posible cargarla.</p>
+  </main>
+
+  <footer class="blog-footer">
+    <p>© <span data-current-year></span> CHINT · Ciencia, IA, Humanidad y Tecnología.</p>
+  </footer>
+
+  <script src="../js/site-controls.js"></script>
+  <script src="../js/blog.js"></script>
+</body>
+</html>

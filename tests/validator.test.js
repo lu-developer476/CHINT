@@ -1,0 +1,55 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const { validateArticle, isIsoDate } = require('../scripts/validate-content');
+
+const categories = new Set(['ciencia', 'tecnologia']);
+const validArticle = {
+  id: 'chint-test-001',
+  slug: 'investigacion-de-prueba',
+  title: 'Investigación de prueba',
+  excerpt: 'Un resumen verificable.',
+  category: 'ciencia',
+  tags: ['investigacion'],
+  publishedAt: '2026-12-04T12:00:00.000Z',
+  status: 'published',
+  editorialScore: 90,
+  sections: [
+    { heading: 'Contexto', paragraphs: ['Párrafo uno.', 'Párrafo dos.'] },
+    { heading: 'Resultados', paragraphs: ['Párrafo tres.'] }
+  ],
+  sources: [
+    { title: 'Fuente uno', url: 'https://example.org/one' },
+    { title: 'Fuente dos', url: 'https://example.org/two' }
+  ]
+};
+
+test('accepts a valid ISO timestamp', () => {
+  assert.equal(isIsoDate('2026-12-04T12:00:00.000Z'), true);
+  assert.equal(isIsoDate('not-a-date'), false);
+});
+
+test('accepts a valid published article', () => {
+  assert.deepEqual(validateArticle(validArticle, categories), []);
+});
+
+test('rejects publication without sufficient editorial score', () => {
+  const article = { ...validArticle, editorialScore: 84 };
+  assert.ok(validateArticle(article, categories).some(error => error.includes('editorialScore')));
+});
+
+test('rejects publication with fewer than two sources', () => {
+  const article = { ...validArticle, sources: [validArticle.sources[0]] };
+  assert.ok(validateArticle(article, categories).some(error => error.includes('dos fuentes')));
+});
+
+test('rejects unknown categories and duplicate slugs', () => {
+  const article = { ...validArticle, category: 'unknown' };
+  const errors = validateArticle(article, categories, new Set([article.slug]));
+  assert.ok(errors.some(error => error.includes('categoría inexistente')));
+  assert.ok(errors.some(error => error.includes('slug duplicado')));
+});
+
+test('drafts do not need a publication score', () => {
+  const article = { ...validArticle, status: 'draft', editorialScore: undefined };
+  assert.deepEqual(validateArticle(article, categories), []);
+});

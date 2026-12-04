@@ -1,0 +1,73 @@
+name: CHINT — Integración real
+
+on:
+  workflow_dispatch:
+  pull_request:
+    branches:
+      - main
+    types: [opened, synchronize, reopened]
+  push:
+    branches:
+      - feature/chint-blog-foundation
+    paths:
+      - ".github/workflows/chint-integration-smoke.yml"
+      - "scripts/**"
+      - "tests/**"
+      - "content/sources.json"
+      - "content/inbox.json"
+      - "content/collector-state.json"
+      - "package.json"
+      - "package-lock.json"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: chint-integration-smoke
+  cancel-in-progress: false
+
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Instalar dependencias
+        run: npm install --no-audit --no-fund
+      - name: Ejecutar pruebas automatizadas
+        run: npm test
+      - name: Validar contenido editorial
+        run: npm run validate
+      - name: Probar OpenAlex, Crossref y Europe PMC
+        env:
+          CHINT_SMOKE_QUERY: "machine learning healthcare systematic review"
+        run: npm run smoke:providers
+      - name: Ejecutar recopilación RSS y OpenAlex
+        run: npm run collect
+      - name: Probar Workers AI al volver a ejecutar manualmente
+        if: github.run_attempt > 1
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_AI_MODEL: "@cf/google/gemma-4-26b-a4b-it"
+          CHINT_AI_MAX_ITEMS: "1"
+          CHINT_AI_REQUIRE_SUCCESS: "1"
+          CHINT_AI_MAX_TOKENS: "900"
+        run: npm run research
+      - name: Guardar resultados de diagnóstico
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: chint-integration-results-${{ github.run_number }}-attempt-${{ github.run_attempt }}
+          path: |
+            content/inbox.json
+            content/collector-state.json
+          if-no-files-found: warn
+          retention-days: 7

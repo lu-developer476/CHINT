@@ -1,0 +1,101 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const { normalizeUrl, cleanText, inferCategory, candidateFromRss, candidateFromOpenAlex, reconstructAbstract, scoreCandidate, selectFieldBatch, selectFieldsWithRetries, pruneUnretainedProcessed } = require('../scripts/collect-news');
+
+test('normalizes tracking parameters and URL fragments', () => {
+  assert.equal(normalizeUrl('https://Example.org/article?utm_source=newsletter&id=42#section'), 'https://example.org/article?id=42');
+});
+test('cleans HTML and limits source snippets', () => {
+  assert.equal(cleanText('<p>Research &amp; discovery</p>'), 'Research & discovery');
+  assert.equal(cleanText('x'.repeat(20), 10).length, 10);
+});
+test('assigns categories from multiple subject areas', () => {
+  assert.equal(inferCategory('A new machine learning model'), 'inteligencia-artificial');
+  assert.equal(inferCategory('New gene editing technique'), 'biotecnologia');
+  assert.equal(inferCategory('Clinical medicine outcomes'), 'biotecnologia');
+  assert.equal(inferCategory('Sociology and ethics in education'), 'humanidad');
+  assert.equal(inferCategory('Mathematical proof of a new theorem'), 'ciencia');
+});
+test('converts a recent RSS item into a normalized candidate', () => {
+  const candidate = candidateFromRss({title:'New AI research',link:'https://example.org/story?utm_source=rss',pubDate:'Fri, 04 Dec 2026 10:00:00 GMT',contentSnippet:'A research summary.'},{id:'test',name:'Test feed',type:'scientific',topics:['ciencia']},new Date('2026-12-04T12:00:00Z'));
+  assert.equal(candidate.title,'New AI research');
+  assert.equal(candidate.category,'inteligencia-artificial');
+  assert.equal(candidate.status,'new');
+});
+test('ignores RSS items without a valid publication URL', () => {
+  assert.equal(candidateFromRss({title:'No link'},{id:'test',name:'Test',type:'media'}),null);
+});
+test('reconstructs abstracts from OpenAlex inverted indexes', () => {
+  assert.equal(reconstructAbstract({science:[1],New:[0],advances:[2]}),'New science advances');
+});
+test('normalizes OpenAlex works with bibliographic and multidisciplinary metadata', () => {
+  const candidate = candidateFromOpenAlex({
+    id:'https://openalex.org/W123',doi:'https://doi.org/10.1234/test',title:'Neural interfaces in rehabilitation',
+    publication_date:'2026-12-04',type:'article',
+    authorships:[{author:{display_name:'Ada Lovelace'},institutions:[{display_name:'Example University'}]}],
+    abstract_inverted_index:{Neural:[0],interfaces:[1],advance:[2]},cited_by_count:12,
+    referenced_works:['https://openalex.org/W1','https://openalex.org/W2'],
+    open_access:{is_oa:true},best_oa_location:{landing_page_url:'https://example.org/open',source:{display_name:'Example Journal',issn_l:'1234-5678'}},
+    has_fulltext:true,primary_topic:{display_name:'Neural engineering',field:{display_name:'Engineering'},subfield:{display_name:'Biomedical engineering'},domain:{display_name:'Physical Sciences'}},
+    topics:[{display_name:'Neural interfaces'}]
+  },{id:'F1',display_name:'Engineering'},new Date('2026-12-04T12:00:00Z'));
+  assert.equal(candidate.metadata.doi,'https://doi.org/10.1234/test');
+  assert.equal(candidate.metadata.field,'Engineering');
+  assert.equal(candidate.metadata.institutions[0],'Example University');
+  assert.equal(candidate.metadata.referencedWorksCount,2);
+  assert.equal(candidate.metadata.isOpenAccess,true);
+});
+test('scores candidates for triage without treating score as verification', () => {
+  const candidate={sourceType:'academic',publishedAt:'2026-12-04T11:00:00.000Z',excerpt:'A detailed research abstract '.repeat(8),category:'ciencia',suggestedTopics:['Engineering']};
+  assert.ok(scoreCandidate(candidate,new Date('2026-12-04T12:00:00.000Z'))>50);
+});
+
+test('rotates through every OpenAlex field without skipping disciplines', () => {
+  const fields = Array.from({ length: 26 }, (_, index) => ({ id: index, display_name: 'Field ' + index }));
+  let cursor = 0;
+  const visited = [];
+  for (let run = 0; run < 7; run++) {
+    const batch = require('../scripts/collect-news').selectFieldBatch(fields, cursor, 4);
+    visited.push(...batch.selected.map(field => field.id));
+    cursor = batch.nextCursor;
+  }
+  assert.deepEqual(visited.slice(0, 26), Array.from({ length: 26 }, (_, index) => index));
+  assert.equal(new Set(visited.slice(0, 26)).size, 26);
+});
+test('wraps OpenAlex field rotation at the end of the field catalogue', () => {
+  const fields = Array.from({ length: 6 }, (_, index) => ({ id: index }));
+  const batch = require('../scripts/collect-news').selectFieldBatch(fields, 4, 4);
+  assert.deepEqual(batch.selected.map(field => field.id), [4, 5, 0, 1]);
+  assert.equal(batch.nextCursor, 2);
+});
+
+
+test('retries failed OpenAlex fields while continuing the full field rotation', () => {
+  const fields = Array.from({ length: 26 }, (_, index) => ({ id: 'F' + index }));
+  const first = selectFieldsWithRetries(fields, 8, 4, []);
+  assert.deepEqual(first.selected.map(field => field.id), ['F8', 'F9', 'F10', 'F11']);
+  assert.equal(first.nextCursor, 12);
+
+  const second = selectFieldsWithRetries(fields, first.nextCursor, 4, ['F10']);
+  assert.deepEqual(second.selected.map(field => field.id), ['F10', 'F12', 'F13', 'F14']);
+  assert.equal(second.nextCursor, 15);
+
+  const third = selectFieldsWithRetries(fields, second.nextCursor, 4, ['F10']);
+  assert.deepEqual(third.selected.map(field => field.id), ['F10', 'F15', 'F16', 'F17']);
+  assert.equal(third.nextCursor, 18);
+});
+
+test('retries multiple failed OpenAlex fields before filling remaining slots sequentially', () => {
+  const fields = Array.from({ length: 6 }, (_, index) => ({ id: 'F' + index }));
+  const batch = selectFieldsWithRetries(fields, 4, 4, ['F5', 'F1', 'F5', 'unknown']);
+  assert.deepEqual(batch.selected.map(field => field.id), ['F5', 'F1', 'F4', 'F0']);
+  assert.equal(batch.nextCursor, 1);
+});
+
+test('does not permanently mark newly collected items that overflow the inbox limit', () => {
+  const processed = { keep: { sourceId: 'rss' }, overflow: { sourceId: 'openalex' }, historical: { sourceId: 'rss' } };
+  const newlyProcessedIds = ['keep', 'overflow'];
+  const retainedIds = new Set(['keep']);
+  pruneUnretainedProcessed(processed, newlyProcessedIds, retainedIds);
+  assert.deepEqual(Object.keys(processed).sort(), ['historical', 'keep']);
+});

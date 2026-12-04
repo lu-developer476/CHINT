@@ -1,0 +1,70 @@
+name: CHINT — Recopilación editorial
+
+on:
+  schedule:
+    - cron: "0 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: chint-collector
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+          persist-credentials: true
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Instalar dependencias
+        run: npm install --no-audit --no-fund
+      - name: Ejecutar pruebas
+        run: npm test
+      - name: Validar contenido editorial
+        run: npm run validate
+      - name: Smoke test real de proveedores bibliográficos
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          CHINT_SMOKE_QUERY: "machine learning healthcare systematic review"
+        run: npm run smoke:providers
+      - name: Recopilar novedades académicas y editoriales
+        run: npm run collect
+      - name: Analizar candidatos con Cloudflare Workers AI
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_AI_MODEL: "@cf/google/gemma-4-26b-a4b-it"
+          CHINT_AI_MAX_ITEMS: "1"
+          CHINT_AI_MAX_TOKENS: "650"
+        run: npm run research
+      - name: Descubrir literatura relacionada con las afirmaciones
+        run: npm run verify:claims
+      - name: Redactar borradores con evidencia aprobada
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_AI_MODEL: "@cf/google/gemma-4-26b-a4b-it"
+          CHINT_DRAFT_MAX_ITEMS: "1"
+          CHINT_DRAFT_MAX_TOKENS: "1200"
+        run: npm run draft
+      - name: Guardar bandeja de investigación
+        run: |
+          if git diff --quiet -- content/inbox.json content/collector-state.json content/drafts.json; then
+            echo "No hay cambios nuevos para guardar."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/inbox.json content/collector-state.json content/drafts.json
+          git commit -m "chore(editorial): actualizar bandeja de investigación"
+          git push
