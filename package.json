@@ -8,7 +8,8 @@
     "collect": "node scripts/collect-news.js",
     "research": "node scripts/enrich-with-ai.js",
     "test": "node --test",
-    "validate": "node scripts/validate-content.js"
+    "validate": "node scripts/validate-content.js",
+    "verify:claims": "node scripts/verify-claims.js"
   },
   "dependencies": {
     "rss-parser": "^3.13.0"
