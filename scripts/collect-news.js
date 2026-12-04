@@ -72,6 +72,14 @@ function candidateFromRss(item, source, now = new Date()) {
   };
 }
 
+function selectFieldBatch(fields, cursor = 0, batchSize = OPENALEX_FIELDS_PER_RUN) {
+  if (!Array.isArray(fields) || fields.length === 0) return { selected: [], nextCursor: 0 };
+  const start = ((Number(cursor) || 0) % fields.length + fields.length) % fields.length;
+  const count = Math.min(Math.max(1, batchSize), fields.length);
+  const selected = Array.from({ length: count }, (_, index) => fields[(start + index) % fields.length]);
+  return { selected, nextCursor: (start + count) % fields.length };
+}
+
 function reconstructAbstract(invertedIndex) {
   if (!invertedIndex || typeof invertedIndex !== 'object') return '';
   const words = [];
@@ -158,10 +166,9 @@ async function collectOpenAlex(now = new Date()) {
   const fields = (fieldsData.results || []).filter(field => field.id && field.display_name);
   if (!fields.length) throw new Error('OpenAlex no devolvió campos de estudio.');
 
-  // Rotación determinista: los 26 campos se recorren en ciclos de siete ejecuciones (21 horas).
-  const slot = Math.floor(now.getTime() / (3 * 60 * 60 * 1000));
-  const start = (slot * OPENALEX_FIELDS_PER_RUN) % fields.length;
-  const selected = Array.from({ length: Math.min(OPENALEX_FIELDS_PER_RUN, fields.length) }, (_, index) => fields[(start + index) % fields.length]);
+  const state = await readJson('content/collector-state.json', { schemaVersion: 1, processed: {}, lastRunAt: null });
+  const rotation = selectFieldBatch(fields, state.openAlex?.nextFieldIndex || 0, OPENALEX_FIELDS_PER_RUN);
+  const selected = rotation.selected;
   const results = [];
   const failures = [];
   for (const field of selected) {
@@ -180,7 +187,7 @@ async function collectOpenAlex(now = new Date()) {
       console.error('[CHINT OpenAlex] Falló ' + field.display_name + ': ' + error.message);
     }
   }
-  return { candidates: results, fieldsChecked: selected.map(field => field.display_name), failures, totalFields: fields.length };
+  return { candidates: results, fieldsChecked: selected.map(field => field.display_name), failures, totalFields: fields.length, nextFieldIndex: rotation.nextCursor };
 }
 
 async function readJson(file, fallback) {
@@ -241,7 +248,7 @@ async function main() {
     .sort((a, b) => (b.priorityScore || 0) - (a.priorityScore || 0) || new Date(b.publishedAt || b.collectedAt) - new Date(a.publishedAt || a.collectedAt))
     .slice(0, MAX_INBOX_ITEMS);
   state.lastRunAt = now.toISOString();
-  state.openAlex = { fieldsChecked: openAlexSummary?.fieldsChecked || [], totalFields: openAlexSummary?.totalFields || 0 };
+  state.openAlex = { fieldsChecked: openAlexSummary?.fieldsChecked || [], totalFields: openAlexSummary?.totalFields || 0, nextFieldIndex: openAlexSummary?.nextFieldIndex ?? state.openAlex?.nextFieldIndex ?? 0 };
   inbox.updatedAt = now.toISOString();
   inbox.candidates = candidates;
   await writeJson('content/inbox.json', inbox);
@@ -261,4 +268,4 @@ if (require.main === module) main().catch(error => {
   process.exitCode = 1;
 });
 
-module.exports = { normalizeUrl, cleanText, inferCategory, candidateFromRss, candidateFromOpenAlex, reconstructAbstract, scoreCandidate, collectOpenAlex };
+module.exports = { normalizeUrl, cleanText, inferCategory, candidateFromRss, candidateFromOpenAlex, reconstructAbstract, scoreCandidate, selectFieldBatch, collectOpenAlex };
