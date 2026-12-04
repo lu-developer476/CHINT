@@ -26,10 +26,17 @@ Solo después puede completar este registro:
       "assessment": "supported | partially_supported | mixed | refuted",
       "reviewer": "identificador del revisor",
       "reviewedAt": "fecha ISO 8601",
-      "rationale": "explicación breve basada en los documentos consultados"
+      "rationale": "explicación breve basada en los documentos consultados",
+      "providers": {
+        "OpenAlex": { "status": "success", "resultCount": 3 },
+        "Crossref": { "status": "success", "resultCount": 2 },
+        "Europe PMC": { "status": "success", "resultCount": 0 }
+      }
     }
 
-El estado global de evidenceDiscovery puede pasar a reviewed cuando todas las afirmaciones tengan evaluación, revisor, fecha y justificación. Si alguna consulta falla o falta evidencia para evaluar, debe quedar pendiente y explicarse en la justificación; no se debe forzar un estado.
+Los tres proveedores deben haber respondido correctamente para cada afirmación antes de marcarla como revisada. Un resultado exitoso con cero coincidencias es válido y debe interpretarse como ausencia de resultados en ese índice, no como refutación. Si un proveedor devuelve error o falta su estado, la afirmación queda pendiente; primero debe repetirse la consulta fallida y luego revisarse el conjunto actualizado. No se puede convertir una ejecución parcial en una revisión completa.
+
+El estado global de evidenceDiscovery puede pasar a reviewed cuando todas las afirmaciones tengan evaluación, revisor, fecha, justificación, registros rastreables y estado exitoso de los tres proveedores. Si alguna consulta falla o falta evidencia para evaluar, debe quedar pendiente y explicarse en la justificación; no se debe forzar un estado.
 
 ## Aprobación editorial
 
