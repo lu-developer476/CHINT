@@ -9,13 +9,19 @@ const CATEGORIES = ['inteligencia-artificial', 'ciencia', 'tecnologia', 'biotecn
 function extractResponse(payload) {
   return payload?.result?.response || payload?.result?.choices?.[0]?.message?.content || payload?.result?.output || payload?.result?.text || '';
 }
+function evidenceId(record) { return record.recordId || record.openAlexId || null; }
 function approvedEvidence(candidate) {
   const discovery = candidate?.evidenceDiscovery;
-  if (!candidate?.editorialApproval || discovery?.status !== 'reviewed' || !Array.isArray(discovery.checks) || !discovery.checks.length) return [];
+  const approval = candidate?.editorialApproval;
+  if (!approval || typeof approval !== 'object' || !approval.approvedBy || !approval.approvedAt || !approval.rationale) return [];
+  if (discovery?.status !== 'reviewed' || !Array.isArray(discovery.checks) || !discovery.checks.length) return [];
   const accepted = new Set(['supported', 'partially_supported', 'mixed', 'refuted']);
-  if (!discovery.checks.every(check => accepted.has(check.assessment) && check.reviewedAt)) return [];
+  if (!discovery.checks.every(check =>
+    accepted.has(check.assessment) && check.reviewedAt && check.reviewer && check.rationale
+  )) return [];
   const records = discovery.checks.flatMap(check => check.records || []);
-  const unique = new Map(records.filter(record => record.openAlexId && record.title && record.url).map(record => [record.openAlexId, record]));
+  const unique = new Map(records.filter(record => evidenceId(record) && record.title && record.url)
+    .map(record => [evidenceId(record), record]));
   return [...unique.values()];
 }
 function validateDraft(draft, allowedSourceIds) {
@@ -55,8 +61,8 @@ async function generateDraft(candidate, evidence) {
     'Cada párrafo debe tener al menos 80 caracteres. Usa un tono informativo, evita sensacionalismo y separa evidencia de hipótesis.',
     'Categorías permitidas: ' + CATEGORIES.join(', '),
     'Tema y categoría sugerida: ' + JSON.stringify({ title: candidate.title, category: candidate.category, brief: candidate.aiResearch?.research?.summary }),
-    'Afirmaciones y evaluaciones: ' + JSON.stringify(candidate.evidenceDiscovery.checks.map(check => ({ claim: check.claim, assessment: check.assessment, reviewedAt: check.reviewedAt }))),
-    'Fuentes aprobadas: ' + JSON.stringify(evidence)
+    'Afirmaciones y evaluaciones: ' + JSON.stringify(candidate.evidenceDiscovery.checks.map(check => ({ claim: check.claim, assessment: check.assessment, reviewer: check.reviewer, rationale: check.rationale }))),
+    'Fuentes aprobadas: ' + JSON.stringify(evidence.map(record => ({ id: evidenceId(record), provider: record.provider, title: record.title, doi: record.doi, authors: record.authors, source: record.source, publicationDate: record.publicationDate, abstract: record.abstract, url: record.url })))
   ].join('\n\n');
   const response = await fetch(endpoint, {
     method: 'POST',
@@ -70,13 +76,15 @@ async function generateDraft(candidate, evidence) {
   const jsonText = raw.replace(/^\u0060{3}(?:json)?\s*/i, '').replace(/\s*\u0060{3}$/, '');
   let draft;
   try { draft = JSON.parse(jsonText); } catch (_) { throw new Error('El modelo devolvió un borrador que no es JSON válido.'); }
-  const errors = validateDraft(draft, new Set(evidence.map(item => item.openAlexId)));
+  const allowed = new Set(evidence.map(evidenceId));
+  const errors = validateDraft(draft, allowed);
   if (errors.length) throw new Error('Borrador rechazado: ' + errors.join(' '));
   const used = new Set(draft.sections.flatMap(section => section.source_ids));
   return {
     id: candidate.id, candidateTitle: candidate.title, generatedAt: new Date().toISOString(),
     model: MODEL, status: 'draft_pending_editorial_review', draft,
-    references: evidence.filter(item => used.has(item.openAlexId))
+    editorialApproval: candidate.editorialApproval,
+    references: evidence.filter(item => used.has(evidenceId(item)))
   };
 }
 async function main() {
@@ -106,4 +114,4 @@ if (require.main === module) main().catch(error => {
   console.error('[CHINT draft] Error fatal:', error);
   process.exitCode = 1;
 });
-module.exports = { approvedEvidence, validateDraft, extractResponse };
+module.exports = { approvedEvidence, validateDraft, extractResponse, evidenceId };
