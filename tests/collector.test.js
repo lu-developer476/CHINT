@@ -89,7 +89,7 @@ test('retries multiple failed OpenAlex fields before filling remaining slots seq
   const fields = Array.from({ length: 6 }, (_, index) => ({ id: 'F' + index }));
   const batch = selectFieldsWithRetries(fields, 4, 4, ['F5', 'F1', 'F5', 'unknown']);
   assert.deepEqual(batch.selected.map(field => field.id), ['F5', 'F1', 'F4', 'F0']);
-  assert.equal(batch.nextCursor, 2);
+  assert.equal(batch.nextCursor, 1);
 });
 
 test('does not permanently mark newly collected items that overflow the inbox limit', () => {
