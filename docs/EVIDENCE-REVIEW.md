@@ -34,7 +34,7 @@ Solo después puede completar este registro:
       }
     }
 
-Los tres proveedores deben haber respondido correctamente para cada afirmación antes de marcarla como revisada. Un resultado exitoso con cero coincidencias es válido y debe interpretarse como ausencia de resultados en ese índice, no como refutación. Si un proveedor devuelve error o falta su estado, la afirmación queda pendiente; primero debe repetirse la consulta fallida y luego revisarse el conjunto actualizado. No se puede convertir una ejecución parcial en una revisión completa.
+Los tres proveedores deben haber respondido correctamente para cada afirmación antes de marcarla como revisada. Un resultado exitoso con cero coincidencias es válido y debe interpretarse como ausencia de resultados en ese índice, no como refutación. Si un proveedor devuelve error o falta su estado, la afirmación queda pendiente. El sistema marca el candidato como discovery_partial y vuelve a consultar los tres índices en el siguiente ciclo (cada tres horas); la revisión humana solo debe comenzar cuando el estado vuelva a discovery_only.
 
 El estado global de evidenceDiscovery puede pasar a reviewed cuando todas las afirmaciones tengan evaluación, revisor, fecha, justificación, registros rastreables y estado exitoso de los tres proveedores. Si alguna consulta falla o falta evidencia para evaluar, debe quedar pendiente y explicarse en la justificación; no se debe forzar un estado.
 
