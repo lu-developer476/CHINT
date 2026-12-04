@@ -1,0 +1,109 @@
+const fs = require('node:fs/promises');
+const path = require('node:path');
+const ROOT = path.resolve(__dirname, '..');
+const MODEL = process.env.CLOUDFLARE_AI_MODEL || '@cf/meta/llama-3.1-8b-instruct';
+const MAX_TOKENS = Math.max(500, Math.min(1800, Number(process.env.CHINT_DRAFT_MAX_TOKENS || 1200)));
+const MAX_DRAFTS = Math.max(1, Math.min(2, Number(process.env.CHINT_DRAFT_MAX_ITEMS || 1)));
+const CATEGORIES = ['inteligencia-artificial', 'ciencia', 'tecnologia', 'biotecnologia', 'humanidad', 'futuro'];
+
+function extractResponse(payload) {
+  return payload?.result?.response || payload?.result?.choices?.[0]?.message?.content || payload?.result?.output || payload?.result?.text || '';
+}
+function approvedEvidence(candidate) {
+  const discovery = candidate?.evidenceDiscovery;
+  if (!candidate?.editorialApproval || discovery?.status !== 'reviewed' || !Array.isArray(discovery.checks) || !discovery.checks.length) return [];
+  const accepted = new Set(['supported', 'partially_supported', 'mixed', 'refuted']);
+  if (!discovery.checks.every(check => accepted.has(check.assessment) && check.reviewedAt)) return [];
+  const records = discovery.checks.flatMap(check => check.records || []);
+  const unique = new Map(records.filter(record => record.openAlexId && record.title && record.url).map(record => [record.openAlexId, record]));
+  return [...unique.values()];
+}
+function validateDraft(draft, allowedSourceIds) {
+  const errors = [];
+  if (!draft || typeof draft !== 'object' || Array.isArray(draft)) return ['La respuesta debe ser un objeto JSON.'];
+  for (const key of ['title', 'dek', 'summary', 'conclusion']) {
+    if (typeof draft[key] !== 'string' || !draft[key].trim()) errors.push(key + ' debe ser texto no vacío.');
+  }
+  if (!CATEGORIES.includes(draft.category)) errors.push('category no pertenece al catálogo de CHINT.');
+  if (!Array.isArray(draft.sections) || draft.sections.length < 3) errors.push('sections debe contener al menos tres secciones.');
+  else {
+    for (const [index, section] of draft.sections.entries()) {
+      if (!section || typeof section.heading !== 'string' || !section.heading.trim()) errors.push('La sección ' + index + ' no tiene heading.');
+      if (typeof section.paragraph !== 'string' || section.paragraph.trim().length < 80) errors.push('La sección ' + index + ' necesita un párrafo de al menos 80 caracteres.');
+      if (!Array.isArray(section.source_ids) || !section.source_ids.length) errors.push('La sección ' + index + ' debe citar fuentes.');
+      else if (section.source_ids.some(id => !allowedSourceIds.has(id))) errors.push('La sección ' + index + ' cita un identificador que no fue aprobado.');
+    }
+  }
+  const used = new Set((draft.sections || []).flatMap(section => section.source_ids || []));
+  if (used.size < 2) errors.push('El borrador debe utilizar al menos dos fuentes bibliográficas distintas.');
+  return errors;
+}
+async function readJson(file) { return JSON.parse(await fs.readFile(path.join(ROOT, file), 'utf8')); }
+async function writeJson(file, value) { await fs.writeFile(path.join(ROOT, file), JSON.stringify(value, null, 2) + '\n', 'utf8'); }
+
+async function generateDraft(candidate, evidence) {
+  const accountId = process.env.CLOUDFLARE_ACCOUNT_ID;
+  const token = process.env.CLOUDFLARE_API_TOKEN;
+  if (!accountId || !token) throw new Error('Faltan los secretos de Cloudflare Workers AI.');
+  const endpoint = 'https://api.cloudflare.com/client/v4/accounts/' + accountId + '/ai/run/' + MODEL;
+  const prompt = [
+    'Eres redactor científico y tecnológico de CHINT. Escribe en español neutro, claro y riguroso.',
+    'Redacta un borrador editorial, no una publicación final. No inventes datos, citas, resultados ni enlaces.',
+    'Respeta el estado de revisión de cada afirmación: supported, partially_supported, mixed o refuted. Explica límites y contradicciones; nunca conviertas una afirmación refutada en un hecho.',
+    'Usa exclusivamente los registros bibliográficos entregados. Cada sección debe incluir source_ids reales del conjunto disponible.',
+    'Devuelve únicamente JSON válido con title, dek, summary, category, sections (mínimo 3 objetos con heading, paragraph, source_ids), conclusion.',
+    'Cada párrafo debe tener al menos 80 caracteres. Usa un tono informativo, evita sensacionalismo y separa evidencia de hipótesis.',
+    'Categorías permitidas: ' + CATEGORIES.join(', '),
+    'Tema y categoría sugerida: ' + JSON.stringify({ title: candidate.title, category: candidate.category, brief: candidate.aiResearch?.research?.summary }),
+    'Afirmaciones y evaluaciones: ' + JSON.stringify(candidate.evidenceDiscovery.checks.map(check => ({ claim: check.claim, assessment: check.assessment, reviewedAt: check.reviewedAt }))),
+    'Fuentes aprobadas: ' + JSON.stringify(evidence)
+  ].join('\n\n');
+  const response = await fetch(endpoint, {
+    method: 'POST',
+    headers: { authorization: 'Bearer ' + token, 'content-type': 'application/json' },
+    body: JSON.stringify({ messages: [{ role: 'system', content: 'Responde únicamente JSON válido.' }, { role: 'user', content: prompt }], max_tokens: MAX_TOKENS }),
+    signal: AbortSignal.timeout(60000)
+  });
+  const payload = await response.json();
+  if (!response.ok || payload.success === false) throw new Error('Cloudflare Workers AI: HTTP ' + response.status + ' ' + JSON.stringify(payload.errors || []));
+  const raw = extractResponse(payload).trim();
+  const jsonText = raw.replace(/^\u0060{3}(?:json)?\s*/i, '').replace(/\s*\u0060{3}$/, '');
+  let draft;
+  try { draft = JSON.parse(jsonText); } catch (_) { throw new Error('El modelo devolvió un borrador que no es JSON válido.'); }
+  const errors = validateDraft(draft, new Set(evidence.map(item => item.openAlexId)));
+  if (errors.length) throw new Error('Borrador rechazado: ' + errors.join(' '));
+  const used = new Set(draft.sections.flatMap(section => section.source_ids));
+  return {
+    id: candidate.id, candidateTitle: candidate.title, generatedAt: new Date().toISOString(),
+    model: MODEL, status: 'draft_pending_editorial_review', draft,
+    references: evidence.filter(item => used.has(item.openAlexId))
+  };
+}
+async function main() {
+  if (!process.env.CLOUDFLARE_ACCOUNT_ID || !process.env.CLOUDFLARE_API_TOKEN) {
+    console.log('[CHINT draft] Faltan secretos Cloudflare; se omite la redacción sin bloquear la recopilación.');
+    return;
+  }
+  const inbox = await readJson('content/inbox.json');
+  const draftsStore = await readJson('content/drafts.json');
+  const existing = new Set((draftsStore.drafts || []).map(item => item.id));
+  const eligible = (inbox.candidates || []).filter(candidate => !existing.has(candidate.id))
+    .map(candidate => ({ candidate, evidence: approvedEvidence(candidate) }))
+    .filter(item => item.evidence.length >= 2).slice(0, MAX_DRAFTS);
+  if (!eligible.length) {
+    console.log('[CHINT draft] No hay candidatos con aprobación editorial y evidencia revisada.');
+    return;
+  }
+  for (const { candidate, evidence } of eligible) {
+    const generated = await generateDraft(candidate, evidence);
+    draftsStore.drafts.push(generated);
+    console.log('[CHINT draft] Borrador creado para: ' + candidate.title);
+  }
+  draftsStore.updatedAt = new Date().toISOString();
+  await writeJson('content/drafts.json', draftsStore);
+}
+if (require.main === module) main().catch(error => {
+  console.error('[CHINT draft] Error fatal:', error);
+  process.exitCode = 1;
+});
+module.exports = { approvedEvidence, validateDraft, extractResponse };
