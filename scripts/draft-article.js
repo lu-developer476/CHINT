@@ -17,7 +17,7 @@ function approvedEvidence(candidate) {
   if (discovery?.status !== 'reviewed' || !Array.isArray(discovery.checks) || !discovery.checks.length) return [];
   const accepted = new Set(['supported', 'partially_supported', 'mixed', 'refuted']);
   if (!discovery.checks.every(check =>
-    accepted.has(check.assessment) && check.reviewedAt && check.reviewer && check.rationale
+    accepted.has(check.assessment) && check.reviewedAt && check.reviewer && check.rationale && Array.isArray(check.records) && check.records.some(record => evidenceId(record) && record.title && record.url)
   )) return [];
   const records = discovery.checks.flatMap(check => check.records || []);
   const unique = new Map(records.filter(record => evidenceId(record) && record.title && record.url)
