@@ -2,7 +2,7 @@ const fs = require('node:fs/promises');
 const path = require('node:path');
 
 const ROOT = path.resolve(__dirname, '..');
-const MODEL = process.env.CLOUDFLARE_AI_MODEL || '@cf/meta/llama-3.1-8b-instruct';
+const MODEL = process.env.CLOUDFLARE_AI_MODEL || '@cf/google/gemma-4-26b-a4b-it';
 const MAX_ITEMS = Math.max(1, Math.min(3, Number(process.env.CHINT_AI_MAX_ITEMS || 1)));
 const MAX_TOKENS = Math.max(256, Math.min(900, Number(process.env.CHINT_AI_MAX_TOKENS || 650)));
 
