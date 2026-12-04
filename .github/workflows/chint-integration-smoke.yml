@@ -52,7 +52,7 @@ jobs:
       - name: Ejecutar recopilación RSS y OpenAlex
         run: npm run collect
       - name: Probar Workers AI al volver a ejecutar manualmente
-        if: github.run_attempt > 1
+        if: github.event_name == 'pull_request' && github.event.action == 'synchronize'
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
