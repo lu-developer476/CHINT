@@ -5,6 +5,7 @@ const MODEL = process.env.CLOUDFLARE_AI_MODEL || '@cf/meta/llama-3.1-8b-instruct
 const MAX_TOKENS = Math.max(500, Math.min(1800, Number(process.env.CHINT_DRAFT_MAX_TOKENS || 1200)));
 const MAX_DRAFTS = Math.max(1, Math.min(2, Number(process.env.CHINT_DRAFT_MAX_ITEMS || 1)));
 const CATEGORIES = ['inteligencia-artificial', 'ciencia', 'tecnologia', 'biotecnologia', 'humanidad', 'futuro'];
+const REQUIRED_PROVIDERS = ['OpenAlex', 'Crossref', 'Europe PMC'];
 
 function extractResponse(payload) {
   return payload?.result?.response || payload?.result?.choices?.[0]?.message?.content || payload?.result?.output || payload?.result?.text || '';
@@ -17,7 +18,9 @@ function approvedEvidence(candidate) {
   if (discovery?.status !== 'reviewed' || !Array.isArray(discovery.checks) || !discovery.checks.length) return [];
   const accepted = new Set(['supported', 'partially_supported', 'mixed', 'refuted']);
   if (!discovery.checks.every(check =>
-    accepted.has(check.assessment) && check.reviewedAt && check.reviewer && check.rationale && Array.isArray(check.records) && check.records.some(record => evidenceId(record) && record.title && record.url)
+    accepted.has(check.assessment) && check.reviewedAt && check.reviewer && check.rationale &&
+    REQUIRED_PROVIDERS.every(provider => check.providers?.[provider]?.status === 'success') &&
+    Array.isArray(check.records) && check.records.some(record => evidenceId(record) && record.title && record.url)
   )) return [];
   const records = discovery.checks.flatMap(check => check.records || []);
   const unique = new Map(records.filter(record => evidenceId(record) && record.title && record.url)
