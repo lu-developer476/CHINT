@@ -4,7 +4,7 @@ const path = require('node:path');
 const ROOT = path.resolve(__dirname, '..');
 const MODEL = process.env.CLOUDFLARE_AI_MODEL || '@cf/google/gemma-4-26b-a4b-it';
 const MAX_ITEMS = Math.max(1, Math.min(3, Number(process.env.CHINT_AI_MAX_ITEMS || 1)));
-const MAX_TOKENS = Math.max(256, Math.min(900, Number(process.env.CHINT_AI_MAX_TOKENS || 650)));
+const MAX_TOKENS = Math.max(256, Math.min(1200, Number(process.env.CHINT_AI_MAX_TOKENS || 900)));
 
 async function readJson(file) {
   return JSON.parse(await fs.readFile(path.join(ROOT, file), 'utf8'));
@@ -24,7 +24,35 @@ function validateResearchBrief(value) {
   return errors;
 }
 function extractResponse(payload) {
-  return payload?.result?.response || payload?.result?.choices?.[0]?.message?.content || payload?.result?.output || payload?.result?.text || '';
+  const output = payload?.result?.response ?? payload?.result?.choices?.[0]?.message?.content ?? payload?.result?.output ?? payload?.result?.text ?? '';
+  return typeof output === 'string' ? output : output && typeof output === 'object' ? JSON.stringify(output) : '';
+}
+function parseJsonResponse(raw) {
+  const text = String(raw || '').trim().replace(/^\u0060{3}(?:json)?\s*/i, '').replace(/\s*\u0060{3}$/, '');
+  try { return JSON.parse(text); } catch (_) {}
+  for (let start = text.indexOf('{'); start >= 0; start = text.indexOf('{', start + 1)) {
+    let depth = 0;
+    let inString = false;
+    let escaped = false;
+    for (let index = start; index < text.length; index++) {
+      const char = text[index];
+      if (inString) {
+        if (escaped) escaped = false;
+        else if (char === '\\\\') escaped = true;
+        else if (char === '"') inString = false;
+        continue;
+      }
+      if (char === '"') inString = true;
+      else if (char === '{') depth++;
+      else if (char === '}') {
+        depth--;
+        if (depth === 0) {
+          try { return JSON.parse(text.slice(start, index + 1)); } catch (_) { break; }
+        }
+      }
+    }
+  }
+  throw new Error('El modelo devolvió una respuesta que no contiene un objeto JSON válido (' + text.length + ' caracteres).');
 }
 async function runModel(candidate) {
   const accountId = process.env.CLOUDFLARE_ACCOUNT_ID;
@@ -49,7 +77,16 @@ async function runModel(candidate) {
   const response = await fetch(endpoint, {
     method: 'POST',
     headers: { authorization: 'Bearer ' + token, 'content-type': 'application/json' },
-    body: JSON.stringify({ messages: [{ role: 'system', content: 'Responde únicamente JSON válido.' }, { role: 'user', content: prompt }], max_tokens: MAX_TOKENS }),
+    body: JSON.stringify({
+      messages: [
+        { role: 'system', content: 'Devuelve exclusivamente un único objeto JSON válido. No incluyas razonamiento, encabezados, Markdown ni texto antes o después del objeto.' },
+        { role: 'user', content: prompt }
+      ],
+      max_tokens: MAX_TOKENS,
+      temperature: 0,
+      chat_template_kwargs: { enable_thinking: false },
+      response_format: { type: 'json_object' }
+    }),
     signal: AbortSignal.timeout(60000)
   });
   const payload = await response.json();
@@ -91,9 +128,12 @@ async function main() {
   inbox.updatedAt = new Date().toISOString();
   await writeJson('content/inbox.json', inbox);
   console.log(JSON.stringify({ analyzed, attempted: candidates.length, model: MODEL }, null, 2));
+  if (process.env.CHINT_AI_REQUIRE_SUCCESS === '1' && analyzed === 0) {
+    throw new Error('La prueba de IA requería al menos un análisis correcto, pero ninguno terminó satisfactoriamente.');
+  }
 }
 if (require.main === module) main().catch(error => {
   console.error('[CHINT AI] Error fatal:', error);
   process.exitCode = 1;
 });
-module.exports = { extractResponse, validateResearchBrief };
+module.exports = { extractResponse, parseJsonResponse, validateResearchBrief };
