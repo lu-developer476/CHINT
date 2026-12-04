@@ -80,13 +80,20 @@ function selectFieldBatch(fields, cursor = 0, batchSize = OPENALEX_FIELDS_PER_RU
   return { selected, nextCursor: (start + count) % fields.length, startIndex: start };
 }
 
-function getNextFieldCursor(rotation, failures, fieldsLength) {
-  if (!failures?.length || !fieldsLength) return rotation.nextCursor;
-  const failedIds = new Set(failures.map(item => item.fieldId));
-  const firstFailedIndex = rotation.selected.findIndex(field => failedIds.has(field.id));
-  return firstFailedIndex < 0
-    ? rotation.nextCursor
-    : (rotation.startIndex + firstFailedIndex) % fieldsLength;
+function selectFieldsWithRetries(fields, cursor = 0, batchSize = OPENALEX_FIELDS_PER_RUN, pendingRetryIds = []) {
+  const rotation = selectFieldBatch(fields, cursor, batchSize);
+  const byId = new Map(fields.map(field => [field.id, field]));
+  const retries = [...new Set(pendingRetryIds)].map(id => byId.get(id)).filter(Boolean);
+  const selected = retries.slice(0, batchSize);
+  const selectedIds = new Set(selected.map(field => field.id));
+  for (const field of rotation.selected) {
+    if (selected.length >= batchSize) break;
+    if (!selectedIds.has(field.id)) {
+      selected.push(field);
+      selectedIds.add(field.id);
+    }
+  }
+  return { selected, nextCursor: rotation.nextCursor, retriedFieldIds: retries.map(field => field.id) };
 }
 
 function pruneUnretainedProcessed(processed, newlyProcessedIds, retainedIds) {
@@ -208,7 +215,12 @@ async function collectOpenAlex(now = new Date()) {
   if (!fields.length) throw new Error('OpenAlex no devolvió campos de estudio.');
 
   const state = await readJson('content/collector-state.json', { schemaVersion: 1, processed: {}, lastRunAt: null });
-  const rotation = selectFieldBatch(fields, state.openAlex?.nextFieldIndex || 0, OPENALEX_FIELDS_PER_RUN);
+  const rotation = selectFieldsWithRetries(
+    fields,
+    state.openAlex?.nextFieldIndex || 0,
+    OPENALEX_FIELDS_PER_RUN,
+    state.openAlex?.pendingRetryFieldIds || []
+  );
   const selected = rotation.selected;
   const results = [];
   const failures = [];
@@ -237,7 +249,8 @@ async function collectOpenAlex(now = new Date()) {
     fieldsSucceeded,
     failures,
     totalFields: fields.length,
-    nextFieldIndex: getNextFieldCursor(rotation, failures, fields.length)
+    nextFieldIndex: rotation.nextCursor,
+    pendingRetryFieldIds: failures.map(item => item.fieldId)
   };
 }
 
@@ -311,6 +324,7 @@ async function main() {
     totalFields: openAlexSummary?.totalFields || 0,
     fieldsSucceeded: openAlexSummary?.fieldsSucceeded || 0,
     fieldsFailed: openAlexSummary?.failures?.map(item => item.field) || [],
+    pendingRetryFieldIds: openAlexSummary?.pendingRetryFieldIds ?? state.openAlex?.pendingRetryFieldIds ?? [],
     nextFieldIndex: openAlexSummary?.nextFieldIndex ?? state.openAlex?.nextFieldIndex ?? 0
   };
   inbox.updatedAt = now.toISOString();
@@ -334,5 +348,5 @@ if (require.main === module) main().catch(error => {
 
 module.exports = {
   normalizeUrl, cleanText, inferCategory, candidateFromRss, candidateFromOpenAlex,
-  reconstructAbstract, scoreCandidate, selectFieldBatch, getNextFieldCursor, pruneUnretainedProcessed, collectOpenAlex
+  reconstructAbstract, scoreCandidate, selectFieldBatch, selectFieldsWithRetries, pruneUnretainedProcessed, collectOpenAlex
 };
