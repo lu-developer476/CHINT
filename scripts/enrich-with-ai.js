@@ -28,7 +28,7 @@ function extractResponse(payload) {
   return typeof output === 'string' ? output : output && typeof output === 'object' ? JSON.stringify(output) : '';
 }
 function parseJsonResponse(raw) {
-  const text = String(raw || '').trim().replace(/^\u0060{3}(?:json)?\s*/i, '').replace(/\s*\u0060{3}$/, '');
+  const text = String(raw || '').trim().replace(/^`{3}(?:json)?\s*/i, '').replace(/\s*`{3}$/, '');
   try { return JSON.parse(text); } catch (_) {}
   for (let start = text.indexOf('{'); start >= 0; start = text.indexOf('{', start + 1)) {
     let depth = 0;
