@@ -57,7 +57,8 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_AI_MODEL: "@cf/google/gemma-4-26b-a4b-it"
-          CHINT_AI_MAX_ITEMS: "1"\n          CHINT_AI_REQUIRE_SUCCESS: "1"
+          CHINT_AI_MAX_ITEMS: "1"
+          CHINT_AI_REQUIRE_SUCCESS: "1"
           CHINT_AI_MAX_TOKENS: "900"
         run: npm run research
       - name: Guardar resultados de diagnóstico
