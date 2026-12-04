@@ -7,6 +7,11 @@ function approvedCandidate() {
     evidenceDiscovery: { status: 'reviewed', checks: [{
       assessment: 'supported', reviewedAt: '2026-12-04T00:00:00.000Z',
       reviewer: 'editor@example.org', rationale: 'La fuente primaria respalda el alcance limitado de la afirmación.',
+      providers: {
+        OpenAlex: { status: 'success', resultCount: 1 },
+        Crossref: { status: 'success', resultCount: 1 },
+        'Europe PMC': { status: 'success', resultCount: 0 }
+      },
       records: [
         { recordId: 'openalex:W1', openAlexId: 'W1', title: 'Study one', url: 'https://example.org/1' },
         { recordId: 'crossref:10.1234/two', title: 'Study two', url: 'https://doi.org/10.1234/two' }
@@ -34,6 +39,16 @@ test('draft gate rejects evidence checks without reviewer, rationale or timestam
   assert.deepEqual(approvedEvidence(candidate), []);
   candidate.evidenceDiscovery.checks[0].reviewedAt = 'today';
   delete candidate.evidenceDiscovery.checks[0].rationale;
+  assert.deepEqual(approvedEvidence(candidate), []);
+});
+test('draft gate blocks a claim when any bibliographic provider failed', () => {
+  const candidate = approvedCandidate();
+  candidate.evidenceDiscovery.checks[0].providers.Crossref = { status: 'error', message: 'HTTP 503' };
+  assert.deepEqual(approvedEvidence(candidate), []);
+});
+test('draft gate blocks a claim when provider status is missing', () => {
+  const candidate = approvedCandidate();
+  delete candidate.evidenceDiscovery.checks[0].providers['Europe PMC'];
   assert.deepEqual(approvedEvidence(candidate), []);
 });
 test('validates article structure and approved source identifiers from any provider', () => {
