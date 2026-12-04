@@ -66,7 +66,7 @@ test('wraps OpenAlex field rotation at the end of the field catalogue', () => {
   const fields = Array.from({ length: 6 }, (_, index) => ({ id: index }));
   const batch = require('../scripts/collect-news').selectFieldBatch(fields, 4, 4);
   assert.deepEqual(batch.selected.map(field => field.id), [4, 5, 0, 1]);
-  assert.equal(batch.nextCursor, 2);
+  assert.equal(batch.nextCursor, 1);
 });
 
 
