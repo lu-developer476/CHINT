@@ -113,12 +113,19 @@
 
     searchInput?.addEventListener('input', update);
     categoryFilter?.addEventListener('change', update);
+    document.querySelectorAll('[data-category-shortcut]').forEach(shortcut => {
+      shortcut.addEventListener('click', () => {
+        if (!categoryFilter) return;
+        categoryFilter.value = shortcut.dataset.categoryShortcut || 'all';
+        categoryFilter.dispatchEvent(new Event('change', { bubbles: true }));
+      });
+    });
     update();
   }
 
   function renderArticle(article, categories) {
     const category = categories.find(item => item.slug === article.category);
-    document.title = (article.title || 'Artículo') + ' | CHINT';
+    document.title = (article.title || 'Investigación') + ' | CHINT — Ideas que explican el presente y anticipan el futuro';
 
     const description = document.querySelector('meta[name="description"]');
     if (description && article.excerpt) description.content = article.excerpt;
