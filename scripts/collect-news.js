@@ -5,7 +5,7 @@ const Parser = require('rss-parser');
 
 const ROOT = path.resolve(__dirname, '..');
 const parser = new Parser({ timeout: 20000 });
-const MAX_INBOX_ITEMS = 750;
+const MAX_INBOX_ITEMS = 1200;
 const LOOKBACK_DAYS = 7;
 const OPENALEX_FIELDS_PER_RUN = 4;
 const OPENALEX_RESULTS_PER_FIELD = 25;
