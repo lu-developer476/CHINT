@@ -6,7 +6,8 @@ const {
   inferCategory,
   candidateFromRss,
   candidateFromCrossref,
-  candidateFromOpenAlex
+  candidateFromOpenAlex,
+  reconstructAbstract
 } = require('../scripts/collect-news');
 
 test('normalizes tracking parameters and URL fragments', () => {
@@ -53,6 +54,10 @@ test('normalizes Crossref records', () => {
   }, { id: 'crossref', name: 'Crossref', type: 'academic', topics: ['ciencia'] }, new Date('2026-12-04T12:00:00Z'));
   assert.equal(candidate.url, 'https://doi.org/10.1234/example');
   assert.equal(candidate.authors, 'Ada Lovelace');
+});
+
+test('reconstructs abstracts from OpenAlex inverted indexes', () => {
+  assert.equal(reconstructAbstract({ 'science': [1], 'New': [0], 'advances': [2] }), 'New science advances');
 });
 
 test('normalizes OpenAlex records', () => {
