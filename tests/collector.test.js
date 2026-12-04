@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { normalizeUrl, cleanText, inferCategory, candidateFromRss, candidateFromOpenAlex, reconstructAbstract, scoreCandidate, selectFieldBatch, getNextFieldCursor } = require('../scripts/collect-news');
+const { normalizeUrl, cleanText, inferCategory, candidateFromRss, candidateFromOpenAlex, reconstructAbstract, scoreCandidate, selectFieldBatch, getNextFieldCursor, pruneUnretainedProcessed } = require('../scripts/collect-news');
 
 test('normalizes tracking parameters and URL fragments', () => {
   assert.equal(normalizeUrl('https://Example.org/article?utm_source=newsletter&id=42#section'), 'https://example.org/article?id=42');
@@ -88,4 +88,13 @@ test('retries from the earliest failed field when multiple OpenAlex queries fail
   const rotation = selectFieldBatch(fields, 4, 4);
   assert.deepEqual(rotation.selected.map(field => field.id), ['F4', 'F5', 'F0', 'F1']);
   assert.equal(getNextFieldCursor(rotation, [{ fieldId: 'F5' }, { fieldId: 'F1' }], fields.length), 5);
+});
+
+
+test('does not permanently mark newly collected items that overflow the inbox limit', () => {
+  const processed = { keep: { sourceId: 'rss' }, overflow: { sourceId: 'openalex' }, historical: { sourceId: 'rss' } };
+  const newlyProcessedIds = ['keep', 'overflow'];
+  const retainedIds = new Set(['keep']);
+  pruneUnretainedProcessed(processed, newlyProcessedIds, retainedIds);
+  assert.deepEqual(Object.keys(processed).sort(), ['historical', 'keep']);
 });
