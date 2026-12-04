@@ -45,7 +45,7 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_AI_MODEL: "@cf/google/gemma-4-26b-a4b-it"
           CHINT_AI_MAX_ITEMS: "1"
-          CHINT_AI_MAX_TOKENS: "650"
+          CHINT_AI_MAX_TOKENS: "900"
         run: npm run research
       - name: Descubrir literatura relacionada con las afirmaciones
         run: npm run verify:claims
