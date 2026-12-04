@@ -7,7 +7,8 @@ const {
   candidateFromRss,
   candidateFromCrossref,
   candidateFromOpenAlex,
-  reconstructAbstract
+  reconstructAbstract,
+  scoreCandidate
 } = require('../scripts/collect-news');
 
 test('normalizes tracking parameters and URL fragments', () => {
@@ -54,6 +55,11 @@ test('normalizes Crossref records', () => {
   }, { id: 'crossref', name: 'Crossref', type: 'academic', topics: ['ciencia'] }, new Date('2026-12-04T12:00:00Z'));
   assert.equal(candidate.url, 'https://doi.org/10.1234/example');
   assert.equal(candidate.authors, 'Ada Lovelace');
+});
+
+test('scores candidates for triage without treating the score as fact verification', () => {
+  const candidate = { sourceType: 'scientific', publishedAt: '2026-12-04T11:00:00.000Z', excerpt: 'A detailed research abstract '.repeat(8), category: 'ciencia', suggestedTopics: ['ciencia'] };
+  assert.ok(scoreCandidate(candidate, new Date('2026-12-04T12:00:00.000Z')) > 50);
 });
 
 test('reconstructs abstracts from OpenAlex inverted indexes', () => {
