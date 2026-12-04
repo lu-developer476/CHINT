@@ -628,10 +628,7 @@ header nav .controls-menu .control-button {
 }
 
 
-/* ================================= */
-/* NAVBAR: MENÚ ÚNICO CON SECCIONES Y CONTROLES */
-/* ================================= */
-
+/* NAVBAR: menú único con secciones y controles */
 header nav.main-nav,
 header nav[aria-label="Navegación principal"] {
   display: flex;
@@ -640,16 +637,14 @@ header nav[aria-label="Navegación principal"] {
   width: min(100% - 2rem, 900px);
   margin: 0 auto;
 }
-
 header nav .site-controls {
   position: relative;
   display: flex;
-  justify-content: center;
   align-items: center;
+  justify-content: center;
   width: fit-content;
   margin: 0;
 }
-
 header nav .menu-toggle {
   display: inline-flex;
   align-items: center;
@@ -659,7 +654,6 @@ header nav .menu-toggle {
   padding: 0.65rem 0.9rem;
   font-size: 1.05rem;
 }
-
 header nav .controls-menu {
   position: absolute;
   top: calc(100% + 0.65rem);
@@ -677,12 +671,10 @@ header nav .controls-menu {
   box-shadow: 0 14px 32px rgba(0, 0, 0, 0.42);
   transform: translateX(-50%);
 }
-
 header nav .site-controls.menu-open .controls-menu {
   display: grid;
   gap: 0.75rem;
 }
-
 header nav .navigation-links {
   display: grid;
   grid-template-columns: 1fr;
@@ -696,7 +688,6 @@ header nav .navigation-links {
   border-bottom: 1px solid var(--border-color);
   list-style: none;
 }
-
 header nav .navigation-links li {
   display: block;
   width: 100%;
@@ -709,17 +700,12 @@ header nav .navigation-links li {
   text-align: left;
   transition: var(--transition);
 }
-
 header nav .navigation-links li:hover {
   background: #24243a;
   box-shadow: 0 0 10px rgba(124, 60, 255, 0.3);
   transform: translateY(-1px);
 }
-
-body.light-theme header nav .navigation-links li:hover {
-  background: #dec69d;
-}
-
+body.light-theme header nav .navigation-links li:hover { background: #dec69d; }
 header nav .navigation-links a {
   display: block;
   width: 100%;
@@ -732,13 +718,8 @@ header nav .navigation-links a {
   white-space: normal;
   text-decoration: none;
 }
-
 header nav .navigation-links a:hover,
-header nav .navigation-links a:focus-visible {
-  color: var(--accent-light);
-  outline: none;
-}
-
+header nav .navigation-links a:focus-visible { color: var(--accent-light); outline: none; }
 header nav .controls-menu-group {
   display: grid;
   gap: 0.4rem;
@@ -747,7 +728,6 @@ header nav .controls-menu-group {
   border: 1px solid var(--border-color);
   border-radius: var(--radius);
 }
-
 header nav .controls-menu-title {
   display: block;
   color: var(--text-soft);
@@ -756,27 +736,19 @@ header nav .controls-menu-title {
   letter-spacing: 0.65px;
   text-transform: uppercase;
 }
-
 header nav .controls-menu .control-button {
   width: 100%;
   padding: 0.58rem 0.7rem;
   font-size: 0.72rem;
 }
-
 .blog-header > nav {
   display: flex;
   align-items: center;
   justify-content: flex-end;
   margin: 0;
 }
-
-.blog-header > nav .site-controls {
-  margin: 0;
-}
-
+.blog-header > nav .site-controls { margin: 0; }
 @media (max-width: 380px) {
   header nav.main-nav,
-  header nav[aria-label="Navegación principal"] {
-    width: calc(100% - 1rem);
-  }
+  header nav[aria-label="Navegación principal"] { width: calc(100% - 1rem); }
 }
