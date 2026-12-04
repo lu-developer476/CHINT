@@ -36,14 +36,19 @@ Panel de consumo: https://dash.cloudflare.com/
 
 Precios oficiales: https://developers.cloudflare.com/workers-ai/platform/pricing/
 
-## Activación y validación
+## Prueba inicial desde GitHub
 
-Después de guardar ambos secretos:
+Después de guardar ambos secretos, no hace falta trabajar en local ni fusionar el PR para probar la conexión:
 
-1. Abrí **Actions → CHINT — Recopilación editorial**.
-2. Elegí **Run workflow** y seleccioná la rama `feature/chint-blog-foundation`.
-3. Revisá el paso **Analizar candidatos con Cloudflare Workers AI**. Debe registrar el análisis o explicar por qué no hay candidatos nuevos.
-4. Revisá el consumo de Neurons en el panel de Workers AI.
+1. Abrí **Actions → CHINT — Integración real**.
+2. Entrá en la última ejecución correcta del workflow y seleccioná **Re-run all jobs**.
+3. En ese segundo intento se ejecutará el paso **Probar Workers AI al volver a ejecutar manualmente**, que analiza como máximo un candidato de la bandeja. El primer intento lo omite deliberadamente para que las ejecuciones normales de CI no consuman Neurons.
+4. Revisá el artifact de esa ejecución: contiene la bandeja con el brief generado, si había un candidato apto.
+5. Revisá el consumo de Neurons en el panel de Workers AI.
+
+El paso de prueba no publica ni hace commit de contenido. Si faltan secretos o no hay candidatos nuevos, lo informa y no bloquea la integración.
+
+La ejecución programada cada tres horas solo se activará cuando el workflow esté en la rama predeterminada. Fusionar el PR es una decisión separada y no se realiza automáticamente.
 
 El workflow procesa como máximo un candidato por ciclo programado de tres horas. La generación de borradores permanece bloqueada hasta que exista revisión factual documentada y aprobación editorial explícita. Los borradores quedan privados en el repositorio y nunca se publican automáticamente.
 
