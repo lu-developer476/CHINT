@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "sources": [
     {
       "id": "nasa-breaking",
@@ -7,7 +7,11 @@
       "kind": "rss",
       "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
       "type": "official",
-      "topics": ["ciencia", "tecnologia", "futuro"],
+      "topics": [
+        "ciencia",
+        "tecnologia",
+        "futuro"
+      ],
       "enabled": true
     },
     {
@@ -16,7 +20,10 @@
       "kind": "rss",
       "url": "https://export.arxiv.org/rss/cs.AI",
       "type": "scientific",
-      "topics": ["inteligencia-artificial", "ciencia"],
+      "topics": [
+        "inteligencia-artificial",
+        "ciencia"
+      ],
       "enabled": true
     },
     {
@@ -25,16 +32,23 @@
       "kind": "rss",
       "url": "https://export.arxiv.org/rss/cs.LG",
       "type": "academic",
-      "topics": ["inteligencia-artificial", "tecnologia"],
+      "topics": [
+        "inteligencia-artificial",
+        "tecnologia"
+      ],
       "enabled": true
     },
     {
       "id": "arxiv-neuro",
-      "name": "arXiv — Neurons and Cognition",
+      "name": "arXiv — Neuroscience",
       "kind": "rss",
       "url": "https://export.arxiv.org/rss/q-bio.NC",
       "type": "academic",
-      "topics": ["biotecnologia", "ciencia", "humanidad"],
+      "topics": [
+        "biotecnologia",
+        "ciencia",
+        "humanidad"
+      ],
       "enabled": true
     },
     {
@@ -43,7 +57,11 @@
       "kind": "rss",
       "url": "https://www.technologyreview.com/feed/",
       "type": "technology",
-      "topics": ["tecnologia", "inteligencia-artificial", "futuro"],
+      "topics": [
+        "tecnologia",
+        "inteligencia-artificial",
+        "futuro"
+      ],
       "enabled": true
     },
     {
@@ -52,7 +70,10 @@
       "kind": "rss",
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "type": "media",
-      "topics": ["tecnologia", "ciencia"],
+      "topics": [
+        "tecnologia",
+        "ciencia"
+      ],
       "enabled": true
     },
     {
@@ -61,25 +82,11 @@
       "kind": "rss",
       "url": "https://www.sciencedaily.com/rss/all.xml",
       "type": "scientific",
-      "topics": ["ciencia", "biotecnologia", "futuro"],
-      "enabled": true
-    },
-    {
-      "id": "crossref-ai",
-      "name": "Crossref — AI and emerging technology",
-      "kind": "crossref",
-      "query": "artificial intelligence OR machine learning OR biotechnology",
-      "type": "academic",
-      "topics": ["inteligencia-artificial", "ciencia", "biotecnologia"],
-      "enabled": true
-    },
-    {
-      "id": "openalex-science",
-      "name": "OpenAlex — science and technology",
-      "kind": "openalex",
-      "query": "artificial intelligence science technology",
-      "type": "academic",
-      "topics": ["ciencia", "tecnologia", "inteligencia-artificial"],
+      "topics": [
+        "ciencia",
+        "biotecnologia",
+        "futuro"
+      ],
       "enabled": true
     }
   ]
