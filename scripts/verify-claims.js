@@ -5,7 +5,8 @@ const ROOT = path.resolve(__dirname, '..');
 const MAX_CANDIDATES = Math.max(1, Math.min(3, Number(process.env.CHINT_VERIFY_MAX_ITEMS || 1)));
 const MAX_CLAIMS = 3;
 const RESULTS_PER_PROVIDER = 5;
-const USER_AGENT = 'CHINT-EvidenceDiscovery/0.4 (+https://github.com/lu-developer476/CHINT)';
+const USER_AGENT = 'CHINT-EvidenceDiscovery/0.5 (+https://github.com/lu-developer476/CHINT)';
+const PROVIDERS = ['OpenAlex', 'Crossref', 'Europe PMC'];
 
 function cleanText(value, max = 1000) {
   return String(value || '').replace(/<[^>]*>/g, ' ').replace(/&nbsp;/gi, ' ').replace(/&amp;/gi, '&').replace(/\s+/g, ' ').trim().slice(0, max);
@@ -73,6 +74,9 @@ function deduplicateRecords(records) {
     seen.add(key);
     return true;
   });
+}
+function hasProviderFailures(checks) {
+  return (checks || []).some(check => PROVIDERS.some(name => check.providers?.[name]?.status !== 'success'));
 }
 function buildClaimEvidence(claim, records, searchedAt = new Date().toISOString(), providerStatus = {}) {
   const unique = deduplicateRecords(records || []);
@@ -143,7 +147,8 @@ async function discoverClaim(claim, searchedAt = new Date().toISOString()) {
 async function main() {
   const inbox = await readJson('content/inbox.json');
   const candidates = (inbox.candidates || [])
-    .filter(item => item.aiResearch?.research?.claims_to_verify?.length && !item.evidenceDiscovery)
+    .filter(item => item.aiResearch?.research?.claims_to_verify?.length &&
+      (!item.evidenceDiscovery || item.evidenceDiscovery.status === 'discovery_partial'))
     .slice(0, MAX_CANDIDATES);
   if (!candidates.length) {
     console.log('[CHINT evidence] No hay briefs pendientes de búsqueda de evidencia.');
@@ -154,14 +159,17 @@ async function main() {
     const claims = candidate.aiResearch.research.claims_to_verify.slice(0, MAX_CLAIMS);
     const checks = [];
     for (const claim of claims) checks.push(await discoverClaim(claim));
+    const partial = hasProviderFailures(checks);
     candidate.evidenceDiscovery = {
-      providers: ['OpenAlex', 'Crossref', 'Europe PMC'],
-      discoveredAt: new Date().toISOString(), status: 'discovery_only',
+      providers: PROVIDERS,
+      discoveredAt: new Date().toISOString(),
+      status: partial ? 'discovery_partial' : 'discovery_only',
       notice: 'Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.',
       checks
     };
     completed++;
-    console.log('[CHINT evidence] ' + candidate.title + ': ' + checks.length + ' afirmaciones consultadas.');
+    console.log('[CHINT evidence] ' + candidate.title + ': ' + checks.length + ' afirmaciones consultadas; ' +
+      (partial ? 'hay proveedores fallidos y se reintentará en el próximo ciclo.' : 'los tres proveedores respondieron.'));
   }
   inbox.updatedAt = new Date().toISOString();
   await writeJson('content/inbox.json', inbox);
@@ -173,5 +181,5 @@ if (require.main === module) main().catch(error => {
 });
 module.exports = {
   buildEvidenceQuery, normalizeOpenAlex, normalizeCrossref, normalizeEuropePmc,
-  deduplicateRecords, buildClaimEvidence, discoverClaim, reconstructAbstract
+  deduplicateRecords, buildClaimEvidence, discoverClaim, reconstructAbstract, hasProviderFailures
 };
