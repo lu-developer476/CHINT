@@ -51,6 +51,10 @@ async function runModel(candidate) {
   return { model: MODEL, analyzedAt: new Date().toISOString(), research };
 }
 async function main() {
+  if (!process.env.CLOUDFLARE_ACCOUNT_ID || !process.env.CLOUDFLARE_API_TOKEN) {
+    console.log('[CHINT AI] Integración preparada; faltan los secretos Cloudflare. Se omite IA sin bloquear la recopilación.');
+    return;
+  }
   const inbox = await readJson('content/inbox.json');
   const candidates = (inbox.candidates || [])
     .filter(item => item.status === 'new' && !item.aiResearch)
