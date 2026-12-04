@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { normalizeUrl, cleanText, inferCategory, candidateFromRss, candidateFromOpenAlex, reconstructAbstract, scoreCandidate, selectFieldBatch, getNextFieldCursor, pruneUnretainedProcessed } = require('../scripts/collect-news');
+const { normalizeUrl, cleanText, inferCategory, candidateFromRss, candidateFromOpenAlex, reconstructAbstract, scoreCandidate, selectFieldBatch, selectFieldsWithRetries, pruneUnretainedProcessed } = require('../scripts/collect-news');
 
 test('normalizes tracking parameters and URL fragments', () => {
   assert.equal(normalizeUrl('https://Example.org/article?utm_source=newsletter&id=42#section'), 'https://example.org/article?id=42');
@@ -70,26 +70,27 @@ test('wraps OpenAlex field rotation at the end of the field catalogue', () => {
 });
 
 
-test('retries the first failed OpenAlex field instead of skipping it', () => {
+test('retries failed OpenAlex fields while continuing the full field rotation', () => {
   const fields = Array.from({ length: 26 }, (_, index) => ({ id: 'F' + index }));
-  const rotation = selectFieldBatch(fields, 8, 4);
-  assert.deepEqual(rotation.selected.map(field => field.id), ['F8', 'F9', 'F10', 'F11']);
-  assert.equal(getNextFieldCursor(rotation, [{ fieldId: 'F10', field: 'Field 10' }], fields.length), 10);
+  const first = selectFieldsWithRetries(fields, 8, 4, []);
+  assert.deepEqual(first.selected.map(field => field.id), ['F8', 'F9', 'F10', 'F11']);
+  assert.equal(first.nextCursor, 12);
+
+  const second = selectFieldsWithRetries(fields, first.nextCursor, 4, ['F10']);
+  assert.deepEqual(second.selected.map(field => field.id), ['F10', 'F12', 'F13', 'F14']);
+  assert.equal(second.nextCursor, 16);
+
+  const third = selectFieldsWithRetries(fields, second.nextCursor, 4, ['F10']);
+  assert.deepEqual(third.selected.map(field => field.id), ['F10', 'F16', 'F17', 'F18']);
+  assert.equal(third.nextCursor, 20);
 });
 
-test('keeps normal OpenAlex rotation when every selected field succeeds', () => {
-  const fields = Array.from({ length: 26 }, (_, index) => ({ id: 'F' + index }));
-  const rotation = selectFieldBatch(fields, 8, 4);
-  assert.equal(getNextFieldCursor(rotation, [], fields.length), 12);
-});
-
-test('retries from the earliest failed field when multiple OpenAlex queries fail', () => {
+test('retries multiple failed OpenAlex fields before filling remaining slots sequentially', () => {
   const fields = Array.from({ length: 6 }, (_, index) => ({ id: 'F' + index }));
-  const rotation = selectFieldBatch(fields, 4, 4);
-  assert.deepEqual(rotation.selected.map(field => field.id), ['F4', 'F5', 'F0', 'F1']);
-  assert.equal(getNextFieldCursor(rotation, [{ fieldId: 'F5' }, { fieldId: 'F1' }], fields.length), 5);
+  const batch = selectFieldsWithRetries(fields, 4, 4, ['F5', 'F1', 'F5', 'unknown']);
+  assert.deepEqual(batch.selected.map(field => field.id), ['F5', 'F1', 'F4', 'F0']);
+  assert.equal(batch.nextCursor, 2);
 });
-
 
 test('does not permanently mark newly collected items that overflow the inbox limit', () => {
   const processed = { keep: { sourceId: 'rss' }, overflow: { sourceId: 'openalex' }, historical: { sourceId: 'rss' } };
