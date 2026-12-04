@@ -8,7 +8,7 @@ const RESULTS_PER_CLAIM = 5;
 const USER_AGENT = 'CHINT-EvidenceDiscovery/0.3 (+https://github.com/lu-developer476/CHINT)';
 
 function cleanText(value, max = 1000) {
-  return String(value || '').replace(/<[^>]*>/g, ' ').replace(/\\s+/g, ' ').trim().slice(0, max);
+  return String(value || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, max);
 }
 
 function buildEvidenceQuery(claim) {
@@ -63,7 +63,7 @@ async function readJson(file) {
   return JSON.parse(await fs.readFile(path.join(ROOT, file), 'utf8'));
 }
 async function writeJson(file, value) {
-  await fs.writeFile(path.join(ROOT, file), JSON.stringify(value, null, 2) + '\\n', 'utf8');
+  await fs.writeFile(path.join(ROOT, file), JSON.stringify(value, null, 2) + '\n', 'utf8');
 }
 async function searchOpenAlex(claim) {
   const params = new URLSearchParams({
