@@ -23,6 +23,11 @@ test('draft gate requires explicit documented editorial approval and reviewed ev
   candidate.evidenceDiscovery.status = 'discovery_only';
   assert.deepEqual(approvedEvidence(candidate), []);
 });
+test('draft gate rejects evidence checks without reviewed records', () => {
+  const candidate = approvedCandidate();
+  candidate.evidenceDiscovery.checks[0].records = [];
+  assert.deepEqual(approvedEvidence(candidate), []);
+});
 test('draft gate rejects evidence checks without reviewer, rationale or timestamp', () => {
   const candidate = approvedCandidate();
   delete candidate.evidenceDiscovery.checks[0].reviewedAt;
