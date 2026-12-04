@@ -42,6 +42,8 @@ jobs:
           CHINT_AI_MAX_ITEMS: "1"
           CHINT_AI_MAX_TOKENS: "650"
         run: npm run research
+      - name: Descubrir literatura relacionada con las afirmaciones
+        run: npm run verify:claims
       - name: Guardar bandeja de investigación
         run: |
           if git diff --quiet -- content/inbox.json content/collector-state.json; then
