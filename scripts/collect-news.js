@@ -46,7 +46,7 @@ function inferCategory(text, fallbackTopics = []) {
   const value = String(text || '').toLowerCase();
   const rules = [
     ['inteligencia-artificial', /\bai\b|artificial intelligence|machine learning|deep learning|neural network|generative ai|large language model|inteligencia artificial|aprendizaje autom[aá]tico/],
-    ['biotecnologia', /biotechnolog|genom|crispr|biomechan|prosthe|neuroscien|biolog|biomedical|biotecnolog[ií]a|neurociencia/],
+    ['biotecnologia', /biotechnolog|genom|gene editing|gene-editing|crispr|biomechan|prosthe|neuroscien|biolog|biomedical|biotecnolog[ií]a|neurociencia/],
     ['futuro', /space|astronom|planet|mars|moon|climate|quantum|espacio|astronom[ií]a|cu[aá]ntic/],
     ['tecnologia', /software|hardware|semiconductor|robot|chip|cyber|comput|technology|tecnolog[ií]a/],
     ['humanidad', /societ|human|ethic|education|psycholog|sociedad|humanidad|[eé]tica|educaci[oó]n/]
