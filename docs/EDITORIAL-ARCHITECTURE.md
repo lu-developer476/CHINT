@@ -17,7 +17,7 @@ Blog dinámico y flujo editorial autónomo en español, conservando las cinco p�
 
 ## OpenAlex: cobertura multidisciplinaria
 
-OpenAlex es el índice académico central. El recolector consulta el endpoint `/fields` y rota cuatro de sus campos por ejecución. Con 26 campos y una ejecución cada tres horas, recorre el conjunto completo en aproximadamente siete ejecuciones (21 horas). Para cada campo obtiene trabajos recientes y conserva, cuando están disponibles:
+OpenAlex es el índice académico central. El recolector consulta el endpoint `/fields` y rota cuatro de sus campos por ejecución mediante un cursor persistente, sin saltarse disciplinas. Consulta `topics.field.id` para incluir trabajos donde el campo aparece entre los temas asignados, no solo como tema principal. La consulta usa `corpus=all` para incluir también la expansión de datasets y registros de repositorios que no aparece en el corpus principal por defecto. Con 26 campos y una ejecución cada tres horas, recorre el conjunto completo en aproximadamente siete ejecuciones (21 horas). Para cada campo obtiene trabajos recientes y conserva, cuando están disponibles:
 
 - Título, fecha, tipo de trabajo y DOI.
 - Autores e instituciones afiliadas.
@@ -27,7 +27,7 @@ OpenAlex es el índice académico central. El recolector consulta el endpoint `/
 - Conteo de citas y referencias bibliográficas enlazadas.
 - Indicadores y URL de acceso abierto.
 
-La rotación es una estrategia de cobertura, no una garantía de que cada disciplina publique novedades en cada ciclo. OpenAlex aporta metadatos y enlaces; no garantiza el texto completo de cada publicación. Se conservan RSS adicionales para medios, tecnología y fuentes oficiales, áreas que no equivalen a literatura académica.
+La rotación es una estrategia de cobertura, no una garantía de que cada disciplina publique novedades en cada ciclo. La ampliación del corpus incrementa el volumen de resultados y debe observarse durante las pruebas para ajustar el límite de resultados por campo. OpenAlex aporta metadatos y enlaces; no garantiza el texto completo de cada publicación. Se conservan RSS adicionales para medios, tecnología y fuentes oficiales, áreas que no equivalen a literatura académica.
 
 ## Flujo
 
