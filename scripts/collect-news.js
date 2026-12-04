@@ -153,6 +153,19 @@ async function fetchJson(url) {
   return response.json();
 }
 
+function scoreCandidate(candidate, now = new Date()) {
+  const sourceWeights = { official: 24, scientific: 23, academic: 22, technology: 19, media: 12 };
+  const published = candidate.publishedAt ? new Date(candidate.publishedAt).getTime() : now.getTime();
+  const ageHours = Math.max(0, (now.getTime() - published) / 3600000);
+  const recency = Math.max(0, 25 * (1 - ageHours / (LOOKBACK_DAYS * 24)));
+  const evidenceContext = Math.min(20, Math.ceil((candidate.excerpt || '').length / 60));
+  const topicFit = (candidate.suggestedTopics || []).includes(candidate.category) ? 10 : 0;
+  const scholarlySignal = candidate.metadata
+    ? Math.min(10, Math.ceil((candidate.metadata.citedByCount || 0) / 10))
+    : 0;
+  return Math.round((sourceWeights[candidate.sourceType] || 10) + recency + evidenceContext + topicFit + scholarlySignal);
+}
+
 async function collectSource(source, now = new Date()) {
   if (source.kind === 'rss') {
     const response = await fetch(source.url, {
@@ -221,6 +234,7 @@ async function main() {
       const candidates = await collectSource(source, now);
       for (const candidate of candidates) {
         if (!candidate || existing.has(candidate.id) || state.processed[candidate.id]) continue;
+        candidate.priorityScore = scoreCandidate(candidate, now);
         existing.set(candidate.id, candidate);
         state.processed[candidate.id] = {
           sourceId: candidate.sourceId,
@@ -236,7 +250,7 @@ async function main() {
   }
 
   const candidates = [...existing.values()]
-    .sort((a, b) => new Date(b.publishedAt || b.collectedAt) - new Date(a.publishedAt || a.collectedAt))
+    .sort((a, b) => (b.priorityScore || 0) - (a.priorityScore || 0) || new Date(b.publishedAt || b.collectedAt) - new Date(a.publishedAt || a.collectedAt))
     .slice(0, MAX_INBOX_ITEMS);
 
   state.lastRunAt = now.toISOString();
@@ -273,5 +287,6 @@ module.exports = {
   candidateFromRss,
   candidateFromCrossref,
   candidateFromOpenAlex,
-  reconstructAbstract
+  reconstructAbstract,
+  scoreCandidate
 };
