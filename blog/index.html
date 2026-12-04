@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Publicaciones de CHINT sobre ciencia, inteligencia artificial, humanidad y tecnología.">
+  <meta name="robots" content="index, follow">
+  <title>Blog | CHINT</title>
+  <link rel="icon" href="../images/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/blog.css">
+</head>
+<body class="blog-page">
+  <header class="blog-header">
+    <a class="blog-brand" href="../index.html" aria-label="CHINT, volver al inicio">CHINT</a>
+    <div class="site-controls" aria-label="Controles del sitio" data-site-controls>
+      <button class="control-button menu-toggle" type="button" aria-expanded="false" aria-label="Abrir controles" data-controls-menu-toggle>☰</button>
+      <div class="controls-menu" data-controls-menu>
+        <div class="controls-menu-group" aria-label="Idiomas">
+          <span class="controls-menu-title">Idiomas</span>
+          <button class="control-button" type="button" data-language-toggle>🇪🇸/🇺🇸</button>
+        </div>
+        <div class="controls-menu-group" aria-label="Tema">
+          <span class="controls-menu-title">Modo</span>
+          <button class="control-button" type="button" data-theme-toggle>Modo claro</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog-shell">
+    <section class="blog-hero">
+      <p class="blog-eyebrow">CIENCIA · INTELIGENCIA ARTIFICIAL · HUMANIDAD · TECNOLOGÍA</p>
+      <h1>Ideas que explican el presente y anticipan el futuro.</h1>
+      <p>Investigación, contexto y análisis sobre los avances que están transformando nuestro mundo.</p>
+      <a class="blog-back-link" href="../index.html">← Volver al sitio principal</a>
+    </section>
+
+    <section class="blog-library" aria-labelledby="blog-library-title">
+      <div class="blog-section-heading">
+        <div>
+          <p class="blog-eyebrow">CENTRO EDITORIAL</p>
+          <h2 id="blog-library-title">Últimas publicaciones</h2>
+        </div>
+        <span class="blog-result-count" data-result-count>0 artículos</span>
+      </div>
+
+      <div class="blog-filters">
+        <label class="blog-search-label" for="blog-search">Buscar publicaciones</label>
+        <input id="blog-search" type="search" placeholder="Buscar por título, tema o palabra clave…" autocomplete="off" data-search>
+        <label class="blog-search-label" for="blog-category">Filtrar por categoría</label>
+        <select id="blog-category" data-category-filter>
+          <option value="all">Todas las categorías</option>
+        </select>
+      </div>
+
+      <div class="blog-grid" data-blog-list aria-live="polite"></div>
+      <div class="blog-empty-state" data-empty-state>
+        <span class="blog-empty-icon" aria-hidden="true">✦</span>
+        <h3>La primera investigación está en camino.</h3>
+        <p>Este espacio ya está preparado para recibir publicaciones de CHINT. Cuando se incorporen artículos, aparecerán aquí automáticamente.</p>
+      </div>
+      <p class="blog-error" data-error-state hidden>No fue posible cargar las publicaciones. Volvé a intentarlo más tarde.</p>
+    </section>
+  </main>
+
+  <footer class="blog-footer">
+    <p>© <span data-current-year></span> CHINT · Ciencia, IA, Humanidad y Tecnología.</p>
+  </footer>
+
+  <script src="../js/site-controls.js"></script>
+  <script src="../js/blog.js"></script>
+</body>
+</html>
