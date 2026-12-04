@@ -28,20 +28,22 @@ function validateArticle(article, categories, knownSlugs = new Set()) {
   if (!Array.isArray(article.sections) || article.sections.length === 0) errors.push('Debe existir al menos una sección.');
   if (!Array.isArray(article.sources)) errors.push('sources debe ser un arreglo.');
 
-  const paragraphs = (article.sections || []).flatMap(section => Array.isArray(section.paragraphs) ? section.paragraphs : []);
+  const sections = Array.isArray(article.sections) ? article.sections : [];
+  const sources = Array.isArray(article.sources) ? article.sources : [];
+  const paragraphs = sections.flatMap(section => Array.isArray(section.paragraphs) ? section.paragraphs : []);
   if (article.status === 'published' && paragraphs.length < 3) errors.push('Un artículo publicado debe contener al menos tres párrafos.');
-  if (article.status === 'published' && (article.sources || []).length < 2) errors.push('Un artículo publicado debe citar al menos dos fuentes.');
+  if (article.status === 'published' && sources.length < 2) errors.push('Un artículo publicado debe citar al menos dos fuentes.');
 
-  for (const [index, section] of (article.sections || []).entries()) {
+  for (const [index, section] of sections.entries()) {
     if (!section || typeof section.heading !== 'string' || !section.heading.trim()) errors.push('La sección ' + (index + 1) + ' necesita heading.');
     if (!Array.isArray(section.paragraphs) || section.paragraphs.some(p => typeof p !== 'string' || !p.trim())) {
       errors.push('La sección ' + (index + 1) + ' tiene paragraphs inválidos.');
     }
   }
 
-  for (const [index, source] of (article.sources || []).entries()) {
+  for (const [index, source] of sources.entries()) {
     let url;
-    try { url = new URL(source.url); } catch (_) { url = null; }
+    try { url = new URL(source?.url); } catch (_) { url = null; }
     if (!source || typeof source.title !== 'string' || !source.title.trim()) errors.push('La fuente ' + (index + 1) + ' necesita título.');
     if (!url || !['https:', 'http:'].includes(url.protocol)) errors.push('La fuente ' + (index + 1) + ' necesita una URL HTTP(S) válida.');
   }
