@@ -12,6 +12,17 @@ async function readJson(file) {
 async function writeJson(file, value) {
   await fs.writeFile(path.join(ROOT, file), JSON.stringify(value, null, 2) + '\n', 'utf8');
 }
+function validateResearchBrief(value) {
+  const errors = [];
+  if (!value || typeof value !== 'object' || Array.isArray(value)) return ['La respuesta debe ser un objeto JSON.'];
+  if (typeof value.summary !== 'string' || !value.summary.trim()) errors.push('summary debe ser texto no vacío.');
+  for (const key of ['research_questions', 'claims_to_verify', 'limitations']) {
+    if (!Array.isArray(value[key]) || value[key].some(item => typeof item !== 'string')) errors.push(key + ' debe ser un arreglo de textos.');
+  }
+  if (typeof value.suggested_angle !== 'string' || !value.suggested_angle.trim()) errors.push('suggested_angle debe ser texto no vacío.');
+  if (!['low', 'medium', 'high'].includes(value.confidence)) errors.push('confidence debe ser low, medium o high.');
+  return errors;
+}
 function extractResponse(payload) {
   return payload?.result?.response || payload?.result?.choices?.[0]?.message?.content || payload?.result?.output || payload?.result?.text || '';
 }
@@ -48,6 +59,8 @@ async function runModel(candidate) {
   let research;
   try { research = JSON.parse(jsonText); }
   catch (_) { throw new Error('El modelo devolvió una respuesta que no es JSON válido.'); }
+  const schemaErrors = validateResearchBrief(research);
+  if (schemaErrors.length) throw new Error('Brief de investigación inválido: ' + schemaErrors.join(' '));
   return { model: MODEL, analyzedAt: new Date().toISOString(), research };
 }
 async function main() {
@@ -83,4 +96,4 @@ if (require.main === module) main().catch(error => {
   console.error('[CHINT AI] Error fatal:', error);
   process.exitCode = 1;
 });
-module.exports = { extractResponse };
+module.exports = { extractResponse, validateResearchBrief };
