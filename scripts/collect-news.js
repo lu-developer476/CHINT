@@ -176,6 +176,7 @@ async function collectOpenAlex(now = new Date()) {
       const params = new URLSearchParams({
         filter: 'from_publication_date:' + since + ',topics.field.id:' + field.id,
         sort: 'publication_date:desc',
+        corpus: 'all',
         'per-page': String(OPENALEX_RESULTS_PER_FIELD),
         select: 'id,doi,ids,title,publication_date,type,authorships,abstract_inverted_index,cited_by_count,referenced_works,open_access,best_oa_location,primary_location,has_fulltext,primary_topic,topics'
       });
