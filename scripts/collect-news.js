@@ -81,19 +81,27 @@ function selectFieldBatch(fields, cursor = 0, batchSize = OPENALEX_FIELDS_PER_RU
 }
 
 function selectFieldsWithRetries(fields, cursor = 0, batchSize = OPENALEX_FIELDS_PER_RUN, pendingRetryIds = []) {
+  if (!Array.isArray(fields) || fields.length === 0) return { selected: [], nextCursor: 0, retriedFieldIds: [] };
   const rotation = selectFieldBatch(fields, cursor, batchSize);
   const byId = new Map(fields.map(field => [field.id, field]));
   const retries = [...new Set(pendingRetryIds)].map(id => byId.get(id)).filter(Boolean);
   const selected = retries.slice(0, batchSize);
   const selectedIds = new Set(selected.map(field => field.id));
-  for (const field of rotation.selected) {
-    if (selected.length >= batchSize) break;
+  let sequentialConsumed = 0;
+  const targetCount = Math.min(Math.max(1, batchSize), fields.length);
+  while (selected.length < targetCount && sequentialConsumed < fields.length) {
+    const field = fields[(rotation.startIndex + sequentialConsumed) % fields.length];
+    sequentialConsumed++;
     if (!selectedIds.has(field.id)) {
       selected.push(field);
       selectedIds.add(field.id);
     }
   }
-  return { selected, nextCursor: rotation.nextCursor, retriedFieldIds: retries.map(field => field.id) };
+  return {
+    selected,
+    nextCursor: (rotation.startIndex + sequentialConsumed) % fields.length,
+    retriedFieldIds: retries.map(field => field.id)
+  };
 }
 
 function pruneUnretainedProcessed(processed, newlyProcessedIds, retainedIds) {
