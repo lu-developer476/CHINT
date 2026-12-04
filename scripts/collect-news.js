@@ -73,11 +73,20 @@ function candidateFromRss(item, source, now = new Date()) {
 }
 
 function selectFieldBatch(fields, cursor = 0, batchSize = OPENALEX_FIELDS_PER_RUN) {
-  if (!Array.isArray(fields) || fields.length === 0) return { selected: [], nextCursor: 0 };
+  if (!Array.isArray(fields) || fields.length === 0) return { selected: [], nextCursor: 0, startIndex: 0 };
   const start = ((Number(cursor) || 0) % fields.length + fields.length) % fields.length;
   const count = Math.min(Math.max(1, batchSize), fields.length);
   const selected = Array.from({ length: count }, (_, index) => fields[(start + index) % fields.length]);
-  return { selected, nextCursor: (start + count) % fields.length };
+  return { selected, nextCursor: (start + count) % fields.length, startIndex: start };
+}
+
+function getNextFieldCursor(rotation, failures, fieldsLength) {
+  if (!failures?.length || !fieldsLength) return rotation.nextCursor;
+  const failedIds = new Set(failures.map(item => item.fieldId));
+  const firstFailedIndex = rotation.selected.findIndex(field => failedIds.has(field.id));
+  return firstFailedIndex < 0
+    ? rotation.nextCursor
+    : (rotation.startIndex + firstFailedIndex) % fieldsLength;
 }
 
 function reconstructAbstract(invertedIndex) {
@@ -129,12 +138,39 @@ function candidateFromOpenAlex(item, field, now = new Date()) {
   };
 }
 
+async function fetchWithRetry(url, options = {}, { attempts = 3, timeoutMs = 30000 } = {}) {
+  let lastError;
+  for (let attempt = 0; attempt < attempts; attempt++) {
+    try {
+      const response = await fetch(url, { ...options, signal: AbortSignal.timeout(timeoutMs) });
+      if (response.ok) return response;
+      const retryable = [429, 500, 502, 503, 504].includes(response.status);
+      const error = new Error('HTTP ' + response.status + ' al consultar ' + new URL(url).hostname);
+      if (!retryable || attempt === attempts - 1) throw error;
+      const retryAfter = response.headers.get('retry-after');
+      const retryAfterSeconds = Number(retryAfter);
+      const retryAfterDate = retryAfter && Number.isNaN(retryAfterSeconds) ? Date.parse(retryAfter) : NaN;
+      const delay = Number.isFinite(retryAfterSeconds)
+        ? Math.min(10000, Math.max(1000, retryAfterSeconds * 1000))
+        : Number.isFinite(retryAfterDate)
+          ? Math.min(10000, Math.max(1000, retryAfterDate - Date.now()))
+          : Math.min(8000, 1000 * (2 ** attempt));
+      await new Promise(resolve => setTimeout(resolve, delay));
+      lastError = error;
+    } catch (error) {
+      lastError = error;
+      const retryableNetworkError = error.name === 'TimeoutError' || error.name === 'AbortError' || error instanceof TypeError;
+      if (!retryableNetworkError || attempt === attempts - 1) throw error;
+      await new Promise(resolve => setTimeout(resolve, Math.min(8000, 1000 * (2 ** attempt))));
+    }
+  }
+  throw lastError || new Error('Falló la solicitud después de varios intentos.');
+}
+
 async function fetchJson(url) {
-  const response = await fetch(url, {
-    headers: { 'user-agent': USER_AGENT, accept: 'application/json' },
-    signal: AbortSignal.timeout(30000)
+  const response = await fetchWithRetry(url, {
+    headers: { 'user-agent': USER_AGENT, accept: 'application/json' }
   });
-  if (!response.ok) throw new Error('HTTP ' + response.status + ' al consultar ' + new URL(url).hostname);
   return response.json();
 }
 
@@ -151,11 +187,9 @@ function scoreCandidate(candidate, now = new Date()) {
 
 async function collectSource(source, now = new Date()) {
   if (source.kind !== 'rss') throw new Error('Tipo de fuente no soportado: ' + source.kind);
-  const response = await fetch(source.url, {
-    headers: { 'user-agent': USER_AGENT, accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml' },
-    signal: AbortSignal.timeout(25000)
-  });
-  if (!response.ok) throw new Error('HTTP ' + response.status + ' al consultar ' + source.name);
+  const response = await fetchWithRetry(source.url, {
+    headers: { 'user-agent': USER_AGENT, accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml' }
+  }, { timeoutMs: 25000 });
   const feed = await parser.parseString(await response.text());
   return (feed.items || []).map(item => candidateFromRss(item, source, now)).filter(Boolean);
 }
@@ -171,6 +205,7 @@ async function collectOpenAlex(now = new Date()) {
   const selected = rotation.selected;
   const results = [];
   const failures = [];
+  let fieldsSucceeded = 0;
   for (const field of selected) {
     try {
       const params = new URLSearchParams({
@@ -182,13 +217,21 @@ async function collectOpenAlex(now = new Date()) {
       });
       const data = await fetchJson('https://api.openalex.org/works?' + params);
       results.push(...(data.results || []).map(item => candidateFromOpenAlex(item, field, now)).filter(Boolean));
+      fieldsSucceeded++;
       console.log('[CHINT OpenAlex] ' + field.display_name + ': ' + (data.results || []).length + ' resultados');
     } catch (error) {
-      failures.push({ field: field.display_name, message: error.message });
+      failures.push({ fieldId: field.id, field: field.display_name, message: error.message });
       console.error('[CHINT OpenAlex] Falló ' + field.display_name + ': ' + error.message);
     }
   }
-  return { candidates: results, fieldsChecked: selected.map(field => field.display_name), failures, totalFields: fields.length, nextFieldIndex: rotation.nextCursor };
+  return {
+    candidates: results,
+    fieldsChecked: selected.map(field => field.display_name),
+    fieldsSucceeded,
+    failures,
+    totalFields: fields.length,
+    nextFieldIndex: getNextFieldCursor(rotation, failures, fields.length)
+  };
 }
 
 async function readJson(file, fallback) {
@@ -211,10 +254,12 @@ async function main() {
   const existing = new Map((inbox.candidates || []).map(item => [item.id, item]));
   const failures = [];
   let collectedCount = 0;
+  let successfulRssSources = 0;
 
   for (const source of (config.sources || []).filter(item => item.enabled)) {
     try {
       const candidates = await collectSource(source, now);
+      successfulRssSources++;
       for (const candidate of candidates) {
         if (!candidate || existing.has(candidate.id) || state.processed[candidate.id]) continue;
         candidate.priorityScore = scoreCandidate(candidate, now);
@@ -249,7 +294,13 @@ async function main() {
     .sort((a, b) => (b.priorityScore || 0) - (a.priorityScore || 0) || new Date(b.publishedAt || b.collectedAt) - new Date(a.publishedAt || a.collectedAt))
     .slice(0, MAX_INBOX_ITEMS);
   state.lastRunAt = now.toISOString();
-  state.openAlex = { fieldsChecked: openAlexSummary?.fieldsChecked || [], totalFields: openAlexSummary?.totalFields || 0, nextFieldIndex: openAlexSummary?.nextFieldIndex ?? state.openAlex?.nextFieldIndex ?? 0 };
+  state.openAlex = {
+    fieldsChecked: openAlexSummary?.fieldsChecked || [],
+    totalFields: openAlexSummary?.totalFields || 0,
+    fieldsSucceeded: openAlexSummary?.fieldsSucceeded || 0,
+    fieldsFailed: openAlexSummary?.failures?.map(item => item.field) || [],
+    nextFieldIndex: openAlexSummary?.nextFieldIndex ?? state.openAlex?.nextFieldIndex ?? 0
+  };
   inbox.updatedAt = now.toISOString();
   inbox.candidates = candidates;
   await writeJson('content/inbox.json', inbox);
@@ -259,8 +310,8 @@ async function main() {
     openAlexFieldsChecked: openAlexSummary?.fieldsChecked || [], openAlexTotalFields: openAlexSummary?.totalFields || 0,
     newCandidates: collectedCount, inboxSize: candidates.length, failedSources: failures
   }, null, 2));
-  if (failures.length === config.sources.filter(item => item.enabled).length + 1) {
-    throw new Error('Todas las fuentes habilitadas, incluido OpenAlex, fallaron; ejecución no válida.');
+  if (successfulRssSources === 0 && (openAlexSummary?.fieldsSucceeded || 0) === 0) {
+    throw new Error('Todas las fuentes RSS y todas las consultas de OpenAlex fallaron; ejecución no válida.');
   }
 }
 
@@ -269,4 +320,7 @@ if (require.main === module) main().catch(error => {
   process.exitCode = 1;
 });
 
-module.exports = { normalizeUrl, cleanText, inferCategory, candidateFromRss, candidateFromOpenAlex, reconstructAbstract, scoreCandidate, selectFieldBatch, collectOpenAlex };
+module.exports = {
+  normalizeUrl, cleanText, inferCategory, candidateFromRss, candidateFromOpenAlex,
+  reconstructAbstract, scoreCandidate, selectFieldBatch, getNextFieldCursor, collectOpenAlex
+};
