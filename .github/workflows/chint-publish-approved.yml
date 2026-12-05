@@ -1,0 +1,45 @@
+name: CHINT — Publicación editorial aprobada
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "content/proposals/**"
+      - "scripts/publish-approved-proposals.js"
+      - "scripts/validate-content.js"
+      - "content/categories.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: chint-approved-publication
+  cancel-in-progress: false
+
+jobs:
+  publish-approved:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Publicar únicamente propuestas aprobadas
+        run: npm run publish:approved
+      - name: Guardar artículos publicados
+        run: |
+          if git diff --quiet -- content/articles.json content/proposals; then
+            echo "No hay propuestas aprobadas pendientes de publicación."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/articles.json content/proposals
+          git commit -m "publish(editorial): add explicitly approved CHINT articles"
+          git push
