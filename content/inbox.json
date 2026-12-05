@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T01:54:42.890Z",
+  "updatedAt": "2026-12-05T01:55:30.072Z",
   "candidates": [
     {
       "id": "80969056e1f5643177a4",
@@ -77,7 +77,624 @@
           "E-Learning and COVID-19"
         ]
       },
-      "priorityScore": 78
+      "priorityScore": 78,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-05T01:54:55.562Z",
+        "research": {
+          "summary": "Este estudio realiza un análisis bibliométrico y de mapeo científico de 80 documentos indexados en Scopus (2004-2026) sobre el uso de videos de formato corto y microaprendizaje en la enseñanza del inglés. Los resultados revelan que la mayor producción académica proviene de economías asiáticas en desarrollo (Malasia, Hong Kong, China e Indonesia). Temáticamente, la investigación se concentra en la producción fonológica y la adquisición de vocabulario, dejando de lado la escritura académica y la comprensión lectora. Metodológicamente, predominan los diseños cualitativos y experimentales, con una presencia periférica de la analítica de aprendizaje computacional. El estudio identifica la necesidad de investigaciones longitudinales y un mayor estudio sobre cómo los algoritmos de recomendación median la entrega de input lingüístico.",
+          "research_questions": [
+            "¿Cuál es la estructura intelectual y el panorama de publicaciones del microaprendizaje mediante videos de formato corto en la educación del inglés?",
+            "¿Qué regiones geográficas y temas predominan en la investigación actual sobre este subcampo?",
+            "¿Qué vacíos metodológicos y temáticos existen en la literatura existente?"
+          ],
+          "claims_to_verify": [
+            "La mayor contribución académica en este campo proviene de países asiáticos en desarrollo en lugar de centros académicos occidentales.",
+            "La investigación actual se centra principalmente en fonología y vocabulario, descuidando la lectura y la escritura académica.",
+            "Los diseños cualitativos y experimentales representan aproximadamente dos tercios del corpus analizado.",
+            "La analítica de aprendizaje computacional tiene una presencia mínima en la red de co-ocurrencia de palabras clave."
+          ],
+          "limitations": [
+            "El análisis se limita exclusivamente a 80 documentos indexados en Scopus.",
+            "La muestra de documentos abarca un periodo que incluye proyecciones hasta 2026.",
+            "No se proporciona evidencia sobre la efectividad pedagógica directa, sino sobre la estructura de la investigación existente."
+          ],
+          "suggested_angle": "El desplazamiento del eje de investigación hacia Asia y la especialización temática en fonología y vocabulario frente al vacío en competencias de lectoescritura.",
+          "confidence": "high"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-05T01:55:30.071Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "La mayor contribución académica en este campo proviene de países asiáticos en desarrollo en lugar de centros académicos occidentales.",
+            "searchedAt": "2026-12-05T01:54:55.754Z",
+            "resultCount": 10,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W2914211408",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2914211408",
+                "doi": "https://doi.org/10.55441/1668.7515.n22.19708",
+                "title": "CONVERSATORIO: REFLEXIONES EN TORNO A LA MIGRACIÓN SENEGALESA EN ARGENTINA Y EL ESTADO DE LA CUESTIÓN EN EL CAMPO ACADÉMICO",
+                "publicationDate": "2019-01-02",
+                "workType": "article",
+                "authors": [
+                  "María Luz Espiro",
+                  "Eduardo Rodríguez Rocha"
+                ],
+                "source": "Astrolabio",
+                "abstract": "Bajo el formato de conversatorio, este trabajo se propone reflexionar en torno al estado de la cuestión que estudia la migración senegalesa en Argentina. Mediante el diálogo, sus autores pretenden ahondar en las particularidades de sus respectivos casos de estudio a la luz de las discusiones generales que organizan el debate académico sobre esta corriente migratoria contemporánea. El artículo profundiza en los aspectos teórico-metodológicos desarrollados por las investigaciones principales en el país. Al mismo tiempo, es ilustrado por la problematización de ejemplos de corte empírico observados en sus respectivos trabajos de campo. Su aporte principal es plantear, en primer lugar, cuáles son los debates saldados y emergentes desarrollados por las investigaciones. En segundo lugar, avanzar en una contrastación de fenómenos de estudio, contextual y societalmente situados en distintas ciudades del territorio nacional.",
+                "citedByCount": 5,
+                "url": "https://doi.org/10.55441/1668.7515.n22.19708",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W2135464709",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2135464709",
+                "doi": null,
+                "title": "La educación superior y el desarrollo económico en América Latina",
+                "publicationDate": "2009-01-01",
+                "workType": "preprint",
+                "authors": [
+                  "Juan Carlos Moreno‐Brid",
+                  "Pablo Ruiz-Nápoles"
+                ],
+                "source": "Revista Iberoamericana de Educación Superior",
+                "abstract": "ResumenEn el presente documento se realiza un análisis de la contribución de las universidades públicas en el desarrollo económico de América Latina, al identificar los canales que inciden en la innovación y puedan éstos ayudar a robustecer la competitividad internacional de la estructura productiva, así como contribuir a una mayor expansión económica de largo plazo. Se destaca el papel clave que estas instituciones desempeñan en el sistema de innovación y se subraya la necesidad de fortalecerlas tanto para corregir las insuficiencias en materia de recursos, como para ensanchar los vínculos con el sector productivo de bienes y servicios a fin de que puedan convertirse en una fuerza mayor que impulse el desarrollo tecnológico local. Se concluye que un punto central en este empeño es cerrar la brecha entre la agenda de investigación de las universidades y las necesidades del sector empresarial local, lo que ayudará a que la región compita mejor internacionalmente, y no apoye su participación sólo en los recursos naturales y minerales o en actividades marcadas por el uso intensivo de la mano de obra no calificada.",
+                "citedByCount": 176,
+                "url": "https://openalex.org/W2135464709",
+                "primaryField": "Business, Management and Accounting"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W2975330593",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2975330593",
+                "doi": null,
+                "title": "Contribución al análisis de la inversión extranjera directa en países poco industrializados: impacto de la IED en la productividad en el Perú, años 2016-2017",
+                "publicationDate": "2019-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Chong Ríos",
+                  "Alexci Igor Chong Ríos"
+                ],
+                "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+                "abstract": "Estudia los principales flujos de inversión extranjera directa y revisa antecedentes con evidencia empírica sobre los desbordamientos de productividad. Los postulados teóricos discrepan en muchos casos con los resultados encontrados. Para el caso peruano, no se han encontrado investigaciones que buscan medir este impacto. El estudio encuentra que las empresas con capital accionario extranjero hasta 15% muestran mayor productividad que las empresas nacionales y que existen spillovers de productividad en empresas con capital extranjero mayor a 50%. Menor a este porcentaje, no existe significancia estadística. Por otro lado, la participación de IED por sectores no es estadísticamente significativa.",
+                "citedByCount": 1,
+                "url": "https://openalex.org/W2975330593",
+                "primaryField": "Business, Management and Accounting"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W1484023761",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W1484023761",
+                "doi": null,
+                "title": "Modelo de desarrollo de Centros Tecnológicos Industriales orientados a proyectos en entornos no intensivos en innovación",
+                "publicationDate": "2010-06-04",
+                "workType": "dissertation",
+                "authors": [
+                  "Rosa Fernández",
+                  "MB de Jesus"
+                ],
+                "source": "Repositorio de la Universidad de Oviedo (RUO)",
+                "abstract": "Esta tesis doctoral profundiza en el conocimiento de una figura de intermediación clave en los sistemas de innovación: los centros tecnológicos y, en particular, de aquellos que atienden al sector industrial, y que además lo hacen en circunstancias especialmente desfavorables, por estar ubicados en entornos que se caracterizan por un déficit de esfuerzo innovador. Por ello, todo el trabajo se ha orientado a la definición de un modelo integral de creación, gestión y actuación de centro tecnológico que trabaja en base a proyectos, especialmente adaptado al entorno en que opera y con el objetivo de alcanzar indicadores de alto impacto de forma acelerada. El modelo ha aportado una serie de novedades como un enfoque doblemente holístico de la Dimensión Operativa, que le dota de gran flexibilidad para adaptarse a la cambiante demanda empresarial, una Dimensión Relacional que explota un nuevo concepto triádico de reputación corporativa de forma directa e indirecta, una Dimensión Financiera sostenible y una Dimensión Organizativa eficaz y eficiente. Todo ello dentro de un concepto sistémico y dinámico de organización, con un conjunto de indicadores de desempeño que permiten monitorizar no ",
+                "citedByCount": 3,
+                "url": "https://openalex.org/W1484023761",
+                "primaryField": "Business, Management and Accounting"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W1550971568",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W1550971568",
+                "doi": null,
+                "title": "El papel de la inteligencia y de la metacognición en la resolución de problemas",
+                "publicationDate": "2004-04-16",
+                "workType": "dissertation",
+                "authors": [
+                  "Montserrat Domenech i Auque"
+                ],
+                "source": "Rovira & Virgili repository",
+                "abstract": "El objetivo de esta tesis doctoral es estudiar: a) el papel de la inteligencia en la resolución de problemas, b) la relación entre la inteligencia y la metacognición y c) el papel de la metacognición en la resolución de problemas. La muestra ha estado formada por n=140 alumnos de Secundaria entre 16 y 18 años, a los que se les administraron pruebas formales (Test de Aptitudes Diferenciales y Test de Torrance de Pensamiento Creativo) e informales (las Escalas de Renzulli (SRBCSS) y una Autobiografía) para identificar a alumnos con alta capacidad intelectual (talento simple, talento doble, talento triple, talento cuádruple y superdotación) y alumnos con capacidad intelectual media. Los procesos de resolución de problemas se estudiaron mediante la administración escrita de nueve problemas lógicos y de insight (recogidos de la literatura, como el problema de la Torre de Hanoi, los Nueve Puntos o La Vela, entre otros), con tiempo limitado, y donde se solicitaba al resolutor que escribiera todos los pasos llevados a cabo para resolverlos. Dos de estos problemas eran abiertos, es decir, podían ser aceptadas como correctas diversas respuestas) mientras que el resto eran cerrados y, por lo ",
+                "citedByCount": 57,
+                "url": "https://openalex.org/W1550971568",
+                "primaryField": "Psychology"
+              },
+              {
+                "recordId": "crossref:10.1787/888933406718",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1787/888933406718",
+                "title": "Figura 1.1. Tasas de crecimiento del PIB en países de la OCDE y países en desarrollo",
+                "publicationDate": "2016-08-18",
+                "workType": "component",
+                "authors": [],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.1787/888933406718",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.4995/thesis/10251/2672",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.4995/thesis/10251/2672",
+                "title": "La investigación universitaria de países en desarrollo y la visión de los académicos sobre la relación Universidad Empresa: Universidades públicas de la región occidental de Bolivia.",
+                "publicationDate": "2015-05-19",
+                "workType": "dissertation",
+                "authors": [
+                  "RONALD HUANCA LÓPEZ"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.4995/thesis/10251/2672",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.18235/0002474",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.18235/0002474",
+                "title": "Computación en la nube: Contribución al desarrollo de ecosistemas digitales en países del Cono Sur",
+                "publicationDate": "2020-07-08",
+                "workType": "monograph",
+                "authors": [
+                  "Agustina Schijman",
+                  "Pablo Valenti",
+                  "Carlos Pimenta",
+                  "Aitor Cubo",
+                  "Fabiano Bastos"
+                ],
+                "source": null,
+                "abstract": "Este reporte es un resumen del análisis que realizamos sobre el estado de avance y desarrollo de Computación en la Nube (CN) en el sector público de los países del Cono Sur (Argentina, Brasil, Chile, Paraguay y Uruguay) y ofrece recomendaciones y una posible hoja de ruta. En el BID estamos observando un interés y una inversión creciente en este tipo de soluciones en la región, lo que nos motivó a realizar un estudio exhaustivo para cada país del Cono Sur. Este reporte sintetiza los principales hallazgos de un análisis más completo sobre el estado de avance y desarrollo de los servicios de CN en el sector público del Cono Sur, llevado a cabo por el Departamento de Países del Cono Sur, la División de Gestión Fiscal y Municipal y la División de Innovación para Servir al Ciudadano, con apoyo de la empresa consultora Blue Note. En esta síntesis nos enfocaremos en los aspectos conceptuales más relevantes de CN y los resultados principales de los estudios realizados en cada país sobre el marco regulatorio, la oferta y la demanda de servicios de CN, en base a trabajo de campo realizado a finales del 2019. El reporte ofrece información útil y novedosa tanto para los equipos del BID que trab",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.18235/0002474",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.31428/10317/9726",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.31428/10317/9726",
+                "title": "Contribución al campo del IoT mediante el desarrollo de sensores inteligentes basados en espectrofotometría de longitud de onda variable. Aplicación a la monitorización en continuo de la carga contaminante en aguas residuales urbanas",
+                "publicationDate": "2021-09-03",
+                "workType": "dissertation",
+                "authors": [
+                  "Daniel Carreres Prieto"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.31428/10317/9726",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv23dxbtc.8",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv23dxbtc.8",
+                "title": "LINEAMIENTOS DE LA COOPERACIÓN TÉCNICA ENTRE PAÍSES EN DESARROLLO EN COLOMBIA",
+                "publicationDate": "2009-10-29",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Cooperación técnica entre países en desarrollo - CTPD",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctv23dxbtc.8",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "La investigación actual se centra principalmente en fonología y vocabulario, descuidando la lectura y la escritura académica.",
+            "searchedAt": "2026-12-05T01:54:57.656Z",
+            "resultCount": 10,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W3112128775",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W3112128775",
+                "doi": "https://doi.org/10.35537/10915/105142",
+                "title": "La enseñanza de la destreza auditiva en el aula de inglés como lengua extranjera: percepciones, dificultades y efectos de la integración de la descodificación fonológica como medio para acelerar el desarrollo de la escucha",
+                "publicationDate": "2020-09-18",
+                "workType": "dissertation",
+                "authors": [
+                  "Mónica Patricia Abad Célleri"
+                ],
+                "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+                "abstract": "El presente estudio doctoral se propuso explorar la enseñanza de la destreza auditiva en el contexto universitario en cuanto a las prácticas pedagógicas de los docentes y los problemas de los estudiantes al escuchar audios en inglés, para posteriormente determinar el efecto de la enseñanza de la descodificación del discurso oral en la comprensión auditiva de los aprendices. Un diseño de investigación cuasiexperimental de métodos mixtos fue empleado para el estudio. Se utilizaron como instrumentos de recolección de datos cuestionarios, observaciones de clase, encuestas y entrevistas. Los resultados indican que los docentes utilizan una metodología enfocada en el producto de la escucha que se centra más en la evaluación de la destreza en lugar del desarrollo de la misma (enfoque de comprensión); que los principales problemas que enfrentan los estudiantes al momento de escuchar audios en inglés están relacionados con dificultades de procesamiento de abajo-arriba (bottom-up) y que la enseñanza de la descodificación mejora significativamente la comprensión auditiva de los estudiantes, por lo que se recomienda incluir este tipo actividades en la práctica educativa de los docentes.",
+                "citedByCount": 5,
+                "url": "https://doi.org/10.35537/10915/105142",
+                "primaryField": "Arts and Humanities"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7117946491",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7117946491",
+                "doi": null,
+                "title": "El translingüismo para la enseñanza del inglés en la escuela rural",
+                "publicationDate": "2025-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Óscar Mauricio Monroy Ramírez"
+                ],
+                "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+                "abstract": "La tesis doctoral desarrollada se fundamenta en una investigación educativa, que da cuenta de los beneficios de la pedagogía del translingüismo como un enfoque emergente en la enseñanza-aprendizaje de una lengua extranjera en las escuelas rurales colombianas. Romper paradigmas es tarea de la educación, más aún en las escuelas rurales, por ello, enfoques como el translingüismo generan confianza en los actores del proceso, al tiempo que permiten romper barreras y reducir brechas de aprendizaje en el contexto rural. La Educación Rural es el primer concepto que orienta los componentes teóricos, de la mano de la Educación Bilingüe pues en ella se hace visible el enfoque de la Educación Bilingüe Dinámica apoyado desde la heteroglosia (García, 2009) y (Bakhtin, 1981) cuya finalidad es establecer el uso simultáneo de la lengua materna y la extranjera, usándose con fines pedagógicos para la enseñanza y el aprendizaje. Además, la pedagogía del translingüismo como enfoque que respeta las subjetividades que confluyen en las comunidades rurales, utiliza todo su repertorio lingüístico y saberes previos para la enseñanza y el aprendizaje del inglés (Li, 2018). Menken y García (2010) mencionan que",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7117946491",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W4405457666",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W4405457666",
+                "doi": "https://doi.org/10.14201/gredos.161211",
+                "title": "La concordancia verbal en producciones orales y escritas de estudiantes sinohablantes de ELE",
+                "publicationDate": "2024-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Xingxing Yin"
+                ],
+                "source": "Gredos (University of Salamanca)",
+                "abstract": "[SPA]En esta tesis se investiga el proceso de adquisición y uso de la morfología verbal del español en producciones orales y escritas, con el objetivo primordial de discernir las áreas de énfasis necesarias para los docentes de español que trabajan con estudiantes sinohablantes. Este análisis se apoya en un corpus compuesto por un total de 392 textos elaborados por 99 estudiantes chinos que se sitúan en los niveles A2 y B1 de competencia en español, dentro del entorno universitario. Cabe destacar que cada estudiante elaboró cuatro textos en total, dos orales y dos escritos, los cuales abarcaron tanto descripciones como narraciones. Tras un estudio contrastivo exhaustivo del verbo en español y chino, la investigación se centró en el análisis del impacto de tres variables clave en los errores en la producción de formas verbales, a saber: el nivel de competencia gramatical (A2/B1), el tipo de tarea (escrita/oral) y el género textual (descriptivo/narrativo). El análisis estadístico llevado a cabo pone de relieve una correlación significativa entre las tres variables y el dominio de la morfología flexiva verbal (porcentaje de errores en el uso de los verbos). De manera específica, se de",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.14201/gredos.161211",
+                "primaryField": "Arts and Humanities"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W2502564666",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2502564666",
+                "doi": null,
+                "title": "La acción comunicativo en el aprendizaje integrado de contenidos y lenguas: una investigación en el marco de un proyecto lingüístico de centro",
+                "publicationDate": "2015-07-06",
+                "workType": "dissertation",
+                "authors": [
+                  "Rebeca Valverde Caravaca"
+                ],
+                "source": "Digitum: Institutional Repository of the University of Murcia (University of Murcia)",
+                "abstract": "Esta tesis doctoral pretende comprobar el éxito de una propuesta metodológica en la que el profesorado reflexione antes de formular preguntas a los alumnos y alumnas sobre cuál es el propósito de las mismas dependiendo de los objetivos didácticos a conseguir, así como que las cuestiones planteadas desarrollen las distintas dimensiones cognitivas y del conocimiento y que los docentes involucren a todos los estudiantes en las interacciones orales, de modo que éstos cuenten con mayores oportunidades de desarrollar las destrezas orales en lengua inglesa. Como resultado de esto, aumenta la calidad y cantidad de las producciones orales del alumnado, a la vez que éstos adquieren los contenidos del área no lingüística, Conocimiento del Medio Natural, Social y Cultural, en este caso. Esta investigación sigue un diseño cuasiexperimental con grupo de control no equivalente y pretest, la cual se desarrolla a lo largo de un curso académico en 73 sujetos de entre 10 y 11 años (n=24 grupo de control, n= 49 grupo experimental). Ambos grupos reciben la instrucción del área no lingüística en inglés a través del enfoque AICLE. Sin embargo, sólo las profesoras del grupo experimental reciben formación ",
+                "citedByCount": 2,
+                "url": "https://openalex.org/W2502564666",
+                "primaryField": "Arts and Humanities"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7225518647",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7225518647",
+                "doi": null,
+                "title": "Estrategias andragógicas y expresión oral en la enseñanza de español como lengua extranjera en el Centro de Idiomas Galápagos",
+                "publicationDate": "2021-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Mónica de las Mercedes Barreno Reinoso"
+                ],
+                "source": "Repositorio Digital de la Universidad Central del Ecuador",
+                "abstract": "La comunicación oral tiene un rol preponderante para el entendimiento y obtención de logros en todos los seres humanos. Las personas adultas que aprenden español como lengua extranjera buscan ser autónomas y efectivas en el uso funcional del idioma meta y concentran su atención en ello. Este trabajo de investigación se centró en hallazgos y observaciones sobre el uso de estrategias andragógicas con alumnado adulto de nivel B1 que aprende español en el Centro de Idiomas Galápagos, en Quito Ecuador. El tipo de investigación fue analítica sintética, de enfoque cualitativo, diseño fenomenológico de caso, de nivel descriptivo. Se analizaron la variable dependiente expresión oral y la variable independiente estrategias andragógicas. Se recogieron los datos mediante observación sin medición numérica, entrevista semiestructurada para discentes y docentes, se averiguó sobre el uso y utilidad de las estrategias andragógicas para potenciar la expresión oral, y la percepción que tiene el alumnado sobre el proceso. Las preguntas en busca de respuesta fueron: ¿Qué estrategias andragógicas han sido utilizadas por docentes de ELE? y ¿Cuáles son las estrategias andragógicas que impulsan el desarrol",
+                "citedByCount": 3,
+                "url": "https://openalex.org/W7225518647",
+                "primaryField": "Arts and Humanities"
+              },
+              {
+                "recordId": "crossref:10.25115/alabe29.9578",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.25115/alabe29.9578",
+                "title": "&lt;p&gt;La argumentación en la escritura académica de investigación&lt;/p&gt;",
+                "publicationDate": "2024-01-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Aurora Martínez Ezquerro"
+                ],
+                "source": "Alabe Revista de Investigación sobre Lectura y Escritura",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.25115/alabe29.9578",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv1k03m1k.4",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv1k03m1k.4",
+                "title": "PLAN DE CUALIFICACIÓN DOCENTE:",
+                "publicationDate": "2020-09-23",
+                "workType": "book-chapter",
+                "authors": [
+                  "Claudia María Payán Villamizar",
+                  "Liliana Patricia Torres Victoria"
+                ],
+                "source": "La lectura y la escritura en las disciplinas: experiencias de investigación en el aula en la Universidad del Valle.",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctv1k03m1k.4",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv1k03m1k.5",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv1k03m1k.5",
+                "title": "DIPLOMADO LA LECTURA Y LA ESCRITURA EN EL AULA UNIVERSITARIA:",
+                "publicationDate": "2020-09-23",
+                "workType": "book-chapter",
+                "authors": [
+                  "Esperanza Arciniegas Lagos",
+                  "Karina Alejandra Arenas Hernández"
+                ],
+                "source": "La lectura y la escritura en las disciplinas: experiencias de investigación en el aula en la Universidad del Valle.",
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.2307/j.ctv1k03m1k.5",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv1k03m1k.3",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv1k03m1k.3",
+                "title": "PRESENTACIÓN",
+                "publicationDate": "2020-09-23",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "La lectura y la escritura en las disciplinas: experiencias de investigación en el aula en la Universidad del Valle.",
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.2307/j.ctv1k03m1k.3",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv1k03m1k.1",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv1k03m1k.1",
+                "title": "Front Matter",
+                "publicationDate": "2020-09-23",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "La lectura y la escritura en las disciplinas: experiencias de investigación en el aula en la Universidad del Valle.",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctv1k03m1k.1",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "Los diseños cualitativos y experimentales representan aproximadamente dos tercios del corpus analizado.",
+            "searchedAt": "2026-12-05T01:55:19.433Z",
+            "resultCount": 10,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W7118582234",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7118582234",
+                "doi": "https://doi.org/10.29410/qtp.25.16",
+                "title": "Diversificación temática del diseño: Abordajes",
+                "publicationDate": "2025-12-01",
+                "workType": "book",
+                "authors": [
+                  "León Felipe Irigoyen",
+                  "Maria de la Concepción Hurtado Abril",
+                  "Arodi Morales Holguín"
+                ],
+                "source": "Universidad de Sonora/Qartuppi eBooks",
+                "abstract": "Diversificación temática del diseño: Abordajes reúne investigaciones que reflexionan sobre los fundamentos, métodos y alcances del diseño contemporáneo desde una perspectiva crítica y transdisciplinaria. A través de diez capítulos distribuidos en tres ejes —Enfoques teóricos y metodológicos del diseño; Diseño, sociedad y transformaciones culturales; e Innovación y estrategias en diseño aplicado—, el libro analiza los procesos de pensamiento, las dinámicas educativas y las transformaciones culturales que dan forma al quehacer del diseñador en la actualidad. Los autores examinan el papel del diseño como práctica intelectual, social y estratégica, explorando desde la metacognición y la interdisciplinariedad hasta la sostenibilidad, la inclusión y el patrimonio visual. Este volumen ofrece una mirada integradora que invita a comprender el diseño como un sistema abierto, capaz de articular conocimiento, ética y creatividad en la construcción de nuevas realidades.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.29410/qtp.25.16",
+                "primaryField": "Engineering"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W4413875429",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W4413875429",
+                "doi": "https://doi.org/10.23882/siayd.25.15-1",
+                "title": "Perspectivas interdisciplinarias del arte, diseño y la cultura",
+                "publicationDate": "2025-08-27",
+                "workType": "book",
+                "authors": [
+                  "Universidad Nacional Autónoma de México"
+                ],
+                "source": null,
+                "abstract": "La obra corresponde a la colección: \"Tramas Interdisciplinarias: Arte, Diseño y Cultura en Movimiento\". Este volumen, reúne seis interesantes capítulos que abordan temas con perspectiva interdisciplinaria que se pueden resumir así: En el primer capítulo, Raquel García Cruz propone el sentipensamiento como herramienta decolonial para resignificar el diseño desde una perspectiva que integra razón y emoción. María Antonella Dujmovic, en el segundo capítulo, analiza cómo la literatura argentina representa a China, entre el exotismo orientalista y la migración. El tercer capítulo, de Paloma Rodríguez Sumar, estudia el espacio contracultural El Trolley en la dictadura chilena, donde arte y fiesta fueron formas de resistencia. Mireya Lauren Gareca Apaza, en el cuarto capítulo, recorre la evolución del cartel desde el Art Nouveau hasta el diseño digital contemporáneo, un recorrido histórico y gráfico. En el quinto capítulo, Azale Pérez-Peláez y Julio César Romero Becerril exploran la poesía y el arte visual interespecífico como porpuesta para repensar nuestra relación con lo no humano en plena crisis ecológica. Finalmente, Fernanda Ezenice Peralta Canseco analiza La Leyenda de la Nahuala c",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.23882/siayd.25.15-1",
+                "primaryField": "Arts and Humanities"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W1587047298",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W1587047298",
+                "doi": null,
+                "title": "Los orígenes del diseño gráfico en Málaga (1820-1931). Nacimiento y evolución de una herramienta de comunicación social.",
+                "publicationDate": "2011-09-14",
+                "workType": "dissertation",
+                "authors": [
+                  "Alfonso Simón Montiel"
+                ],
+                "source": "Repositorio Institucional de la Universidad de Málaga (University of Málaga)",
+                "abstract": "El desarrollo del capitalismo junto con los avances técnicos y tecnológicos producidos por la Revolución Industrial crean una nueva sociedad en la que se establecen unas nuevas relaciones económicas y sociales, y en la que empieza a surgir una nueva cultura: la cultura burguesa. Todo ello supondrá el contexto propicio para el nacimiento del diseño gráfico, en la concepción que de dicha actividad tenemos actualmente. La presente investigación trata de explorar y explicar el origen del diseño gráfico en Málaga a partir de la llegada a la ciudad de la litografía, una técnica revolucionaria que ofrece un control sobre la impresión que marca el origen de la actividad. Dicha investigación llega hasta 1931, fecha en la que una serie de profundos cambios políticos, sociales✹ dan un vuelco a la sociedad de este país. El objeto de estudio ha sido tratado desde una perspectiva múltidisciplinar, estudiando: las nuevas técnicas de impresión, la labor de las casas litográficas y los profesionales que desarrollaron su labor en Málaga con especial atención a la figura de Joaquín Gutiérrez, el papel de la Escuela de Bellas Artes en la formación que aquellos recibían, y e",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W1587047298",
+                "primaryField": "Arts and Humanities"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W1601067264",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W1601067264",
+                "doi": "https://doi.org/10.14201/gredos.108927",
+                "title": "La movilidad de los grupos humanos en el Magdaleniense de la Región Cantábrica y los Pirineos: una visión a través del arte",
+                "publicationDate": "2010-06-14",
+                "workType": "dissertation",
+                "authors": [
+                  "Olivia Rivero"
+                ],
+                "source": "Gredos (University of Salamanca)",
+                "abstract": "[EN] Research in our PhD thesis proposes a comparative analysis between the art of Middle Magdalenian Cantabrian and that of the Pyrenean region, in order to highlight the nature of relationships between human groups who inhabited these regions during this period. To do this, we developed a study of the operational chain and technology of printmaking, from the microscopic analysis of the traces recorded on pieces of portable art in the caves of Las Caldas (Asturias), La Garma (Cantabria) and Isturitz (Pyrenees Atlantiques). This research has been completed with the statistical analysis of the formal and stylistic characteristics of certain types of decoration typical of this period on the records of portable art of the Cantabrian region of southwestern France. The convergences gestural chains located in the engraving, as well as formal variations identified in the works of portable art exhibit uniformity reveals the existence of close relations between the regions studied, the result of a homogeneous cultural substrate. However, the existence of differences likewise points out that these relationships have not been consistent across all sites and regions, nor had the same importanc",
+                "citedByCount": 48,
+                "url": "https://doi.org/10.14201/gredos.108927",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W2410205255",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2410205255",
+                "doi": null,
+                "title": "La comunicación del cambio climático: análisis del discurso de los telediarios españoles sobre las cumbres de Cancún y Durban",
+                "publicationDate": "2016-01-12",
+                "workType": "dissertation",
+                "authors": [
+                  "Juan Carlos Águila Coghlan"
+                ],
+                "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+                "abstract": "Como parte de los requisitos para optar al grado de Doctor en Comunicación, Cambio Social y Desarrollo, se ha realizado una tesis doctoral cuyo título es “La comunicación del Cambio Climático: Análisis del Discurso de los Telediarios Españoles sobre las Cumbres de Cancún y Durban”. Este estudio se ha desarrollado en cinco partes consistentes en cinco capítulos y cinco anexos La Primera Parte se refiere al Marco Teórico, que en el Capítulo 1 comprende cuatro puntos principales: 1. Comunicación mediática como Objeto de Estudio, que trata el Discurso Periodístico, las Agencias de Noticias, las Noticias y sus Discursos, y algunas características del Soporte Audiovisual 2. Este punto presenta el Cambio Climático como Objeto de Estudio a través de temas como El Clima, el Tiempo Atmosférico, la definición de los fenómenos del Cambio Climático, del Efecto Invernadero y el Calentamiento Global. Se despliegan las Bases Física del Cambio Climático según los informes del IPCC especificando aspectos importantes como el Forzamiento Radiativo, los Gases de Efecto Invernadero (GEI) y su capacidad de Calentamiento Global y se profundiza sobre la Escala de Tiempo en el Cambio Climático. Finalmente s",
+                "citedByCount": 11,
+                "url": "https://openalex.org/W2410205255",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctvxrq012.11",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctvxrq012.11",
+                "title": "ANÁLISIS DE LOS DISEÑOS",
+                "publicationDate": "2016-05-31",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Diseños geométricos en los mosaicos del Conventus Astigitanus",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctvxrq012.11",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctvxcrxxz.10",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctvxcrxxz.10",
+                "title": "Producción y análisis de datos cualitativos",
+                "publicationDate": "2019-08-01",
+                "workType": "book-chapter",
+                "authors": [
+                  "Néstor Cohen",
+                  "Gonzalo Seid"
+                ],
+                "source": "Metodología de la investigación, ¿para qué?",
+                "abstract": "",
+                "citedByCount": 12,
+                "url": "https://doi.org/10.2307/j.ctvxcrxxz.10",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctvxrq012.10",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctvxrq012.10",
+                "title": "DISEÑOS GEOMÉTRICOS",
+                "publicationDate": "2016-05-31",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Diseños geométricos en los mosaicos del Conventus Astigitanus",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctvxrq012.10",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.22550/2174-0909.1666",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.22550/2174-0909.1666",
+                "title": "Validez interna y externa en los diseños experimentales",
+                "publicationDate": "1981-01-01",
+                "workType": "journal-article",
+                "authors": [
+                  "F. J. Tejedor Tejedor"
+                ],
+                "source": "Revista Española de Pedagogía",
+                "abstract": "El problema de la validez de un diseño experimental es una preocupación permanente en el contexto metodológico de las ciencias humanas. Si bien hoy no se han alterado las circunstancias que condicionan dicha validez cierto es también que puede resultar interesante un replanteamiento de dichas circunstancias y de los presupuestos de actuación experimental del investigador de las ciencias del hombre.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.22550/2174-0909.1666",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.31836/lh.24.7287",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.31836/lh.24.7287",
+                "title": "Los excesos en la fiesta pública en León, Guanajuato, durante los dos primeros tercios del siglo XIX",
+                "publicationDate": "2021",
+                "workType": "journal-article",
+                "authors": [
+                  "Alejandro Mercado Villalobos"
+                ],
+                "source": "Letras Históricas",
+                "abstract": "En este artículo me propongo analizar, a partir del contexto de la fiesta mexicana decimonónica, los excesos ocurridos en el marco de festejos colectivos de convocatoria pública, y a partir de ello, dilucidar la forma en que, reconociendo lo significativo que era la fiesta para la sociedad mexicana, las autoridades competentes dispusieron medidas para permitir la diversión pero con orden y seguridad, lo cual llevó a establecer reglamentos específicos sobre fiestas determinadas, sobre todo en corridas de toros, peleas de gallos y festejos de carnaval. En el trabajo se toma como eje de estudio la ciudad de León, Guanajuato, en una temporalidad que va desde la independencia de México (1821), al inicio del porfiriato (1876).",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.31836/lh.24.7287",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "f086a41f9bb3e8b7f2c6",
