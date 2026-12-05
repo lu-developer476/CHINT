@@ -11,6 +11,7 @@ function extractResponse(payload) {
   return payload?.result?.response || payload?.result?.choices?.[0]?.message?.content || payload?.result?.output || payload?.result?.text || '';
 }
 function evidenceId(record) { return record.recordId || record.openAlexId || null; }
+function evidenceProvider(record) { return record.provider || String(record.recordId || '').split(':')[0].toLowerCase().replace('openalex', 'OpenAlex').replace('crossref', 'Crossref').replace('europepmc', 'Europe PMC') || null; }
 function approvedEvidence(candidate) {
   const discovery = candidate?.evidenceDiscovery;
   const approval = candidate?.editorialApproval;
@@ -20,7 +21,8 @@ function approvedEvidence(candidate) {
   if (!discovery.checks.every(check =>
     accepted.has(check.assessment) && check.reviewedAt && check.reviewer && check.rationale &&
     REQUIRED_PROVIDERS.filter(provider => check.providers?.[provider]?.status === 'success').length >= 2 &&
-    Array.isArray(check.records) && check.records.some(record => evidenceId(record) && record.title && record.url)
+    Array.isArray(check.records) && new Set(check.records.map(evidenceProvider).filter(Boolean)).size >= 2 &&
+    check.records.some(record => evidenceId(record) && record.title && record.url)
   )) return [];
   const records = discovery.checks.flatMap(check => check.records || []);
   const unique = new Map(records.filter(record => evidenceId(record) && record.title && record.url)
