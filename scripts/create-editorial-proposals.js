@@ -33,6 +33,7 @@ async function main() {
   await fs.mkdir(PROPOSALS_DIR, { recursive: true });
   const existingFiles = new Set((await fs.readdir(PROPOSALS_DIR)).filter(name => name.endsWith('.json')));
   const created = [];
+  let newlyRejected = 0;
 
   for (const draft of draftsStore.drafts || []) {
     if (draft.status !== 'draft_pending_editorial_review' || existingFiles.has(draft.id + '.json')) continue;
@@ -47,6 +48,7 @@ async function main() {
     const relevantProviders = new Set(relevantReferences.map(evidenceProvider).filter(Boolean));
     if (relevantReferences.length < 2 || relevantProviders.size < 2) {
       draft.status = 'rejected_insufficient_relevant_evidence';
+      newlyRejected++;
       draft.editorialRejection = {
         rejectedAt: new Date().toISOString(),
         reason: 'Las referencias no superaron el filtro de coincidencia temática entre el tema del candidato y los títulos/resúmenes bibliográficos.'
@@ -136,7 +138,7 @@ async function main() {
     created.push({ id: draft.id, title: article.title, path: 'editorial/proposals/' + draft.id + '.md' });
   }
 
-  if ((draftsStore.drafts || []).some(draft => draft.status === 'rejected_insufficient_relevant_evidence')) {
+  if (newlyRejected > 0) {
     draftsStore.updatedAt = new Date().toISOString();
     await fs.writeFile(path.join(ROOT, 'content', 'drafts.json'), JSON.stringify(draftsStore, null, 2) + '\\n', 'utf8');
   }
