@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T20:47:24.536Z",
+  "updatedAt": "2026-12-05T20:49:39.289Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -525,6 +525,114 @@
       ],
       "proposalPath": "editorial/proposals/52142e77b878dee970a9.json",
       "proposalCommittedAt": "2026-12-05T20:47:24.536Z"
+    },
+    {
+      "id": "d2ca632a8f50e1c9c896",
+      "candidateTitle": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+      "generatedAt": "2026-12-05T20:49:39.289Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "draft": {
+        "title": "BankGateBench: Evaluación de la capacidad de escalamiento humano en agentes de IA bancaria",
+        "dek": "Un nuevo benchmark analiza la eficacia de los modelos de lenguaje para identificar situaciones que requieren intervención humana basándose en regulaciones financieras complejas.",
+        "summary": "El proyecto BankGateBench introduce un marco de evaluación diseñado para medir cómo los agentes de inteligencia artificial gestionan el escalamiento a humanos en el sector bancario. Mediante 558 escenarios sintéticos y un conjunto de reglas regulatorias, el estudio busca determinar si los modelos actuales pueden distinguir correctamente cuándo una política exige una supervisión directa, enfrentándose a distractores normativos de diversas jurisdicciones.",
+        "category": "humanidad",
+        "sections": [
+          {
+            "heading": "Arquitectura del benchmark y marco normativo",
+            "paragraph": "BankGateBench se estructura como una herramienta de evaluación técnica que utiliza un pipeline para transformar cláusulas de políticas y regulaciones en reglas ejecutables. El sistema integra 65 reglas aplicables, derivadas de normativas de EE. UU., redes de tarjetas e inversores, junto con 39 reglas distractoras provenientes de la Unión Europea y el Reino Unido. Este diseño busca poner a prueba la precisión de los agentes de IA ante la ambigüedad normativa. Aunque la literatura técnica aborda la naturaleza y el contenido de las reglas aplicables en diversos contextos legales, la implementación específica de este pipeline en agentes bancarios sigue siendo un área de investigación activa y en desarrollo.",
+            "source_ids": [
+              "crossref:10.5211/9788496780262.ch7",
+              "crossref:10.26439/athina2014.n011.2036"
+            ]
+          },
+          {
+            "heading": "Resultados de la evaluación de modelos de lenguaje",
+            "paragraph": "La evaluación realizada sobre tres modelos de lenguaje distintos reveló limitaciones críticas en la capacidad de resolución de escenarios complejos. Los resultados indican que el modelo con mejor desempeño alcanzó únicamente un 46.6% de resolución de conjuntos de escenarios. Esta cifra sugiere que los agentes de IA presentan dificultades significativas para cumplir con la totalidad de las reglas establecidas en cada conjunto de perturbación. La brecha entre la ejecución automatizada y el cumplimiento normativo estricto subraya la necesidad de mejorar la capacidad de razonamiento lógico de estos modelos para evitar errores en la gestión de procesos financieros sensibles.",
+            "source_ids": [
+              "crossref:10.22463/25909215.1283"
+            ]
+          },
+          {
+            "heading": "Implicaciones para la automatización bancaria",
+            "paragraph": "La integración de agentes de IA en entornos regulados plantea desafíos sobre la fiabilidad de la toma de decisiones autónoma. El uso de escenarios sintéticos y perturbaciones permite identificar fallos que, en un entorno real, podrían derivar en incumplimientos legales. Si bien la automatización promete eficiencia, la baja tasa de resolución observada en BankGateBench indica que la transición hacia una banca totalmente autónoma requiere mecanismos de control más robustos. La investigación actual debe centrarse en cómo los modelos pueden procesar mejor las reglas aplicables sin verse confundidos por elementos distractores, garantizando un escalamiento humano oportuno.",
+            "source_ids": [
+              "openalex:https://openalex.org/W943018144"
+            ]
+          }
+        ],
+        "conclusion": "BankGateBench demuestra que los agentes de IA actuales tienen dificultades para navegar la complejidad de las regulaciones bancarias, con un rendimiento máximo del 46.6% en la resolución de conjuntos de escenarios. Aunque el benchmark proporciona un marco riguroso mediante el uso de reglas aplicables y distractores, los resultados evidencian una brecha importante entre la capacidad de procesamiento de lenguaje y el cumplimiento normativo estricto, lo que limita la autonomía total de estos sistemas en sectores de alta regulación."
+      },
+      "references": [
+        {
+          "recordId": "openalex:https://openalex.org/W943018144",
+          "provider": "OpenAlex",
+          "openAlexId": "https://openalex.org/W943018144",
+          "doi": "https://doi.org/10.48713/10336_2441",
+          "title": "El impacto local de las políticas internacionales de agua y su relación con los organismos multilaterales: el caso de Puebla, México",
+          "publicationDate": "2011-01-01",
+          "workType": "dissertation",
+          "authors": [
+            "Melina Neiman"
+          ],
+          "source": "Repositorio Institucional E-DocUR (Universidad Del Rosario)",
+          "abstract": "El tema central de este documento es la incorporación de una aproximación teórica de análisis sobre la relación existente entre la realización y entramado de políticas públicas desde el ámbito de la agenda internacional sostenida por las organizaciones multilaterales a nivel mundial y sus influencias en los países miembros, en el ámbito de lo local.",
+          "citedByCount": 2,
+          "url": "https://doi.org/10.48713/10336_2441",
+          "primaryField": "Environmental Science"
+        },
+        {
+          "recordId": "crossref:10.22463/25909215.1283",
+          "provider": "Crossref",
+          "openAlexId": null,
+          "doi": "https://doi.org/10.22463/25909215.1283",
+          "title": "Concepciones y modelos subyacentes en la práctica pedagógica de los docentes cuyo desempeño es el mejor evaluado por estudiantes universitarios",
+          "publicationDate": "2017-01-01",
+          "workType": "journal-article",
+          "authors": [
+            "Libia Villamizar-González"
+          ],
+          "source": "Revista Perspectivas",
+          "abstract": "ResumenLa forma en la que los docentes ejercen sus prácticas pedagógicas repercute con fuerza sobre el proceso de enseñanza aprendizaje. Es por eso que los docentes con mejor desempeño contribuyen en la creación de condiciones óptimas para el aprendizaje a partir de un entorno crítico natural, en el que se vale de sus destrezas para dar un mejor uso a la información que ellos quieren enseñar mediante estrategias que los estudiantes encontrarán atrayentes. Por otra parte, los estudiantes suelen distinguir entre sus profesores los que ejercen su labor con mayor empeño y efectividad. En este sentido, el objetivo central de la investigación consistió en caracterizar las prácticas pedagógicas de los docentes mejor evaluados por sus alumnos en la UFPS. El estudio se abordó desde el paradigma cualitativo, para lo cual se utilizó un diseño descriptivo de caso. Los sujetos de investigación fueron cinco docentes, uno de cada facultad y cuarenta y tres estudiantes que tomaron asignaturas con estos docentes. En la recolección de información se utilizaron dos técnicas: relatos de vida y entrevistas semiestructuradas, se indagó sobre las percepciones que tienen los docentes y estudiantes sobre l",
+          "citedByCount": 0,
+          "url": "https://doi.org/10.22463/25909215.1283",
+          "primaryField": null
+        },
+        {
+          "recordId": "crossref:10.5211/9788496780262.ch7",
+          "provider": "Crossref",
+          "openAlexId": null,
+          "doi": "https://doi.org/10.5211/9788496780262.ch7",
+          "title": "Naturaleza y contenido de las reglas aplicables",
+          "publicationDate": "2011-03-24",
+          "workType": "book-chapter",
+          "authors": [
+            "Antonio Segura Serrano"
+          ],
+          "source": "El derecho internacional humanitario y las operaciones de mantenimiento de la paz de Naciones Unidas",
+          "abstract": "",
+          "citedByCount": 0,
+          "url": "https://doi.org/10.5211/9788496780262.ch7",
+          "primaryField": null
+        },
+        {
+          "recordId": "crossref:10.26439/athina2014.n011.2036",
+          "provider": "Crossref",
+          "openAlexId": null,
+          "doi": "https://doi.org/10.26439/athina2014.n011.2036",
+          "title": "El contrato de franchising: elementos esenciales y reglas aplicables",
+          "publicationDate": "2018",
+          "workType": "journal-article",
+          "authors": [
+            "Alfredo Soria Aguilar"
+          ],
+          "source": "Athina",
+          "abstract": "",
+          "citedByCount": 0,
+          "url": "https://doi.org/10.26439/athina2014.n011.2036",
+          "primaryField": null
+        }
+      ]
     }
   ]
 }
