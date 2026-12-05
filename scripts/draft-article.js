@@ -11,6 +11,23 @@ function extractResponse(payload) {
   return payload?.result?.response || payload?.result?.choices?.[0]?.message?.content || payload?.result?.output || payload?.result?.text || '';
 }
 function evidenceId(record) { return record.recordId || record.openAlexId || null; }
+function approvedEvidence(candidate) {
+  const discovery = candidate?.evidenceDiscovery;
+  const approval = candidate?.editorialApproval;
+  if (!approval || typeof approval !== 'object' || !approval.approvedBy || !approval.approvedAt || !approval.rationale) return [];
+  if (discovery?.status !== 'reviewed' || !Array.isArray(discovery.checks) || !discovery.checks.length) return [];
+  const accepted = new Set(['supported', 'partially_supported', 'mixed', 'refuted']);
+  if (!discovery.checks.every(check =>
+    accepted.has(check.assessment) && check.reviewedAt && check.reviewer && check.rationale &&
+    REQUIRED_PROVIDERS.every(provider => check.providers?.[provider]?.status === 'success') &&
+    Array.isArray(check.records) && check.records.some(record => evidenceId(record) && record.title && record.url)
+  )) return [];
+  const records = discovery.checks.flatMap(check => check.records || []);
+  const unique = new Map(records.filter(record => evidenceId(record) && record.title && record.url)
+    .map(record => [evidenceId(record), record]));
+  return [...unique.values()];
+}
+
 function eligibleEvidence(candidate, now = new Date()) {
   const discovery = candidate?.evidenceDiscovery;
   const publishedAt = candidate?.publishedAt ? new Date(candidate.publishedAt) : null;
@@ -124,4 +141,4 @@ if (require.main === module) main().catch(error => {
   console.error('[CHINT draft] Error fatal:', error);
   process.exitCode = 1;
 });
-module.exports = { eligibleEvidence, validateDraft, extractResponse, evidenceId };
+module.exports = { approvedEvidence, eligibleEvidence, validateDraft, extractResponse, evidenceId };
