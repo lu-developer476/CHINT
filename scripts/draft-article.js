@@ -2,13 +2,45 @@ const fs = require('node:fs/promises');
 const path = require('node:path');
 const ROOT = path.resolve(__dirname, '..');
 const MODEL = process.env.CLOUDFLARE_AI_MODEL || '@cf/google/gemma-4-26b-a4b-it';
-const MAX_TOKENS = Math.max(500, Math.min(1800, Number(process.env.CHINT_DRAFT_MAX_TOKENS || 1200)));
+const MAX_TOKENS = Math.max(1200, Math.min(4000, Number(process.env.CHINT_DRAFT_MAX_TOKENS || 3000)));
 const MAX_DRAFTS = Math.max(1, Math.min(2, Number(process.env.CHINT_DRAFT_MAX_ITEMS || 1)));
 const CATEGORIES = ['inteligencia-artificial', 'ciencia', 'tecnologia', 'biotecnologia', 'humanidad', 'futuro'];
 const REQUIRED_PROVIDERS = ['OpenAlex', 'Crossref', 'Europe PMC'];
 
 function extractResponse(payload) {
-  return payload?.result?.response || payload?.result?.choices?.[0]?.message?.content || payload?.result?.output || payload?.result?.text || '';
+  const candidates = [
+    payload?.result?.response,
+    payload?.result?.choices?.[0]?.message?.content,
+    payload?.choices?.[0]?.message?.content,
+    payload?.result?.output,
+    payload?.result?.text,
+    payload?.response,
+    payload?.output,
+    payload?.text
+  ];
+  const value = candidates.find(item =>
+    (typeof item === 'string' && item.trim()) ||
+    (item && typeof item === 'object')
+  );
+  if (typeof value === 'string') return value;
+  return value && typeof value === 'object' ? JSON.stringify(value) : '';
+}
+
+function responseDiagnostics(payload, raw = '') {
+  const result = payload?.result || {};
+  const choice = result?.choices?.[0] || payload?.choices?.[0] || {};
+  const message = choice?.message || {};
+  const usage = result?.usage || payload?.usage || {};
+  return {
+    resultKeys: Object.keys(result),
+    choiceKeys: Object.keys(choice),
+    messageKeys: Object.keys(message),
+    finishReason: choice.finish_reason || choice.stop_reason || result.finish_reason || null,
+    promptTokens: usage.prompt_tokens ?? usage.input_tokens ?? null,
+    completionTokens: usage.completion_tokens ?? usage.output_tokens ?? null,
+    responseChars: String(raw || '').length,
+    reasoningChars: String(message.reasoning_content || message.reasoning || result.reasoning_content || result.reasoning || '').length
+  };
 }
 
 function parseJsonObject(raw) {
@@ -98,7 +130,7 @@ function validateDraft(draft, allowedSourceIds) {
   else {
     for (const [index, section] of draft.sections.entries()) {
       if (!section || typeof section.heading !== 'string' || !section.heading.trim()) errors.push('La sección ' + index + ' no tiene heading.');
-      if (typeof section.paragraph !== 'string' || section.paragraph.trim().length < 80) errors.push('La sección ' + index + ' necesita un párrafo de al menos 80 caracteres.');
+      if (typeof section.paragraph !== 'string' || section.paragraph.trim().length < 350) errors.push('La sección ' + index + ' necesita un párrafo de al menos 350 caracteres para evitar borradores superficiales.');
       if (!Array.isArray(section.source_ids) || !section.source_ids.length) errors.push('La sección ' + index + ' debe citar fuentes.');
       else if (section.source_ids.some(id => !allowedSourceIds.has(id))) errors.push('La sección ' + index + ' cita un identificador que no fue aprobado.');
     }
@@ -120,12 +152,12 @@ async function generateDraft(candidate, evidence) {
     'Redacta un borrador editorial, no una publicación final. No inventes datos, citas, resultados ni enlaces.',
     'No afirmes que las fuentes encontradas corroboran automáticamente el tema. Explica límites, desacuerdos y ausencia de evidencia; nunca conviertas una hipótesis en un hecho.',
     'Usa exclusivamente los registros bibliográficos entregados. Cada sección debe incluir source_ids reales del conjunto disponible.',
-    'Devuelve únicamente JSON válido con title, dek, summary, category, sections (mínimo 3 objetos con heading, paragraph, source_ids), conclusion.',
-    'Cada párrafo debe tener al menos 80 caracteres. Usa un tono informativo, evita sensacionalismo y separa evidencia de hipótesis.',
+    'Devuelve únicamente JSON válido con title, dek, summary, category, sections (exactamente 3 objetos con heading, paragraph, source_ids), conclusion.',
+    'Cada párrafo de sección debe tener entre 350 y 650 caracteres. La conclusión debe sintetizar hallazgos y límites. Usa un tono informativo, evita sensacionalismo y separa evidencia de hipótesis.',
     'Categorías permitidas: ' + CATEGORIES.join(', '),
     'Tema y categoría sugerida: ' + JSON.stringify({ title: candidate.title, category: candidate.category, brief: candidate.aiResearch?.research?.summary }),
     'Afirmaciones y evaluaciones: ' + JSON.stringify(candidate.evidenceDiscovery.checks.map(check => ({ claim: check.claim, interpretation: check.interpretation, providers: check.providers, resultCount: check.resultCount }))),
-    'Registros bibliográficos encontrados (no verificados): ' + JSON.stringify(evidence.map(record => ({ id: evidenceId(record), provider: record.provider, title: record.title, doi: record.doi, authors: record.authors, source: record.source, publicationDate: record.publicationDate, abstract: record.abstract, url: record.url })))
+    'Registros bibliográficos encontrados (no verificados; muestra máxima de 10): ' + JSON.stringify(evidence.slice(0, 10).map(record => ({ id: evidenceId(record), provider: record.provider, title: record.title, doi: record.doi, authors: record.authors, source: record.source, publicationDate: record.publicationDate, abstract: String(record.abstract || '').slice(0, 1200), url: record.url })))
   ].join('\n\n');
   let messages = [
     { role: 'system', content: 'Responde exclusivamente con un objeto JSON válido. Sin Markdown, sin bloques de código y sin texto adicional.' },
@@ -134,27 +166,38 @@ async function generateDraft(candidate, evidence) {
   let draft;
   let parseError;
   for (let attempt = 0; attempt < 2; attempt++) {
+    const requestMessages = attempt === 0 ? messages : [
+      messages[0],
+      {
+        role: 'user',
+        content: prompt + '\\n\\nREINTENTO: produce un JSON completo, sin razonamiento visible ni Markdown. Mantén exactamente tres secciones; cada párrafo debe tener entre 350 y 500 caracteres. Prioriza terminar el objeto JSON antes que añadir extensión. No agregues claves.'
+      }
+    ];
     const response = await fetch(endpoint, {
       method: 'POST',
       headers: { authorization: 'Bearer ' + token, 'content-type': 'application/json' },
-      body: JSON.stringify({ messages, max_tokens: MAX_TOKENS }),
+      body: JSON.stringify({
+        messages: requestMessages,
+        max_completion_tokens: MAX_TOKENS,
+        chat_template_kwargs: { enable_thinking: false },
+        temperature: 0.2
+      }),
       signal: AbortSignal.timeout(60000)
     });
     const payload = await response.json();
     if (!response.ok || payload.success === false) throw new Error('Cloudflare Workers AI: HTTP ' + response.status + ' ' + JSON.stringify(payload.errors || []));
     const raw = extractResponse(payload).trim();
+    const diagnostics = responseDiagnostics(payload, raw);
+    console.log('[CHINT draft] Diagnóstico de respuesta Workers AI (sin contenido): ' + JSON.stringify(diagnostics));
     try {
       draft = parseJsonObject(raw);
       break;
     } catch (error) {
-      parseError = error;
-      if (attempt === 0) {
-        messages = [
-          ...messages,
-          { role: 'assistant', content: raw.slice(0, 6000) },
-          { role: 'user', content: 'La respuesta anterior no era un objeto JSON completo. Reintenta desde cero y devuelve SOLO un objeto JSON válido, completo y compacto. No uses Markdown. Respeta exactamente las claves y restricciones del esquema indicado.' }
-        ];
-      }
+      parseError = new Error(error.message + ' Diagnóstico: finish_reason=' +
+        (diagnostics.finishReason || 'no disponible') + ', completion_tokens=' +
+        (diagnostics.completionTokens ?? 'no disponible') + ', response_chars=' +
+        diagnostics.responseChars + ', reasoning_chars=' + diagnostics.reasoningChars);
+      console.error('[CHINT draft] JSON inválido en intento ' + (attempt + 1) + ': ' + parseError.message);
     }
   }
   if (!draft) throw new Error('No se pudo recuperar JSON válido tras dos intentos: ' + (parseError?.message || 'respuesta vacía'));
@@ -204,4 +247,4 @@ if (require.main === module) main().catch(error => {
   console.error('[CHINT draft] Error fatal:', error);
   process.exitCode = 1;
 });
-module.exports = { approvedEvidence, eligibleEvidence, validateDraft, extractResponse, parseJsonObject, evidenceId };
+module.exports = { approvedEvidence, eligibleEvidence, validateDraft, extractResponse, responseDiagnostics, parseJsonObject, evidenceId };
