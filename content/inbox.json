@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T19:31:25.649Z",
+  "updatedAt": "2026-12-05T19:32:54.521Z",
   "candidates": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -4446,6 +4446,620 @@
           "suggested_angle": "La evolución de la literatura científica de documentos estáticos a sistemas dinámicos de conocimiento estructurado mediante Modelos de Mundo Científicos.",
           "confidence": "high"
         }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-05T19:32:21.996Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "La comunicación científica actual falla al tratar la literatura principalmente como PDFs estáticos o embeddings.",
+            "searchedAt": "2026-12-05T19:32:01.748Z",
+            "resultCount": 10,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W7160982228",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7160982228",
+                "doi": "https://doi.org/10.5281/zenodo.20159788",
+                "title": "ARQUITECTURA DE UN AGENTE AUTÓNOMO BASADO EN LLM PARA LA FACTURACIÓN ELECTRÓNICA EN ERP",
+                "publicationDate": "2026-03-18",
+                "workType": "dissertation",
+                "authors": [
+                  "Araceli Velázquez Gutiérrez"
+                ],
+                "source": "Zenodo (CERN European Organization for Nuclear Research)",
+                "abstract": "Resumen La emisión de comprobantes fiscales digitales (CFDI 4.0) representa un desafío normativo de alto rigor para las microempresas mexicanas, donde la correcta clasificación de productos según los catálogos del SAT es crítica. No obstante, la captura manual genera errores sistemáticos y omisiones que comprometen la integridad fiscal. Esta investigación emplea la metodología de Investigación en Ciencias del Diseño (DSR) para diseñar, implementar y evaluar un agente inteligente autónomo, SCIVBott, integrado a un sistema ERP local en el estado de Michoacán. El artefacto se fundamenta en una arquitectura de Generación Aumentada por Recuperación (RAG) que utiliza el modelo de embeddings mxbai-embed-large-v1 ejecutadolocalmente mediante Ollama, con almacenamiento vectorial en PostgreSQL (pgvector) y orquestación en la plataforma n8n. Los resultados demuestran que esta arquitectura local elimina las alucinaciones críticas observadas en modelos generativos de propósito general. La evaluación experimental reveló que la curación y reducción del espacio vectorial, pasando de 52,517 a menos de 800 registros específicos por giro, permitió identificar que el 42.6% de las clasificaciones manua",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5281/zenodo.20159788",
+                "primaryField": "Business, Management and Accounting"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W1586483065",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W1586483065",
+                "doi": null,
+                "title": "Inteligencia de negocios y automatización en la gestión de puntos y fuerza de ventas en una Empresa de Tecnología",
+                "publicationDate": "2011-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "R. Minuesa Sánchez",
+                  "Javier Andrés"
+                ],
+                "source": "Universidad de Chile",
+                "abstract": "El siguiente es un proyecto realizado para Hewlett-Packard Chile, filial de HP Company, la cual vende productos de computación y ofrece servicios y soluciones tecnológicas. La empresa se divide funcionalmente en Imagen e Impresión, Sistemas Personales y Enterprise Business. El presente proyecto abordará las dos primeras áreas. La memoria cubre el campo de Aplicaciones de Inteligencia de Negocios y surge de la necesidad de la empresa de implementar herramientas de gestión para automatizar el control sobre los Puntos de Venta y la Fuerza de Venta a lo largo de Chile. Una herramienta capaz de entregar información útil en la toma de decisiones es fundamental para una empresa de la envergadura y tamaño de HP, la que cuenta con la mayor participación de mercado en el área de la tecnología. El trabajo se compone de un análisis de la situación actual, un levantamiento de los procesos relacionados con la entrega de reportes y un rediseño sobre éstos para que puedan ser implementados en un sistema de información. Los requerimientos y principales necesidades de la empresa son descritos, para posteriormente diseñar e implementar una solución rentable de Inteligencia de Negocios que automatice ",
+                "citedByCount": 12,
+                "url": "https://openalex.org/W1586483065",
+                "primaryField": "Business, Management and Accounting"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7117942726",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7117942726",
+                "doi": null,
+                "title": "Propuesta de un modelo de planeación tecnológica para la Corporación Autónoma Regional del Centro de Antioquia - CORANTIOQUIA",
+                "publicationDate": "2023-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Juan David Arango Franco"
+                ],
+                "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+                "abstract": "Este trabajo de grado aborda la planeación tecnológica en entidades públicas y en especial en las Corporaciones Autónomas Regionales (CAR), proponiendo un modelo aplicable a la Corporación Autónoma Regional del Centro de Antioquia (CORANTIOQUIA), teniendo en cuenta los lineamientos definidos por el Gobierno Nacional y sus diferentes entes que imparten orientaciones como el Ministerio de Tecnologías de la Información y las Comunicaciones (MINTIC), el Departamento Nacional de Planeación (DNP), el Ministerio de Medio Ambiente y Desarrollo Sostenible, entre otros. Es pertinente para CORANTIOQUIA, poder contar con un modelo de planeación tecnológica que ayude a orientar sus esfuerzos, teniendo en cuenta que la institución actualmente no tiene un plan de tecnología, que en los años 2016 y 2019 CORANTIOQUIA planificó diferentes Planes Estratégicos en Tecnologías de la Información y las Comunicaciones (PETI), sin embargo, la ejecución de estos proyectos de actualización tecnológica no se llevó a cabo por diferentes razones administrativas, políticas y presupuestales, por tanto, se busca encontrar un modelo que facilite la adopción de un plan tecnológico acorde a las necesidades y particula",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7117942726",
+                "primaryField": "Business, Management and Accounting"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W4288975348",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W4288975348",
+                "doi": "https://doi.org/10.17075/csp.2019",
+                "title": "Cultura, sentido e política. O(s) sentido(s) da(s) cultura(s) II",
+                "publicationDate": "2019-01-01",
+                "workType": "book",
+                "authors": [
+                  "Consello da Cultura Galega",
+                  "Ramón Maíz Suárez"
+                ],
+                "source": "Consello da Cultura Galega eBooks",
+                "abstract": "diferentes correntes de pensamento que atenden á significación e ás varias formas de representación da cultura.O volume, por forza, só contén os textos redactados polos diferentes autores e autoras; mais no repositorio do Consello da Cultura Galega están accesibles en aberto non só as gravacións das conferencias senón tamén os debates a que deron lugar, en interacción co público, entre o que se conta un selecto grupo de convidados e convidadas que tiñan acceso previo aos textos e opinión meditada. Este novo volume recolle un debate coral, co contributo de vinte e cinco intelectuais, tan variados coma representativos, que poñen o foco sobre o concepto plural de cultura para nos mostraren con olladas diversas as moitas maneiras de entendela, e as súas implicacións. Reflexionouse sobre Europa en clave de fortaleza coa análise das diferentes formas de valados, fronteiras, exilios e demais movementos migratorios; expuxéronse as múltiples formas de discriminación (sexo, raza, xénero, orientación, capacidades…), articuladas nunha realidade complexa na que cómpre analizar non só os oprimidos senón tamén a súa relación cos grupos opresores; seguindo o ditado da actualidade, prestouse atenci",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.17075/csp.2019",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7166320495",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7166320495",
+                "doi": "https://doi.org/10.35537/10915/196246",
+                "title": "Instrumental en Endodoncia: Clasificación, características y usos",
+                "publicationDate": "2026-01-01",
+                "workType": "book",
+                "authors": [
+                  "Georgina Valeria Santangelo",
+                  "Martín Lucas Gandara"
+                ],
+                "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+                "abstract": "El presente libro de cátedra ofrece al alumno de grado y al odontólogo general una revisión actualizada de los avances en endodoncia manual y rotatoria, proporcionando información práctica y detallada sobre la utilización y las características del instrumental endodóntico. El lector podrá comprender en profundidad cada una de las herramientas, con el objetivo de optimizar la eficacia y la seguridad en los tratamientos endodónticos.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.35537/10915/196246",
+                "primaryField": "Dentistry"
+              },
+              {
+                "recordId": "crossref:10.3916/c08-1997-11",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.3916/c08-1997-11",
+                "title": "La comunicación como espacio y el espacio para la comunicación",
+                "publicationDate": "1997-03-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Miguel Reyes-Torres"
+                ],
+                "source": "Comunicar",
+                "abstract": "El proceso natural de la comunicación es una forma de relación en que las personas aportan y comparten parte de su esencia. La educación, entendida como un proceso de diálogo en que convergen comunicaciones interpersonales, colectivas y objetivas, se convierte en un espacio comunicativo en el que los medios tienen su marcada influencia. En este artículo se analiza, desde un punto filosófico, la complejidad de la realidad comunicativa y se repara en la importancia de considerar, desde el punto de vista educativo, las implicaciones que tiene el uso de las tecnologías y medios de comunicación en los procesos formativos.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.3916/c08-1997-11",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.52203/pangea.v12i1.132",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.52203/pangea.v12i1.132",
+                "title": "La Comunicación Responsable como dimensión de estudio en la literatura científica: estado de la cuestión",
+                "publicationDate": "2022-01-07",
+                "workType": "journal-article",
+                "authors": [
+                  "Hilda Gabriela Hernández Flores",
+                  "J. Roberto Sánchez Reina",
+                  "Ruth Scarlett Robles Avalos"
+                ],
+                "source": "Pangea. Revista de Red Académica Iberoamericana de Comunicación",
+                "abstract": "La comunicación responsable (CR) es un concepto emergente en todos los contextos que implican comunicación pública. A pesar de que el término ha empezado a ser usado cada vez con mayor frecuencia, su conceptualización aún resulta compleja debido a su constante confusión con otras con otras nociones. Este artículo presenta el estado de la cuestión en torno al estudio de la Comunicación Responsable. Se busca con ello contribuir a la construcción de un modelo general y teorías que permitan explorar la comunicación responsable de forma holística. Se realizó una revisión sistemática del concepto en la producción científica entre 2010-2021. Los resultados evidencian la Comunicación Responsable como objeto de estudio presente en distintos ámbitos. Se demuestra también que la producción académica sobre el tema empieza a repuntar a partir de la década de 2010. A pesar de que la investigación académica ha recalcado su importancia, el estudio de prácticas que delineen y fomenten esta perspectiva continúa siendo una tarea pendiente.",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.52203/pangea.v12i1.132",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.18225/ci.inf.v53i1.7505",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.18225/ci.inf.v53i1.7505",
+                "title": "Innovación en la comunicación científica: el cambio al flujo continuo de la publicación científica en la revista rca",
+                "publicationDate": "2025-03-07",
+                "workType": "journal-article",
+                "authors": [
+                  "Priscila Gonçalves Soares",
+                  "Gustavo Henrique de Araújo Freire"
+                ],
+                "source": "Ciência da Informação",
+                "abstract": "Las revistas científicas brasileñas enfrentan una serie de desafíos para adaptarse a los cambios en el entorno editorial, como la transición al acceso abierto y el flujo continuo. Este trabajo tiene como objetivo analizar las innovaciones editoriales llevadas a cabo en la Revista Conhecimento em Ação (RCA) de la UFRJ. Metodológicamente, se utiliza una investigación aplicada y exploratoria, con un estudio de caso realizado en la RCA. Los resultados indican que la adopción del flujo continuo ha mejorado los tiempos de evaluación y revisión, además de traer un mayor dinamismo al proceso editorial. Se concluye que la innovación es crucial para la relevancia de las revistas brasileñas en el escenario mundial, y para facilitar la difusión y visibilidad de la investigación.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.18225/ci.inf.v53i1.7505",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.7195/ri14.v12i2.723",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.7195/ri14.v12i2.723",
+                "title": "El ingenio como clave de éxito en el actual sector de la comunicación corporativa",
+                "publicationDate": "2014-07-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Carmen Llorente Barroso"
+                ],
+                "source": "Revista ICONO 14. Revista científica de Comunicación y Tecnologías emergentes",
+                "abstract": "Reseña del libro “How to get your message across: Últimas tendencias creativas y procesos de innovación en campañas de comunicación”",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.7195/ri14.v12i2.723",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.56754/0718-4867.2024.3527",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.56754/0718-4867.2024.3527",
+                "title": "La comunicación en/de la investigación social: una revisión de la literatura científica iberoamericana reciente",
+                "publicationDate": "2024-04-15",
+                "workType": "journal-article",
+                "authors": [
+                  "Daniela Bruno",
+                  "Verónica Becerro",
+                  "Flavia Demonte"
+                ],
+                "source": "Perspectivas de la comunicación",
+                "abstract": "Introducción: En la actualidad, entre los múltiples debates asociados a la tecnociencia se encuentra la preocupación por el rol de la comunicación y la tecnología en un contexto cultural, científico y tecnológico caracterizado por la renovación de las instituciones sociales involucradas en la ciencia. Objetivos: Explorar la función de la comunicación en los nuevos contextos, reconstruyendo modelos y racionalidades imperantes. Metodología: Realizamos una revisión de la literatura sobre investigaciones recientes realizadas en países iberoamericanos. Resultados: La comunicación de la ciencia está siendo paulatinamente integrada a la labor esperable de los/las investigadores, aunque el modelo de comunicación imperante es todavía difusionista. Discusión: Si bien se reconocen las potencialidades de las redes sociales, se advierte un déficit formativo en el desarrollo de estas competencias, un desaprovechamiento de las mismas y un énfasis en la comunicación entre especialistas, todo ello coadyuvado por las lógicas de productividad del trabajo científico. Conclusiones: Son necesarias discusiones sobre la ciencia y la tecnología para repensar el modelo de comunicación imperante y abogar por",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.56754/0718-4867.2024.3527",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "Los modelos actuales no logran representar adecuadamente la estructura epistémica (afirmaciones, causalidad, incertidumbre y procedencia).",
+            "searchedAt": "2026-12-05T19:32:04.535Z",
+            "resultCount": 10,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W4404231486",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W4404231486",
+                "doi": "https://doi.org/10.33064/uaa/978-607-8972-61-6",
+                "title": "La medicina en vivo. Cuestiones filosóficas sobre la salud y la enfermedad",
+                "publicationDate": "2024-11-11",
+                "workType": "book",
+                "authors": [
+                  "Mario Gensollen",
+                  "José Alejandro Mosqueda Esparza",
+                  "Alger Sans Pinillos",
+                  "José Luis Quintanar Stephano",
+                  "Anna Estany",
+                  "Jorge Pablo Oseguera Gamba",
+                  "María Leonor Tobar Bohórquez",
+                  "Ximena Andrea González-Grandón"
+                ],
+                "source": "Universidad Autónoma de Aguascalientes eBooks",
+                "abstract": "En las últimas décadas, las sociedades de cualquier parte del mundo han mostrado una madurez significativa en cuanto a la conciencia del valor de la vida en cualquiera de sus manifestaciones. Sin embargo, las diferentes conductas que nos acercan a dicha conciencia se pueden orientar a un bien común a través de la reflexión, nos aproximan a lo más íntimo de nuestra propia y casi exclusiva naturaleza, el humanismo. Las reflexiones que nos brinda este libro, La medicina en vivo. Cuestiones filosóficas sobre la salud y la enfermedad, son una señal de madurez social que se dirige a uno de los factores clave donde el analista puede ser objeto de su propia experiencia. Favorecer la vida ya sea en su concepción, preservación o en su calidad, son competencia de principios que pueden ser arropados desde la perspectiva de la ética. El binomio salud-enfermedad está íntimamente ligado a la toma de decisiones donde lo correcto o lo incorrecto son conceptos que se vuelcan hacia lo tangible, pero que en ciertas condiciones los límites son muy sutiles y que por tanto son necesario fortalecerlos y definirlos. El análisis profundo presentado en los 13 capítulos que comprende este libro ayuda a defini",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.33064/uaa/978-607-8972-61-6",
+                "primaryField": "Medicine"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7239418176",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7239418176",
+                "doi": "https://doi.org/10.70577/x0rfnk72",
+                "title": "Epistemologías emergentes ante la transformación de la ciencia contemporánea",
+                "publicationDate": "2026-11-24",
+                "workType": "book",
+                "authors": [
+                  "Karina Marisol Pillajo Pila",
+                  "Rodolfo Marlon Mina Angulo",
+                  "Edisson Santiago Palate Labre",
+                  "Julio Alfredo Castillo Guillin",
+                  "Ronald Alberto Contento Castillo",
+                  "Pedro Luis Jacome–Estrella"
+                ],
+                "source": null,
+                "abstract": "Epistemologías emergentes ante la transformación de la ciencia contemporánea examina los principales cambios que están redefiniendo la manera de producir, validar, comunicar y comprender el conocimiento científico. La obra parte de la revisión de conceptos clásicos como objetividad, racionalidad, verdad, neutralidad y evidencia, para mostrar su desplazamiento hacia perspectivas que reconocen incertidumbre, complejidad, pluralidad y carácter situado de la investigación. A lo largo de seis capítulos se analizan las nuevas formas de producción y validación del saber, la ciencia abierta, la reproducibilidad, la transparencia, la colaboración y la participación ciudadana; así como la integración disciplinar, la transdisciplinariedad, los campos híbridos y el diálogo entre saberes científicos, locales y tradicionales. La obra también aborda el impacto de la digitalización, la inteligencia artificial, el big data, la automatización, los algoritmos y las plataformas digitales sobre la práctica científica. Asimismo, se examinan la reconfiguración de la autoridad científica, la confianza pública, la desinformación y las nuevas relaciones entre ciencia y sociedad. El recorrido culmina con las",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.70577/x0rfnk72",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7233639058",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7233639058",
+                "doi": null,
+                "title": "Economías para la transformación y la sostenibilidad de la vida. Economías sociales, solidarias y populares",
+                "publicationDate": "2023-01-01",
+                "workType": "book",
+                "authors": [
+                  "Paula Arzadun",
+                  "Rodolfo Pastore",
+                  "De Fino, Emanuel, editor"
+                ],
+                "source": "TEC repository (Technological Institute of Costa Rica)",
+                "abstract": "Instituto Tecnológico de Costa Rica. Escuela de Administración de Empresas, 2023",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7233639058",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W1902960892",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W1902960892",
+                "doi": null,
+                "title": "Sin garantías: trayectorias y problemáticas en estudios culturales",
+                "publicationDate": "2010-01-01",
+                "workType": "book",
+                "authors": [
+                  "Stuart Hall"
+                ],
+                "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+                "abstract": "Incluye artículos publicados durante varias décadas por Stuart Hall, que hacen referencia a la historia y característica de los estudios culturales y a la teoría política y cultural contemporánea. Contribuye a renovar el pensamiento teórico pero también a complejizarlo desde algunos de sus postulados básicos: la crítica al eurocentrismo, la radical opción transdisciplinaria, la profunda posición deconstrutivista, la apuesta por un pensamiento complejo y la necesidad de terminar posicionándose “sin garantías” ante lo que sucede.",
+                "citedByCount": 364,
+                "url": "https://openalex.org/W1902960892",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W2575684214",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2575684214",
+                "doi": null,
+                "title": "Análisis discursivo de los titulares de prensa sobre la inmigración marroquí (2007-2013)",
+                "publicationDate": "2016-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Iman Chaoudri"
+                ],
+                "source": "RUA, Repositorio Institucional de la Universidad de Alicante (Universidad de Alicante)",
+                "abstract": "Esta tesis nace con la intención de buscar entre los titulares de la prensa española sobre la inmigración marroquí un común denominador que nos permita caracterizar y definir en un marco general el discurso periodístico que predomina en la prensa. También de forma más profunda se buscarán los aspectos pragmalingüísticos con los que se construye cada uno de los titulares de nuestro corpus. Para seguir una metodología de análisis hemos hecho uso de estudios previos, así como de la clasificación de titulares establecida por Teun Van Dijk en 1999, que nos permitirá hacer una catalogación adecuada para nuestro posterior análisis global. También hacemos uso de múltiples recursos para un análisis más profundo, los cuales están explicados en el correspondiente apartado de la tesis. Tras realizar todo el análisis tenemos datos suficientes para catalogar cada uno de los diferentes diarios según el tipo de discurso que predomina y del que hacen uso en sus titulares. Con ello podemos predecir con bastante exactitud futuras líneas de discurso en este aspecto. También encontramos una categoría que sale de lo establecido y que vemos importante destacar por su discurso más humano y en concordia co",
+                "citedByCount": 4,
+                "url": "https://openalex.org/W2575684214",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "crossref:10.83910/explicum.662fac68",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.83910/explicum.662fac68",
+                "title": "Más allá del Softmax: la hiper-verdad neutrosófica y la incertidumbre de los modelos de lenguaje",
+                "publicationDate": "2026-10-27",
+                "workType": "posted-content",
+                "authors": [],
+                "source": null,
+                "abstract": "Descubre cómo los modelos de lenguaje pueden expresar más de lo que la lógica probabilística tradicional permite. En un experimento reciente, al permitir a los modelos declarar verdad, indeterminación y falsedad por separado, se observó un fenómeno llamado hiper-verdad. Este enfoque, basado en la lógica neutrosófica, desafía el colapso de incertidumbre que provoca la capa Softmax tradicional. Analizamos los resultados de 300 llamadas a modelos de OpenAI y cómo este método podría redefinir el manejo de la incertidumbre en inteligencia artificial.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.83910/explicum.662fac68",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.24275/uama.6743.9466",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24275/uama.6743.9466",
+                "title": "Evaluación de la respuesta estructural considerando la incertidumbre en los parámetros del suelo en los efectos de interacción dinámica suelo estructura",
+                "publicationDate": "2023-03-07",
+                "workType": "dissertation",
+                "authors": [
+                  "Sergio Rodríguez Magaña"
+                ],
+                "source": null,
+                "abstract": "Expressions to estimate the magnitude of the interval in which the change in the design spectrum ordinate fluctuate are proposed, considering the effects of inertial interaction due to the uncertainty in the dynamic properties of soil. These properties are obtained from cone penetration test (CPT) and geophysical test for the clays of the Valley of Mexico, with soil periods between 1.64 and 1.9 seconds. The influence of the variability on the dynamic properties of the site, necessary for the application of the Complementary Technical Standards of Mexico City for seismic design (NTC-DS, 2020), is assessed. The properties that have the greatest influence on the interaction factor are characterized by means of probability plots. These expressions are proposed to consider the uncertainty in the shear wave velocity (Vs) and are a function of the slenderness (He/Rh), soil layer thickness (Hs/Rh) and depth foundation (D/Rh) ratios, these take into account the branch of the design spectrum in which reinforced concrete, and steel structural systems are found, considering fixed-base.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24275/uama.6743.9466",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.6035/14021.2017.135365",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.6035/14021.2017.135365",
+                "title": "Modelos de comunicación actuales. Análisis de los Premios a la Eficacia (2010-2015)",
+                "publicationDate": "2020-02-05",
+                "workType": "dissertation",
+                "authors": [
+                  "Pablo Vázquez Cagiao"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.6035/14021.2017.135365",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.20868/upm.thesis.47470",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.20868/upm.thesis.47470",
+                "title": "Reducción de la incertidumbre de los modelos de distribución de especies con datos ecológicos y paleoecológicos.",
+                "publicationDate": "2017-08-30",
+                "workType": "dissertation",
+                "authors": [
+                  "Elena Moreno Amat"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.20868/upm.thesis.47470",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.30827/acfs.v40i0.886",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.30827/acfs.v40i0.886",
+                "title": "LA ESTRUCTURA FILOSÓFICA DE LOS MODELOS PROCEDIMENTALISTAS DE JUSTICIA: LOS MODELOS DE ‘ÉTICA DISCURSIVA’ DE JÜRGEN HABERMAS Y DE KARL-OTTO APEL",
+                "publicationDate": "2006-12-05",
+                "workType": "journal-article",
+                "authors": [
+                  "Juan Antonio Gómez García"
+                ],
+                "source": "Anales de la Cátedra Francisco Suárez",
+                "abstract": "Este trabajo trata de explicitar la comunidad estructural que, desde el punto de vista filosófico propio de una hermenéutica deudora del método de análisis de las estructuras de pensamiento desarrollado por André de Muralt, existe entre los modelos de ética discursiva de fundamentación y explicación de lo político (específicamente de lo justo), expresados en las posturas teóricas de Jürgen Habermas y de Karl-Otto Apel, y los modelos iusnaturalistas modernos. En última instancia, se pretende poner de manifiesto el estrecho vínculo filosófico existente entre ambos, con el objeto de clarificar la discusión filosófico-política y jurídica actual, donde estos modelos tienen una pujanza especial, para constatar finalmente que se trata de variaciones (más o menos sofisticadas) sobre un mismo tema, ya explicitado en la Modernidad.",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.30827/acfs.v40i0.886",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "El conocimiento científico debe modelarse como un sistema dinámico de interacciones en lugar de una colección de documentos independientes.",
+            "searchedAt": "2026-12-05T19:32:11.654Z",
+            "resultCount": 10,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W7172217231",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7172217231",
+                "doi": "https://doi.org/10.5281/zenodo.21763107",
+                "title": "Tratado de Ingeniería para un Motor Universal de Descubrimiento Científico Autónomo",
+                "publicationDate": "2026-08-02",
+                "workType": "article",
+                "authors": [
+                  "Fermin Ulaneo"
+                ],
+                "source": "Zenodo (CERN European Organization for Nuclear Research)",
+                "abstract": "Resumen La Ingeniería del Descubrimiento Científico Autónomo se define como la disciplina que estudia el diseño, análisis, validación e implementación de arquitecturas capaces de producir conocimiento científico nuevo mediante procesos integrados de representación formal del conocimiento, razonamiento lógico, inferencia matemática, simulación física, experimentación automatizada, aprendizaje continuo y validación epistemológica. Su objeto de estudio no es la inteligencia artificial, sino el proceso de producción de conocimiento científico verificable. Su unidad fundamental no es el algoritmo. Es el ciclo epistemológico completo. Su variable de interés no es la precisión. Es el incremento verificable del conocimiento humano. Palabras clave Ingeniería del Descubrimiento Científico Epistemología Computacional Arquitecturas Cognitivas Razonamiento Científico Conocimiento Formal Ingeniería Cognitiva Descubrimiento Automatizado Experimentación Autónoma Laboratorios Inteligentes Gemelos Digitales Representación del Conocimiento Grafos Científicos Inferencia Bayesiana Teoría de la Validación Optimización Científica Metaaprendizaje IA Científica Computación Científica Simulación Multiescala",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5281/zenodo.21763107",
+                "primaryField": "Computer Science"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W2126092243",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2126092243",
+                "doi": null,
+                "title": "Modelos de administración de redes heterogéneas de computadores: sistema de regeneración de nodos de red",
+                "publicationDate": "2001-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Francisco Maciá Pérez"
+                ],
+                "source": "RUA, Repositorio Institucional de la Universidad de Alicante (Universidad de Alicante)",
+                "abstract": "En esta tesis realizamos un estudio detallado sobre los problemas de administracion de sistemas informaticos y redes de computadores, centrandonos fundamentalmente en la regeneracion autonoma de dichos sistemas, con independencia de su naturaleza y de la de sus componentes, Todo ello mediante la obtencion de un sistema de regeneracion de nodos de red -lo que hemos convenido en denominar NRS- que se cumpla una serie de requisitos encaminados a conseguir un sistema que pueda adaptarse a configuraciones muy variadas. Hemos dividido el trabajo en cinco areas fundamentales: * Una revision del estado del arte sobre aspectos referentes a la gestion de sistemas informaticos y redes de comunicaciones. * Especificacion de un modelos de servicios de red generico que permite la integracion de los distintos servicios y aplicaciones y la gestion de las tecnologias que los sustentan. * El propio sistema de regeneracion de nodos, planteado como un sevicio mas, integrado en el modelo de gestion anterior. * Un sistema hardware/software acelerador de la plataforma propuesta. Se presenta un dispositivo fisico especifico capaza de albergar una version embebida de esa plataforma. * Un estudio sobre dive",
+                "citedByCount": 13,
+                "url": "https://openalex.org/W2126092243",
+                "primaryField": "Computer Science"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W1486332718",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W1486332718",
+                "doi": "https://doi.org/10.4995/thesis/10251/3442",
+                "title": "Propuesta de una arquitectura tolerante a fallos basada en agentes inteligentes para el control de un robot móvil",
+                "publicationDate": "2007-11-28",
+                "workType": "dissertation",
+                "authors": [
+                  "Maria Guadalupe Alexandres García"
+                ],
+                "source": "RiuNet (Universitat Politècnica de València)",
+                "abstract": "Este trabajo se centra en tolerar los fallos a nivel hardware y software en el sistema de control de un robot móvil, de tal manera que la supervisión, detección y recuperación de fallos se implementa independientemente al sistema de control y la plataforma en la que se desarrolla el robot. Esto se logra mediante el diseño de una arquitectura tolerante a fallos implementada con un Sistema Multiagente (MAS). Este sistema lo integran un grupo de agentes encargados de la detección y diagnóstico de fallos. La arquitectura tolerante a fallos está integrada por dos tipos de agentes principalmente los que se encargan de detectar y recuperar fallos a nivel de software (tareas) y los encargados de tolerar los fallos a nivel hardware (sensores, actuadores, memorias, controladores de red, microcontroladores, etc.). Estos agentes tolerantes a fallos ejecutan los mecanismos tolerantes a fallos de una manera muy simple haciendo acopio de una de sus características que es la intercomunicación y cooperación entre ellos, pudiendo así: detectar, aislar, reconfigurar y tratar de recuperar a un componente ante fallos (a nivel hardware y software) que se presenten durante el funcionamiento de robot. Par",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.4995/thesis/10251/3442",
+                "primaryField": "Computer Science"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W4417340148",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W4417340148",
+                "doi": "https://doi.org/10.54188/pcae/3",
+                "title": "La emoción: El eslabón ante el reto de la educación universal en el sistema media superior de la Universidad de Guadalajara",
+                "publicationDate": "2025-01-01",
+                "workType": "book-chapter",
+                "authors": [
+                  "Sandra Elizabeth Cobián Pozos"
+                ],
+                "source": "El Colegio de Morelos eBooks",
+                "abstract": "¿Cómo enseñar sistemas dinámicos? ¿Qué aspectos se deben tomar en cuenta para la enseñanza de la lengua, la literatura y las matemáticas? ¿La emoción ayuda a fomentar la inclusión en el aula? ¿Qué lecturas se pueden fomentar a las infancias en condición de vulnerabilidad? ¿Las fake news ayudan a desarrollar el pensamiento crítico? ¿Pedagogía o andragogía? ¿Cuál es la función del docente en la enseñanza aprendizaje a nivel superior actualmente? ¿De políticas públicas a prácticas pedagógicas feministas? ¿Qué son las pedagogías activas? Estas preguntas reflejan el contenido de este libro, en el que se exponen diversas reflexiones acerca de la educación actual, como las políticas públicas, la filosofía, la cognición, la etnología, la tecnología, la enseñanza y la pedagogía. Cada capítulo no solo abona a la investigación sobre uno de los temas de urgencia global como lo es la calidad educativa, considerada uno de los Objetivos de Desarrollo Sostenible de la agenda 2030, sino que además propone acercamientos, resultados, experiencias pedagógicas y de enseñanza diversas en pro de una educación alternativa, nueva y actual, tanto en el nivel básico como en el medio superior y superior.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.54188/pcae/3",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W2990116046",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2990116046",
+                "doi": null,
+                "title": "Optimización de la tasa de producción de un proceso de fabricación de una empresa maderera mediante simulación de eventos discretos",
+                "publicationDate": "2018-07-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Tutor Roca",
+                  "Santiago José"
+                ],
+                "source": "RUC (Universidade Da Coruña)",
+                "abstract": "Resumen: En el presente trabajo se lleva a cabo el estudio y la simulación de un proceso de fabricación de una empresa maderera mediante simulación de eventos discretos (DES). Para ello y, en primer lugar, se ha diseñado el diagrama de flujo correspondiente al proceso de fabricación. A continuación, se ha realizado una recopilación de los diversos datos y parámetros que caracterizan el sistema, introduciéndolos posteriormente en un software de simulación de eventos discretos, ExtendSim. Una vez implementado el modelo en dicho programa, se desarrollan y se estudian los distintos escenarios para determinar cuál de ellos es más productivo además de detectar y aliviar los cuellos de botella del proceso, aumentando, por tanto, la productividad final. Por último, para la consecución de tal fin, se han efectuado experimentaciones con los diferentes modelos obtenidos, así como un análisis de los resultados de los mismos. Se trata de un caso real en colaboración con la empresa Asimov Efficiency S.L.",
+                "citedByCount": 1,
+                "url": "https://openalex.org/W2990116046",
+                "primaryField": "Decision Sciences"
+              },
+              {
+                "recordId": "crossref:10.4995/thesis/10251/35191",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.4995/thesis/10251/35191",
+                "title": "Desarrollo de un Modelo Dinámico Reducido de un Sistema de Refrigeración Industrial basado en el Ciclo de Compresión de Vapor",
+                "publicationDate": "2015-09-24",
+                "workType": "dissertation",
+                "authors": [
+                  "VÍCTOR MILIÁN SÁNCHEZ"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 3,
+                "url": "https://doi.org/10.4995/thesis/10251/35191",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.28998/rexd.v22.18176",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.28998/rexd.v22.18176",
+                "title": "GESTÃO DO CONHECIMENTO CIENTÍFICO NO SISTEMA PENITENCIÁRIO DE ALAGOAS: UMA PROPOSTA DE OBSERVATÓRIO DE POLÍTICAS PENAIS",
+                "publicationDate": "2025-08-29",
+                "workType": "journal-article",
+                "authors": [
+                  "FABIANA MARIA SANTOS PROCÓPIO",
+                  "ANDREW BEHEREGARAI FINGER"
+                ],
+                "source": "REVISTA ELETRÔNICA EXTENSÃO EM DEBATE",
+                "abstract": "O objetivo deste estudo consiste em propor um modelo de observatório para gestão do conhecimento proveniente de pesquisas científicas desenvolvidas no sistema penitenciário, a ser implantado em uma escola de administração penitenciária, sendo, porém, aplicável a organizações similares. Para tanto, foi realizada uma pesquisa descritiva, de abordagem qualitativa, com método de estudo de caso, levantamento bibliográfico e documental. Os resultados indicam que o modelo de Observatório Científico proposto por Farias e Maia (2020) pode ser aplicado na administração penitenciária, tornando-se uma estratégia, técnica e política, apta a contribuir de forma significativa para a GC de evidências científicas e, também, aproximação com as IES e popularização da ciência, atuando como balizador na efetivação das políticas públicas penais.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.28998/rexd.v22.18176",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.20868/upm.thesis.28993",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.20868/upm.thesis.28993",
+                "title": "Desarrollo de un sistema basado en el conocimiento para la definición de líneas de montaje aeronáuticas en la fase conceptual : Aplicación a una aeroestructura aeronáutica",
+                "publicationDate": "2022-10-10",
+                "workType": "dissertation",
+                "authors": [
+                  "Fernando Más Morate"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.20868/upm.thesis.28993",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.14201/gredos.140417",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.14201/gredos.140417",
+                "title": "La reflexión docente como estrategia para adquirir conocimiento práctico: interacciones de supervisión en el Prácticum",
+                "publicationDate": "2019-12-13",
+                "workType": "dissertation",
+                "authors": [
+                  "Raquel Gómez Sánchez"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.14201/gredos.140417",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.3145/epi.2007.nov.09",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.3145/epi.2007.nov.09",
+                "title": "Aplicación de un nuevo sistema de indización en una colección de recursos especializados en ciencias de la educación",
+                "publicationDate": "2007-01-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Mariòngels Granados",
+                  "Anna Nicolau"
+                ],
+                "source": "El Profesional de la Informacion",
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.3145/epi.2007.nov.09",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -4490,6 +5104,598 @@
           "suggested_angle": "La transición de asistentes de juego basados en la nube y visión artificial hacia agentes locales integrados directamente en el motor del juego para mayor eficiencia y precisión.",
           "confidence": "high"
         }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-05T19:32:33.539Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "El asistente reduce los costes de consulta al ejecutarse localmente en el dispositivo.",
+            "searchedAt": "2026-12-05T19:32:21.996Z",
+            "resultCount": 10,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W2597082512",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2597082512",
+                "doi": null,
+                "title": "EL IMPACTO DEL USO DE DISPOSITIVOS POWER LINE COMUNICATION EN LA MEJORA DE LAS LABORES ACADÉMICAS Y ADMINISTRATIVAS DEL CETPRO SAN LUIS GONZAGA EN EL 2014",
+                "publicationDate": "2016-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Jhon Harold Carmelo Moreno",
+                  "Jhayson Ceyer Diaz Cordova"
+                ],
+                "source": "Repositorio Institucional Universidad de Huanuco",
+                "abstract": "El propósito del presente estudio fue investigar y comprobar la implementación y uso de los dispositivos Power Line Comunications en la mejora de las actividades administrativas y académicas del CETPRO San Luis Gonzaga. La metodología que se empleó en la investigación corresponde a un enfoque cuantitativo, el tipo de investigación es aplicativo, de nivel explicativo y el diseño de investigación es cuasi experimental y el diseño es de pre y post evaluación. El tamaño de la muestra está compuesta por 15 trabajadores del CETPRO San Luis Gonzaga, se obtuvo la muestra de forma no aleatoria, e intencional, escogiendo a los 15 trabajadores que conforman la plana docente y administrativa de los cuales: 12 trabajadores formaron son docentes, y 03 administrativos. Para el recojo de los datos se utilizaron el cuestionario de encuesta. Los resultados fueron procesados mediante el paquete estadístico SPSS. Se concluye a nivel global, una influencia muy favorable del uso de los dispositivos Power Line Comunications en la mejora de las labores académicas mas no las administrativas, se evidencia que la mejora radica en las labores académicas ya que en esta se hace el mayor uso de la red de datos d",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W2597082512",
+                "primaryField": "Engineering"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7113489160",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7113489160",
+                "doi": null,
+                "title": "Desarrollo e integración de un sistema basado en IA, para la consulta de información en el sector asegurador",
+                "publicationDate": "2025-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Cubino Cubino, Hugo"
+                ],
+                "source": "UVaDOC UVaDOC University of Valladolid Documentary Repository (University of Valladolid)",
+                "abstract": "Motivación: Durante unas prácticas en una entidad tecnológica del sector asegurador, se evidenció el retraso digital en la gestión documental, caracterizada por procesos manuales, lentos y propensos a errores, lo que motivó la búsqueda de soluciones inteligentes que mejoren la eficiencia y precisión en la consulta de información. Objetivo: Diseñar, desarrollar e integrar un sistema basado en inteligencia artificial, utilizando la técnica de Generación Aumentada por Recuperación (RAG), que permita realizar consultas precisas y en lenguaje natural sobre documentación técnica aseguradora. Tareas: El proyecto ha implicado la planificación y análisis del problema, la investigación de tecnologías RAG, el diseño arquitectónico del sistema en microservicios, el desarrollo de una API REST con backend FastAPI y frontend React, la integración de modelos de lenguaje y bases vectoriales (FAISS), y la implementación de funcionalidades de consulta y gestión documental con pruebas comparativas. Resultados: El sistema desarrollado permite realizar consultas semánticas rápidas y fiables, demostrando un rendimiento superior en precisión, trazabilidad y tiempo de respuesta frente a métodos tradicional",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7113489160",
+                "primaryField": "Computer Science"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7225517171",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7225517171",
+                "doi": null,
+                "title": "Nova: diseño e implementación de un asistente doméstico por control de voz con integración de inteligencia artificial conversacional y dispositivos inteligentes",
+                "publicationDate": "2026-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Joel Oscar Martín Gutiérrez"
+                ],
+                "source": "RIULL (Universidad de La Laguna)",
+                "abstract": "La inteligencia artificial es uno de los campos que más rápidamente ha evolucionado en los últimos años, suponiendo una revolución para muchos aspectos de la vida en un corto espacio de tiempo. Han pasado de ser inicialmente herramientas experimentales a los motores de una nueva revolución tecnológica con aún grandes posibilidades desconocidas por delante. En este trabajo de fin de grado se plantea unir dos campos que están en plena expansión: el IoT (Internet of Things) y el PLN (Procesamiento de Lenguaje Natural), con el uso de la inteligencia artificial como elemento integrador para darle un grado más de complejidad. A pesar del auge que ha tenido la domótica, los asistentes comerciales con dispositivos como Alexa o Google Home, siguen teniendo limitaciones importantes a la hora de comprender órdenes de un cierto orden de complejidad, y es que estas están fuertemente limitadas debido a que no son herramientas inteligentes como tal. El objetivo principal de este proyecto es el diseño y desarrollo de un asistente virtual inteligente capaz de gestionar elementos del hogar mediante voz, integrando la potencia de los nuevos modelos de IA de ejecución local para ofrecer una experienci",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7225517171",
+                "primaryField": "Engineering"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W4221001977",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W4221001977",
+                "doi": "https://doi.org/10.4995/thesis/10251/181492",
+                "title": "Especificación y desarrollo de una pasarela física y virtual para interoperabilidad de dispositivos heterogéneos en el ámbito de Internet de las Cosas",
+                "publicationDate": "2022-02-18",
+                "workType": "dissertation",
+                "authors": [
+                  "Eneko Olivares Gorriti"
+                ],
+                "source": "RiuNet (Universitat Politècnica de València)",
+                "abstract": "[EN] In recent years, the Internet of Things (``IoT\") has evolved from being simply an academic concept, built around communication protocols and devices, to an ecosystem with industrial and business applications with unprecedented technological and social implications. Thanks to new emerging wireless access networks, improved sensors and embedded systems with increasingly efficient and inexpensive processors, a large number of objects (both in our daily lives and in industrial systems and processes) are interconnected with each other, moving information from the physical world to Internet applications and services. Through IoT gateways, devices that interact with the physical world are able to connect to communication networks and exchange information. There are several challenges that gateways must face in their role within the Internet of Things, including scalability, security, device management and, recently, interoperability. The lack of interoperability between devices causes major technological and business problems, such as the impossibility of connecting non-interoperable IoT devices to heterogeneous IoT platforms, the impossibility of developing IoT applications that exp",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.4995/thesis/10251/181492",
+                "primaryField": "Computer Science"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7167653978",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7167653978",
+                "doi": null,
+                "title": "Asistente de concentración impulsado por inteligencia artificial para estudiantes universitarios",
+                "publicationDate": "2024-11-29",
+                "workType": "dissertation",
+                "authors": [
+                  "Gonzalo Guaimas"
+                ],
+                "source": "Repositorio Institucional UCASAL",
+                "abstract": "En los últimos años, se observó un creciente uso de las redes sociales entre los jóvenes. Ha emergido como una actividad de ocio significativa, que conduce a una distracción en todo momento del día. Este proyecto se enfoca particularmente en las distracciones causadas por el teléfono celular en las sesiones de estudio de alumnos universitarios. Las constantes alertas de notificaciones del dispositivo celular conllevan a la revisión de las mismas todo el tiempo, esto se asemeja a un comportamiento adictivo, consumiendo e interrumpiendo la concentración del estudiante. Estos nuevos hábitos impactan en la productividad o rendimiento académico de los jóvenes estudiantes, sin lugar a duda. Este trabajo busca desarrollar una aplicación que funcione como herramienta para mejorar la concentración del estudiante en sus sesiones de estudio marcada por la técnica Pomodoro, y además, la misma podrá detectar diferentes estados de la concentración del estudiante, por lo que se hará uso de la inteligencia artificial, la cual podrá detectar, por medio de la cámara web si el individuo se encuentra concentrado, desconcentrado o usando el celular. De esta manera, se obtendrá un seguimiento de la conc",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7167653978",
+                "primaryField": "Decision Sciences"
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctt1w76t1t.13",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctt1w76t1t.13",
+                "title": "El interés general versus el interés particular en los conflictos ambientales y la consulta previa",
+                "publicationDate": "2017-10-27",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "De la consulta previa al consentimiento libre, previo e informado a pueblos indígenas en Colombia",
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.2307/j.ctt1w76t1t.13",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.4272/978-84-9745-200-7.ch6",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.4272/978-84-9745-200-7.ch6",
+                "title": "Los sistemas de costes tradicionales y el lean manufacturing",
+                "publicationDate": "2011-01-19",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "La gestion de costes en Lean Manufacturing. Como evaluar las mejoras en costes en un sistema Lean",
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.4272/978-84-9745-200-7.ch6",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.5821/dissertation-2117-95017",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.5821/dissertation-2117-95017",
+                "title": "Contribución al estudio del efecto de la alta velocidad en el consumo de energia y en los costes de explotación del ferrocarril",
+                "publicationDate": "2023-09-27",
+                "workType": "dissertation",
+                "authors": [
+                  "Alberto García Álvarez"
+                ],
+                "source": null,
+                "abstract": "The thesis analyses the effect of an increase in speed on energy consumption, pollutant emissions and railway operating costs. Besides focusing on the direct consequences of speed variation, the analysis also considers the effects of the shift from the conventional railway system to the high-speed system. This change from one system to another is a far-reaching one, as speed is just one of many highly influential parameters that undergo substantial alterations (characteristics of the trains, curve radii, gradients, speed profile, signalling, etc.). Each of the two focal points of the study is given a certain methodological autonomy through the inclusion of its own state of the art (which is presented as the problem is discussed and analysed) and its specific development and modelling. The common aspects are tackled in a preliminary conceptual chapter on high speed and its economic and social effects, and are simultaneously illustrated with reference to example cases. The final sections are devoted to conclusions, future lines of research, and the bibliography. A down-top methodology is used for the analysis in question, based on the events or physical inducers that produce the cons",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5821/dissertation-2117-95017",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.59590/upsjb/fcs.enferm/tesis/5020",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.59590/upsjb/fcs.enferm/tesis/5020",
+                "title": "Actitud de los familiares sobre el cuidado en el hogar de pacientes con esquizofrenia consulta externa adultos en el Hospital Hermilio Valdizán diciembre 2022",
+                "publicationDate": "2025-11-19",
+                "workType": "dissertation",
+                "authors": [
+                  "Cecilia Micaela Aguirre Giron"
+                ],
+                "source": null,
+                "abstract": "Introducción: La esquizofrenia es un trastorno mental que se caracteriza por lo cambios en el ámbito cognitivo, perceptivo, emocional y conductualde quienes la padecen y por lo cual requerirán de apoyo y cuidado tanto familiar como de profesionales de la salud. La presente investigación tiene como Objetivo: Determinar la actitud de los familiares hacia el cuidado en el hogar de pacientes con esquizofrenia. Metodología: estudio de enfoque cuantitativo, método descriptivo, de corte transversal. La población estuvo conformada por 40 familiares cuidadores de pacientes esquizofrénicos; por lo tanto, en este estudio deinvestigación se utiliza la técnica de la encuesta y como instrumento el cuestionario Escala tipo Likert, siendo aplicado previo consentimiento informado. Resultados: Los familiares cuidadores de pacientes con esquizofrenia en el hogar en su mayoría tienen edades entre 41 a 59 años 35%, género femenino 67%, parentesco con el paciente mamá 37,5% y grado de instrucción nivel secundaria 55%. En cuanto a la Actitud del Familiar Cuidador se halló que: hay actitud favorable 52% y actitud no favorable 48%. Según la dimensión Cognitivo tienen actitud favorable 58% y actitud no favo",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.59590/upsjb/fcs.enferm/tesis/5020",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv1cfthq0.15",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv1cfthq0.15",
+                "title": "El dispositivo",
+                "publicationDate": "2020-09-17",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Baúl de juegos internacional",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctv1cfthq0.15",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "La arquitectura de agentes permite mejorar la precisión mediante la iteración entre planificación y consulta de herramientas.",
+            "searchedAt": "2026-12-05T19:32:30.901Z",
+            "resultCount": 10,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W7224315250",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7224315250",
+                "doi": "https://doi.org/10.65011/prismaods.v5.i5.377",
+                "title": "El Futuro de la Arquitectura Actual, en la Era de la Inteligencia Artificial (IA)",
+                "publicationDate": "2026-10-26",
+                "workType": "article",
+                "authors": [
+                  "Marbella Galarza Bautista",
+                  "Randy Soto Alarcón",
+                  "Francisco Omar Lagarda-García",
+                  "Vicente Rendón Hidalgo",
+                  "María del Rosario Dolores-Mijangos"
+                ],
+                "source": "Prisma ODS Revista Multidisciplinaria sobre Desarrollo Sostenible",
+                "abstract": "La Inteligencia Artificial (IA) generativa se ha convertido en una herramienta que ha revolucionado la industria creativa, incluida la arquitectura, al ofrecer nuevas posibilidades para la generación de arte, diseño y contenido con la menor intervención humana. En este contexto, el presente artículo analiza la integración de la IA generativa en la arquitectura actual con los retos que plantea en torno a la autoría, originalidad, valor artístico, propiedad intelectual y autenticidad. De igual forma aborda los desafíos que han surgido en el entorno actual y como se pueden resolver bajo un entorno profesional que un arquitecto lleva a cabo en su día a día. En este sentido, resulta importante considerar que la integración de la IA generativa dentro de la arquitectura no solamente implica una transformación en las herramientas utilizadas para diseñar, sino también una modificación en la manera en que se entiende el proceso creativo y profesional. La investigación se desarrolló bajo un enfoque cualitativo, mediante una revisión documental de literatura académica especializada, organizada y analizada a partir de categorías relacionadas con el impacto técnico, creativo y ético de estas tec",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.65011/prismaods.v5.i5.377",
+                "primaryField": "Engineering"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W1556524050",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W1556524050",
+                "doi": "https://doi.org/10.31428/10317/1022",
+                "title": "Métodos para la comparación de alternativas mediante un Sistema de Ayuda a la Decisión SAD y “Soft Computing\"",
+                "publicationDate": "2009-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "María Socorro García-Cascales"
+                ],
+                "source": "Digital Repository (Polytechnic University of Cartagena)",
+                "abstract": "[ENG] The process of solving problems that making a project supposes is divided into two essential parts: the creative problem which poses the need to find solutions, and the problem of evaluation and decision making which implies the need to choose from all the solutions generated, the optimum option, or that which best satisfies the objectives. In many situations, human beings must make decisions. Those people who must accept the responsibility of taking difficult decisions with consequences that will influence the project or the organization they belong to or manage, are subjected to professional and emotional stresses. These difficult decisions are characterised by observing opposing interests having elements of uncertainty, involving different people in the decision or possessing elements which are difficult to value. Since 1965 when Lofti Zadeh introduced the “fuzzy” concept which permitted an element to belong to a set in a gradual way, and not in an absolute way as classical set theory established, that is to say, admitting belonging valued in the interval [0,1] instead of in the set , the applications and developments based on this simple concept have evolved to such an ex",
+                "citedByCount": 62,
+                "url": "https://doi.org/10.31428/10317/1022",
+                "primaryField": "Decision Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7215290281",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7215290281",
+                "doi": null,
+                "title": "Diseño e implementación de arquitecturas basadas en agentes LLM para la planificación de trayectorias de drones en lenguaje natural",
+                "publicationDate": "2026-07-21",
+                "workType": "dissertation",
+                "authors": [
+                  "Pablo Fernández Barrera"
+                ],
+                "source": "Archivo Digital UPM (Universidad Politécnica de Madrid)",
+                "abstract": "The integration of Large Language Models (LLMs) into robotic platforms has marked a paradigma shift in Imman-robot interaction, moving from rigid, command-based programming toward intuitive, semantic-driven mission planning. However, the translation of bighlevel human intent into precise, deterministic flight trajectories remains a critical challenge due to the stochastic nature of probabilistic language generation and the complexity of spatial reasoning in three-dimensional environments. m the present study, the capabilities of LLMs to function as autonomous high-level planners for Unmanned Aerial Systems (UAS) are analyzed. We propose a framework that bridges the gap between natural language and the robotic control layer, specifically leveraging the ROS? middleware and the Aerostack? software stack. This is achieved through a comparative analysis of three distinet architectural paradigms: direct zero- shot generation, tool-angmented agentic workflows for deterministic code synthesis, and decoupled hierarchical planning. Ey implementing a Model Context Protocol (MCP) server for lfeeyele automation and a multimodal “LLM-as-a-Judge” feedback loop for visual validation, we test the s",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7215290281",
+                "primaryField": "Computer Science"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W3046372299",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W3046372299",
+                "doi": null,
+                "title": "Simulación de planificación de acciones en vehículos aéreos no tripulados aplicados a la ganadería de precisión",
+                "publicationDate": "2019-04-25",
+                "workType": "dissertation",
+                "authors": [
+                  "Miguel García Serrano"
+                ],
+                "source": "Archivo Digital UPM (Universidad Politécnica de Madrid)",
+                "abstract": "El creciente aumento de la población se traduce en una creciente demanda alimenticia que se debe suplir. Esto exige que se busquen nuevas técnicas que permitan generar una mayor producción de alimentos. Desde hace décadas se emplea la tecnología para mejorar los cultivos haciéndolos más eficientes, como sistemas automáticos de fertilización y riego, o en las explotaciones ganaderas, como granjas automáticas lecheras, donde la leche se extrae de las vacas sin que ninguna persona tenga que intervenir. Con el avance producido en los últimos años en el área de la telecomunicación y con el abaratamiento de determinados servicios, hardware y software, se ha hecho posible emplear tecnologías en sectores económicos de distinto tipo en los que hace un par de décadas era impensable. Tal es el caso del sector agropecuario, en el que en los últimos años se ha hecho común el uso de la tecnología GPS, sensores de humedad, térmicos, incluso sistemas autónomos para el control de la maquinaria de los cultivos y de las explotaciones ganaderas. Por otro lado, debido a la proliferación de los vehículos aéreos no tripulados (VANT), o UAVs por sus siglas en inglés (Unmanned Aerial Vehicles), también con",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W3046372299",
+                "primaryField": "Agricultural and Biological Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7161713919",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7161713919",
+                "doi": "https://doi.org/10.35537/10915/194710",
+                "title": "Modelización y simulación basada en agentes aplicada a la arquitectura de entrada/salida de los computadores paralelos",
+                "publicationDate": "2026-03-20",
+                "workType": "dissertation",
+                "authors": [
+                  "Diego Encinas"
+                ],
+                "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+                "abstract": "Los sistemas de Computación de Altas Prestaciones (HPC, High Performance Computing) han incrementado significativamente su capacidad de cómputo, pero el Sistema de Entrada/Salida no ha evolucionado al mismo ritmo. Para reducir esta brecha, estos sistemas emplean redes de alta velocidad y sistemas de almacenamiento diseñados para Entrada/Salida (E/S) paralela. Pero su administración depende de una pila de software encargada de organizar los distintos módulos de la arquitectura, lo que introduce complejidad debido a la interacción entre el hardware y el software de E/S. Para optimizar esta interacción, es fundamental evaluar el rendimiento del sistema bajo distintas configuraciones. Esto permite, por ejemplo, ajustar la relación entre nodos de cómputo y servidores de datos o determinar el tamaño óptimo de fragmentación de archivos. Sin embargo, realizar pruebas en sistemas en producción presenta desafíos, como restricciones de acceso y limitaciones de hardware. En este contexto, disponer de una herramienta que permita estimar el comportamiento del sistema en distintos escenarios resulta clave. La modelización y la simulación son estrategias efectivas para predecir el impacto de difer",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.35537/10915/194710",
+                "primaryField": "Decision Sciences"
+              },
+              {
+                "recordId": "crossref:10.32991/2237-2717.2025v15i1.p369-384",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.32991/2237-2717.2025v15i1.p369-384",
+                "title": "¿Agentes o Herramientas? Una Reflexión sobre la Posición Histórica de los Perros durante la Colonización de la Patagonia Austral (1870-1940)",
+                "publicationDate": "2025-03-14",
+                "workType": "journal-article",
+                "authors": [
+                  "Ricardo Morales"
+                ],
+                "source": "Historia Ambiental Latinoamericana y Caribeña (HALAC) revista de la Solcha",
+                "abstract": "The purpose of the following essay is to reflect on the role of dogs (Canis Familiaris) as key actors during the colonization process of southern Patagonia between the late 19th and early 20th centuries. According to the settlers themselves, dogs were a fundamental support in consolidating the effective occupation of this territory. Primarily used in tasks related to estancias, dogs were a substantial part of the work of shepherds, collaborating during the territorial domination proposed by the new occupants. The appearance of dogs in the regional historiography of southern Patagonia situates them as an accessory tool within the repertoire of colonial artifacts used. However, a review from Animal Studies allows us to understand dogs as protagonists of the southern colonization, as their behavior facilitated the colonization process. Nevertheless, elevating the figure of shepherd dogs as historical actors raises different theoretical and methodological questions. To what extent is it possible to talk about the non-human role? How to determine the agency of this species? What can dogs transmit about the transformation of the southern Patagonian territory? What type of records provide",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.32991/2237-2717.2025v15i1.p369-384",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.19083/tesis/654979",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.19083/tesis/654979",
+                "title": "Propuesta de un proceso de Planeamiento, Ejecución y Control de la Producción mediante herramientas de gestión por procesos con la finalidad de mejorar la productividad de las mypes del sector de uvas de mesa en la provincia de Ica",
+                "publicationDate": "2022-08-02",
+                "workType": "dissertation",
+                "authors": [
+                  "Juan Jose Sebastian Carranza Duran",
+                  "Yordi Heyse Cabrera Barrios"
+                ],
+                "source": null,
+                "abstract": "El crecimiento económico disminuye el nivel de pobreza de un país. En Perú, la mayor concentración de empresas son mypes que generan empleabilidad en la población. Las mypes agrícolas enfrentan un gran problema que es la baja productividad. El sector de uvas en el Perú ha tenido un gran desarrollo en los indicadores como la producción y el área cosechada, pero el rendimiento es menor que otros países. Por ello, es fundamental realizar el diagnóstico respectivo para identificar las causas del problema de la zona. El diagnóstico se logró mediante entrevistas a profundidad a 53 productores de uvas en la provincia de Ica. En los primeros resultados se encontró que las actividades de producción se realizan en base a las experiencias que adquirieron de sus ancestros, lo que genera una baja productividad. Además, se tuvo que identificar los factores que afectan a 3 procesos relacionados con la gestión de calidad, planeamiento y control de la producción, y la gestión logística. La presente investigación propone diseñar un proceso de planeamiento, ejecución y control de la producción mediante las herramientas de gestión por procesos con la finalidad de incrementar la productividad de uvas e",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.19083/tesis/654979",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.30827/digibug.64819",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.30827/digibug.64819",
+                "title": "Mejora de aspectos de la calidad de vida mediante la Planificación Centrada en la Persona (PCP)",
+                "publicationDate": "2020-12-16",
+                "workType": "dissertation",
+                "authors": [
+                  "Desirée Guerrero Moreno"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.30827/digibug.64819",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.12795/jdu.2018.i01.70",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.12795/jdu.2018.i01.70",
+                "title": "¿Cómo mejorar los resultados de pruebas obje-tivas en ingeniería? ¿cómo mejorar el análisis y la relación entre conceptos de arquitectura? Dos ciclos de mejora docente",
+                "publicationDate": "2018",
+                "workType": "journal-article",
+                "authors": [
+                  "Jose Adolfo Herrera Martin"
+                ],
+                "source": "JORNADAS DE FORMACIÓN E INNOVACIÓN DOCENTE DEL PROFESORADO",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.12795/jdu.2018.i01.70",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.37774/9789275329283",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.37774/9789275329283",
+                "title": "Lista de verificación para la planificación de la preparación frente a pandemias causadas por agentes patógenos respiratorios",
+                "publicationDate": "2024",
+                "workType": "edited-book",
+                "authors": [],
+                "source": null,
+                "abstract": "Esta lista de verificación es una herramienta operativa diseñada para ayudar a las autoridades nacionales a elaborar o revisar los planes nacionales de preparación ante pandemias causadas por patógenos respiratorios, incluidos la gripe y los coronavirus. Presenta acciones prioritarias que los países pueden implementar de inmediato para mejorar su preparación ante una pandemia. La herramienta está alineada con la iniciativa de Preparación y Resiliencia frente a Amenazas Emergentes (PRET) y su enfoque innovador para mejorar la preparación ante emergencias de salud pública. El Módulo 1 de PRET, centrado en patógenos respiratorios, ofrece una herramienta esencial para que los países desarrollen o actualicen sus planes nacionales, reconociendo que los sistemas y capacidades establecidos para un patógeno pueden aplicarse a otros con modos de transmisión similares. Este enfoque multisectorial e integrado, promovido por la iniciativa PRET, incorpora las lecciones aprendidas de la pandemia de COVID-19 y otras emergencias recientes. Además, la lista destaca la importancia de la equidad y la inclusión, garantizando que los enfoques de preparación abarcan a toda la sociedad y estén alineados c",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.37774/9789275329283",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "El uso de documentación de desarrolladores ofrece una alternativa más fiable que las fuentes comunitarias no verificadas.",
+            "searchedAt": "2026-12-05T19:32:31.992Z",
+            "resultCount": 10,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W2530629921",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2530629921",
+                "doi": null,
+                "title": "Metodología para la documentación del patrimonio cultural edificado de la ciudad de Cuenca",
+                "publicationDate": "2016-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Segarra Narváez",
+                  "Maria Elena Veronica"
+                ],
+                "source": "Repositorio Institucional (Universidad de Cuenca)",
+                "abstract": "A fin de mantener viva la herencia de la arquitectura de nuestra ciudad, es innegable la importancia de documentar la información obtenida durante una intervención en el patrimonio edificado. En una época en donde prima la optimización de los recursos tanto humanos como económicos es necesario tener una mirada holística que permita aprovechar de la mejor manera las técnicas y sistemas disponibles para la documentación patrimonial. El problema relacionado con la pérdida y falta de organización de la informaciónpatrimonial, en donde se carece de protocolos establecidos para la creación, almacenamiento y difusión; genera la necesidad de que actores públicos y privados encargados de la conservación y gestiónpatrimonial, cuenten con una guía para los procesos de documentación del patrimonio edificado. Esta tesis, por lo tanto, tiene como propósito integrar los procesos de documentación y conservación patrimonial a través del diseño de una metodología para la documentación del patrimonio edificado de la ciudad de Cuenca, que permita de una manera sencilla y ordenada, almacenar y utilizar la información que se genera durante las intervenciones patrimoniales sin dejar de lado, el antes y d",
+                "citedByCount": 2,
+                "url": "https://openalex.org/W2530629921",
+                "primaryField": "Arts and Humanities"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7134095385",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7134095385",
+                "doi": null,
+                "title": "Estrategias de periodismo digital de Manuela Camacho en TikTok para defensa de la mujer en el Perú en el 2024",
+                "publicationDate": "2025-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Ericka Ibett Yaringaño Aricutipa"
+                ],
+                "source": "Repositorio Institucional USIL (Universidad San Ignacio de Loyola)",
+                "abstract": "En los últimos años el periodismo ha evolucionado y ahora tiene nuevas herramientas digitales gracias a la tecnología. Ya no estamos frente al periodismo tradicional ni solo digital, que abrió nuevos campos como los sitios web, blogs periodísticos, portales, etc. Ahora estamos frente a una nueva realidad donde las redes sociales se han vuelto plataformas para difundir noticias, logrando que exista una gran variedad de contenido periodístico móvil. En esta investigación hablaremos sobre el caso de la periodista Manuela Camacho y su cuenta de TikTok @manuela_camacho, dónde difunde contenido de noticias por medio de esta red social. El objetivo general es analizar las estrategias de periodismo digital de @manuela_camacho para la defensa de la mujer en el Perú en el 2024. La metodología es de enfoque cualitativo permitirá explorar y explicar el fenómeno, a través de la recolección y análisis de datos no cuantitativos. De método estudio de caso. El diseño de la investigación es descriptivo y para la recolección de datos se utilizó los instrumentos de análisis de contenido y entrevistas a expertos. Los principales resultados que se encontraron son que Manuela Camacho es una periodista di",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7134095385",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7135318040",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7135318040",
+                "doi": null,
+                "title": "Aplicaciones móviles de salud en el envejecimiento saludable de adultos mayores en el marco de atención primaria",
+                "publicationDate": "2024-05-17",
+                "workType": "dissertation",
+                "authors": [
+                  "Rebeca Rosales Sáenz"
+                ],
+                "source": "Investigative News in Education (Universidad de Costa Rica)",
+                "abstract": "En la era de la tecnología móvil y el envejecimiento de la población, la atención primaria de salud enfrenta desafíos para promover el envejecimiento saludable en los adultos mayores. Las aplicaciones móviles de salud, herramientas prometedoras en un mundo digitalizado, pueden ayudar a superar estos desafíos. El presente estudio se centra en la evaluación de las aplicaciones móviles de salud diseñadas para abordar las necesidades de salud específicas de esta población que se encuentra en crecimiento rápido y constante. A través de una revisión sistemática exhaustiva de estudios internacionales y nacionales, se analizará la efectividad y el beneficio del uso de estas aplicaciones en la promoción del envejecimiento saludable. Además, se explorará la posibilidad de adaptar y hacer uso de estas tecnologías en el contexto de la atención primaria de Costa Rica, con los recursos con los que cuenta el Sistema Nacional de Salud actualmente.",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7135318040",
+                "primaryField": "Health Professions"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7122352445",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7122352445",
+                "doi": null,
+                "title": "Estudio de la viabilidad técnica y económica de una aplicación móvil para la gestión de residuos en una smart city",
+                "publicationDate": "2025-10-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Tatiana Brunoldi Pérez"
+                ],
+                "source": "Repositorio Institucional de la Universidad de Málaga (University of Málaga)",
+                "abstract": "Este TFG analiza la viabilidad técnica y económica de una aplicación móvil diseñada para mejorar la gestión de residuos en una smart city, con el objetivo de promover su reducción y correcta segregación mediante el modelo de pago por generación (PxG). El proyecto se enmarca en el contexto normativo de la Ley 7/2022 de residuos y suelos contaminados (Del Estado, 2022), y se centra en fomentar la participación ciudadana y optimizar el proceso de reciclaje a través de funcionalidades digitales. La propuesta para el posible desarrollo de la aplicación se elaboró utilizando la metodología ágil Scrum, con un enfoque iterativo y centrado en el usuario para asegurar su adaptación a las necesidades reales. El prototipo incluye herramientas para el registro digital de residuos, notificaciones personalizadas y un sistema de incentivos diseñado para motivar a los usuarios a adoptar hábitos responsables. Los resultados muestran que la solución es técnicamente viable y económicamente sostenible, con potencial para contribuir a la economía circular y mejorar la sostenibilidad en entornos urbanos.",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7122352445",
+                "primaryField": "Environmental Science"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W598404541",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W598404541",
+                "doi": null,
+                "title": "Metodología de buenas prácticas en la gestión de tecnología, para implementar Itil a los requisitos de computación en la nube en una Empresa de Administración Financiera.",
+                "publicationDate": "2013-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Cepeda Aguilar",
+                  "Efrén Emiliano"
+                ],
+                "source": "Repositorio Digital de la Universidad Central del Ecuador",
+                "abstract": "Computación en la Nube es un modelo de prestación de servicios de negocio y de tecnología, que permite el acceso sobre demanda a recursos compartidos de cómputo (redes, servidores, aplicaciones, servicios, entre otros), de una manera fácil, rápida y con facilidades de servicio según sean las necesidades. Un usuario o empresa que requiera utilizar el modelo de cómputo en Computación en la Nube podría hacerlo de una manera fácil y simplificada, con solo requerir de un computador y un enlace de datos (internet), aprovechando los beneficios en la agilidad, facilidad de uso, fiabilidad, movilidad, escalabilidad, innovación y reducción de costos que ofrece los servicios de Computación en la Nube. La implementación de ITIL en la estandarización de los procesos de TI, sea este proporcionado por el Centro de Computo, o por los servicios de Computación en la Nube, es esencial para el seguimiento de la prestación de servicios referente a los acuerdos de nivel de seguridad y cumplimiento. El objetivo principal es diseñar una metodología de buenas prácticas en la gestión de tecnología para implementar ITIL a los requisitos de Computación en la Nube, en una empresa de Administración Financiera, ",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W598404541",
+                "primaryField": "Business, Management and Accounting"
+              },
+              {
+                "recordId": "crossref:10.24965/da.v0i232-233.5310",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24965/da.v0i232-233.5310",
+                "title": "Participación de las Comunidades Autónomas en la formación de la posición que el Estado ha de trasladar a las Instituciones comunitarias",
+                "publicationDate": "1992-06-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Alberto Pérez Calvo"
+                ],
+                "source": "Documentación Administrativa",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24965/da.v0i232-233.5310",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.29166/pr.vi1.10259",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.29166/pr.vi1.10259",
+                "title": "El Nuevo Hardware Desarrollado Por El MIT Ofrece Una Inteligencia Artificial Que Es Al Menos 1 Millón De Veces Más Rápido Que El Cerebro Humano",
+                "publicationDate": "2023-08-03",
+                "workType": "journal-article",
+                "authors": [
+                  "Jorge Chimarro"
+                ],
+                "source": "PRAXIS",
+                "abstract": "A medida que el aprendizaje automático demanda más tiempo, energía y recursos, surge el aprendizaje profundo analógico como alternativa eficiente. Este campo propone realizar enormes volúmenes de cálculos usando solo una fracción del consumo digital tradicional. Para ello emplea matrices de resistencias programables y transistores dispuestos en capas complejas que actúan como núcleos de procesamiento. Estas estructuras permiten crear sinapsis artificiales y construir redes capaces de imitar el funcionamiento de las neuronas digitales.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.29166/pr.vi1.10259",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.62059/latarxiv.preprints.575",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.62059/latarxiv.preprints.575",
+                "title": "Biblioteca y Ruralidad: Dos casos que vinculan el uso de las TIC en acciones de resistencia, desde las bibliotecas públicas y comunitarias de Nariño (Colombia).",
+                "publicationDate": "2025-11-11",
+                "workType": "posted-content",
+                "authors": [
+                  "Vladimir Hernández Botina"
+                ],
+                "source": null,
+                "abstract": "In Nariño (Colombia), libraries—beyond being spaces for access to information—constitute community-based possibilities of resistance that, by integrating the use of technologies, amplify their capacity to influence the transformation of imaginaries and the construction of public policies. This paper examines this phenomenon through the review of two case studies: The use of ICTs for the defense of the páramo ecosystem by the Biblioteca Saberes de los Machines in Cumbal, Nariño. The use of ICTs in fifteen public libraries of Nariño as a response to the COVID-19 emergency.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.62059/latarxiv.preprints.575",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctvfb6zt4.5",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctvfb6zt4.5",
+                "title": "El modelo cooperativo:",
+                "publicationDate": "2018-12-31",
+                "workType": "book-chapter",
+                "authors": [
+                  "Eba Gaminde Egia"
+                ],
+                "source": "Fomento del cooperativismo como alternativa económica y social sostenible",
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.2307/j.ctvfb6zt4.5",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.64628/aao.yyxwvm534",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.64628/aao.yyxwvm534",
+                "title": "¿Por qué nos atrae más “una hamburguesa sin carne” que una “hamburguesa de guisante”? El curioso efecto de las etiquetas",
+                "publicationDate": "2026-05-14",
+                "workType": "posted-content",
+                "authors": [
+                  "Arancha Larrañaga",
+                  "Jenny Quintero"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.64628/aao.yyxwvm534",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -4534,6 +5740,539 @@
           "suggested_angle": "Análisis de la capacidad de los agentes de voz para gestionar errores en cascada y mantener la precisión en interacciones multivuelta complejas.",
           "confidence": "high"
         }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-05T19:32:54.521Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "El modelo con mejor desempeño logra una tasa de éxito promedio del 80.3%.",
+            "searchedAt": "2026-12-05T19:32:33.539Z",
+            "resultCount": 11,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 1
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W7155276365",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7155276365",
+                "doi": null,
+                "title": "Desempeño reproductivo de cuyes (Cavia porcellus) criados en dos sistemas de producción, en una granja comercial de la “Asociación de Criadores de cuyes del Centro”",
+                "publicationDate": "2023-12-19",
+                "workType": "dissertation",
+                "authors": [
+                  "Josías Luna Chura"
+                ],
+                "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+                "abstract": "La presente investigación se realizó en las instalaciones de la Granja Marro de la Asociación de Criadores de Cuyes del Centro – ACRICUCEN – Huancayo, con el objetivo de evaluar el desempeño reproductivo de cuyes criados en dos sistemas de producción, se utilizaron 120 cuyes hembras mejoradas, de 900 g de peso vivo, de la Granja Marro, distribuidos bajo un diseño de bloques completamente aleatorizado con disposición factorial, con método robusto basadas en medias truncadas, con dos tratamientos y cada tratamiento con doce repeticiones, el factor bloque (tres bloques) controló las épocas de inicio del ensayo (tiempos). Los tratamientos fueron los sistemas de producción: sistema de producción tecnificado (SPT) y sistema de producción control (SPC); las variables evaluadas fueron: fertilidad, tamaño de camada, viabilidad al nacimiento y viabilidad al destete. Se encontró que hubo diferencia estadística significativa (p 0.05); para las variables viabilidad al nacimiento y viabilidad al destete, hubo diferencia estadística significativa (p<0.05), sometidas al factor sistema de producción",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7155276365",
+                "primaryField": "Agricultural and Biological Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W1553804973",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W1553804973",
+                "doi": null,
+                "title": "El mercado de trabajo bajo el nuevo régimen económico en Argentina",
+                "publicationDate": "1999-01-01",
+                "workType": "book",
+                "authors": [
+                  "Óscar Altimir",
+                  "Luis Beccaria"
+                ],
+                "source": "DIGITAL REPOSITORY Economic Commission for Latin America and the Caribbean (United Nations)",
+                "abstract": "El documento analiza los efectos del proceso de estabilización y reforma estructural de los años noventa sobre el comportamiento del empleo y las remuneraciones. El mercado de trabajo, que fue sujeto de adecuaciones en su marco institucional acordes con las encaradas en otras áreas, no acompañó el éxito que el país registró en cuanto a estabilidad y crecimiento. El escaso impacto de la expansión de la producción sobre la ocupación que se observó entre 1991 y 1995 contribuyó a elevar el desempleo -que alcanzó valores inéditos para el país—y se constituyó en la principal preocupación económica. La baja elasticidad empleo-producto obedeció al mejor aprovechamiento de la capacidad instalada ociosa y de la mano de obra ocupada en la producción pero, principalmente, al impacto de la reestructuración productiva derivada de la apertura, la desregulación y las privatizaciones así como de la reanimación de la inversión y de la apreciación cambiaria. Tales factores provocaron la sustitución de trabajo por capital e insumos importados así como la elevación de la productividad conjunta de los factores. El hecho que la lenta evolución del empleo formal no derivase en un crecimiento compensador d",
+                "citedByCount": 174,
+                "url": "https://openalex.org/W1553804973",
+                "primaryField": "Economics, Econometrics and Finance"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W597515478",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W597515478",
+                "doi": "https://doi.org/10.13140/rg.2.1.2249.3520",
+                "title": "Plan de implementación para una franquicia de comida rápida en la Selva Peruana Pucallpa, una ciudad con perspectivas",
+                "publicationDate": "2013-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Repositorio Academicoupc",
+                  "Rosa Liliana Basto Muñoz"
+                ],
+                "source": "renati",
+                "abstract": "El proyecto se centra en llevar a la Selva Peruana, específicamente a la ciudad de Pucallpa (Capital del departamento de Ucayali), la misma oferta de comida rápida que es experimentada en Lima, tanto por jóvenes como por familias; asimismo, busca impulsar el desarrollo y cambios en el estilo de vida del poblador pucallpeño y en general, del poblador de la Selva Peruana. Para ello, describiremos la situación actual del mercado de franquicias en nuestro país, analizaremos al interno y externo de la organización, e identificaremos algunas alternativas de restaurantes de comida rápida que podrían ser instaladas en la ciudad de Pucallpa. Una vez identificada la franquicia que será instalada en Pucallpa, elaboraremos el Plan Operativo de Marketing, cabe resaltar que muchas de las acciones operativas a realizar se encuentran escritas en los manuales y/o procedimientos. Adicionalmente, se describen algunos detalles que podrían aplicarse a manera de adaptación al mercado de Pucallpa. Posteriormente, el análisis financiero, mostrará las perspectivas positivas que se presentan en este tipo de negocios y en un mercado virgen. Finalmente, haremos una breve definición de mercado y realizaremos u",
+                "citedByCount": 4,
+                "url": "https://doi.org/10.13140/rg.2.1.2249.3520",
+                "primaryField": "Business, Management and Accounting"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W2791370096",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2791370096",
+                "doi": null,
+                "title": "Competencias profesionales genéricas de los estudiantes de postgrado en Gestión del Talento Humano de una universidad privada del Perú",
+                "publicationDate": "2018-02-22",
+                "workType": "dissertation",
+                "authors": [
+                  "Vanessa Liseth Moreno Benites",
+                  "Diana Milagros Valverde Rondo"
+                ],
+                "source": "Americanae (AECID Library)",
+                "abstract": "La presente investigación tiene por objetivo determinar las competencias profesionales genéricas de los estudiantes activos del programa de postgrado en Gestión del Talento Humano de una Universidad Privada del norte del Perú. La población muestra estuvo conformada por 33 estudiantes activos del programa de postgrado en Gestión del Talento Humano de una Universidad Privada del Norte del Perú. Para el cumplimiento de los objetivos se utilizó como instrumento un cuestionario basado en el Proyecto Alfa Tuning para América Latina, aplicada a la población muestra para definir las competencias profesionales genéricas. La investigación del presente trabajo fue de tipo descriptivo, pues se analizó las competencias profesionales genéricas de la población en estudio a partir de los resultados obtenidos del cuestionario aplicado buscando describir como estas actúan y se manifiestan en un momento específico. Los resultados obtenidos mostraron que la competencia profesional genérica con mayor nivel en los estudiantes es la capacidad de trabajo en equipo con un 84.1% y la de menor nivel es la capacidad de comunicación en un segundo idioma con un 39.4%. Como conclusión, se determinó las competenc",
+                "citedByCount": 6,
+                "url": "https://openalex.org/W2791370096",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W2245976935",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2245976935",
+                "doi": null,
+                "title": "El servicio de Internet con acceso móvil en el Ecuador",
+                "publicationDate": "2013-02-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Morales Arévalo",
+                  "Flavio David"
+                ],
+                "source": "Repositorio Institucional de la Universidad de las Fuerzas Armadas ESPE (Universidad de las Fuerzas Armadas ESPE)",
+                "abstract": "El acceso a Internet a través de dispositivos móviles permite la unión de dos grandes. Por un lado, la telefonía móvil celular con su gran capacidad de alcanzar a las masas y por otro, el acceso a un mundo de información y contenidos propios de Internet. En Ecuador, la telefonía móvil cuya penetración ya superó el 100%, pasará de ser un mercado solo de voz y mensajes de texto hacia una evolución de navegación en Internet y redes sociales. En este contexto, es importante determinar el aporte significativo que el Internet móvil está brindando al Ecuador y valorar el grado de conectividad existente; para así poder definir si la brecha digital del acceso a Internet se va a acortar a través del móvil en nuestro país. Este artículo aporta con datos estadísticos y análisis de la evolución del servicio de Internet móvil en el período 2003-2011; tiempo en el cual las operadoras móviles han ofrecido el servicio en nuestro país...",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W2245976935",
+                "primaryField": "Economics, Econometrics and Finance"
+              },
+              {
+                "recordId": "crossref:10.5867/medwave.2011.08.5102",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.5867/medwave.2011.08.5102",
+                "title": "Comparación del promedio de una muestra con el promedio del universo",
+                "publicationDate": "2011-08-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Fernando Quevedo"
+                ],
+                "source": "Medwave",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5867/medwave.2011.08.5102",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.1787/888934094621",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1787/888934094621",
+                "title": "Gráfico 3.2. Tasa de crecimiento promedio anual del empleo en el sector público, 2011-2018",
+                "publicationDate": "2020-03-17",
+                "workType": "component",
+                "authors": [],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.1787/888934094621",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.24275/uami.mk61rh69c",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24275/uami.mk61rh69c",
+                "title": "Diagnóstico del modelo organizacional: Sistema de Evaluación del Desempeño (SED) en el funcionamiento de una organización gubernamental, el caso de Fondo Nacional para el Fomento de las Artesanías (FONART)",
+                "publicationDate": "2026-02-11",
+                "workType": "dissertation",
+                "authors": [
+                  "Guillermo Cruz Cruz"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24275/uami.mk61rh69c",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.30827/digibug.67219",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.30827/digibug.67219",
+                "title": "Análisis de la relación del modelo de recompensa total (salario, beneficios sociales y recompensas psicológicas) con la satisfacción, desempeño y el compromiso del trabajador",
+                "publicationDate": "2021-03-16",
+                "workType": "dissertation",
+                "authors": [
+                  "Jesica Müller"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.30827/digibug.67219",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.4272/978-84-9745-061-4.ch7",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.4272/978-84-9745-061-4.ch7",
+                "title": "Introduccion del concepto de riesgo en el modelo de valoracion de clientes: Generacion de la tasa de descuento de flujos",
+                "publicationDate": "2011-01-19",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Un modelo integral de gestion del valor de clientes: Una nueva forma de gestion en banca",
+                "abstract": "",
+                "citedByCount": 3,
+                "url": "https://doi.org/10.4272/978-84-9745-061-4.ch7",
+                "primaryField": null
+              },
+              {
+                "recordId": "europepmc:38648647",
+                "provider": "Europe PMC",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24875/acm.m24000095",
+                "title": "Clinical practice guidelines for diagnostic and treatment of the chronic heart failure.",
+                "publicationDate": "2024-01-01",
+                "workType": null,
+                "authors": [
+                  "Pavía-López AA",
+                  "Magaña-Serrano JA",
+                  "Cigarroa-López JA",
+                  "Chávez-Mendoza A",
+                  "Mayorga-Butrón JL",
+                  "Araiza-Garaygordobil D",
+                  "Ivey-Miranda JB",
+                  "Méndez-Machado GF"
+                ],
+                "source": "Archivos de cardiologia de Mexico",
+                "abstract": "Chronic heart failure continues to be one of the main causes of impairment in the functioning and quality of life of people who suffer from it, as well as one of the main causes of mortality in our country and around the world. Mexico has a high prevalence of risk factors for developing heart failure, such as high blood pressure, diabetes, and obesity, which makes it essential to have an evidence-based document that provides recommendations to health professionals involved in the diagnosis and treatment of these patients. This document establishes the clinical practice guide (CPG) prepared at the initiative of the Mexican Society of Cardiology (SMC) in collaboration with the Iberic American Agency for the Development and Evaluation of Health Technologies, with the purpose of establishing recommendations based on the best available evidence and agreed upon by an interdisciplinary group of experts. This document complies with international quality standards, such as those described by the US Institute of Medicine (IOM), the National Institute of Clinical Excellence (NICE), the Intercollegiate Network for Scottish Guideline Development (SIGN) and the Guidelines International Network (",
+                "citedByCount": 3,
+                "url": "https://doi.org/10.24875/acm.m24000095",
+                "primaryField": "Biomedicina"
+              }
+            ]
+          },
+          {
+            "claim": "AudioAgentBench permite evitar el doble conteo de errores en cascada mediante realineación y absorción de penalizaciones.",
+            "searchedAt": "2026-12-05T19:32:34.905Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 0
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.62659/cf1500405",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.62659/cf1500405",
+                "title": "El concepto de empleador en el marco del artículo 15 de los convenios para evitar la doble imposición y el desplazamiento temporal de trabajadores",
+                "publicationDate": "2015",
+                "workType": "book-part",
+                "authors": [
+                  "Félix Alberto Vega Borrego"
+                ],
+                "source": "Tributación internacional: Derecho de la Unión Europea y convenio de doble imposición",
+                "abstract": "En este trabajo se analizan algunos aspectos fiscales ligados al desplazamiento temporal internacional de trabajadores, particularmente la posibilidad de que estén sujetos a tributación en el país donde no son residentes, pero se desplazan a realizar un trabajo cuando resulta de aplicación un convenio para evitar la doble imposición. Desde esta perspectiva, se analiza el concepto de empleador del artículo 15.2.b) del Modelo de la OCDE, modelo que siguen la mayoría de convenios españoles. Este precepto autoriza al Estado donde se desarrolla la actividad a gravar el salario de un no residente cuando su remuneración es pagada por, o en nombre de, un empleador que es residente en ese Estado.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.62659/cf1500405",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctvs09qhj.10",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctvs09qhj.10",
+                "title": "EL CONVENIO ENTRE EL REINO DE ESPAÑA Y LA REPÚBLICA DE PANAMÁ PARA EVITAR LA DOBLE IMPOSICIÓN EN MATERIA DE IMPUESTOS SOBRE LA RENTA Y SOBRE EL PATRIMONIO Y PREVENIR LA EVASIÓN FISCAL Y SU PROTOCOLO",
+                "publicationDate": "2013-11-28",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "La inversión empresarial en la República de Panamá",
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.2307/j.ctvs09qhj.10",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.26439/ulima.tesis/9558",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.26439/ulima.tesis/9558",
+                "title": "La doble no imposición en aplicación de los convenios para evitar la doble imposición",
+                "publicationDate": "2019-12-17",
+                "workType": "dissertation",
+                "authors": [
+                  "Alfredo-Adolfo Blas-Cervantes,"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.26439/ulima.tesis/9558",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.7764/tesisuc/ing/21198",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.7764/tesisuc/ing/21198",
+                "title": "Efecto del ángulo de incidencia en el coeficiente de absorción y metodología para la fabricación de superficies craneales mediante doblado láser.",
+                "publicationDate": "2023-03-14",
+                "workType": "dissertation",
+                "authors": [
+                  "Felipe Ignacio Cook Hernández"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.7764/tesisuc/ing/21198",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctvs09qhj.11",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctvs09qhj.11",
+                "title": "ESTUDIO ESPECIAL DE LAS DISPOSICIONES SOBRE BENEFICIOS EMPRESARIALES, PRESTACIÓN DE SERVICIOS, GANANCIAS DE CAPITAL Y RENTAS PASIVAS EN EL CONVENIO PARA EVITAR LA DOBLE IMPOSICIÓN INTERNACIONAL ENTRE ESPAÑA Y PANAMÁ",
+                "publicationDate": "2013-11-28",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "La inversión empresarial en la República de Panamá",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctvs09qhj.11",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "Los cuatro modelos superiores presentan intervalos de confianza del 95% que se solapan.",
+            "searchedAt": "2026-12-05T19:32:47.472Z",
+            "resultCount": 10,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W1500591662",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W1500591662",
+                "doi": null,
+                "title": "Significado de los intervalos de confianza para los estudiantes de Ingeniería en México",
+                "publicationDate": "2008-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Eusebio Olivo"
+                ],
+                "source": "Institutional Repository of the University of Granada (University of Granada)",
+                "abstract": "El uso de intervalos de es uno de los metodos sugeridos por diferentes asociaciones profesionales, como la American Psychological Association (APA) o la American Educational Research Association (AERA), para complementar los contrastes de hipotesis y mejorar de este modo los errores denunciados en la practica de la inferencia, Por otro lado, la investigacion didactica centrada en el intervalo de confianza es todavia muy incipiente. El objetivo central de este trabajo generar informacion sobre el significado personal que los estudiantes de las carreras de ingenieria asignan a los intervalos de confianza, como un primer paso para explicar los posibles errores y dificultades y, posteriormente disenar propuestas didacticas que permitan superarlos. Mas especificamente, nuestra investigacion se orienta a la construccion de un instrumento de evaluacion riguroso de dicho significado personal, apoyandonos en el enfoque ontosemiotico de la cognicion matematica (EOS). Fundamentados en el marco teorico citado, el estudio historico y de las investigaciones previas, realizaremos un analisis de contenido detallado de una muestra de libros de textos orientados a la ensenanza de estadistica en inge",
+                "citedByCount": 41,
+                "url": "https://openalex.org/W1500591662",
+                "primaryField": "Mathematics"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W250271976",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W250271976",
+                "doi": "https://doi.org/10.18294/relais.2014.369-400",
+                "title": "Establecimiento del Modelo de Agregación más Adecuado para Ingeniería del Software",
+                "publicationDate": "2014-12-27",
+                "workType": "article",
+                "authors": [
+                  "Hernán Guillermo Amatriain",
+                  "Eduardo Diez",
+                  "Rodolfo Alfredo Bertone",
+                  "Enrique Fernández"
+                ],
+                "source": "Revista Latinoamericana de Ingenieria de Software",
+                "abstract": "Antecedentes: la síntesis cuantitativa consiste en integrar los resultados de un conjunto de experimentos, previamente identificados, en una medida resumen. Al realizar este tipo de síntesis, se busca hallar un resultado que sea resumen representativo de los resultados de los estudios individuales, y por tanto que signifique una mejora sobre las estimaciones individuales. Este tipo de procedimientos recibe el nombre de Agregación o Meta-Análisis. Existen dos estrategias a la hora de agregar un conjunto de experimentos, la primera parte del supuesto de que las diferencias en los resultados de un experimento a otro obedecen a un error aleatorio propio de la experimentación y de que existe un único resultado o tamaño de efecto que es compartido por toda la población, la segunda estrategia parte del supuesto de que no existe un único tamaño de efecto representativo de toda la población, sino que dependiendo del origen o momento en que se realicen los experimentos los resultados van a modificarse debido a la influencia de variables no controladas, a pesar de esto puede obtenerse un promedio de los distintos resultados para una conclusión general. A la primera de las estrategias se la de",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.18294/relais.2014.369-400",
+                "primaryField": "Computer Science"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W4230399958",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W4230399958",
+                "doi": "https://doi.org/10.35537/10915/44268",
+                "title": "Establecimiento del Modelo de Agregación más apropiado para Ingeniería del Software",
+                "publicationDate": "2014-12-05",
+                "workType": "dissertation",
+                "authors": [
+                  "Hernán Guillermo Amatriain"
+                ],
+                "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+                "abstract": "Antecedentes: la síntesis cuantitativa consiste en integrar los resultados de un conjunto de experimentos, previamente identificados, en una medida resumen. Al realizar este tipo de síntesis, se busca hallar un resultado que sea resumen representativo de los resultados de los estudios individuales, y por tanto que signifique una mejora sobre las estimaciones individuales. Este tipo de procedimientos recibe el nombre de Agregación o Meta-Análisis. Existen dos estrategias a la hora de agregar un conjunto de experimentos, la primera parte del supuesto de que las diferencias en los resultados de un experimento a otro obedecen a un error aleatorio propio de la experimentación y de que existe un único resultado o tamaño de efecto que es compartido por toda la población, la segunda estrategia parte del supuesto de que no existe un único tamaño de efecto representativo de toda la población, sino que dependiendo del origen o momento en que se realicen los experimentos los resultados van a modificarse debido a la influencia de variables no controladas, a pesar de esto puede obtenerse un promedio de los distintos resultados para una conclusión general. A la primera de las estrategias se la de",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.35537/10915/44268",
+                "primaryField": "Decision Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W1556796697",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W1556796697",
+                "doi": null,
+                "title": "Reporte del tamaño del efecto en los artículos de tres revistas de psicología peruanas en los años 2008 al 2012",
+                "publicationDate": "2014-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Castillo Blanco",
+                  "Ronald Wilfredo Castillo Blanco"
+                ],
+                "source": "Cybertesis (National University of San Marcos)",
+                "abstract": "El objetivo de esta investigación es mostrar la frecuencia con la que se reporta las medidas del tamaño del efecto en las publicaciones de artículos cuantitativos con análisis inferencial en tres revistas de Psicología peruanas durante los años 2008 al 2012, en donde se hace consideración de la institución de procedencia, año de publicación y procedencia del autor. Este estudio corresponde a una investigación de revisión metodológica de investigación, en el que mediante estadísticos descriptivos se determina el número de publicaciones que en su análisis hacen cálculo del tamaño del efecto. Se seleccionaron 135 artículos en donde se usa la inferencia estadística para el análisis de resultados, encontrándose que solo se presentó la medida descrita en 12 de ellos (9%), de las que ocho y cuatro corresponden a autores nacionales e internacionales, respectivamente. Se discute sobre los resultados que evidencian escaso reporte e interpretación en el contexto local del tamaño del efecto, reporte e interpretación que es sugerida y exigida por editores de revistas internacionales y por la normas de la American Psychological Association (APA) en su manual de publicaciones desde su cuarta edic",
+                "citedByCount": 21,
+                "url": "https://openalex.org/W1556796697",
+                "primaryField": "Psychology"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W4408308278",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W4408308278",
+                "doi": "https://doi.org/10.32870/ar.v1i2.228",
+                "title": "Confianza en los institutos electorales en México. Importancia de las características individuales y los factores contextuales",
+                "publicationDate": "2024-12-18",
+                "workType": "article",
+                "authors": [
+                  "Juan Jesús Ramírez Ramírez",
+                  "Thania Mireli Arreola Díaz",
+                  "Luis Alfonso Chumacero Delgado",
+                  "Denisse Osiris González Figueroa",
+                  "Laisha Naomi Morales Barranco"
+                ],
+                "source": "Acta Republicana Política y Sociedad",
+                "abstract": "La confianza hacia los institutos electorales es trascendente, pues ésta repercute en cuánto se confía en el régimen democrático. ¿Qué caracteriza a las personas que confían más en los institutos electorales en México,cuáles son los factores que se relacionan con una mayor confianza? Usando datos de la ENCIG 2023, se prueban hipótesis sobre la relación que los factores políticos e institucionales, así como la confianza a dependencias políticas e interpersonal tienen con la confianza hacia los institutos electorales. Con base en más de 20,000 observaciones, los modelos de regresión múltiple y logística muestran que la confianza hacia institutos electorales depende del partido gobernante y el índice de estado de Derecho en la entidad, así como de la confianza en comisiones de DDHH, a jueces y medios de comunicación.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.32870/ar.v1i2.228",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "crossref:10.1787/888933419536",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1787/888933419536",
+                "title": "Correlaciones condicionales entre las medidas de competencias y los ingresos laborales en Bolivia, Colombia y Perú (con intervalos de confianza del 95%)",
+                "publicationDate": "2016-09-30",
+                "workType": "component",
+                "authors": [],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.1787/888933419536",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.1787/888933419545",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1787/888933419545",
+                "title": "Efectos de tamaño de las correlaciones condicionales entre las medidas de competencias y los resultados laborales en Colombia (con intervalos de confianza del 95%)",
+                "publicationDate": "2016-09-30",
+                "workType": "component",
+                "authors": [],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.1787/888933419545",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.5962/bhl.title.152000",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.5962/bhl.title.152000",
+                "title": "Tarifa de los precios a que se han de vender los tabacos, y demas efectos estancados en las tercenas y estanquillos del vireynato del Perù, conforme al actual sistema, y superiores resoluciones que rigen in manejo de estas reales rentas",
+                "publicationDate": "1813",
+                "workType": "monograph",
+                "authors": [
+                  "Pedro Truxillo"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5962/bhl.title.152000",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.5565/rev/ec/v31n1.764",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.5565/rev/ec/v31n1.764",
+                "title": "¿Los modelos atómicos de Thomson y Rutherford que se presentan habitualmente en las clases se corresponden con sus aportaciones?",
+                "publicationDate": "2012-12-11",
+                "workType": "journal-article",
+                "authors": [
+                  "Josep Lluís Domènech Blanco",
+                  "Joaquín Martínez Torregrosa",
+                  "Franciso Savall Alemany"
+                ],
+                "source": "Enseñanza de las Ciencias. Revista de investigación y experiencias didácticas",
+                "abstract": "Los modelos de Thomson y Rutherford constituyen el punto de partida del estudio de la estructura atómica de todos los cursos de Química. En este trabajo mostramos que la presentación que se suele hacer en la enseñanza de dichos modelos está bastante alejada de las aportaciones realizadas en su momento por Thomson y Rutherford.",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.5565/rev/ec/v31n1.764",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.19083/tesis/652559",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.19083/tesis/652559",
+                "title": "Impacto de las importaciones de los medicamentos (Oncológicos, VIH) en materia tributaria y dilemas éticos que se presentan en los Resultados Financieros de las empresas del Sector Farmacéutico de Lima Metropolitana durante el periodo 2018",
+                "publicationDate": "2021-07-21",
+                "workType": "dissertation",
+                "authors": [
+                  "Diego Fernando Calampa Salvador",
+                  "Renato Junior Peri Abarca"
+                ],
+                "source": null,
+                "abstract": "La presente investigación fue realizada para determinar los impactos de las importaciones en materia tributaria y dilemas éticos que se presentan en los Resultados Financieros de las empresas del Sector Farmacéutico de Lima Metropolitana durante el periodo 2018. Para ello, la investigación se basará en la normatividad que existe en la actualidad sobre el tema de importaciones y sus contingencias tributarias. Por otro lado, también se basará en las diferentes investigaciones que se han realizado hasta el momento en materia ética que conllevan a un impacto en los Resultados Financieros. Para validar nuestra hipótesis general y específica, hemos realizado trabajos de campo a las principales empresas farmacéuticas de nuestra muestra en Lima Metropolitana, para la cual hemos realizado una encuesta a cada personal que trabaje en el área de contabilidad o impuestos. Por otro lado, se realizó entrevistas a los principales expertos en temas tributarios y éticos del sector. Finalmente, hemos realizado un (1) caso práctico para evaluar el impacto de nuestro trabajo de investigación A partir de los datos analizados, concluimos que hay un impacto en materia tributaria y dilemas éticos de las em",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.19083/tesis/652559",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -4553,7 +6292,32 @@
         "ciencia"
       ],
       "status": "new",
-      "priorityScore": 75
+      "priorityScore": 75,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-05T19:31:42.711Z",
+        "research": {
+          "summary": "Este estudio presenta el GenAI Workbench (GAIW), un entorno para evaluar agentes de modelos de lenguaje extenso (LLM) en el diseño de ingeniería aeroespacial mediante el simulador RocketPy. Se evaluaron seis configuraciones de modelos de pesos abiertos en tres tareas: predicción de apogeo, generación de diseño y reparación de fallos de estabilidad. Los resultados muestran que, en la predicción de apogeo, la mayoría de las configuraciones no superan una suposición constante bajo un margen de tolerancia del 10%. En la tarea de generación, un modelo de 72 mil millones de parámetros logró diseños válidos en 51 de 66 ejecuciones, aunque se detectó una inconsistencia en la definición de los coeficientes de arrastre.",
+          "research_questions": [
+            "¿Cómo rinden los agentes de LLM en tareas de diseño aeroespacial bajo diferentes presupuestos de tokens y llamadas al simulador?",
+            "¿Pueden los agentes de LLM superar una suposición constante en tareas de predicción de apogeo de cohetes?",
+            "¿Qué impacto tiene la definición de la tarea en la validez de los diseños generados por modelos de gran escala?"
+          ],
+          "claims_to_verify": [
+            "Cinco configuraciones de modelos no muestran una ventaja clara en la tasa de aprobación frente a una suposición constante en la predicción de apogeo.",
+            "Un modelo de razonamiento logra aprobar 34 de 66 ejecuciones con un gasto aproximado de 35,000 tokens por predicción.",
+            "Un modelo de 72B parámetros completa 51 de 66 ejecuciones de generación con un diseño que pasa la simulación.",
+            "La tarea de generación dejó los coeficientes de arrastre a discreción del modelo, lo que afectó la auditoría de los diseños aceptados."
+          ],
+          "limitations": [
+            "El extracto no detalla las seis configuraciones específicas de modelos evaluadas.",
+            "La información sobre la re-simulación tras la auditoría de los coeficientes de arrastre está incompleta en el texto proporcionado.",
+            "No se especifican los presupuestos exactos de llamadas al simulador para cada configuración."
+          ],
+          "suggested_angle": "Evaluación de la eficacia y los costes operativos de los agentes de IA en la resolución de problemas críticos de ingeniería aeroespacial.",
+          "confidence": "high"
+        }
+      }
     },
     {
       "id": "a0579cdf781faee4af71",
@@ -4572,7 +6336,30 @@
         "ciencia"
       ],
       "status": "new",
-      "priorityScore": 75
+      "priorityScore": 75,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-05T19:31:50.275Z",
+        "research": {
+          "summary": "El estudio presenta Paper2Frame, un marco diseñado para que agentes de LLM conviertan algoritmos de artículos de investigación en código funcional integrado dentro de frameworks existentes. A diferencia de los sistemas actuales que generan repositorios independientes, Paper2Frame utiliza un mapa de puntos de extensión y componentes reutilizables para asegurar que el comportamiento específico del algoritmo se inserte correctamente sin alterar el núcleo del framework. Para la evaluación, proponen FrameJudge, un sistema que mide el éxito de la ejecución, la precisión del algoritmo y la fidelidad al framework. La metodología se validó implementando 12 artículos en tres frameworks de aprendizaje federado (FL).",
+          "research_questions": [
+            "¿Cómo puede un agente de LLM integrar un algoritmo de un artículo de investigación en un framework existente sin modificar su código base?",
+            "¿De qué manera el uso de un mapa de puntos de extensión mejora la implementación de algoritmos en comparación con la generación de repositorios independientes?",
+            "¿Qué eficacia tiene el sistema FrameJudge para evaluar la precisión y la fidelidad de la implementación respecto al framework y al artículo original?"
+          ],
+          "claims_to_verify": [
+            "Paper2Frame permite implementar algoritmos reutilizando componentes base de un framework mediante un mapa de puntos de extensión.",
+            "FrameJudge es capaz de evaluar de forma independiente el éxito de ejecución, la precisión del algoritmo y la fidelidad al framework.",
+            "El sistema fue probado con éxito en 12 artículos aplicados a tres frameworks de aprendizaje federado (FL)."
+          ],
+          "limitations": [
+            "La evidencia se limita a la aplicación en algoritmos de aprendizaje federado (FL) con estructuras complejas.",
+            "No se especifica el rendimiento comparativo directo frente a otros agentes de codificación más allá de la mención a sistemas de repositorios independientes."
+          ],
+          "suggested_angle": "La transición de la generación de código aislado a la integración modular de algoritmos de investigación en frameworks existentes mediante agentes de IA.",
+          "confidence": "high"
+        }
+      }
     },
     {
       "id": "e14f72dd0200d5249084",
@@ -4591,7 +6378,32 @@
         "ciencia"
       ],
       "status": "new",
-      "priorityScore": 75
+      "priorityScore": 75,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-05T19:32:01.590Z",
+        "research": {
+          "summary": "El estudio presenta PsyCogSim, un sistema de simulación de entrevistas psiquiátricas basado en múltiples agentes que utiliza un modelo cognitivo inspirado en la terapia cognitivo-conductual (TCC). A diferencia de otros pacientes simulados por LLM, PsyCogSim integra mecanismos psicológicos estables como la evaluación emocional, la evitación y la sensibilidad interpersonal. Los investigadores compararon transcripciones generadas con y sin este condicionamiento cognitivo (CM) utilizando perfiles de pacientes idénticos. Los resultados indican que el condicionamiento CM mejora las calificaciones en 10 de 11 dimensiones evaluadas (como la integración relacional y el afecto encarnado), con una mediana de odds ratio de 2.94, demostrando una mayor calidad en la simulación clínica.",
+          "research_questions": [
+            "¿Puede un modelo cognitivo basado en TCC mejorar la estabilidad de los mecanismos psicológicos en pacientes simulados por LLM?",
+            "¿Cómo afecta el condicionamiento de un modelo cognitivo (CM) a la calidad de las transcripciones de entrevistas psiquiátricas en dimensiones clínicas específicas?",
+            "¿Qué relación existe entre la longitud de la transcripción y las calificaciones de calidad en la simulación de entrevistas?"
+          ],
+          "claims_to_verify": [
+            "El condicionamiento CM mejora las calificaciones ordinales en 10 de las 11 dimensiones evaluadas.",
+            "Los odds ratios para el condicionamiento CM oscilan entre 1.78 y 15.29.",
+            "PsyCogSim utiliza un modelo basado en TCC para guiar la evaluación emocional, la evitación y la defensa.",
+            "La longitud de la transcripción muestra asociaciones pequeñas con las calificaciones en 10 de 11 dimensiones."
+          ],
+          "limitations": [
+            "La evaluación de la calidad depende de jueces basados en LLM.",
+            "El estudio utiliza modelos de enlace acumulativo mixtos que deben considerar el agrupamiento de perfiles de pacientes.",
+            "No se especifica la naturaleza de la undécima dimensión donde el CM no mostró asociación significativa."
+          ],
+          "suggested_angle": "Evaluación de la eficacia de los modelos cognitivos basados en TCC para aumentar la fidelidad clínica de los pacientes sintéticos en la formación psiquiátrica.",
+          "confidence": "high"
+        }
+      }
     },
     {
       "id": "d4813a5e8fc345dfd51f",
