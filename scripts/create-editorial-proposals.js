@@ -15,9 +15,10 @@ function isEligible(candidate, now = new Date()) {
   if (!candidate || candidate.status !== 'new' || candidate.proposalGeneratedAt) return false;
   if (!['academic', 'scientific', 'official', 'technology', 'media'].includes(candidate.sourceType)) return false;
   if (Number(candidate.priorityScore || 0) < 60) return false;
-  if (!candidate.aiResearch?.research || candidate.aiResearch.research.confidence === 'low') return false;
+  if (!candidate.aiResearch?.research?.summary || !['medium', 'high'].includes(candidate.aiResearch.research.confidence)) return false;
+  if (!CATEGORIES.includes(candidate.category)) return false;
   if (typeof candidate.title !== 'string' || candidate.title.length < 12 || EXCLUDED.test(candidate.title)) return false;
-  if (typeof candidate.excerpt !== 'string' || candidate.excerpt.trim().length < 500) return false;
+  if (typeof candidate.excerpt !== 'string' || candidate.excerpt.trim().length < 500 || EXCLUDED.test(candidate.excerpt)) return false;
   try {
     const url = new URL(candidate.url);
     if (!['https:', 'http:'].includes(url.protocol)) return false;
