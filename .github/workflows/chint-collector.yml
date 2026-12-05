@@ -23,6 +23,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: chint-collector
@@ -109,9 +110,11 @@ jobs:
         if: success()
         run: npm run propose
       - name: Guardar propuestas directamente en main para revisión humana
+        id: persist_proposals
         if: success()
         run: |
           proposal_ids=$(git status --porcelain --untracked-files=all -- editorial/proposals | awk '{print $2}' | while IFS= read -r file; do case "$file" in *.json) basename "$file" .json ;; esac; done | paste -sd, -)
+          echo "proposal_ids=$proposal_ids" >> "$GITHUB_OUTPUT"
           if [ -n "$proposal_ids" ]; then
             CHINT_PROPOSAL_IDS="$proposal_ids" npm run mark:proposals
           fi
@@ -129,3 +132,64 @@ jobs:
           git fetch origin main
           git rebase origin/main
           git push origin HEAD:main
+
+      - name: Notificar nuevas propuestas por correo mediante GitHub
+        if: success() && steps.persist_proposals.outputs.proposal_ids != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROPOSAL_IDS: ${{ steps.persist_proposals.outputs.proposal_ids }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+        run: |
+          node <<'NODE' > "$RUNNER_TEMP/chint-proposal-notification.md"
+          const fs = require('node:fs');
+          const ids = (process.env.PROPOSAL_IDS || '').split(',').filter(Boolean);
+          const categoryNames = {
+            'inteligencia-artificial': 'Inteligencia artificial',
+            'ciencia': 'Ciencia',
+            'tecnologia': 'Tecnología',
+            'matematica': 'Matemática',
+            'salud': 'Salud'
+          };
+          const lines = [
+            `Hola @${process.env.GITHUB_REPOSITORY_OWNER}: CHINT generó ${ids.length} propuesta(s) editorial(es) nueva(s).`,
+            '',
+            'Estas propuestas están pendientes de tu revisión humana. Ninguna está publicada.',
+            ''
+          ];
+          for (const id of ids) {
+            const file = `editorial/proposals/${id}.json`;
+            if (!fs.existsSync(file)) throw new Error(`No se encontró la propuesta ${id}`);
+            const proposal = JSON.parse(fs.readFileSync(file, 'utf8'));
+            const article = proposal.article || {};
+            const brief = proposal.researchBrief || {};
+            const title = article.title || id;
+            const summary = article.excerpt || brief.summary || 'Sin resumen disponible.';
+            const angle = brief.suggested_angle || '';
+            lines.push(
+              `## ${title}`,
+              '',
+              `- **ID interno:** \`${id}\``,
+              `- **Categoría:** ${categoryNames[article.category] || article.category || 'Sin categoría'}`,
+              `- **Resumen:** ${summary}`,
+              ...(angle ? [`- **Enfoque editorial:** ${angle}`] : []),
+              `- **Leer propuesta completa:** https://github.com/${process.env.GITHUB_REPOSITORY}/blob/main/editorial/proposals/${id}.md`,
+              ''
+            );
+          }
+          lines.push(
+            '---',
+            '',
+            '**Siguiente paso:** lee cada propuesta y, si decides aprobarla, ejecuta manualmente el workflow de publicación:',
+            '',
+            'https://github.com/lu-developer476/CHINT/actions/workflows/publish-approved-editorial.yml',
+            '',
+            'En el formulario indica el ID interno correspondiente y una puntuación editorial de 85 a 100. La aprobación y publicación siguen siendo manuales.',
+            ''
+          );
+          process.stdout.write(lines.join('\\n'));
+          NODE
+          gh issue create \\
+            --repo "$GITHUB_REPOSITORY" \\
+            --title "[CHINT] Nuevas propuestas editoriales para revisión" \\
+            --assignee "$GITHUB_REPOSITORY_OWNER" \\
+            --body-file "$RUNNER_TEMP/chint-proposal-notification.md"
