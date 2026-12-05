@@ -207,7 +207,76 @@
         "editorialScore": 85,
         "approvalMethod": "manual_workflow_dispatch"
       }
+    },
+    {
+      "id": "087df1c4a874ab49fb67",
+      "slug": "analisis-de-skilltide-evolucion-de-agentes-llm-en-entornos-de-produccion",
+      "title": "Análisis de SkillTide: Evolución de agentes LLM en entornos de producción de aprendizaje automático",
+      "excerpt": "Un estudio sobre la gestión de habilidades dinámicas en agentes de Tencent para automatizar flujos de trabajo en plataformas de ML empresariales.",
+      "category": "inteligencia-artificial",
+      "status": "published",
+      "editorialScore": 85,
+      "publishedAt": "2026-12-05T21:59:03.824Z",
+      "tags": [
+        "inteligencia-artificial",
+        "ciencia"
+      ],
+      "readingMinutes": 2,
+      "sections": [
+        {
+          "heading": "Desafíos en la optimización de agentes en producción",
+          "paragraphs": [
+            "El trabajo identifica que los métodos actuales para optimizar habilidades en agentes LLM operan bajo supuestos de entornos controlados, tales como casos de tareas limpios, retroalimentación directamente accionable y conjuntos de evaluación estáticos. Sin embargo, en una plataforma de aprendizaje automático empresarial como la de Tencent, estas condiciones no se cumplen. Los agentes deben gestionar procedimientos de tareas reutilizables que requieren una adaptación constante ante la evolución de herramientas, recursos y requisitos de los usuarios en entornos de producción reales."
+          ]
+        },
+        {
+          "heading": "Mecanismos de SkillTide para la gestión de habilidades",
+          "paragraphs": [
+            "Para mitigar la falta de datos estructurados, SkillTide propone la construcción de casos basada en evidencia, técnica que recupera los límites de las tareas a partir de sesiones de múltiples turnos y utiliza registros de ejecución para validar la finalización de tareas. Asimismo, el sistema implementa una evolución gobernada de habilidades para estandarizar estructuras y aplicar correcciones localizadas en especificaciones y código. Este enfoque busca resolver el problema de las ediciones de habilidades sin un alcance definido, atribuyendo cada discrepancia a una causa específica."
+          ]
+        },
+        {
+          "heading": "Evaluación continua y límites del sistema",
+          "paragraphs": [
+            "El documento aborda la degradación de los conjuntos de evaluación, los cuales pierden vigencia y no pueden ser replicados fielmente en el tiempo. La propuesta de evaluación continua utiliza tareas de solo lectura actualizadas para mantener la relevancia del agente. No obstante, el extracto se limita a describir la arquitectura y los mecanismos de gestión de SkillTide, sin detallar métricas de rendimiento comparativas o la eficacia empírica de estos métodos frente a otros sistemas de gestión de agentes en entornos de escala masiva."
+          ]
+        },
+        {
+          "heading": "Conclusión",
+          "paragraphs": [
+            "SkillTide propone un modelo de gestión de agentes LLM que intenta cerrar la brecha entre la teoría de optimización y la práctica de producción mediante la construcción de casos basada en evidencia, la evolución gobernada y la evaluación continua. El éxito de su implementación depende de la capacidad de procesar retroalimentación no etiquetada y de mantener la integridad de las habilidades ante cambios constantes en la infraestructura de aprendizaje automático."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+          "url": "https://arxiv.org/abs/2612.04441"
+        }
+      ],
+      "editorialChecks": {
+        "criticalFailure": false,
+        "automatedScreening": {
+          "sourceEnabled": true,
+          "recentWithinSevenDays": true,
+          "noFuturePublicationDate": true,
+          "sourceMode": "primary_source_explainer",
+          "primarySourceOnly": true,
+          "bibliographicProviders": [
+            "OpenAlex",
+            "Crossref",
+            "Europe PMC"
+          ],
+          "independentEvidenceProviders": []
+        }
+      },
+      "editorialApproval": {
+        "approvedBy": "lu-developer476",
+        "approvedAt": "2026-12-05T21:59:03.824Z",
+        "editorialScore": 85,
+        "approvalMethod": "manual_workflow_dispatch"
+      }
     }
   ],
-  "updatedAt": "2026-12-05T21:58:49.302Z"
+  "updatedAt": "2026-12-05T21:59:03.824Z"
 }
