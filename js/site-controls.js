@@ -13,13 +13,8 @@
     'Opinión': 'Opinion',
     'Contacto': 'Contact',
     'Blog': 'Blog',
-    'Ideas que explican el presente y anticipan el futuro.': 'Ideas that explain the present and anticipate the future.',
+    'Ideas del presente que anticipan el futuro': 'Ideas that explain the present and anticipate the future.',
     'EXPLORÁ CHINT': 'EXPLORE CHINT',
-    'CHINT / OBSERVATORIO EDITORIAL': 'CHINT / EDITORIAL OBSERVATORY',
-    'Explorar investigaciones': 'Explore research',
-    'LECTURA CRÍTICA · EVIDENCIA · CONTEXTO': 'CRITICAL READING · EVIDENCE · CONTEXT',
-    'ÁREAS DE EXPLORACIÓN': 'AREAS OF EXPLORATION',
-    'Seis áreas. Una mirada conectada.': 'Six fields. One connected perspective.',
     'ARCHIVO EDITORIAL / 2026': 'EDITORIAL ARCHIVE / 2026',
     'Investigaciones y perspectivas': 'Research and perspectives',
     'Publicaciones elaboradas a partir de fuentes académicas, científicas y documentales.': 'Publications developed from academic, scientific and documentary sources.',
@@ -29,11 +24,7 @@
     'Todas las áreas': 'All areas',
     'ARCHIVO EN CONSTRUCCIÓN': 'ARCHIVE IN PROGRESS',
     'Las próximas ideas están en investigación.': 'The next ideas are being researched.',
-    'CHINT está reuniendo literatura, contrastando evidencias y preparando nuevas publicaciones. Los artículos aparecerán aquí después de la revisión editorial.': 'CHINT is gathering literature, comparing evidence and preparing new publications. Articles will appear here after editorial review.',
-    'SIN PUBLICACIÓN AUTOMÁTICA · REVISIÓN EDITORIAL HUMANA': 'NO AUTOMATIC PUBLISHING · HUMAN EDITORIAL REVIEW',
     'Inicio': 'Home',
-    'Modo claro': 'Light mode',
-    'Modo oscuro': 'Dark mode',
     'Idiomas': 'Languages',
     'Modo': 'Mode',
 
@@ -176,13 +167,13 @@
 
     if (themeToggle) {
       themeToggle.textContent = isLight
-        ? (document.documentElement.lang === 'en' ? 'Dark mode' : 'Modo oscuro')
-        : (document.documentElement.lang === 'en' ? 'Light mode' : 'Modo claro');
+        ? (document.documentElement.lang === 'en' ? 'Dark' : 'Oscuro')
+        : (document.documentElement.lang === 'en' ? 'Light' : 'Claro');
       themeToggle.setAttribute(
         'aria-label',
         isLight
-          ? (document.documentElement.lang === 'en' ? 'Activate dark mode' : 'Activar modo oscuro')
-          : (document.documentElement.lang === 'en' ? 'Activate light mode' : 'Activar modo claro')
+          ? (document.documentElement.lang === 'en' ? 'Activate dark mode' : 'Activar Oscuro')
+          : (document.documentElement.lang === 'en' ? 'Activate light mode' : 'Activar Claro')
       );
       themeToggle.setAttribute('aria-pressed', String(isLight));
     }
