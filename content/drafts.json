@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T21:23:56.747Z",
+  "updatedAt": "2026-12-05T21:37:49.962Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -151,159 +151,64 @@
     {
       "id": "52142e77b878dee970a9",
       "candidateTitle": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-      "generatedAt": "2026-12-05T20:47:22.027Z",
+      "generatedAt": "2026-12-05T21:37:49.962Z",
       "model": "@cf/google/gemma-4-26b-a4b-it",
-      "status": "rejected_insufficient_relevant_evidence",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
       "draft": {
-        "title": "Evaluación de agentes de IA en entornos corporativos: El benchmark ORGWorld",
-        "dek": "Un nuevo marco de evaluación busca medir la capacidad de los agentes de inteligencia artificial para integrarse como colaboradores en simulaciones de jornadas laborales complejas.",
-        "summary": "El estudio ORGWorld propone un cambio de paradigma en la evaluación de la inteligencia artificial, pasando de tareas aisladas a la simulación de entornos empresariales integrales. Mediante 56 escenarios y la interacción con colegas simulados, se pretende observar la autonomía y coordinación de los agentes en contextos de gestión de proyectos y cumplimiento de normativas internas.",
+        "title": "Análisis del benchmark ORGWorld para la evaluación de agentes de IA en entornos corporativos",
+        "dek": "Un nuevo marco de evaluación propone simular jornadas laborales completas para medir la capacidad de los agentes de inteligencia artificial en la gestión de responsabilidades y la coordinación interdepartamental.",
+        "summary": "El estudio introduce ORGWorld, un benchmark diseñado para evaluar si los agentes de IA pueden desempeñar funciones organizacionales durante jornadas de nueve horas sin supervisión, integrando sistemas de negocio, manuales de procedimientos y la interacción con colegas simulados.",
         "category": "inteligencia-artificial",
         "sections": [
           {
-            "heading": "Estructura y diseño del entorno ORGWorld",
-            "paragraph": "El benchmark ORGWorld se distingue por su arquitectura de simulación, diseñada para replicar la complejidad de una organización real. A diferencia de las pruebas convencionales, este modelo integra 56 entornos empresariales distintos y nueve sistemas de negocio operativos. La estructura permite que los agentes de IA no solo ejecuten comandos, sino que operen bajo un manual de empresa y gestionen restricciones temporales durante jornadas de nueve horas. Aunque la literatura técnica sobre la optimización de parámetros y la gestión de datos es amplia, la implementación de este nivel de complejidad en entornos simulados representa un desafío metodológico para la validación de la autonomía operativa en la inteligencia artificial.",
+            "heading": "Propósito y diseño del entorno de simulación",
+            "paragraph": "El trabajo presenta ORGWorld como una respuesta a la limitación de los benchmarks actuales, los cuales ofrecen evidencia insuficiente sobre la capacidad de los agentes para cumplir responsabilidades organizacionales bajo demandas combinadas. El entorno propuesto consta de 56 simulaciones de empresas, donde cada una representa una jornada laboral de nueve horas. Estas simulaciones integran nueve sistemas de negocio, un manual de empresa y la presencia de 15 colegas simulados, buscando replicar la complejidad de un entorno de trabajo real donde las tareas no son aisladas.",
             "source_ids": [
-              "openalex:https://openalex.org/W1862939202",
-              "crossref:10.12804/urosario9789585000001.14"
+              "primary:52142e77b878dee970a9"
             ]
           },
           {
-            "heading": "Capacidad de coordinación y gestión de obligaciones",
-            "paragraph": "Uno de los ejes centrales de la investigación es la capacidad de los agentes para inferir obligaciones y coordinarse con 15 colegas simulados. El objetivo es determinar si la IA puede realizar tareas interdepartamentales sin supervisión constante, adaptándose a cambios en las prioridades. Este proceso de interacción social y profesional se asemeja a la necesidad de establecer marcos de competencia y habilidades en entornos humanos. No obstante, la transición de la automatización de tareas simples a la gestión de proyectos complejos requiere una reflexión sobre la validez del conocimiento generado y la capacidad de los algoritmos para comprender la dinámica de un equipo de trabajo real.",
+            "heading": "Dinámicas de trabajo y requisitos de ejecución",
+            "paragraph": "La metodología de ORGWorld exige que los agentes realicen tareas operativas rutinarias junto con proyectos interdepartamentales cuyas subtareas dependen de la interacción con otros colegas. Para completar una jornada con éxito, el agente debe ser capaz de inferir obligaciones, repriorizar el trabajo ante cambios en las condiciones y coordinarse bajo restricciones temporales. El sistema requiere que el agente siga los procedimientos de la empresa a través de pasos dependientes, manteniendo el progreso de sus responsabilidades conforme surgen nuevos eventos durante el día.",
             "source_ids": [
-              "openalex:https://openalex.org/W7226005859",
-              "crossref:10.37774/9789275328330"
+              "primary:52142e77b878dee970a9"
             ]
           },
           {
-            "heading": "Metodologías de verificación y desafíos técnicos",
-            "paragraph": "La eficacia de ORGWorld depende de su metodología de verificación, la cual incluye revisión experta, solvabilidad y procesos programáticos. La implementación de sistemas de verificación es crítica para garantizar la precisión en entornos digitales, enfrentando retos similares a los de la biometría o la gestión de datos sensibles. Si bien la automatización puede acelerar procesos, la literatura advierte sobre la dependencia de datos extensos y la necesidad de métodos híbridos para asegurar la fiabilidad. La capacidad de los agentes para cumplir con procedimientos internos debe ser contrastada rigurosamente para evitar que la eficiencia algorítmica comprometa la integridad de los procesos organizacionales.",
+            "heading": "Mecanismos de verificación y evaluación",
+            "paragraph": "La validación de los resultados en este benchmark se realiza mediante una combinación de revisión experta, comprobaciones de solvencia y verificación programática. Se evalúan específicamente los resultados de negocio, la ocurrencia de acciones prohibidas y el cumplimiento de restricciones temporales. Un día laboral se considera resuelto únicamente cuando se completan todas las responsabilidades requeridas y no se ha incurrido en ninguna acción prohibida. El estudio aplica este marco de evaluación a 18 modelos de frontera, incluyendo Claude Fable 5.2.",
             "source_ids": [
-              "crossref:10.47796/ing.v7i00.1099",
-              "crossref:10.20868/upm.thesis.1050"
+              "primary:52142e77b878dee970a9"
             ]
           }
         ],
-        "conclusion": "ORGWorld establece un marco ambicioso para evaluar la IA como colaborador, centrándose en la autonomía y la coordinación interdepartamental. Los hallazgos preliminares sugieren que la complejidad del entorno es un factor determinante para la validez del benchmark, aunque la capacidad real de los agentes para gestionar la incertidumbre y la ética profesional sigue siendo una hipótesis sujeta a verificación mediante metodologías de control rigurosas."
+        "conclusion": "ORGWorld establece un marco de evaluación complejo que trasciende las pruebas de tareas simples al introducir la dimensión temporal y la interdependencia organizacional. Sin embargo, el éxito de los agentes queda sujeto a la capacidad de gestionar la incertidumbre y la coordinación sin supervisión, un área donde la evidencia de fiabilidad actual sigue siendo un objeto de estudio mediante este nuevo benchmark."
       },
       "references": [
         {
-          "recordId": "openalex:https://openalex.org/W1862939202",
-          "provider": "OpenAlex",
-          "openAlexId": "https://openalex.org/W1862939202",
-          "doi": null,
-          "title": "Una técnica para la optimización de los parámetros de indicadores técnicos bursátiles mediante algoritmos evolutivos multi-objetivo",
-          "publicationDate": "2013-01-25",
-          "workType": "dissertation",
-          "authors": [
-            "Diego José Bodas Sagi"
-          ],
-          "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
-          "abstract": "En este trabajo se presenta una técnica para la optimización de los parámetros de indicadores técnicos bursátiles. Fruto del trabajo teórico realizado se ha conseguido desarrollar una herramienta que asesora al inversor en su operativa bursátil, proponiendo operaciones de compra y venta. El proceso de búsqueda es realizado por algoritmos evolutivos multi-objetivo de forma dinámica. Se actúa en un entorno multi-objetivo con el fin de introducir en la ejecución objetivos que permitan modelar el perfil de riesgo del inversor y minimizar los costes de transacción. Esta técnica se ha validado empleando datos reales de cotización y enfrentándola con los resultados conseguidos en otras investigaciones. Además, se proponen ciertos esquemas de paralelización con el fin de reducir el tiempo de cómputo.",
-          "citedByCount": 0,
-          "url": "https://openalex.org/W1862939202",
-          "primaryField": "Decision Sciences"
-        },
-        {
-          "recordId": "openalex:https://openalex.org/W7226005859",
-          "provider": "OpenAlex",
-          "openAlexId": "https://openalex.org/W7226005859",
-          "doi": "https://doi.org/10.64230/ypaahj26",
-          "title": "INVESTIGACIÓN 5.0: Inteligencia artificial, creatividad humana y producción científica: un nuevo paradigma para la ciencia del futuro",
-          "publicationDate": "2026-11-12",
-          "workType": "book",
-          "authors": [
-            "Rafael Romero-Carazas",
-            "Julio César Andrade Palacios",
-            "José-Ricardo Arias-Espinoza",
-            "Milton Gabriel Del Hierro Mosquera"
-          ],
-          "source": null,
-          "abstract": "La llegada de la inteligencia artificial a la investigación científica ha transformado el trabajo cotidiano en laboratorios y universidades, mientras las tareas que requerían semanas o meses de dedicación especializada, como el análisis masivo de publicaciones, la formulación de hipótesis o la estructuración de diseños metodológicos, hoy pueden acelerarse mediante herramientas algorítmicas. En América Latina, y de manera particular en el Ecuador, donde la ciencia se desarrolla a menudo con recursos presupuestarios limitados, este avance ofrece una oportunidad valiosa para reducir brechas históricas. Sin embargo, la automatización en la generación de textos y análisis no resuelve las preguntas esenciales sobre la validez del conocimiento ni sobre la atribución de la autoría intelectual. Por ello, la reflexión sobre el uso de la IA en la ciencia supera el terreno estrictamente tecnológico y se convierte en una exigencia ética y epistemológica ineludible para la comunidad universitaria y para la sociedad. Frente a las posturas extremas que oscilan entre la fascinación tecnológica acrítica y el rechazo rotundo, el libro plantea una perspectiva ponderada y reflexiva. Su premisa central ",
-          "citedByCount": 0,
-          "url": "https://doi.org/10.64230/ypaahj26",
-          "primaryField": "Computer Science"
-        },
-        {
-          "recordId": "crossref:10.12804/urosario9789585000001.14",
-          "provider": "Crossref",
-          "openAlexId": null,
-          "doi": "https://doi.org/10.12804/urosario9789585000001.14",
-          "title": "Medición de la capacidad dinámica de absorción en gerencia de proyectos con datos simulados para empresas del sector TIC",
-          "publicationDate": "2023",
-          "workType": "book-chapter",
-          "authors": [
-            "William Fajardo-Moreno"
-          ],
-          "source": "Dirección y gestión de proyectos. Perspectiva ética",
-          "abstract": "",
-          "citedByCount": 1,
-          "url": "https://doi.org/10.12804/urosario9789585000001.14",
-          "primaryField": null
-        },
-        {
-          "recordId": "crossref:10.47796/ing.v7i00.1099",
-          "provider": "Crossref",
-          "openAlexId": null,
-          "doi": "https://doi.org/10.47796/ing.v7i00.1099",
-          "title": "Eficacia y limitaciones de los sistemas biométricos en la verificación de identidad: Una revisión sistemática",
-          "publicationDate": "2024-12-27",
-          "workType": "journal-article",
-          "authors": [
-            "Bruno Samir Bocanegra Chistama",
-            "Fernando Arturo Fernández Salvo",
-            "Alberto Carlos Mendoza De Los Santos"
-          ],
-          "source": "INGENIERÍA INVESTIGA",
-          "abstract": "La digitalización y automatización crecientes demandan métodos avanzados y seguros para el control de acceso. Este estudio sintetizó herramientas de inteligencia artificial (IA) aplicadas en este campo, mediante una revisión de literatura en bases como Scopus, SciELO e IEEE Xplore, utilizando PRISMA y VOSviewer. El análisis bibliométrico identificó a China, India, Estados Unidos y Corea del Sur como líderes en investigación, destacando términos como machine learning, deep learning, criptografía y biometría, junto con tecnologías emergentes como blockchain e IoT. Machine learning y deep learning sobresalieron como técnicas predominantes, mientras que blockchain aportó transparencia en la gestión de datos sensibles. Sin embargo, desafíos como altos costos, dependencia de datos extensos y preocupaciones de privacidad limitan su implementación. Se recomienda explorar métodos híbridos, optimizar los modelos de IA y reducir la dependencia de datos para mejorar la seguridad y la adopción de estas tecnologías",
-          "citedByCount": 0,
-          "url": "https://doi.org/10.47796/ing.v7i00.1099",
-          "primaryField": null
-        },
-        {
-          "recordId": "crossref:10.37774/9789275328330",
-          "provider": "Crossref",
-          "openAlexId": null,
-          "doi": "https://doi.org/10.37774/9789275328330",
-          "title": "Conjunto de herramientas de verificación de la competencia. Garantizar la competencia de los proveedores de atención directa en la aplicación de la iniciativa Hospital Amigo del Niño: Anexo web F. Estudios de casos para la verificación de los conocimientos, las habilidades y las actitudes",
-          "publicationDate": "2024",
-          "workType": "edited-book",
-          "authors": [],
-          "source": null,
-          "abstract": "El nuevo paso dos de la IHAN se centra en la verificación para garantizar que los prestadores de atención directa tengan los conocimientos, la competencia y las habilidades para apoyar la lactancia materna, sobre todo durante los primeros días en los servicios de maternidad. Se ha diseñado este Conjunto de herramientas de verificación de la competencia para ayudar a los países y a los sistemas de atención de salud a vincular de manera viable las competencias con la práctica clínica. El principio y la práctica de la verificación de la competencia están sólidamente establecidos en los servicios profesionales y clínicos. Sin embargo, la aplicación real de la verificación de la competencia es bastante más compleja, y los detalles del proceso son especialmente importantes. La verificación de la competencia es esencialmente “la prueba” de si un prestador de atención puede hacer el trabajo de forma precisa, sensible y correcta. Si un prestador de atención directa no puede demostrar claramente su competencia en una tarea, entonces se hace necesaria la formación o capacitación básica o de refuerzo. En la sección 1 se describe el marco de competencias. Hay 16 competencias específicas de mane",
-          "citedByCount": 0,
-          "url": "https://doi.org/10.37774/9789275328330",
-          "primaryField": null
-        },
-        {
-          "recordId": "crossref:10.20868/upm.thesis.1050",
-          "provider": "Crossref",
-          "openAlexId": null,
-          "doi": "https://doi.org/10.20868/upm.thesis.1050",
-          "title": "Método para la verificación de sistemas híbridos basado en la propagación de etiquetas",
-          "publicationDate": "2022-10-10",
-          "workType": "dissertation",
-          "authors": [
-            "Jaime Ramírez Rodríguez"
-          ],
-          "source": null,
-          "abstract": "",
-          "citedByCount": 0,
-          "url": "https://doi.org/10.20868/upm.thesis.1050",
-          "primaryField": null
+          "recordId": "primary:52142e77b878dee970a9",
+          "provider": "Fuente primaria",
+          "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+          "abstract": "arXiv:2612.04464v1 Announce Type: new Abstract: Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We introduce ORGWorld, a benchmark of 56 simulated company environments, each a full nine-hour workday built around nine business systems, a company handbook, and 15 simulated colleagues. Each workday combines routine operational responsibilities with a cross-department project whose subtasks only colleagues can complete, requiring agents to carry company procedures through dependent steps and maintain progress across responsibilities as new events arrive. We combine expert review and solvability checks with programmatic verification of business outcomes, prohibited actions, and temporal constraints. A workday is solved only when all required responsibilities are completed and no prohibited action occurs. Across 18 frontier models, Claude Fable 5.2 ",
+          "publicationDate": "2026-12-04T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.04464",
+          "primarySource": true
         }
       ],
-      "editorialRejection": {
-        "rejectedAt": "2026-12-05T20:51:21.363Z",
-        "reason": "Retirada tras una auditoría de pertinencia: las referencias no coinciden con los conceptos distintivos del título de la fuente principal o solo comparten vocabulario genérico. No se permite su publicación."
-      },
       "attemptHistory": [
         {
           "status": "proposal_withdrawn_after_relevance_audit",
           "generatedAt": "2026-12-05T20:47:22.027Z",
           "withdrawnAt": "2026-12-05T20:51:21.363Z",
           "proposalPath": "editorial/proposals/52142e77b878dee970a9.json",
+          "reason": "Retirada tras una auditoría de pertinencia: las referencias no coinciden con los conceptos distintivos del título de la fuente principal o solo comparten vocabulario genérico. No se permite su publicación."
+        },
+        {
+          "status": "rejected_insufficient_relevant_evidence",
+          "generatedAt": "2026-12-05T20:47:22.027Z",
+          "rejectedAt": "2026-12-05T20:51:21.363Z",
           "reason": "Retirada tras una auditoría de pertinencia: las referencias no coinciden con los conceptos distintivos del título de la fuente principal o solo comparten vocabulario genérico. No se permite su publicación."
         }
       ]
@@ -426,6 +331,56 @@
           "withdrawnAt": "2026-12-05T20:51:21.363Z",
           "proposalPath": "editorial/proposals/d2ca632a8f50e1c9c896.json",
           "reason": "Retirada tras una auditoría de pertinencia: las referencias no coinciden con los conceptos distintivos del título de la fuente principal o solo comparten vocabulario genérico. No se permite su publicación."
+        }
+      ]
+    },
+    {
+      "id": "087df1c4a874ab49fb67",
+      "candidateTitle": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+      "generatedAt": "2026-12-05T21:37:36.989Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de SkillTide: Evolución de agentes LLM en entornos de producción de aprendizaje automático",
+        "dek": "Un estudio sobre la gestión de habilidades dinámicas en agentes de Tencent para automatizar flujos de trabajo en plataformas de ML empresariales.",
+        "summary": "El documento presenta SkillTide, un marco diseñado para gestionar agentes basados en modelos de lenguaje de gran tamaño (LLM) que operan en plataformas de aprendizaje automático. El sistema busca resolver la desconexión entre los métodos de optimización tradicionales y las condiciones reales de producción, donde la retroalimentación es fragmentada y los entornos de evaluación tienden a la degradación.",
+        "category": "inteligencia-artificial",
+        "sections": [
+          {
+            "heading": "Desafíos en la optimización de agentes en producción",
+            "paragraph": "El trabajo identifica que los métodos actuales para optimizar habilidades en agentes LLM operan bajo supuestos de entornos controlados, tales como casos de tareas limpios, retroalimentación directamente accionable y conjuntos de evaluación estáticos. Sin embargo, en una plataforma de aprendizaje automático empresarial como la de Tencent, estas condiciones no se cumplen. Los agentes deben gestionar procedimientos de tareas reutilizables que requieren una adaptación constante ante la evolución de herramientas, recursos y requisitos de los usuarios en entornos de producción reales.",
+            "source_ids": [
+              "primary:087df1c4a874ab49fb67"
+            ]
+          },
+          {
+            "heading": "Mecanismos de SkillTide para la gestión de habilidades",
+            "paragraph": "Para mitigar la falta de datos estructurados, SkillTide propone la construcción de casos basada en evidencia, técnica que recupera los límites de las tareas a partir de sesiones de múltiples turnos y utiliza registros de ejecución para validar la finalización de tareas. Asimismo, el sistema implementa una evolución gobernada de habilidades para estandarizar estructuras y aplicar correcciones localizadas en especificaciones y código. Este enfoque busca resolver el problema de las ediciones de habilidades sin un alcance definido, atribuyendo cada discrepancia a una causa específica.",
+            "source_ids": [
+              "primary:087df1c4a874ab49fb67"
+            ]
+          },
+          {
+            "heading": "Evaluación continua y límites del sistema",
+            "paragraph": "El documento aborda la degradación de los conjuntos de evaluación, los cuales pierden vigencia y no pueden ser replicados fielmente en el tiempo. La propuesta de evaluación continua utiliza tareas de solo lectura actualizadas para mantener la relevancia del agente. No obstante, el extracto se limita a describir la arquitectura y los mecanismos de gestión de SkillTide, sin detallar métricas de rendimiento comparativas o la eficacia empírica de estos métodos frente a otros sistemas de gestión de agentes en entornos de escala masiva.",
+            "source_ids": [
+              "primary:087df1c4a874ab49fb67"
+            ]
+          }
+        ],
+        "conclusion": "SkillTide propone un modelo de gestión de agentes LLM que intenta cerrar la brecha entre la teoría de optimización y la práctica de producción mediante la construcción de casos basada en evidencia, la evolución gobernada y la evaluación continua. El éxito de su implementación depende de la capacidad de procesar retroalimentación no etiquetada y de mantener la integridad de las habilidades ante cambios constantes en la infraestructura de aprendizaje automático."
+      },
+      "references": [
+        {
+          "recordId": "primary:087df1c4a874ab49fb67",
+          "provider": "Fuente primaria",
+          "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+          "abstract": "arXiv:2612.04441v1 Announce Type: new Abstract: At Tencent, a large language model (LLM) agent automates training, evaluation, and deployment workflows on an enterprise machine learning (ML) platform. Its skills encode reusable task procedures, which must continually adapt to evolving tools, resources, and user requirements in production. Existing skill optimization methods assume clean task cases, directly actionable feedback, and a fixed evaluation set, none of which production provides. In this paper, we present SkillTide, which manages this platform agent by evolving its skills from production feedback. To address fragmented and unlabeled feedback, we use evidence-based case construction, which recovers task boundaries from multi-turn sessions and judges task completion from the execution records that confirm the requested outcome. To address unscoped skill edits, we use governed skill evolution, which standardizes skill structure, attributes each discrepancy to its cause, and applies localized corrections to skill specifications and code. To address evaluation sets that decay and cannot be replayed, we use continual evaluation, which replays read-only tasks against refreshed r",
+          "publicationDate": "2026-12-04T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.04441",
+          "primarySource": true
         }
       ]
     }
