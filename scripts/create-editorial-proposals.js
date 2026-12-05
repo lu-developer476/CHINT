@@ -18,7 +18,7 @@ async function main() {
  const created = [];
  for (const draft of draftsStore.drafts || []) {
   if (draft.status !== 'draft_pending_editorial_review' || existingFiles.has(draft.id + '.json')) continue;
-  const candidate = candidates.get(draft.id), source = candidate && enabledSources.get(candidate.sourceId);
+  const candidate = candidates.get(draft.id);\n  const source = candidate && (enabledSources.get(candidate.sourceId) || (candidate.sourceType === 'academic' && String(candidate.sourceId).startsWith('openalex-field-') ? { id: candidate.sourceId, name: candidate.sourceName, enabled: true } : null));
   if (!candidate || !source || !draft.draft || !Array.isArray(draft.references) || draft.references.length < 2) continue;
   const sections = draft.draft.sections.map(section => ({ heading: section.heading, paragraphs: [section.paragraph] }));
   const baseSlug = slugify(draft.draft.title || candidate.title) || 'investigacion';
