@@ -215,7 +215,7 @@ async function repairMissingCitations(draft, evidence, endpoint, token) {
       paragraph: section.paragraph
     }))),
     'Catálogo permitido: ' + JSON.stringify(catalog)
-  ].join('\\n\\n');
+  ].join('\n\n');
 
   const response = await fetch(endpoint, {
     method: 'POST',
@@ -240,7 +240,7 @@ async function repairMissingCitations(draft, evidence, endpoint, token) {
   const repair = parseJsonObject(raw);
   return applyCitationRepair(draft, repair, new Set(evidence.map(evidenceId)));
 }
-\nasync function generateDraft(candidate, evidence) {
+async function generateDraft(candidate, evidence) {
   const accountId = process.env.CLOUDFLARE_ACCOUNT_ID;
   const token = process.env.CLOUDFLARE_API_TOKEN;
   if (!accountId || !token) throw new Error('Faltan los secretos de Cloudflare Workers AI.');
