@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T02:21:07.459Z",
+  "updatedAt": "2026-12-05T02:25:16.615Z",
   "candidates": [
     {
       "id": "80969056e1f5643177a4",
@@ -740,7 +740,546 @@
           "Rural Development and Agriculture"
         ]
       },
-      "priorityScore": 77
+      "priorityScore": 77,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-05T02:21:22.375Z",
+        "research": {
+          "summary": "El estudio analiza la cadena productiva de mezcal artesanal en las Unidades de Producción Familiar (UPF) de Yutanduchi de Guerrero, Oaxaca, utilizando maguey papalometl. Mediante una metodología mixta y participativa, la investigación identifica que la producción es una actividad eminentemente familiar con fuertes implicaciones socioculturales. Se distinguen dos tipos de relaciones: intercambios horizontales basados en la solidaridad y el apoyo mutuo, y relaciones verticales caracterizadas por la explotación, como el coyotaje y jornales bajos. Aunque el precio local de venta cubre los costos de producción teóricos, parte de la producción no se comercializa, ya que se destina al consumo en celebraciones religiosas y sociales de la comunidad.",
+          "research_questions": [
+            "¿Cuáles son los beneficios socioeconómicos y las relaciones sociales que intervienen en la cadena productiva de maguey-mezcal en Yutanduchi de Guerrero?",
+            "¿Cómo influyen los intercambios socioculturales en la comercialización de la producción de mezcal artesanal?",
+            "¿Qué diferencia existe entre los intercambios horizontales de solidaridad y los verticales de explotación en las UPF de la región?"
+          ],
+          "claims_to_verify": [
+            "La producción de mezcal artesanal en la zona implica relaciones socioculturales más profundas que las puramente económicas.",
+            "Existen mecanismos de explotación vertical como el coyotaje y el regateo en la cadena productiva.",
+            "El precio de venta local del litro de mezcal es suficiente para cubrir los costos de producción bajo el supuesto de venta total.",
+            "Parte de la producción de mezcal se destina al consumo social y religioso en lugar de a la comercialización."
+          ],
+          "limitations": [
+            "El estudio se limita geográficamente a la comunidad de Yutanduchi de Guerrero.",
+            "El análisis de costos de producción se basa en el supuesto de que toda la producción se vendiera.",
+            "La metodología cualitativa se apoya en charlas informales y observación participante, lo que puede introducir subjetividad."
+          ],
+          "suggested_angle": "El equilibrio entre la sostenibilidad económica y el valor sociocultural en la producción artesanal de mezcal en comunidades indígenas de Oaxaca.",
+          "confidence": "high"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-05T02:22:16.437Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "La producción de mezcal artesanal en la zona implica relaciones socioculturales más profundas que las puramente económicas.",
+            "searchedAt": "2026-12-05T02:21:35.363Z",
+            "resultCount": 9,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W7126279704",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7126279704",
+                "doi": "https://doi.org/10.46443/catyp.v22i1.528",
+                "title": "El mezcal de San Carlos, Tamaulipas: preservación del conocimiento ancestral a través de su cadena de valor",
+                "publicationDate": "2026-01-30",
+                "workType": "article",
+                "authors": [
+                  "Karina Guadalupe Cortina Calderón",
+                  "Jesús Gerardo Delgado Rivas",
+                  "Francisco García Fernández"
+                ],
+                "source": "Ciencias Administrativas Teoría y Praxis",
+                "abstract": "La presente investigación examina la producción artesanal de mezcal en San Carlos, Tamaulipas, México, enfocándose en cómo la cadena de valor de su producción tradicional contribuye a la preservación del conocimiento ancestral. El estudio analiza las prácticas, técnicas y saberes transmitidos de generación en generación en la elaboración de esta bebida. Se utilizó una metodología cualitativa, incluyendo entrevistas a profundidad con maestros mezcaleros y observación participante en el proceso productivo. Los resultados revelan que cada etapa de la cadena, desde el cultivo del agave hasta la distribución, incorpora elementos culturales y conocimientos tradicionales que están en riesgo de perderse debido a la modernización y estandarización de la industria. A través de la caracterización de la cadena de valor de la producción de mezcal artesanal en San Carlos, Tamaulipas se refleja que no solo es un proceso económico, sino también un mecanismo de resistencia cultural que mantiene viva la identidad local y el patrimonio inmaterial de la región.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.46443/catyp.v22i1.528",
+                "primaryField": "Arts and Humanities"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W1498690533",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W1498690533",
+                "doi": null,
+                "title": "La tercera revolución industrial en México: diagnóstico e implicaciones",
+                "publicationDate": "1992-01-01",
+                "workType": "book",
+                "authors": [
+                  "Adrián Chavero González",
+                  "Arturo Bonilla Sánchez",
+                  "Gloria González Salazar",
+                  "Virginia López Villegas",
+                  "Ma. Luisa Rodríguez Salas",
+                  "Delia Margarita Vergara Reyes"
+                ],
+                "source": "Redalyc (Universidad Autónoma del Estado de México)",
+                "abstract": "Los materiales que se ofrecen en este volumen fueron compilados por los organizadores del Simposio Multidisciplinario sobre La tercera revolución industrial en México: diagnóstico e implicaciones socioculturales, económicas y científico-tecnológicas, que se realizó del 30 de septiembre al 4 de octubre de 1991 en el Auditorio Mario de la Cueva, en la Torre 11 de Humanidades de la Universidad Nacional Autónoma de México (UNAM). Esta reunión surgió de la propuesta de los investigadores Ma. Luisa Rodríguez-Sala, del Instituto de Investigaciones Sociales, y de Adrián Chavero, delInstituto de Investigaciones Económicas de la UNAM con el objeto de abordar la problemática de la ciencia y la tecnología desde una perspectiva multidisciplinaria y consecuentemente interinstitucional. Se juzgó conveniente que con base en el planteamiento elaborado para convocar a los ponentes se formaran tres apartados temáticos que incluyeran a grandes rasgos los temas siguientes: 1) Un marco epistemológico que permitiera reflexionar sobre el contenido y significado de la tercera revolución industrial y su alcances sociales. 2) El análisis de los elementos de diagnóstico en cuanto a políticas y toma de decisio",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W1498690533",
+                "primaryField": "Business, Management and Accounting"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W3096211229",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W3096211229",
+                "doi": null,
+                "title": "Sistemas Agroalimentarios Localizados y prácticas agrícolas tradicionales. Hacia una propuesta de política públicapara el desarrollo rural",
+                "publicationDate": "2018-01-01",
+                "workType": "book",
+                "authors": [
+                  "Jessica Mariela Tolentino Martínez",
+                  "Rosa María Larroa Torres",
+                  "Marie-Christine Renard Hubert",
+                  "María del Carmen Del Valle Rivera"
+                ],
+                "source": "Repositorio Universitario RU-Económicas (Universidad Nacional Autónoma de México)",
+                "abstract": "Desde su inicio, la Red SIAL México como grupo académico de investigación ha desarrollado, sin agotarlas, diversas líneas temáticas relacionadas con los Sistemas Agroalimentarios Localizados. Se ha estudiado la cadena de valor desde el proceso productivo, la agroindustria rural, la comercialización y el consumo; la acción social y la organización; la pobreza, la desigualdad, el desarrollo comunitario, el género y la ética; el territorio, su valorización, la proximidad y las disputas intra y extra territoriales; los SIAL, su articulación y confrontaciones con el sistema agroalimentario mundial, la seguridad y soberanía alimentarias; el saber-hacer y la innovación social; el capital social, la gobernanza y las instituciones, así como la interrelación temática y sus derivas. Quedan pendientes múltiples problemas que deberán ser abordados en los próximos años.",
+                "citedByCount": 5,
+                "url": "https://openalex.org/W3096211229",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7209376828",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7209376828",
+                "doi": null,
+                "title": "PASOS. Revista de Turismo y Patrimonio Cultural, 2019, vol. 17, n.2",
+                "publicationDate": "2019-01-01",
+                "workType": "other",
+                "authors": [
+                  "Agustín Santana Talavera"
+                ],
+                "source": "RIULL (Universidad de La Laguna)",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7209376828",
+                "primaryField": "Arts and Humanities"
+              },
+              {
+                "recordId": "crossref:10.25100/sye.v0i8.4146",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.25100/sye.v0i8.4146",
+                "title": "Coerción sorda de las relaciones económicas: Aplicación de un concepto marxista para comprender las relaciones de producción en la hacienda andina",
+                "publicationDate": "2005-01-15",
+                "workType": "journal-article",
+                "authors": [
+                  "Jorge Gascón"
+                ],
+                "source": "Sociedad y Economía",
+                "abstract": "El presente artículo quiere ser una aportación al desarrollo del concepto coerción sorda de las relaciones económicas, concebido por Carlos Marx en El Capital, y que le permite explicar cómo la capacidad de control del sistema capitalista sobre la población trabajadora se realiza a través de factores infraestructurales. En el artículo, el concepto se aplica al sistema de haciendas latinoamericano, y en concreto, andino. Con ello se quiere observar la riqueza y universalidad del concepto, que también puede servir como fundamento teórico para profundizar en el conocimiento de los mecanismos de control de relaciones de producción denaturaleza diferente a aquél en el que hasta ahora había sido empleado.",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.25100/sye.v0i8.4146",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.21747/9789898969460/geoa23",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.21747/9789898969460/geoa23",
+                "title": "Relaciones económicas España-México en la era de la globalización : las exportaciones de España",
+                "publicationDate": "2020",
+                "workType": "book-chapter",
+                "authors": [
+                  "José Luis Alonso Santos",
+                  "María Teresa Sánchez Salazar"
+                ],
+                "source": "La Geografía de las redes económicas y la geografía económica en rede",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.21747/9789898969460/geoa23",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.62659/cf1300905",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.62659/cf1300905",
+                "title": "Mecanismos de flexibilidad interna: suspensión del contrato por causas económicas, técnicas, organizativas o de producción",
+                "publicationDate": "2014",
+                "workType": "book-part",
+                "authors": [
+                  "María Luisa Segoviano Astaburuaga"
+                ],
+                "source": "La devaluación de las garantías colectivas en el gobierno de las relaciones de trabajo",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.62659/cf1300905",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.24054/face.v21i3.1140",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24054/face.v21i3.1140",
+                "title": "EFECTOS QUE PRODUCE LA APLICACIÓN DE LA MUSICOTERAPIA EN EL BURNOUT Y LAS RELACIONES INTERPERSONALES EN DOCENTES",
+                "publicationDate": "2023-07-19",
+                "workType": "journal-article",
+                "authors": [
+                  "Luis Carlos Toro Marulanda"
+                ],
+                "source": "FACE: Revista de la Facultad de Ciencias Económicas y Empresariales",
+                "abstract": "La presente investigación contribuye a generar nuevo conocimiento ya que articula la incidencia que tiene la musicoterapia sobre el burnout y simultáneamente con las relaciones interpersonales. Para el primer caso se adaptó el cuestionario Maslach original a la labor docente sin alterarlo en su esencia y se construyó a través del cuadro deBloom el test para medir las relaciones interpersonales en la misma población.La conclusión principal que arrojó la investigación es que, los niveles de estrés laboral en los docentes, son bajos. A pesar que el test de Burnout no muestra unos niveles de estrés avanzados en los docentes participantes en el estudio, se deben tomar acciones preventivas que logren mostrar un mejor panorama principalmente en las categorías “Agotamiento Emocional” y “Realización Personal”.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24054/face.v21i3.1140",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv2cmrb8c.8",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv2cmrb8c.8",
+                "title": "La naturaleza y la cultura en la urdimbre de las cosmovisiones que sustentan la vida en el Pacífico sur colombiano",
+                "publicationDate": "2020-08-07",
+                "workType": "book-chapter",
+                "authors": [
+                  "Hugo Portela Guarín"
+                ],
+                "source": "Dinámicas socioculturales y ambientales del Pacífico colombiano",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctv2cmrb8c.8",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "Existen mecanismos de explotación vertical como el coyotaje y el regateo en la cadena productiva.",
+            "searchedAt": "2026-12-05T02:22:02.059Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 0
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.4160/9789290604051",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.4160/9789290604051",
+                "title": "Buenas practicas para el desarrollo de la cadena productiva de la papa: Experiencias con el proyecto INCOPA en el Peru",
+                "publicationDate": "2011",
+                "workType": "book",
+                "authors": [],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.4160/9789290604051",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.22490/ecapma.5954",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.22490/ecapma.5954",
+                "title": "El nuevo contexto normativo de la cadena productiva de la Guadua/bambú en Colombia",
+                "publicationDate": "2022-07-28",
+                "workType": "report",
+                "authors": [
+                  "William Ignacio Montealegre Torres",
+                  "Nelly María Méndez Pedroza",
+                  "Andrés Mauricio Munar"
+                ],
+                "source": null,
+                "abstract": "Contextualización. La guadua/bambú es una especie de la flora silvestre no maderable y un recurso altamente renovable que representa un valioso patrimonio natural y de servicios ecosistémicos. Vacío de conocimiento. La expedición de la Ley 2206 del 17 de mayo de 2022 “por medio del cual se incentiva el uso productivo de la guadua y el bambú y su sostenibilidad ambiental en el territorio nacional\", tiene como objeto, la adopción de un marco de política que incentive el uso productivo de la guadua y bambú en los diferentes sectores de la economía (p.ej. industria, construcción, agroindustria, turismo). Sin embargo, el alcance de la Ley y el marco normativo de la cadena productiva de la guadua/bambú en Colombia en los contextos nacionales, regionales y locales, ha sido poco estudiado. Propósito del estudio. El objetivo de esta investigación fue analizar el estado actual y el alcance de la normatividad en Colombia respecto al establecimiento y aprovechamiento de la guadua/bambú desde el nivel local, hasta los niveles regional y nacional. Metodología. Se realizó una revisión bibliográfica sistemática de la Ley 2206 de 2022 y del marco normativo de la cadena productiva de la guadua/bambú",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.22490/ecapma.5954",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.26820/reciamuc/2.1.2018.1023-1035",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.26820/reciamuc/2.1.2018.1023-1035",
+                "title": "La inversión privada como elemento dinamizador para proyectos de productos no tradicionales en el Ecuador para incrementar la matriz productiva",
+                "publicationDate": "2018-04-24",
+                "workType": null,
+                "authors": [],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.26820/reciamuc/2.1.2018.1023-1035",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv346qc0.6",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv346qc0.6",
+                "title": "LA CADENA DE BLOQUES, REVOLUCIÓN DE LA CONTABILIDAD Y DE LOS MECANISMOS DE AUDITORÍA EMPRESARIAL",
+                "publicationDate": "2018-07-05",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Blockchain",
+                "abstract": "",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.2307/j.ctv346qc0.6",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctvrzgz0s.8",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctvrzgz0s.8",
+                "title": "LA ABSTENCIÓN Y LA RECUSACIÓN COMO MECANISMOS DE GARANTÍA DE LA IMPARCIALIDAD",
+                "publicationDate": "2015-05-03",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "El deber de imparcialidad en el ejercicio de la función pública",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctvrzgz0s.8",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "El precio de venta local del litro de mezcal es suficiente para cubrir los costos de producción bajo el supuesto de venta total.",
+            "searchedAt": "2026-12-05T02:22:09.348Z",
+            "resultCount": 10,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W4395446195",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W4395446195",
+                "doi": "https://doi.org/10.5154/r.textual/2023.82.1",
+                "title": "Cadena de valor y comercialización de la raicilla en el municipio de Mascota, Jalisco",
+                "publicationDate": "2024-04-21",
+                "workType": "article",
+                "authors": [
+                  "Jade Quetzal Nava-Cárdenas",
+                  "María Isabel Palacios Rangel",
+                  "Jorge Gustavo Ocampo Ledesma",
+                  "Jorge Aguilar Ávila",
+                  "Germán Ortiz-Martínez"
+                ],
+                "source": "Textual",
+                "abstract": "La Raicilla es una bebida artesanal análoga al mezcal, que se produce a partir de la destilación de agave. El objetivo de este trabajo es describir la estructura y organización de la cadena de valor de la raicilla producida en la Sierra Occidental de Jalisco, para mostrar los cambios en la producción y organización de los raicilleros en una línea de tiempo. La pregunta a responder es: ¿Cuáles son las características de la cadena de valor de la Raicilla? Se realizaron encuestas a los productores y se efectuaron entrevistas con actores clave. Se observó que la mayoría de los productores ingresan al mercado a través de una estructura vertical, y un número importante de ellos vende su producto en canales de ciclo corto. Se enfrentan a problemas como la escasez de materia prima, limitada formación técnica y falta de innovación en el procesamiento de la bebida. La cadena de valor está poco articulada, carece de cohesión interna y prevalece el individualismo. Es necesario innovar las estrategias comerciales y mejorar el desempeño de cada eslabón de la cadena, para fortalecer la presencia del destilado en el mercado del mezcal. Palabras clave: Raicilla, tradición y cultura, destilado artes",
+                "citedByCount": 8,
+                "url": "https://doi.org/10.5154/r.textual/2023.82.1",
+                "primaryField": "Agricultural and Biological Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W2292581109",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2292581109",
+                "doi": null,
+                "title": "ASPECTOS RELEVANTES DE LOS CULTIVOS ILICITOS EN EL DESARROLLO RURAL: EL CASO DE COLOMBIA",
+                "publicationDate": "2000-01-01",
+                "workType": "article",
+                "authors": [
+                  "Camilo Rubio Pardo"
+                ],
+                "source": "Redalyc (Universidad Autónoma del Estado de México)",
+                "abstract": "1. La humanidad ha hecho uso de drogas sicoactivas desde tiempos inmemoriales, historia ampliamente documentada en relacion con aquellas actualmente prohibidas como la marihuana, la coca, el opio, y un numero variado de alucinogenos en diversas culturas, como el yage en la selva amazonica, el peyote y el mezcal en los desiertos de Mejico, entre otros, sin que se conocieran problemas sociales graves por su conocimiento y uso probablemente la excepcion fue la China cuando fue invadida con opio ingles producido en la India a fines del siglo XIX y menos, la existencia de organizaciones criminales relacionadas con estas. En las ultimas decadas del siglo XIX el uso de estas sustancias era tolerado en los EE.UU. y no se conoce de una epidemia en el uso de estas drogas.",
+                "citedByCount": 3,
+                "url": "https://openalex.org/W2292581109",
+                "primaryField": "Agricultural and Biological Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7116708688",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7116708688",
+                "doi": "https://doi.org/10.7201/earn.2025.02.01",
+                "title": "Capacidad de gestión operativa para la certificación de calidad de micro destilerías de mezcales mexicanos con denominación de origen",
+                "publicationDate": "2025-12-19",
+                "workType": "article",
+                "authors": [
+                  "Patricia Mercado Salgado",
+                  "Suhey Ayala Ramírez",
+                  "Yesenia Clark Mendívil",
+                  "Daniel Arturo Cernas Ortíz"
+                ],
+                "source": "Economía Agraria y Recursos Naturales",
+                "abstract": "La llegada de una denominación de origen representa oportunidades e incertidumbres con impacto directo al interior de las organizaciones. Esta investigación describe la capacidad de gestión operativa de micro destilerías (bacanora sonorense, mezcal mexiquense y raicilla jalisciense) en cuyas regiones es reciente la denominación de origen. Con una muestra de 87 unidades productivas se identificaron diferencias por grupo en el perfil del factor humano, capacitación, uso de tecnología, alcance de la comercialización y avance en la certificación de calidad. Se concluye que deben fortalecer, de manera planeada, su gestión operativa para aprovechar de los beneficios de la DO.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.7201/earn.2025.02.01",
+                "primaryField": "Business, Management and Accounting"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W4396883972",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W4396883972",
+                "doi": "https://doi.org/10.58299/utp.187",
+                "title": "Aspectos socio-económicos del Agave-Mezcal",
+                "publicationDate": "2024-05-01",
+                "workType": "book",
+                "authors": [
+                  "María Julieta Aguilar Ávila",
+                  "Jorge Antonio Acevedo Martínez",
+                  "Paul Ramírez Sánchez",
+                  "Angel Saul Cruz-Ramírez",
+                  "Noé Casas Ruíz",
+                  "Jorge Armando Núñez Alfaro",
+                  "Adonicam Santiago-Martínez",
+                  "Gabino Alberto Martínez-Gutiérrez"
+                ],
+                "source": null,
+                "abstract": "En la literatura académica, el análisis y descripción de la cadena productiva del agave mezcal se ha abordado desde diferentes lenguas (perspectivas). La mayoría coinciden en la importancia cultural, social y económica que tiene la cadena para el desarrollo de las comunidades rurales de México. Directa e indirectamente el crecimiento en la producción del mezcal y su aceptación en el mercado nacional e internacional favorece la economía de los participantes de cada uno de los eslabones de la cadena, desde el viverista hasta el comercializador y por supuesto el consumidor que disfruta tomar una copa de mezcal. No obstante, cuando analizamos la cadena agave mezcal, nos percatamos que la mayoría de los estudios se han enfocado en hablar de los sistemas de producción, de las características fisicoquímicas del mezcal, la fisiología del agave, y todo aquello que permita mejorar la calidad sensorial en la copa del mezcal. Sin embargo, se han descuidado partes esenciales del origen del mezcal, como su cultura, valor social, y sobre todo el sustento económico que aporta a las familias de las comunidades indígenas y rurales, que desde tiempos ancestrales se han dedicado a esta actividad como ",
+                "citedByCount": 4,
+                "url": "https://doi.org/10.58299/utp.187",
+                "primaryField": "Agricultural and Biological Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7155128509",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7155128509",
+                "doi": null,
+                "title": "Otros rostros del área metropolitana de Guadalajara. Nuevos espacios para el arte, la gastronomía y el entretenimiento",
+                "publicationDate": "2017-07-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Fabiola Crispo-García",
+                  "María J. Echeverría-Villaseñor",
+                  "Brenda DeLaTorre-Castilleja",
+                  "Tania D. Picazo-Díaz"
+                ],
+                "source": "ITESO Institutional Repository (ReI) (Western Institute of Technology and Higher Education)",
+                "abstract": "Esta investigación aborda los temas de consumo local y turismo a través de la exploración de lugares gastronómicos, recreativos y artísticos en el área metropolitana de Guadalajara. El objetivo del trabajo es mostrar la otra cara de la ciudad, es decir, los lugares que no son tan conocidos para impulsar su difusión.",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7155128509",
+                "primaryField": "Business, Management and Accounting"
+              },
+              {
+                "recordId": "crossref:10.19083/tesis/652558",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.19083/tesis/652558",
+                "title": "Incidencia de la exoneración del IGV en los costos de producción y precio de venta de la leche cruda entera en el sector de ganaderos de Lima, 2019",
+                "publicationDate": "2021-07-21",
+                "workType": "dissertation",
+                "authors": [
+                  "Raúl José Matías Arias",
+                  "Melanie Belén Rodríguez Varas"
+                ],
+                "source": null,
+                "abstract": "El presente trabajo de investigación tiene como objetivo saber la incidencia de la exoneración del IGV de la leche cruda entera en los costos de producción y precio de venta de las empresas del sector ganadero lechero de Lima, año 2019. Para ello se ha dividido la investigación en 5 capítulos. En el capítulo I se encuentra el marco teórico, que nos permite conocer las opiniones y posturas de diversos autores y expertos en el tema que nos proporciona la base teórica de la investigación. En el capítulo II, tenemos el plan de investigación donde se detalla el problema principal, la justificación, los objetivos e hipótesis generales y específicas que se validan en el presente trabajo. En el capítulo III, se presenta la metodología de la investigación, también se define la muestra y los instrumentos a utilizar de acuerdo a la metodología elegida. En el capítulo IV, se realiza el caso práctico que busca mejorar la comprensión del tema, mostrando la realidad de una empresa que goza del beneficio de la exoneración. Asimismo, se desarrolla y presenta los resultados obtenidos de los instrumentos elegidos según la metodología empleada, en el caso de la presente investigación, las entrevistas ",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.19083/tesis/652558",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.35537/10915/3321",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.35537/10915/3321",
+                "title": "Tiempo en el mercado y precio de venta: un análisis para el mercado inmobiliario del partido de La Plata",
+                "publicationDate": "2019-09-02",
+                "workType": "dissertation",
+                "authors": [
+                  "María Marta Hlaczik"
+                ],
+                "source": null,
+                "abstract": "Este trabajo presenta e investiga un conjunto de datos de propiedades en venta en la ciudad de La Plata. La información recopilada permite ciertos progresos en el entendimiento de la realidad del mercado inmobiliario. Las estrategias de los vendedores parecen variar dependiendo de las diferencias en sus propiedades y de los mercados en que se comercializan. Se analizan dos períodos distintos: 1995-1998 y 2004-2007. El porcentaje de propiedades con modificaciones de precios ha sido similar en ambos períodos. El tiempo que transcurre desde que una propiedad es puesta a la venta hasta que una revisión del precio inicial sucede es analizada haciendo uso de los modelos de duración. El uso de estos modelos permite testear las principales teorías que explican las revisiones de precios en el mercado inmobiliario. Se consideran dos segmentos separados del mercado: casas y departamentos, siendo los últimos más homogéneos y generalmente comercializados en mercados más líquidos y más dinámicos. Un mayor grado de sobreprecio aumenta el tiempo esperado en el mercado y disminuye el tiempo hacia una revisión de precios. Estos efectos son menores en mercados más dinámicos. El mayor número de potenc",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.35537/10915/3321",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.26439/ulima.tesis/9968",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.26439/ulima.tesis/9968",
+                "title": "Plan de comunicación y marketing para la venta de los departamentos del \"Condominio el Medallero\" en Villa El Salvador",
+                "publicationDate": "2020-01-09",
+                "workType": "dissertation",
+                "authors": [
+                  "Joao Antonio Puente Rodríguez"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.26439/ulima.tesis/9968",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.33386/593dp.2025.2.3039",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.33386/593dp.2025.2.3039",
+                "title": "Análisis de costos de producción y su incidencia en el precio de venta caso: fabrica DAMARET, Ambato período 2024",
+                "publicationDate": "2025-03-10",
+                "workType": "journal-article",
+                "authors": [
+                  "Verónica Ocaña-Mera",
+                  "Rosa Torres-Briones",
+                  "Pedro Díaz-Córdova"
+                ],
+                "source": "593 Digital Publisher CEIT",
+                "abstract": "El presente estudio analiza, en profundidad, la incidencia de los costos de producción en el precio de venta de la fábrica DAMARET, especializada en la fabricación de muebles de melamina en Ambato, Ecuador, durante el año 2024. Considerando el contexto competitivo y las fluctuaciones en los costos de insumos y mano de obra, este análisis se orienta a identificar y evaluar los componentes estructurales de los costos de producción, los cuales inciden significativamente en la fijación de precios que, a su vez, promueven la competitividad y la rentabilidad de la empresa. A través de una metodología cualitativa, sustentada en la observación directa, entrevistas y análisis documental, el estudio permite descomponer los costos de producción en sus elementos esenciales, esclareciendo su influencia en las decisiones estratégicas de precios. En efecto, los hallazgos sugieren que una adecuada gestión de costos faculta a la fábrica DAMARET para establecer precios de venta que no solo cubren los gastos incurridos, sino que también consolidan su posicionamiento en el mercado y aseguran su viabilidad financiera. Asimismo, esta investigación enfatiza la relevancia de implementar metodologías efica",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.33386/593dp.2025.2.3039",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.51302/rcyt.2016.4629",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.51302/rcyt.2016.4629",
+                "title": "Los bonus como componente del precio de venta. Incidencia en el IVA",
+                "publicationDate": "2016-05-07",
+                "workType": "journal-article",
+                "authors": [
+                  "Carlos Lamoca Pérez"
+                ],
+                "source": "Revista de Contabilidad y Tributación. CEF",
+                "abstract": "La distribución comercial a través de concesiones y franquicias ha experimentado tan importante crecimiento en nuestro país que hoy es difícil encontrar establecimientos autónomos en las más apreciadas zonas comerciales de las ciudades españolas. Las MARCAS han desembarcado en la distribución comercial a través de concesiones y franquicias a las que imponen sus criterios comerciales, de tal forma que convierten los contratos que unen a ambas partes en paradigmáticos contratos de adhesión. No sorprende pues que en la formación del precio de venta al consumidor final, sea la MARCA la que fije tal precio. Eso sí compensando al franquiciado de la posible pérdida de margen comercial que la reducción suponga, mediante BONUS y reintegro de los descuentos obligados. De esta forma el franquiciado obtiene su ingreso, no solamente a través del precio, sino también a través de tales BONUS y reintegros. En este trabajo se analiza la incidencia que tales prácticas tienen en el Impuesto sobre el Valor Añadido.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.51302/rcyt.2016.4629",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "e15af2184be6e0f20b89",
@@ -819,7 +1358,460 @@
           "Immune cells in cancer"
         ]
       },
-      "priorityScore": 77
+      "priorityScore": 77,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-05T02:21:29.828Z",
+        "research": {
+          "summary": "Este estudio presenta un atlas inmunológico periférico de célula única que compara a mujeres negras no hispanas (NHB) y blancas no hispanas (NHW) en diversos estados de enfermedad mamaria, desde lesiones de alto riesgo hasta cáncer invasivo. Los investigadores identificaron diferencias transcripcionales asociadas a la raza, siendo más pronunciadas en el cáncer invasivo. En pacientes NHB, se observó un enriquecimiento de programas de inflamación crónica, regulación inmunitaria y envejecimiento inmunitario en monocitos, células dendríticas, células T CD4+ y células B. Se derivó una firma inmunitaria poblacional (IMM-POP) que se asoció con una firma inmunosupresora en conjuntos de datos externos, aunque sin alcanzar significación estadística.",
+          "research_questions": [
+            "¿Cuáles son las diferencias transcripcionales en las células inmunitarias periféricas entre mujeres negras y blancas con distintos estados de enfermedad mamaria?",
+            "¿Qué vías biológicas están enriquecidas en el perfil inmunológico de las pacientes negras con cáncer de mama?",
+            "¿Puede la firma inmunitaria IMM-POP predecir un entorno inmunosupresor en otros conjuntos de datos de cáncer de mama?"
+          ],
+          "claims_to_verify": [
+            "Las diferencias transcripcionales asociadas a la raza son más pronunciadas en el cáncer de mama invasivo que en lesiones de alto riesgo.",
+            "Las pacientes NHB muestran un enriquecimiento de vías de inflamación crónica y envejecimiento inmunitario en células monocíticas, dendríticas, T CD4+ y B.",
+            "La firma IMM-POP se asocia con una firma inmunosupresora en datos externos de cáncer de mama.",
+            "La asociación de la firma IMM-POP con la inmunosupresión alcanzó significación estadística en los datos externos."
+          ],
+          "limitations": [
+            "La asociación de la firma IMM-POP con la firma inmunosupresora en conjuntos de datos externos no alcanzó significación estadística.",
+            "El estudio se centra en células del sistema inmunitario periférico (PBMC), lo que podría no reflejar completamente el microambiente tumoral local.",
+            "No se proporcionan detalles sobre la causa de las diferencias observadas entre grupos raciales."
+          ],
+          "suggested_angle": "Explorar cómo las diferencias en la respuesta inmunitaria periférica podrían explicar la mayor vulnerabilidad al cáncer de mama en mujeres negras.",
+          "confidence": "high"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-05T02:23:23.507Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "Las diferencias transcripcionales asociadas a la raza son más pronunciadas en el cáncer de mama invasivo que en lesiones de alto riesgo.",
+            "searchedAt": "2026-12-05T02:22:16.437Z",
+            "resultCount": 10,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W7198155017",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7198155017",
+                "doi": null,
+                "title": "Cuantificación de aflatoxinas en café tostado e instantáneo, de origen costarricense y que se consume en el área urbana de Costa Rica",
+                "publicationDate": "2026-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Albert Ademar Pérez-Arias"
+                ],
+                "source": "Investigative News in Education (Universidad de Costa Rica)",
+                "abstract": "El café es uno de los productos agrícolas de mayor importancia económica, social y cultural a nivel mundial y, de manera particular, para Costa Rica. No obstante, al tratarse de un alimento de origen vegetal, es especialmente, susceptible a la contaminación por hongos micotoxigénicos capaces de producir aflatoxinas, metabolitos secundarios de elevada toxicidad. Entre estas, la aflatoxina B1 (AFB1) se reconoce como la más relevante desde el punto de vista toxicológico, debido a su potente efecto hepatotóxico y carcinogénico, así como a su asociación directa con el desarrollo del carcinoma hepatocelular, especialmente en poblaciones con infección crónica por el virus de la hepatitis B. El objetivo de este estudio fue cuantificar los niveles de aflatoxinas en café tostado e instantáneo de origen costarricense consumido en el Valle Central de Costa Rica. De manera específica, se evaluó la presencia y concentración de las aflatoxinas B1, B2, G1 y G2 en diferentes tipos de café comercial (café tostado puro, café tostado con azúcar añadida y café soluble), mediante una metodología analítica validada basada en cromatografía líquida de alta resolución con detección por fluorescencia. Adicio",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7198155017",
+                "primaryField": "Agricultural and Biological Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W2769345899",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2769345899",
+                "doi": null,
+                "title": "Expresión de los canales de potasio HERG1 y KV 3.4 en lesiones potencialmente cancerizables y en carcinoma epidermoide de cavidad oral. Utilidad como marcador de transformación maligna y progresión de la enfermedad",
+                "publicationDate": "2016-07-04",
+                "workType": "dissertation",
+                "authors": [
+                  "Álvaro Fernández Fernández"
+                ],
+                "source": "Repositorio de la Universidad de Oviedo (RUO)",
+                "abstract": "INTRODUCCIÓN: El carcinoma oral de células escamosas (COCE) es el tumor maligno más frecuente en la cavidad oral, representando entre el 2 y el 4% de todos los cánceres diagnosticados. Los canales de potasio son proteínas transmembrana que han sido implicadas en el crecimiento, la progresión, la migración celular y las metástasis en numerosas neoplasias malignas. Hasta la fecha, no existen marcadores moleculares suficientemente avalados para la predicción de progresión a malignidad en el caso de trastornos orales potencialmente cancerizables (TOPC) ni para establecer el pronóstico en el COCE. MATERIAL Y MÉTODO: Se ha seleccionado una cohorte de 62 pacientes diagnosticados y tratados por leucoplasias orales con diagnóstico histológico de hiperplasia o displasia y una cohorte de 100 pacientes diagnosticados y tratados por COCE en el Hospital Universitario Central de Asturias (HUCA), obteniendo de manera retrospectiva datos demográficos, clínicos y patológicos en los casos de COCE y de manera prospectiva en los casos de TOPC. En el caso de TOPC se clasificó a los pacientes en función de si presentaron o no, transformación maligna de la lesión inicial. Se obtuvieron muestra",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W2769345899",
+                "primaryField": "Dentistry"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W1563894977",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W1563894977",
+                "doi": "https://doi.org/10.35537/10915/43302",
+                "title": "Epidemiología retrospectiva y análisis de las características múltiples del carcinoma espinocelular de la mucosa bucal con estudio histopatológico de biopsias",
+                "publicationDate": "2000-11-03",
+                "workType": "dissertation",
+                "authors": [
+                  "Judith Ethel Baudo"
+                ],
+                "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+                "abstract": "La Organización Mundial de la Salud ha venido estableciendo parámetros de estudio histológico y clasificaciones de las enfermedades precancerosas y carcinoma oral. Ha efectuado distintas revisiones con el fin de implicar los conceptos para los patólogos de todas las naciones. El objetivo general de este trabajo fue actualizar los aspectos epidemiológicos, clínicos, condicionantes, etiológicos, y de diagnóstico, pronóstico y tratamiento del carcinoma a células escamosas de la mucosa bucal. Se realizó un estudio epidemiológico retrospectivo mundial, nacional y local del carcinoma a células escamosas de la mucosa bucal, describiendo los aspectos clínicos, los factores predisponentes, analizando las últimas teorías en relación a su etiología con actualización de los conocimientos de biología molecular. Describiendo los distintos medios de diagnóstico y valorando el pronóstico y el tratamiento. Se realizó estudios histológicos de 51 carcinomas espinocelulares de la mucosa bucal recepcionados, entre los años 1976 y 1997, en el laboratorio de Patología Quirúrgica de la Asignatura de Patología y Clínica Estomatológica de la Facultad de Odontología de la UNLP y se analizaron los protocolos.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.35537/10915/43302",
+                "primaryField": "Dentistry"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7111818193",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7111818193",
+                "doi": null,
+                "title": "Caracterización de macrófagos humanos activados por BCG (B-MACs) como terapia celular antitumoral.",
+                "publicationDate": "2025-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Ercilla Rodríguez, Paula",
+                  "Aguiló Anento, Juan Ignacio",
+                  "Ainhoa Arbués"
+                ],
+                "source": "Zaguan (University of Zaragoza Repository)",
+                "abstract": "El Bacilo de Calmette-Guérin (BCG), una cepa atenuada viva de Mycobacterium bovis, se utiliza ampliamente tanto como vacuna frente a la tuberculosis como en la inmunoterapia de primera línea para el cáncer de vejiga no músculo invasivo. Su eficacia se debe, en gran parte, a la activación del sistema inmunitario, especialmente de los macrófagos, que desempeñan un papel clave en la respuesta antitumoral. En este estudio se plantea la caracterización inmunológica de los macrófagos activados por BCG (B-MACs) humanos y la evaluación de su posible aplicación como herramienta en inmunoterapia celular. Mediante el uso de la línea monocítica THP-1 y macrófagos humanos derivados de monocitos de sangre periférica (hMDMs), se analizó la infectividad de BCG-GFP, la polarización de macrófagos (M1/M2), la secreción de TNF-α y el efecto citotóxico de los B-MACs sobre células tumorales A549. Los resultados muestran que, si bien BCG-GFP infecta eficazmente las células THP-1 diferenciadas, no induce cambios significativos en su perfil de polarización. En contraste, los hMDMs infectados con BCG mostraron una clara polarización hacia un fenotipo M1, con disminución de la expresión CD163 y aumento de la",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7111818193",
+                "primaryField": "Immunology and Microbiology"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W2751245351",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2751245351",
+                "doi": null,
+                "title": "Remisión de diabetes mellitus tipo 2 a largo plazo tras cirugía bariátrica",
+                "publicationDate": "2016-02-01",
+                "workType": "dissertation",
+                "authors": [
+                  "María José de la Cruz Fernández"
+                ],
+                "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+                "abstract": "Overweight and obesity have become a major health problem in developed countries. In 2014, according to WHO, the obesity rate has tripled since1980́s, with 900 million people over 18years old with overweight of which 600million (13%) are obese. In Spain there is a 22,9% prevalence of obesity (BMI>30 kg/m2)with a 1.8% of morbid obesity (MO) (BMI> 40 kg/m2). Moreover, obesity is responsible of 3,4 million deaths and 3,9% life-years lost. It is also a risk factor for developing diseases such as cancer, cardiovascular disease and diabetes mellitus. Epidemiological studies have shown that obesity is a significant risk factor for type 2 diabetes mellitus. The free fatty acids derived from visceral adipose tissue impair insulin sensitivity and beta cell function (lipotoxicity), leading to metabolic syndrome and diabetes. Given the increasing prevalence of obesity worldwide, the epidemic of diabetes has become an even larger economic and social public health challenge. Long-term glycemic control of diabetes can halt the progression of the disease, prevent complications and reduce cardiovascular risks. However, there are needs that are not addressed by intensified multifactorial interventio",
+                "citedByCount": 4,
+                "url": "https://openalex.org/W2751245351",
+                "primaryField": "Medicine"
+              },
+              {
+                "recordId": "crossref:10.51987/evidencia.v10i1.5670",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.51987/evidencia.v10i1.5670",
+                "title": "El raloxifeno es equivalente al tamoxifeno para la prevención del cáncer de mama en las pacientes postmenopáusicas de alto riesgo",
+                "publicationDate": "2007-03-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Vilda Discacciati"
+                ],
+                "source": "Evidencia, actualizacion en la práctica ambulatoria",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.51987/evidencia.v10i1.5670",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.1787/888932510181",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1787/888932510181",
+                "title": "Gráfico 5. Los jóvenes latinoamericanos de 15 años de edad rinden menos en las pruebas de lectura que sus pares en la OCDE y las diferencias socioeconómicas pesan más sobre el desempeño de los estudiantes en América Latina.",
+                "publicationDate": "2011-09-21",
+                "workType": "component",
+                "authors": [],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.1787/888932510181",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.1016/s1134-2072(09)72747-1",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1016/s1134-2072(09)72747-1",
+                "title": "La acumulación de citologías negativas no disminuye significativamente el riesgo de cáncer invasivo de cérvix en mujeres de más de 50 años",
+                "publicationDate": "2009-11",
+                "workType": "journal-article",
+                "authors": [
+                  "Begoña Bellas Beceiro"
+                ],
+                "source": "FMC - Formación Médica Continuada en Atención Primaria",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.1016/s1134-2072(09)72747-1",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.19083/tesis/688343",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.19083/tesis/688343",
+                "title": "La alfabetización sanitaria: barreras en las campañas de comunicación sobre el cáncer de mama",
+                "publicationDate": "2026-09-26",
+                "workType": "dissertation",
+                "authors": [
+                  "Kyara Oyakawa Acevedo"
+                ],
+                "source": null,
+                "abstract": "La presente investigación busca analizar cuáles son las percepciones de las mujeres universitarias de entre 15 y 24 años sobre las campañas de prevención del cáncer de mama, debido a que en el Perú es una de las neoplasias que más muertes causa en las mujeres. Por ello, comunicar sobre la prevención es crucial para garantizar un pronóstico alentador. Sin embargo, la ineficiente alfabetización sanitaria, la cual constituye dentro de la presente investigación una barrera comunicacional en la salud, es uno de los desafíos más importantes al momento de comprender y hacer uso de la información vinculada a la salud. La revisión de los autores indica que una falta de alfabetización sanitaria podría deberse a factores como la compresión, el acceso y la calidad tanto de la información sanitaria como de las estrategias de comunicación. Por tanto, este trabajo tiene un enfoque cualitativo, con un diseño fenomenológico y utiliza la técnica de la entrevista semiestructurada aplicada a una muestra de 20 mujeres universitarias. Como principal resultado se obtuvo que existe una percepción negativa hacia los contenidos vinculados a las campañas de comunicación sobre la prevención del cáncer de mama",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.19083/tesis/688343",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.14201/gredos.156042",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.14201/gredos.156042",
+                "title": "«Las más fieles y las únicas que permanecerán adheridas a la nación de que son parte». El Trienio Liberal en Filipinas (1820-1824)",
+                "publicationDate": "2024-02-23",
+                "workType": "dissertation",
+                "authors": [
+                  "Jorge García Gimeno"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.14201/gredos.156042",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "Las pacientes NHB muestran un enriquecimiento de vías de inflamación crónica y envejecimiento inmunitario en células monocíticas, dendríticas, T CD4+ y B.",
+            "searchedAt": "2026-12-05T02:22:34.863Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 0
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.1016/s0300-2896(10)70046-6",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1016/s0300-2896(10)70046-6",
+                "title": "Inhibidores de fosfodiesterasa 4: un nuevo grupo farmacológico en el tratamiento de la inflamación crónica de las vías aéreas",
+                "publicationDate": "2010-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Julio Cortijo Gimeno"
+                ],
+                "source": "Archivos de Bronconeumología",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.1016/s0300-2896(10)70046-6",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.11144/javeriana.10554.821",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.11144/javeriana.10554.821",
+                "title": "Caracterización de células dendríticas y linfocitos T CD4+ en pacientes con urticaria papular por picadura de pulga",
+                "publicationDate": "2022-07-25",
+                "workType": "dissertation",
+                "authors": [
+                  "Omar Alberto Domínguez Amorocho"
+                ],
+                "source": null,
+                "abstract": "La urticaria papular se ha definido como una enfermedad alérgica crónica, causada por la exposición a ectoparásitos, como las pulgas. Esta enfermedad ha sido estudiada con base en modelos animales, sin embargo, aunque estos modelos son de gran utilidad en el estudio de los mecanismos inmunológicos, en la actualidad es evidente la necesidad de integrar los conocimientos adquiridos en modelos animales a la inmunología humana. Los estudios realizados en pacientes con urticaria papular por picadura de pulga (UPPP) muestran que el infiltrado presente en las lesiones corresponde a un proceso inflamatorio relacionado con predominio de Linfocitos T (LT) CD4+ y presencia de eosinófilos. Además, se encuentra mayor reconocimiento de antígenos de pulga por IgE sérica en los pacientes respecto a los controles sanos. Las observaciones clínicas muestran que la UPPP se presenta principalmente en los niños alrededor del primer año de edad, con una remisión parcial o total hacia los siete años, lo cual indica la adquisición de tolerancia a los antígenos desencadenantes de la enfermedad. También se ha visto que adultos que no residen en zona endémica de pulga pueden desarrollar hipersensibilidad cuan",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.11144/javeriana.10554.821",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.11606/d.42.2007.tde-18102007-154828",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.11606/d.42.2007.tde-18102007-154828",
+                "title": "Efeito das células dendríticas na geração de células T CD4+CD25+Foxp3+.",
+                "publicationDate": "2015-10-21",
+                "workType": "dissertation",
+                "authors": [
+                  "Ivo Marguti"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.11606/d.42.2007.tde-18102007-154828",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.1016/s0123-9392(09)70155-9",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1016/s0123-9392(09)70155-9",
+                "title": "Células dendríticas y linfocitos T reguladores naturales en pacientes con enfermedad crónica de Chagas",
+                "publicationDate": "2009-12",
+                "workType": "journal-article",
+                "authors": [
+                  "Paola Lasso",
+                  "Adriana Cuéllar",
+                  "Fernando Rosas",
+                  "Víctor Velasco",
+                  "Concepción Puerta"
+                ],
+                "source": "Infectio",
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.1016/s0123-9392(09)70155-9",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.35376/10324/3011",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.35376/10324/3011",
+                "title": "El papel de las células dendríticas en la respuesta a patrones moleculares de la pared de hongos y a la sobrecarga de células apoptóticas",
+                "publicationDate": "2019-06-13",
+                "workType": "dissertation",
+                "authors": [
+                  "Etzel Balbilin Hugo Gil"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.35376/10324/3011",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "La firma IMM-POP se asocia con una firma inmunosupresora en datos externos de cáncer de mama.",
+            "searchedAt": "2026-12-05T02:23:03.657Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 0
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.51987/evidencia.v27i4.7126",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.51987/evidencia.v27i4.7126",
+                "title": "El consumo de bebidas azucaradas se asocia con mayor riesgo de cáncer de mama en la premenopausia",
+                "publicationDate": "2024-07-26",
+                "workType": "journal-article",
+                "authors": [
+                  "Maria del Pilar Pagani",
+                  "Gonzalo Romero"
+                ],
+                "source": "Evidencia, actualizacion en la práctica ambulatoria",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.51987/evidencia.v27i4.7126",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.15425/redepriv.53.2015.10",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.15425/redepriv.53.2015.10",
+                "title": "Responsabilidad civil de las firmas de abogados, un mito en Colombia ¿Deberá una firma de abogados y su abogado miembro responder solidariamente cuando con ocasión de la conducta del último se perjudique al cliente o a un tercero?",
+                "publicationDate": "2015-06-20",
+                "workType": "journal-article",
+                "authors": [
+                  "Isabella Espinosa Forero"
+                ],
+                "source": "Revista de Derecho Privado",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.15425/redepriv.53.2015.10",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.1590/s0036-36342010000200014",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1590/s0036-36342010000200014",
+                "title": "El cadmio y el cáncer de mama: se asocia la exposición con el fenotipo similar al basal",
+                "publicationDate": "2010-04",
+                "workType": "journal-article",
+                "authors": [
+                  "Julia R. Barrett"
+                ],
+                "source": "Salud Pública de México",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.1590/s0036-36342010000200014",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.21149/spm.v58i4.8018",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.21149/spm.v58i4.8018",
+                "title": "Alteraciones de la autoestima y la imagen corporal y síntomas de depresión y ansiedad en una muestra de pacientes mexicanas con cáncer de mama",
+                "publicationDate": "2016",
+                "workType": "journal-article",
+                "authors": [
+                  "Sheila Pintado-Cucarella",
+                  "Marina Chiba-Giannini"
+                ],
+                "source": "SALUD PÚBLICA DE MÉXICO",
+                "abstract": "",
+                "citedByCount": 4,
+                "url": "https://doi.org/10.21149/spm.v58i4.8018",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.21142/tl.2022.2390",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.21142/tl.2022.2390",
+                "title": "Asociación entre la expresión de CD44 y una menor sobrevida en una población peruana con cáncer de mama",
+                "publicationDate": "2022-11-03",
+                "workType": "dissertation",
+                "authors": [
+                  "Alexandra Granda Oblitas",
+                  "Gema Ximena Quiroz Gil"
+                ],
+                "source": null,
+                "abstract": "En Perú, el cáncer de mama está catalogado como la segunda neoplasia maligna más frecuente. Se conoce que la tasa de supervivencia a los 5 años es baja, por lo cual hoy en día se busca identificar potenciales marcadores tumorales que pudieran contribuir al pronóstico. El CD44 es una glicoproteína transmembrana que se ha visto asociada a mayor carcinogénesis y aún se encuentra en estudio para identificar su relación con el cáncer de mama. Objetivo: Identificar la asociación entre la expresión de la proteína CD44 en las células tumorales y una menor sobrevida en pacientes con cáncer de mama. Material y métodos: Estudio observacional, analítico y retrospectivo en 101 pacientes mayores de edad, pertenecientes al Instituto Nacional de Enfermedades Neoplásicas (INEN) de Lima-Perú durante mayo 2016 a mayo 2018, con diagnóstico de cáncer de mama invasivo, las muestras fueron teñidas con CD44. Se analizó la base de datos mediante las pruebas Chi-cuadrado y la prueba p log rank con la curva de sobrevida Kaplan Meier. Resultados: CD44 fue positivo en el 76,2% de los casos, del cual se correlacionó con un menor estado de RE (p=0.040) y RP (p=0.023) en subtipo luminal A y una menor expresión de",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.21142/tl.2022.2390",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "a2c60b19cf7fd519eac1",
@@ -863,7 +1855,452 @@
           "Genetics and Neurodevelopmental Disorders"
         ]
       },
-      "priorityScore": 77
+      "priorityScore": 77,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-05T02:21:35.243Z",
+        "research": {
+          "summary": "Este conjunto de datos presenta dos series de RNA-sequencing bulk generadas en un modelo de pez cebra para el síndrome de Dravet a los 5 días post-fertilización. El primer dataset identifica alteraciones transcripcionales asociadas a la enfermedad comparando ejemplares scn1lab−/− con controles silvestres. El segundo dataset evalúa la respuesta transcripcional de ejemplares scn1lab−/− tratados con sertralina, orfenadrina, brexpiprazol, fenfluramina o DMSO. El objetivo es investigar cambios inducidos por compuestos y su potencial para revertir las firmas de expresión génica de la enfermedad mediante la integración de ambos conjuntos de datos tras la corrección de efectos de lote.",
+          "research_questions": [
+            "¿Qué alteraciones en la expresión génica caracterizan el modelo de pez cebra del síndrome de Dravet (scn1lab−/−)?",
+            "¿Cómo afectan tratamientos con sertralina, orfenadrina, brexpiprazol y fenfluramina al perfil transcripcional en el modelo de Dravet?",
+            "¿Pueden los compuestos probados revertir las firmas de expresión génica asociadas a la enfermedad?"
+          ],
+          "claims_to_verify": [
+            "Los cambios transcripcionales en scn1lab−/− son distintivos del síndrome de Dravet en este modelo.",
+            "Los tratamientos con sertralina, orfenadrina, brexpiprazol o fenfluramina inducen cambios transcripcionales específicos.",
+            "Existe la posibilidad de revertir la firma de expresión de la enfermedad mediante el uso de los fármacos estudiados.",
+            "Los efectos de lote pueden distinguirse de las condiciones biológicas mediante modelos estadísticos apropiados."
+          ],
+          "limitations": [
+            "Los datos provienen de un modelo de pez cebra, lo que limita la extrapolación directa a humanos.",
+            "Los datos de RNA-sequencing son de tipo 'bulk', no de célula única (scRNA-seq).",
+            "La integración de datasets independientes requiere una corrección de efectos de lote efectiva para evitar sesgos.",
+            "El estudio se centra en la respuesta transcripcional y no en la funcionalidad proteica o conductual directa."
+          ],
+          "suggested_angle": "Análisis de la capacidad de fármacos existentes para revertir la firma transcripcional del síndrome de Dravet en un modelo de pez cebra.",
+          "confidence": "high"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-05T02:25:16.614Z",
+        "status": "discovery_partial",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "Los cambios transcripcionales en scn1lab−/− son distintivos del síndrome de Dravet en este modelo.",
+            "searchedAt": "2026-12-05T02:23:23.507Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 0
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.54140/raop.v1i1.11",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.54140/raop.v1i1.11",
+                "title": "Análisis de cambios en los afloramientos en el Pacífico Ecuatorial este, durante eventos El Niño Oscilación del Sur",
+                "publicationDate": "2021",
+                "workType": "journal-article",
+                "authors": [],
+                "source": "Acta Oceanográfica",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.54140/raop.v1i1.11",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv2v88fds.16",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv2v88fds.16",
+                "title": "ANÁLISIS DE LOS CAMBIOS EN FORMACIÓN DOCENTE Y EN LOS DERECHOS DE LOS TRABAJADORES DE LA EDUCACIÓN EN EL MARCO DEL MODELO EDUCATIVO CONSERVADOR EN URUGUAY",
+                "publicationDate": "2021-07-01",
+                "workType": "book-chapter",
+                "authors": [
+                  "Eloísa Bordoli",
+                  "Stefanía Conde"
+                ],
+                "source": "La retracción del derecho a la educación en el marco de las restauraciones conservadoras",
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.2307/j.ctv2v88fds.16",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.22201/fcpys.24484903e.1990.2.59858",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.22201/fcpys.24484903e.1990.2.59858",
+                "title": "LOS CAMBIOS POLÍTICOS EN EUROPA DEL ESTE.",
+                "publicationDate": "1990-04-02",
+                "workType": "journal-article",
+                "authors": [
+                  "José Luis Hoyo Arana"
+                ],
+                "source": "Estudios Políticos",
+                "abstract": "-",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.22201/fcpys.24484903e.1990.2.59858",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.4321/s1889-836x2014000200001",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.4321/s1889-836x2014000200001",
+                "title": "Análisis de las modificaciones epigenéticas en células óseas: ¿son los osteoblastos aislados de hueso un buen modelo para estudiar cambios en la metilación del ADN?",
+                "publicationDate": "2014-06",
+                "workType": "journal-article",
+                "authors": [
+                  "L.I. Plotkin"
+                ],
+                "source": "Revista de Osteoporosis y Metabolismo Mineral",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.4321/s1889-836x2014000200001",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.3989/egeogr.1999.i237.581",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.3989/egeogr.1999.i237.581",
+                "title": "Cambios en el comercio exterior de los países del este. La difícil reinserción en Europa",
+                "publicationDate": "1999-12-30",
+                "workType": "journal-article",
+                "authors": [
+                  "Rafael Viruela Martínez"
+                ],
+                "source": "Estudios Geográficos",
+                "abstract": "Cambios en el comercio exterior de los países del Este. La difícil reinserción en Europa. Los cambios políticos y económicos en Europa del Este, el desmantelamiento del CAEM, la desintegración de la URSS, y la distensión en las relaciones internacionales han modificado la dirección de los flujos comerciales de los países postcomunistas. Si durante los cuarenta años de vigencia del CAEM la región estuvo volcada hacia la URSS, en la actualidad el Este mira hacia el Oeste, en particular hacia la Unión Europea y más concretamente hacia Alemania. La composición de las importaciones y exportaciones revela la acusada dependencia de Europa central y oriental, primero de la Unión Soviética y en la actualidad de Alemania-UE. El éxito de las reformas emprendidas exige una mayor cooperación interregional [fr] Changements dans le comerce extérieur des pays de l'Est. La difficile incorporation en Europe. Les changements politiques et économiques de l'Europe de l'Est, le démantèlement du CAEM, la désintégration de l'URSS, et la distension des relations internationales ont modifié la direction des flux commerciaux des pays postcommunistes. Si pendant les quarante ans d'existence du CAEM la région ",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.3989/egeogr.1999.i237.581",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "Los tratamientos con sertralina, orfenadrina, brexpiprazol o fenfluramina inducen cambios transcripcionales específicos.",
+            "searchedAt": "2026-12-05T02:23:45.655Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 0
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.35376/10324/52424",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.35376/10324/52424",
+                "title": "Cambios clínicos y hemodinámicos de los pacientes con insuficiencia cardíaca crónica tratados mediante descompresión percutánea de la aurícula izquierda con dispositivos específicos",
+                "publicationDate": "2022-03-14",
+                "workType": "dissertation",
+                "authors": [
+                  "Javier Tobar Ruiz"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.35376/10324/52424",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.64239/pi-es-qt7704",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.64239/pi-es-qt7704",
+                "title": "Sertralina en pacientes con enfermedad cardiovascular: lo que los psiquiatras deben saber",
+                "publicationDate": "2025-07-24",
+                "workType": "report",
+                "authors": [
+                  "Scott R. Beach"
+                ],
+                "source": null,
+                "abstract": "La depresión afecta al 20 % de los pacientes con enfermedad coronaria y al 35 % de los pacientes con insuficiencia cardíaca, aumentando significativamente el riesgo de mortalidad. Los SSRI son generalmente seguros en la enfermedad coronaria. Los SSRI presentan mayor evidencia en la enfermedad coronaria que en la insuficiencia cardíaca. La sertralina parece ser segura tras un SCA, aunque la evidencia de su beneficio sobre los desenlaces cardíacos mayores sigue siendo inconclusa.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.64239/pi-es-qt7704",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.14201/gredos.128504",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.14201/gredos.128504",
+                "title": "Efectos de la administración de un inhibidor de la recaptación de serotonina, Sertralina, sobre los cambios inducidos por el estrés prenatal",
+                "publicationDate": "2019-07-24",
+                "workType": "dissertation",
+                "authors": [
+                  "Inês Pereira de Figueiredo"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.14201/gredos.128504",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.5821/dissertation-2117-94855",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.5821/dissertation-2117-94855",
+                "title": "Estudio de los cambios, durante el proceso de restauración, en la materia orgánica, la biomasa microbiana y la actividad biológica de suelos degradados enmendados con lodos de EDAR sometidos a diferentes pos-tratamientos",
+                "publicationDate": "2023-07-18",
+                "workType": "dissertation",
+                "authors": [
+                  "Graciela Marando"
+                ],
+                "source": null,
+                "abstract": "En España, la legislación minera obliga, desde el año 1982, a que todas las actividades mineras realicen trabajos de restauración con el fin de devolver al entorno aquellos terrenos afectados por las actividades extractivas. En la presente tesis doctoral se ha comprobado la aplicabilidad de lodos de depuradora que han sido sometidos a secado térmico o a compostaje, como fuente de materia orgánica (MO) y nutrientes para sustratos minerales de restauración (residuos de extracción y de trituración) de áreas dedicadas a actividades extractivas de piedra caliza a cielo abierto. El contenido de de Carbono orgánico (C), C-biomasa microbiana (CBM), carbohidratos totales (CHT), carbohidratos extractables (CHE), respiración basal (RB) y actividades β-glucosidasa (GLU) y β-galactosidasa (GAL) fueron utilizados como índices de calidad del suelo o indicadores del éxito de la restauración. Suelos naturales no alterados por acción antrópica fueron utilizados como referencia para los indicadores establecidos. Se evaluó el efecto del pre-tratamiento de los suelos (secado al aire o secado al aire y rehumedecimiento) sobre los parámetros bioquímicos con el objeto de dilucidar su validez para las dete",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5821/dissertation-2117-94855",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.4467/20843917rc.22.017.15866",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.4467/20843917rc.22.017.15866",
+                "title": "Microcortesía y cambios en los tratamientos pronominales en español",
+                "publicationDate": "2022-09-13",
+                "workType": "journal-article",
+                "authors": [
+                  "Virginia Bertolotti"
+                ],
+                "source": "Romanica Cracoviensia",
+                "abstract": "Micropoliteness and change in the pronominal system of adresse forms This paper examines the concept of micropoliteness or sympathetic politeness as a type of verbal politeness different from normal courtesy or strategic courtesy that have been used to explain some uses of forms of address in Spanish. This concept allows for a common explanation for some uses of Hispanic address forms, usually conceived as exceptional cases (the so-called: affectionate usted (Sp. usted de cariño/de coqueteo), patrician usted (Sp. usted Patricio), festive usted (usted festivo), affective su merced (Sp. su merced afectivo) or meliorative vosotros (Sp. vosotros meliorativo)). The analysis of the data provided in the bibliography and some of our own shows how these treatments described in the literature are not fully explained neither through the classic concepts of power and solidarity nor through other parameters that extend and complement the previous ones.",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.4467/20843917rc.22.017.15866",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "Existe la posibilidad de revertir la firma de expresión de la enfermedad mediante el uso de los fármacos estudiados.",
+            "searchedAt": "2026-12-05T02:23:55.440Z",
+            "resultCount": 10,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "error",
+                "message": "The operation was aborted due to timeout"
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W7125765952",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7125765952",
+                "doi": null,
+                "title": "Utilidad de los hidrogeles para la restauración de la barrera intestinal en la enfermedad hepática",
+                "publicationDate": "2025-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Ignacio Iborra Chaqués"
+                ],
+                "source": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+                "abstract": "La disfunció de la barrera intestinal exerceix un paper clau en la fisiopatologia de les malalties hepàtiques. L'augment de la permeabilitat intestinal, com a conseqüència d'aquesta disfunció, indueix una resposta proinflamatòria a nivell hepàtic que provoca la destrucció del parènquima i la seva substitució per teixit fibrós, un procés potencialment reversible en estadis inicials. Aquesta tesi doctoral explora la utilitat dels hidrogels com a estratègia terapèutica innovadora per restaurar la integritat de la barrera intestinal, amb l'objectiu de disminuir la inflamació crònica sistèmica, mitigar el dany hepàtic i les seves complicacions.",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7125765952",
+                "primaryField": "Materials Science"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W4384824366",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W4384824366",
+                "doi": "https://doi.org/10.14201/gredos.152933",
+                "title": "Tratamiento de la osteonecrosis de la cabeza femoral mediante la administración de células mesenquimales autólogas",
+                "publicationDate": "2023-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Francisco Javier García"
+                ],
+                "source": "Gredos (University of Salamanca)",
+                "abstract": "Osteonecrosis of the femoral head is a progressive disease that, due to different pathophysiological mechanisms not yet fully understood, causes a decrease in the blood supply to the bone with the consequent bone cell death. In the early stages, it may present with mild symptoms or even asymptomatic, but in more advanced stages, especially when it affects to the joint architecture of the hip, the symptoms are usually disabling, and the therapeutic options prior to total arthroplasty are scarce and have a controversial efficacy. Based on recent advances in the field of cell therapy, we propose a phase II clinical trial in 8 patients in which we combined a classic treatment such as core decompression of the femoral head with the addition of autologous mesenchymal cells obtained from the iliac crest of the patients, which have previously been isolated and cultured. Each patient had a minimum follow-up of one year; the clinical evolution was periodically evaluated during that period using questionnaires and scales such as the VAS, the Harris Hip Score and the SF-36. Control radiographs were performed at each visit and magnetic resonance imaging was also performed in the last two visits",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.14201/gredos.152933",
+                "primaryField": "Medicine"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W3008765434",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W3008765434",
+                "doi": null,
+                "title": "Caracterización de la patología amiloide y su relación con la microglía en modelos transgénicos de la enfermedad de Alzheimer",
+                "publicationDate": "2020-02-24",
+                "workType": "dissertation",
+                "authors": [
+                  "Cristina Nuñez Diaz"
+                ],
+                "source": "Repositorio Institucional de la Universidad de Málaga (University of Málaga)",
+                "abstract": "En la enfermedad de Alzheimer, la acumulación de beta-amiloide (Abeta) y de fosfo-tau, principales lesiones de esta enfermedad, va acompañada de una respuesta inflamatoria con activación microglial y astroglial. Variantes genéticas microgliales están asociadas con riesgo de padecer EA esporádico reforzando una estrecha relación entre estas células y la patogénesis de la enfermedad. Esta Tesis propone como hipótesis que el avance de la patología amiloide ocurre por disfunción/degeneración de la microglía activada. El objetivo general ha sido caracterizar fenotipos microgliales y su relación con la progresión de la patología en el hipocampo de un modelo APP/PS1. Los resultados demuestran que las placas adquieren mayor toxicidad con el tiempo, hecho que podría determinar la progresión hacia fases clínicas. La activación microglial asociada a las placas se satura con el tiempo sugiriendo agotamiento o degeneración microglial, al igual que ocurre en los pacientes. El estudio ultraestructural reveló diferentes subtipos funcionales microgliales con potencial de proteger el parénquima nervioso mediante fagocitosis de Abeta, compactación y/o aislamiento de las placas. La microglía podría pa",
+                "citedByCount": 1,
+                "url": "https://openalex.org/W3008765434",
+                "primaryField": "Neuroscience"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W2207821444",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2207821444",
+                "doi": null,
+                "title": "Efecto de adalimumab sobre el metabolismo mineral óseo en la enfermedad de Crohn",
+                "publicationDate": "2010-10-18",
+                "workType": "dissertation",
+                "authors": [
+                  "Daniel Sánchez‐Cano"
+                ],
+                "source": "Institutional Repository of the University of Granada (University of Granada)",
+                "abstract": "INTRODUCCION: Los pacientes con enfermedad de Crohn (EC) se encuentran en riesgo de desarrollar osteoporosis. Uno de los posibles factores que influyen en el desarrollo de una DMO baja en la EC seria el proceso inflamatorio en si. El sistema constituido por el RANKL y la OPG, junto con la citoquina TNF-?, representan un potencial nexo de union entre la inflamacion y la homeostasis osea. Adalimumab es un farmaco anti-TNF indicado en el tratamiento de la EC que no han respondido a la terapia convencional. El efecto del bloqueo del TNF- ? sobre el metabolismo oseo no esta aun bien establecido. OBJETIVOS: Evaluar el efecto del tratamiento con adalimumab (dosis de carga segun la gravedad del cuadro, seguida de mantenimiento con 40 miligramos subcutaneos cada 2 semanas) sobre la DMO, los marcadores de remodelado oseo, el sistema OPG/RANKL y el sTNF-RI en una cohorte de pacientes con EC, comparandola con un grupo control constituido por enfermos con EC en la que dicho agente no esta indicado. PACIENTES: Tipo de estudio: longitudinal. Tamano de la muestra: 64 pacientes (20 casos y 44 controles). Sujetos de estudio: pacientes con EC procedentes de las consultas de Aparato Digestivo de los H",
+                "citedByCount": 1,
+                "url": "https://openalex.org/W2207821444",
+                "primaryField": "Medicine"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W2346497733",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2346497733",
+                "doi": null,
+                "title": "Relación entre los niveles de expresión de los receptores de membrana de la melatonina y las diferencias de género en la progresión del cáncer colorrectal",
+                "publicationDate": "2015-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Ana Maté Ambélez"
+                ],
+                "source": "Institutional Repository of the University of Granada (University of Granada)",
+                "abstract": "El cáncer colorrectal es la tercera neoplasia más frecuente en el mundo, con un millón de casos nuevos estimados y medio millón de muertes anuales. Sin embrago únicamente el 60% de los casos diagnosticados llegan a controlarse con las terapias actuales. La melatonina es una indolamina que actua como una hormona endocrina, paracrina y autocrina, realizando múltiples funciones como la regulación del ritmo circadiano, tiene propiedades antioxidantes y ejerce efectos inmunomoduladores y oncostáticos. Además de en la glándula pineal se sintetiza también en otros órganos como el intestino, donde se han demostrado concentraciones diez veces mayores que en el plasma. Desde las últimas dos décadas se vienen estudiando las propiedades de la melatonina en la inhibición del crecimiento celular, en el control de la capacidad invasiva y metastática de diversos tumores, así como en la inducción de la diferenciación celular. Los mecanismo implicados en estas acciones no son del todo conocidos, aunque se sabe de la implicación de los receptores de membrana y nucleares en las acciones de la melatonina en el CCR. Hay una clara evidencia de la existencia de diferencias de género en el desarrollo y pro",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W2346497733",
+                "primaryField": "Neuroscience"
+              },
+              {
+                "recordId": "crossref:10.18002/10612/3379",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.18002/10612/3379",
+                "title": "Efecto de las isoflavonas de la soja sobre los niveles en leche de fármacos de uso veterinario mediante la inhibición del transportador ABCG2/ BCRP",
+                "publicationDate": "2019-11-25",
+                "workType": "dissertation",
+                "authors": [
+                  "Miriam Pérez Guerrero"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.18002/10612/3379",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.1016/j.nrl.2009.12.003",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1016/j.nrl.2009.12.003",
+                "title": "Variabilidad y tendencias en el uso de fármacos contra la demencia. Estimación de la prevalencia de la enfermedad de Alzheimer en Castilla-La Mancha",
+                "publicationDate": "2010-05",
+                "workType": "journal-article",
+                "authors": [
+                  "J.J. Criado-Álvarez",
+                  "C. Romo Barrientos"
+                ],
+                "source": "Neurología",
+                "abstract": "",
+                "citedByCount": 11,
+                "url": "https://doi.org/10.1016/j.nrl.2009.12.003",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.15581/10171/68415",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.15581/10171/68415",
+                "title": "Construcción de un Índice que permita la evaluación integral de la Enfermedad de Parkinson (ÍNDICE DE GRAVEDAD DE LA ENFERMEDAD DE PARKINSON -IGEP-), mediante el empleo del Escalamiento Óptimo",
+                "publicationDate": "2024-01-18",
+                "workType": "dissertation",
+                "authors": [
+                  "Marcos Serrano"
+                ],
+                "source": null,
+                "abstract": "La Enfermedad de Parkinson es un trastorno neuroprogesivo, degenerativo que para el año 2016 afectaba a 6,1 millones de personas. Esta entidad se caracteriza por la presencia de síntomas motores, trastornos neuropsiquiátricos y desórdenes autonómicos, estos dos últimos son a veces más invalidantes que la afectación motora. Para su evaluación existen diferentes herramientas que han sido aprobadas por la Parkinson`s Disease and Movement Disorders Society, la entidad rectora mundial para los desórdenes del movimiento. Cada una de éstas se centra en un determinado dominio y la importancia que se dé a cada uno de estos problemas depende del juicio subjetivo del evaluador. Esta aproximación evaluativa parcelar, impide que de una manera objetiva se pueda realizar una aproximación integral y holística al grado de afectación del paciente. Por ello se diseñó esta investigación, con el objetivo de que, mediante un algoritmo matemático, como es el Escalamiento Óptimo se pondere 10 dimensiones de suma importancia a la hora de examinar a un enfermo con Parkinson y se construya el Índice de Gravedad de la Enfermedad de Parkinson -IGEP-; se tomó en cuenta la edad, el grado de afectación motora, la",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.15581/10171/68415",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.17227/bio-grafia.vol.10.num19-7222",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.17227/bio-grafia.vol.10.num19-7222",
+                "title": "El uso de la biota local, como posibilidad para el aprendizaje de los contenidos de enseñanza de la Ecología",
+                "publicationDate": "2017-12-10",
+                "workType": "journal-article",
+                "authors": [
+                  "Ingrid Angélica Arias Santos"
+                ],
+                "source": "Revista Bio-grafía Escritos sobre la biología y su enseñanza",
+                "abstract": "El presente trabajo, surge del proyecto de práctica pedagógica planteado como requisito de formación de la Universidad Pedagógica Nacional durante el año 2015. La investigación tuvo como objeto identificar los procesos de modificabilidad en el aprendizaje de contenidos de enseñanza de interacciones ecológicas tras la implementación de cuatro actividades, que pretendían diagnosticar, diseñar y evaluar, diversas estrategias didácticas que involucraran la biota local. Este proyecto se lleva a cabo en el Instituto Alberto Merani, con una población de 20 estudiantes del curso Proyectivo C (estudiantes en su último año escolar entre los 16 y 18 años). Se empleó como metodología el análisis de contenido para sistematizar y encontrar categorías que permitieran identificar los cambios producidos durante el estudio. Como principales conclusiones, se encuentra que la planificación y uso de actividades que involucren el contexto de los estudiantes puede favorecer la comprensión y transferencia de los contenidos abordados en clase, por otro lado los procesos de aprendizaje difieren significativamente entre estudiantes y pese al uso de estrategias diversas, en algunos estudiantes persisten las i",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.17227/bio-grafia.vol.10.num19-7222",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/jj.26844228.5",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/jj.26844228.5",
+                "title": "LA SEDITION ACT DE 1798 Y EL LIBELO SEDICIOSO:",
+                "publicationDate": "2018-06-11",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Clear and Present Danger test. La libertad de expresión en los límites de la democracia",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/jj.26844228.5",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "f907012180223317ceaf",
