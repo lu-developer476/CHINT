@@ -32,7 +32,7 @@ CHINT es un sitio editorial estático con un blog dinámico y un pipeline de inv
 
 1. GitHub Actions recopila fuentes académicas y feeds habilitados.
 2. Workers AI prepara briefs de investigación; OpenAlex, Crossref y Europe PMC descubren bibliografía relacionada.
-3. El filtro automático exige coincidencia temática y al menos dos proveedores. Es una barrera contra referencias manifiestamente ajenas, no una verificación factual.
+3. El filtro automático exige coincidencia temática para el modo multi-fuente. Si las búsquedas no encuentran bibliografía realmente relacionada, puede preparar un análisis limitado a una sola fuente primaria, sin fingir corroboración externa.
 4. Las propuestas se guardan directamente en `main` bajo `editorial/proposals/` y quedan pendientes de revisión humana. No se crean Pull Requests ni se publican automáticamente.
 5. La publicación requiere ejecutar manualmente `CHINT — Publicar propuestas aprobadas`, indicar el ID de propuesta y una puntuación editorial de 85 a 100. El workflow registra al usuario que lo ejecutó, ejecuta pruebas y valida el artículo antes de guardarlo como publicado.
 
