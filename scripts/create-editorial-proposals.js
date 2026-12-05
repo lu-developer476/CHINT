@@ -49,6 +49,7 @@ function validateGeneratedArticle(article) {
   }
   if (!CATEGORIES.includes(article?.category)) errors.push('Categoría fuera del catálogo.');
   if (!Array.isArray(article?.tags) || article.tags.length < 2) errors.push('Se requieren al menos dos etiquetas.');
+  if (typeof article?.conclusion !== 'string' || article.conclusion.trim().length < 100) errors.push('La conclusión debe tener al menos 100 caracteres.');
   if (!Array.isArray(article?.sections) || article.sections.length < 3) errors.push('Se requieren al menos tres secciones.');
   for (const [index, section] of (article?.sections || []).entries()) {
     if (!section.heading || !Array.isArray(section.paragraphs) || !section.paragraphs.length) {
@@ -167,7 +168,7 @@ async function main() {
           publishedAt: new Date().toISOString(),
           status: 'draft',
           readingMinutes: Math.max(3, Math.ceil(generated.sections.reduce((n, section) => n + section.paragraphs.join(' ').split(/\s+/).length, 0) / 220)),
-          sections: generated.sections,
+          sections: [...generated.sections, { heading: 'Conclusión', paragraphs: [generated.conclusion] }],
           sources: [{ title: sourceTitle, url: candidate.url }]
         },
         editorialChecklist: {
