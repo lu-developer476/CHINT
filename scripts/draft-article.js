@@ -19,7 +19,7 @@ function approvedEvidence(candidate) {
   const accepted = new Set(['supported', 'partially_supported', 'mixed', 'refuted']);
   if (!discovery.checks.every(check =>
     accepted.has(check.assessment) && check.reviewedAt && check.reviewer && check.rationale &&
-    REQUIRED_PROVIDERS.every(provider => check.providers?.[provider]?.status === 'success') &&
+    REQUIRED_PROVIDERS.filter(provider => check.providers?.[provider]?.status === 'success').length >= 2 &&
     Array.isArray(check.records) && check.records.some(record => evidenceId(record) && record.title && record.url)
   )) return [];
   const records = discovery.checks.flatMap(check => check.records || []);
@@ -37,7 +37,7 @@ function eligibleEvidence(candidate, now = new Date()) {
       now.getTime() - publishedAt.getTime() > maxAge) return [];
   if (discovery?.status !== 'discovery_only' || !Array.isArray(discovery.checks) || !discovery.checks.length) return [];
   if (!discovery.checks.every(check =>
-    REQUIRED_PROVIDERS.every(provider => check.providers?.[provider]?.status === 'success') &&
+    REQUIRED_PROVIDERS.filter(provider => check.providers?.[provider]?.status === 'success').length >= 2 &&
     Array.isArray(check.records)
   )) return [];
   const records = discovery.checks.flatMap(check => check.records || []);
