@@ -121,7 +121,10 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+lu-developer476@users.noreply.github.com"
-          git add editorial/proposals content/drafts.json
+          git add content/drafts.json
+          if [ -n "$(find editorial/proposals -maxdepth 1 -type f -print -quit 2>/dev/null)" ]; then
+            git add editorial/proposals
+          fi
           git commit -m "editorial: guardar propuestas pendientes de revisión humana"
           git fetch origin main
           git rebase origin/main
