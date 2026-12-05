@@ -78,6 +78,54 @@ function parseJsonObject(raw) {
 
 function evidenceId(record) { return record.recordId || record.openAlexId || null; }
 function evidenceProvider(record) { return record.provider || String(record.recordId || '').split(':')[0].toLowerCase().replace('openalex', 'OpenAlex').replace('crossref', 'Crossref').replace('europepmc', 'Europe PMC') || null; }
+
+function selectEvidenceForPrompt(evidence, limit = 10) {
+  const selected = [];
+  const selectedIds = new Set();
+  const selectedProviders = new Set();
+  for (const record of evidence) {
+    const id = evidenceId(record);
+    const provider = evidenceProvider(record);
+    if (!id || !provider || selectedProviders.has(provider)) continue;
+    selected.push(record);
+    selectedIds.add(id);
+    selectedProviders.add(provider);
+    if (selected.length >= limit) return selected;
+  }
+  for (const record of evidence) {
+    const id = evidenceId(record);
+    if (!id || selectedIds.has(id)) continue;
+    selected.push(record);
+    selectedIds.add(id);
+    if (selected.length >= limit) break;
+  }
+  return selected;
+}
+
+function applyCitationRepair(draft, repair, allowedSourceIds) {
+  if (!Array.isArray(draft?.sections) || !Array.isArray(repair?.sections) ||
+      repair.sections.length !== draft.sections.length) {
+    throw new Error('La reparación de citas no devolvió una sección por cada sección del artículo.');
+  }
+  const sections = draft.sections.map((section, index) => {
+    const repairedSection = repair.sections[index];
+    if (!repairedSection || repairedSection.heading !== section.heading) {
+      throw new Error('La reparación de citas alteró el orden o los encabezados de las secciones.');
+    }
+    const originalIds = Array.isArray(section.source_ids) ? section.source_ids : [];
+    const repairedIds = Array.isArray(repairedSection.source_ids) ? repairedSection.source_ids : [];
+    const validIds = [...originalIds, ...repairedIds]
+      .filter(id => typeof id === 'string' && allowedSourceIds.has(id));
+    return { ...section, source_ids: [...new Set(validIds)] };
+  });
+  return { ...draft, sections };
+}
+
+function hasOnlyCitationErrors(errors) {
+  return errors.length > 0 && errors.every(error =>
+    /debe citar fuentes|identificador que no fue aprobado|dos fuentes bibliográficas distintas|dos proveedores bibliográficos independientes/.test(error)
+  );
+}
 function approvedEvidence(candidate) {
   const discovery = candidate?.evidenceDiscovery;
   const approval = candidate?.editorialApproval;
@@ -119,7 +167,7 @@ function eligibleEvidence(candidate, now = new Date()) {
   const independentProviders = new Set(evidence.map(record => record.provider).filter(Boolean));
   return independentProviders.size >= 2 ? evidence : [];
 }
-function validateDraft(draft, allowedSourceIds) {
+function validateDraft(draft, allowedSourceIds, sourceProviders = new Map()) {
   const errors = [];
   if (!draft || typeof draft !== 'object' || Array.isArray(draft)) return ['La respuesta debe ser un objeto JSON.'];
   for (const key of ['title', 'dek', 'summary', 'conclusion']) {
@@ -137,12 +185,62 @@ function validateDraft(draft, allowedSourceIds) {
   }
   const used = new Set((draft.sections || []).flatMap(section => section.source_ids || []));
   if (used.size < 2) errors.push('El borrador debe utilizar al menos dos fuentes bibliográficas distintas.');
+  if (sourceProviders instanceof Map && sourceProviders.size) {
+    const usedProviders = new Set([...used].map(id => sourceProviders.get(id)).filter(Boolean));
+    if (usedProviders.size < 2) errors.push('El borrador debe citar al menos dos proveedores bibliográficos independientes.');
+  }
   return errors;
 }
 async function readJson(file) { return JSON.parse(await fs.readFile(path.join(ROOT, file), 'utf8')); }
 async function writeJson(file, value) { await fs.writeFile(path.join(ROOT, file), JSON.stringify(value, null, 2) + '\n', 'utf8'); }
 
-async function generateDraft(candidate, evidence) {
+
+async function repairMissingCitations(draft, evidence, endpoint, token) {
+  const catalog = selectEvidenceForPrompt(evidence, 10).map(record => ({
+    id: evidenceId(record),
+    provider: evidenceProvider(record),
+    title: record.title,
+    abstract: String(record.abstract || '').slice(0, 1000)
+  }));
+  const prompt = [
+    'Eres un asistente de documentación bibliográfica. No redactes ni reescribas el artículo.',
+    'Asigna source_ids a cada sección usando EXCLUSIVAMENTE los IDs exactos del catálogo.',
+    'Lee el encabezado y el párrafo de cada sección; elige referencias cuyo título y resumen tengan relación real con ese contenido.',
+    'Cada sección debe devolver al menos un source_id pertinente. El artículo completo debe utilizar al menos dos IDs distintos y, siempre que la evidencia lo permita, dos proveedores distintos.',
+    'No inventes IDs. No cambies encabezados, no cambies el orden, no agregues ni elimines secciones.',
+    'Si ninguna fuente del catálogo respalda razonablemente una sección, devuelve un array vacío para esa sección; no fuerces una cita irrelevante.',
+    'Devuelve únicamente este objeto JSON: {"sections":[{"heading":"encabezado exacto","source_ids":["id-exacto"]}]}',
+    'Secciones del artículo: ' + JSON.stringify(draft.sections.map(section => ({
+      heading: section.heading,
+      paragraph: section.paragraph
+    }))),
+    'Catálogo permitido: ' + JSON.stringify(catalog)
+  ].join('\\n\\n');
+
+  const response = await fetch(endpoint, {
+    method: 'POST',
+    headers: { authorization: 'Bearer ' + token, 'content-type': 'application/json' },
+    body: JSON.stringify({
+      messages: [
+        { role: 'system', content: 'Responde exclusivamente con JSON válido. No añadas explicaciones ni Markdown.' },
+        { role: 'user', content: prompt }
+      ],
+      max_completion_tokens: 1200,
+      chat_template_kwargs: { enable_thinking: false },
+      temperature: 0.1
+    }),
+    signal: AbortSignal.timeout(60000)
+  });
+  const payload = await response.json();
+  if (!response.ok || payload.success === false) {
+    throw new Error('Cloudflare Workers AI rechazó la reparación de citas: HTTP ' + response.status);
+  }
+  const raw = extractResponse(payload).trim();
+  console.log('[CHINT draft] Diagnóstico de reparación de citas: ' + JSON.stringify(responseDiagnostics(payload, raw)));
+  const repair = parseJsonObject(raw);
+  return applyCitationRepair(draft, repair, new Set(evidence.map(evidenceId)));
+}
+\nasync function generateDraft(candidate, evidence) {
   const accountId = process.env.CLOUDFLARE_ACCOUNT_ID;
   const token = process.env.CLOUDFLARE_API_TOKEN;
   if (!accountId || !token) throw new Error('Faltan los secretos de Cloudflare Workers AI.');
@@ -152,12 +250,14 @@ async function generateDraft(candidate, evidence) {
     'Redacta un borrador editorial, no una publicación final. No inventes datos, citas, resultados ni enlaces.',
     'No afirmes que las fuentes encontradas corroboran automáticamente el tema. Explica límites, desacuerdos y ausencia de evidencia; nunca conviertas una hipótesis en un hecho.',
     'Usa exclusivamente los registros bibliográficos entregados. Cada sección debe incluir source_ids reales del conjunto disponible.',
+    'source_ids es obligatorio en las tres secciones: cada array debe incluir al menos un identificador EXACTO del catálogo bibliográfico. No omitas la clave, no uses títulos en su lugar y no inventes identificadores.',
+    'El artículo completo debe citar al menos dos registros de proveedores independientes distintos; distribuye las referencias en las secciones donde resulten pertinentes.',
     'Devuelve únicamente JSON válido con title, dek, summary, category, sections (exactamente 3 objetos con heading, paragraph, source_ids), conclusion.',
     'Cada párrafo de sección debe tener entre 350 y 650 caracteres. La conclusión debe sintetizar hallazgos y límites. Usa un tono informativo, evita sensacionalismo y separa evidencia de hipótesis.',
     'Categorías permitidas: ' + CATEGORIES.join(', '),
     'Tema y categoría sugerida: ' + JSON.stringify({ title: candidate.title, category: candidate.category, brief: candidate.aiResearch?.research?.summary }),
     'Afirmaciones y evaluaciones: ' + JSON.stringify(candidate.evidenceDiscovery.checks.map(check => ({ claim: check.claim, interpretation: check.interpretation, providers: check.providers, resultCount: check.resultCount }))),
-    'Registros bibliográficos encontrados (no verificados; muestra máxima de 10): ' + JSON.stringify(evidence.slice(0, 10).map(record => ({ id: evidenceId(record), provider: record.provider, title: record.title, doi: record.doi, authors: record.authors, source: record.source, publicationDate: record.publicationDate, abstract: String(record.abstract || '').slice(0, 1200), url: record.url })))
+    'Catálogo bibliográfico permitido (no verificado; contiene proveedores independientes): ' + JSON.stringify(selectEvidenceForPrompt(evidence, 10).map(record => ({ id: evidenceId(record), provider: evidenceProvider(record), title: record.title, doi: record.doi, authors: record.authors, source: record.source, publicationDate: record.publicationDate, abstract: String(record.abstract || '').slice(0, 1200), url: record.url })))
   ].join('\n\n');
   let messages = [
     { role: 'system', content: 'Responde exclusivamente con un objeto JSON válido. Sin Markdown, sin bloques de código y sin texto adicional.' },
@@ -202,7 +302,17 @@ async function generateDraft(candidate, evidence) {
   }
   if (!draft) throw new Error('No se pudo recuperar JSON válido tras dos intentos: ' + (parseError?.message || 'respuesta vacía'));
   const allowed = new Set(evidence.map(evidenceId));
-  const errors = validateDraft(draft, allowed);
+  const sourceProviders = new Map(evidence.map(record => [evidenceId(record), evidenceProvider(record)]));
+  let errors = validateDraft(draft, allowed, sourceProviders);
+  if (hasOnlyCitationErrors(errors)) {
+    try {
+      console.log('[CHINT draft] Faltan citas válidas; se inicia una reparación bibliográfica específica.');
+      draft = await repairMissingCitations(draft, evidence, endpoint, token);
+      errors = validateDraft(draft, allowed, sourceProviders);
+    } catch (error) {
+      console.error('[CHINT draft] No se pudo reparar la asignación de citas: ' + error.message);
+    }
+  }
   if (errors.length) throw new Error('Borrador rechazado: ' + errors.join(' '));
   const used = new Set(draft.sections.flatMap(section => section.source_ids));
   return {
@@ -247,4 +357,4 @@ if (require.main === module) main().catch(error => {
   console.error('[CHINT draft] Error fatal:', error);
   process.exitCode = 1;
 });
-module.exports = { approvedEvidence, eligibleEvidence, validateDraft, extractResponse, responseDiagnostics, parseJsonObject, evidenceId };
+module.exports = { approvedEvidence, eligibleEvidence, validateDraft, extractResponse, responseDiagnostics, parseJsonObject, evidenceId, selectEvidenceForPrompt, applyCitationRepair, hasOnlyCitationErrors };

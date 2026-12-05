@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { approvedEvidence, validateDraft, extractResponse, responseDiagnostics, parseJsonObject } = require('../scripts/draft-article');
+const { approvedEvidence, validateDraft, extractResponse, responseDiagnostics, parseJsonObject, selectEvidenceForPrompt, applyCitationRepair, hasOnlyCitationErrors } = require('../scripts/draft-article');
 function approvedCandidate() {
   return {
     editorialApproval: { approvedBy: 'editor@example.org', approvedAt: '2026-12-04T00:00:00.000Z', rationale: 'Revisión editorial inicial documentada.' },
@@ -64,7 +64,9 @@ test('validates article structure and approved source identifiers from any provi
     ],
     conclusion: 'Conclusión prudente.'
   };
-  assert.deepEqual(validateDraft(draft, new Set(['openalex:W1', 'crossref:10.1234/two'])), []);
+  const allowed = new Set(['openalex:W1', 'crossref:10.1234/two']);
+  const providers = new Map([['openalex:W1', 'OpenAlex'], ['crossref:10.1234/two', 'Crossref']]);
+  assert.deepEqual(validateDraft(draft, allowed, providers), []);
   assert.ok(validateDraft(draft, new Set(['openalex:W1'])).some(error => error.includes('no fue aprobado')));
 });
 test('rejects malformed article drafts and unsupported categories', () => {
@@ -113,4 +115,69 @@ test('rejects section paragraphs that are too short to form a substantive articl
 });
 test('rejects truncated JSON instead of silently accepting it', () => {
   assert.throws(() => parseJsonObject('{"title":"CHINT"'), /objeto JSON completo/);
+});
+
+test('selects at least one record per provider before filling the prompt evidence sample', () => {
+  const evidence = Array.from({ length: 12 }, (_, index) => ({
+    recordId: 'openalex:W' + index,
+    provider: 'OpenAlex',
+    title: 'OpenAlex study ' + index
+  }));
+  evidence.push({ recordId: 'crossref:10.1234/test', provider: 'Crossref', title: 'Crossref study' });
+  const selected = selectEvidenceForPrompt(evidence, 10);
+  assert.equal(selected.length, 10);
+  assert.ok(selected.some(record => record.provider === 'OpenAlex'));
+  assert.ok(selected.some(record => record.provider === 'Crossref'));
+});
+
+test('applies citation repair without changing article text and ignores IDs outside the evidence catalogue', () => {
+  const draft = {
+    sections: [
+      { heading: 'Contexto', paragraph: 'Texto original 1', source_ids: [] },
+      { heading: 'Hallazgos', paragraph: 'Texto original 2', source_ids: ['openalex:W1'] },
+      { heading: 'Límites', paragraph: 'Texto original 3', source_ids: [] }
+    ]
+  };
+  const repair = {
+    sections: [
+      { heading: 'Contexto', source_ids: ['openalex:W1', 'invented:id'] },
+      { heading: 'Hallazgos', source_ids: ['crossref:10.1234/two'] },
+      { heading: 'Límites', source_ids: ['crossref:10.1234/two'] }
+    ]
+  };
+  const result = applyCitationRepair(draft, repair, new Set(['openalex:W1', 'crossref:10.1234/two']));
+  assert.deepEqual(result.sections.map(section => section.source_ids), [
+    ['openalex:W1'],
+    ['openalex:W1', 'crossref:10.1234/two'],
+    ['crossref:10.1234/two']
+  ]);
+  assert.deepEqual(result.sections.map(section => section.paragraph), [
+    'Texto original 1', 'Texto original 2', 'Texto original 3'
+  ]);
+});
+
+test('rejects citation repair if it reorders headings or changes section count', () => {
+  const draft = { sections: [{ heading: 'A', paragraph: 'Texto' }, { heading: 'B', paragraph: 'Texto' }] };
+  assert.throws(() => applyCitationRepair(draft, { sections: [{ heading: 'B', source_ids: ['id'] }, { heading: 'A', source_ids: ['id'] }] }, new Set(['id'])), /alteró el orden/);
+  assert.throws(() => applyCitationRepair(draft, { sections: [{ heading: 'A', source_ids: ['id'] }] }, new Set(['id'])), /una sección por cada sección/);
+});
+
+test('citation-only failures can be repaired, but article-content failures cannot', () => {
+  assert.equal(hasOnlyCitationErrors(['La sección 0 debe citar fuentes.', 'El borrador debe utilizar al menos dos fuentes bibliográficas distintas.']), true);
+  assert.equal(hasOnlyCitationErrors(['La sección 0 debe citar fuentes.', 'La sección 0 necesita un párrafo de al menos 350 caracteres.']), false);
+});
+
+test('requires independent providers among the references actually used', () => {
+  const draft = {
+    title: 'Título', dek: 'Bajada', summary: 'Resumen', category: 'ciencia',
+    sections: [
+      { heading: 'A', paragraph: 'A'.repeat(360), source_ids: ['openalex:1'] },
+      { heading: 'B', paragraph: 'B'.repeat(360), source_ids: ['openalex:2'] },
+      { heading: 'C', paragraph: 'C'.repeat(360), source_ids: ['openalex:1', 'openalex:2'] }
+    ],
+    conclusion: 'Conclusión'
+  };
+  const allowed = new Set(['openalex:1', 'openalex:2']);
+  const providers = new Map([['openalex:1', 'OpenAlex'], ['openalex:2', 'OpenAlex']]);
+  assert.ok(validateDraft(draft, allowed, providers).some(error => error.includes('proveedores bibliográficos independientes')));
 });
