@@ -1,6 +1,18 @@
 name: CHINT — Recopilación editorial
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/chint-collector.yml"
+      - "scripts/collect-news.js"
+      - "scripts/enrich-with-ai.js"
+      - "scripts/verify-claims.js"
+      - "scripts/draft-article.js"
+      - "content/sources.json"
+      - "package.json"
+      - "package-lock.json"
   schedule:
     - cron: "0 */3 * * *"
   workflow_dispatch:
