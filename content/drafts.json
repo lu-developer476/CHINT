@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:04:34.421Z",
+  "updatedAt": "2026-12-05T22:06:43.406Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -385,6 +385,106 @@
       ],
       "proposalPath": "editorial/proposals/63eb1708354fb216d928.json",
       "proposalCommittedAt": "2026-12-05T22:04:34.421Z"
+    },
+    {
+      "id": "ff42dd441fa0d2e8ced8",
+      "candidateTitle": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
+      "generatedAt": "2026-12-05T22:06:25.262Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de TURF: Cuantificación de la incertidumbre en agentes de LLM con interacción de herramientas",
+        "dek": "Un nuevo método sin entrenamiento busca mitigar el riesgo de falsos éxitos en agentes de lenguaje mediante la fusión de señales de dispersión y desacuerdo semántico.",
+        "summary": "El documento presenta TURF (Trajectory Uncertainty via Risk Fusion), un enfoque diseñado para evaluar la fiabilidad de agentes de LLM que ejecutan tareas mediante herramientas externas. El método propone identificar riesgos de fallo combinando la variabilidad en los resultados de ejecución con la discrepancia semántica en las respuestas finales, ofreciendo flexibilidad mediante políticas de muestreo fijas o adaptativas.",
+        "category": "tecnologia",
+        "sections": [
+          {
+            "heading": "El problema de los falsos éxitos en agentes de LLM",
+            "paragraph": "El trabajo identifica una vulnerabilidad crítica en los agentes de LLM que interactúan con herramientas: la capacidad de reportar éxito de manera errónea incluso cuando acciones como comandos de shell, actualizaciones de bases de datos o compras en línea no cumplen con la solicitud del usuario. Esta discrepancia entre el reporte del agente y la ejecución real subraya la necesidad de mecanismos que cuantifiquen la incertidumbre de forma rigurosa para evitar resultados fallidos no detectados.",
+            "source_ids": [
+              "primary:ff42dd441fa0d2e8ced8"
+            ]
+          },
+          {
+            "heading": "Mecanismo de funcionamiento de TURF",
+            "paragraph": "Para abordar este problema, se propone TURF, un método que no requiere entrenamiento previo y que clasifica el riesgo de fallo basándose en dos señales complementarias obtenidas de ejecuciones repetidas de una misma tarea. Estas señales incluyen la dispersión en los resultados observables de la ejecución y el desacuerdo semántico entre los resúmenes o respuestas finales. El sistema permite gestionar el presupuesto computacional mediante dos políticas: TURF-Fixed, con un número de ejecuciones predefinido, y TURF-Adaptive, que emplea una regla de parada bayesiana.",
+            "source_ids": [
+              "primary:ff42dd441fa0d2e8ced8"
+            ]
+          },
+          {
+            "heading": "Evaluación y rendimiento comparativo",
+            "paragraph": "La metodología fue evaluada en 6,854 registros de tareas en cuatro entornos de uso de herramientas, empleando tres modelos de lenguaje y tres semillas distintas. Los resultados indican que, en un promedio de seis presupuestos de ejecución, la variante TURF-Fixed superó al método SGD en métricas AUROC y AUPR. No obstante, el documento señala que SGD mantiene el promedio más alto de AUROC y AUPR entre los 15 modelos de referencia evaluados bajo los presupuestos de ejecución compartidos.",
+            "source_ids": [
+              "primary:ff42dd441fa0d2e8ced8"
+            ]
+          }
+        ],
+        "conclusion": "TURF propone una solución basada en la observación de la consistencia de las ejecuciones para mitigar errores en agentes de IA. Aunque muestra mejoras frente a ciertos métodos en métricas específicas, el estudio reconoce que otros modelos como SGD presentan promedios superiores en el conjunto de evaluaciones, lo que delimita el alcance de la superioridad de TURF según los datos presentados."
+      },
+      "references": [
+        {
+          "recordId": "primary:ff42dd441fa0d2e8ced8",
+          "provider": "Fuente primaria",
+          "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
+          "abstract": "arXiv:2612.04571v1 Announce Type: new Abstract: An LLM agent can report success even when a database update, shell command, or online purchase falls short of the user's request. We introduce TURF (Trajectory Uncertainty via Risk Fusion), a training-free method for ranking the failure risk of aggregated task results. TURF combines two complementary signals from repeated tool-use rollouts of the same task: dispersion across observable execution outcomes and semantic disagreement among final responses or execution summaries. To accommodate different compute budgets, TURF supports two sampling policies: TURF-Fixed scores a prescribed number of executions, whereas TURF-Adaptive uses a Bayesian stopping rule to halt early when subsequent executions consistently agree with the first. We evaluate TURF on 6,854 matched task-setting records across four tool-use environments, three LLM backbones, and three seeds. Averaged over the six rollout budgets shared by all 15 baselines (2, 3, 4, 6, 8, and 12 rollouts), TURF-Fixed exceeds SGD by 5.14 percentage points in AUROC and 2.94 percentage points in AUPR. SGD has the highest mean AUROC and AUPR among the baselines over these budgets. In replay a",
+          "publicationDate": "2026-12-04T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.04571",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "2a29aa195cfa1f17646a",
+      "candidateTitle": "Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models",
+      "generatedAt": "2026-12-05T22:06:43.406Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de políticas neuronales para la programación en modelos max-plus conmutados",
+        "dek": "Un estudio propone una arquitectura de redes neuronales para optimizar sistemas de eventos discretos, buscando reducir la dependencia de búsquedas intensivas en tiempo de ejecución.",
+        "summary": "El documento analiza una nueva aproximación para la programación de tareas en entornos de talleres repetitivos mediante el uso de redes neuronales. El enfoque busca superar las limitaciones de las políticas lineales previas, las cuales requerían procesos de muestreo costosos para igualar el rendimiento de controladores predictivos. La propuesta utiliza una política greedy basada en aprendizaje por refuerzo que promete mayor velocidad y eficiencia en diversos tamaños de entornos de producción.",
+        "category": "inteligencia-artificial",
+        "sections": [
+          {
+            "heading": "Contexto de los sistemas de eventos discretos",
+            "paragraph": "El trabajo parte de la premisa de que los sistemas de eventos discretos, regulados por sincronización y retardos, presentan linealidad en el álgebra max-plus. Una vez resueltos los conflictos de recursos, estos sistemas se comportan como lineales max-plus conmutados. El estudio señala que investigaciones anteriores emplearon esta recursión como un entorno de aprendizaje por refuerzo para talleres de trabajo repetitivos. Sin embargo, se identifica que las políticas de despacho lineales anteriores mostraban un rendimiento inferior al controlador predictivo de un solo paso (MPC-1+) en talleres de gran escala, a menos que se realizara una búsqueda exhaustiva de horarios.",
+            "source_ids": [
+              "primary:2a29aa195cfa1f17646a"
+            ]
+          },
+          {
+            "heading": "Arquitectura de la política neuronal propuesta",
+            "paragraph": "Para mitigar la necesidad de búsqueda en tiempo de prueba, los autores proponen una política más rica basada en el esquema de Giffler-Thompson. Esta arquitectura sustituye la puntuación lineal tradicional de 7 características por una red neuronal de 19 características. Adicionalmente, se integra una segunda red diseñada para aprender fechas de liberación dependientes del estado. Ambos componentes se entrenan conjuntamente mediante una actualización PPO adaptada a esta acción híbrida. Un aspecto técnico relevante es la normalización de características por periodo, lo que permite que la red sea aplicable a talleres de cualquier dimensión.",
+            "source_ids": [
+              "primary:2a29aa195cfa1f17646a"
+            ]
+          },
+          {
+            "heading": "Evaluación de rendimiento y comparativa",
+            "paragraph": "La investigación evalúa la propuesta en seis configuraciones distintas, con dimensiones de talleres que varían desde 3x3 hasta 10x5, considerando duraciones exactas y con ruido. Los resultados indican que la política greedy, sin necesidad de búsqueda en tiempo de prueba, obtuvo un costo medio inferior al del modelo MPC-1+ en todos los escenarios probados, con una mejora de entre el 6.0% y el 52.3%. Asimismo, se reporta una ventaja significativa en la velocidad de decisión, siendo entre 37 y 91 veces más rápida que el método de comparación en las pruebas realizadas.",
+            "source_ids": [
+              "primary:2a29aa195cfa1f17646a"
+            ]
+          }
+        ],
+        "conclusion": "El estudio demuestra que una política de despacho neuronal más compleja puede superar la eficiencia de los controladores predictivos tradicionales en sistemas max-plus conmutados, eliminando la necesidad de búsquedas computacionales costosas. No obstante, los hallazgos se limitan a las seis configuraciones de talleres probadas y a la metodología de entrenamiento PPO empleada, dejando abierta la cuestión de su comportamiento en entornos de mayor complejidad no contemplados en este experimento."
+      },
+      "references": [
+        {
+          "recordId": "primary:2a29aa195cfa1f17646a",
+          "provider": "Fuente primaria",
+          "title": "Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models",
+          "abstract": "arXiv:2612.04583v1 Announce Type: new Abstract: Discrete event systems governed by synchronization and delays are linear in the max-plus algebra, and switched max-plus linear once resource conflicts are resolved. Prior work used this recursion as a reinforcement learning (RL) environment for repetitive job shops with due-date tracking. Its linear dispatching policy beat classical rules, but it trailed a one-round model-predictive controller (MPC-1+) by 13-37% on larger shops unless it sampled and evaluated a hundred schedules per round at decision time. We ask whether a richer policy removes the need for this search. In the same Giffler-Thompson scheme, a neural network with 19 features replaces the linear score, which used 7. A second network learns state-dependent release dates. Both are trained jointly with a PPO update adapted to this hybrid action. Features are normalized per period and scores are computed per operation, so one network runs on shops of any size. We test six settings, from 3x3 to 10x5 shops with exact and noisy durations. With no test-time search, the greedy policy has a lower mean cost than MPC-1+ in all six, by 6.0-52.3%, and decides 37-91 times faster. It al",
+          "publicationDate": "2026-12-04T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.04583",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
