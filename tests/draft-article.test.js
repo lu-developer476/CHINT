@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { approvedEvidence, validateDraft, extractResponse, parseJsonObject } = require('../scripts/draft-article');
+const { approvedEvidence, validateDraft, extractResponse, responseDiagnostics, parseJsonObject } = require('../scripts/draft-article');
 function approvedCandidate() {
   return {
     editorialApproval: { approvedBy: 'editor@example.org', approvedAt: '2026-12-04T00:00:00.000Z', rationale: 'Revisión editorial inicial documentada.' },
@@ -58,9 +58,9 @@ test('validates article structure and approved source identifiers from any provi
     title: 'Una investigación sobre evidencia', dek: 'Qué muestran los estudios y cuáles son sus límites.',
     summary: 'Resumen informativo.', category: 'ciencia',
     sections: [
-      { heading: 'Contexto', paragraph: 'A'.repeat(90), source_ids: ['openalex:W1'] },
-      { heading: 'Resultados', paragraph: 'B'.repeat(90), source_ids: ['crossref:10.1234/two'] },
-      { heading: 'Limitaciones', paragraph: 'C'.repeat(90), source_ids: ['openalex:W1', 'crossref:10.1234/two'] }
+      { heading: 'Contexto', paragraph: 'A'.repeat(360), source_ids: ['openalex:W1'] },
+      { heading: 'Resultados', paragraph: 'B'.repeat(360), source_ids: ['crossref:10.1234/two'] },
+      { heading: 'Limitaciones', paragraph: 'C'.repeat(360), source_ids: ['openalex:W1', 'crossref:10.1234/two'] }
     ],
     conclusion: 'Conclusión prudente.'
   };
@@ -80,6 +80,36 @@ test('parses JSON wrapped in a Markdown code fence', () => {
 });
 test('extracts a complete JSON object from model preamble text', () => {
   assert.deepEqual(parseJsonObject('Resultado:\n{"title":"CHINT","sections":[]}\nFin.'), { title: 'CHINT', sections: [] });
+});
+test('extracts the chat-completions response when Workers AI returns that shape at the top level', () => {
+  assert.equal(extractResponse({ choices: [{ message: { content: '{"title":"CHINT"}' } }] }), '{"title":"CHINT"}');
+});
+test('records finish reason, token usage and response lengths without logging generated text', () => {
+  const details = responseDiagnostics({
+    result: {
+      choices: [{ finish_reason: 'length', message: { content: 'incomplete', reasoning_content: 'reasoning' } }],
+      usage: { prompt_tokens: 1200, completion_tokens: 3000 }
+    }
+  }, 'incomplete');
+  assert.equal(details.finishReason, 'length');
+  assert.equal(details.promptTokens, 1200);
+  assert.equal(details.completionTokens, 3000);
+  assert.equal(details.responseChars, 10);
+  assert.equal(details.reasoningChars, 9);
+  assert.equal(Object.hasOwn(details, 'content'), false);
+});
+test('rejects section paragraphs that are too short to form a substantive article', () => {
+  const draft = {
+    title: 'Una investigación sobre evidencia', dek: 'Qué muestran los estudios y cuáles son sus límites.',
+    summary: 'Resumen informativo.', category: 'ciencia',
+    sections: [
+      { heading: 'Contexto', paragraph: 'A'.repeat(90), source_ids: ['openalex:W1'] },
+      { heading: 'Resultados', paragraph: 'B'.repeat(90), source_ids: ['crossref:10.1234/two'] },
+      { heading: 'Limitaciones', paragraph: 'C'.repeat(90), source_ids: ['openalex:W1', 'crossref:10.1234/two'] }
+    ],
+    conclusion: 'Conclusión prudente.'
+  };
+  assert.ok(validateDraft(draft, new Set(['openalex:W1', 'crossref:10.1234/two'])).some(error => error.includes('350 caracteres')));
 });
 test('rejects truncated JSON instead of silently accepting it', () => {
   assert.throws(() => parseJsonObject('{"title":"CHINT"'), /objeto JSON completo/);

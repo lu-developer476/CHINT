@@ -56,9 +56,9 @@ test('validateDraft requires three sourced sections and two distinct references'
     summary: 'A summary',
     category: 'ciencia',
     sections: [
-      { heading: 'One', paragraph: 'A'.repeat(100), source_ids: ['openalex:1'] },
-      { heading: 'Two', paragraph: 'B'.repeat(100), source_ids: ['crossref:2'] },
-      { heading: 'Three', paragraph: 'C'.repeat(100), source_ids: ['openalex:1', 'crossref:2'] }
+      { heading: 'One', paragraph: 'A'.repeat(360), source_ids: ['openalex:1'] },
+      { heading: 'Two', paragraph: 'B'.repeat(360), source_ids: ['crossref:2'] },
+      { heading: 'Three', paragraph: 'C'.repeat(360), source_ids: ['openalex:1', 'crossref:2'] }
     ],
     conclusion: 'A conclusion'
   };
