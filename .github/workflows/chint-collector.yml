@@ -188,8 +188,4 @@ jobs:
           );
           process.stdout.write(lines.join('\\n'));
           NODE
-          gh issue create \\
-            --repo "$GITHUB_REPOSITORY" \\
-            --title "[CHINT] Nuevas propuestas editoriales para revisión" \\
-            --assignee "$GITHUB_REPOSITORY_OWNER" \\
-            --body-file "$RUNNER_TEMP/chint-proposal-notification.md"
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "[CHINT] Nuevas propuestas editoriales para revisión" --assignee "$GITHUB_REPOSITORY_OWNER" --body-file "$RUNNER_TEMP/chint-proposal-notification.md"
