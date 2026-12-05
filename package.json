@@ -13,7 +13,8 @@
     "smoke:providers": "node scripts/smoke-test-providers.js",
     "draft": "node scripts/draft-article.js",
     "propose": "node scripts/create-editorial-proposals.js",
-    "publish:approved": "node scripts/publish-approved-proposals.js"
+    "publish:approved": "node scripts/publish-approved-proposals.js",
+    "mark:proposals": "node scripts/mark-editorial-proposals.js"
   },
   "dependencies": {
     "rss-parser": "^3.13.0"
