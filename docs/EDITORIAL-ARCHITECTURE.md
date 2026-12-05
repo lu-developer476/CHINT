@@ -60,6 +60,6 @@ El consumo real de Neurons depende del modelo y del tamaño de entrada/salida. E
 
 ## Pull Requests y notificaciones
 
-El workflow de recopilación abre un Pull Request por propuesta editorial que supera el filtro. GitHub notifica al propietario según sus preferencias de notificación para Pull Requests. El PR contiene el artículo completo, el candidato y su fuente, el brief de investigación, los criterios que superó y la lista de revisión pendiente. El PR no es una publicación: fusionarlo sin completar la aprobación explícita no incorpora el artículo al blog.
+El workflow de recopilación mantiene un único Pull Request editorial agrupado mientras esté abierto y añade allí cada nueva propuesta que supera el filtro. GitHub notifica al propietario al crearse y actualizarse el PR según sus preferencias de notificación. El PR contiene los artículos completos, sus candidatos y fuentes, los briefs de investigación, los criterios superados y las listas de revisión pendientes. El PR no es una publicación: fusionarlo sin completar la aprobación explícita no incorpora los artículos al blog.
 
 El flujo no utiliza APIs comerciales pagas. La generación usa la integración existente con Cloudflare Workers AI y continúa limitada a un candidato por ciclo.
