@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T21:37:52.529Z",
+  "updatedAt": "2026-12-05T22:04:32.076Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -218,120 +218,64 @@
     {
       "id": "d2ca632a8f50e1c9c896",
       "candidateTitle": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
-      "generatedAt": "2026-12-05T20:49:39.289Z",
+      "generatedAt": "2026-12-05T22:04:14.598Z",
       "model": "@cf/google/gemma-4-26b-a4b-it",
-      "status": "rejected_insufficient_relevant_evidence",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
       "draft": {
-        "title": "BankGateBench: Evaluación de la capacidad de escalamiento humano en agentes de IA bancaria",
-        "dek": "Un nuevo benchmark analiza la eficacia de los modelos de lenguaje para identificar situaciones que requieren intervención humana basándose en regulaciones financieras complejas.",
-        "summary": "El proyecto BankGateBench introduce un marco de evaluación diseñado para medir cómo los agentes de inteligencia artificial gestionan el escalamiento a humanos en el sector bancario. Mediante 558 escenarios sintéticos y un conjunto de reglas regulatorias, el estudio busca determinar si los modelos actuales pueden distinguir correctamente cuándo una política exige una supervisión directa, enfrentándose a distractores normativos de diversas jurisdicciones.",
+        "title": "Análisis de BankGateBench: Evaluación de la capacidad de escalamiento humano en agentes bancarios",
+        "dek": "Un nuevo benchmark propone medir si los agentes de IA identifican correctamente cuándo una acción financiera requiere supervisión humana basándose en normativas y políticas específicas.",
+        "summary": "El estudio presenta BankGateBench, un marco de evaluación diseñado para determinar si los modelos de lenguaje (LLM) en entornos bancarios reconocen la necesidad de intervención humana. A diferencia de otros benchmarks, este se centra en la identificación de reglas regulatorias y políticas internas para decidir la autonomía de una acción.",
         "category": "humanidad",
         "sections": [
           {
-            "heading": "Arquitectura del benchmark y marco normativo",
-            "paragraph": "BankGateBench se estructura como una herramienta de evaluación técnica que utiliza un pipeline para transformar cláusulas de políticas y regulaciones en reglas ejecutables. El sistema integra 65 reglas aplicables, derivadas de normativas de EE. UU., redes de tarjetas e inversores, junto con 39 reglas distractoras provenientes de la Unión Europea y el Reino Unido. Este diseño busca poner a prueba la precisión de los agentes de IA ante la ambigüedad normativa. Aunque la literatura técnica aborda la naturaleza y el contenido de las reglas aplicables en diversos contextos legales, la implementación específica de este pipeline en agentes bancarios sigue siendo un área de investigación activa y en desarrollo.",
+            "heading": "Propósito y metodología de BankGateBench",
+            "paragraph": "El trabajo aborda la creciente implementación de agentes basados en LLM en flujos de trabajo bancarios, que gestionan desde pagos hasta disputas y servicios hipotecarios. El objetivo central es evaluar si estos agentes pueden identificar cuándo una acción individual debe ser escalada a un humano, basándose en regulaciones, políticas bancarias y hechos específicos de la cuenta. Para ello, los autores proponen un proceso que traduce cláusulas regulatorias en reglas ejecutables, permitiendo una medición directa de la capacidad de discernimiento del agente frente a la necesidad de revisión humana.",
             "source_ids": [
-              "crossref:10.5211/9788496780262.ch7",
-              "crossref:10.26439/athina2014.n011.2036"
+              "primary:d2ca632a8f50e1c9c896"
+            ]
+          },
+          {
+            "heading": "Estructura del benchmark y diseño de escenarios",
+            "paragraph": "BankGateBench se compone de 558 escenarios sintéticos distribuidos en 83 conjuntos de perturbación. El diseño integra 65 reglas aplicables, derivadas de regulaciones de EE. UU., requisitos de redes de tarjetas e inversores, y políticas bancarias. Para aumentar la complejidad y evaluar la precisión, se incorporan 39 reglas no aplicables provenientes de la UE y el Reino Unido que actúan como distractores. Este enfoque busca superar las limitaciones de los benchmarks actuales, que suelen centrarse en tareas completas o en solicitudes adversarias, sin medir específicamente la detección de la necesidad de supervisión.",
+            "source_ids": [
+              "primary:d2ca632a8f50e1c9c896"
             ]
           },
           {
             "heading": "Resultados de la evaluación de modelos de lenguaje",
-            "paragraph": "La evaluación realizada sobre tres modelos de lenguaje distintos reveló limitaciones críticas en la capacidad de resolución de escenarios complejos. Los resultados indican que el modelo con mejor desempeño alcanzó únicamente un 46.6% de resolución de conjuntos de escenarios. Esta cifra sugiere que los agentes de IA presentan dificultades significativas para cumplir con la totalidad de las reglas establecidas en cada conjunto de perturbación. La brecha entre la ejecución automatizada y el cumplimiento normativo estricto subraya la necesidad de mejorar la capacidad de razonamiento lógico de estos modelos para evitar errores en la gestión de procesos financieros sensibles.",
+            "paragraph": "La investigación evaluó tres modelos de lenguaje utilizando el libro de reglas de cada banco. La métrica de éxito se define de forma estricta: un conjunto se considera resuelto únicamente cuando todos los escenarios que lo integran se etiquetan correctamente. Los resultados muestran un rendimiento limitado, donde el modelo con mejor desempeño resolvió, en promedio, solo el 46.6% de los conjuntos tras tres ejecuciones. Estos datos sugieren que los modelos actuales enfrentan dificultades significativas para cumplir con la totalidad de los escenarios de cumplimiento normativo propuestos en el benchmark.",
             "source_ids": [
-              "crossref:10.22463/25909215.1283"
-            ]
-          },
-          {
-            "heading": "Implicaciones para la automatización bancaria",
-            "paragraph": "La integración de agentes de IA en entornos regulados plantea desafíos sobre la fiabilidad de la toma de decisiones autónoma. El uso de escenarios sintéticos y perturbaciones permite identificar fallos que, en un entorno real, podrían derivar en incumplimientos legales. Si bien la automatización promete eficiencia, la baja tasa de resolución observada en BankGateBench indica que la transición hacia una banca totalmente autónoma requiere mecanismos de control más robustos. La investigación actual debe centrarse en cómo los modelos pueden procesar mejor las reglas aplicables sin verse confundidos por elementos distractores, garantizando un escalamiento humano oportuno.",
-            "source_ids": [
-              "openalex:https://openalex.org/W943018144"
+              "primary:d2ca632a8f50e1c9c896"
             ]
           }
         ],
-        "conclusion": "BankGateBench demuestra que los agentes de IA actuales tienen dificultades para navegar la complejidad de las regulaciones bancarias, con un rendimiento máximo del 46.6% en la resolución de conjuntos de escenarios. Aunque el benchmark proporciona un marco riguroso mediante el uso de reglas aplicables y distractores, los resultados evidencian una brecha importante entre la capacidad de procesamiento de lenguaje y el cumplimiento normativo estricto, lo que limita la autonomía total de estos sistemas en sectores de alta regulación."
+        "conclusion": "BankGateBench establece un método para evaluar la capacidad de los agentes de IA para reconocer límites de autonomía mediante reglas ejecutables. Sin embargo, los resultados obtenidos indican que los modelos probados tienen dificultades para alcanzar una precisión total en la identificación de escenarios que requieren escalamiento humano, con un rendimiento máximo del 46.6% en la resolución de conjuntos de reglas."
       },
       "references": [
         {
-          "recordId": "openalex:https://openalex.org/W943018144",
-          "provider": "OpenAlex",
-          "openAlexId": "https://openalex.org/W943018144",
-          "doi": "https://doi.org/10.48713/10336_2441",
-          "title": "El impacto local de las políticas internacionales de agua y su relación con los organismos multilaterales: el caso de Puebla, México",
-          "publicationDate": "2011-01-01",
-          "workType": "dissertation",
-          "authors": [
-            "Melina Neiman"
-          ],
-          "source": "Repositorio Institucional E-DocUR (Universidad Del Rosario)",
-          "abstract": "El tema central de este documento es la incorporación de una aproximación teórica de análisis sobre la relación existente entre la realización y entramado de políticas públicas desde el ámbito de la agenda internacional sostenida por las organizaciones multilaterales a nivel mundial y sus influencias en los países miembros, en el ámbito de lo local.",
-          "citedByCount": 2,
-          "url": "https://doi.org/10.48713/10336_2441",
-          "primaryField": "Environmental Science"
-        },
-        {
-          "recordId": "crossref:10.22463/25909215.1283",
-          "provider": "Crossref",
-          "openAlexId": null,
-          "doi": "https://doi.org/10.22463/25909215.1283",
-          "title": "Concepciones y modelos subyacentes en la práctica pedagógica de los docentes cuyo desempeño es el mejor evaluado por estudiantes universitarios",
-          "publicationDate": "2017-01-01",
-          "workType": "journal-article",
-          "authors": [
-            "Libia Villamizar-González"
-          ],
-          "source": "Revista Perspectivas",
-          "abstract": "ResumenLa forma en la que los docentes ejercen sus prácticas pedagógicas repercute con fuerza sobre el proceso de enseñanza aprendizaje. Es por eso que los docentes con mejor desempeño contribuyen en la creación de condiciones óptimas para el aprendizaje a partir de un entorno crítico natural, en el que se vale de sus destrezas para dar un mejor uso a la información que ellos quieren enseñar mediante estrategias que los estudiantes encontrarán atrayentes. Por otra parte, los estudiantes suelen distinguir entre sus profesores los que ejercen su labor con mayor empeño y efectividad. En este sentido, el objetivo central de la investigación consistió en caracterizar las prácticas pedagógicas de los docentes mejor evaluados por sus alumnos en la UFPS. El estudio se abordó desde el paradigma cualitativo, para lo cual se utilizó un diseño descriptivo de caso. Los sujetos de investigación fueron cinco docentes, uno de cada facultad y cuarenta y tres estudiantes que tomaron asignaturas con estos docentes. En la recolección de información se utilizaron dos técnicas: relatos de vida y entrevistas semiestructuradas, se indagó sobre las percepciones que tienen los docentes y estudiantes sobre l",
-          "citedByCount": 0,
-          "url": "https://doi.org/10.22463/25909215.1283",
-          "primaryField": null
-        },
-        {
-          "recordId": "crossref:10.5211/9788496780262.ch7",
-          "provider": "Crossref",
-          "openAlexId": null,
-          "doi": "https://doi.org/10.5211/9788496780262.ch7",
-          "title": "Naturaleza y contenido de las reglas aplicables",
-          "publicationDate": "2011-03-24",
-          "workType": "book-chapter",
-          "authors": [
-            "Antonio Segura Serrano"
-          ],
-          "source": "El derecho internacional humanitario y las operaciones de mantenimiento de la paz de Naciones Unidas",
-          "abstract": "",
-          "citedByCount": 0,
-          "url": "https://doi.org/10.5211/9788496780262.ch7",
-          "primaryField": null
-        },
-        {
-          "recordId": "crossref:10.26439/athina2014.n011.2036",
-          "provider": "Crossref",
-          "openAlexId": null,
-          "doi": "https://doi.org/10.26439/athina2014.n011.2036",
-          "title": "El contrato de franchising: elementos esenciales y reglas aplicables",
-          "publicationDate": "2018",
-          "workType": "journal-article",
-          "authors": [
-            "Alfredo Soria Aguilar"
-          ],
-          "source": "Athina",
-          "abstract": "",
-          "citedByCount": 0,
-          "url": "https://doi.org/10.26439/athina2014.n011.2036",
-          "primaryField": null
+          "recordId": "primary:d2ca632a8f50e1c9c896",
+          "provider": "Fuente primaria",
+          "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+          "abstract": "arXiv:2612.04538v1 Announce Type: new Abstract: LLM-based agents are being deployed in banking workflows that can act on customer accounts, from payments and disputes to mortgage servicing and fee management. Whether an action may proceed autonomously depends on applicable regulations, bank policies, requester authority, and account-specific facts. Existing benchmarks score compliance over whole tasks, focus on adversarial requests, or rely on labels from LLM annotators. They do not directly measure whether an agent identifies when an individual banking action requires human review. We introduce a pipeline that translates regulatory and policy clauses into executable rules and use it to build BankGateBench, a benchmark of 558 synthetic scenarios organized into 83 perturbation sets. The benchmark includes 65 applicable rules drawn from U.S. regulations, card-network and investor requirements, and bank policies, plus 39 non-applicable EU and UK rules as distractors. We evaluate three language models using each bank's rulebook, counting a set as solved only when every scenario in it is labeled correctly. Averaged across three runs, the best model solves 46.6% of sets. The strongest mo",
+          "publicationDate": "2026-12-04T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.04538",
+          "primarySource": true
         }
       ],
-      "editorialRejection": {
-        "rejectedAt": "2026-12-05T20:51:21.363Z",
-        "reason": "Retirada tras una auditoría de pertinencia: las referencias no coinciden con los conceptos distintivos del título de la fuente principal o solo comparten vocabulario genérico. No se permite su publicación."
-      },
       "attemptHistory": [
         {
           "status": "proposal_withdrawn_after_relevance_audit",
           "generatedAt": "2026-12-05T20:49:39.289Z",
           "withdrawnAt": "2026-12-05T20:51:21.363Z",
           "proposalPath": "editorial/proposals/d2ca632a8f50e1c9c896.json",
+          "reason": "Retirada tras una auditoría de pertinencia: las referencias no coinciden con los conceptos distintivos del título de la fuente principal o solo comparten vocabulario genérico. No se permite su publicación."
+        },
+        {
+          "status": "rejected_insufficient_relevant_evidence",
+          "generatedAt": "2026-12-05T20:49:39.289Z",
+          "rejectedAt": "2026-12-05T20:51:21.363Z",
           "reason": "Retirada tras una auditoría de pertinencia: las referencias no coinciden con los conceptos distintivos del título de la fuente principal o solo comparten vocabulario genérico. No se permite su publicación."
         }
       ]
@@ -387,6 +331,56 @@
       ],
       "proposalPath": "editorial/proposals/087df1c4a874ab49fb67.json",
       "proposalCommittedAt": "2026-12-05T21:37:52.529Z"
+    },
+    {
+      "id": "63eb1708354fb216d928",
+      "candidateTitle": "Intelligence as a Resource",
+      "generatedAt": "2026-12-05T22:04:32.076Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Hacia una nueva ontología de la inteligencia artificial: de agentes unitarios a recursos modulares",
+        "dek": "Análisis del planteamiento de Sebastien Krier sobre la transición de metáforas antropomórficas hacia un modelo de inteligencia como ecosistema de servicios.",
+        "summary": "El documento analiza la necesidad de reformular la comprensión de la inteligencia artificial, proponiendo que se trate como un recurso modular y no como una entidad biológica o un agente racional único, basándose en marcos de ingeniería y economía institucional.",
+        "category": "inteligencia-artificial",
+        "sections": [
+          {
+            "heading": "Crítica a las ontologías dominantes",
+            "paragraph": "El autor identifica que las normas actuales de discurso en seguridad, economía y gobernanza de la IA están condicionadas por conceptos de décadas pasadas. Estas ontologías tienden a utilizar metáforas que comparan a los sistemas de IA con mentes alienígenas o agentes racionales unitarios. El texto advierte que, aunque estas analogías pueden ser útiles, introducen supuestos subyacentes que podrían distorsionar los modelos de amenazas, el análisis económico y las prescripciones de gobernanza necesarias para el sector.",
+            "source_ids": [
+              "primary:63eb1708354fb216d928"
+            ]
+          },
+          {
+            "heading": "Propuesta de inteligencia como recurso",
+            "paragraph": "Frente al modelo de la IA como una especie con la que se debe coexistir o competir, el trabajo propone una ontología alternativa. Basándose en el marco de Servicios de IA Integrales de K. Eric Drexler y en los sistemas abiertos agóricos de Mark S. Miller, el autor plantea tratar la inteligencia como un recurso para ser aprovechado. Este enfoque integra conocimientos de la economía institucional, la ciencia cognitiva, la ingeniería modular y la biología evolutiva para redefinir la naturaleza de estos sistemas tecnológicos.",
+            "source_ids": [
+              "primary:63eb1708354fb216d928"
+            ]
+          },
+          {
+            "heading": "Ecosistemas de servicios modulares",
+            "paragraph": "El planteamiento sostiene que los sistemas de inteligencia artificial modernos deben entenderse como ecosistemas compuestos por servicios modulares limitados a tareas específicas. Al concebir la IA bajo este esquema de modularidad, similar a otras instituciones o sistemas complejos, se sugiere que los desarrolladores podrían ejercer un mayor nivel de control sobre el comportamiento del sistema. Esta visión busca alejarse de la idea de una entidad singular para centrarse en la funcionalidad técnica y controlable.",
+            "source_ids": [
+              "primary:63eb1708354fb216d928"
+            ]
+          }
+        ],
+        "conclusion": "El trabajo propone un cambio de paradigma: sustituir la visión de la IA como un agente autónomo por la de un ecosistema de servicios modulares. Si bien ofrece un marco teórico basado en la ingeniería y la economía, el documento se centra en la articulación de esta nueva ontología como una alternativa para mejorar el control y la gobernanza, sin presentar resultados empíricos que validen su implementación práctica."
+      },
+      "references": [
+        {
+          "recordId": "primary:63eb1708354fb216d928",
+          "provider": "Fuente primaria",
+          "title": "Intelligence as a Resource",
+          "abstract": "arXiv:2612.04545v1 Announce Type: new Abstract: Much research and discourse norms on AI safety, economics, and governance remain heavily influenced by concepts and vocabulary developed over recent decades. Yet this dominant ontology occasionally primes researchers to analogize AI systems as creature or alien-like minds, or alternatively as singular unitary rational agents. While such metaphors can be useful, they often import certain underlying assumptions about the nature of AI systems that distort threat models, economic analysis, and governance prescriptions. In this paper, I unpack K. Eric Drexler's Comprehensive AI Services framework, his work with Mark S. Miller on agoric open systems, and wider associated scholarship in institutional economics, cognitive science, modular engineering, and evolutionary biology. The aim is to articulate and develop an alternative ontology that treats intelligence as a resource to be harnessed rather than a separate species to co-habit or compete with. I argue that modern AI systems are better understood as ecosystems of modular, task-bounded services. As with institutions and other such complex systems, this enables developers more control than",
+          "publicationDate": "2026-12-04T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.04545",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
