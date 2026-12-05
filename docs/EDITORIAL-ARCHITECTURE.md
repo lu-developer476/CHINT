@@ -63,3 +63,25 @@ El consumo real de Neurons depende del modelo y del tamaño de entrada/salida. E
 El workflow de recopilación mantiene un único Pull Request editorial agrupado mientras esté abierto y añade allí cada nueva propuesta que supera el filtro. GitHub notifica al propietario al crearse y actualizarse el PR según sus preferencias de notificación. El PR contiene los artículos completos, sus candidatos y fuentes, los briefs de investigación, los criterios superados y las listas de revisión pendientes. El PR no es una publicación: fusionarlo sin completar la aprobación explícita no incorpora los artículos al blog.
 
 El flujo no utiliza APIs comerciales pagas. La generación usa la integración existente con Cloudflare Workers AI y continúa limitada a un candidato por ciclo.
+
+Para habilitar la publicación, el editor debe completar en cada propuesta:
+
+- Los cinco campos de `editorialChecklist` en `true`.
+- Al menos dos fuentes válidas en `article.sources`.
+- Un objeto `editorialApproval` con `approved: true`, `approvedBy`, `approvedAt`, `rationale` y `editorialScore` entre 85 y 100.
+
+Ejemplo de aprobación:
+
+```json
+{
+  "editorialApproval": {
+    "approved": true,
+    "approvedBy": "Editor responsable",
+    "approvedAt": "2026-12-05T12:00:00.000Z",
+    "rationale": "Fuente original y bibliografía contrastadas; texto y limitaciones revisados.",
+    "editorialScore": 92
+  }
+}
+```
+
+El PR editorial debe fusionarse después de completar estos campos. Si falta alguno, el workflow de publicación deja la propuesta fuera de `content/articles.json` y, por tanto, fuera del sitio público.
