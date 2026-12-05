@@ -182,17 +182,11 @@ async function main() {
       };
       const file = path.join('content', 'proposals', candidate.id + '.json');
       await writeJson(file, proposal);
-      candidate.proposalGeneratedAt = proposal.createdAt;
-      candidate.proposalPath = file;
       generatedCount++;
       console.log('[CHINT proposals] Propuesta creada: ' + generated.title);
     } catch (error) {
       console.error('[CHINT proposals] ' + candidate.id + ': ' + error.message);
     }
-  }
-  if (generatedCount) {
-    inbox.updatedAt = new Date().toISOString();
-    await writeJson('content/inbox.json', inbox);
   }
   console.log(JSON.stringify({ generated: generatedCount, considered: candidates.length }, null, 2));
 }
