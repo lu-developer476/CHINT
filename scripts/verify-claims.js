@@ -75,8 +75,26 @@ function deduplicateRecords(records) {
     return true;
   });
 }
+function successfulProviderCount(providerStatus) {
+  return PROVIDERS.filter(name => providerStatus?.[name]?.status === 'success').length;
+}
 function hasProviderFailures(checks) {
-  return (checks || []).some(check => PROVIDERS.some(name => check.providers?.[name]?.status !== 'success'));
+  return (checks || []).some(check => successfulProviderCount(check.providers) < 2);
+}
+function parseRetryAfter(value, now = Date.now()) {
+  if (!value) return null;
+  const seconds = Number(value);
+  if (Number.isFinite(seconds) && seconds >= 0) return seconds * 1000;
+  const date = Date.parse(value);
+  return Number.isFinite(date) ? Math.max(0, date - now) : null;
+}
+const lastProviderRequestAt = new Map();
+async function waitForProviderSlot(provider) {
+  const minimumInterval = provider === 'OpenAlex' ? 1500 : 350;
+  const previous = lastProviderRequestAt.get(provider) || 0;
+  const wait = Math.max(0, previous + minimumInterval - Date.now());
+  if (wait) await new Promise(resolve => setTimeout(resolve, wait));
+  lastProviderRequestAt.set(provider, Date.now());
 }
 function buildClaimEvidence(claim, records, searchedAt = new Date().toISOString(), providerStatus = {}) {
   const unique = deduplicateRecords(records || []);
@@ -96,6 +114,7 @@ async function fetchJson(url, provider) {
   let lastError;
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
+      await waitForProviderSlot(provider);
       const response = await fetch(url, {
         headers: { 'user-agent': USER_AGENT, accept: 'application/json' },
         signal: AbortSignal.timeout(25000)
@@ -104,17 +123,19 @@ async function fetchJson(url, provider) {
       const retryable = [429, 500, 502, 503, 504].includes(response.status);
       const error = new Error(provider + ' respondió HTTP ' + response.status);
       if (!retryable || attempt === 2) throw error;
-      const retryAfter = Number(response.headers.get('retry-after'));
-      const delay = Number.isFinite(retryAfter) && retryAfter > 0
-        ? Math.min(10000, Math.max(1000, retryAfter * 1000))
-        : Math.min(8000, 1000 * (2 ** attempt));
+      const retryAfter = parseRetryAfter(response.headers.get('retry-after'));
+      const delay = retryAfter === null ? Math.min(12000, 1500 * (2 ** attempt)) : retryAfter;
+      if (delay > 30000) {
+        error.message += '; Retry-After excede el presupuesto de espera de 30 segundos';
+        throw error;
+      }
       await new Promise(resolve => setTimeout(resolve, delay));
       lastError = error;
     } catch (error) {
       lastError = error;
       const retryableNetworkError = error.name === 'TimeoutError' || error.name === 'AbortError' || error instanceof TypeError;
       if (!retryableNetworkError || attempt === 2) throw error;
-      await new Promise(resolve => setTimeout(resolve, Math.min(8000, 1000 * (2 ** attempt))));
+      await new Promise(resolve => setTimeout(resolve, Math.min(12000, 1500 * (2 ** attempt))));
     }
   }
   throw lastError || new Error(provider + ': solicitud fallida tras varios intentos.');
@@ -179,6 +200,7 @@ async function main() {
     const checks = [];
     for (const claim of claims) checks.push(await discoverClaim(claim));
     const partial = hasProviderFailures(checks);
+    const successfulProviders = [...new Set(checks.flatMap(check => PROVIDERS.filter(name => check.providers?.[name]?.status === 'success')))];
     candidate.evidenceDiscovery = {
       providers: PROVIDERS,
       discoveredAt: new Date().toISOString(),
@@ -188,7 +210,7 @@ async function main() {
     };
     completed++;
     console.log('[CHINT evidence] ' + candidate.title + ': ' + checks.length + ' afirmaciones consultadas; ' +
-      (partial ? 'hay proveedores fallidos y se reintentará en el próximo ciclo.' : 'los tres proveedores respondieron.'));
+      (partial ? 'menos de dos proveedores respondieron; se reintentará en el próximo ciclo.' : 'evidencia disponible de al menos dos proveedores; proveedores operativos: ' + successfulProviders.join(', ') + '.'));
   }
   inbox.updatedAt = new Date().toISOString();
   await writeJson('content/inbox.json', inbox);
@@ -200,5 +222,6 @@ if (require.main === module) main().catch(error => {
 });
 module.exports = {
   buildEvidenceQuery, normalizeOpenAlex, normalizeCrossref, normalizeEuropePmc,
-  deduplicateRecords, buildClaimEvidence, discoverClaim, reconstructAbstract, hasProviderFailures
+  deduplicateRecords, buildClaimEvidence, discoverClaim, reconstructAbstract, hasProviderFailures,
+  successfulProviderCount, parseRetryAfter
 };

@@ -68,12 +68,15 @@ test('discovery result remains pending and does not imply truth', () => {
   assert.match(result.interpretation, /no demuestra ni refuta/);
   assert.equal(result.providers.OpenAlex.status, 'success');
 });
-test('partial provider failures are detected, including missing provider status', () => {
+test('provider failures are retryable only when fewer than two providers succeed', () => {
   assert.equal(hasProviderFailures([{ providers: {
     OpenAlex: { status: 'success' }, Crossref: { status: 'error' }, 'Europe PMC': { status: 'success' }
-  } }]), true);
+  } }]), false);
   assert.equal(hasProviderFailures([{ providers: {
     OpenAlex: { status: 'success' }, Crossref: { status: 'success' }
+  } }]), false);
+  assert.equal(hasProviderFailures([{ providers: {
+    OpenAlex: { status: 'success' }, Crossref: { status: 'error' }, 'Europe PMC': { status: 'error' }
   } }]), true);
   assert.equal(hasProviderFailures([{ providers: {
     OpenAlex: { status: 'success' }, Crossref: { status: 'success' }, 'Europe PMC': { status: 'success' }
