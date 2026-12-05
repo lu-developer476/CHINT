@@ -89,3 +89,11 @@
 @media(max-width:920px){.blog-hero{grid-template-columns:minmax(0,1fr) minmax(220px,.7fr);min-height:420px;padding:2.5rem}.blog-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.blog-shell{width:min(100% - 1.25rem,900px)}.blog-hero{display:block;min-height:auto;padding:2rem 1.35rem 4.4rem;margin:1rem auto 3rem;border-radius:var(--radius)}.blog-hero h1{max-width:540px;margin-top:1.1rem;font-size:clamp(1.9rem,9vw,3rem)}.blog-hero-description{font-size:.9rem}.blog-hero-visual{width:min(68vw,270px);margin:1.7rem auto 0}.blog-hero-index{bottom:1.15rem;font-size:.48rem}.blog-hero-actions{align-items:flex-start;flex-direction:column;gap:.8rem;margin-top:1.4rem}.topic-grid,.blog-grid,.blog-filters{grid-template-columns:1fr}.topic-card{min-height:64px}.blog-library{padding:1rem}.blog-section-heading{align-items:flex-start;flex-direction:column}.blog-result-count{align-self:flex-start}.blog-topics{margin-bottom:3rem}}
 @media(prefers-reduced-motion:reduce){.blog-page *,.blog-page *:before,.blog-page *:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+.blog-pagination{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.45rem;margin:1.8rem 0 .2rem}
+.blog-pagination[hidden]{display:none}
+.blog-page-button{display:inline-flex;align-items:center;justify-content:center;min-width:40px;min-height:40px;padding:.55rem .8rem;border:1px solid var(--border-color);border-radius:8px;background:var(--bg-soft);color:var(--text-main);font:inherit;font-size:.78rem;font-weight:700;cursor:pointer;transition:border-color 160ms ease,background 160ms ease,color 160ms ease}
+.blog-page-button:hover:not(:disabled),.blog-page-button:focus-visible{border-color:var(--blog-accent);outline:none}
+.blog-page-button.is-current{border-color:var(--blog-accent);background:rgba(124,60,255,.14);color:var(--blog-accent)}
+.blog-page-button:disabled{cursor:default;opacity:.55}
+@media(max-width:680px){.blog-pagination{gap:.35rem}.blog-page-button{min-width:36px;min-height:38px;padding:.45rem .65rem}}
