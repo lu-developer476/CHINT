@@ -115,3 +115,20 @@ test('publisher output passes the production article validator end to end', () =
 test('continues to accept legacy Pull Request publication approvals', () => {
   assert.deepEqual(validateArticle(validArticle, categories), []);
 });
+
+
+test('accepts a manually approved primary-source explainer with one original citation', () => {
+  const article = {
+    ...validArticle,
+    sources: [{ title: 'Original research paper', url: 'https://arxiv.org/abs/2612.04372' }],
+    editorialChecks: {
+      automatedScreening: { sourceMode: 'primary_source_explainer', primarySourceOnly: true }
+    },
+    editorialApproval: {
+      approvedBy: 'lu-developer476',
+      approvedAt: '2026-12-05T22:00:00.000Z',
+      approvalMethod: 'manual_workflow_dispatch'
+    }
+  };
+  assert.deepEqual(validateArticle(article, categories), []);
+});
