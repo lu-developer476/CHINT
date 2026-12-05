@@ -1,0 +1,512 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "087df1c4a874ab49fb67",
+  "createdAt": "2026-12-05T21:37:36.989Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.04441",
+    "publishedAt": "2026-12-04T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Tencent presenta SkillTide, un sistema diseñado para gestionar agentes de modelos de lenguaje de gran tamaño (LLM) en plataformas de aprendizaje automático empresariales. El sistema aborda la necesidad de evolucionar las 'habilidades' del agente (procedimientos de tareas reutilizables) ante cambios en herramientas y requisitos de producción. SkillTide soluciona tres problemas críticos: la retroalimentación fragmentada y no etiquetada mediante la construcción de casos basada en evidencia; las ediciones de habilidades sin alcance definido mediante una evolución gobernada que estandariza estructuras y aplica correcciones localizadas; y la degradación de los conjuntos de evaluación mediante una evaluación continua que utiliza tareas de solo lectura actualizadas.",
+    "research_questions": [
+      "¿Cómo puede un agente de LLM adaptar sus habilidades de forma continua en un entorno de producción con retroalimentación fragmentada y no etiquetada?",
+      "¿De qué manera la evolución gobernada de habilidades puede mitigar los riesgos de ediciones de habilidades sin alcance definido?",
+      "¿Cómo afecta la implementación de evaluación continua a la gestión de conjuntos de evaluación que decaen y no pueden ser replicados?"
+    ],
+    "claims_to_verify": [
+      "SkillTide permite la evolución de habilidades de agentes de LLM a partir de la retroalimentación de producción.",
+      "La construcción de casos basada en evidencia permite recuperar límites de tareas y juzgar su finalización mediante registros de ejecución.",
+      "La evolución gobernada estandariza la estructura de las habilidades y atribuye discrepancias a causas específicas para aplicar correcciones localizadas.",
+      "La evaluación continua permite retransmitir tareas de solo lectura contra conjuntos de evaluación actualizados."
+    ],
+    "limitations": [
+      "El extracto no proporciona datos cuantitativos sobre la mejora del rendimiento de SkillTide frente a métodos existentes.",
+      "No se detallan los recursos computacionales o la infraestructura específica necesaria para la ejecución de la evaluación continua.",
+      "El texto se corta al final del resumen, omitiendo detalles sobre la implementación completa de la evaluación continua."
+    ],
+    "suggested_angle": "La transición de la optimización de agentes de LLM en entornos controlados hacia la gestión de habilidades evolutivas en entornos de producción reales y dinámicos.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-05T02:47:09.167Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "SkillTide permite la evolución de habilidades de agentes de LLM a partir de la retroalimentación de producción.",
+        "searchedAt": "2026-12-05T02:46:25.965Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.35869/11093/9898",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35869/11093/9898",
+            "title": "Análisis de la evolución de la Inteligencia Artificial en la producción de efectos visuales hasta 2024",
+            "publicationDate": "2025-08-01",
+            "workType": "dissertation",
+            "authors": [
+              "Luis Emilio Fernandez Santiago"
+            ],
+            "source": null,
+            "abstract": "Los efectos visuales acompañan a la cinematografía desde sus inicios e incorporan las tecnologías que han ido surgiendo a lo largo de estos años. La inteligencia artificial generativa, con su capacidad de producir imágenes, también ha sido incluida como herramienta en los flujos de producción para VFX. Este estudio consulta a profesionales técnico-artísticos sénior sobre cómo afecta al sector la IA, incidiendo sobre calidad, tiempo, recursos, control, creación, formación, adaptación y verosimilitud.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35869/11093/9898",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.55878",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.55878",
+            "title": "Sobre como la evolución permite transitar entre interacciones ecológicas: un modelo de dinámica de poblaciones unificado",
+            "publicationDate": "2019-09-16",
+            "workType": "dissertation",
+            "authors": [
+              "Luciano Stucchi Portocarrero"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.55878",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4995/thesis/10251/130211",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/thesis/10251/130211",
+            "title": "Desarrollo de catalizadores heterogéneos para la producción de metano a partir de la hidrogenación selectiva de CO2",
+            "publicationDate": "2019-11-04",
+            "workType": "dissertation",
+            "authors": [
+              "Cristina Cerda Moreno"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.4995/thesis/10251/130211",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.9z902z89q",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.9z902z89q",
+            "title": "Producción y reproducción de la zona oriente de la zona metropolitana de la Ciudad de México: una mirada de la urbanización popular a partir de la antropología",
+            "publicationDate": "2020-10-15",
+            "workType": "dissertation",
+            "authors": [
+              "Hugo Soto Escutia"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.9z902z89q",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv2vdbtww.9",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv2vdbtww.9",
+            "title": "LA MADUREZ DE LEAN CONSTRUCTION EN LA GESTIÓN DE PRODUCCIÓN DE PROYECTOS DE CONSTRUCCIÓN",
+            "publicationDate": "2021-08-28",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Modelo sistémico de evolución de Lean Construction, SLC-Emodel",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv2vdbtww.9",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La construcción de casos basada en evidencia permite recuperar límites de tareas y juzgar su finalización mediante registros de ejecución.",
+        "searchedAt": "2026-12-05T02:46:44.469Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2946156738",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2946156738",
+            "doi": null,
+            "title": "Evidencias de validez de constructo de la tarea Sternberg en niños y niñas de edad escolar de la zona de San José y San Ramón de Alajuela",
+            "publicationDate": "2018-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Mary Esther Rojas Pérez",
+              "Odir Antonio Rodríguez‐Villagra"
+            ],
+            "source": "Investigative News in Education (Universidad de Costa Rica)",
+            "abstract": "niños y niñas que dedicaron de su tiempo para ser parte de este trabajoQue este trabajo pueda ser un aporte para continuar la investigación sobre la memoria de trabajo en niños y niñas de edad escolar en nuestro país, que permita ampliar la investigación sobre el desarrollo cognoscitivo en la niñez de Costa Rica.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2946156738",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4287577619",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4287577619",
+            "doi": "https://doi.org/10.11144/javeriana.10554.813",
+            "title": "La cartografía social como instrumento metodológico en los procesos de construcción de territorio a partir de la participación ciudadana en la planeación territorial y la construcción del espacio público",
+            "publicationDate": "2020-04-16",
+            "workType": "dissertation",
+            "authors": [
+              "Heidy Yadira Piza Cubides"
+            ],
+            "source": "Repositorio Institucional (Pontificia Universidad Javeriana)",
+            "abstract": "La Cartografía social es una propuesta conceptual y metodológica fruto de años de experiencia y acompañamiento a procesos sociales en varias regiones del país. La metodología consiste en utilizar la elaboración colectiva de mapas para poder comprender lo que ha ocurrido y ocurre en un territorio determinado, como una manera de alejarse de sí mismo para poder mirarse y comenzar procesos de cambio.",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.11144/javeriana.10554.813",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7139409679",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7139409679",
+            "doi": null,
+            "title": "La arquitectura fílmica de La Casa : Construcción y transformación del espacio a través de la dirección de fotografía",
+            "publicationDate": "2020-01-01",
+            "workType": "conference-paper",
+            "authors": [
+              "Franco Manuel Cerana"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "La construcción del espacio cinematográfico, o espacio fílmico en palabras de Rohmer, tiene una relación directa con el trabajo realizado por la persona encargada de la dirección de arte o el diseño de producción. Sin embargo, la composición del cuadro, la elección de los objetivos, el clima lumínico, el contraste y los movimientos de cámara, entre otras herramientas con las que diseña la imagen quien realiza la Dirección de Fotografía; repercuten sobre el diseño del espacio y sobre la percepción de éste, por parte del espectador. Un análisis formal sobre el diseño fotográfico de la serie televisiva La Casa (2015, Diego Lerman, DF Iván Gierasinchuk) funciona como estudio de caso en el que se manifiesta de qué manera estos elementos determinan el espacio fílmico. En el unitario, la principal protagonista es una casa ubicada en el Tigre. A través de cada episodio se verá su transformación a lo largo de las décadas, de 1929 a 2029, produciendo un ensayo sobre el diseño del espacio fílmico y su relación con los géneros cinematográficos.",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W7139409679",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W171683295",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W171683295",
+            "doi": null,
+            "title": "Voluntariado en la escuela: Un estudio de casos dentro del proyecto Comunidades de Aprendizaje",
+            "publicationDate": "2010-12-13",
+            "workType": "dissertation",
+            "authors": [
+              "Luciana Vieira Parra"
+            ],
+            "source": "Dipòsit Digital de la Universitat de Barcelona (Universitat de Barcelona)",
+            "abstract": "Esta tesis es fruto de más de cinco años de investigación en que la autora ha combinado su trabajo teórico con la participación como voluntaria en la primera Comunidad de Aprendizaje establecida a Catalunya: La escuela Mare de Déu de Montserrat, del barrio del mismo nombre en Terrassa. La tesis persigue estudiar el papel del voluntariado en la escuela, dentro del marco de una Comunidad de Aprendizaje, explorando las características y perfiles del voluntariado, los roles que adopta dentro del modelo de comunidades y los efectos que tiene su intervención, tanto desde el punto de vista de optimización de los aprendizajes, como del fomento de la cohesión social. La temática elegida tiene una relevancia particular puesto que disponemos de muy pocos estudios directamente dirigidos al papel y los efectos de la intervención del voluntariado en la vida de la escuela, y todavía menos sobre el voluntariado que interviene directamente en las tareas de apoyo a la docencia, como es el caso del proyecto donde se ubica este estudio de casos. Este hecho queda bastante patente en la detenida revisión de la literatura pedagógica vinculada al tema. Por lo tanto, hacía falta una investigación de este t",
+            "citedByCount": 33,
+            "url": "https://openalex.org/W171683295",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7132549636",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7132549636",
+            "doi": null,
+            "title": "La administración estratégica y la digitalización en la administración pública: estudio del caso de la dirección de atención al vecino de la Municipalidad de Córdoba",
+            "publicationDate": "2025-04-24",
+            "workType": "dissertation",
+            "authors": [
+              "Juan Cruz Herrador"
+            ],
+            "source": "Academic Production",
+            "abstract": "Este estudio exhaustivo examina la Dirección de Atención al Vecino en Córdoba, Argentina, destacando su misión, visión y valores fundamentales que guían su acción. Se describe cómo la dirección se esfuerza por transformar la cultura organizacional hacia un enfoque centrado en el servicio, la colaboración y la transparencia, con el objetivo de ofrecer servicios municipales de excelencia. Se analizan las estrategias implementadas, incluida la adopción del método Kanban y la obtención de la certificación ISO 9001:2015, como testimonio del compromiso con la calidad y la mejora continua. Además, se exploran áreas de mejora identificadas, como la optimización del uso de herramientas tecnológicas y el fortalecimiento del liderazgo estratégico. Se ofrecen recomendaciones específicas para abordar estas áreas, como la implementación de sistemas de gestión de procesos y el análisis avanzado de datos. Se propone también la adopción de iniciativas tecnológicas innovadoras, como la integración de sistemas de información geográfica y el desarrollo de aplicaciones móviles específicas para mejorar la interacción con los ciudadanos. El estudio concluye resaltando el compromiso continuo de la Direcci",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7132549636",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.35537/10915/175347",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/175347",
+            "title": "Metodología basada en modelos en tiempo de ejecución para la construcción y operación de sistemas autoconscientes de Internet de las Cosas",
+            "publicationDate": "2024-12-26",
+            "workType": "dissertation",
+            "authors": [
+              "Lenin Xavier Erazo Garzón"
+            ],
+            "source": null,
+            "abstract": "El Internet de las Cosas (IoT) es una de las áreas de mayor crecimiento dentro de las tecnologías de información, debido a su incidencia técnica, social y económica en la sociedad, transformando favorablemente la forma en que vivimos y trabajamos. En la actualidad, uno de los desafíos más importantes para la comunidad científica y la industria es el desarrollo de software para sistemas IoT, ya que se caracterizan por ser altamente distribuidos, heterogéneos y dinámicos, siendo complejo identificar todos los requisitos del sistema en la etapa de desarrollo. Además, las metodologías y herramientas de ingeniería de software tradicionales han demostrado ser poco efectivas y productivas para afrontar las características intrínsecas de estos sistemas y, en particular el dinamismo y la incertidumbre asociados a los mismos. En sí, estos enfoques y herramientas se limitan a gestionar la evolución de los sistemas en tiempo de diseño, dejando de lado el tiempo de ejecución. Asimismo, se centran en los detalles de implementación (programación a bajo nivel) en lugar del dominio del problema, volviéndose una tarea compleja y tediosa el desarrollo de software para sistemas IoT. Un enfoque apropia",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/175347",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/j.rmo.2017.06.001",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/j.rmo.2017.06.001",
+            "title": "Casos clínicos y su contribución en la ortodoncia basada en la evidencia",
+            "publicationDate": "2017-04",
+            "workType": "journal-article",
+            "authors": [
+              "César Augusto Esquivel Chirino"
+            ],
+            "source": "Revista Mexicana de Ortodoncia",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.1016/j.rmo.2017.06.001",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/s1130-8621(02)73749-2",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/s1130-8621(02)73749-2",
+            "title": "La investigación en el currículum de enfermería. Grado de influencia y límites de la enfermería basada en la evidencia",
+            "publicationDate": "2002-01",
+            "workType": "journal-article",
+            "authors": [
+              "Eva Fernández Lamelas"
+            ],
+            "source": "Enfermería Clínica",
+            "abstract": "",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.1016/s1130-8621(02)73749-2",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/s1695-4033(01)77715-6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/s1695-4033(01)77715-6",
+            "title": "De la medicina basada en la evidencia a la evidencia basada en la medicina",
+            "publicationDate": "2001",
+            "workType": "journal-article",
+            "authors": [
+              "J. González de Dios"
+            ],
+            "source": "Anales de Pediatría",
+            "abstract": "",
+            "citedByCount": 21,
+            "url": "https://doi.org/10.1016/s1695-4033(01)77715-6",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24054/01204211.v2.n2.2015.1704",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24054/01204211.v2.n2.2015.1704",
+            "title": "FORMA Y FUNCIÓN EN CASOS CLÍNICOS: Un Reto de la Práctica Basada en Evidencia",
+            "publicationDate": "2015-11-11",
+            "workType": "journal-article",
+            "authors": [
+              "Diana Grandi De Trepat"
+            ],
+            "source": "REVISTA CIENTÍFICA SIGNOS FÓNICOS",
+            "abstract": "CONFERENCIA DIANA GRANDI",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24054/01204211.v2.n2.2015.1704",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La evolución gobernada estandariza la estructura de las habilidades y atribuye discrepancias a causas específicas para aplicar correcciones localizadas.",
+        "searchedAt": "2026-12-05T02:46:52.232Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.5565/rev/enrahonar.720",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5565/rev/enrahonar.720",
+            "title": "Magí CADEVALL, La estructura de la teoría de la evolución",
+            "publicationDate": "1993-03-01",
+            "workType": "journal-article",
+            "authors": [
+              "Anna Estany"
+            ],
+            "source": "Enrahonar. An international journal of theoretical and practical reason",
+            "abstract": "No hi ha abstract.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5565/rev/enrahonar.720",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/81b4e6c0-es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/81b4e6c0-es",
+            "title": "Nuevas habilidades para la economía digital",
+            "publicationDate": "2019-04-15",
+            "workType": "report",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.1787/81b4e6c0-es",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv1ddcx65.8",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv1ddcx65.8",
+            "title": "Evolución de la territorialidad de las organizaciones armadas",
+            "publicationDate": "2017-08-28",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La madurez para la paz. Evolución de la territorialidad y las estrategias en el conflicto armado colombiano",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv1ddcx65.8",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15366/didacticas2012.6.005",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15366/didacticas2012.6.005",
+            "title": "PROPUESTA METODOLÓGICA Y DE CONTENIDOS PARA LA ENSEÑANZA DE LAS CIENCIAS EXPERIMENTALES EN LAS PRIMERAS ETAPAS DE LA EDUCACIÓN",
+            "publicationDate": "2017-05-08",
+            "workType": "journal-article",
+            "authors": [
+              "Santiago Atrio Cerezo"
+            ],
+            "source": "Didácticas Específicas",
+            "abstract": "La Ciencia está poco valorada socialmente y el tiempo de dedicación a su estudio en las escuelas no deja de decrecer. Con esta situación, el presente trabajo presenta una propuesta de contenidos para la formación de los futuros docentes de Ciencias Experimentales en las Facultades de Educación. Desde un meticuloso estudio del estado de la cuestión, se adentra en la exposición de los contenidos que propone sean impartidos al futuro profesorado de Educación Primaria en sus escasos créditos formativos universitarios. A continuación se realiza una reflexión sobre la propuesta metodológica, que se centra en la reutilización del método científico, la evaluación y calificación en esta disciplina. El artículo es una toma de postura personal sobre la actual situación de la enseñanza científica de los futuros docentes, presentando un esquema global de su forma de entender los procesos de enseñanza aprendizaje de las Ciencias Experimentales. Constituye un resumen del punto de vista personal del autor sobre la enseñanza de las Ciencias Experimentales en los centros de formación del profesorado, esbozando, cada uno de los epígrafes, futuros desarrollos.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15366/didacticas2012.6.005",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5211/9788492751563.ch6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5211/9788492751563.ch6",
+            "title": "La desigual marcha de las economías posyugoslavas: causas y posible evolución",
+            "publicationDate": "2011-03-24",
+            "workType": "book-chapter",
+            "authors": [
+              "Gabriel Flores"
+            ],
+            "source": "Balcanes",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5211/9788492751563.ch6",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "087df1c4a874ab49fb67",
+    "slug": "analisis-de-skilltide-evolucion-de-agentes-llm-en-entornos-de-produccion",
+    "title": "Análisis de SkillTide: Evolución de agentes LLM en entornos de producción de aprendizaje automático",
+    "excerpt": "Un estudio sobre la gestión de habilidades dinámicas en agentes de Tencent para automatizar flujos de trabajo en plataformas de ML empresariales.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-05T21:37:52.344Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Desafíos en la optimización de agentes en producción",
+        "paragraphs": [
+          "El trabajo identifica que los métodos actuales para optimizar habilidades en agentes LLM operan bajo supuestos de entornos controlados, tales como casos de tareas limpios, retroalimentación directamente accionable y conjuntos de evaluación estáticos. Sin embargo, en una plataforma de aprendizaje automático empresarial como la de Tencent, estas condiciones no se cumplen. Los agentes deben gestionar procedimientos de tareas reutilizables que requieren una adaptación constante ante la evolución de herramientas, recursos y requisitos de los usuarios en entornos de producción reales."
+        ]
+      },
+      {
+        "heading": "Mecanismos de SkillTide para la gestión de habilidades",
+        "paragraphs": [
+          "Para mitigar la falta de datos estructurados, SkillTide propone la construcción de casos basada en evidencia, técnica que recupera los límites de las tareas a partir de sesiones de múltiples turnos y utiliza registros de ejecución para validar la finalización de tareas. Asimismo, el sistema implementa una evolución gobernada de habilidades para estandarizar estructuras y aplicar correcciones localizadas en especificaciones y código. Este enfoque busca resolver el problema de las ediciones de habilidades sin un alcance definido, atribuyendo cada discrepancia a una causa específica."
+        ]
+      },
+      {
+        "heading": "Evaluación continua y límites del sistema",
+        "paragraphs": [
+          "El documento aborda la degradación de los conjuntos de evaluación, los cuales pierden vigencia y no pueden ser replicados fielmente en el tiempo. La propuesta de evaluación continua utiliza tareas de solo lectura actualizadas para mantener la relevancia del agente. No obstante, el extracto se limita a describir la arquitectura y los mecanismos de gestión de SkillTide, sin detallar métricas de rendimiento comparativas o la eficacia empírica de estos métodos frente a otros sistemas de gestión de agentes en entornos de escala masiva."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "SkillTide propone un modelo de gestión de agentes LLM que intenta cerrar la brecha entre la teoría de optimización y la práctica de producción mediante la construcción de casos basada en evidencia, la evolución gobernada y la evaluación continua. El éxito de su implementación depende de la capacidad de procesar retroalimentación no etiquetada y de mantener la integridad de las habilidades ante cambios constantes en la infraestructura de aprendizaje automático."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+        "url": "https://arxiv.org/abs/2612.04441"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
