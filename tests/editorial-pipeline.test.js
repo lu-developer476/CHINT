@@ -93,3 +93,52 @@ test('does not count a duplicate of the primary source as supporting evidence', 
     { title: 'Independent supporting paper', url: 'https://example.org/ref' }
   ), false);
 });
+
+
+test('falls back to an explicitly marked primary-source explainer when external search results are irrelevant', () => {
+  const item = candidate({
+    id: 'primary-candidate',
+    sourceId: 'arxiv-ai',
+    sourceName: 'arXiv — Artificial Intelligence',
+    url: 'https://arxiv.org/abs/2612.04372',
+    excerpt: 'Original paper abstract about knowledge compression and reuse in formal mathematics.',
+    evidenceDiscovery: {
+      status: 'discovery_only',
+      checks: [{
+        providers: {
+          OpenAlex: { status: 'success', resultCount: 1 },
+          Crossref: { status: 'success', resultCount: 1 },
+          'Europe PMC': { status: 'success', resultCount: 0 }
+        },
+        records: [
+          { recordId: 'openalex:bad', provider: 'OpenAlex', title: 'Sports training center', abstract: 'Youth sports activities.', url: 'https://example.org/sports' },
+          { recordId: 'crossref:bad', provider: 'Crossref', title: 'Civil debt division', abstract: 'Civil law debt division.', url: 'https://example.org/law' }
+        ]
+      }]
+    }
+  });
+  const evidence = eligibleEvidence(item);
+  assert.equal(evidence.length, 1);
+  assert.equal(evidence[0].primarySource, true);
+  assert.equal(evidence[0].provider, 'Fuente primaria');
+  assert.equal(evidence[0].url, item.url);
+});
+
+test('single-source draft mode still requires a real citation in every section', () => {
+  const draft = {
+    title: 'Primary source explainer',
+    dek: 'A careful summary of the original paper.',
+    summary: 'A source-grounded explainer.',
+    category: 'ciencia',
+    sections: [
+      { heading: 'Context', paragraph: 'A'.repeat(360), source_ids: ['primary:one'] },
+      { heading: 'Method', paragraph: 'B'.repeat(360), source_ids: ['primary:one'] },
+      { heading: 'Limits', paragraph: 'C'.repeat(360), source_ids: ['primary:one'] }
+    ],
+    conclusion: 'A cautious conclusion.'
+  };
+  const allowed = new Set(['primary:one']);
+  const providers = new Map([['primary:one', 'Fuente primaria']]);
+  assert.deepEqual(validateDraft(draft, allowed, providers, { allowSingleSource: true }), []);
+  assert.ok(validateDraft(draft, allowed, providers).some(error => error.includes('dos fuentes bibliográficas')));
+});
