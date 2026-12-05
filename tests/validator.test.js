@@ -13,6 +13,7 @@ const validArticle = {
   publishedAt: '2026-12-04T12:00:00.000Z',
   status: 'published',
   editorialScore: 90,
+  editorialApproval: { approvedBy: 'lu-developer476', approvedAt: '2026-12-04T12:00:00.000Z', pullRequest: 14, approvalMethod: 'merged_editorial_pull_request' },
   sections: [
     { heading: 'Contexto', paragraphs: ['Párrafo uno.', 'Párrafo dos.'] },
     { heading: 'Resultados', paragraphs: ['Párrafo tres.'] }

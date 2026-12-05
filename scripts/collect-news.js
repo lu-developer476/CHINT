@@ -61,7 +61,7 @@ function candidateFromRss(item, source, now = new Date()) {
   const url = normalizeUrl(item.link || item.guid);
   if (!url || !item.title) return null;
   const publishedAt = parseDate(item.isoDate || item.pubDate || item.date);
-  if (publishedAt && new Date(publishedAt).getTime() < now.getTime() - LOOKBACK_DAYS * 86400000) return null;
+  if (publishedAt && (new Date(publishedAt).getTime() < now.getTime() - LOOKBACK_DAYS * 86400000 || new Date(publishedAt).getTime() > now.getTime())) return null;
   const title = cleanText(item.title, 300);
   const excerpt = cleanText(item.contentSnippet || item.summary || item.content || item.description, 1200);
   return {
@@ -128,7 +128,7 @@ function candidateFromOpenAlex(item, field, now = new Date()) {
   const url = normalizeUrl(landing);
   if (!title || !url) return null;
   const publishedAt = parseDate(item.publication_date);
-  if (publishedAt && new Date(publishedAt).getTime() < now.getTime() - LOOKBACK_DAYS * 86400000) return null;
+  if (publishedAt && (new Date(publishedAt).getTime() < now.getTime() - LOOKBACK_DAYS * 86400000 || new Date(publishedAt).getTime() > now.getTime())) return null;
   const authors = (item.authorships || []).slice(0, 30).map(a => a.author?.display_name).filter(Boolean).join(', ');
   const abstract = cleanText(reconstructAbstract(item.abstract_inverted_index), 2400);
   const topics = (item.topics || []).slice(0, 8).map(t => t.display_name).filter(Boolean);

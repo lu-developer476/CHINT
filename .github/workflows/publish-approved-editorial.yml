@@ -1,0 +1,56 @@
+name: CHINT — Publicar propuestas aprobadas
+
+on:
+  pull_request:
+    types: [closed]
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: chint-editorial-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.event.pull_request.merged == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: true
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Instalar dependencias
+        run: npm install --no-audit --no-fund
+      - name: Registrar aprobación y publicar artículos fusionados
+        env:
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_MERGED_BY: ${{ github.event.pull_request.merged_by.login }}
+          PR_MERGED_AT: ${{ github.event.pull_request.merged_at }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: npm run publish:approved
+      - name: Ejecutar pruebas
+        run: npm test
+      - name: Validar artículos publicados
+        run: npm run validate
+      - name: Guardar publicación aprobada
+        run: |
+          if git diff --quiet -- content/articles.json editorial/proposals; then
+            echo "No hay propuestas nuevas para publicar."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/articles.json editorial/proposals
+          git commit -m "publish(editorial): publicar propuestas aprobadas en PR"
+          git push origin main
