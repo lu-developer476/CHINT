@@ -49,6 +49,9 @@ function validateArticle(article, categories, knownSlugs = new Set()) {
   }
 
   if (article.status === 'published') {
+    if (!Number.isFinite(article.editorialScore) || article.editorialScore < 85 || article.editorialScore > 100) {
+      errors.push('La publicación exige editorialScore entre 85 y 100.');
+    }
     const approval = article.editorialApproval;
     if (!approval || typeof approval.approvedBy !== 'string' || !approval.approvedBy.trim() ||
         !isIsoDate(approval.approvedAt) || !Number.isInteger(approval.pullRequest) ||
