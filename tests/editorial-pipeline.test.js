@@ -5,6 +5,8 @@ const { slugify, estimateReadingMinutes } = require('../scripts/create-editorial
 
 function candidate(overrides = {}) {
   return {
+    title: 'Intervention outcomes in clinical trials',
+    aiResearch: { research: { summary: 'Clinical intervention studies and patient outcomes.' } },
     publishedAt: new Date().toISOString(),
     evidenceDiscovery: {
       status: 'discovery_only',
@@ -15,8 +17,8 @@ function candidate(overrides = {}) {
           'Europe PMC': { status: 'success' }
         },
         records: [
-          { recordId: 'openalex:1', provider: 'OpenAlex', title: 'Research A', url: 'https://example.org/a' },
-          { recordId: 'crossref:2', provider: 'Crossref', title: 'Research B', url: 'https://example.org/b' }
+          { recordId: 'openalex:1', provider: 'OpenAlex', title: 'Intervention outcomes', abstract: 'Clinical intervention studies improve patient outcomes.', url: 'https://example.org/a' },
+          { recordId: 'crossref:2', provider: 'Crossref', title: 'Clinical intervention trial outcomes', abstract: 'Patient outcomes after clinical intervention.', url: 'https://example.org/b' }
         ]
       }]
     },

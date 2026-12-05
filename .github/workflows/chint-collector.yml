@@ -23,7 +23,6 @@ on:
 
 permissions:
   contents: write
-  pull-requests: write
 
 concurrency:
   group: chint-collector
@@ -105,27 +104,19 @@ jobs:
       - name: Preparar propuestas editoriales para revisión
         if: success()
         run: npm run propose
-      - name: Abrir Pull Request editorial y registrar seguimiento
+      - name: Guardar propuestas directamente en main para revisión humana
         if: success()
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if [ -z "$(git status --porcelain -- editorial/proposals)" ]; then
-            echo "No hay propuestas editoriales nuevas."
+          proposal_ids=$(git status --porcelain --untracked-files=all -- editorial/proposals | awk '{print $2}' | grep -E '\\.json$' | sed 's#^.*/##; s/\\.json$//' | paste -sd, - || true)
+          if [ -n "$proposal_ids" ]; then
+            CHINT_PROPOSAL_IDS="$proposal_ids" npm run mark:proposals
+          fi
+          if git diff --quiet -- editorial/proposals content/drafts.json; then
+            echo "No hay propuestas nuevas ni cambios editoriales para guardar."
             exit 0
           fi
-          proposal_ids=$(find editorial/proposals -maxdepth 1 -type f -name '*.json' -printf '%f\n' | sed 's/\.json$//' | paste -sd, -)
-          branch="editorial/review-${GITHUB_RUN_ID}"
-          git checkout -b "$branch"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add editorial/proposals
-          git commit -m "editorial: preparar propuestas para revisión humana"
-          git push --set-upstream origin "$branch"
-          pr_url=$(gh pr create --title "CHINT: revisión editorial #${GITHUB_RUN_NUMBER}" --body-file .github/editorial-pr-body.md --base main --head "$branch")
-          pr_number="${pr_url##*/}"
-          git checkout main
-          CHINT_PROPOSAL_IDS="$proposal_ids" CHINT_PROPOSAL_PR_NUMBER="$pr_number" CHINT_PROPOSAL_PR_URL="$pr_url" npm run mark:proposals
-          git add content/drafts.json
-          git commit -m "chore(editorial): registrar propuestas enviadas a revisión"
+          git add editorial/proposals content/drafts.json
+          git commit -m "editorial: guardar propuestas pendientes de revisión humana"
           git push origin main

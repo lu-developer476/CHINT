@@ -1,10 +1,16 @@
 name: CHINT — Publicar propuestas aprobadas
 
 on:
-  pull_request:
-    types: [closed]
-    branches:
-      - main
+  workflow_dispatch:
+    inputs:
+      proposal_id:
+        description: "ID hexadecimal de la propuesta revisada en editorial/proposals"
+        required: true
+        type: string
+      editorial_score:
+        description: "Puntuación editorial humana (85–100 para publicar)"
+        required: true
+        type: number
 
 permissions:
   contents: write
@@ -15,7 +21,6 @@ concurrency:
 
 jobs:
   publish:
-    if: github.event.pull_request.merged == true
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -31,13 +36,11 @@ jobs:
           node-version: 20
       - name: Instalar dependencias
         run: npm install --no-audit --no-fund
-      - name: Registrar aprobación y publicar artículos fusionados
+      - name: Registrar aprobación manual y publicar
         env:
-          PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
-          PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
-          PR_MERGED_BY: ${{ github.event.pull_request.merged_by.login }}
-          PR_MERGED_AT: ${{ github.event.pull_request.merged_at }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
+          PROPOSAL_ID: ${{ inputs.proposal_id }}
+          EDITORIAL_SCORE: ${{ inputs.editorial_score }}
+          APPROVED_BY: ${{ github.actor }}
         run: npm run publish:approved
       - name: Ejecutar pruebas
         run: npm test
@@ -46,11 +49,11 @@ jobs:
       - name: Guardar publicación aprobada
         run: |
           if git diff --quiet -- content/articles.json editorial/proposals; then
-            echo "No hay propuestas nuevas para publicar."
+            echo "No hay cambios de publicación para guardar."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add content/articles.json editorial/proposals
-          git commit -m "publish(editorial): publicar propuestas aprobadas en PR"
+          git commit -m "publish(editorial): publicar propuesta aprobada manualmente"
           git push origin main

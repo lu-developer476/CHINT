@@ -79,6 +79,44 @@ function parseJsonObject(raw) {
 function evidenceId(record) { return record.recordId || record.openAlexId || null; }
 function evidenceProvider(record) { return record.provider || String(record.recordId || '').split(':')[0].toLowerCase().replace('openalex', 'OpenAlex').replace('crossref', 'Crossref').replace('europepmc', 'Europe PMC') || null; }
 
+const EVIDENCE_STOPWORDS = new Set((
+  'the and for with from into onto about over under between through while where when what which that this these those their them they your yours our ours its are was were been being has have had does did doing can could should would may might must not no nor but or if then than also very more most less such only other another each both all any some same different new first second third ' +
+  'el la los las de del y en por para con sin sobre entre que se un una unos unas al como mas menos este esta estos estas ese esa esos esas sus su es son fue fueron puede pueden debe deben hay no pero tambien desde hasta tras hacia durante mediante donde cual cuales quien quienes porque segun cada todo toda todos todas otros otras ' +
+  'artificial intelligence inteligencia artificial ai model models modelo modelos study studies estudio estudios research investigacion investigaciones paper papers article articles articulo articulos technology tecnologia tecnologias system systems sistema sistemas framework approach method methods metodo metodos methodology analysis analisis evaluation evaluacion based using use used via work works trabajo trabajos'
+).split(/\\s+/));
+const EVIDENCE_ALIASES = new Map([
+  ['mathematical','mathematics'],['mathematics','mathematics'],['matematica','mathematics'],['matematicas','mathematics'],
+  ['compression','compression'],['compressed','compression'],['compressing','compression'],['compresion','compression'],
+  ['reuse','reuse'],['reusable','reuse'],['reusability','reuse'],['reutilizacion','reuse'],['reutilizable','reuse'],
+  ['alignment','alignment'],['aligned','alignment'],['alineacion','alignment'],['alineamiento','alignment'],
+  ['sacrifice','sacrifice'],['sacrifices','sacrifice'],['sacrificed','sacrifice'],['sacrificio','sacrifice'],['sacrificios','sacrifice'],
+  ['knowledge','knowledge'],['conocimiento','knowledge'],['conocimientos','knowledge'],
+  ['theorem','theorem'],['theorems','theorem'],['teorema','theorem'],['teoremas','theorem'],
+  ['proof','proof'],['proofs','proof'],['prueba','proof'],['pruebas','proof'],
+  ['lemma','lemma'],['lemmas','lemma'],['lema','lemma'],['lemas','lemma'],
+  ['universal','universal'],['universality','universal'],['universalidad','universal'],
+  ['impossibility','impossibility'],['impossible','impossibility'],['imposibilidad','impossibility']
+]);
+function evidenceTerms(value) {
+  const tokens = String(value || '').normalize('NFD').replace(/[\\u0300-\\u036f]/g, '')
+    .toLowerCase().match(/[a-z0-9]{3,}/g) || [];
+  return [...new Set(tokens.map(token => EVIDENCE_ALIASES.get(token) || token))]
+    .filter(token => token.length >= 4 && !EVIDENCE_STOPWORDS.has(token));
+}
+function candidateTopicText(candidate) {
+  const research = candidate?.aiResearch?.research || {};
+  return [candidate?.title, research.summary, research.topic].filter(Boolean).join(' ');
+}
+function isRelevantEvidenceRecord(candidate, record) {
+  const topicTerms = evidenceTerms(candidateTopicText(candidate));
+  const titleTerms = new Set(evidenceTerms(record?.title));
+  const contentTerms = new Set(evidenceTerms([record?.title, record?.abstract, record?.source].filter(Boolean).join(' ')));
+  const topicMatches = topicTerms.filter(term => contentTerms.has(term));
+  const titleMatches = topicTerms.filter(term => titleTerms.has(term));
+  const minimumMatches = topicTerms.length >= 4 ? 2 : 1;
+  return topicTerms.length >= 2 && topicMatches.length >= minimumMatches && titleMatches.length >= 1;
+}
+
 function selectEvidenceForPrompt(evidence, limit = 10) {
   const selected = [];
   const selectedIds = new Set();
@@ -160,11 +198,13 @@ function eligibleEvidence(candidate, now = new Date()) {
   const unique = new Map(records.filter(record => evidenceId(record) && record.title && record.url)
     .map(record => [evidenceId(record), record]));
   const evidence = [...unique.values()].filter(record => {
-    if (!record.publicationDate) return true;
-    const date = new Date(record.publicationDate);
-    return Number.isNaN(date.getTime()) || date.getTime() <= now.getTime();
+    if (record.publicationDate) {
+      const date = new Date(record.publicationDate);
+      if (!Number.isNaN(date.getTime()) && date.getTime() > now.getTime()) return false;
+    }
+    return isRelevantEvidenceRecord(candidate, record);
   });
-  const independentProviders = new Set(evidence.map(record => record.provider).filter(Boolean));
+  const independentProviders = new Set(evidence.map(evidenceProvider).filter(Boolean));
   return independentProviders.size >= 2 ? evidence : [];
 }
 function validateDraft(draft, allowedSourceIds, sourceProviders = new Map()) {
@@ -329,7 +369,7 @@ async function main() {
   }
   const inbox = await readJson('content/inbox.json');
   const draftsStore = await readJson('content/drafts.json');
-  const existing = new Set((draftsStore.drafts || []).map(item => item.id));
+  const existing = new Set((draftsStore.drafts || []).filter(item => item.status !== 'rejected_insufficient_relevant_evidence').map(item => item.id));
   const eligible = (inbox.candidates || []).filter(candidate => !existing.has(candidate.id) && candidate.aiResearch?.research)
     .map(candidate => ({ candidate, evidence: eligibleEvidence(candidate) }))
     .filter(item => item.evidence.length >= 2).slice(0, MAX_DRAFTS);
@@ -357,4 +397,4 @@ if (require.main === module) main().catch(error => {
   console.error('[CHINT draft] Error fatal:', error);
   process.exitCode = 1;
 });
-module.exports = { approvedEvidence, eligibleEvidence, validateDraft, extractResponse, responseDiagnostics, parseJsonObject, evidenceId, selectEvidenceForPrompt, applyCitationRepair, hasOnlyCitationErrors };
+module.exports = { approvedEvidence, eligibleEvidence, validateDraft, extractResponse, responseDiagnostics, parseJsonObject, evidenceId, selectEvidenceForPrompt, applyCitationRepair, hasOnlyCitationErrors, candidateTopicText, isRelevantEvidenceRecord };

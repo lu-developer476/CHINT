@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { approvedEvidence, validateDraft, extractResponse, responseDiagnostics, parseJsonObject, selectEvidenceForPrompt, applyCitationRepair, hasOnlyCitationErrors } = require('../scripts/draft-article');
+const { approvedEvidence, validateDraft, extractResponse, responseDiagnostics, parseJsonObject, selectEvidenceForPrompt, applyCitationRepair, hasOnlyCitationErrors, isRelevantEvidenceRecord } = require('../scripts/draft-article');
 function approvedCandidate() {
   return {
     editorialApproval: { approvedBy: 'editor@example.org', approvedAt: '2026-12-04T00:00:00.000Z', rationale: 'Revisión editorial inicial documentada.' },
@@ -180,4 +180,19 @@ test('requires independent providers among the references actually used', () => 
   const allowed = new Set(['openalex:1', 'openalex:2']);
   const providers = new Map([['openalex:1', 'OpenAlex'], ['openalex:2', 'OpenAlex']]);
   assert.ok(validateDraft(draft, allowed, providers).some(error => error.includes('proveedores bibliográficos independientes')));
+});
+
+test('blocks unrelated search results before passing references to the article model', () => {
+  const candidate = {
+    title: 'Knowledge compression and reuse in AI and human contributions to mathematics',
+    aiResearch: { research: { summary: 'Modular mathematical knowledge and reusable proof lemmas.' } }
+  };
+  assert.equal(isRelevantEvidenceRecord(candidate, {
+    title: 'La regla de la división de la deuda en el régimen civil',
+    abstract: 'La división de la deuda en el derecho de las obligaciones.'
+  }), false);
+  assert.equal(isRelevantEvidenceRecord(candidate, {
+    title: 'Knowledge compression and reuse for formal mathematical proofs',
+    abstract: 'Reusable theorem lemmas in mathematical knowledge libraries.'
+  }), true);
 });

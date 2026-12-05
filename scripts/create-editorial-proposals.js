@@ -1,5 +1,6 @@
 const fs = require('node:fs/promises');
 const path = require('node:path');
+const { isRelevantEvidenceRecord, evidenceProvider } = require('./draft-article');
 
 const ROOT = path.resolve(__dirname, '..');
 const PROPOSALS_DIR = path.join(ROOT, 'editorial', 'proposals');
@@ -40,7 +41,18 @@ async function main() {
       (candidate.sourceType === 'academic' && String(candidate.sourceId).startsWith('openalex-field-')
         ? { id: candidate.sourceId, name: candidate.sourceName, enabled: true }
         : null));
-    if (!candidate || !source || !draft.draft || !Array.isArray(draft.references) || draft.references.length < 2) continue;
+    if (!candidate || !source || !draft.draft || !Array.isArray(draft.references)) continue;
+
+    const relevantReferences = draft.references.filter(record => isRelevantEvidenceRecord(candidate, record));
+    const relevantProviders = new Set(relevantReferences.map(evidenceProvider).filter(Boolean));
+    if (relevantReferences.length < 2 || relevantProviders.size < 2) {
+      draft.status = 'rejected_insufficient_relevant_evidence';
+      draft.editorialRejection = {
+        rejectedAt: new Date().toISOString(),
+        reason: 'Las referencias no superaron el filtro de coincidencia temática entre el tema del candidato y los títulos/resúmenes bibliográficos.'
+      };
+      continue;
+    }
 
     const sections = draft.draft.sections.map(section => ({ heading: section.heading, paragraphs: [section.paragraph] }));
     sections.push({ heading: 'Conclusión', paragraphs: [draft.draft.conclusion] });
@@ -62,7 +74,10 @@ async function main() {
       tags: [...new Set([candidate.category, ...(candidate.suggestedTopics || []).map(slugify)].filter(Boolean))].slice(0, 8),
       readingMinutes: estimateReadingMinutes(sections),
       sections,
-      sources: draft.references.map(record => ({ title: record.title, url: record.url })),
+      sources: [
+        ...(candidate.url ? [{ title: candidate.title, url: candidate.url }] : []),
+        ...relevantReferences.map(record => ({ title: record.title, url: record.url }))
+      ].filter((item, index, all) => item.url && all.findIndex(other => other.url === item.url) === index),
       editorialChecks: {
         criticalFailure: false,
         automatedScreening: {
@@ -70,7 +85,7 @@ async function main() {
           recentWithinSevenDays: true,
           noFuturePublicationDate: true,
           bibliographicProviders: ['OpenAlex', 'Crossref', 'Europe PMC'],
-          independentEvidenceProviders: [...new Set(draft.references.map(record => record.provider).filter(Boolean))]
+          independentEvidenceProviders: [...relevantProviders]
         }
       }
     };
@@ -115,36 +130,16 @@ async function main() {
     for (const section of article.sections) lines.push('### ' + section.heading, '', ...section.paragraphs, '');
     lines.push('## Fuentes', '');
     for (const item of article.sources) lines.push('- [' + item.title + '](' + item.url + ')');
-    lines.push('', '---', '', 'Fusionar este Pull Request constituye la aprobación editorial. Solo después de la fusión, CHINT incorporará el artículo a content/articles.json con estado published. No hay publicación antes de esa aprobación.', '');
+    lines.push('', '---', '', 'La propuesta queda pendiente de revisión humana y no está publicada. Para aprobarla, revisa este archivo y ejecuta en GitHub Actions el workflow “CHINT — Publicar propuestas aprobadas”, indicando el proposal_id y una puntuación editorial de 85 a 100. Solo esa ejecución manual incorpora el artículo a content/articles.json con estado published.', '');
 
     await fs.writeFile(path.join(PROPOSALS_DIR, draft.id + '.md'), lines.join('\n'), 'utf8');
     created.push({ id: draft.id, title: article.title, path: 'editorial/proposals/' + draft.id + '.md' });
   }
 
-  const body = [
-    '## Revisión editorial de CHINT',
-    '',
-    'Este Pull Request contiene ' + created.length + ' propuesta(s) generada(s) a partir de candidatos recientes y evidencia bibliográfica descubierta.',
-    '',
-    '### Filtros automáticos',
-    '- Fuente principal habilitada en content/sources.json o campo académico activo de OpenAlex.',
-    '- Fecha dentro de los últimos siete días; se excluyen fechas futuras.',
-    '- Respuesta correcta de OpenAlex, Crossref y Europe PMC.',
-    '- Al menos dos registros bibliográficos de proveedores independientes.',
-    '- Borrador estructurado con secciones y referencias con URL.',
-    '',
-    'La búsqueda bibliográfica no equivale a una verificación científica. Cada propuesta conserva afirmaciones, limitaciones y registros para revisión humana.',
-    '',
-    '### Aprobación y publicación',
-    'Antes de fusionar, revisa cada propuesta y asigna editorialScore entre 85 y 100 en su archivo JSON. La publicación se bloqueará si el puntaje no cumple el umbral existente. Fusionar este Pull Request es la aprobación editorial explícita; solo después de la fusión se incorporarán los artículos a content/articles.json con status published. No hay auto-merge.',
-    '',
-    ...created.map(item => '- **' + item.title + '** — ' + item.path),
-    '',
-    'Si no hay propuestas nuevas, no se abre un Pull Request vacío.'
-  ].join('\n');
-
-  await fs.mkdir(path.join(ROOT, '.github'), { recursive: true });
-  await fs.writeFile(path.join(ROOT, '.github', 'editorial-pr-body.md'), body + '\n', 'utf8');
+  if ((draftsStore.drafts || []).some(draft => draft.status === 'rejected_insufficient_relevant_evidence')) {
+    draftsStore.updatedAt = new Date().toISOString();
+    await fs.writeFile(path.join(ROOT, 'content', 'drafts.json'), JSON.stringify(draftsStore, null, 2) + '\\n', 'utf8');
+  }
   console.log(JSON.stringify({ created }, null, 2));
 }
 
