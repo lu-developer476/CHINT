@@ -76,7 +76,14 @@ jobs:
           CHINT_AI_MAX_TOKENS: "900"
         run: npm run research
         continue-on-error: true
+      - name: Cargar propuestas ya enviadas al PR editorial
+        run: |
+          git fetch origin editorial/proposals || true
+          if git show-ref --verify --quiet refs/remotes/origin/editorial/proposals; then
+            git checkout origin/editorial/proposals -- content/proposals
+          fi
       - name: Generar propuesta editorial completa para revisión humana
+        id: proposal_generation
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -109,30 +116,37 @@ jobs:
           git add content/inbox.json content/collector-state.json content/drafts.json
           git commit -m "chore(editorial): actualizar bandeja de investigación"
           git push
-      - name: Abrir Pull Request editorial
-        if: always()
+      - name: Abrir Pull Request editorial agrupado
+        if: always() && steps.proposal_generation.outcome == 'success'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if ! compgen -G "content/proposals/*.json" > /dev/null; then
-            echo "No hay propuestas editoriales nuevas."
+            echo "No hay propuestas editoriales."
             exit 0
           fi
-          if git diff --quiet -- content/proposals && [ -z "$(git ls-files --others --exclude-standard content/proposals)" ]; then
-            echo "No hay cambios de propuestas para enviar."
-            exit 0
+          git fetch origin
+          OPEN_PR="$(gh pr list --head editorial/proposals --state open --json number --jq '.[0].number // empty')"
+          if [ -n "$OPEN_PR" ] && git show-ref --verify --quiet refs/remotes/origin/editorial/proposals; then
+            git checkout -B editorial/proposals origin/editorial/proposals
+            git merge --no-edit origin/main
+          else
+            git checkout -B editorial/proposals origin/main
           fi
-          BRANCH="editorial/proposal-${GITHUB_RUN_ID}"
-          git checkout -b "$BRANCH"
           git add content/proposals/*.json
           if git diff --cached --quiet; then
-            echo "No hay archivos de propuesta nuevos."
+            echo "No hay propuestas nuevas para agregar al Pull Request editorial."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "editorial: add article proposal for human review"
-          git push origin "$BRANCH"
-          gh pr create --base main --head "$BRANCH" \
-            --title "CHINT: nueva propuesta editorial para revisión" \
-            --body "## Propuesta editorial\n\nEste Pull Request contiene uno o más borradores completos generados a partir de candidatos que superaron el filtro editorial automático.\n\n- **No se publica automáticamente.**\n- La selección y el brief de IA no equivalen a verificación factual.\n- Revisá la fuente original, contrastá afirmaciones, ampliá bibliografía y completá la lista editorial dentro del JSON de cada propuesta.\n- Solo una aprobación explícita, con responsable, fecha, fundamento, checklist completo y puntuación editorial mínima de 85/100, habilita la incorporación al blog.\n\nLa notificación de GitHub sobre este Pull Request es el aviso de que hay material para revisar."
+          git commit -m "editorial: add qualifying article proposals for review"
+          if [ -n "$OPEN_PR" ]; then
+            git push origin editorial/proposals
+            echo "Propuestas añadidas al Pull Request editorial #$OPEN_PR."
+          else
+            git push --force origin editorial/proposals
+            gh pr create --base main --head editorial/proposals \
+              --title "CHINT: propuestas editoriales pendientes de revisión" \
+              --body "## Propuestas editoriales\n\nEste Pull Request agrupa los borradores completos que superan el filtro editorial automático. Se actualizará con nuevas propuestas en los siguientes ciclos mientras permanezca abierto.\n\n- **No se publica automáticamente.**\n- La selección y el brief de IA no equivalen a verificación factual.\n- Revisá cada fuente original, contrastá afirmaciones, ampliá bibliografía y completá la lista editorial de cada JSON.\n- Solo una aprobación explícita, con responsable, fecha, fundamento, checklist completo y puntuación editorial mínima de 85/100, habilita la incorporación al blog.\n\nGitHub enviará una notificación cuando se cree o actualice este Pull Request."
+          fi
