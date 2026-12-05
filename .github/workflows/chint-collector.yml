@@ -88,9 +88,8 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_AI_MODEL: "@cf/google/gemma-4-26b-a4b-it"
           CHINT_DRAFT_MAX_ITEMS: "2"
-          CHINT_DRAFT_MAX_TOKENS: "1200"
+          CHINT_DRAFT_MAX_TOKENS: "1800"
         run: npm run draft
-        continue-on-error: true
       - name: Guardar bandeja de investigación
         if: always()
         run: |

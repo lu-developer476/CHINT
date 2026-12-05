@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { approvedEvidence, validateDraft, extractResponse } = require('../scripts/draft-article');
+const { approvedEvidence, validateDraft, extractResponse, parseJsonObject } = require('../scripts/draft-article');
 function approvedCandidate() {
   return {
     editorialApproval: { approvedBy: 'editor@example.org', approvedAt: '2026-12-04T00:00:00.000Z', rationale: 'Revisión editorial inicial documentada.' },
@@ -72,4 +72,15 @@ test('rejects malformed article drafts and unsupported categories', () => {
 });
 test('extracts Workers AI response content', () => {
   assert.equal(extractResponse({ result: { response: '{"title":"CHINT"}' } }), '{"title":"CHINT"}');
+});
+
+test('parses JSON wrapped in a Markdown code fence', () => {
+  const fence = String.fromCharCode(96).repeat(3);
+  assert.deepEqual(parseJsonObject(fence + 'json\n{"title":"CHINT"}\n' + fence), { title: 'CHINT' });
+});
+test('extracts a complete JSON object from model preamble text', () => {
+  assert.deepEqual(parseJsonObject('Resultado:\n{"title":"CHINT","sections":[]}\nFin.'), { title: 'CHINT', sections: [] });
+});
+test('rejects truncated JSON instead of silently accepting it', () => {
+  assert.throws(() => parseJsonObject('{"title":"CHINT"'), /objeto JSON completo/);
 });
