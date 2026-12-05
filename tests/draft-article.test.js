@@ -41,15 +41,17 @@ test('draft gate rejects evidence checks without reviewer, rationale or timestam
   delete candidate.evidenceDiscovery.checks[0].rationale;
   assert.deepEqual(approvedEvidence(candidate), []);
 });
-test('draft gate blocks a claim when any bibliographic provider failed', () => {
+test('draft gate tolerates one failed provider when two independent providers succeed', () => {
   const candidate = approvedCandidate();
   candidate.evidenceDiscovery.checks[0].providers.Crossref = { status: 'error', message: 'HTTP 503' };
+  assert.equal(approvedEvidence(candidate).length, 2);
+  candidate.evidenceDiscovery.checks[0].providers['Europe PMC'] = { status: 'error', message: 'HTTP 429' };
   assert.deepEqual(approvedEvidence(candidate), []);
 });
-test('draft gate blocks a claim when provider status is missing', () => {
+test('draft gate tolerates a missing third-provider status when two independent providers succeed', () => {
   const candidate = approvedCandidate();
   delete candidate.evidenceDiscovery.checks[0].providers['Europe PMC'];
-  assert.deepEqual(approvedEvidence(candidate), []);
+  assert.equal(approvedEvidence(candidate).length, 2);
 });
 test('validates article structure and approved source identifiers from any provider', () => {
   const draft = {
