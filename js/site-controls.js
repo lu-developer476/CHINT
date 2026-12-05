@@ -14,7 +14,6 @@
     'Contacto': 'Contact',
     'Blog': 'Blog',
     'Ideas del presente que anticipan el futuro': 'Ideas that explain the present and anticipate the future.',
-    'EXPLORÁ CHINT': 'EXPLORE CHINT',
     'ARCHIVO EDITORIAL / 2026': 'EDITORIAL ARCHIVE / 2026',
     'Investigaciones y perspectivas': 'Research and perspectives',
     'Publicaciones elaboradas a partir de fuentes académicas, científicas y documentales.': 'Publications developed from academic, scientific and documentary sources.',
@@ -166,14 +165,12 @@
     document.body.classList.toggle('light-theme', isLight);
 
     if (themeToggle) {
-      themeToggle.textContent = isLight
-        ? (document.documentElement.lang === 'en' ? 'Dark' : 'Oscuro')
-        : (document.documentElement.lang === 'en' ? 'Light' : 'Claro');
+      themeToggle.textContent = isLight ? '🌙' : '☀️';
       themeToggle.setAttribute(
         'aria-label',
         isLight
-          ? (document.documentElement.lang === 'en' ? 'Activate dark mode' : 'Activar Oscuro')
-          : (document.documentElement.lang === 'en' ? 'Activate light mode' : 'Activar Claro')
+          ? (document.documentElement.lang === 'en' ? 'Activate dark mode' : 'Activar modo oscuro')
+          : (document.documentElement.lang === 'en' ? 'Activate light mode' : 'Activar modo claro')
       );
       themeToggle.setAttribute('aria-pressed', String(isLight));
     }
