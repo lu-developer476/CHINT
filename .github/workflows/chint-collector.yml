@@ -186,6 +186,6 @@ jobs:
             'En el formulario indica el ID interno correspondiente y una puntuación editorial de 85 a 100. La aprobación y publicación siguen siendo manuales.',
             ''
           );
-          process.stdout.write(lines.join('\\n'));
+          process.stdout.write(lines.join('\n'));
           NODE
           gh issue create --repo "$GITHUB_REPOSITORY" --title "[CHINT] Nuevas propuestas editoriales para revisión" --assignee "$GITHUB_REPOSITORY_OWNER" --body-file "$RUNNER_TEMP/chint-proposal-notification.md"
