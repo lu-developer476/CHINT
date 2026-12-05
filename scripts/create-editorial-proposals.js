@@ -7,7 +7,7 @@ const PROPOSALS_DIR = path.join(ROOT, 'editorial', 'proposals');
 
 function slugify(value) {
   return String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 72);
+    .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 72).replace(/-+$/g, '');
 }
 
 function estimateReadingMinutes(sections) {
