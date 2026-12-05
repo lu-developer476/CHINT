@@ -12,9 +12,10 @@ Para que un candidato pueda llegar a redacción, el pipeline exige, entre otras 
 
 - fuente habilitada en el catálogo;
 - publicación dentro de la ventana de siete días y sin fecha futura;
-- respuesta correcta de al menos dos de los tres proveedores bibliográficos;
-- registros con identificadores y enlaces rastreables;
-- coincidencia temática conservadora entre los conceptos distintivos del título de la fuente principal y los títulos/resúmenes de las referencias.
+- respuesta correcta de al menos dos de los tres proveedores bibliográficos para completar el descubrimiento;
+- coincidencia temática conservadora entre los conceptos distintivos del título de la fuente principal y los títulos/resúmenes de las referencias para el modo multi-fuente.
+
+Si los índices devuelven registros que no guardan relación con el tema, el pipeline puede generar un `primary_source_explainer`: un análisis explícitamente limitado al documento original, que lo cita en todas sus secciones y no presenta los resultados de búsqueda como corroboración. Este modo también requiere revisión y aprobación humana. No se inventan referencias para satisfacer un mínimo artificial.
 
 El filtro es un mecanismo de descarte de resultados manifiestamente ajenos al tema. No reemplaza la lectura de los trabajos originales ni una evaluación metodológica. Una propuesta automática siempre permanece pendiente de aprobación humana.
 
@@ -60,7 +61,7 @@ La publicación no se hace al guardar una propuesta ni al ejecutar el Collector.
 - una puntuación editorial entre 85 y 100;
 - la identidad de GitHub del usuario que ejecutó el workflow.
 
-El publicador exige al menos dos proveedores bibliográficos registrados y tres URLs de fuentes distintas (fuente principal y dos referencias). Después se ejecutan las pruebas y el validador de contenido. Solo una ejecución completa y exitosa incorpora el artículo a `content/articles.json` con estado `published`.
+El publicador exige al menos dos proveedores bibliográficos y tres URLs para `multi_source_analysis`. Para `primary_source_explainer`, exige el enlace original de la fuente primaria y lo identifica explícitamente como análisis de una sola fuente. En ambos casos se requiere puntuación humana de 85 a 100. Después se ejecutan las pruebas y el validador de contenido. Solo una ejecución completa y exitosa incorpora el artículo a `content/articles.json` con estado `published`.
 
 ## Seguridad editorial
 
