@@ -61,14 +61,26 @@ async function main() {
         : null));
     if (!candidate || !source || !draft.draft || !Array.isArray(draft.references)) continue;
 
-    const relevantReferences = draft.references.filter(record => !isDuplicatePrimarySource(candidate, record) && isRelevantEvidenceRecord(candidate, record));
+    const primarySourceOnly = draft.sourceMode === 'primary_source_explainer';
+    const relevantReferences = primarySourceOnly
+      ? []
+      : draft.references.filter(record => !record.primarySource && !isDuplicatePrimarySource(candidate, record) && isRelevantEvidenceRecord(candidate, record));
     const relevantProviders = new Set(relevantReferences.map(evidenceProvider).filter(Boolean));
-    if (relevantReferences.length < 2 || relevantProviders.size < 2) {
+    if (!primarySourceOnly && (relevantReferences.length < 2 || relevantProviders.size < 2)) {
       draft.status = 'rejected_insufficient_relevant_evidence';
       newlyRejected++;
       draft.editorialRejection = {
         rejectedAt: new Date().toISOString(),
-        reason: 'Las referencias no superaron el filtro de coincidencia temática entre el tema del candidato y los títulos/resúmenes bibliográficos.'
+        reason: 'Las referencias externas no superaron el filtro de coincidencia temática entre el tema del candidato y los títulos/resúmenes bibliográficos.'
+      };
+      continue;
+    }
+    if (primarySourceOnly && (!candidate.url || !candidate.excerpt)) {
+      draft.status = 'rejected_missing_primary_source';
+      newlyRejected++;
+      draft.editorialRejection = {
+        rejectedAt: new Date().toISOString(),
+        reason: 'El análisis de fuente primaria necesita un enlace original y un extracto documental.'
       };
       continue;
     }
@@ -103,6 +115,8 @@ async function main() {
           sourceEnabled: true,
           recentWithinSevenDays: true,
           noFuturePublicationDate: true,
+          sourceMode: primarySourceOnly ? 'primary_source_explainer' : 'multi_source_analysis',
+          primarySourceOnly,
           bibliographicProviders: ['OpenAlex', 'Crossref', 'Europe PMC'],
           independentEvidenceProviders: [...relevantProviders]
         }
@@ -138,10 +152,12 @@ async function main() {
       '',
       '- Fuente principal habilitada en el catálogo de CHINT.',
       '- Publicación dentro de los últimos siete días; se excluyen fechas futuras.',
-      '- OpenAlex, Crossref y Europe PMC respondieron correctamente.',
-      '- Al menos dos registros bibliográficos independientes de proveedores distintos.',
-      '- Borrador con tres o más secciones y al menos dos fuentes.',
+      primarySourceOnly
+        ? '- Modalidad: análisis explicativo de una única fuente primaria; no afirma corroboración bibliográfica independiente.'
+        : '- Modalidad: análisis contextual con al menos dos referencias externas pertinentes de proveedores distintos.',
+      '- Borrador con tres o más secciones y citas identificables.',
       '- La búsqueda bibliográfica se presenta como contexto, no como verificación científica.',
+      '- Aprobación humana obligatoria antes de publicar.',
       '',
       '## Artículo propuesto',
       ''

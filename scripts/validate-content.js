@@ -32,7 +32,13 @@ function validateArticle(article, categories, knownSlugs = new Set()) {
   const sources = Array.isArray(article.sources) ? article.sources : [];
   const paragraphs = sections.flatMap(section => Array.isArray(section.paragraphs) ? section.paragraphs : []);
   if (article.status === 'published' && paragraphs.length < 3) errors.push('Un artículo publicado debe contener al menos tres párrafos.');
-  if (article.status === 'published' && sources.length < 2) errors.push('Un artículo publicado debe citar al menos dos fuentes.');
+  const screening = article.editorialChecks?.automatedScreening || {};
+  const primarySourceOnly = screening.sourceMode === 'primary_source_explainer' && screening.primarySourceOnly === true;
+  if (article.status === 'published' && sources.length < (primarySourceOnly ? 1 : 2)) {
+    errors.push(primarySourceOnly
+      ? 'Un análisis de fuente primaria publicado debe citar la fuente original.'
+      : 'Un artículo publicado debe citar al menos dos fuentes.');
+  }
 
   for (const [index, section] of sections.entries()) {
     if (!section || typeof section.heading !== 'string' || !section.heading.trim()) errors.push('La sección ' + (index + 1) + ' necesita heading.');

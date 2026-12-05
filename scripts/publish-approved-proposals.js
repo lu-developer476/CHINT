@@ -11,10 +11,18 @@ function approveProposal(proposal, { proposalId, editorialScore, approvedBy, app
   if (!proposal.article || !proposal.article.id || !proposal.article.slug) throw new Error('La propuesta no contiene un artículo válido.');
   if (!Number.isFinite(editorialScore) || editorialScore < 85 || editorialScore > 100) throw new Error('La puntuación editorial debe estar entre 85 y 100.');
   if (!approvedBy || !approvedAt) throw new Error('Faltan los datos de la aprobación manual.');
-  const providers = new Set(proposal.article.editorialChecks?.automatedScreening?.independentEvidenceProviders || []);
-  if (providers.size < 2) throw new Error('La propuesta necesita evidencia bibliográfica relevante de al menos dos proveedores independientes.');
+  const screening = proposal.article.editorialChecks?.automatedScreening || {};
+  const primarySourceOnly = screening.sourceMode === 'primary_source_explainer' && screening.primarySourceOnly === true;
   const sourceUrls = new Set((proposal.article.sources || []).map(source => source.url).filter(Boolean));
-  if (sourceUrls.size < 3) throw new Error('La propuesta debe incluir su fuente principal y al menos dos referencias bibliográficas distintas.');
+  if (primarySourceOnly) {
+    if (!proposal.source?.url || !sourceUrls.has(proposal.source.url) || sourceUrls.size < 1) {
+      throw new Error('El análisis de fuente primaria debe citar el enlace original de la propuesta.');
+    }
+  } else {
+    const providers = new Set(screening.independentEvidenceProviders || []);
+    if (providers.size < 2) throw new Error('La propuesta necesita evidencia bibliográfica relevante de al menos dos proveedores independientes.');
+    if (sourceUrls.size < 3) throw new Error('La propuesta debe incluir su fuente principal y al menos dos referencias bibliográficas distintas.');
+  }
   const approval = { approvedBy, approvedAt, editorialScore, approvalMethod: 'manual_workflow_dispatch' };
   const article = { ...proposal.article, editorialScore, status: 'published', publishedAt: approvedAt, editorialApproval: approval };
   return { article, proposal: { ...proposal, reviewStatus: 'published', publishedAt: approvedAt, approval, article } };

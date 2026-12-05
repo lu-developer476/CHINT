@@ -79,6 +79,23 @@ function parseJsonObject(raw) {
 function evidenceId(record) { return record.recordId || record.openAlexId || null; }
 function evidenceProvider(record) { return record.provider || String(record.recordId || '').split(':')[0].toLowerCase().replace('openalex', 'OpenAlex').replace('crossref', 'Crossref').replace('europepmc', 'Europe PMC') || null; }
 
+function primarySourceEvidence(candidate) {
+  if (!candidate?.id || !candidate?.title || !candidate?.excerpt || !candidate?.url) return null;
+  let url;
+  try { url = new URL(candidate.url); } catch (_) { return null; }
+  if (!['http:', 'https:'].includes(url.protocol)) return null;
+  return {
+    recordId: 'primary:' + candidate.id,
+    provider: 'Fuente primaria',
+    title: candidate.title,
+    abstract: String(candidate.excerpt).slice(0, 6000),
+    publicationDate: candidate.publishedAt || null,
+    source: candidate.sourceName || candidate.sourceId || 'Fuente original',
+    url: url.href,
+    primarySource: true
+  };
+}
+
 const EVIDENCE_STOPWORDS = new Set((
   'the and for with from into onto about over under between through while where when what which that this these those their them they your yours our ours its are was were been being has have had does did doing can could should would may might must not no nor but or if then than also very more most less such only other another each both all any some same different new first second third ' +
   'el la los las de del y en por para con sin sobre entre que se un una unos unas al como mas menos este esta estos estas ese esa esos esas sus su es son fue fueron puede pueden debe deben hay no pero tambien desde hasta tras hacia durante mediante donde cual cuales quien quienes porque segun cada todo toda todos todas otros otras ' +
@@ -247,9 +264,14 @@ function eligibleEvidence(candidate, now = new Date()) {
     return isRelevantEvidenceRecord(candidate, record);
   });
   const independentProviders = new Set(evidence.map(evidenceProvider).filter(Boolean));
-  return independentProviders.size >= 2 ? evidence : [];
+  if (independentProviders.size >= 2) return evidence;
+
+  // If external indexes return irrelevant records, retain a clearly labelled
+  // explainer based only on the candidate's original source.
+  const primary = primarySourceEvidence(candidate);
+  return primary ? [primary] : [];
 }
-function validateDraft(draft, allowedSourceIds, sourceProviders = new Map()) {
+function validateDraft(draft, allowedSourceIds, sourceProviders = new Map(), options = {}) {
   const errors = [];
   if (!draft || typeof draft !== 'object' || Array.isArray(draft)) return ['La respuesta debe ser un objeto JSON.'];
   for (const key of ['title', 'dek', 'summary', 'conclusion']) {
@@ -266,8 +288,11 @@ function validateDraft(draft, allowedSourceIds, sourceProviders = new Map()) {
     }
   }
   const used = new Set((draft.sections || []).flatMap(section => section.source_ids || []));
-  if (used.size < 2) errors.push('El borrador debe utilizar al menos dos fuentes bibliográficas distintas.');
-  if (sourceProviders instanceof Map && sourceProviders.size) {
+  const minimumSources = options.allowSingleSource ? 1 : 2;
+  if (used.size < minimumSources) errors.push(options.allowSingleSource
+    ? 'El borrador debe citar su fuente primaria.'
+    : 'El borrador debe utilizar al menos dos fuentes bibliográficas distintas.');
+  if (!options.allowSingleSource && sourceProviders instanceof Map && sourceProviders.size) {
     const usedProviders = new Set([...used].map(id => sourceProviders.get(id)).filter(Boolean));
     if (usedProviders.size < 2) errors.push('El borrador debe citar al menos dos proveedores bibliográficos independientes.');
   }
@@ -327,18 +352,27 @@ async function generateDraft(candidate, evidence) {
   const token = process.env.CLOUDFLARE_API_TOKEN;
   if (!accountId || !token) throw new Error('Faltan los secretos de Cloudflare Workers AI.');
   const endpoint = 'https://api.cloudflare.com/client/v4/accounts/' + accountId + '/ai/run/' + MODEL;
+  const primarySourceOnly = evidence.length === 1 && evidence[0].primarySource === true;
   const prompt = [
     'Eres redactor científico y tecnológico de CHINT. Escribe en español neutro, claro y riguroso.',
     'Redacta un borrador editorial, no una publicación final. No inventes datos, citas, resultados ni enlaces.',
     'No afirmes que las fuentes encontradas corroboran automáticamente el tema. Explica límites, desacuerdos y ausencia de evidencia; nunca conviertas una hipótesis en un hecho.',
+    primarySourceOnly
+      ? 'MODO EDITORIAL: análisis explicativo de una fuente primaria. Usa únicamente el documento original entregado. Identifica qué afirma el trabajo, su enfoque y sus límites. No inventes contexto externo ni afirmes corroboración independiente.'
+      : 'MODO EDITORIAL: análisis con bibliografía contextual. Distingue las afirmaciones de la fuente principal de los aportes de las referencias externas.',
     'Usa exclusivamente los registros bibliográficos entregados. Cada sección debe incluir source_ids reales del conjunto disponible.',
     'source_ids es obligatorio en las tres secciones: cada array debe incluir al menos un identificador EXACTO del catálogo bibliográfico. No omitas la clave, no uses títulos en su lugar y no inventes identificadores.',
-    'El artículo completo debe citar al menos dos registros de proveedores independientes distintos; distribuye las referencias en las secciones donde resulten pertinentes.',
+    primarySourceOnly
+      ? 'Las tres secciones pueden citar el mismo ID porque el artículo está limitado deliberadamente a un único trabajo original.'
+      : 'El artículo completo debe citar al menos dos registros de proveedores independientes distintos; distribuye las referencias en las secciones donde resulten pertinentes.',
     'Devuelve únicamente JSON válido con title, dek, summary, category, sections (exactamente 3 objetos con heading, paragraph, source_ids), conclusion.',
     'Cada párrafo de sección debe tener entre 350 y 650 caracteres. La conclusión debe sintetizar hallazgos y límites. Usa un tono informativo, evita sensacionalismo y separa evidencia de hipótesis.',
     'Categorías permitidas: ' + CATEGORIES.join(', '),
+    'Fuente primaria original: ' + JSON.stringify({ title: candidate.title, source: candidate.sourceName, publishedAt: candidate.publishedAt, url: candidate.url, excerpt: candidate.excerpt }),
     'Tema y categoría sugerida: ' + JSON.stringify({ title: candidate.title, category: candidate.category, brief: candidate.aiResearch?.research?.summary }),
-    'Afirmaciones y evaluaciones: ' + JSON.stringify(candidate.evidenceDiscovery.checks.map(check => ({ claim: check.claim, interpretation: check.interpretation, providers: check.providers, resultCount: check.resultCount }))),
+    primarySourceOnly
+      ? 'No uses resultados bibliográficos no pertinentes como fuentes ni como respaldo. El brief automático es orientativo; la base documental es el extracto original.'
+      : 'Afirmaciones y evaluaciones: ' + JSON.stringify(candidate.evidenceDiscovery.checks.map(check => ({ claim: check.claim, interpretation: check.interpretation, providers: check.providers, resultCount: check.resultCount }))),
     'Catálogo bibliográfico permitido (no verificado; contiene proveedores independientes): ' + JSON.stringify(selectEvidenceForPrompt(evidence, 10).map(record => ({ id: evidenceId(record), provider: evidenceProvider(record), title: record.title, doi: record.doi, authors: record.authors, source: record.source, publicationDate: record.publicationDate, abstract: String(record.abstract || '').slice(0, 1200), url: record.url })))
   ].join('\n\n');
   let messages = [
@@ -385,12 +419,12 @@ async function generateDraft(candidate, evidence) {
   if (!draft) throw new Error('No se pudo recuperar JSON válido tras dos intentos: ' + (parseError?.message || 'respuesta vacía'));
   const allowed = new Set(evidence.map(evidenceId));
   const sourceProviders = new Map(evidence.map(record => [evidenceId(record), evidenceProvider(record)]));
-  let errors = validateDraft(draft, allowed, sourceProviders);
+  let errors = validateDraft(draft, allowed, sourceProviders, { allowSingleSource: primarySourceOnly });
   if (hasOnlyCitationErrors(errors)) {
     try {
       console.log('[CHINT draft] Faltan citas válidas; se inicia una reparación bibliográfica específica.');
       draft = await repairMissingCitations(draft, evidence, endpoint, token);
-      errors = validateDraft(draft, allowed, sourceProviders);
+      errors = validateDraft(draft, allowed, sourceProviders, { allowSingleSource: primarySourceOnly });
     } catch (error) {
       console.error('[CHINT draft] No se pudo reparar la asignación de citas: ' + error.message);
     }
@@ -399,7 +433,7 @@ async function generateDraft(candidate, evidence) {
   const used = new Set(draft.sections.flatMap(section => section.source_ids));
   return {
     id: candidate.id, candidateTitle: candidate.title, generatedAt: new Date().toISOString(),
-    model: MODEL, status: 'draft_pending_editorial_review', draft,
+    model: MODEL, status: 'draft_pending_editorial_review', sourceMode: primarySourceOnly ? 'primary_source_explainer' : 'multi_source_analysis', draft,
     editorialApproval: candidate.editorialApproval,
     references: evidence.filter(item => used.has(evidenceId(item)))
   };
@@ -414,9 +448,9 @@ async function main() {
   const existing = new Set((draftsStore.drafts || []).filter(item => item.status !== 'rejected_insufficient_relevant_evidence').map(item => item.id));
   const eligible = (inbox.candidates || []).filter(candidate => !existing.has(candidate.id) && candidate.aiResearch?.research)
     .map(candidate => ({ candidate, evidence: eligibleEvidence(candidate) }))
-    .filter(item => item.evidence.length >= 2).slice(0, MAX_DRAFTS);
+    .filter(item => item.evidence.length >= 1).slice(0, MAX_DRAFTS);
   if (!eligible.length) {
-    console.log('[CHINT draft] No hay candidatos recientes con descubrimiento bibliográfico completo y al menos dos proveedores independientes.');
+    console.log('[CHINT draft] No hay candidatos recientes con descubrimiento bibliográfico válido ni una fuente primaria utilizable.');
     return;
   }
   const failures = [];
@@ -439,4 +473,4 @@ if (require.main === module) main().catch(error => {
   console.error('[CHINT draft] Error fatal:', error);
   process.exitCode = 1;
 });
-module.exports = { approvedEvidence, eligibleEvidence, validateDraft, extractResponse, responseDiagnostics, parseJsonObject, evidenceId, evidenceProvider, selectEvidenceForPrompt, applyCitationRepair, hasOnlyCitationErrors, candidateTopicText, isRelevantEvidenceRecord, upsertDraftById };
+module.exports = { approvedEvidence, eligibleEvidence, validateDraft, extractResponse, responseDiagnostics, parseJsonObject, evidenceId, evidenceProvider, primarySourceEvidence, selectEvidenceForPrompt, applyCitationRepair, hasOnlyCitationErrors, candidateTopicText, isRelevantEvidenceRecord, upsertDraftById };
