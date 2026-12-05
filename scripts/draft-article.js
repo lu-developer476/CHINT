@@ -397,4 +397,4 @@ if (require.main === module) main().catch(error => {
   console.error('[CHINT draft] Error fatal:', error);
   process.exitCode = 1;
 });
-module.exports = { approvedEvidence, eligibleEvidence, validateDraft, extractResponse, responseDiagnostics, parseJsonObject, evidenceId, selectEvidenceForPrompt, applyCitationRepair, hasOnlyCitationErrors, candidateTopicText, isRelevantEvidenceRecord };
+module.exports = { approvedEvidence, eligibleEvidence, validateDraft, extractResponse, responseDiagnostics, parseJsonObject, evidenceId, evidenceProvider, selectEvidenceForPrompt, applyCitationRepair, hasOnlyCitationErrors, candidateTopicText, isRelevantEvidenceRecord };

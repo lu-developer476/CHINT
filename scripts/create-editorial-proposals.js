@@ -16,6 +16,10 @@ function estimateReadingMinutes(sections) {
   return Math.max(1, Math.ceil(words / 220));
 }
 
+function serializeJson(value) {
+  return JSON.stringify(value, null, 2) + '\n';
+}
+
 async function readJson(file, fallback) {
   try { return JSON.parse(await fs.readFile(path.join(ROOT, file), 'utf8')); }
   catch (error) { if (error.code === 'ENOENT') return fallback; throw error; }
@@ -103,7 +107,7 @@ async function main() {
       article
     };
 
-    await fs.writeFile(path.join(PROPOSALS_DIR, draft.id + '.json'), JSON.stringify(proposal, null, 2) + '\n', 'utf8');
+    await fs.writeFile(path.join(PROPOSALS_DIR, draft.id + '.json'), serializeJson(proposal), 'utf8');
 
     const lines = [
       '# ' + article.title,
@@ -140,10 +144,10 @@ async function main() {
 
   if (newlyRejected > 0) {
     draftsStore.updatedAt = new Date().toISOString();
-    await fs.writeFile(path.join(ROOT, 'content', 'drafts.json'), JSON.stringify(draftsStore, null, 2) + '\\n', 'utf8');
+    await fs.writeFile(path.join(ROOT, 'content', 'drafts.json'), serializeJson(draftsStore), 'utf8');
   }
   console.log(JSON.stringify({ created }, null, 2));
 }
 
 if (require.main === module) main().catch(error => { console.error('[CHINT proposals]', error); process.exitCode = 1; });
-module.exports = { slugify, estimateReadingMinutes };
+module.exports = { slugify, estimateReadingMinutes, serializeJson };

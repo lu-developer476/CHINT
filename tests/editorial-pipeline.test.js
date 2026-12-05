@@ -1,7 +1,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const { eligibleEvidence, validateDraft } = require('../scripts/draft-article');
-const { slugify, estimateReadingMinutes } = require('../scripts/create-editorial-proposals');
+const { slugify, estimateReadingMinutes, serializeJson } = require('../scripts/create-editorial-proposals');
 
 function candidate(overrides = {}) {
   return {
@@ -72,4 +72,12 @@ test('validateDraft requires three sourced sections and two distinct references'
 test('proposal helpers produce stable slugs and sensible reading estimates', () => {
   assert.equal(slugify('Ciencia y Tecnología: ¿Qué viene?'), 'ciencia-y-tecnologia-que-viene');
   assert.equal(estimateReadingMinutes([{ heading: 'H', paragraphs: ['palabra '.repeat(250)] }]), 2);
+});
+
+
+test('proposal serialization writes valid JSON with a real trailing newline', () => {
+  const serialized = serializeJson({ drafts: [{ id: 'draft-1' }] });
+  assert.equal(serialized.endsWith('\n'), true);
+  assert.doesNotThrow(() => JSON.parse(serialized));
+  assert.equal(serialized.endsWith('\\n'), false);
 });

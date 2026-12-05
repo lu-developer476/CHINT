@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { approvedEvidence, validateDraft, extractResponse, responseDiagnostics, parseJsonObject, selectEvidenceForPrompt, applyCitationRepair, hasOnlyCitationErrors, isRelevantEvidenceRecord } = require('../scripts/draft-article');
+const { approvedEvidence, validateDraft, extractResponse, responseDiagnostics, parseJsonObject, selectEvidenceForPrompt, applyCitationRepair, hasOnlyCitationErrors, isRelevantEvidenceRecord, evidenceProvider } = require('../scripts/draft-article');
 function approvedCandidate() {
   return {
     editorialApproval: { approvedBy: 'editor@example.org', approvedAt: '2026-12-04T00:00:00.000Z', rationale: 'Revisión editorial inicial documentada.' },
@@ -195,4 +195,12 @@ test('blocks unrelated search results before passing references to the article m
     title: 'Knowledge compression and reuse for formal mathematical proofs',
     abstract: 'Reusable theorem lemmas in mathematical knowledge libraries.'
   }), true);
+});
+
+
+test('exports evidenceProvider for the editorial proposal pipeline', () => {
+  assert.equal(evidenceProvider({ provider: 'OpenAlex', recordId: 'openalex:W1' }), 'OpenAlex');
+  assert.equal(evidenceProvider({ recordId: 'crossref:10.1234/example' }), 'Crossref');
+  assert.equal(evidenceProvider({ recordId: 'europepmc:123456' }), 'Europe PMC');
+  assert.equal(evidenceProvider({}), null);
 });
