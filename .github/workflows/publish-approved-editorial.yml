@@ -36,14 +36,14 @@ jobs:
           node-version: 20
       - name: Instalar dependencias
         run: npm install --no-audit --no-fund
+      - name: Ejecutar pruebas
+        run: npm test
       - name: Registrar aprobación manual y publicar
         env:
           PROPOSAL_ID: ${{ inputs.proposal_id }}
           EDITORIAL_SCORE: ${{ inputs.editorial_score }}
           APPROVED_BY: ${{ github.actor }}
         run: npm run publish:approved
-      - name: Ejecutar pruebas
-        run: npm test
       - name: Validar artículos publicados
         run: npm run validate
       - name: Guardar publicación aprobada
@@ -56,4 +56,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add content/articles.json editorial/proposals
           git commit -m "publish(editorial): publicar propuesta aprobada manualmente"
-          git push origin main
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main

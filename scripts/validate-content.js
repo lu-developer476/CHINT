@@ -53,10 +53,15 @@ function validateArticle(article, categories, knownSlugs = new Set()) {
       errors.push('La publicación exige editorialScore entre 85 y 100.');
     }
     const approval = article.editorialApproval;
-    if (!approval || typeof approval.approvedBy !== 'string' || !approval.approvedBy.trim() ||
-        !isIsoDate(approval.approvedAt) || !Number.isInteger(approval.pullRequest) ||
-        approval.approvalMethod !== 'merged_editorial_pull_request') {
-      errors.push('Un artículo publicado debe tener aprobación humana verificable mediante la fusión de un Pull Request editorial.');
+    const validApprover = typeof approval?.approvedBy === 'string' && approval.approvedBy.trim();
+    const validApprovalDate = isIsoDate(approval?.approvedAt);
+    const manualWorkflowApproval = approval?.approvalMethod === 'manual_workflow_dispatch' &&
+      validApprover && validApprovalDate;
+    const legacyPullRequestApproval = approval?.approvalMethod === 'merged_editorial_pull_request' &&
+      validApprover && validApprovalDate &&
+      Number.isInteger(approval.pullRequest) && approval.pullRequest > 0;
+    if (!manualWorkflowApproval && !legacyPullRequestApproval) {
+      errors.push('Un artículo publicado debe tener aprobación humana verificable mediante workflow_dispatch o un Pull Request editorial fusionado.');
     }
     if (article.editorialChecks?.criticalFailure === true) errors.push('El artículo presenta un fallo editorial crítico.');
   }

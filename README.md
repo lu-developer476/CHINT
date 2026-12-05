@@ -1,78 +1,55 @@
 # CHINT
 
-![HTML5](https://img.shields.io/badge/html-5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css-3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Responsive](https://img.shields.io/badge/design-responsive-8BC34A?style=for-the-badge)
-![Deploy](https://img.shields.io/badge/deploy-netlify%2Fvercel-000000?style=for-the-badge&logo=vercel)
-![License](https://img.shields.io/badge/license-MIT-9C27B0?style=for-the-badge)
+**Ciencia, IA, Humanidad, Naturaleza y Tecnología**
 
-## Ciencia, IA, Humanidad, Naturaleza y Tecnología
+CHINT es un sitio editorial estático con un blog dinámico y un pipeline de investigación asistido por IA. El proyecto conserva sus páginas HTML y usa archivos JSON versionados como fuente de contenido.
 
-CHINT es un proyecto web desarrollado desde cero que explora la convergencia entre inteligencia artificial, automatización, biotecnología y el impacto tecnológico en la vida humana contemporánea.
+## Sitio
 
-El objetivo del proyecto es construir una experiencia web clara, estructurada y semánticamente correcta, aplicando buenas prácticas de desarrollo frontend y despliegue profesional.
+- Sitio publicado: https://chint.netlify.app/
+- Repositorio: https://github.com/lu-developer476/CHINT
+- Rama principal: `main`
 
----
+## Tecnologías
 
-## 🚀 Tecnologías Utilizadas
+- HTML5 semántico, CSS3 y JavaScript sin framework.
+- Netlify para el despliegue del sitio.
+- GitHub Actions para CI y automatización editorial.
+- OpenAlex, Crossref y Europe PMC para descubrimiento bibliográfico.
+- Cloudflare Workers AI para investigación estructurada y preparación de borradores.
 
-- HTML5 semántico
-- CSS3 moderno (Flexbox / Grid)
-- Responsive Design
-- Git & GitHub
-- Deploy en Netlify / Vercel
+## Estructura principal
 
----
+- `index.html`, `pages/`: páginas del sitio.
+- `blog/`, `js/blog.js`, `css/blog.css`: blog dinámico.
+- `content/articles.json`: artículos visibles; el frontend solo muestra los que tienen `status: published`.
+- `content/inbox.json`, `content/drafts.json`: candidatos y borradores internos.
+- `editorial/proposals/`: propuestas pendientes de revisión humana.
+- `scripts/`: recopilación, investigación, relevancia, generación de propuestas, validación y publicación.
+- `.github/workflows/`: CI, Collector y publicación manual.
 
-## 📁 Estructura del Proyecto
+## Flujo editorial
 
-```
-CHINT/
-│
-├── index.html
-├── README.md
-├── LICENSE
-├── css/
-│   └── styles.css
-└── images/
-├── pages/
-│   ├── assessment.html
-│   ├── bibliography.html
-│   ├── contact.html
-│   └── gallery.html
-```
----
+1. GitHub Actions recopila fuentes académicas y feeds habilitados.
+2. Workers AI prepara briefs de investigación; OpenAlex, Crossref y Europe PMC descubren bibliografía relacionada.
+3. El filtro automático exige coincidencia temática y al menos dos proveedores. Es una barrera contra referencias manifiestamente ajenas, no una verificación factual.
+4. Las propuestas se guardan directamente en `main` bajo `editorial/proposals/` y quedan pendientes de revisión humana. No se crean Pull Requests ni se publican automáticamente.
+5. La publicación requiere ejecutar manualmente `CHINT — Publicar propuestas aprobadas`, indicar el ID de propuesta y una puntuación editorial de 85 a 100. El workflow registra al usuario que lo ejecutó, ejecuta pruebas y valida el artículo antes de guardarlo como publicado.
 
-## 🎯 Características
+## Comandos de desarrollo
 
-- Navegación estructurada y coherente entre páginas
-- Diseño responsivo adaptable a distintos dispositivos
-- Layout moderno utilizando Flexbox y Grid
-- Código organizado y mantenible
-- Despliegue continuo desde repositorio GitHub
+Requiere Node.js 20 o superior.
 
----
+    npm ci
+    npm test
+    npm run validate
 
-## 🌐 Deploy
+Los comandos externos de recopilación, investigación y publicación se ejecutan desde GitHub Actions con sus credenciales y permisos configurados.
 
-El proyecto se encuentra desplegado y accesible online:
+## Documentación
 
----
+- [Arquitectura editorial](docs/EDITORIAL-ARCHITECTURE.md)
+- [Protocolo de revisión de evidencia](docs/EVIDENCE-REVIEW.md)
+- [Configuración de Cloudflare Workers AI](docs/CLOUDFLARE-WORKERS-AI.md)
 
-## 🧠 Objetivo Académico y Profesional
-
-Este proyecto fue realizado como ejercicio integral de desarrollo frontend, aplicando conceptos de:
-
-- Arquitectura básica de sitios web estáticos
-- Organización de carpetas y estructura de proyecto
-- Estilos reutilizables y diseño consistente
-- Publicación y hosting profesional
-
----
-
-## 📌 Estado del Proyecto
-
-✔ Finalizado  
-🔄 Posibles mejoras futuras: optimización SEO, animaciones sutiles, mejora de accesibilidad y performance.
-
----
+La revisión y aprobación humana siguen siendo obligatorias antes de publicar. La existencia de resultados bibliográficos no demuestra por sí sola la veracidad de una afirmación.

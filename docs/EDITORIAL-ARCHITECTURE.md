@@ -13,7 +13,7 @@ Blog dinámico y flujo editorial autónomo en español, conservando las cinco p�
 - Fuente académica central: OpenAlex.
 - IA: Cloudflare Workers AI, dentro de la cuota gratuita disponible.
 - Presupuesto de APIs comerciales: US$0.
-- Publicación sin aprobación humana: prohibida. La fusión de un Pull Request editorial es la aprobación explícita; solo después se publica.
+- Publicación sin aprobación humana: prohibida. La aprobación se realiza mediante una ejecución manual del workflow `CHINT — Publicar propuestas aprobadas` (`workflow_dispatch`) con ID de propuesta y puntuación editorial de 85–100. No se crean Pull Requests.
 
 ## OpenAlex: cobertura multidisciplinaria
 
@@ -38,12 +38,12 @@ La rotación es una estrategia de cobertura, no una garantía de que cada discip
 5. Investigación IA: Cloudflare Workers AI prepara briefs estructurados, identifica preguntas, afirmaciones a contrastar y limitaciones. El workflow procesa hasta tres candidatos por ciclo.
 6. Descubrimiento de evidencia: consulta hasta tres afirmaciones por brief en OpenAlex, Crossref y Europe PMC. Registra proveedor, DOI, autores, revista/fuente, fecha, resumen disponible y enlace. Una coincidencia bibliográfica no verifica ni refuta una afirmación.
 7. Filtro de elegibilidad: exige una fuente habilitada, fecha de publicación dentro de los últimos siete días y no futura, respuesta exitosa de los tres proveedores y al menos dos proveedores independientes con registros rastreables.
-8. Redacción y propuesta: genera hasta dos borradores en español con citas a los registros encontrados. Se empaquetan en `editorial/proposals/` junto con el brief, la evidencia descubierta y los criterios automáticos; el workflow abre un Pull Request para revisión humana. Los borradores no se publican.
-9. Revisión y publicación: el editor revisa el artículo y asigna `editorialScore` entre 85 y 100 en el JSON de la propuesta. Fusionar el Pull Request constituye la aprobación editorial. Un workflow separado registra quién aprobó y cuándo, valida el contenido y solo entonces lo incorpora a `content/articles.json` con `status: published`; `js/blog.js` lo muestra en el sitio.
+8. Redacción y propuesta: genera hasta dos borradores en español cuando hay al menos dos referencias relevantes de proveedores distintos. El filtro contrasta los conceptos distintivos del título de la fuente principal con los títulos y resúmenes bibliográficos. Las propuestas se guardan directamente en `main`, dentro de `editorial/proposals/`, junto con el brief y el registro de descubrimiento. Quedan pendientes de revisión humana; no se publican.
+9. Revisión y publicación: una persona revisa la propuesta, abre las fuentes originales, comprueba afirmaciones, citas y limitaciones, y decide si merece publicarse. La publicación se solicita ejecutando manualmente `CHINT — Publicar propuestas aprobadas`, indicando `proposal_id` y una puntuación editorial entera entre 85 y 100. El workflow registra el usuario de GitHub y la fecha, valida pruebas y contenido, y solo entonces incorpora el artículo a `content/articles.json` con `status: published`; `js/blog.js` muestra únicamente artículos publicados.
 
 ## Cloudflare Workers AI
 
-El workflow espera dos secretos de GitHub Actions: `CLOUDFLARE_ACCOUNT_ID` y `CLOUDFLARE_API_TOKEN`. El token debe tener permisos mínimos de Workers AI. El modelo inicial es configurable mediante `CLOUDFLARE_AI_MODEL`; se propone `@cf/meta/llama-3.1-8b-instruct`.
+El workflow espera dos secretos de GitHub Actions: `CLOUDFLARE_ACCOUNT_ID` y `CLOUDFLARE_API_TOKEN`. El token debe tener permisos mínimos de Workers AI. El modelo utilizado por las ejecuciones actuales es `@cf/google/gemma-4-26b-a4b-it`, configurable mediante `CLOUDFLARE_AI_MODEL`.
 
 El consumo real de Neurons depende del modelo y del tamaño de entrada/salida. El workflow limita la investigación a tres candidatos y la redacción a dos borradores por ciclo. Esto no garantiza que la cuota diaria nunca se agote; si Cloudflare devuelve un error de cuota, se registra y se detiene el análisis de esa ejecución. No se activa facturación de APIs comerciales.
 

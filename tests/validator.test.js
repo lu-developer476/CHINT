@@ -1,6 +1,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const { validateArticle, isIsoDate } = require('../scripts/validate-content');
+const { approveProposal } = require('../scripts/publish-approved-proposals');
 
 const categories = new Set(['ciencia', 'tecnologia']);
 const validArticle = {
@@ -53,4 +54,64 @@ test('rejects unknown categories and duplicate slugs', () => {
 test('drafts do not need a publication score', () => {
   const article = { ...validArticle, status: 'draft', editorialScore: undefined };
   assert.deepEqual(validateArticle(article, categories), []);
+});
+
+
+test('accepts a publication approved through manual workflow_dispatch', () => {
+  const article = {
+    ...validArticle,
+    editorialApproval: {
+      approvedBy: 'lu-developer476',
+      approvedAt: '2026-12-05T22:00:00.000Z',
+      approvalMethod: 'manual_workflow_dispatch'
+    }
+  };
+  assert.deepEqual(validateArticle(article, categories), []);
+});
+
+test('rejects incomplete manual workflow approval metadata', () => {
+  const article = {
+    ...validArticle,
+    editorialApproval: {
+      approvedBy: '',
+      approvedAt: 'not-a-date',
+      approvalMethod: 'manual_workflow_dispatch'
+    }
+  };
+  assert.ok(validateArticle(article, categories).some(error => error.includes('aprobación humana verificable')));
+});
+
+test('publisher output passes the production article validator end to end', () => {
+  const proposalId = 'b311bd5eaa2dd7230d1d';
+  const item = {
+    proposalId,
+    reviewStatus: 'pending_human_approval',
+    article: {
+      ...validArticle,
+      id: proposalId,
+      status: 'draft',
+      editorialScore: null,
+      editorialApproval: undefined,
+      sources: [
+        ...validArticle.sources,
+        { title: 'Fuente tres', url: 'https://example.org/three' }
+      ],
+      editorialChecks: {
+        automatedScreening: {
+          independentEvidenceProviders: ['OpenAlex', 'Crossref']
+        }
+      }
+    }
+  };
+  const result = approveProposal(item, {
+    proposalId,
+    editorialScore: 92,
+    approvedBy: 'lu-developer476',
+    approvedAt: '2026-12-05T22:00:00.000Z'
+  });
+  assert.deepEqual(validateArticle(result.article, categories), []);
+});
+
+test('continues to accept legacy Pull Request publication approvals', () => {
+  assert.deepEqual(validateArticle(validArticle, categories), []);
 });
