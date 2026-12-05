@@ -1,4 +1,75 @@
 {
   "schemaVersion": 1,
-  "articles": []
+  "articles": [
+    {
+      "id": "b311bd5eaa2dd7230d1d",
+      "slug": "analisis-de-la-compresion-de-conocimiento-y-la-reutilizacion-en-la-matem",
+      "title": "Análisis de la compresión de conocimiento y la reutilización en la matemática formal",
+      "excerpt": "Un estudio sobre la biblioteca Mathlib propone el concepto de 'deuda de compresión' para evaluar la utilidad de los resultados matemáticos generados por IA y humanos.",
+      "category": "inteligencia-artificial",
+      "status": "published",
+      "editorialScore": 85,
+      "publishedAt": "2026-12-05T21:31:52.895Z",
+      "tags": [
+        "inteligencia-artificial",
+        "ciencia"
+      ],
+      "readingMinutes": 2,
+      "sections": [
+        {
+          "heading": "Dimensiones de la compresión de conocimiento",
+          "paragraphs": [
+            "La investigación establece que la utilidad de los resultados científicos, incluidos los generados por agentes de IA, depende de su capacidad para ser reutilizados. Para cuantificar esto, el estudio define tres dimensiones de compresión de conocimiento: conceptual, técnica y deductiva. Estas dimensiones se aplican a los enunciados de problemas y pruebas dentro de Mathlib, la biblioteca principal del asistente de pruebas Lean, permitiendo un análisis basado en la estructura de definiciones y lemas nombrados."
+          ]
+        },
+        {
+          "heading": "El concepto de deuda de compresión",
+          "paragraphs": [
+            "Un aporte central del documento es la definición de la 'deuda de compresión'. Este indicador mide la medida en que una prueba se redacta de forma extensa y completa en lugar de fragmentarse en lemas nombrados que puedan ser invocados posteriormente. El estudio sugiere que la falta de esta fragmentación dificulta la integración de los resultados en trabajos futuros, afectando la naturaleza acumulativa de la ciencia al no permitir una reutilización eficiente de los componentes lógicos."
+          ]
+        },
+        {
+          "heading": "Comparativa entre agentes de IA y contribuciones humanas",
+          "paragraphs": [
+            "El análisis compara 192 teoremas principales escritos por agentes de IA de OpenAI con los teoremas de 51 proyectos liderados por humanos y el total de 156,127 teoremas de Mathlib. Los hallazgos indican que, independientemente del grupo de autores, existe una menor probabilidad de que otros investigadores construyan sobre un teorema si este presenta una mayor deuda de compresión. Esto plantea interrogantes sobre cómo la estructura de los resultados de la IA influye en su capacidad de integración científica."
+          ]
+        },
+        {
+          "heading": "Conclusión",
+          "paragraphs": [
+            "El estudio identifica la deuda de compresión como un factor crítico que reduce la probabilidad de reutilización de teoremas matemáticos. Aunque el análisis proporciona una métrica basada en la estructura de Mathlib, la utilidad de los resultados de la IA en la ciencia acumulativa queda sujeta a su capacidad para comprimir conocimiento de manera efectiva mediante el uso de lemas reutilizables."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+          "url": "https://arxiv.org/abs/2612.04372"
+        }
+      ],
+      "editorialChecks": {
+        "criticalFailure": false,
+        "automatedScreening": {
+          "sourceEnabled": true,
+          "recentWithinSevenDays": true,
+          "noFuturePublicationDate": true,
+          "sourceMode": "primary_source_explainer",
+          "primarySourceOnly": true,
+          "bibliographicProviders": [
+            "OpenAlex",
+            "Crossref",
+            "Europe PMC"
+          ],
+          "independentEvidenceProviders": []
+        }
+      },
+      "editorialApproval": {
+        "approvedBy": "lu-developer476",
+        "approvedAt": "2026-12-05T21:31:52.895Z",
+        "editorialScore": 85,
+        "approvalMethod": "manual_workflow_dispatch"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-05T21:31:52.895Z"
 }
