@@ -80,7 +80,8 @@ jobs:
         run: |
           git fetch origin editorial/proposals || true
           if git show-ref --verify --quiet refs/remotes/origin/editorial/proposals; then
-            git checkout origin/editorial/proposals -- content/proposals
+            EXISTING_IDS="$(git ls-tree -r --name-only origin/editorial/proposals content/proposals/ | sed 's#.*/##; s/\.json$//' | paste -sd, -)"
+            echo "CHINT_EXISTING_PROPOSAL_IDS=$EXISTING_IDS" >> "$GITHUB_ENV"
           fi
       - name: Generar propuesta editorial completa para revisión humana
         id: proposal_generation
