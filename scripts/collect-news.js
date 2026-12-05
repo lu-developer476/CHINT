@@ -104,6 +104,21 @@ function selectFieldsWithRetries(fields, cursor = 0, batchSize = OPENALEX_FIELDS
   };
 }
 
+function pruneFutureCandidates(candidates, processed, now = new Date()) {
+  const removedIds = [];
+  const retained = (candidates || []).filter(candidate => {
+    if (!candidate?.publishedAt) return true;
+    const publishedAt = new Date(candidate.publishedAt);
+    if (!Number.isNaN(publishedAt.getTime()) && publishedAt.getTime() <= now.getTime()) return true;
+    if (candidate?.id) {
+      removedIds.push(candidate.id);
+      delete processed[candidate.id];
+    }
+    return false;
+  });
+  return { retained, removedIds };
+}
+
 function pruneUnretainedProcessed(processed, newlyProcessedIds, retainedIds) {
   for (const id of newlyProcessedIds) {
     if (!retainedIds.has(id)) delete processed[id];
@@ -279,7 +294,12 @@ async function main() {
   const inbox = await readJson('content/inbox.json', { schemaVersion: 1, candidates: [] });
   const state = await readJson('content/collector-state.json', { schemaVersion: 1, processed: {}, lastRunAt: null });
   state.processed ||= {};
-  const existing = new Map((inbox.candidates || []).map(item => [item.id, item]));
+  const cleanedInbox = pruneFutureCandidates(inbox.candidates || [], state.processed, now);
+  inbox.candidates = cleanedInbox.retained;
+  if (cleanedInbox.removedIds.length) {
+    console.log('[CHINT collector] Se descartaron ' + cleanedInbox.removedIds.length + ' candidatos con fecha futura o inválida ya guardados en la bandeja.');
+  }
+  const existing = new Map(inbox.candidates.map(item => [item.id, item]));
   const failures = [];
   let collectedCount = 0;
   let successfulRssSources = 0;
@@ -356,5 +376,5 @@ if (require.main === module) main().catch(error => {
 
 module.exports = {
   normalizeUrl, cleanText, inferCategory, candidateFromRss, candidateFromOpenAlex,
-  reconstructAbstract, scoreCandidate, selectFieldBatch, selectFieldsWithRetries, pruneUnretainedProcessed, collectOpenAlex
+  reconstructAbstract, scoreCandidate, selectFieldBatch, selectFieldsWithRetries, pruneUnretainedProcessed, pruneFutureCandidates, collectOpenAlex
 };

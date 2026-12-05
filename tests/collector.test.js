@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { normalizeUrl, cleanText, inferCategory, candidateFromRss, candidateFromOpenAlex, reconstructAbstract, scoreCandidate, selectFieldBatch, selectFieldsWithRetries, pruneUnretainedProcessed } = require('../scripts/collect-news');
+const { normalizeUrl, cleanText, inferCategory, candidateFromRss, candidateFromOpenAlex, reconstructAbstract, scoreCandidate, selectFieldBatch, selectFieldsWithRetries, pruneUnretainedProcessed, pruneFutureCandidates } = require('../scripts/collect-news');
 
 test('normalizes tracking parameters and URL fragments', () => {
   assert.equal(normalizeUrl('https://Example.org/article?utm_source=newsletter&id=42#section'), 'https://example.org/article?id=42');
@@ -98,4 +98,21 @@ test('does not permanently mark newly collected items that overflow the inbox li
   const retainedIds = new Set(['keep']);
   pruneUnretainedProcessed(processed, newlyProcessedIds, retainedIds);
   assert.deepEqual(Object.keys(processed).sort(), ['historical', 'keep']);
+});
+
+
+test('purges persisted future-dated candidates and releases their processed state', () => {
+  const processed = {
+    future: { sourceId: 'openalex' },
+    recent: { sourceId: 'rss' }
+  };
+  const now = new Date('2026-12-05T12:00:00.000Z');
+  const result = pruneFutureCandidates([
+    { id: 'future', publishedAt: '2027-01-01T00:00:00.000Z' },
+    { id: 'recent', publishedAt: '2026-12-04T00:00:00.000Z' },
+    { id: 'undated', publishedAt: null }
+  ], processed, now);
+  assert.deepEqual(result.removedIds, ['future']);
+  assert.deepEqual(result.retained.map(item => item.id), ['recent', 'undated']);
+  assert.deepEqual(Object.keys(processed), ['recent']);
 });
