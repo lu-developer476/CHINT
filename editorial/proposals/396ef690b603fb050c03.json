@@ -1,0 +1,720 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "396ef690b603fb050c03",
+  "createdAt": "2026-12-05T20:39:43.024Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.04420",
+    "publishedAt": "2026-12-04T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El artículo propone un cambio de paradigma en la alineación de la IA, pasando de verla como un objetivo fijo a un proceso continuo, limitado por recursos y con múltiples partes interesadas. Los autores argumentan que la alineación de sistemas de propósito general es inherentemente imperfecta debido a incompatibilidades fundamentales derivadas de resultados de elección social y modelos de entrenamiento repetido. Dado que es imposible satisfacer todas las propiedades deseables simultáneamente, el desafío central no es solo la alineación, sino la gestión de compensaciones (trade-offs) y la gobernanza de qué propiedades preservar. Se sugiere que la seguridad de la IA no puede depender únicamente de la alineación, sino de mecanismos de seguridad a nivel de sistema.",
+    "research_questions": [
+      "¿Por qué es teóricamente imposible satisfacer todas las propiedades deseables en un proceso de alineación de IA multi-stakeholder?",
+      "¿Qué propiedades de la alineación deben sacrificarse para mantener la funcionalidad en sistemas de propósito general?",
+      "¿Cómo pueden los mecanismos de seguridad a nivel de sistema compensar los fallos inevitables en la alineación?"
+    ],
+    "claims_to_verify": [
+      "Los resultados de la elección social y los modelos de entrenamiento repetido demuestran incompatibilidades fundamentales en la alineación.",
+      "La alineación de la IA es un proceso de interacción, adaptación y revisión, no un objetivo fijo.",
+      "No existe un proceso de alineación que pueda satisfacer todas las propiedades deseables simultáneamente bajo los modelos considerados.",
+      "La seguridad de la IA no puede depender exclusivamente de la alineación debido a su naturaleza imperfecta."
+    ],
+    "limitations": [
+      "El texto se corta al final del abstract, dejando incompleta la descripción de los cinco desafíos de investigación.",
+      "No se detallan explícitamente cuáles son las 'propiedades deseables' que entran en conflicto.",
+      "No se especifican los modelos exactos de elección social utilizados para derivar los resultados de imposibilidad."
+    ],
+    "suggested_angle": "Explorar la transición de la alineación de la IA como un problema técnico de optimización a un problema de gobernanza de compensaciones inevitables.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-05T02:46:25.964Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "Los resultados de la elección social y los modelos de entrenamiento repetido demuestran incompatibilidades fundamentales en la alineación.",
+        "searchedAt": "2026-12-05T02:44:47.589Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W3135525078",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3135525078",
+            "doi": "https://doi.org/10.6035/sapientia169",
+            "title": "Planificación y organización de los sistemas de información en la empresa",
+            "publicationDate": "2021-01-01",
+            "workType": "book",
+            "authors": [
+              "Rafael Lapiedra",
+              "José-Fernando López-Muñoz",
+              "Sergio Ferrer Gilabert",
+              "Juan Darocha Huerta"
+            ],
+            "source": "Universitat Jaume I eBooks",
+            "abstract": "Departament d'Administració d'Empreses i Màrqueting. Codis assignatura: AE1047, EI1029, EI1033",
+            "citedByCount": 7,
+            "url": "https://doi.org/10.6035/sapientia169",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7237303990",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7237303990",
+            "doi": null,
+            "title": "Evaluación de Modelos de Aprendizaje Profundo y Series Temporales para la Detección de Amenazas en el Tráfico de Red",
+            "publicationDate": "2026-09-01",
+            "workType": "dissertation",
+            "authors": [
+              "Raimundo Jiménez Puerto"
+            ],
+            "source": "UNED repository",
+            "abstract": "Este trabajo aborda la detección de amenazas en el tráfico de red combinando modelos de aprendizaje profundo con técnicas de análisis de series temporales. El protocolo experimental comprueba si los registros de flujo incluidos en los datasets conservan su orden temporal y aplica un particionado temporal estricto al dataset seleccionado para la evaluación temporal de este trabajo, cuyos registros preservan dicho orden. La motivación principal surge de las limitaciones de los enfoques tradicionales basados en firmas y de la necesidad de detectar comportamientos maliciosos que no se manifiestan como eventos aislados, sino como patrones distribuidos en el tiempo. El estudio se apoya en una revisión del estado del arte sobre anomalías de red, representaciones de tráfico basadas en flujos, modelos de series temporales, arquitecturas de aprendizaje profundo y técnicas de explicabilidad. A partir de esta revisión, la metodología experimental evalúa detectores sobre tráfico NetFlow/IPFIX y presta especial atención a la fuga de información y a la preservación de la coherencia temporal durante el particionado de los datos. El trabajo evalúa comparativamente modelos clásicos y de aprendizaje ",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7237303990",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7140966828",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7140966828",
+            "doi": null,
+            "title": "Evaluación de modelos fundacionales multimodales de deep learning para la clasificación de glaucoma a partir de imágenes de fondo de ojo",
+            "publicationDate": "2026-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Alba Lozano Guixa"
+            ],
+            "source": "Archivo Digital UPM (Universidad Politécnica de Madrid)",
+            "abstract": "La detección automática del glaucoma a partir de imágenes de fondo de ojo constituye una tarea de gran relevancia en oftalmología, ya que esta enfermedad es una de las principales causas de ceguera irreversible. El análisis de la morfología del nervio óptico presenta una elevada complejidad visual y variabilidad, lo que dificulta un diagnóstico preciso cuando depende exclusivamente de la interpretación clínica. En este contexto, el presente Trabajo de Fin de Grado se centra en la evaluación de modelos fundacionales multimodales de lenguaje e imagen aplicados a la clasificación de glaucoma. Concretamente, se analizan los modelos preentrenados FLAIR y KeepFIT, seleccionados por su especialización en el dominio oftalmológico, su disponibilidad pública y su capacidad para integrar conocimiento clínico mediante descripciones textuales. El estudio se realiza sobre una base de datos unificada construida a partir de conjuntos de datos públicos heterogéneos, sobre la que se aplica un pipeline de preprocesamiento orientado a reducir la variabilidad visual y mejorar la calidad de las imágenes. El objetivo principal ha sido analizar el rendimiento y la capacidad de generalización de ambos mode",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7140966828",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3090331407",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3090331407",
+            "doi": null,
+            "title": "Mejora de la calidad de servicio en un centro oncológico de San Isidro, 2017",
+            "publicationDate": "2017-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Cabrejos Ramirez",
+              "Rodrigo Alfonso"
+            ],
+            "source": "Universidad Privada Norbert Wiener",
+            "abstract": "La tesis muestra la medición de la calidad de servicio de un centro oncológico de San Isidro, hacia sus pacientes, además de las acciones correctivas a tomar para la mejora continua. Se realizó una investigación holística, la cual analiza datos cualitativos y cuantitativos, motivo por el cual se triangulan los datos obtenidos, además de ser de tipo proyectiva, lo que quiere decir que se brinda una propuesta con la finalidad de que ésta sea aplicada en un futuro, el diseño de tipo no experimental donde no se manipulan las variables de estudio y estudio transversal porque se realizó en un periodo determinado. Luego de realizar la encuesta Servqual a una muestra de 100 pacientes del centro oncológico en el mes de octubre del 2017 y analizarlos con el paquete estadístico SPSS, se halló deficiencias y oportunidades de mejora en las dimensiones de fiabilidad y capacidad de respuesta. Se propuso mejorar los tiempos de atención en caja, en el módulo de admisión y reducir el tiempo de espera de los pacientes para su atención, mediante charlas de inducción, capacitación y haciendo una alianza estratégica con universidades para que sus alumnos realicen voluntariado y de este modo agilizar la ",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W3090331407",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2625907390",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2625907390",
+            "doi": null,
+            "title": "Espectáculos deportivos : la redefinición del modelo de negocio de las competencias deportivas a través del marketing",
+            "publicationDate": "2012-08-14",
+            "workType": "dissertation",
+            "authors": [
+              "Tomás Allende"
+            ],
+            "source": "San Andres Digital Repository  (University of San Andrés)",
+            "abstract": "Fil: Allende, Tomás. Universidad de San Andrés. Escuela de Administración y Negocios; Argentina.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2625907390",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.1787/888934073189",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888934073189",
+            "title": "Graphique 5.4. La alineación de los objetivos de los proyectos es menor en la mayoría de los socios para el desarrollo",
+            "publicationDate": "2019-12-10",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.1787/888934073189",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv6gqx69.12",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv6gqx69.12",
+            "title": "COPARENTALIDAD:",
+            "publicationDate": "2018-10-10",
+            "workType": "book-chapter",
+            "authors": [
+              "Cláudia Cinara Locateli"
+            ],
+            "source": "Derechos fundamentales de los menores",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.2307/j.ctv6gqx69.12",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv2zp4wcv.6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv2zp4wcv.6",
+            "title": "LOS DERECHOS FUNDAMENTALES ECONÓMICOS EN EL ORDENAMIENTO JURÍDICO DE LA UNIÓN EUROPEA.",
+            "publicationDate": "2022-05-03",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Los derechos fundamentales económicos en el Estado social",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv2zp4wcv.6",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv13vdfw5.6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv13vdfw5.6",
+            "title": "De los derechos fundamentales en el contrato de trabajo:",
+            "publicationDate": "2013-12-30",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La protección de los derechos fundamentales en el ámbito de la relación de trabajo en el ordenamiento jurídico español",
+            "abstract": "",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.2307/j.ctv13vdfw5.6",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv2zp4wcv.4",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv2zp4wcv.4",
+            "title": "LOS DERECHOS FUNDAMENTALES ECONÓMICOS EN LA CONSTITUCIÓN ESPAÑOLA DE 1978.",
+            "publicationDate": "2022-05-03",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Los derechos fundamentales económicos en el Estado social",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv2zp4wcv.4",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La alineación de la IA es un proceso de interacción, adaptación y revisión, no un objetivo fijo.",
+        "searchedAt": "2026-12-05T02:45:08.591Z",
+        "resultCount": 11,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 1
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7112254098",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7112254098",
+            "doi": null,
+            "title": "El liderazgo en la universidad: un análisis de caso con herramientas de IA",
+            "publicationDate": "2025-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Hernández Rodrigo, Carlos"
+            ],
+            "source": "UVaDOC UVaDOC University of Valladolid Documentary Repository (University of Valladolid)",
+            "abstract": "Este trabajo analiza el liderazgo universitario a través del caso de la Universidad de Valladolid, proponiendo un modelo de evaluación basado en cuatro dimensiones: docencia, transmisión del conocimiento, investigación y gestión. A partir de una revisión teórica sobre los estilos de liderazgo y su aplicación en instituciones públicas, se elabora una matriz de liderazgo universitario 360o que ha permitido valorar, de forma sistemática, la trayectoria de los cinco últimos rectores de la UVa. El estudio empírico combina el análisis documental y el uso de inteligencia artificial para determinar el tipo de liderazgo de cada uno de ellos en función de las dimensiones que configuran el liderazgo universitario. Los resultados permiten identificar buenas prácticas, áreas de mejora y criterios objetivos para orientar futuros procesos de elección rectoral. El trabajo aspira a ser una herramienta útil para fomentar una reflexión colectiva sobre el liderazgo académico y su impacto en el futuro de la universidad.",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W7112254098",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7223573649",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7223573649",
+            "doi": "https://doi.org/10.5281/zenodo.23641058",
+            "title": "El Efecto Bullet: Deuda Cognitiva y la Ilusión de la Velocidad en la Era de la IA",
+            "publicationDate": "2026-10-25",
+            "workType": "article",
+            "authors": [
+              "Ariel Fabian"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "Resumen: Los agentes de Inteligencia Artificial generan código en segundos. Pero escribir código rápido no es lo mismo que entenderlo. Cuando un equipo acepta código generado sin tomarse el tiempo de leerlo y analizarlo, acumula deuda cognitiva: sistemas que funcionan, pero que nadie en el equipo sabe modificar con seguridad. Así, las fallas pueden llegar directo a producción. Sostenemos que el problema no es la herramienta sino el ritmo: una persona necesita tiempo para entender lógica de software y no puede hacerlo a la velocidad con la que un modelo genera texto. Para analizar este problema usamos la psicología del ajedrez, un campo con ochenta años de investigación sobre memoria, decisiones bajo presión de tiempo e interacción humano-máquina. Planteamos que, cuando el ritmo supera la capacidad de lectura, el desarrollador pasa a una revisión superficial y empieza a aprobar cambios que no entiende. Como respuesta, proponemos cinco reglas de trabajo adaptadas del ajedrez. Las dos centrales son la regla del 10 + 10, que establece una reserva mínima obligatoria para leer y asimilar el código proporcional al esfuerzo previo de desarrollo, y un peaje cognitivo antes del commit, que e",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.23641058",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7203646723",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7203646723",
+            "doi": "https://doi.org/10.5281/zenodo.21971289",
+            "title": "La inteligencia artificial y sus efectos en las estrategias de marketing: Revisión de la literatura",
+            "publicationDate": "2026-08-16",
+            "workType": "article",
+            "authors": [
+              "Johanna Elizabeth Jumbo Elizalde",
+              "Adamaris Salet Ventura Medina",
+              "Nancy Janneth Tapia Espinoza"
+            ],
+            "source": "Ciencia y Educación",
+            "abstract": "La inteligencia artificial (IA) se ha consolidado como una de las tecnologías con mayor impacto en la transformación del marketing. El objetivo de este artículo es describir los efectos de la IA en las estrategias de marketing mediante una revisión de la literatura, que permita la explicación de sus aplicaciones, beneficios, limitaciones y apoye al desarrollo de futuras investigaciones. El estudio consistió en una revisión de literatura en Scopus, Dialnet, Redalyc y SciELO, seleccionando 50 fuentes. Los resultados se organizaron en seis categorías: fundamentos y tipologías de la IA, personalización del consumidor, automatización y eficiencia operativa, creatividad publicitaria, posicionamiento comercial y desafíos éticos. Se encontró que la IA mejora la segmentación, hiperpersonaliza campañas, optimiza procesos creativos y fortalece el posicionamiento de marca. Se concluye que actúa como un recurso estratégico complementario al talento humano, cuya implementación requiere capacitación técnica y un marco ético claro, especialmente en pequeñas y medianas agencias de ciudades intermedias de Latinoamérica.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.21971289",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4392153801",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4392153801",
+            "doi": "https://doi.org/10.56152/reped2024-vol5num1-art2",
+            "title": "IA generativa y ChatGPT en Educación: Un reto para la evaluación y ¿una nueva pedagogía?",
+            "publicationDate": "2024-02-25",
+            "workType": "article",
+            "authors": [
+              "Miguel Zapata Ros"
+            ],
+            "source": "REVISTA PARAGUAYA DE EDUCACIÓN A DISTANCIA (REPED)",
+            "abstract": "En el presente artículo se aborda la influencia de la inteligencia artificial (IA) generativa, específicamente el modelo ChatGPT, en el ámbito educativo. Se inicia con la exploración de la naturaleza de los programas generativos, como los modelos Transformer AI, y su impacto en la educación. Se examina la pregunta fundamental sobre qué son estos programas y cómo utilizan estadísticas de grandes conjuntos de datos para generar texto. El artículo destaca tanto las repercusiones positivas como las negativas de la presencia de ChatGPT en la educación. En el ámbito positivo, se destaca su utilidad en la asistencia tutorizada, acceso constante a la información y evaluación sofisticada. Las repercusiones negativas se destacan especialmente cuando se trata del acceso sistemático a información y servicios disponibles las 24 horas del día. Se advierte que esto puede llevar a aprendizajes no deseados o perjudiciales debido a la falta de intervención educativa humana. Una sección importante del artículo se centra en la evaluación formativa y su supuesta inmunidad al ChatGPT. La autenticidad, la confianza y la definición de la evaluación formativa se exploran detalladamente. Se argumenta que la",
+            "citedByCount": 56,
+            "url": "https://doi.org/10.56152/reped2024-vol5num1-art2",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W244422625",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W244422625",
+            "doi": null,
+            "title": "Diseño de un modelo de diagnóstico e implementación de TIC basado en un proceso de enseñanza, aprendizaje y conocimiento organizacional - Colombia",
+            "publicationDate": "2014-05-26",
+            "workType": "dissertation",
+            "authors": [
+              "Elizabeth Ramírez González"
+            ],
+            "source": "renati",
+            "abstract": "La presente investigación propone presentar el diseño de un modelo de diagnóstico e implementación de Tecnologías de Información y Comunicación (TIC) basado en un proceso de enseñanza, aplicable en diferentes contextos soportados en las tecnologías de la información y las comunicaciones, así como, algunos tipos de Gestión de Conocimiento para su aplicación. Para ello, se presenta como una guía en el desarrollo del trabajo los aspectos metodológicos: planteamiento del problema, objetivos, hipótesis, enfoque, alcances entre otros. Finalmente, es importante resaltar que el punto de partida en el contexto Colombiano fue sustraído del Estudio y Resolución de Caso (ERC) presentado para la aprobación del tema de tesis con el asesor de Funiber en España.",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W244422625",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "crossref:10.1157/13070502",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1157/13070502",
+            "title": "La anemia en la insuficiencia cardíaca. ¿Es un marcador de gravedad o un objetivo terapéutico?",
+            "publicationDate": "2005-01",
+            "workType": "journal-article",
+            "authors": [
+              "Eulalia Roig"
+            ],
+            "source": "Revista Española de Cardiología",
+            "abstract": "",
+            "citedByCount": 5,
+            "url": "https://doi.org/10.1157/13070502",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.33064/xpacial.v1i2.4604",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.33064/xpacial.v1i2.4604",
+            "title": "La Creatividad es un Proceso",
+            "publicationDate": "2023-08-21",
+            "workType": "journal-article",
+            "authors": [
+              "Naomi del Carmen Fukaya Martínez"
+            ],
+            "source": "XPACIAL",
+            "abstract": "Naomi Fukaya es una estudiante de Diseño de Moda que desafía los proyectos convencionales. A través de su experiencia en una materia de marroquinería y accesorios, comparte su proceso de diseño de un bolso de piel único y contemporáneo. Explora qué hace creativa a Naomi mientras fusiona funcionalidad, estética y simbolismo en un diseño que alude a la nostalgia japonesa.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.33064/xpacial.v1i2.4604",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.c7x45ucg7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.c7x45ucg7",
+            "title": "La UE exige reducir un 90 % las emisiones de camiones y autobuses para 2040: ¿es un objetivo viable?",
+            "publicationDate": "2024-09-26",
+            "workType": "posted-content",
+            "authors": [
+              "Jaime Gallego"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.c7x45ucg7",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.7764/tesisuc/psi/21584",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/tesisuc/psi/21584",
+            "title": "Manifestaciones de la mentalización en la interacción paciente-terapeuta durante un proceso psicoterapéutico y su relación con el cambio.",
+            "publicationDate": "2023-03-07",
+            "workType": "dissertation",
+            "authors": [
+              "Cecilia Juanita de la Cerda Paolinelli"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/tesisuc/psi/21584",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.65234/interaccion.147",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.65234/interaccion.147",
+            "title": "Reimaginando la agencia de datos en sistemas agénticos: Un modelo triádico HAD para la interacción humano-datos en arquitecturas de agentes IA",
+            "publicationDate": "2026-09-29",
+            "workType": "journal-article",
+            "authors": [
+              "Iván Durango",
+              "José A. Gallud",
+              "Víctor M. R. Penichet"
+            ],
+            "source": "Revista de la Asociación Interacción Persona Ordenador (AIPO)",
+            "abstract": "Los agentes autónomos de IA están transformando la relación de las personas con sus datos, actuando como intermediarios que perciben, razonan y operan sobre la información con supervisión humana limitada. Este artículo investiga la convergencia de los principios de Interacción Humano-Datos (HDI) y las arquitecturas modernas de agentes IA, tomando como referencia el Agent Development Kit (ADK) de Google. A partir de los fundamentos de HDI —legibilidad, agencia y negociabilidad— introducimos un modelo triádico Humano-Agente-Datos (HAD) que captura los desafíos de las experiencias de datos mediadas por agentes. El análisis expone tensiones entre autonomía y control, transparencia y eficiencia de delegación, y gobernanza individual frente a colectiva. Traducimos estas ideas en siete principios de diseño centrados en el usuario y un conjunto de extensiones arquitectónicas para ADK (delegación graduada, responsabilidad epistémica y permisos negociables), y discutimos sus implicaciones para el RGPD, el AI Act y la ENIA 2.0. Se incluye un escenario ilustrativo, una comparativa de plataformas y un protocolo de evaluación piloto con usuarios que operacionaliza las métricas de legibilidad y p",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.65234/interaccion.147",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:36645645",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1007/s40368-022-00771-1",
+            "title": "Scientific Abstracts of the 16th Congress of the European Academy of Paediatric Dentistry (EAPD), Lisbon, Portugal, June 15-18, 2022.",
+            "publicationDate": "2023-01-16",
+            "workType": null,
+            "authors": [],
+            "source": "European archives of paediatric dentistry : official journal of the European Academy of Paediatric Dentistry",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1007/s40368-022-00771-1",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      },
+      {
+        "claim": "No existe un proceso de alineación que pueda satisfacer todas las propiedades deseables simultáneamente bajo los modelos considerados.",
+        "searchedAt": "2026-12-05T02:46:08.748Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2993820156",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2993820156",
+            "doi": null,
+            "title": "Diseño de un modelo de planificación colaborativa para la cadena de suministro agroindustrial del cacao, bajo un enfoque de programación binivel (BPL) y valor de Shapley (Shapley Value) /",
+            "publicationDate": "2013-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Germán Herrera Vidal"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "Hoy por hoy, la gestión en la cadena de suministros se ha convertido en un concepto fundamental para que las empresas mejoren las relaciones con los clientes y proveedores, y desarrollen una ventaja competitiva. Lambert et al., (1998) definen la cadena de suministro como la alineación de empresas que traspasan un producto o servicio al mercado, en donde el cliente final constituye una parte integral de la misma. Otras perspectivas más recientes, las proporcionan Companys (2005) y Chandra & Tumanyan (2007), quienes establecen que la cadena de suministro es una red de organizaciones interrelacionadas que intervienen en diferentes fases del proceso productivo, mediante actividades que añaden valor, para satisfacción de los requerimientos de los clientes. La extrema competitividad que existe en la economía actual, unida a los efectos de la globalización, obligan a la industria a encontrar nuevas vías para interactuar y satisfacer a los clientes. En una cadena de suministros, se identifican diferentes tipos de agentes: proveedores, fabricantes, distribuidores, minoristas y consumidores, los cuales colaboran para entregar los productos de forma rápida y eficaz de modo que el dinero fluya",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W2993820156",
+            "primaryField": "Decision Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1584569408",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1584569408",
+            "doi": "https://doi.org/10.4995/thesis/10251/18434",
+            "title": "Propuesta de un modelo de cartera para la valoración de proyectos de mejora asociados a acciones kaizen-blitz y al programa de sugerencias. Aplicación en el sector de automoción bajo un enfoque multicriterio",
+            "publicationDate": "2012-11-16",
+            "workType": "dissertation",
+            "authors": [
+              "María Teresa Barberá Ribera"
+            ],
+            "source": "RiuNet (Universitat Politècnica de València)",
+            "abstract": "La aplicación del Lean Management en las organizaciones conlleva la implicación de todo el personal en la mejora de todas las operaciones para disminuir, o eliminar, todo aquello que no aporte valor en las operaciones, ... [+] La aplicación del Lean Management en las organizaciones conlleva la implicación de todo el personal en la mejora de todas las operaciones para disminuir, o eliminar, todo aquello que no aporte valor en las operaciones, mejorando la eficiencia de cada operación y, como consecuencia, del conjunto de la organización. Bien sea que las propuestas de mejora provengan de las aportaciones de los grupos de trabajo, a través de los Programas de Sugerencias, o de acciones Kaizen-blitz surge la necesidad de objetivar el proceso de toma de decisiones sobre su implantación. Conforme aumenta el tamaño de la organización también lo hace el volumen de proyectos de mejora y, con ello, la necesidad de gestionar eficazmente el sistema a través del cual fluyen, son analizadas y, en su caso, puestas en funcionamiento. En la práctica este sistema de sugerencias cubre tres funciones básicas. En primer término canaliza todas las propuestas de mejora desde las líneas de producción, y ",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.4995/thesis/10251/18434",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2913669554",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2913669554",
+            "doi": null,
+            "title": "Propuesta de un modelo de gestión administrativa para el desarrollo empresarial en las empresas constructoras de los distritos de Tarapoto, Morales y la Banda de Shilcayo",
+            "publicationDate": "2018-08-08",
+            "workType": "dissertation",
+            "authors": [
+              "Heredia Baca",
+              "Gladis Maribel Heredia-Baca"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "La presente investigación se realizó en los Distritos de Tarapoto, Morales y la Banda de Shilcayo de la Provincia y Región San Martin, con la existencia de diferentes niveles de desarrollo de las empresas constructoras, nos genera preguntar ¿Cuál es la causa principal del bajo nivel del desarrollo empresarial en las empresas constructoras? El Objetivo planteado es determinar la causa principal del bajo nivel de desarrollo de las empresas constructoras; para tal fin se tuvo una población de 55 empresas, utilizando a 20 empresas como muestra de estudio. Cuya hipótesis planteada es “La gestión administrativa es el factor principal del desarrollo empresarial en las empresas constructoras de los distritos de Tarapoto, Morales y La Banda de Shilcayo”. Considerando como variable dependiente al desarrollo empresarial y como variable independiente a la gestión administrativa. Para esta investigación y de acuerdo con el modelo conceptual planteado, se optó, por el método multivariante porque permiten validar escalas de medida y verificar la correlación entre gestión administrativa y el desarrollo empresarial. A la luz de los resultados se concluye, que la causa principal del nivel de desarro",
+            "citedByCount": 12,
+            "url": "https://openalex.org/W2913669554",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W124345425",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W124345425",
+            "doi": "https://doi.org/10.22004/ag.econ.37735",
+            "title": "Las reformas curriculares de Perú, Colombia, Chile y Argentina: ¿quién responde por los resultados?",
+            "publicationDate": "2004-01-01",
+            "workType": "report",
+            "authors": [
+              "Ferrer, Guillermo",
+              "Ferrer, Guillermo"
+            ],
+            "source": "Americanae (AECID Library)",
+            "abstract": "Este trabajo de investigación analiza los procesos de reforma curricular de Perú, Colombia, Chile y Argentina en los años noventa, centrando la atención en los mecanismos de elaboración e implementación curricular, así como en la evaluación de los resultados de aprendizaje y en el uso de las evaluaciones para el mejoramiento de las políticas y las prácticas curriculares. El análisis resalta los esfuerzos nacionales por hacer de las reformas curriculares un proceso política y pedagógicamente participativo, a la vez que revela la lógica dominantemente burocrática y carente de responsabilización por los resultados que posiblemente neutralizó el impacto de esos esfuerzos. Las comparaciones internacionales muestran características y tendencias comunes a los cuatro países pero también importantes diferencias que pueden informar y promover tomas de decisiones más responsables y centradas en el compromiso formal por el logro de aprendizajes de todos los estudiantes.",
+            "citedByCount": 94,
+            "url": "https://doi.org/10.22004/ag.econ.37735",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2209250882",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2209250882",
+            "doi": null,
+            "title": "Análisis comparativo de los modelos y estándares de calidad de software y aplicación de las mejores prácticas para el levantamiento del proceso de gestión de calidad de productos de software.",
+            "publicationDate": "2015-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Córdova Báez",
+              "Daphne Fernanda"
+            ],
+            "source": "Repositorio Digital de la Universidad Central del Ecuador",
+            "abstract": "Trabajo de pregrado sobre Calidad de Software, factor clave para el desarrollo del negocio organizacional. Dada la competitividad del mercado, el software es desarrollado precipitadamente, por tal razón se incumplen tareas, factores y criterios de elaboración. Este proyecto muestra la importancia de las pruebas en productos y servicios de Software antes de su liberación, además el valor agregado que significa en una compañía contar con un proceso de Gestión de Calidad formal, estructurado organizacionalmente con responsabilidades y procedimientos definidos, además de la implementación de un sistema que automatiza dicho proceso, que facilita el seguimiento de los requerimientos ingresados para la realización de control de calidad, evita sobrecara de trabajo, mejora tiempos acordados y consecuentemente incrementa la satisfacción del cliente.",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2209250882",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "crossref:10.18601/16578651.n19.04",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18601/16578651.n19.04",
+            "title": "La preocupación por la naturaleza, ¿un proceso natural para la política pública? Cómo promover que los temas vinculados con el desarrollo sostenible sean considerados en las agendas ambientales de las ciudades",
+            "publicationDate": "2016-11-30",
+            "workType": "journal-article",
+            "authors": [
+              "María de los Ángeles Barrionuevo Mora"
+            ],
+            "source": "OPERA",
+            "abstract": "Ecuador es un país líder a nivel mundial por el reconocimiento de los derechos de la naturaleza y de la ciudad en su Constitución. Dado que Quito, su capital, se ha posicionado como uno de los pocos municipios que a nivel mundial han logrado acreditarse por cumplir compromisos internacionales en temas de cambio climático, se convierte en un caso relevante de estudio. A partir de la experiencia de este municipio se pretende identificar los principales factores que influyen para que un gobierno local asuma una agenda ambiental que procure la sostenibilidad. Aunque los contextos nacional e internacional intervienen para posicionar estos temas, factores como el liderazgo, la influencia de redes internacionales, el nivel de especialización del aparato burocrático y la normatividad local han permitido promover los temas vinculados con el desarrollo sostenible a nivel local y así visibilizar a las ciudades como actores relevantes para la procura de un modelo de sostenibilidad.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18601/16578651.n19.04",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.6969z0838",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.6969z0838",
+            "title": "Influencia de las propiedades fisicoquímicas sobre el proceso de electronucleación de metales sobre substratos de diferente naturaleza (superficie mono y policristalinas): Desarrollo de modelos teóricos que describen la formación y crecimiento de núcleos metálicos que involucran las transiciones de nucleación 2D-2D y 2D-3D",
+            "publicationDate": "2020-06-17",
+            "workType": "dissertation",
+            "authors": [
+              "Manuel Eduardo Palomar Pardavé"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.6969z0838",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uama.128.10416",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uama.128.10416",
+            "title": "Propiedades electrónicas del vanadio y niobio bajo presión hidrostática",
+            "publicationDate": "2023-11-27",
+            "workType": "book-chapter",
+            "authors": [
+              "Gabriel Flores Hernández",
+              "Alberto Rubio Ponce"
+            ],
+            "source": "Avances de las mujeres en las ciencias, las humanidades y todas las disciplinas. Libro científico I 2023",
+            "abstract": "En el presente trabajo, hemos estudiado las propiedades estructurales y electrónicas del V y el Nb bajo presión hidrostática, asumiendo la estructura BCC, así como cinco estructuras hipotéticas FCC, SC, HCP, R3m y A15, para presiones hasta 300 GPa. Los cálculos se realizaron mediante el método de ondas planas aumentadas linealizadas con potencial completo (FLAPW), implementada en el código WIEN2k y la aproximación de gradiente generalizado (GGA) para la energía de intercambio-correlación. Los resultados de energía total fueron ajustados a la ecuación de estado de tercer orden de Birch-Murnaghan.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uama.128.10416",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35588/gpt.v14i41.5069",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35588/gpt.v14i41.5069",
+            "title": "Análisis comparativo de las ventajas y desventajas de los criterios considerados por los modelos de vigilancia tecnológica",
+            "publicationDate": "2021-08-01",
+            "workType": "journal-article",
+            "authors": [
+              "Mauricio Ardiles-Briones",
+              "Jhon Zartha-Sossa"
+            ],
+            "source": "Revista Gestión de las Personas y Tecnología",
+            "abstract": "El presente artículo presenta un análisis comparativo entre las ventajas y desventajas de los distintos criterios considerados por los modelos de vigilancia tecnológica. Para este objetivo se describen algunos modelos de vigilancia tecnológica, para posteriormente analizar los principales criterios usados en las diversas fases de esta metodología. Este análisis permitirá simplificar la toma de decisiones respecto de que modelo adoptar para la incorporación de una metodología de vigilancia tecnológica en las organizaciones. Como resultado se exponen diversas características que las organizaciones deben considerar para utilizar de forma efectiva un modelo de vigilancia tecnológica.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35588/gpt.v14i41.5069",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5209/rev_cjes.2015.v23.49356",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5209/rev_cjes.2015.v23.49356",
+            "title": "\"Todas las voces que me hablan simultáneamente\": Anzaldúa’s Voice from the Borderlands",
+            "publicationDate": "2015-07-20",
+            "workType": "journal-article",
+            "authors": [
+              "Patrícia Alves Lobo"
+            ],
+            "source": "Complutense Journal of English Studies",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5209/rev_cjes.2015.v23.49356",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "396ef690b603fb050c03",
+    "slug": "la-imposibilidad-de-la-alineacion-universal-que-sacrificios-exige-la-ia",
+    "title": "La imposibilidad de la alineación universal: ¿Qué sacrificios exige la IA?",
+    "excerpt": "Un análisis sobre la transición de la alineación de la inteligencia artificial de un objetivo estático a un proceso de gestión de compensaciones y gobernanza de sistemas.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-05T20:47:24.392Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "El paradigma de la alineación como proceso dinámico",
+        "paragraphs": [
+          "La alineación de la inteligencia artificial se plantea tradicionalmente como un objetivo fijo; sin embargo, surge la hipótesis de que debe entenderse como un proceso continuo de interacción, adaptación y revisión constante. En arquitecturas modernas de agentes de IA, la relación entre los usuarios y la información se vuelve compleja, actuando los agentes como intermediarios que operan con supervisión humana limitada. Esta dinámica introduce tensiones críticas entre la autonomía del sistema y el control del usuario, así como entre la transparencia operativa y la eficiencia en la delegación de tareas, lo que sugiere que la alineación no es un estado final, sino una gestión de la interacción."
+        ]
+      },
+      {
+        "heading": "Incompatibilidades fundamentales y elección social",
+        "paragraphs": [
+          "Se postula que la alineación de sistemas de propósito general enfrenta límites intrínsecos derivados de resultados de elección social y modelos de entrenamiento repetido. Estas condiciones podrían generar incompatibilidades fundamentales que impiden satisfacer todas las propiedades deseables de forma simultánea. Aunque la literatura técnica sugiere la existencia de estas tensiones, la evidencia bibliográfica disponible no permite confirmar si estas incompatibilidades son insuperables o si existen métodos para mitigarlas. El desafío técnico reside en que la búsqueda de una alineación universal podría chocar con la diversidad de valores y la complejidad de los modelos de aprendizaje actuales."
+        ]
+      },
+      {
+        "heading": "Hacia una gobernanza de compensaciones (trade-offs)",
+        "paragraphs": [
+          "Dado que la perfección en la alineación parece ser una meta teórica inalcanzable bajo los modelos actuales, la discusión científica se desplaza hacia la gestión de compensaciones. El problema central deja de ser la obtención de una alineación total para convertirse en la gobernanza de qué propiedades deben preservarse y cuáles pueden sacrificarse. Esto implica que la seguridad de la IA no puede depender exclusivamente de la alineación de valores, sino que requiere el desarrollo de mecanismos de seguridad robustos a nivel de sistema y marcos de responsabilidad que consideren la interacción humano-datos en entornos de alta autonomía."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "La alineación de la IA se identifica no como un objetivo estático, sino como un proceso de gestión de tensiones. Los hallazgos sugieren que las incompatibilidades derivadas de la elección social y la autonomía de los agentes imponen límites a la alineación universal. Por tanto, la seguridad debe evolucionar hacia modelos de gobernanza que gestionen activamente los trade-offs entre eficiencia, control y transparencia, reconociendo la imposibilidad de satisfacer todos los criterios de seguridad simultáneamente."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+        "url": "https://arxiv.org/abs/2612.04420"
+      },
+      {
+        "title": "Evaluación de modelos fundacionales multimodales de deep learning para la clasificación de glaucoma a partir de imágenes de fondo de ojo",
+        "url": "https://openalex.org/W7140966828"
+      },
+      {
+        "title": "Diseño de un modelo de diagnóstico e implementación de TIC basado en un proceso de enseñanza, aprendizaje y conocimiento organizacional - Colombia",
+        "url": "https://openalex.org/W244422625"
+      },
+      {
+        "title": "Reimaginando la agencia de datos en sistemas agénticos: Un modelo triádico HAD para la interacción humano-datos en arquitecturas de agentes IA",
+        "url": "https://doi.org/10.65234/interaccion.147"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": [
+          "OpenAlex",
+          "Crossref"
+        ]
+      }
+    }
+  }
+}

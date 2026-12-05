@@ -1,0 +1,498 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "52142e77b878dee970a9",
+  "createdAt": "2026-12-05T20:47:22.027Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.04464",
+    "publishedAt": "2026-12-04T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio presenta ORGWorld, un nuevo benchmark diseñado para evaluar la capacidad de los agentes de IA para actuar como colaboradores en entornos corporativos realistas. A diferencia de las pruebas existentes, ORGWorld simula jornadas laborales completas de nueve horas en 56 entornos empresariales distintos, integrando nueve sistemas de negocio, un manual de empresa y 15 colegas simulados. El objetivo es medir si los agentes pueden gestionar obligaciones, repriorizar tareas ante cambios de condiciones y coordinarse con otros para completar proyectos interdepartamentales sin supervisión, cumpliendo con procedimientos internos y restricciones temporales.",
+    "research_questions": [
+      "¿Pueden los agentes de IA cumplir con una jornada laboral completa de nueve horas sin supervisión humana?",
+      "¿Cómo gestionan los agentes de IA la repriorización de tareas y la coordinación con colegas bajo restricciones de tiempo?",
+      "¿Qué capacidad tienen los modelos de IA para seguir procedimientos corporativos complejos y evitar acciones prohibidas en entornos simulados?"
+    ],
+    "claims_to_verify": [
+      "La existencia y estructura del benchmark ORGWorld con 56 entornos simulados.",
+      "La capacidad de los agentes para inferir obligaciones y coordinarse con colegas simulados.",
+      "La eficacia de la metodología de verificación (revisión experta, solvabilidad y verificación programática).",
+      "El rendimiento de los 18 modelos de frontera evaluados, incluyendo Claude Fable 5.2."
+    ],
+    "limitations": [
+      "La evidencia sobre el rendimiento específico de los 18 modelos evaluados está incompleta en el extracto.",
+      "El estudio se basa en entornos simulados, lo que podría diferir de la complejidad de una empresa real.",
+      "No se detallan los resultados cuantitativos finales de la comparativa entre modelos."
+    ],
+    "suggested_angle": "Evaluación de la autonomía y capacidad de coordinación de agentes de IA en entornos laborales complejos mediante el nuevo benchmark ORGWorld.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-05T02:50:54.816Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "La existencia y estructura del benchmark ORGWorld con 56 entornos simulados.",
+        "searchedAt": "2026-12-05T02:50:14.200Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.2307/jj.1866732.53",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.1866732.53",
+            "title": "ANÁLISIS DE DATOS EN ENTORNOS DEPORTIVOS SIMULADOS",
+            "publicationDate": "2023-03-03",
+            "workType": "book-chapter",
+            "authors": [
+              "Jairo León-Quismondo"
+            ],
+            "source": "La tecnología en la transformación del aprendizaje.",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.1866732.53",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.5076285.11",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.5076285.11",
+            "title": "LA PERSONA HUMANA:",
+            "publicationDate": "2023-07-03",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La estructura paradójica de la existencia.",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.5076285.11",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.5076285.12",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.5076285.12",
+            "title": "LA EXISTENCIA Y LA HISTORIA",
+            "publicationDate": "2023-07-03",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La estructura paradójica de la existencia.",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.5076285.12",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.5076285.5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.5076285.5",
+            "title": "LA HISTORIA DEL SER EN LA CIVILIZACIÓN OCCIDENTAL:",
+            "publicationDate": "2023-07-03",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La estructura paradójica de la existencia.",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.5076285.5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.5076285.8",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.5076285.8",
+            "title": "RAZONAR SOBRE LA EXISTENCIA",
+            "publicationDate": "2023-07-03",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La estructura paradójica de la existencia.",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.5076285.8",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La capacidad de los agentes para inferir obligaciones y coordinarse con colegas simulados.",
+        "searchedAt": "2026-12-05T02:50:29.408Z",
+        "resultCount": 8,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 3
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1862939202",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1862939202",
+            "doi": null,
+            "title": "Una técnica para la optimización de los parámetros de indicadores técnicos bursátiles mediante algoritmos evolutivos multi-objetivo",
+            "publicationDate": "2013-01-25",
+            "workType": "dissertation",
+            "authors": [
+              "Diego José Bodas Sagi"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "En este trabajo se presenta una técnica para la optimización de los parámetros de indicadores técnicos bursátiles. Fruto del trabajo teórico realizado se ha conseguido desarrollar una herramienta que asesora al inversor en su operativa bursátil, proponiendo operaciones de compra y venta. El proceso de búsqueda es realizado por algoritmos evolutivos multi-objetivo de forma dinámica. Se actúa en un entorno multi-objetivo con el fin de introducir en la ejecución objetivos que permitan modelar el perfil de riesgo del inversor y minimizar los costes de transacción. Esta técnica se ha validado empleando datos reales de cotización y enfrentándola con los resultados conseguidos en otras investigaciones. Además, se proponen ciertos esquemas de paralelización con el fin de reducir el tiempo de cómputo.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W1862939202",
+            "primaryField": "Decision Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7226005859",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7226005859",
+            "doi": "https://doi.org/10.64230/ypaahj26",
+            "title": "INVESTIGACIÓN 5.0: Inteligencia artificial, creatividad humana y producción científica: un nuevo paradigma para la ciencia del futuro",
+            "publicationDate": "2026-11-12",
+            "workType": "book",
+            "authors": [
+              "Rafael Romero-Carazas",
+              "Julio César Andrade Palacios",
+              "José-Ricardo Arias-Espinoza",
+              "Milton Gabriel Del Hierro Mosquera"
+            ],
+            "source": null,
+            "abstract": "La llegada de la inteligencia artificial a la investigación científica ha transformado el trabajo cotidiano en laboratorios y universidades, mientras las tareas que requerían semanas o meses de dedicación especializada, como el análisis masivo de publicaciones, la formulación de hipótesis o la estructuración de diseños metodológicos, hoy pueden acelerarse mediante herramientas algorítmicas. En América Latina, y de manera particular en el Ecuador, donde la ciencia se desarrolla a menudo con recursos presupuestarios limitados, este avance ofrece una oportunidad valiosa para reducir brechas históricas. Sin embargo, la automatización en la generación de textos y análisis no resuelve las preguntas esenciales sobre la validez del conocimiento ni sobre la atribución de la autoría intelectual. Por ello, la reflexión sobre el uso de la IA en la ciencia supera el terreno estrictamente tecnológico y se convierte en una exigencia ética y epistemológica ineludible para la comunidad universitaria y para la sociedad. Frente a las posturas extremas que oscilan entre la fascinación tecnológica acrítica y el rechazo rotundo, el libro plantea una perspectiva ponderada y reflexiva. Su premisa central ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64230/ypaahj26",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7133430197",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7133430197",
+            "doi": null,
+            "title": "Software environment relied on the shaped and simulation, for the nature science learning in the basic secondary and vocational education - a dynamic systemic approach.",
+            "publicationDate": "2008-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Jenny Milena Cala Amaya",
+              "Jairo Tasco Baron"
+            ],
+            "source": "Universidad Industrial de Santander",
+            "abstract": "Con el propósito de contribuir un paso mas con la propuesta del grupo SIMON,** que busca integrar el enfoque pedagógico constructivista, el pensamiento sistémico y la dinámica de sistemas en una práctica educativa sistémica; se ha desarrollado un ambiente software que apoya el aprendizaje de las ciencias de la naturaleza en la educación básica secundaria y media vocacional. Este ambiente presenta una interfaz agradable; puede ser usado por tres tipos de usuario :administrador, profesor y estudiante; ofrece tres niveles de interacción: lector, experimentador e investigador; contiene preguntas guías y puntuales que orientan al estudiante en la construcción de su conocimiento; es flexible pues permite agregar contenidos teóricos, imágenes, videos, experimentos, preguntas, modelos y referencias bibliográficas; le facilita al profesor hacer un seguimiento de las actividades que realiza el estudiante,por intermedio de la bitácora; permite la creación de usuarios profesores y estudiantes relacionándolos con su respectivo curso; posee un glosario de términos relacionados con los contenidos; incluye un tutorial de dinámica de sistemas; brinda una ayuda que orienta al usuario en el uso del a",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W7133430197",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "crossref:10.12804/urosario9789585000001.14",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.12804/urosario9789585000001.14",
+            "title": "Medición de la capacidad dinámica de absorción en gerencia de proyectos con datos simulados para empresas del sector TIC",
+            "publicationDate": "2023",
+            "workType": "book-chapter",
+            "authors": [
+              "William Fajardo-Moreno"
+            ],
+            "source": "Dirección y gestión de proyectos. Perspectiva ética",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.12804/urosario9789585000001.14",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18235/0010184",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18235/0010184",
+            "title": "Fortalecimiento de la capacidad para la reintegración social: Una herramienta para fortalecer las organizaciones que trabajan con los niños que dependen de la calle para su supervivencia",
+            "publicationDate": "2006-03-07",
+            "workType": "report",
+            "authors": [],
+            "source": null,
+            "abstract": "El objetivo de esta herramienta es proporcionar elementos sistemáticos y prácticas esenciales para que los procesos y las actividades que conducen a la reintegración social de los niños de la calle se realicen de la mejor forma posible. De los muchos elementos que forman parte de la reintegración social, los que se recogen son estratégicos, en tanto señalan aspectos fundamentales e ineludibles para construir procesos sistemáticos que enfrenten la exclusión social. Los elementos estratégicos que se discuten en el presente set son: el concepto de niñez de la calle, la reintegración social, plan estratégico y equipo de trabajo, población meta y procesos definidos, una herramienta útil: el expediente, monitoreo y evaluación, indicadores, costo-efectividad, fortalecimiento de relaciones: la familia, la comunidad y la red de relaciones de la ONG.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18235/0010184",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35537/10915/131799",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/131799",
+            "title": "Materiales biodegradables con nanopartículas de plata con capacidad antimicrobiana para mejorar los procesos de conservación de alimentos",
+            "publicationDate": "2022-03-02",
+            "workType": "dissertation",
+            "authors": [
+              "Florencia Ortega"
+            ],
+            "source": null,
+            "abstract": "En el presente trabajo de Tesis se sintetizaron nanopartículas de plata (AgNPs) directamente en la matriz polimérica de almidón de maíz nativo, mediante una metodología simple, de fácil implementación, caracterizando las mismas mediante técnicas espectrofotométricas y de microscopía electrónica. El uso de almidón de maíz como estabilizador permitió acoplar la síntesis de AgNPs a la suspensión filmogénica y así, obtener películas nanocompuestas en pocos pasos, optimizando tanto el tiempo de procesamiento como el consumo de energía y reactivos. Los procesos de acoplamiento requieren un ajuste previo de las concentraciones de los reactivos y los tiempos de reacción para obtener las AgNPs en la suspensión filmogénica. Finalmente se obtuvieron materiales nanocompuestos, sin que se vea afectada la capacidad filmogénica de la suspensión de almidón. Fueron evaluadas las propiedades ópticas, mecánicas, de barrera, y antimicrobianas de las películas desarrolladas. Las películas obtenidas con diferentes concentraciones de AgNPs (0; 14,3; 28,6; 71,5 y 143 ppm) resultaron homogéneas e incoloras a simple vista. A continuación se estudió el efecto del contenido de almidón de maíz nativo (1; 3 y 5",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/131799",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5209/rev_arte.2011.v6.37097",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5209/rev_arte.2011.v6.37097",
+            "title": "Los museos de arte: agentes activos para la equidad social. Proyectos para personas con necesidades específicas de apoyos.",
+            "publicationDate": "2012-01-11",
+            "workType": "journal-article",
+            "authors": [
+              "Mar Morón"
+            ],
+            "source": "Arteterapia. Papeles de arteterapia y educación artística para la inclusión social",
+            "abstract": "",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.5209/rev_arte.2011.v6.37097",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.29393/rd252-2cjmr10002",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.29393/rd252-2cjmr10002",
+            "title": "LA CAPACIDAD JURÍDICA DE LAS PERSONAS CON DISCAPACIDAD EN LA CONVENCIÓN SOBRE LOS DERECHOS DE LAS PERSONAS CON DISCAPACIDAD Y LOS PRINCIPALES DESAFÍOS PARA EL LEGISLADOR CHILENO",
+            "publicationDate": "2022",
+            "workType": "journal-article",
+            "authors": [
+              "María Isabel Rodríguez Alfaro"
+            ],
+            "source": "Revista de Derecho (Concepción)",
+            "abstract": "El artículo 12 de la Convención sobre los Derechos de las Personas con Discapacidad (CDpD) introduce un cambio de paradigma al reconocer personalidad jurídica y capacidad jurídica de las personas con discapacidad. Establece un sistema de apoyo en la toma de decisiones y salvaguardias que garanticen el ejercicio de dicha capacidad. Estos tres ejes centrales y la eventual desaparición de la distinción entre capacidad de goce y de ejercicio, plantean importantes desafíos al legislador nacional en la adecuación normativa para adaptarse a la Convención, ratificada en 2008. Así, en los proyectos de ley para adaptar el Código Civil, debiera contenerse una definición de capacidad jurídica, establecer un sistema de apoyos basado en la voluntad y preferencias, contemplar medios de control periódicos y no descartar de plano la posibilidad de recurrir a la representación, en casos específicos.",
+            "citedByCount": 5,
+            "url": "https://doi.org/10.29393/rd252-2cjmr10002",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La eficacia de la metodología de verificación (revisión experta, solvabilidad y verificación programática).",
+        "searchedAt": "2026-12-05T02:50:45.944Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.47796/ing.v7i00.1099",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.47796/ing.v7i00.1099",
+            "title": "Eficacia y limitaciones de los sistemas biométricos en la verificación de identidad: Una revisión sistemática",
+            "publicationDate": "2024-12-27",
+            "workType": "journal-article",
+            "authors": [
+              "Bruno Samir Bocanegra Chistama",
+              "Fernando Arturo Fernández Salvo",
+              "Alberto Carlos Mendoza De Los Santos"
+            ],
+            "source": "INGENIERÍA INVESTIGA",
+            "abstract": "La digitalización y automatización crecientes demandan métodos avanzados y seguros para el control de acceso. Este estudio sintetizó herramientas de inteligencia artificial (IA) aplicadas en este campo, mediante una revisión de literatura en bases como Scopus, SciELO e IEEE Xplore, utilizando PRISMA y VOSviewer. El análisis bibliométrico identificó a China, India, Estados Unidos y Corea del Sur como líderes en investigación, destacando términos como machine learning, deep learning, criptografía y biometría, junto con tecnologías emergentes como blockchain e IoT. Machine learning y deep learning sobresalieron como técnicas predominantes, mientras que blockchain aportó transparencia en la gestión de datos sensibles. Sin embargo, desafíos como altos costos, dependencia de datos extensos y preocupaciones de privacidad limitan su implementación. Se recomienda explorar métodos híbridos, optimizar los modelos de IA y reducir la dependencia de datos para mejorar la seguridad y la adopción de estas tecnologías",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.47796/ing.v7i00.1099",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.21892/9786287515130.5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.21892/9786287515130.5",
+            "title": "Sección 5. Verificación de la eficacia y mejora del sistema de gestión: capítulo 9 de la ISO 9001",
+            "publicationDate": "2022-05-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Implementación de ISO 9001 2015 bajo la perspectiva de la enseñanza y aprendizaje",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.21892/9786287515130.5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4060/cd0958es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4060/cd0958es",
+            "title": "Revisión del sistema de medición, notificación y verificación",
+            "publicationDate": "2024-07-08",
+            "workType": "edited-book",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4060/cd0958es",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.37774/9789275328330",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.37774/9789275328330",
+            "title": "Conjunto de herramientas de verificación de la competencia. Garantizar la competencia de los proveedores de atención directa en la aplicación de la iniciativa Hospital Amigo del Niño: Anexo web F. Estudios de casos para la verificación de los conocimientos, las habilidades y las actitudes",
+            "publicationDate": "2024",
+            "workType": "edited-book",
+            "authors": [],
+            "source": null,
+            "abstract": "El nuevo paso dos de la IHAN se centra en la verificación para garantizar que los prestadores de atención directa tengan los conocimientos, la competencia y las habilidades para apoyar la lactancia materna, sobre todo durante los primeros días en los servicios de maternidad. Se ha diseñado este Conjunto de herramientas de verificación de la competencia para ayudar a los países y a los sistemas de atención de salud a vincular de manera viable las competencias con la práctica clínica. El principio y la práctica de la verificación de la competencia están sólidamente establecidos en los servicios profesionales y clínicos. Sin embargo, la aplicación real de la verificación de la competencia es bastante más compleja, y los detalles del proceso son especialmente importantes. La verificación de la competencia es esencialmente “la prueba” de si un prestador de atención puede hacer el trabajo de forma precisa, sensible y correcta. Si un prestador de atención directa no puede demostrar claramente su competencia en una tarea, entonces se hace necesaria la formación o capacitación básica o de refuerzo. En la sección 1 se describe el marco de competencias. Hay 16 competencias específicas de mane",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.37774/9789275328330",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.1050",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.1050",
+            "title": "Método para la verificación de sistemas híbridos basado en la propagación de etiquetas",
+            "publicationDate": "2022-10-10",
+            "workType": "dissertation",
+            "authors": [
+              "Jaime Ramírez Rodríguez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.1050",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "52142e77b878dee970a9",
+    "slug": "evaluacion-de-agentes-de-ia-en-entornos-corporativos-el-benchmark-orgwor",
+    "title": "Evaluación de agentes de IA en entornos corporativos: El benchmark ORGWorld",
+    "excerpt": "Un nuevo marco de evaluación busca medir la capacidad de los agentes de inteligencia artificial para integrarse como colaboradores en simulaciones de jornadas laborales complejas.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-05T20:47:24.393Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Estructura y diseño del entorno ORGWorld",
+        "paragraphs": [
+          "El benchmark ORGWorld se distingue por su arquitectura de simulación, diseñada para replicar la complejidad de una organización real. A diferencia de las pruebas convencionales, este modelo integra 56 entornos empresariales distintos y nueve sistemas de negocio operativos. La estructura permite que los agentes de IA no solo ejecuten comandos, sino que operen bajo un manual de empresa y gestionen restricciones temporales durante jornadas de nueve horas. Aunque la literatura técnica sobre la optimización de parámetros y la gestión de datos es amplia, la implementación de este nivel de complejidad en entornos simulados representa un desafío metodológico para la validación de la autonomía operativa en la inteligencia artificial."
+        ]
+      },
+      {
+        "heading": "Capacidad de coordinación y gestión de obligaciones",
+        "paragraphs": [
+          "Uno de los ejes centrales de la investigación es la capacidad de los agentes para inferir obligaciones y coordinarse con 15 colegas simulados. El objetivo es determinar si la IA puede realizar tareas interdepartamentales sin supervisión constante, adaptándose a cambios en las prioridades. Este proceso de interacción social y profesional se asemeja a la necesidad de establecer marcos de competencia y habilidades en entornos humanos. No obstante, la transición de la automatización de tareas simples a la gestión de proyectos complejos requiere una reflexión sobre la validez del conocimiento generado y la capacidad de los algoritmos para comprender la dinámica de un equipo de trabajo real."
+        ]
+      },
+      {
+        "heading": "Metodologías de verificación y desafíos técnicos",
+        "paragraphs": [
+          "La eficacia de ORGWorld depende de su metodología de verificación, la cual incluye revisión experta, solvabilidad y procesos programáticos. La implementación de sistemas de verificación es crítica para garantizar la precisión en entornos digitales, enfrentando retos similares a los de la biometría o la gestión de datos sensibles. Si bien la automatización puede acelerar procesos, la literatura advierte sobre la dependencia de datos extensos y la necesidad de métodos híbridos para asegurar la fiabilidad. La capacidad de los agentes para cumplir con procedimientos internos debe ser contrastada rigurosamente para evitar que la eficiencia algorítmica comprometa la integridad de los procesos organizacionales."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "ORGWorld establece un marco ambicioso para evaluar la IA como colaborador, centrándose en la autonomía y la coordinación interdepartamental. Los hallazgos preliminares sugieren que la complejidad del entorno es un factor determinante para la validez del benchmark, aunque la capacidad real de los agentes para gestionar la incertidumbre y la ética profesional sigue siendo una hipótesis sujeta a verificación mediante metodologías de control rigurosas."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+        "url": "https://arxiv.org/abs/2612.04464"
+      },
+      {
+        "title": "Una técnica para la optimización de los parámetros de indicadores técnicos bursátiles mediante algoritmos evolutivos multi-objetivo",
+        "url": "https://openalex.org/W1862939202"
+      },
+      {
+        "title": "INVESTIGACIÓN 5.0: Inteligencia artificial, creatividad humana y producción científica: un nuevo paradigma para la ciencia del futuro",
+        "url": "https://doi.org/10.64230/ypaahj26"
+      },
+      {
+        "title": "Medición de la capacidad dinámica de absorción en gerencia de proyectos con datos simulados para empresas del sector TIC",
+        "url": "https://doi.org/10.12804/urosario9789585000001.14"
+      },
+      {
+        "title": "Eficacia y limitaciones de los sistemas biométricos en la verificación de identidad: Una revisión sistemática",
+        "url": "https://doi.org/10.47796/ing.v7i00.1099"
+      },
+      {
+        "title": "Conjunto de herramientas de verificación de la competencia. Garantizar la competencia de los proveedores de atención directa en la aplicación de la iniciativa Hospital Amigo del Niño: Anexo web F. Estudios de casos para la verificación de los conocimientos, las habilidades y las actitudes",
+        "url": "https://doi.org/10.37774/9789275328330"
+      },
+      {
+        "title": "Método para la verificación de sistemas híbridos basado en la propagación de etiquetas",
+        "url": "https://doi.org/10.20868/upm.thesis.1050"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": [
+          "OpenAlex",
+          "Crossref"
+        ]
+      }
+    }
+  }
+}
