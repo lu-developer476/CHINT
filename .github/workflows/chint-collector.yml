@@ -107,16 +107,16 @@ jobs:
       - name: Guardar propuestas directamente en main para revisión humana
         if: success()
         run: |
-          proposal_ids=$(git status --porcelain --untracked-files=all -- editorial/proposals | awk '{print $2}' | grep -E '\\.json$' | sed 's#^.*/##; s/\\.json$//' | paste -sd, - || true)
+          proposal_ids=$(git status --porcelain --untracked-files=all -- editorial/proposals | awk '{print $2}' | while IFS= read -r file; do case "$file" in *.json) basename "$file" .json ;; esac; done | paste -sd, -)
           if [ -n "$proposal_ids" ]; then
             CHINT_PROPOSAL_IDS="$proposal_ids" npm run mark:proposals
           fi
-          if git diff --quiet -- editorial/proposals content/drafts.json; then
+          if [ -z "$(git status --porcelain --untracked-files=all -- editorial/proposals content/drafts.json)" ]; then
             echo "No hay propuestas nuevas ni cambios editoriales para guardar."
             exit 0
           fi
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email "41898282+lu-developer476@users.noreply.github.com"
           git add editorial/proposals content/drafts.json
           git commit -m "editorial: guardar propuestas pendientes de revisión humana"
           git push origin main
