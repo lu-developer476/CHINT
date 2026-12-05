@@ -11,21 +11,24 @@ function extractResponse(payload) {
   return payload?.result?.response || payload?.result?.choices?.[0]?.message?.content || payload?.result?.output || payload?.result?.text || '';
 }
 function evidenceId(record) { return record.recordId || record.openAlexId || null; }
-function approvedEvidence(candidate) {
+function eligibleEvidence(candidate, now = new Date()) {
   const discovery = candidate?.evidenceDiscovery;
-  const approval = candidate?.editorialApproval;
-  if (!approval || typeof approval !== 'object' || !approval.approvedBy || !approval.approvedAt || !approval.rationale) return [];
-  if (discovery?.status !== 'reviewed' || !Array.isArray(discovery.checks) || !discovery.checks.length) return [];
-  const accepted = new Set(['supported', 'partially_supported', 'mixed', 'refuted']);
+  const publishedAt = candidate?.publishedAt ? new Date(candidate.publishedAt) : null;
+  const maxAge = 7 * 24 * 60 * 60 * 1000;
+  if (!publishedAt || Number.isNaN(publishedAt.getTime()) ||
+      publishedAt.getTime() > now.getTime() + 24 * 60 * 60 * 1000 ||
+      now.getTime() - publishedAt.getTime() > maxAge) return [];
+  if (discovery?.status !== 'discovery_only' || !Array.isArray(discovery.checks) || !discovery.checks.length) return [];
   if (!discovery.checks.every(check =>
-    accepted.has(check.assessment) && check.reviewedAt && check.reviewer && check.rationale &&
     REQUIRED_PROVIDERS.every(provider => check.providers?.[provider]?.status === 'success') &&
-    Array.isArray(check.records) && check.records.some(record => evidenceId(record) && record.title && record.url)
+    Array.isArray(check.records)
   )) return [];
   const records = discovery.checks.flatMap(check => check.records || []);
   const unique = new Map(records.filter(record => evidenceId(record) && record.title && record.url)
     .map(record => [evidenceId(record), record]));
-  return [...unique.values()];
+  const evidence = [...unique.values()];
+  const independentProviders = new Set(evidence.map(record => record.provider).filter(Boolean));
+  return independentProviders.size >= 2 ? evidence : [];
 }
 function validateDraft(draft, allowedSourceIds) {
   const errors = [];
@@ -58,7 +61,7 @@ async function generateDraft(candidate, evidence) {
   const prompt = [
     'Eres redactor científico y tecnológico de CHINT. Escribe en español neutro, claro y riguroso.',
     'Redacta un borrador editorial, no una publicación final. No inventes datos, citas, resultados ni enlaces.',
-    'Respeta el estado de revisión de cada afirmación: supported, partially_supported, mixed o refuted. Explica límites y contradicciones; nunca conviertas una afirmación refutada en un hecho.',
+    'No afirmes que las fuentes encontradas corroboran automáticamente el tema. Explica límites, desacuerdos y ausencia de evidencia; nunca conviertas una hipótesis en un hecho.',
     'Usa exclusivamente los registros bibliográficos entregados. Cada sección debe incluir source_ids reales del conjunto disponible.',
     'Devuelve únicamente JSON válido con title, dek, summary, category, sections (mínimo 3 objetos con heading, paragraph, source_ids), conclusion.',
     'Cada párrafo debe tener al menos 80 caracteres. Usa un tono informativo, evita sensacionalismo y separa evidencia de hipótesis.',
@@ -117,4 +120,4 @@ if (require.main === module) main().catch(error => {
   console.error('[CHINT draft] Error fatal:', error);
   process.exitCode = 1;
 });
-module.exports = { approvedEvidence, validateDraft, extractResponse, evidenceId };
+module.exports = { eligibleEvidence, validateDraft, extractResponse, evidenceId };
