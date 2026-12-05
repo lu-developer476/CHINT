@@ -12,6 +12,7 @@ on:
       - "scripts/draft-article.js"
       - "scripts/create-editorial-proposals.js"
       - "scripts/publish-approved-proposals.js"
+      - "scripts/mark-editorial-proposals.js"
       - "scripts/validate-content.js"
       - "content/sources.json"
       - "package.json"
@@ -105,7 +106,7 @@ jobs:
       - name: Preparar propuestas editoriales para revisión
         if: success()
         run: npm run propose
-      - name: Abrir Pull Request editorial
+      - name: Abrir Pull Request editorial y registrar seguimiento
         if: success()
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -114,6 +115,7 @@ jobs:
             echo "No hay propuestas editoriales nuevas."
             exit 0
           fi
+          proposal_ids=$(find editorial/proposals -maxdepth 1 -type f -name '*.json' -printf '%f\n' | sed 's/\.json$//' | paste -sd, -)
           branch="editorial/review-${GITHUB_RUN_ID}"
           git checkout -b "$branch"
           git config user.name "github-actions[bot]"
@@ -121,4 +123,10 @@ jobs:
           git add editorial/proposals
           git commit -m "editorial: preparar propuestas para revisión humana"
           git push --set-upstream origin "$branch"
-          gh pr create --title "CHINT: revisión editorial #${GITHUB_RUN_NUMBER}" --body-file .github/editorial-pr-body.md --base main --head "$branch"
+          pr_url=$(gh pr create --title "CHINT: revisión editorial #${GITHUB_RUN_NUMBER}" --body-file .github/editorial-pr-body.md --base main --head "$branch")
+          pr_number="${pr_url##*/}"
+          git checkout main
+          CHINT_PROPOSAL_IDS="$proposal_ids" CHINT_PROPOSAL_PR_NUMBER="$pr_number" CHINT_PROPOSAL_PR_URL="$pr_url" npm run mark:proposals
+          git add content/drafts.json
+          git commit -m "chore(editorial): registrar propuestas enviadas a revisión"
+          git push origin main
