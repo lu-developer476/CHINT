@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T02:28:52.485Z",
+  "updatedAt": "2026-12-05T02:34:22.405Z",
   "candidates": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -19,7 +19,360 @@
         "ciencia"
       ],
       "status": "new",
-      "priorityScore": 75
+      "priorityScore": 75,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-05T02:29:24.995Z",
+        "research": {
+          "summary": "El estudio analiza la acumulación de conocimiento científico mediante la medición de la compresión y reutilización de resultados matemáticos en la biblioteca Mathlib (Lean). Los autores proponen tres dimensiones de compresión de conocimiento: conceptual, técnica y deductiva, introduciendo el concepto de 'deuda de compresión' para medir cuándo un teorema se escribe de forma extensa en lugar de dividirse en lemas reutilizables. Al comparar 192 teoremas generados por agentes de IA de OpenAI con proyectos liderados por humanos y el conjunto total de Mathlib, se observa que una mayor deuda de compresión reduce la probabilidad de que otros autores construyan sobre dicho teorema.",
+          "research_questions": [
+            "¿Cómo afectan las dimensiones de compresión de conocimiento (conceptual, técnica y deductiva) a la reutilización de teoremas matemáticos?",
+            "¿Qué relación existe entre la 'deuda de compresión' y la probabilidad de que un resultado sea utilizado en trabajos posteriores?",
+            "¿Cómo se comparan las capacidades de compresión de conocimiento de los agentes de IA de OpenAI frente a los investigadores humanos en Mathlib?"
+          ],
+          "claims_to_verify": [
+            "La deuda de compresión mide la falta de división de una prueba en lemas nombrados reutilizables.",
+            "Existe una correlación negativa entre la deuda de compresión y la probabilidad de reutilización de un teorema.",
+            "Los agentes de IA de OpenAI generan teoremas que pueden compararse en términos de compresión con los de humanos."
+          ],
+          "limitations": [
+            "El estudio se limita exclusivamente al dominio de la matemática formal en la biblioteca Mathlib.",
+            "La muestra de teoremas de IA de OpenAI es de 192, comparada con el volumen total de Mathlib.",
+            "El extracto está incompleto (termina en 'conditioni'), lo que impide conocer todas las variables de control."
+          ],
+          "suggested_angle": "El impacto de la eficiencia en la estructuración del conocimiento (deuda de compresión) sobre la capacidad de la ciencia para ser acumulativa, tanto en humanos como en IA.",
+          "confidence": "high"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-05T02:31:07.053Z",
+        "status": "discovery_partial",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "La deuda de compresión mide la falta de división de una prueba en lemas nombrados reutilizables.",
+            "searchedAt": "2026-12-05T02:29:45.865Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.1016/b978-84-8174-938-0.50118-x",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1016/b978-84-8174-938-0.50118-x",
+                "title": "Prueba de compresión yugular de Naffziger para una prueba dudosa de Lasegue de la elevación de la pierna extendida",
+                "publicationDate": "2007",
+                "workType": "book-chapter",
+                "authors": [
+                  "Steven D. Waldman"
+                ],
+                "source": "Atlas diagnóstico del dolor",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.1016/b978-84-8174-938-0.50118-x",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.18601/16923960.v16n1.01",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.18601/16923960.v16n1.01",
+                "title": "La regla de la división de la deuda en el regimen civil y la presunción de solidaridad en materia mercantil",
+                "publicationDate": "2019-01-17",
+                "workType": "journal-article",
+                "authors": [
+                  "David Namén Baquero"
+                ],
+                "source": "Revista e-mercatoria",
+                "abstract": "Uno de los aspectos más inquietantes en el derecho de las obligaciones, es el atañedero a las obligaciones con sujeto plural. De antaño, en presencia de varios deudores, se consolidó la regla general de la mancomunidad, es decir, el acreedor debía dirigirse contra cada uno de sus deudores para satisfacer el pago de la deuda. Excepcionalmente, se permitió por mandato de la ley o mediante negocio jurídico, la posibilidad de que el acreedor, se dirigiera contra un solo deudor, para exigir el pago total de la obligación. Estos principios, han sido replanteados en la actualidad, donde la tendencia mayoritaria de los ordenamientos jurídicos, ha sido la de presumir, que en presencia de varios sujetos en el extremo pasivo de la obligación, estos se han obligado solidariamente, con lo que se ha planteado una decadencia del principio de la división de la deuda y el fortalecimiento de la presunción de solidaridad.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.18601/16923960.v16n1.01",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv2v88d5p.10",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv2v88d5p.10",
+                "title": "MANIFIESTO.",
+                "publicationDate": "2021-07-01",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Por una condonación de la deuda pública externa de América Latina",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctv2v88d5p.10",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.51302/rcyt.2024.20237",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.51302/rcyt.2024.20237",
+                "title": "La contabilidad como medio de prueba para acreditar la prescripción de la renta presunta que se deriva del registro de una deuda inexistente",
+                "publicationDate": "2024-01-18",
+                "workType": "journal-article",
+                "authors": [
+                  "Luis A. Malvárez Pascual"
+                ],
+                "source": "Revista de Contabilidad y Tributación. CEF",
+                "abstract": "En el presente trabajo se analizan las consecuencias de la aplicación de la presunción que permite derivar una renta del descubrimiento del registro contable de una deuda inexistente. En particular, se analiza la reciente jurisprudencia que ha considerado que la contabilización no controvertida de dicha deuda en un periodo prescrito es un medio de prueba válido para que el contribuyente pueda demostrar que la renta presunta se debe imputar también a dicho periodo prescrito.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.51302/rcyt.2024.20237",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.35537/10915/169070",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.35537/10915/169070",
+                "title": "Plan de negocio para la creación de una división especializada en limpieza química industrial dentro de una empresa ya consolidada",
+                "publicationDate": "2024-08-26",
+                "workType": "dissertation",
+                "authors": [
+                  "Carlos Bravo"
+                ],
+                "source": null,
+                "abstract": "En las plantas industriales, tanto en su fase de puesta en marcha como en su mantenimiento regular, es común el someterlas a procesos de limpieza. Estas instalaciones pueden acumular una amplia variedad de residuos, como ser incrustaciones, óxidos, grasa, aceite, sedimentos e incluso depósitos metálicos. Estas acumulaciones tienen un impacto significativo en la eficiencia del proceso industrial y, en algunos casos, pueden ocasionar obstrucciones o fallas en los equipos, lo que conlleva a considerables pérdidas económicas para las compañías. Existe una gran oferta en el mercado para limpiezas industriales convencionales como lo son todos los tipos de limpiezas mecánicas, que también son las más utilizadas, por una cuestión de costos y simplicidad. Sin embargo, cuando la ingeniería del sistema o la suciedad del equipo/planta industrial no permiten aplicar estos métodos convencionales es cuando da lugar a servicios especializados de limpieza química, capaz de eliminar los contaminantes sin comprometer la integridad de las unidades. El primer paso para aplicar una limpieza química en un equipo, línea o planta completa consiste en identificar el tipo de residuo que se quiere eliminar. L",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.35537/10915/169070",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "Existe una correlación negativa entre la deuda de compresión y la probabilidad de reutilización de un teorema.",
+            "searchedAt": "2026-12-05T02:30:09.110Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.2307/j.ctvc5pc9g.6",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctvc5pc9g.6",
+                "title": "Correlación y regresión",
+                "publicationDate": "2018-01-19",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Análisis exploratoria de datos",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctvc5pc9g.6",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.37001/ripem.v14i5.3772",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.37001/ripem.v14i5.3772",
+                "title": "Evaluación de la correlación entre los ingresos y las horas de trabajo de una recolectora de materiales reciclables: Percepciones desde el punto de vista de la participante",
+                "publicationDate": "2024-12-20",
+                "workType": "journal-article",
+                "authors": [
+                  "Márcio Alexandre do Nascimento Chagas",
+                  "Carlos Eduardo Rocha dos Santos"
+                ],
+                "source": "Revista Internacional de Pesquisa em Educação Matemática",
+                "abstract": "El texto es un extracto de una tesis doctoral que estudia a una recolectora de material reciclable desde la perspectiva de la regresión lineal y nos ayuda a comprender el impacto financiero que puede causar su uso por parte de los recolectores de material reciclable en el interior de São Paulo y cómo esto promueve la concienciación. La investigación tiene como objetivo estimar la relación entre los ingresos de una recolectora participante y su jornada laboral. El estudio se realizó en tres etapas: base teórica, intervención y discusión, y análisis de datos. El modelo matemático propuesto tiene como objetivo estimar la relación entre los ingresos de la recolectora y su jornada laboral, con la propuesta de incentivos para decisiones que atiendan las expectativas de estos profesionales. La investigación busca contribuir a la búsqueda y difusión de soluciones para fomentar la inclusión y mejorar la calidad de vida de los recolectores, promoviendo transformaciones sociales significativas.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.37001/ripem.v14i5.3772",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.7764/tesisuc/ing/16916",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.7764/tesisuc/ing/16916",
+                "title": "Estudio de la interacción entre plastificantes y polímeros formadores de una película comestible mediante la correlación entre sus parámetros espectroscópicos y mecánicos",
+                "publicationDate": "2023-03-13",
+                "workType": "dissertation",
+                "authors": [
+                  "Francisco Javier Palma Gavilán"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.7764/tesisuc/ing/16916",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv2v88d5p.8",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv2v88d5p.8",
+                "title": "ENTRE LA ÉTICA DOMINANTE Y LA MORALIDAD EMERGENTE",
+                "publicationDate": "2021-07-01",
+                "workType": "book-chapter",
+                "authors": [
+                  "Yamandú Acosta"
+                ],
+                "source": "Por una condonación de la deuda pública externa de América Latina",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctv2v88d5p.8",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv2v88d5p.10",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv2v88d5p.10",
+                "title": "MANIFIESTO.",
+                "publicationDate": "2021-07-01",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Por una condonación de la deuda pública externa de América Latina",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctv2v88d5p.10",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "Los agentes de IA de OpenAI generan teoremas que pueden compararse en términos de compresión con los de humanos.",
+            "searchedAt": "2026-12-05T02:30:34.283Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.14201/gredos.137152",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.14201/gredos.137152",
+                "title": "Análisis de factores sociodemográficos que pueden influir en el lugar de fallecimiento de los pacientes con cáncer, en la provincia de Salamanca, durante el periodo 1998-2008",
+                "publicationDate": "2019-07-24",
+                "workType": "dissertation",
+                "authors": [
+                  "Nerea Sánchez Sánchez"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.14201/gredos.137152",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.14198/doxa2020.43.14",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.14198/doxa2020.43.14",
+                "title": "Justicia distributiva y costos de crianza: ¿pueden los progenitores trasladar a la sociedad algunos de los costos que generan sus hijos?",
+                "publicationDate": "2020-06-01",
+                "workType": "journal-article",
+                "authors": [
+                  "María Valentina Huais"
+                ],
+                "source": "Doxa. Cuadernos de Filosofía del Derecho",
+                "abstract": "La justicia parental procura determinar si los costos que surgen tras el nacimiento de un niño deben ser internalizados en su totalidad por los progenitores o si, por el contrario, es posible que algunos de ellos sean socializados. La respuesta a este interrogante, permite evaluar si aquellas políticas públicas que implican trasladar algunos de estos costos a la sociedad se encuentran justificadas o no. Así, el presente trabajo pretende reconstruir y analizar los argumentos que se han desarrollado a favor y en contra de la socialización de los costos de crianza. Dentro de los primeros, se exponen los que parten de consideraciones propias de la justicia distributiva, como los que lo hacen de la noción de autonomía. Dentro de los segundos, se presenta el argumento que se enmarca en la igualdad de recursos de Dworkin. Finalmente, se ofrece un argumento adicional que procura ser un aporte al debate hasta ahora desarrollado.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.14198/doxa2020.43.14",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.32457/marcone-lopresti-esp2025112",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.32457/marcone-lopresti-esp2025112",
+                "title": "¿Por qué los humanos que utilizamos la IA necesitamos a Tomás de Aquino y Aristóteles?",
+                "publicationDate": "2025-12-15",
+                "workType": "report",
+                "authors": [
+                  "Rodolfo Marcone-Lo Presti"
+                ],
+                "source": null,
+                "abstract": "Vivimos deslumbrados por la elocuencia sintética. La irrupción de los Grandes Modelos de Lenguaje (LLM) ha transformado nuestra interacción con la información de una manera radical. Sin embargo, mientras celebramos la capacidad de estas máquinas algorítmicas para procesar datos, estamos olvidando peligrosamente la capacidad humana para procesar la verdad, esto lo viene denunciando Byung Chul Han desde hace años. Ante la marea de algoritmos probabilísticos que dan vida a la IA, la filosofía no es un adorno del pasado. Es el sistema operativo crítico de la mente humana, especialmente algunos principios metafísicos nacidos de la lógica. Es fundamental partir de una premisa ontológica: la Inteligencia Artificial no conoce el \"ser\", sólo la estadística. Los modelos de lenguaje son esencialmente matemáticos, carecen de lo que la escolástica llamaba intencionalidad. No tienen un compromiso intrínseco con la realidad, con la realidad dada, tal como la conocemos los seres humanos, sino con la probabilidad del siguiente \"token\". Son los LLM usando la analogía: espejos que reflejan los datos de su entrenamiento, heredando sesgos y siendo susceptibles a la manipulación. Ante un interlocutor qu",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.32457/marcone-lopresti-esp2025112",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.12795/9788447232727",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.12795/9788447232727",
+                "title": "Toma de decisiones éticas en los Trabajos de Fin de Estudios con participantes humanos en Psicología",
+                "publicationDate": "2026",
+                "workType": "edited-book",
+                "authors": [
+                  "María Luisa Avargues Navarro"
+                ],
+                "source": null,
+                "abstract": "Esta obra aborda las principales cuestiones que se deben tener en cuenta en la ética de la investigación aplicada específicamente a los Trabajos de Fin de Estudios (TFE). Su propósito fundamental es servir de guía y orientar en su elaboración y tutorización desde la detección inicial de las necesidades formativas del lector o cuestiones que le preocupan, pasando por las distintas fases de desarrollo de un TFE y garantizando en todo momento el cumplimiento de los principios y estándares de investigación con seres humanos. El documento resalta que la ética debe guiar la elección del tema, la formulación de objetivos y la definición precisa de la población objeto de estudio, estableciendo criterios de inclusión y exclusión éticamente justificados. Un pilar central del desarrollo del trabajo es el proceso de reclutamiento, donde se ofrecen pautas críticas para evitar influencias indebidas o presiones sobre los participantes, prestando especial atención a los desafíos del reclutamiento online y la participación de estudiantes universitarios. La autonomía del participante se garantiza mediante el consentimiento informado, del cual se detallan sus requisitos de validez, los tipos existent",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.12795/9788447232727",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/jj.11102929.5",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/jj.11102929.5",
+                "title": "Los diferentes supuestos en los que pueden concurrir los complejos efectos subrogatorios:",
+                "publicationDate": "2023-10-30",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "La subrogación de los trabajadores en la transmisión de empresas.",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/jj.11102929.5",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "396ef690b603fb050c03",
@@ -38,7 +391,381 @@
         "ciencia"
       ],
       "status": "new",
-      "priorityScore": 75
+      "priorityScore": 75,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-05T02:29:35.166Z",
+        "research": {
+          "summary": "El artículo propone un cambio de paradigma en la alineación de la IA, pasando de verla como un objetivo fijo a un proceso continuo, limitado por recursos y con múltiples partes interesadas. Los autores argumentan que la alineación de sistemas de propósito general es inherentemente imperfecta debido a incompatibilidades fundamentales derivadas de resultados de elección social y modelos de entrenamiento repetido. Dado que es imposible satisfacer todas las propiedades deseables simultáneamente, el desafío central no es solo la alineación, sino la gestión de compensaciones (trade-offs) y la gobernanza de qué propiedades preservar. Se sugiere que la seguridad de la IA no puede depender únicamente de la alineación, sino de mecanismos de seguridad a nivel de sistema.",
+          "research_questions": [
+            "¿Por qué es teóricamente imposible satisfacer todas las propiedades deseables en un proceso de alineación de IA multi-stakeholder?",
+            "¿Qué propiedades de la alineación deben sacrificarse para mantener la funcionalidad en sistemas de propósito general?",
+            "¿Cómo pueden los mecanismos de seguridad a nivel de sistema compensar los fallos inevitables en la alineación?"
+          ],
+          "claims_to_verify": [
+            "Los resultados de la elección social y los modelos de entrenamiento repetido demuestran incompatibilidades fundamentales en la alineación.",
+            "La alineación de la IA es un proceso de interacción, adaptación y revisión, no un objetivo fijo.",
+            "No existe un proceso de alineación que pueda satisfacer todas las propiedades deseables simultáneamente bajo los modelos considerados.",
+            "La seguridad de la IA no puede depender exclusivamente de la alineación debido a su naturaleza imperfecta."
+          ],
+          "limitations": [
+            "El texto se corta al final del abstract, dejando incompleta la descripción de los cinco desafíos de investigación.",
+            "No se detallan explícitamente cuáles son las 'propiedades deseables' que entran en conflicto.",
+            "No se especifican los modelos exactos de elección social utilizados para derivar los resultados de imposibilidad."
+          ],
+          "suggested_angle": "Explorar la transición de la alineación de la IA como un problema técnico de optimización a un problema de gobernanza de compensaciones inevitables.",
+          "confidence": "high"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-05T02:32:38.582Z",
+        "status": "discovery_partial",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "Los resultados de la elección social y los modelos de entrenamiento repetido demuestran incompatibilidades fundamentales en la alineación.",
+            "searchedAt": "2026-12-05T02:31:07.053Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.1787/888934073189",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1787/888934073189",
+                "title": "Graphique 5.4. La alineación de los objetivos de los proyectos es menor en la mayoría de los socios para el desarrollo",
+                "publicationDate": "2019-12-10",
+                "workType": "component",
+                "authors": [],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.1787/888934073189",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv6gqx69.12",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv6gqx69.12",
+                "title": "COPARENTALIDAD:",
+                "publicationDate": "2018-10-10",
+                "workType": "book-chapter",
+                "authors": [
+                  "Cláudia Cinara Locateli"
+                ],
+                "source": "Derechos fundamentales de los menores",
+                "abstract": "",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.2307/j.ctv6gqx69.12",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv2zp4wcv.6",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv2zp4wcv.6",
+                "title": "LOS DERECHOS FUNDAMENTALES ECONÓMICOS EN EL ORDENAMIENTO JURÍDICO DE LA UNIÓN EUROPEA.",
+                "publicationDate": "2022-05-03",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Los derechos fundamentales económicos en el Estado social",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctv2zp4wcv.6",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv13vdfw5.6",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv13vdfw5.6",
+                "title": "De los derechos fundamentales en el contrato de trabajo:",
+                "publicationDate": "2013-12-30",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "La protección de los derechos fundamentales en el ámbito de la relación de trabajo en el ordenamiento jurídico español",
+                "abstract": "",
+                "citedByCount": 4,
+                "url": "https://doi.org/10.2307/j.ctv13vdfw5.6",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv2svjswq.6",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv2svjswq.6",
+                "title": "Los derechos fundamentales de los miembros de la Fuerza Pública en Colombia:",
+                "publicationDate": "2021-12-23",
+                "workType": "book-chapter",
+                "authors": [
+                  "Magdalena Correa Henao"
+                ],
+                "source": "Fundamentos de la democracia y derechos fundamentales de los miembros de la Fuerza Pública",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctv2svjswq.6",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "La alineación de la IA es un proceso de interacción, adaptación y revisión, no un objetivo fijo.",
+            "searchedAt": "2026-12-05T02:31:46.529Z",
+            "resultCount": 6,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 1
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.1157/13070502",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1157/13070502",
+                "title": "La anemia en la insuficiencia cardíaca. ¿Es un marcador de gravedad o un objetivo terapéutico?",
+                "publicationDate": "2005-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Eulalia Roig"
+                ],
+                "source": "Revista Española de Cardiología",
+                "abstract": "",
+                "citedByCount": 5,
+                "url": "https://doi.org/10.1157/13070502",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.33064/xpacial.v1i2.4604",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.33064/xpacial.v1i2.4604",
+                "title": "La Creatividad es un Proceso",
+                "publicationDate": "2023-08-21",
+                "workType": "journal-article",
+                "authors": [
+                  "Naomi del Carmen Fukaya Martínez"
+                ],
+                "source": "XPACIAL",
+                "abstract": "Naomi Fukaya es una estudiante de Diseño de Moda que desafía los proyectos convencionales. A través de su experiencia en una materia de marroquinería y accesorios, comparte su proceso de diseño de un bolso de piel único y contemporáneo. Explora qué hace creativa a Naomi mientras fusiona funcionalidad, estética y simbolismo en un diseño que alude a la nostalgia japonesa.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.33064/xpacial.v1i2.4604",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.64628/aao.c7x45ucg7",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.64628/aao.c7x45ucg7",
+                "title": "La UE exige reducir un 90 % las emisiones de camiones y autobuses para 2040: ¿es un objetivo viable?",
+                "publicationDate": "2024-09-26",
+                "workType": "posted-content",
+                "authors": [
+                  "Jaime Gallego"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.64628/aao.c7x45ucg7",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.7764/tesisuc/psi/21584",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.7764/tesisuc/psi/21584",
+                "title": "Manifestaciones de la mentalización en la interacción paciente-terapeuta durante un proceso psicoterapéutico y su relación con el cambio.",
+                "publicationDate": "2023-03-07",
+                "workType": "dissertation",
+                "authors": [
+                  "Cecilia Juanita de la Cerda Paolinelli"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.7764/tesisuc/psi/21584",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.65234/interaccion.147",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.65234/interaccion.147",
+                "title": "Reimaginando la agencia de datos en sistemas agénticos: Un modelo triádico HAD para la interacción humano-datos en arquitecturas de agentes IA",
+                "publicationDate": "2026-09-29",
+                "workType": "journal-article",
+                "authors": [
+                  "Iván Durango",
+                  "José A. Gallud",
+                  "Víctor M. R. Penichet"
+                ],
+                "source": "Revista de la Asociación Interacción Persona Ordenador (AIPO)",
+                "abstract": "Los agentes autónomos de IA están transformando la relación de las personas con sus datos, actuando como intermediarios que perciben, razonan y operan sobre la información con supervisión humana limitada. Este artículo investiga la convergencia de los principios de Interacción Humano-Datos (HDI) y las arquitecturas modernas de agentes IA, tomando como referencia el Agent Development Kit (ADK) de Google. A partir de los fundamentos de HDI —legibilidad, agencia y negociabilidad— introducimos un modelo triádico Humano-Agente-Datos (HAD) que captura los desafíos de las experiencias de datos mediadas por agentes. El análisis expone tensiones entre autonomía y control, transparencia y eficiencia de delegación, y gobernanza individual frente a colectiva. Traducimos estas ideas en siete principios de diseño centrados en el usuario y un conjunto de extensiones arquitectónicas para ADK (delegación graduada, responsabilidad epistémica y permisos negociables), y discutimos sus implicaciones para el RGPD, el AI Act y la ENIA 2.0. Se incluye un escenario ilustrativo, una comparativa de plataformas y un protocolo de evaluación piloto con usuarios que operacionaliza las métricas de legibilidad y p",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.65234/interaccion.147",
+                "primaryField": null
+              },
+              {
+                "recordId": "europepmc:36645645",
+                "provider": "Europe PMC",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1007/s40368-022-00771-1",
+                "title": "Scientific Abstracts of the 16th Congress of the European Academy of Paediatric Dentistry (EAPD), Lisbon, Portugal, June 15-18, 2022.",
+                "publicationDate": "2023-01-16",
+                "workType": null,
+                "authors": [],
+                "source": "European archives of paediatric dentistry : official journal of the European Academy of Paediatric Dentistry",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.1007/s40368-022-00771-1",
+                "primaryField": "Biomedicina"
+              }
+            ]
+          },
+          {
+            "claim": "No existe un proceso de alineación que pueda satisfacer todas las propiedades deseables simultáneamente bajo los modelos considerados.",
+            "searchedAt": "2026-12-05T02:32:14.298Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.18601/16578651.n19.04",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.18601/16578651.n19.04",
+                "title": "La preocupación por la naturaleza, ¿un proceso natural para la política pública? Cómo promover que los temas vinculados con el desarrollo sostenible sean considerados en las agendas ambientales de las ciudades",
+                "publicationDate": "2016-11-30",
+                "workType": "journal-article",
+                "authors": [
+                  "María de los Ángeles Barrionuevo Mora"
+                ],
+                "source": "OPERA",
+                "abstract": "Ecuador es un país líder a nivel mundial por el reconocimiento de los derechos de la naturaleza y de la ciudad en su Constitución. Dado que Quito, su capital, se ha posicionado como uno de los pocos municipios que a nivel mundial han logrado acreditarse por cumplir compromisos internacionales en temas de cambio climático, se convierte en un caso relevante de estudio. A partir de la experiencia de este municipio se pretende identificar los principales factores que influyen para que un gobierno local asuma una agenda ambiental que procure la sostenibilidad. Aunque los contextos nacional e internacional intervienen para posicionar estos temas, factores como el liderazgo, la influencia de redes internacionales, el nivel de especialización del aparato burocrático y la normatividad local han permitido promover los temas vinculados con el desarrollo sostenible a nivel local y así visibilizar a las ciudades como actores relevantes para la procura de un modelo de sostenibilidad.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.18601/16578651.n19.04",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.24275/uami.6969z0838",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24275/uami.6969z0838",
+                "title": "Influencia de las propiedades fisicoquímicas sobre el proceso de electronucleación de metales sobre substratos de diferente naturaleza (superficie mono y policristalinas): Desarrollo de modelos teóricos que describen la formación y crecimiento de núcleos metálicos que involucran las transiciones de nucleación 2D-2D y 2D-3D",
+                "publicationDate": "2020-06-17",
+                "workType": "dissertation",
+                "authors": [
+                  "Manuel Eduardo Palomar Pardavé"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24275/uami.6969z0838",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.24275/uama.128.10416",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24275/uama.128.10416",
+                "title": "Propiedades electrónicas del vanadio y niobio bajo presión hidrostática",
+                "publicationDate": "2023-11-27",
+                "workType": "book-chapter",
+                "authors": [
+                  "Gabriel Flores Hernández",
+                  "Alberto Rubio Ponce"
+                ],
+                "source": "Avances de las mujeres en las ciencias, las humanidades y todas las disciplinas. Libro científico I 2023",
+                "abstract": "En el presente trabajo, hemos estudiado las propiedades estructurales y electrónicas del V y el Nb bajo presión hidrostática, asumiendo la estructura BCC, así como cinco estructuras hipotéticas FCC, SC, HCP, R3m y A15, para presiones hasta 300 GPa. Los cálculos se realizaron mediante el método de ondas planas aumentadas linealizadas con potencial completo (FLAPW), implementada en el código WIEN2k y la aproximación de gradiente generalizado (GGA) para la energía de intercambio-correlación. Los resultados de energía total fueron ajustados a la ecuación de estado de tercer orden de Birch-Murnaghan.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24275/uama.128.10416",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.35588/gpt.v14i41.5069",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.35588/gpt.v14i41.5069",
+                "title": "Análisis comparativo de las ventajas y desventajas de los criterios considerados por los modelos de vigilancia tecnológica",
+                "publicationDate": "2021-08-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Mauricio Ardiles-Briones",
+                  "Jhon Zartha-Sossa"
+                ],
+                "source": "Revista Gestión de las Personas y Tecnología",
+                "abstract": "El presente artículo presenta un análisis comparativo entre las ventajas y desventajas de los distintos criterios considerados por los modelos de vigilancia tecnológica. Para este objetivo se describen algunos modelos de vigilancia tecnológica, para posteriormente analizar los principales criterios usados en las diversas fases de esta metodología. Este análisis permitirá simplificar la toma de decisiones respecto de que modelo adoptar para la incorporación de una metodología de vigilancia tecnológica en las organizaciones. Como resultado se exponen diversas características que las organizaciones deben considerar para utilizar de forma efectiva un modelo de vigilancia tecnológica.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.35588/gpt.v14i41.5069",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.5209/rev_cjes.2015.v23.49356",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.5209/rev_cjes.2015.v23.49356",
+                "title": "\"Todas las voces que me hablan simultáneamente\": Anzaldúa’s Voice from the Borderlands",
+                "publicationDate": "2015-07-20",
+                "workType": "journal-article",
+                "authors": [
+                  "Patrícia Alves Lobo"
+                ],
+                "source": "Complutense Journal of English Studies",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5209/rev_cjes.2015.v23.49356",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "087df1c4a874ab49fb67",
@@ -57,7 +784,362 @@
         "ciencia"
       ],
       "status": "new",
-      "priorityScore": 75
+      "priorityScore": 75,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-05T02:29:45.735Z",
+        "research": {
+          "summary": "Tencent presenta SkillTide, un sistema diseñado para gestionar agentes de modelos de lenguaje de gran tamaño (LLM) en plataformas de aprendizaje automático empresariales. El sistema aborda la necesidad de evolucionar las 'habilidades' del agente (procedimientos de tareas reutilizables) ante cambios en herramientas y requisitos de producción. SkillTide soluciona tres problemas críticos: la retroalimentación fragmentada y no etiquetada mediante la construcción de casos basada en evidencia; las ediciones de habilidades sin alcance definido mediante una evolución gobernada que estandariza estructuras y aplica correcciones localizadas; y la degradación de los conjuntos de evaluación mediante una evaluación continua que utiliza tareas de solo lectura actualizadas.",
+          "research_questions": [
+            "¿Cómo puede un agente de LLM adaptar sus habilidades de forma continua en un entorno de producción con retroalimentación fragmentada y no etiquetada?",
+            "¿De qué manera la evolución gobernada de habilidades puede mitigar los riesgos de ediciones de habilidades sin alcance definido?",
+            "¿Cómo afecta la implementación de evaluación continua a la gestión de conjuntos de evaluación que decaen y no pueden ser replicados?"
+          ],
+          "claims_to_verify": [
+            "SkillTide permite la evolución de habilidades de agentes de LLM a partir de la retroalimentación de producción.",
+            "La construcción de casos basada en evidencia permite recuperar límites de tareas y juzgar su finalización mediante registros de ejecución.",
+            "La evolución gobernada estandariza la estructura de las habilidades y atribuye discrepancias a causas específicas para aplicar correcciones localizadas.",
+            "La evaluación continua permite retransmitir tareas de solo lectura contra conjuntos de evaluación actualizados."
+          ],
+          "limitations": [
+            "El extracto no proporciona datos cuantitativos sobre la mejora del rendimiento de SkillTide frente a métodos existentes.",
+            "No se detallan los recursos computacionales o la infraestructura específica necesaria para la ejecución de la evaluación continua.",
+            "El texto se corta al final del resumen, omitiendo detalles sobre la implementación completa de la evaluación continua."
+          ],
+          "suggested_angle": "La transición de la optimización de agentes de LLM en entornos controlados hacia la gestión de habilidades evolutivas en entornos de producción reales y dinámicos.",
+          "confidence": "high"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-05T02:34:22.405Z",
+        "status": "discovery_partial",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "SkillTide permite la evolución de habilidades de agentes de LLM a partir de la retroalimentación de producción.",
+            "searchedAt": "2026-12-05T02:32:38.582Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.35869/11093/9898",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.35869/11093/9898",
+                "title": "Análisis de la evolución de la Inteligencia Artificial en la producción de efectos visuales hasta 2024",
+                "publicationDate": "2025-08-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Luis Emilio Fernandez Santiago"
+                ],
+                "source": null,
+                "abstract": "Los efectos visuales acompañan a la cinematografía desde sus inicios e incorporan las tecnologías que han ido surgiendo a lo largo de estos años. La inteligencia artificial generativa, con su capacidad de producir imágenes, también ha sido incluida como herramienta en los flujos de producción para VFX. Este estudio consulta a profesionales técnico-artísticos sénior sobre cómo afecta al sector la IA, incidiendo sobre calidad, tiempo, recursos, control, creación, formación, adaptación y verosimilitud.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.35869/11093/9898",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.20868/upm.thesis.55878",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.20868/upm.thesis.55878",
+                "title": "Sobre como la evolución permite transitar entre interacciones ecológicas: un modelo de dinámica de poblaciones unificado",
+                "publicationDate": "2019-09-16",
+                "workType": "dissertation",
+                "authors": [
+                  "Luciano Stucchi Portocarrero"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.20868/upm.thesis.55878",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.4995/thesis/10251/130211",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.4995/thesis/10251/130211",
+                "title": "Desarrollo de catalizadores heterogéneos para la producción de metano a partir de la hidrogenación selectiva de CO2",
+                "publicationDate": "2019-11-04",
+                "workType": "dissertation",
+                "authors": [
+                  "Cristina Cerda Moreno"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.4995/thesis/10251/130211",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.24275/uami.9z902z89q",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24275/uami.9z902z89q",
+                "title": "Producción y reproducción de la zona oriente de la zona metropolitana de la Ciudad de México: una mirada de la urbanización popular a partir de la antropología",
+                "publicationDate": "2020-10-15",
+                "workType": "dissertation",
+                "authors": [
+                  "Hugo Soto Escutia"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24275/uami.9z902z89q",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv2vdbtww.9",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv2vdbtww.9",
+                "title": "LA MADUREZ DE LEAN CONSTRUCTION EN LA GESTIÓN DE PRODUCCIÓN DE PROYECTOS DE CONSTRUCCIÓN",
+                "publicationDate": "2021-08-28",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Modelo sistémico de evolución de Lean Construction, SLC-Emodel",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctv2vdbtww.9",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "La construcción de casos basada en evidencia permite recuperar límites de tareas y juzgar su finalización mediante registros de ejecución.",
+            "searchedAt": "2026-12-05T02:33:04.815Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.35537/10915/175347",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.35537/10915/175347",
+                "title": "Metodología basada en modelos en tiempo de ejecución para la construcción y operación de sistemas autoconscientes de Internet de las Cosas",
+                "publicationDate": "2024-12-26",
+                "workType": "dissertation",
+                "authors": [
+                  "Lenin Xavier Erazo Garzón"
+                ],
+                "source": null,
+                "abstract": "El Internet de las Cosas (IoT) es una de las áreas de mayor crecimiento dentro de las tecnologías de información, debido a su incidencia técnica, social y económica en la sociedad, transformando favorablemente la forma en que vivimos y trabajamos. En la actualidad, uno de los desafíos más importantes para la comunidad científica y la industria es el desarrollo de software para sistemas IoT, ya que se caracterizan por ser altamente distribuidos, heterogéneos y dinámicos, siendo complejo identificar todos los requisitos del sistema en la etapa de desarrollo. Además, las metodologías y herramientas de ingeniería de software tradicionales han demostrado ser poco efectivas y productivas para afrontar las características intrínsecas de estos sistemas y, en particular el dinamismo y la incertidumbre asociados a los mismos. En sí, estos enfoques y herramientas se limitan a gestionar la evolución de los sistemas en tiempo de diseño, dejando de lado el tiempo de ejecución. Asimismo, se centran en los detalles de implementación (programación a bajo nivel) en lugar del dominio del problema, volviéndose una tarea compleja y tediosa el desarrollo de software para sistemas IoT. Un enfoque apropia",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.35537/10915/175347",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.1016/j.rmo.2017.06.001",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1016/j.rmo.2017.06.001",
+                "title": "Casos clínicos y su contribución en la ortodoncia basada en la evidencia",
+                "publicationDate": "2017-04",
+                "workType": "journal-article",
+                "authors": [
+                  "César Augusto Esquivel Chirino"
+                ],
+                "source": "Revista Mexicana de Ortodoncia",
+                "abstract": "",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.1016/j.rmo.2017.06.001",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.1016/s1130-8621(02)73749-2",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1016/s1130-8621(02)73749-2",
+                "title": "La investigación en el currículum de enfermería. Grado de influencia y límites de la enfermería basada en la evidencia",
+                "publicationDate": "2002-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Eva Fernández Lamelas"
+                ],
+                "source": "Enfermería Clínica",
+                "abstract": "",
+                "citedByCount": 3,
+                "url": "https://doi.org/10.1016/s1130-8621(02)73749-2",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.1016/s1695-4033(01)77715-6",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1016/s1695-4033(01)77715-6",
+                "title": "De la medicina basada en la evidencia a la evidencia basada en la medicina",
+                "publicationDate": "2001",
+                "workType": "journal-article",
+                "authors": [
+                  "J. González de Dios"
+                ],
+                "source": "Anales de Pediatría",
+                "abstract": "",
+                "citedByCount": 21,
+                "url": "https://doi.org/10.1016/s1695-4033(01)77715-6",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.24054/01204211.v2.n2.2015.1704",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24054/01204211.v2.n2.2015.1704",
+                "title": "FORMA Y FUNCIÓN EN CASOS CLÍNICOS: Un Reto de la Práctica Basada en Evidencia",
+                "publicationDate": "2015-11-11",
+                "workType": "journal-article",
+                "authors": [
+                  "Diana Grandi De Trepat"
+                ],
+                "source": "REVISTA CIENTÍFICA SIGNOS FÓNICOS",
+                "abstract": "CONFERENCIA DIANA GRANDI",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24054/01204211.v2.n2.2015.1704",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "La evolución gobernada estandariza la estructura de las habilidades y atribuye discrepancias a causas específicas para aplicar correcciones localizadas.",
+            "searchedAt": "2026-12-05T02:33:38.528Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.5565/rev/enrahonar.720",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.5565/rev/enrahonar.720",
+                "title": "Magí CADEVALL, La estructura de la teoría de la evolución",
+                "publicationDate": "1993-03-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Anna Estany"
+                ],
+                "source": "Enrahonar. An international journal of theoretical and practical reason",
+                "abstract": "No hi ha abstract.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5565/rev/enrahonar.720",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.1787/81b4e6c0-es",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1787/81b4e6c0-es",
+                "title": "Nuevas habilidades para la economía digital",
+                "publicationDate": "2019-04-15",
+                "workType": "report",
+                "authors": [],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.1787/81b4e6c0-es",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.15366/didacticas2012.6.005",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.15366/didacticas2012.6.005",
+                "title": "PROPUESTA METODOLÓGICA Y DE CONTENIDOS PARA LA ENSEÑANZA DE LAS CIENCIAS EXPERIMENTALES EN LAS PRIMERAS ETAPAS DE LA EDUCACIÓN",
+                "publicationDate": "2017-05-08",
+                "workType": "journal-article",
+                "authors": [
+                  "Santiago Atrio Cerezo"
+                ],
+                "source": "Didácticas Específicas",
+                "abstract": "La Ciencia está poco valorada socialmente y el tiempo de dedicación a su estudio en las escuelas no deja de decrecer. Con esta situación, el presente trabajo presenta una propuesta de contenidos para la formación de los futuros docentes de Ciencias Experimentales en las Facultades de Educación. Desde un meticuloso estudio del estado de la cuestión, se adentra en la exposición de los contenidos que propone sean impartidos al futuro profesorado de Educación Primaria en sus escasos créditos formativos universitarios. A continuación se realiza una reflexión sobre la propuesta metodológica, que se centra en la reutilización del método científico, la evaluación y calificación en esta disciplina. El artículo es una toma de postura personal sobre la actual situación de la enseñanza científica de los futuros docentes, presentando un esquema global de su forma de entender los procesos de enseñanza aprendizaje de las Ciencias Experimentales. Constituye un resumen del punto de vista personal del autor sobre la enseñanza de las Ciencias Experimentales en los centros de formación del profesorado, esbozando, cada uno de los epígrafes, futuros desarrollos.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.15366/didacticas2012.6.005",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.5211/9788492751563.ch6",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.5211/9788492751563.ch6",
+                "title": "La desigual marcha de las economías posyugoslavas: causas y posible evolución",
+                "publicationDate": "2011-03-24",
+                "workType": "book-chapter",
+                "authors": [
+                  "Gabriel Flores"
+                ],
+                "source": "Balcanes",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5211/9788492751563.ch6",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv1ddcx65.8",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv1ddcx65.8",
+                "title": "Evolución de la territorialidad de las organizaciones armadas",
+                "publicationDate": "2017-08-28",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "La madurez para la paz. Evolución de la territorialidad y las estrategias en el conflicto armado colombiano",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctv1ddcx65.8",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "52142e77b878dee970a9",
