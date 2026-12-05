@@ -39,6 +39,18 @@ jobs:
         run: npm run smoke:providers
       - name: Recopilar novedades académicas y editoriales
         run: npm run collect
+      - name: Persistir inmediatamente los candidatos recopilados
+        if: always()
+        run: |
+          if git diff --quiet -- content/inbox.json content/collector-state.json; then
+            echo "No hay cambios de recopilación para guardar."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/inbox.json content/collector-state.json
+          git commit -m "chore(editorial): persistir candidatos recopilados"
+          git push
       - name: Analizar candidatos con Cloudflare Workers AI
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -47,8 +59,10 @@ jobs:
           CHINT_AI_MAX_ITEMS: "1"
           CHINT_AI_MAX_TOKENS: "900"
         run: npm run research
+        continue-on-error: true
       - name: Descubrir literatura relacionada con las afirmaciones
         run: npm run verify:claims
+        continue-on-error: true
       - name: Redactar borradores con evidencia aprobada
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -57,7 +71,9 @@ jobs:
           CHINT_DRAFT_MAX_ITEMS: "1"
           CHINT_DRAFT_MAX_TOKENS: "1200"
         run: npm run draft
+        continue-on-error: true
       - name: Guardar bandeja de investigación
+        if: always()
         run: |
           if git diff --quiet -- content/inbox.json content/collector-state.json content/drafts.json; then
             echo "No hay cambios nuevos para guardar."
