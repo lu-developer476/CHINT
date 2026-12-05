@@ -116,3 +116,28 @@ test('purges persisted future-dated candidates and releases their processed stat
   assert.deepEqual(result.retained.map(item => item.id), ['recent', 'undated']);
   assert.deepEqual(Object.keys(processed), ['recent']);
 });
+
+
+const { hasProviderFailures, successfulProviderCount, parseRetryAfter } = require('../scripts/verify-claims');
+test('accepts evidence discovery when two independent providers succeed', () => {
+  const checks = [{ providers: {
+    OpenAlex: { status: 'error', message: 'HTTP 429' },
+    Crossref: { status: 'success', resultCount: 3 },
+    'Europe PMC': { status: 'success', resultCount: 2 }
+  } }];
+  assert.equal(successfulProviderCount(checks[0].providers), 2);
+  assert.equal(hasProviderFailures(checks), false);
+});
+test('keeps discovery retryable when fewer than two providers succeed', () => {
+  const checks = [{ providers: {
+    OpenAlex: { status: 'error', message: 'HTTP 429' },
+    Crossref: { status: 'success', resultCount: 1 },
+    'Europe PMC': { status: 'error', message: 'HTTP 503' }
+  } }];
+  assert.equal(hasProviderFailures(checks), true);
+});
+test('parses Retry-After as seconds and as an HTTP date', () => {
+  assert.equal(parseRetryAfter('3', 1000), 3000);
+  assert.equal(parseRetryAfter('Thu, 01 Jan 1970 00:00:05 GMT', 1000), 4000);
+  assert.equal(parseRetryAfter(null, 1000), null);
+});
