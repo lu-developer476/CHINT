@@ -1,0 +1,67 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const { eligibleEvidence, validateDraft } = require('../scripts/draft-article');
+const { slugify, estimateReadingMinutes } = require('../scripts/create-editorial-proposals');
+
+function candidate(overrides = {}) {
+  return {
+    publishedAt: new Date().toISOString(),
+    evidenceDiscovery: {
+      status: 'discovery_only',
+      checks: [{
+        providers: {
+          OpenAlex: { status: 'success' },
+          Crossref: { status: 'success' },
+          'Europe PMC': { status: 'success' }
+        },
+        records: [
+          { recordId: 'openalex:1', provider: 'OpenAlex', title: 'Research A', url: 'https://example.org/a' },
+          { recordId: 'crossref:2', provider: 'Crossref', title: 'Research B', url: 'https://example.org/b' }
+        ]
+      }]
+    },
+    ...overrides
+  };
+}
+
+test('eligibleEvidence accepts recent discovery with two independent providers', () => {
+  assert.equal(eligibleEvidence(candidate()).length, 2);
+});
+
+test('eligibleEvidence rejects future-dated and stale candidates', () => {
+  assert.equal(eligibleEvidence(candidate({ publishedAt: new Date(Date.now() + 2 * 86400000).toISOString() })).length, 0);
+  assert.equal(eligibleEvidence(candidate({ publishedAt: new Date(Date.now() - 9 * 86400000).toISOString() })).length, 0);
+});
+
+test('eligibleEvidence rejects incomplete provider checks and single-provider results', () => {
+  const failed = candidate();
+  failed.evidenceDiscovery.checks[0].providers.Crossref.status = 'error';
+  assert.equal(eligibleEvidence(failed).length, 0);
+
+  const singleProvider = candidate();
+  singleProvider.evidenceDiscovery.checks[0].records[1].provider = 'OpenAlex';
+  assert.equal(eligibleEvidence(singleProvider).length, 0);
+});
+
+test('validateDraft requires three sourced sections and two distinct references', () => {
+  const draft = {
+    title: 'A title',
+    dek: 'A dek',
+    summary: 'A summary',
+    category: 'ciencia',
+    sections: [
+      { heading: 'One', paragraph: 'A'.repeat(100), source_ids: ['openalex:1'] },
+      { heading: 'Two', paragraph: 'B'.repeat(100), source_ids: ['crossref:2'] },
+      { heading: 'Three', paragraph: 'C'.repeat(100), source_ids: ['openalex:1', 'crossref:2'] }
+    ],
+    conclusion: 'A conclusion'
+  };
+  const allowed = new Set(['openalex:1', 'crossref:2']);
+  assert.deepEqual(validateDraft(draft, allowed), []);
+  assert.ok(validateDraft({ ...draft, sections: draft.sections.slice(0, 2) }, allowed).length > 0);
+});
+
+test('proposal helpers produce stable slugs and sensible reading estimates', () => {
+  assert.equal(slugify('Ciencia y Tecnología: ¿Qué viene?'), 'ciencia-y-tecnologia-que-viene');
+  assert.equal(estimateReadingMinutes([{ heading: 'H', paragraphs: ['palabra '.repeat(250)] }]), 2);
+});
