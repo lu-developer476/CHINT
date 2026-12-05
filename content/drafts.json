@@ -1,101 +1,56 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T20:51:21.363Z",
+  "updatedAt": "2026-12-05T21:23:54.597Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
       "candidateTitle": "Knowledge compression and reuse in AI and human contributions to mathematics",
-      "generatedAt": "2026-12-05T20:39:26.998Z",
+      "generatedAt": "2026-12-05T21:23:39.153Z",
       "model": "@cf/google/gemma-4-26b-a4b-it",
-      "status": "rejected_insufficient_relevant_evidence",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
       "draft": {
-        "title": "Análisis de la compresión de conocimiento y la deuda técnica en la formalización matemática mediante IA",
-        "dek": "Un estudio sobre la biblioteca Mathlib (Lean) investiga cómo la estructura de los teoremas influye en su capacidad de ser reutilizados, introduciendo el concepto de deuda de compresión.",
-        "summary": "El presente borrador analiza la metodología de medición de la acumulación de conocimiento científico a través de la compresión de resultados matemáticos. Se examina la distinción entre la generación de teoremas por agentes de inteligencia artificial y la labor humana, enfocándose en la eficiencia de la estructura lógica y la reutilización de lemas en entornos de verificación formal.",
+        "title": "Análisis de la compresión de conocimiento y la reutilización en la matemática formal",
+        "dek": "Un estudio sobre la biblioteca Mathlib propone el concepto de 'deuda de compresión' para evaluar la utilidad de los resultados matemáticos generados por IA y humanos.",
+        "summary": "El trabajo investiga cómo la capacidad de comprimir y reutilizar el conocimiento determina la utilidad de los avances científicos. Mediante el uso de la biblioteca Mathlib en el asistente de pruebas Lean, los autores analizan la estructura de teoremas y lemas para proponer métricas de compresión y su impacto en la construcción de conocimiento acumulativo.",
         "category": "inteligencia-artificial",
         "sections": [
           {
             "heading": "Dimensiones de la compresión de conocimiento",
-            "paragraph": "La investigación propone un marco para evaluar la acumulación de saber científico mediante tres dimensiones: conceptual, técnica y deductiva. Este enfoque busca cuantificar cómo la información se sintetiza en sistemas formales. Aunque se discute la capacidad de los modelos de lenguaje para procesar datos, se advierte que estos operan bajo principios estadísticos y probabilísticos, careciendo de la intencionalidad ontológica que caracteriza el procesamiento humano de la verdad y la lógica formal. crossref:10.32457/marcone-lopresti-esp2025112",
+            "paragraph": "La investigación establece que la utilidad de los resultados científicos, incluidos los generados por agentes de IA, depende de su capacidad para ser reutilizados. Para cuantificar esto, el estudio define tres dimensiones de compresión de conocimiento: conceptual, técnica y deductiva. Estas dimensiones se aplican a los enunciados de problemas y pruebas dentro de Mathlib, la biblioteca principal del asistente de pruebas Lean, permitiendo un análisis basado en la estructura de definiciones y lemas nombrados.",
             "source_ids": [
-              "crossref:10.32457/marcone-lopresti-esp2025112"
+              "primary:b311bd5eaa2dd7230d1d"
             ]
           },
           {
             "heading": "El concepto de deuda de compresión",
-            "paragraph": "Un elemento central del estudio es la 'deuda de compresión', definida como la falta de división de una prueba en lemas nombrados que puedan ser reutilizados. Una alta deuda de compresión ocurre cuando un teorema se redacta de forma extensa sin descomponerse en componentes modulares. Este fenómeno es crítico en la construcción de bibliotecas matemáticas, ya que la estructura de la prueba determina la facilidad con la que otros investigadores o sistemas pueden construir nuevos conocimientos sobre bases ya establecidas. crossref:10.18601/16923960.v16n1.01",
+            "paragraph": "Un aporte central del documento es la definición de la 'deuda de compresión'. Este indicador mide la medida en que una prueba se redacta de forma extensa y completa en lugar de fragmentarse en lemas nombrados que puedan ser invocados posteriormente. El estudio sugiere que la falta de esta fragmentación dificulta la integración de los resultados en trabajos futuros, afectando la naturaleza acumulativa de la ciencia al no permitir una reutilización eficiente de los componentes lógicos.",
             "source_ids": [
-              "crossref:10.18601/16923960.v16n1.01"
+              "primary:b311bd5eaa2dd7230d1d"
             ]
           },
           {
             "heading": "Comparativa entre agentes de IA y contribuciones humanas",
-            "paragraph": "Al contrastar 192 teoremas generados por agentes de IA de OpenAI con proyectos liderados por humanos en Mathlib, se analiza la eficiencia de la reutilización. La hipótesis sugiere que una mayor deuda de compresión reduce la probabilidad de que un teorema sea utilizado como base para otros trabajos. No obstante, la capacidad de la IA para igualar la compresión humana sigue siendo objeto de estudio, considerando que los modelos actuales se basan en la predicción de tokens y no en una comprensión profunda de la realidad matemática. openalex:https://openalex.org/W2247554185",
+            "paragraph": "El análisis compara 192 teoremas principales escritos por agentes de IA de OpenAI con los teoremas de 51 proyectos liderados por humanos y el total de 156,127 teoremas de Mathlib. Los hallazgos indican que, independientemente del grupo de autores, existe una menor probabilidad de que otros investigadores construyan sobre un teorema si este presenta una mayor deuda de compresión. Esto plantea interrogantes sobre cómo la estructura de los resultados de la IA influye en su capacidad de integración científica.",
             "source_ids": [
-              "openalex:https://openalex.org/W2247554185"
+              "primary:b311bd5eaa2dd7230d1d"
             ]
           }
         ],
-        "conclusion": "El estudio identifica la deuda de compresión como un factor determinante en la utilidad de los teoremas matemáticos. Se establece una posible correlación negativa entre la falta de modularidad y la reutilización de resultados. Sin embargo, la distinción entre la capacidad estadística de la IA y la capacidad lógica humana permanece como un límite fundamental para la integración total de agentes autónomos en la producción científica rigurosa."
+        "conclusion": "El estudio identifica la deuda de compresión como un factor crítico que reduce la probabilidad de reutilización de teoremas matemáticos. Aunque el análisis proporciona una métrica basada en la estructura de Mathlib, la utilidad de los resultados de la IA en la ciencia acumulativa queda sujeta a su capacidad para comprimir conocimiento de manera efectiva mediante el uso de lemas reutilizables."
       },
       "references": [
         {
-          "recordId": "crossref:10.18601/16923960.v16n1.01",
-          "provider": "Crossref",
-          "openAlexId": null,
-          "doi": "https://doi.org/10.18601/16923960.v16n1.01",
-          "title": "La regla de la división de la deuda en el regimen civil y la presunción de solidaridad en materia mercantil",
-          "publicationDate": "2019-01-17",
-          "workType": "journal-article",
-          "authors": [
-            "David Namén Baquero"
-          ],
-          "source": "Revista e-mercatoria",
-          "abstract": "Uno de los aspectos más inquietantes en el derecho de las obligaciones, es el atañedero a las obligaciones con sujeto plural. De antaño, en presencia de varios deudores, se consolidó la regla general de la mancomunidad, es decir, el acreedor debía dirigirse contra cada uno de sus deudores para satisfacer el pago de la deuda. Excepcionalmente, se permitió por mandato de la ley o mediante negocio jurídico, la posibilidad de que el acreedor, se dirigiera contra un solo deudor, para exigir el pago total de la obligación. Estos principios, han sido replanteados en la actualidad, donde la tendencia mayoritaria de los ordenamientos jurídicos, ha sido la de presumir, que en presencia de varios sujetos en el extremo pasivo de la obligación, estos se han obligado solidariamente, con lo que se ha planteado una decadencia del principio de la división de la deuda y el fortalecimiento de la presunción de solidaridad.",
-          "citedByCount": 0,
-          "url": "https://doi.org/10.18601/16923960.v16n1.01",
-          "primaryField": null
-        },
-        {
-          "recordId": "openalex:https://openalex.org/W2247554185",
-          "provider": "OpenAlex",
-          "openAlexId": "https://openalex.org/W2247554185",
-          "doi": null,
-          "title": "Plan de negocios para la creación de una escuela de postgrado en tecnologías informáticas y de telecomunicaciones en la FIEC-ESPOL",
-          "publicationDate": "2011-01-17",
-          "workType": "dissertation",
-          "authors": [
-            "Hortencia Esperanza Asanza Sanchez",
-            "Eddy Leonidas Bernal Encalada"
-          ],
-          "source": "Repositorio DSpace ESPOL (Escuela Superior Politécnica del Litoral)",
-          "abstract": "El presente trabajo muestra una propuesta para la formación de una Escuela de Posgrado en Tecnologías Informáticas y de Telecomunicaciones para la Facultad de Ingeniería en Electricidad y Computación, para ello, se dan primero las bases teóricas necesarias para la compresión de este proyecto, luego se desarrolla un plan de negocios que permite ver la oferta y la demanda que existe en nuestra ciudad, mostrando el mercado existente, en el cual, se analiza la competencia, nuestra posición competitiva, los factores críticos del éxito y nuestra ventaja competitiva y sus respectivas estrategias y planes de acción que permitan su consecución. Se elabora un modelo de calidad total con sus respectivos procesos, además se determinan los indicadores de calidad que permitirán monitorear nuestro proyecto. Se ha diseñado las mallas curriculares de las carreras propuestas, bajo criterios de competitividad e innovación y se muestran los perfiles profesionales con los que saldrán los estudiantes. Dentro de este plan también constan las características físico-ambientales de las aulas y oficinas, se muestra el perfil adecuado del personal docente a contratar, se plantea un modelo de estatuto y la est",
-          "citedByCount": 0,
-          "url": "https://openalex.org/W2247554185",
-          "primaryField": "Social Sciences"
-        },
-        {
-          "recordId": "crossref:10.32457/marcone-lopresti-esp2025112",
-          "provider": "Crossref",
-          "openAlexId": null,
-          "doi": "https://doi.org/10.32457/marcone-lopresti-esp2025112",
-          "title": "¿Por qué los humanos que utilizamos la IA necesitamos a Tomás de Aquino y Aristóteles?",
-          "publicationDate": "2025-12-15",
-          "workType": "report",
-          "authors": [
-            "Rodolfo Marcone-Lo Presti"
-          ],
-          "source": null,
-          "abstract": "Vivimos deslumbrados por la elocuencia sintética. La irrupción de los Grandes Modelos de Lenguaje (LLM) ha transformado nuestra interacción con la información de una manera radical. Sin embargo, mientras celebramos la capacidad de estas máquinas algorítmicas para procesar datos, estamos olvidando peligrosamente la capacidad humana para procesar la verdad, esto lo viene denunciando Byung Chul Han desde hace años. Ante la marea de algoritmos probabilísticos que dan vida a la IA, la filosofía no es un adorno del pasado. Es el sistema operativo crítico de la mente humana, especialmente algunos principios metafísicos nacidos de la lógica. Es fundamental partir de una premisa ontológica: la Inteligencia Artificial no conoce el \"ser\", sólo la estadística. Los modelos de lenguaje son esencialmente matemáticos, carecen de lo que la escolástica llamaba intencionalidad. No tienen un compromiso intrínseco con la realidad, con la realidad dada, tal como la conocemos los seres humanos, sino con la probabilidad del siguiente \"token\". Son los LLM usando la analogía: espejos que reflejan los datos de su entrenamiento, heredando sesgos y siendo susceptibles a la manipulación. Ante un interlocutor qu",
-          "citedByCount": 0,
-          "url": "https://doi.org/10.32457/marcone-lopresti-esp2025112",
-          "primaryField": null
+          "recordId": "primary:b311bd5eaa2dd7230d1d",
+          "provider": "Fuente primaria",
+          "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+          "abstract": "arXiv:2612.04372v1 Announce Type: new Abstract: Science is cumulative. The abundant results now generated by AI agents are therefore useful for the advancement of science only if they compress knowledge effectively enough to be reused in later work. Shared libraries of formal mathematics now allow us to measure the compression and reuse of mathematical results, since every theorem is built from a common set of primitives through named definitions and lemmas, and dependency among the theorems is recorded precisely through their calls to one another. Here we define three dimensions of knowledge compression (conceptual, technical, and deductive) for the problem statements and proofs of Mathlib, the main library of the Lean proof assistant. From these dimensions we define a compression debt, which measures the extent to which a proof is written out in full instead of split into named lemmas that can be called in later work. Comparing 192 main theorems written by OpenAI's AI agents with the main theorems of 51 human-led projects and all 156,127 theorems in Mathlib, we find that all groups of authors are less likely to build on a theorem with higher compression debt, and that, conditioni",
+          "publicationDate": "2026-12-04T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.04372",
+          "primarySource": true
         }
       ],
-      "editorialRejection": {
-        "rejectedAt": "2026-12-05T20:51:21.363Z",
-        "reason": "Retirada tras una auditoría de pertinencia: las referencias no coinciden con los conceptos distintivos del título de la fuente principal o solo comparten vocabulario genérico. No se permite su publicación."
-      },
       "attemptHistory": [
         {
           "status": "rejected_insufficient_relevant_evidence",
@@ -109,106 +64,64 @@
           "withdrawnAt": "2026-12-05T20:51:21.363Z",
           "proposalPath": "editorial/proposals/b311bd5eaa2dd7230d1d.json",
           "reason": "Retirada tras una auditoría de pertinencia: las referencias no coinciden con los conceptos distintivos del título de la fuente principal o solo comparten vocabulario genérico. No se permite su publicación."
+        },
+        {
+          "status": "rejected_insufficient_relevant_evidence",
+          "generatedAt": "2026-12-05T20:39:26.998Z",
+          "rejectedAt": "2026-12-05T20:51:21.363Z",
+          "reason": "Retirada tras una auditoría de pertinencia: las referencias no coinciden con los conceptos distintivos del título de la fuente principal o solo comparten vocabulario genérico. No se permite su publicación."
         }
       ]
     },
     {
       "id": "396ef690b603fb050c03",
       "candidateTitle": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
-      "generatedAt": "2026-12-05T20:39:43.024Z",
+      "generatedAt": "2026-12-05T21:23:54.597Z",
       "model": "@cf/google/gemma-4-26b-a4b-it",
-      "status": "rejected_insufficient_relevant_evidence",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
       "draft": {
-        "title": "La imposibilidad de la alineación universal: ¿Qué sacrificios exige la IA?",
-        "dek": "Un análisis sobre la transición de la alineación de la inteligencia artificial de un objetivo estático a un proceso de gestión de compensaciones y gobernanza de sistemas.",
-        "summary": "El presente borrador explora la hipótesis de que la alineación perfecta de sistemas de IA de propósito general es inalcanzable debido a incompatibilidades estructurales. Se propone que el enfoque debe desplazarse hacia la gestión de tensiones entre autonomía y control, y la implementación de mecanismos de seguridad a nivel de sistema.",
+        "title": "Análisis sobre la imposibilidad de una alineación universal en sistemas de IA",
+        "dek": "Un estudio propone que la alineación de la inteligencia artificial no es un objetivo estático, sino un proceso dinámico e inherentemente imperfecto que exige decisiones de gobernanza sobre qué propiedades sacrificar.",
+        "summary": "El documento examina la insuficiencia del modelo tradicional de alineación de IA, argumentando que las interacciones entre múltiples partes interesadas y la influencia mutua entre agentes impiden alcanzar un estado de alineación perfecto y universal.",
         "category": "inteligencia-artificial",
         "sections": [
           {
-            "heading": "El paradigma de la alineación como proceso dinámico",
-            "paragraph": "La alineación de la inteligencia artificial se plantea tradicionalmente como un objetivo fijo; sin embargo, surge la hipótesis de que debe entenderse como un proceso continuo de interacción, adaptación y revisión constante. En arquitecturas modernas de agentes de IA, la relación entre los usuarios y la información se vuelve compleja, actuando los agentes como intermediarios que operan con supervisión humana limitada. Esta dinámica introduce tensiones críticas entre la autonomía del sistema y el control del usuario, así como entre la transparencia operativa y la eficiencia en la delegación de tareas, lo que sugiere que la alineación no es un estado final, sino una gestión de la interacción.",
+            "heading": "Redefinición del paradigma de alineación",
+            "paragraph": "El trabajo cuestiona la concepción convencional de la alineación de la IA como un objetivo fijo donde el sistema simplemente aprende y optimiza las preferencias humanas. Los autores plantean que, en sistemas de propósito general, la alineación debe entenderse como un proceso continuo, limitado por recursos y caracterizado por la interacción constante entre múltiples partes interesadas. Este enfoque reconoce que los agentes de IA no solo aprenden preferencias, sino que también pueden influir en ellas, lo que complica la estabilidad del proceso de aprendizaje y adaptación.",
             "source_ids": [
-              "crossref:10.65234/interaccion.147"
+              "primary:396ef690b603fb050c03"
             ]
           },
           {
-            "heading": "Incompatibilidades fundamentales y elección social",
-            "paragraph": "Se postula que la alineación de sistemas de propósito general enfrenta límites intrínsecos derivados de resultados de elección social y modelos de entrenamiento repetido. Estas condiciones podrían generar incompatibilidades fundamentales que impiden satisfacer todas las propiedades deseables de forma simultánea. Aunque la literatura técnica sugiere la existencia de estas tensiones, la evidencia bibliográfica disponible no permite confirmar si estas incompatibilidades son insuperables o si existen métodos para mitigarlas. El desafío técnico reside en que la búsqueda de una alineación universal podría chocar con la diversidad de valores y la complejidad de los modelos de aprendizaje actuales.",
+            "heading": "Incompatibilidades y resultados de imposibilidad",
+            "paragraph": "A través de modelos de entrenamiento repetido y resultados de elección social, la investigación sostiene que es imposible satisfacer simultáneamente todas las propiedades deseables en un proceso de alineación. El estudio identifica incompatibilidades fundamentales que hacen que las compensaciones o trade-offs sean inevitables. Por tanto, el problema técnico no se limita a la ejecución de la alineación, sino que se desplaza hacia la necesidad de decidir qué propiedades del proceso deben preservarse y cuáles deben sacrificarse bajo las restricciones de los modelos analizados.",
             "source_ids": [
-              "crossref:10.65234/interaccion.147",
-              "openalex:https://openalex.org/W7140966828"
+              "primary:396ef690b603fb050c03"
             ]
           },
           {
-            "heading": "Hacia una gobernanza de compensaciones (trade-offs)",
-            "paragraph": "Dado que la perfección en la alineación parece ser una meta teórica inalcanzable bajo los modelos actuales, la discusión científica se desplaza hacia la gestión de compensaciones. El problema central deja de ser la obtención de una alineación total para convertirse en la gobernanza de qué propiedades deben preservarse y cuáles pueden sacrificarse. Esto implica que la seguridad de la IA no puede depender exclusivamente de la alineación de valores, sino que requiere el desarrollo de mecanismos de seguridad robustos a nivel de sistema y marcos de responsabilidad que consideren la interacción humano-datos en entornos de alta autonomía.",
+            "heading": "Hacia una seguridad basada en el sistema",
+            "paragraph": "Dado que la alineación es intrínsecamente imperfecta, el documento advierte que la seguridad de la inteligencia artificial no puede depender exclusivamente de este proceso. Los autores proponen la implementación de mecanismos de seguridad a nivel de sistema que sean capaces de tolerar fallos de alineación. El desafío resultante no es solo técnico, sino de gobernanza, centrado en cómo gestionar las decisiones sobre las propiedades de la alineación y en abordar los retos de investigación derivados de la naturaleza multiagente de estos sistemas complejos.",
             "source_ids": [
-              "crossref:10.65234/interaccion.147",
-              "openalex:https://openalex.org/W244422625"
+              "primary:396ef690b603fb050c03"
             ]
           }
         ],
-        "conclusion": "La alineación de la IA se identifica no como un objetivo estático, sino como un proceso de gestión de tensiones. Los hallazgos sugieren que las incompatibilidades derivadas de la elección social y la autonomía de los agentes imponen límites a la alineación universal. Por tanto, la seguridad debe evolucionar hacia modelos de gobernanza que gestionen activamente los trade-offs entre eficiencia, control y transparencia, reconociendo la imposibilidad de satisfacer todos los criterios de seguridad simultáneamente."
+        "conclusion": "El estudio concluye que la alineación universal es inalcanzable debido a limitaciones matemáticas y sociales. La investigación sugiere que la seguridad debe evolucionar hacia sistemas resilientes que acepten la imperfección de la alineación, trasladando el foco de la optimización técnica hacia la gobernanza de las compensaciones necesarias."
       },
       "references": [
         {
-          "recordId": "openalex:https://openalex.org/W7140966828",
-          "provider": "OpenAlex",
-          "openAlexId": "https://openalex.org/W7140966828",
-          "doi": null,
-          "title": "Evaluación de modelos fundacionales multimodales de deep learning para la clasificación de glaucoma a partir de imágenes de fondo de ojo",
-          "publicationDate": "2026-01-01",
-          "workType": "dissertation",
-          "authors": [
-            "Alba Lozano Guixa"
-          ],
-          "source": "Archivo Digital UPM (Universidad Politécnica de Madrid)",
-          "abstract": "La detección automática del glaucoma a partir de imágenes de fondo de ojo constituye una tarea de gran relevancia en oftalmología, ya que esta enfermedad es una de las principales causas de ceguera irreversible. El análisis de la morfología del nervio óptico presenta una elevada complejidad visual y variabilidad, lo que dificulta un diagnóstico preciso cuando depende exclusivamente de la interpretación clínica. En este contexto, el presente Trabajo de Fin de Grado se centra en la evaluación de modelos fundacionales multimodales de lenguaje e imagen aplicados a la clasificación de glaucoma. Concretamente, se analizan los modelos preentrenados FLAIR y KeepFIT, seleccionados por su especialización en el dominio oftalmológico, su disponibilidad pública y su capacidad para integrar conocimiento clínico mediante descripciones textuales. El estudio se realiza sobre una base de datos unificada construida a partir de conjuntos de datos públicos heterogéneos, sobre la que se aplica un pipeline de preprocesamiento orientado a reducir la variabilidad visual y mejorar la calidad de las imágenes. El objetivo principal ha sido analizar el rendimiento y la capacidad de generalización de ambos mode",
-          "citedByCount": 0,
-          "url": "https://openalex.org/W7140966828",
-          "primaryField": "Medicine"
-        },
-        {
-          "recordId": "openalex:https://openalex.org/W244422625",
-          "provider": "OpenAlex",
-          "openAlexId": "https://openalex.org/W244422625",
-          "doi": null,
-          "title": "Diseño de un modelo de diagnóstico e implementación de TIC basado en un proceso de enseñanza, aprendizaje y conocimiento organizacional - Colombia",
-          "publicationDate": "2014-05-26",
-          "workType": "dissertation",
-          "authors": [
-            "Elizabeth Ramírez González"
-          ],
-          "source": "renati",
-          "abstract": "La presente investigación propone presentar el diseño de un modelo de diagnóstico e implementación de Tecnologías de Información y Comunicación (TIC) basado en un proceso de enseñanza, aplicable en diferentes contextos soportados en las tecnologías de la información y las comunicaciones, así como, algunos tipos de Gestión de Conocimiento para su aplicación. Para ello, se presenta como una guía en el desarrollo del trabajo los aspectos metodológicos: planteamiento del problema, objetivos, hipótesis, enfoque, alcances entre otros. Finalmente, es importante resaltar que el punto de partida en el contexto Colombiano fue sustraído del Estudio y Resolución de Caso (ERC) presentado para la aprobación del tema de tesis con el asesor de Funiber en España.",
-          "citedByCount": 2,
-          "url": "https://openalex.org/W244422625",
-          "primaryField": "Computer Science"
-        },
-        {
-          "recordId": "crossref:10.65234/interaccion.147",
-          "provider": "Crossref",
-          "openAlexId": null,
-          "doi": "https://doi.org/10.65234/interaccion.147",
-          "title": "Reimaginando la agencia de datos en sistemas agénticos: Un modelo triádico HAD para la interacción humano-datos en arquitecturas de agentes IA",
-          "publicationDate": "2026-09-29",
-          "workType": "journal-article",
-          "authors": [
-            "Iván Durango",
-            "José A. Gallud",
-            "Víctor M. R. Penichet"
-          ],
-          "source": "Revista de la Asociación Interacción Persona Ordenador (AIPO)",
-          "abstract": "Los agentes autónomos de IA están transformando la relación de las personas con sus datos, actuando como intermediarios que perciben, razonan y operan sobre la información con supervisión humana limitada. Este artículo investiga la convergencia de los principios de Interacción Humano-Datos (HDI) y las arquitecturas modernas de agentes IA, tomando como referencia el Agent Development Kit (ADK) de Google. A partir de los fundamentos de HDI —legibilidad, agencia y negociabilidad— introducimos un modelo triádico Humano-Agente-Datos (HAD) que captura los desafíos de las experiencias de datos mediadas por agentes. El análisis expone tensiones entre autonomía y control, transparencia y eficiencia de delegación, y gobernanza individual frente a colectiva. Traducimos estas ideas en siete principios de diseño centrados en el usuario y un conjunto de extensiones arquitectónicas para ADK (delegación graduada, responsabilidad epistémica y permisos negociables), y discutimos sus implicaciones para el RGPD, el AI Act y la ENIA 2.0. Se incluye un escenario ilustrativo, una comparativa de plataformas y un protocolo de evaluación piloto con usuarios que operacionaliza las métricas de legibilidad y p",
-          "citedByCount": 0,
-          "url": "https://doi.org/10.65234/interaccion.147",
-          "primaryField": null
+          "recordId": "primary:396ef690b603fb050c03",
+          "provider": "Fuente primaria",
+          "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+          "abstract": "arXiv:2612.04420v1 Announce Type: new Abstract: AI alignment is commonly framed as a fixed target: an AI system learns what people want and then optimizes for it. This framing breaks down when AI agents serve multiple stakeholders, interact with one another, and influence the preferences they are supposed to learn. We propose instead viewing alignment for general-purpose AI as an ongoing, resource-bounded, multi-stakeholder process of interaction, adaptation, and revision among humans and AI agents. We argue that no alignment process can satisfy all desirable properties simultaneously under the assumptions of the models considered. Impossibility results from social choice and repeated-training models reveal fundamental incompatibilities, making explicit trade-offs unavoidable. The fundamental challenge is therefore not merely to align AI systems, but to determine which properties of the alignment process to preserve, which to sacrifice, and how to govern those choices. Because alignment is inherently imperfect, AI safety cannot depend on alignment alone. We advocate system-level safety mechanisms that tolerate alignment failures and identify five research challenges for the multiag",
+          "publicationDate": "2026-12-04T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.04420",
+          "primarySource": true
         }
       ],
-      "editorialRejection": {
-        "rejectedAt": "2026-12-05T20:51:21.363Z",
-        "reason": "Retirada tras una auditoría de pertinencia: las referencias no coinciden con los conceptos distintivos del título de la fuente principal o solo comparten vocabulario genérico. No se permite su publicación."
-      },
       "attemptHistory": [
         {
           "status": "rejected_insufficient_relevant_evidence",
@@ -221,6 +134,12 @@
           "generatedAt": "2026-12-05T20:39:43.024Z",
           "withdrawnAt": "2026-12-05T20:51:21.363Z",
           "proposalPath": "editorial/proposals/396ef690b603fb050c03.json",
+          "reason": "Retirada tras una auditoría de pertinencia: las referencias no coinciden con los conceptos distintivos del título de la fuente principal o solo comparten vocabulario genérico. No se permite su publicación."
+        },
+        {
+          "status": "rejected_insufficient_relevant_evidence",
+          "generatedAt": "2026-12-05T20:39:43.024Z",
+          "rejectedAt": "2026-12-05T20:51:21.363Z",
           "reason": "Retirada tras una auditoría de pertinencia: las referencias no coinciden con los conceptos distintivos del título de la fuente principal o solo comparten vocabulario genérico. No se permite su publicación."
         }
       ]
