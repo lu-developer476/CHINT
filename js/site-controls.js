@@ -13,11 +13,9 @@
     'Opinión': 'Opinion',
     'Contacto': 'Contact',
     'Blog': 'Blog',
-    'Ideas del presente que anticipan el futuro': 'Ideas of the present that anticipate the future',
+    'Ideas del presente que anticipan el futuro': 'Ideas that explain the present and anticipate the future.',
     'EXPLORÁ CHINT': 'EXPLORE CHINT',
-        'Explorar': 'Explore',
-        'Áreas de interés': 'Areas of interest',
-        'ARCHIVO EDITORIAL / 2026': 'EDITORIAL ARCHIVE / 2026',
+    'ARCHIVO EDITORIAL / 2026': 'EDITORIAL ARCHIVE / 2026',
     'Investigaciones y perspectivas': 'Research and perspectives',
     'Publicaciones elaboradas a partir de fuentes académicas, científicas y documentales.': 'Publications developed from academic, scientific and documentary sources.',
     'Buscar en el archivo': 'Search the archive',
@@ -26,9 +24,7 @@
     'Todas las áreas': 'All areas',
     'ARCHIVO EN CONSTRUCCIÓN': 'ARCHIVE IN PROGRESS',
     'Las próximas ideas están en investigación.': 'The next ideas are being researched.',
-            'Inicio': 'Home',
-    'Claro': 'Light',
-    'Oscuro': 'Dark',
+    'Inicio': 'Home',
     'Idiomas': 'Languages',
     'Modo': 'Mode',
 
@@ -176,8 +172,8 @@
       themeToggle.setAttribute(
         'aria-label',
         isLight
-          ? (document.documentElement.lang === 'en' ? 'Activate dark mode' : 'Activar modo oscuro')
-          : (document.documentElement.lang === 'en' ? 'Activate light mode' : 'Activar modo claro')
+          ? (document.documentElement.lang === 'en' ? 'Activate dark mode' : 'Activar Oscuro')
+          : (document.documentElement.lang === 'en' ? 'Activate light mode' : 'Activar Claro')
       );
       themeToggle.setAttribute('aria-pressed', String(isLight));
     }
