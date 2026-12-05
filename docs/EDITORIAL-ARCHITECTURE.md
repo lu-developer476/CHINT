@@ -13,7 +13,7 @@ Blog dinámico y flujo editorial autónomo en español, conservando las cinco p�
 - Fuente académica central: OpenAlex.
 - IA: Cloudflare Workers AI, dentro de la cuota gratuita disponible.
 - Presupuesto de APIs comerciales: US$0.
-- Publicación automática: desactivada hasta completar pruebas editoriales y de extremo a extremo.
+- Publicación sin aprobación humana: prohibida. La fusión de un Pull Request editorial es la aprobación explícita; solo después se publica.
 
 ## OpenAlex: cobertura multidisciplinaria
 
@@ -35,16 +35,17 @@ La rotación es una estrategia de cobertura, no una garantía de que cada discip
 2. Normalización: fechas, DOI, autores, instituciones, temas y enlaces.
 3. Deduplicación: identificador OpenAlex, DOI o URL normalizada.
 4. Priorización: heurística de triage; no representa verificación factual.
-5. Investigación IA: Cloudflare Workers AI prepara un brief estructurado, identifica preguntas, afirmaciones a verificar y limitaciones. Por defecto analiza un candidato por ciclo.
-6. Descubrimiento de evidencia: busca literatura relacionada para hasta tres afirmaciones por brief en OpenAlex, Crossref y Europe PMC; guarda proveedor, DOI, autores, revista/fuente, fecha, resumen disponible y enlace. Los resultados quedan pendientes de evaluación: una coincidencia bibliográfica no verifica ni refuta una afirmación.
-7. Redacción: genera borradores en español solo si existe aprobación editorial explícita, la etapa de evidencia está marcada como revisada y todas las afirmaciones tienen evaluación, revisor, fecha y justificación documentada; además exige aprobación editorial con responsable, fecha y fundamento. Cada sección debe citar IDs de registros aprobados; los borradores quedan en `content/drafts.json` con estado `draft_pending_editorial_review`.
-8. Validación y publicación: los borradores no se publican ni se incorporan automáticamente al blog. La validación editorial final y publicación siguen desactivadas hasta completar pruebas.
+5. Investigación IA: Cloudflare Workers AI prepara briefs estructurados, identifica preguntas, afirmaciones a contrastar y limitaciones. El workflow procesa hasta tres candidatos por ciclo.
+6. Descubrimiento de evidencia: consulta hasta tres afirmaciones por brief en OpenAlex, Crossref y Europe PMC. Registra proveedor, DOI, autores, revista/fuente, fecha, resumen disponible y enlace. Una coincidencia bibliográfica no verifica ni refuta una afirmación.
+7. Filtro de elegibilidad: exige una fuente habilitada, fecha de publicación dentro de los últimos siete días y no futura, respuesta exitosa de los tres proveedores y al menos dos proveedores independientes con registros rastreables.
+8. Redacción y propuesta: genera hasta dos borradores en español con citas a los registros encontrados. Se empaquetan en `editorial/proposals/` junto con el brief, la evidencia descubierta y los criterios automáticos; el workflow abre un Pull Request para revisión humana. Los borradores no se publican.
+9. Revisión y publicación: el editor revisa el artículo y asigna `editorialScore` entre 85 y 100 en el JSON de la propuesta. Fusionar el Pull Request constituye la aprobación editorial. Un workflow separado registra quién aprobó y cuándo, valida el contenido y solo entonces lo incorpora a `content/articles.json` con `status: published`; `js/blog.js` lo muestra en el sitio.
 
 ## Cloudflare Workers AI
 
 El workflow espera dos secretos de GitHub Actions: `CLOUDFLARE_ACCOUNT_ID` y `CLOUDFLARE_API_TOKEN`. El token debe tener permisos mínimos de Workers AI. El modelo inicial es configurable mediante `CLOUDFLARE_AI_MODEL`; se propone `@cf/meta/llama-3.1-8b-instruct`.
 
-El consumo real de Neurons depende del modelo y del tamaño de entrada/salida. El workflow limita el análisis a un candidato por ciclo y a 650 tokens de salida como punto de partida. Esto no garantiza que la cuota diaria nunca se agote; si Cloudflare devuelve un error de cuota, se registra y se detiene el análisis de esa ejecución. No se activa facturación de APIs comerciales.
+El consumo real de Neurons depende del modelo y del tamaño de entrada/salida. El workflow limita la investigación a tres candidatos y la redacción a dos borradores por ciclo. Esto no garantiza que la cuota diaria nunca se agote; si Cloudflare devuelve un error de cuota, se registra y se detiene el análisis de esa ejecución. No se activa facturación de APIs comerciales.
 
 ## Próximas etapas
 
@@ -55,3 +56,8 @@ El consumo real de Neurons depende del modelo y del tamaño de entrada/salida. E
 - Añadir un presupuesto/contador preventivo basado en consumo real de Neurons.
 - Revisar manualmente los borradores generados antes de cualquier publicación.
 - Ejecutar simulaciones antes de habilitar publicación automática.
+
+
+## Limpieza de registros futuros
+
+Las fuentes externas pueden devolver fechas futuras o inconsistentes. El recolector rechaza esos registros nuevos y también elimina de la bandeja los candidatos futuros que hayan quedado guardados en ejecuciones anteriores, liberando sus identificadores de estado para que no bloqueen el análisis de publicaciones recientes.
