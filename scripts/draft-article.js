@@ -16,7 +16,7 @@ function eligibleEvidence(candidate, now = new Date()) {
   const publishedAt = candidate?.publishedAt ? new Date(candidate.publishedAt) : null;
   const maxAge = 7 * 24 * 60 * 60 * 1000;
   if (!publishedAt || Number.isNaN(publishedAt.getTime()) ||
-      publishedAt.getTime() > now.getTime() + 24 * 60 * 60 * 1000 ||
+      publishedAt.getTime() > now.getTime() ||
       now.getTime() - publishedAt.getTime() > maxAge) return [];
   if (discovery?.status !== 'discovery_only' || !Array.isArray(discovery.checks) || !discovery.checks.length) return [];
   if (!discovery.checks.every(check =>
@@ -26,7 +26,11 @@ function eligibleEvidence(candidate, now = new Date()) {
   const records = discovery.checks.flatMap(check => check.records || []);
   const unique = new Map(records.filter(record => evidenceId(record) && record.title && record.url)
     .map(record => [evidenceId(record), record]));
-  const evidence = [...unique.values()];
+  const evidence = [...unique.values()].filter(record => {
+    if (!record.publicationDate) return true;
+    const date = new Date(record.publicationDate);
+    return Number.isNaN(date.getTime()) || date.getTime() <= now.getTime();
+  });
   const independentProviders = new Set(evidence.map(record => record.provider).filter(Boolean));
   return independentProviders.size >= 2 ? evidence : [];
 }
