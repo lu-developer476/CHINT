@@ -19,6 +19,7 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
 
 concurrency:
   group: chint-collector
@@ -72,6 +73,15 @@ jobs:
           CHINT_AI_MAX_TOKENS: "900"
         run: npm run research
         continue-on-error: true
+      - name: Generar propuesta editorial completa para revisión humana
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_AI_MODEL: "@cf/google/gemma-4-26b-a4b-it"
+          CHINT_PROPOSAL_MAX_ITEMS: "1"
+          CHINT_PROPOSAL_MAX_TOKENS: "1800"
+        run: npm run propose
+        continue-on-error: true
       - name: Descubrir literatura relacionada con las afirmaciones
         run: npm run verify:claims
         continue-on-error: true
@@ -84,6 +94,33 @@ jobs:
           CHINT_DRAFT_MAX_TOKENS: "1200"
         run: npm run draft
         continue-on-error: true
+      - name: Abrir Pull Request editorial
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if ! compgen -G "content/proposals/*.json" > /dev/null; then
+            echo "No hay propuestas editoriales nuevas."
+            exit 0
+          fi
+          if git diff --quiet -- content/proposals && [ -z "$(git ls-files --others --exclude-standard content/proposals)" ]; then
+            echo "No hay cambios de propuestas para enviar."
+            exit 0
+          fi
+          BRANCH="editorial/proposal-${GITHUB_RUN_ID}"
+          git checkout -b "$BRANCH"
+          git add content/proposals/*.json
+          if git diff --cached --quiet; then
+            echo "No hay archivos de propuesta nuevos."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "editorial: add article proposal for human review"
+          git push origin "$BRANCH"
+          gh pr create --base main --head "$BRANCH" \
+            --title "CHINT: nueva propuesta editorial para revisión" \
+            --body "## Propuesta editorial\n\nEste Pull Request contiene uno o más borradores completos generados a partir de candidatos que superaron el filtro editorial automático.\n\n- **No se publica automáticamente.**\n- La selección y el brief de IA no equivalen a verificación factual.\n- Revisá la fuente original, contrastá afirmaciones, ampliá bibliografía y completá la lista editorial dentro del JSON de cada propuesta.\n- Solo una aprobación explícita, con responsable, fecha, fundamento, checklist completo y puntuación editorial mínima de 85/100, habilita la incorporación al blog.\n\nLa notificación de GitHub sobre este Pull Request es el aviso de que hay material para revisar."
       - name: Guardar bandeja de investigación
         if: always()
         run: |
