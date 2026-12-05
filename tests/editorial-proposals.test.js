@@ -35,7 +35,7 @@ test('parseJson accepts JSON and fenced JSON', () => {
 test('generated article must contain valid sections and paragraphs', () => {
   const article = {
     title: 'Artículo de prueba', excerpt: 'Resumen de prueba', category: 'ciencia',
-    tags: ['ciencia', 'investigación'],
+    tags: ['ciencia', 'investigación'], conclusion: 'C'.repeat(120),
     sections: [1, 2, 3].map(n => ({ heading: 'Sección ' + n, paragraphs: ['P'.repeat(120)] }))
   };
   assert.deepEqual(validateGeneratedArticle(article), []);
