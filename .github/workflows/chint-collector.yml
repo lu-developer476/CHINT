@@ -78,7 +78,7 @@ jobs:
         continue-on-error: true
       - name: Cargar propuestas ya enviadas al PR editorial
         run: |
-          git fetch origin editorial/proposals || true
+          git fetch origin +refs/heads/editorial/proposals:refs/remotes/origin/editorial/proposals || true
           if git show-ref --verify --quiet refs/remotes/origin/editorial/proposals; then
             EXISTING_IDS="$(git ls-tree -r --name-only origin/editorial/proposals content/proposals/ | sed 's#.*/##; s/\.json$//' | paste -sd, -)"
             echo "CHINT_EXISTING_PROPOSAL_IDS=$EXISTING_IDS" >> "$GITHUB_ENV"
