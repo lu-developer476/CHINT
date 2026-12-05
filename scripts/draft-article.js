@@ -67,8 +67,8 @@ async function generateDraft(candidate, evidence) {
     'Cada párrafo debe tener al menos 80 caracteres. Usa un tono informativo, evita sensacionalismo y separa evidencia de hipótesis.',
     'Categorías permitidas: ' + CATEGORIES.join(', '),
     'Tema y categoría sugerida: ' + JSON.stringify({ title: candidate.title, category: candidate.category, brief: candidate.aiResearch?.research?.summary }),
-    'Afirmaciones y evaluaciones: ' + JSON.stringify(candidate.evidenceDiscovery.checks.map(check => ({ claim: check.claim, assessment: check.assessment, reviewer: check.reviewer, rationale: check.rationale }))),
-    'Fuentes aprobadas: ' + JSON.stringify(evidence.map(record => ({ id: evidenceId(record), provider: record.provider, title: record.title, doi: record.doi, authors: record.authors, source: record.source, publicationDate: record.publicationDate, abstract: record.abstract, url: record.url })))
+    'Afirmaciones y evaluaciones: ' + JSON.stringify(candidate.evidenceDiscovery.checks.map(check => ({ claim: check.claim, interpretation: check.interpretation, providers: check.providers, resultCount: check.resultCount }))),
+    'Registros bibliográficos encontrados (no verificados): ' + JSON.stringify(evidence.map(record => ({ id: evidenceId(record), provider: record.provider, title: record.title, doi: record.doi, authors: record.authors, source: record.source, publicationDate: record.publicationDate, abstract: record.abstract, url: record.url })))
   ].join('\n\n');
   const response = await fetch(endpoint, {
     method: 'POST',
@@ -101,11 +101,11 @@ async function main() {
   const inbox = await readJson('content/inbox.json');
   const draftsStore = await readJson('content/drafts.json');
   const existing = new Set((draftsStore.drafts || []).map(item => item.id));
-  const eligible = (inbox.candidates || []).filter(candidate => !existing.has(candidate.id))
-    .map(candidate => ({ candidate, evidence: approvedEvidence(candidate) }))
+  const eligible = (inbox.candidates || []).filter(candidate => !existing.has(candidate.id) && candidate.aiResearch?.research)
+    .map(candidate => ({ candidate, evidence: eligibleEvidence(candidate) }))
     .filter(item => item.evidence.length >= 2).slice(0, MAX_DRAFTS);
   if (!eligible.length) {
-    console.log('[CHINT draft] No hay candidatos con aprobación editorial y evidencia revisada.');
+    console.log('[CHINT draft] No hay candidatos recientes con descubrimiento bibliográfico completo y al menos dos proveedores independientes.');
     return;
   }
   for (const { candidate, evidence } of eligible) {
