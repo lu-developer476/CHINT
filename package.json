@@ -11,7 +11,9 @@
     "validate": "node scripts/validate-content.js",
     "verify:claims": "node scripts/verify-claims.js",
     "smoke:providers": "node scripts/smoke-test-providers.js",
-    "draft": "node scripts/draft-article.js"
+    "draft": "node scripts/draft-article.js",
+    "propose": "node scripts/create-editorial-proposals.js",
+    "publish:approved": "node scripts/publish-approved-proposals.js"
   },
   "dependencies": {
     "rss-parser": "^3.13.0"
