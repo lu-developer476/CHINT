@@ -3,6 +3,7 @@
 
   const ARTICLES_URL = '../content/articles.json';
   const CATEGORIES_URL = '../content/categories.json';
+  const ARTICLES_PER_PAGE = 6;
 
   const list = document.querySelector('[data-blog-list]');
   const articleView = document.querySelector('[data-article-view]');
@@ -11,6 +12,8 @@
   const emptyState = document.querySelector('[data-empty-state]');
   const errorState = document.querySelector('[data-error-state]');
   const resultCount = document.querySelector('[data-result-count]');
+  const pagination = document.querySelector('[data-pagination]');
+  let currentPage = Math.max(1, Number.parseInt(new URLSearchParams(window.location.search).get('page') || '1', 10) || 1);
   const year = document.querySelector('[data-current-year]');
 
   if (year) year.textContent = new Date().getFullYear();
@@ -88,6 +91,53 @@
       });
     }
 
+    function syncPageUrl() {
+      const url = new URL(window.location.href);
+      if (currentPage > 1) url.searchParams.set('page', String(currentPage));
+      else url.searchParams.delete('page');
+      window.history.replaceState({}, '', url);
+    }
+
+    function renderPagination(totalPages) {
+      if (!pagination) return;
+      pagination.replaceChildren();
+      pagination.hidden = totalPages <= 1;
+      if (totalPages <= 1) return;
+
+      const previous = createElement('button', 'blog-page-button', 'Anterior');
+      previous.type = 'button';
+      previous.disabled = currentPage === 1;
+      previous.setAttribute('aria-label', 'Ir a la página anterior');
+      previous.addEventListener('click', () => goToPage(currentPage - 1));
+      pagination.appendChild(previous);
+
+      for (let page = 1; page <= totalPages; page += 1) {
+        const button = createElement('button', 'blog-page-button', String(page));
+        button.type = 'button';
+        button.setAttribute('aria-label', 'Ir a la página ' + page);
+        if (page === currentPage) {
+          button.classList.add('is-current');
+          button.setAttribute('aria-current', 'page');
+          button.disabled = true;
+        }
+        button.addEventListener('click', () => goToPage(page));
+        pagination.appendChild(button);
+      }
+
+      const next = createElement('button', 'blog-page-button', 'Siguiente');
+      next.type = 'button';
+      next.disabled = currentPage === totalPages;
+      next.setAttribute('aria-label', 'Ir a la página siguiente');
+      next.addEventListener('click', () => goToPage(currentPage + 1));
+      pagination.appendChild(next);
+    }
+
+    function goToPage(page) {
+      currentPage = page;
+      update();
+      document.querySelector('.blog-library')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
     function update() {
       const query = (searchInput?.value || '').trim().toLocaleLowerCase('es');
       const selectedCategory = categoryFilter?.value || 'all';
@@ -98,9 +148,18 @@
           (selectedCategory === 'all' || article.category === selectedCategory);
       });
 
-      list.replaceChildren(...filtered.map(renderCard));
-      if (resultCount) resultCount.textContent = filtered.length + (filtered.length === 1 ? ' artículo' : ' artículos');
+      const totalPages = Math.ceil(filtered.length / ARTICLES_PER_PAGE);
+      currentPage = Math.min(currentPage, Math.max(1, totalPages));
+      const start = (currentPage - 1) * ARTICLES_PER_PAGE;
+      const pageArticles = filtered.slice(start, start + ARTICLES_PER_PAGE);
+
+      list.replaceChildren(...pageArticles.map(renderCard));
+      if (resultCount) {
+        resultCount.textContent = filtered.length + (filtered.length === 1 ? ' artículo' : ' artículos');
+      }
       if (emptyState) emptyState.hidden = filtered.length > 0;
+      renderPagination(totalPages);
+      syncPageUrl();
       if (emptyState) {
         emptyState.querySelector('h3').textContent = published.length === 0
           ? 'Próximamente'
@@ -108,11 +167,16 @@
       }
     }
 
-    searchInput?.addEventListener('input', update);
-    categoryFilter?.addEventListener('change', update);
+    searchInput?.addEventListener('input', () => { currentPage = 1; update(); });
+    categoryFilter?.addEventListener('change', () => { currentPage = 1; update(); });
+    window.addEventListener('popstate', () => {
+      currentPage = Math.max(1, Number.parseInt(new URLSearchParams(window.location.search).get('page') || '1', 10) || 1);
+      update();
+    });
     document.querySelectorAll('[data-category-shortcut]').forEach(shortcut => {
       shortcut.addEventListener('click', () => {
         if (!categoryFilter) return;
+        currentPage = 1;
         categoryFilter.value = shortcut.dataset.categoryShortcut || 'all';
         categoryFilter.dispatchEvent(new Event('change', { bubbles: true }));
       });
