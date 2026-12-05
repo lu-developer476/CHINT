@@ -124,9 +124,10 @@ async function main() {
   const proposalsDir = path.join(ROOT, 'content', 'proposals');
   await fs.mkdir(proposalsDir, { recursive: true });
   const existingFiles = new Set((await fs.readdir(proposalsDir)).filter(name => name.endsWith('.json')));
+  const existingIds = new Set(String(process.env.CHINT_EXISTING_PROPOSAL_IDS || '').split(',').map(value => value.trim()).filter(Boolean));
   const candidates = (inbox.candidates || [])
     .filter(candidate => isEligible(candidate))
-    .filter(candidate => !existingFiles.has(candidate.id + '.json'))
+    .filter(candidate => !existingFiles.has(candidate.id + '.json') && !existingIds.has(candidate.id))
     .sort((a, b) => (b.priorityScore || 0) - (a.priorityScore || 0))
     .slice(0, MAX_ITEMS);
   if (!candidates.length) {
