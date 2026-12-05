@@ -94,6 +94,18 @@ jobs:
           CHINT_DRAFT_MAX_TOKENS: "1200"
         run: npm run draft
         continue-on-error: true
+      - name: Guardar bandeja de investigación
+        if: always()
+        run: |
+          if git diff --quiet -- content/inbox.json content/collector-state.json content/drafts.json; then
+            echo "No hay cambios nuevos para guardar."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/inbox.json content/collector-state.json content/drafts.json
+          git commit -m "chore(editorial): actualizar bandeja de investigación"
+          git push
       - name: Abrir Pull Request editorial
         if: always()
         env:
@@ -121,15 +133,3 @@ jobs:
           gh pr create --base main --head "$BRANCH" \
             --title "CHINT: nueva propuesta editorial para revisión" \
             --body "## Propuesta editorial\n\nEste Pull Request contiene uno o más borradores completos generados a partir de candidatos que superaron el filtro editorial automático.\n\n- **No se publica automáticamente.**\n- La selección y el brief de IA no equivalen a verificación factual.\n- Revisá la fuente original, contrastá afirmaciones, ampliá bibliografía y completá la lista editorial dentro del JSON de cada propuesta.\n- Solo una aprobación explícita, con responsable, fecha, fundamento, checklist completo y puntuación editorial mínima de 85/100, habilita la incorporación al blog.\n\nLa notificación de GitHub sobre este Pull Request es el aviso de que hay material para revisar."
-      - name: Guardar bandeja de investigación
-        if: always()
-        run: |
-          if git diff --quiet -- content/inbox.json content/collector-state.json content/drafts.json; then
-            echo "No hay cambios nuevos para guardar."
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add content/inbox.json content/collector-state.json content/drafts.json
-          git commit -m "chore(editorial): actualizar bandeja de investigación"
-          git push
