@@ -13,7 +13,7 @@ Blog dinámico y flujo editorial autónomo en español, conservando las cinco p�
 - Fuente académica central: OpenAlex.
 - IA: Cloudflare Workers AI, dentro de la cuota gratuita disponible.
 - Presupuesto de APIs comerciales: US$0.
-- Publicación automática: desactivada hasta completar pruebas editoriales y de extremo a extremo.
+- Publicación sin aprobación humana: prohibida. La automatización solo incorpora un artículo al blog después de una aprobación editorial explícita, documentada y fusionada en GitHub.
 
 ## OpenAlex: cobertura multidisciplinaria
 
@@ -37,8 +37,9 @@ La rotación es una estrategia de cobertura, no una garantía de que cada discip
 4. Priorización: heurística de triage; no representa verificación factual.
 5. Investigación IA: Cloudflare Workers AI prepara un brief estructurado, identifica preguntas, afirmaciones a verificar y limitaciones. Por defecto analiza un candidato por ciclo.
 6. Descubrimiento de evidencia: busca literatura relacionada para hasta tres afirmaciones por brief en OpenAlex, Crossref y Europe PMC; guarda proveedor, DOI, autores, revista/fuente, fecha, resumen disponible y enlace. Los resultados quedan pendientes de evaluación: una coincidencia bibliográfica no verifica ni refuta una afirmación.
-7. Redacción: genera borradores en español solo si existe aprobación editorial explícita, la etapa de evidencia está marcada como revisada y todas las afirmaciones tienen evaluación, revisor, fecha y justificación documentada; además exige aprobación editorial con responsable, fecha y fundamento. Cada sección debe citar IDs de registros aprobados; los borradores quedan en `content/drafts.json` con estado `draft_pending_editorial_review`.
-8. Validación y publicación: los borradores no se publican ni se incorporan automáticamente al blog. La validación editorial final y publicación siguen desactivadas hasta completar pruebas.
+7. Propuesta editorial: cuando un candidato supera el filtro automático (fuente identificable, material de origen suficiente, actualidad, afinidad temática, prioridad mínima y brief IA sin confianza baja), `create-editorial-proposals.js` genera un artículo completo preliminar en español. Se guarda en `content/proposals/` y el workflow abre un Pull Request editorial. El borrador se basa en el resumen o extracto disponible y declara expresamente que todavía no está verificado.
+8. Revisión humana: el editor abre la fuente original, contrasta afirmaciones, revisa limitaciones y evidencia contraria, amplía la bibliografía a dos o más fuentes, corrige el texto y completa el checklist del JSON de propuesta.
+9. Publicación aprobada: solo se publica si el editor establece `editorialApproval.approved: true`, identifica responsable, fecha y fundamento, completa todos los puntos del checklist y asigna `editorialScore` entre 85 y 100. Al fusionar ese cambio en `main`, `chint-publish-approved.yml` valida el artículo, lo agrega a `content/articles.json` con `status: published` y el blog dinámico lo muestra. Una propuesta sin aprobación o incompleta permanece fuera del sitio.
 
 ## Cloudflare Workers AI
 
@@ -55,3 +56,10 @@ El consumo real de Neurons depende del modelo y del tamaño de entrada/salida. E
 - Añadir un presupuesto/contador preventivo basado en consumo real de Neurons.
 - Revisar manualmente los borradores generados antes de cualquier publicación.
 - Ejecutar simulaciones antes de habilitar publicación automática.
+
+
+## Pull Requests y notificaciones
+
+El workflow de recopilación abre un Pull Request por propuesta editorial que supera el filtro. GitHub notifica al propietario según sus preferencias de notificación para Pull Requests. El PR contiene el artículo completo, el candidato y su fuente, el brief de investigación, los criterios que superó y la lista de revisión pendiente. El PR no es una publicación: fusionarlo sin completar la aprobación explícita no incorpora el artículo al blog.
+
+El flujo no utiliza APIs comerciales pagas. La generación usa la integración existente con Cloudflare Workers AI y continúa limitada a un candidato por ciclo.
