@@ -34,9 +34,14 @@ test('eligibleEvidence rejects future-dated and stale candidates', () => {
   assert.equal(eligibleEvidence(candidate({ publishedAt: new Date(Date.now() - 9 * 86400000).toISOString() })).length, 0);
 });
 
-test('eligibleEvidence rejects incomplete provider checks and single-provider results', () => {
+test('eligibleEvidence tolerates one failed provider but rejects fewer than two independent providers', () => {
+  const degraded = candidate();
+  degraded.evidenceDiscovery.checks[0].providers.Crossref.status = 'error';
+  assert.equal(eligibleEvidence(degraded).length, 2);
+
   const failed = candidate();
   failed.evidenceDiscovery.checks[0].providers.Crossref.status = 'error';
+  failed.evidenceDiscovery.checks[0].providers['Europe PMC'].status = 'error';
   assert.equal(eligibleEvidence(failed).length, 0);
 
   const singleProvider = candidate();
