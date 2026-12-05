@@ -90,6 +90,18 @@ jobs:
           CHINT_DRAFT_MAX_TOKENS: "1200"
         run: npm run draft
         continue-on-error: true
+      - name: Guardar bandeja de investigación
+        if: always()
+        run: |
+          if git diff --quiet -- content/inbox.json content/collector-state.json content/drafts.json; then
+            echo "No hay cambios nuevos para guardar."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/inbox.json content/collector-state.json content/drafts.json
+          git commit -m "chore(editorial): actualizar bandeja de investigación"
+          git push
       - name: Preparar propuestas editoriales para revisión
         if: always()
         run: npm run propose
@@ -110,15 +122,3 @@ jobs:
           git commit -m "editorial: preparar propuestas para revisión humana"
           git push --set-upstream origin "$branch"
           gh pr create --title "CHINT: revisión editorial #${GITHUB_RUN_NUMBER}" --body-file .github/editorial-pr-body.md --base main --head "$branch"
-      - name: Guardar bandeja de investigación
-        if: always()
-        run: |
-          if git diff --quiet -- content/inbox.json content/collector-state.json content/drafts.json; then
-            echo "No hay cambios nuevos para guardar."
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add content/inbox.json content/collector-state.json content/drafts.json
-          git commit -m "chore(editorial): actualizar bandeja de investigación"
-          git push
