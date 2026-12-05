@@ -51,6 +51,8 @@ html {
 }
 
 body {
+  position: relative;
+  isolation: isolate;
   font-family: "Exo 2", sans-serif;
   background: var(--bg-main);
   color: var(--text-main);
@@ -58,6 +60,28 @@ body {
   letter-spacing: 0.3px;
   min-height: 100vh;
 }
+
+/* Subtle animated color atmosphere — preserves the existing palette */
+body::before {
+  content: "";
+  position: fixed;
+  inset: -24%;
+  z-index: -1;
+  pointer-events: none;
+  opacity: .42;
+  background: radial-gradient(ellipse at 18% 28%, rgba(124,60,255,.19), transparent 34%), radial-gradient(ellipse at 78% 68%, rgba(65,125,225,.15), transparent 36%), radial-gradient(ellipse at 52% 8%, rgba(192,132,252,.10), transparent 30%);
+  filter: blur(18px);
+  animation: chint-background-drift 26s ease-in-out infinite alternate;
+}
+body.light-theme::before {
+  background: radial-gradient(ellipse at 18% 28%, rgba(177,119,48,.16), transparent 34%), radial-gradient(ellipse at 78% 68%, rgba(122,91,48,.13), transparent 36%), radial-gradient(ellipse at 52% 8%, rgba(225,184,112,.14), transparent 30%);
+}
+@keyframes chint-background-drift {
+  0% { transform: translate3d(-2%,-1%,0) scale(1); }
+  50% { transform: translate3d(1.5%,2%,0) scale(1.035); }
+  100% { transform: translate3d(2%,-1.5%,0) scale(1.015); }
+}
+@media (prefers-reduced-motion: reduce) { body::before { animation: none; } }
 
 /* ================================= */
 /* HEADER */
