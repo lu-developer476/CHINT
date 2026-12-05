@@ -10,6 +10,40 @@ const REQUIRED_PROVIDERS = ['OpenAlex', 'Crossref', 'Europe PMC'];
 function extractResponse(payload) {
   return payload?.result?.response || payload?.result?.choices?.[0]?.message?.content || payload?.result?.output || payload?.result?.text || '';
 }
+
+function parseJsonObject(raw) {
+  const text = String(raw || '').replace(/^\uFEFF/, '').trim();
+  const unfenced = text.replace(new RegExp('^' + String.fromCharCode(96).repeat(3) + '(?:json)?\\s*', 'i'), '')
+    .replace(new RegExp('\\s*' + String.fromCharCode(96).repeat(3) + '$'), '').trim();
+  try {
+    const parsed = JSON.parse(unfenced);
+    if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) return parsed;
+  } catch (_) {}
+  for (let start = 0; start < unfenced.length; start++) {
+    if (unfenced[start] !== '{') continue;
+    let depth = 0, inString = false, escaped = false;
+    for (let index = start; index < unfenced.length; index++) {
+      const char = unfenced[index];
+      if (inString) {
+        if (escaped) escaped = false;
+        else if (char === '\\') escaped = true;
+        else if (char === '"') inString = false;
+        continue;
+      }
+      if (char === '"') inString = true;
+      else if (char === '{') depth++;
+      else if (char === '}' && --depth === 0) {
+        try {
+          const parsed = JSON.parse(unfenced.slice(start, index + 1));
+          if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) return parsed;
+        } catch (_) {}
+        break;
+      }
+    }
+  }
+  throw new Error('El modelo no devolvió un objeto JSON completo y válido.');
+}
+
 function evidenceId(record) { return record.recordId || record.openAlexId || null; }
 function evidenceProvider(record) { return record.provider || String(record.recordId || '').split(':')[0].toLowerCase().replace('openalex', 'OpenAlex').replace('crossref', 'Crossref').replace('europepmc', 'Europe PMC') || null; }
 function approvedEvidence(candidate) {
@@ -93,18 +127,37 @@ async function generateDraft(candidate, evidence) {
     'Afirmaciones y evaluaciones: ' + JSON.stringify(candidate.evidenceDiscovery.checks.map(check => ({ claim: check.claim, interpretation: check.interpretation, providers: check.providers, resultCount: check.resultCount }))),
     'Registros bibliográficos encontrados (no verificados): ' + JSON.stringify(evidence.map(record => ({ id: evidenceId(record), provider: record.provider, title: record.title, doi: record.doi, authors: record.authors, source: record.source, publicationDate: record.publicationDate, abstract: record.abstract, url: record.url })))
   ].join('\n\n');
-  const response = await fetch(endpoint, {
-    method: 'POST',
-    headers: { authorization: 'Bearer ' + token, 'content-type': 'application/json' },
-    body: JSON.stringify({ messages: [{ role: 'system', content: 'Responde únicamente JSON válido.' }, { role: 'user', content: prompt }], max_tokens: MAX_TOKENS }),
-    signal: AbortSignal.timeout(60000)
-  });
-  const payload = await response.json();
-  if (!response.ok || payload.success === false) throw new Error('Cloudflare Workers AI: HTTP ' + response.status + ' ' + JSON.stringify(payload.errors || []));
-  const raw = extractResponse(payload).trim();
-  const jsonText = raw.replace(/^\u0060{3}(?:json)?\s*/i, '').replace(/\s*\u0060{3}$/, '');
+  let messages = [
+    { role: 'system', content: 'Responde exclusivamente con un objeto JSON válido. Sin Markdown, sin bloques de código y sin texto adicional.' },
+    { role: 'user', content: prompt }
+  ];
   let draft;
-  try { draft = JSON.parse(jsonText); } catch (_) { throw new Error('El modelo devolvió un borrador que no es JSON válido.'); }
+  let parseError;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const response = await fetch(endpoint, {
+      method: 'POST',
+      headers: { authorization: 'Bearer ' + token, 'content-type': 'application/json' },
+      body: JSON.stringify({ messages, max_tokens: MAX_TOKENS }),
+      signal: AbortSignal.timeout(60000)
+    });
+    const payload = await response.json();
+    if (!response.ok || payload.success === false) throw new Error('Cloudflare Workers AI: HTTP ' + response.status + ' ' + JSON.stringify(payload.errors || []));
+    const raw = extractResponse(payload).trim();
+    try {
+      draft = parseJsonObject(raw);
+      break;
+    } catch (error) {
+      parseError = error;
+      if (attempt === 0) {
+        messages = [
+          ...messages,
+          { role: 'assistant', content: raw.slice(0, 6000) },
+          { role: 'user', content: 'La respuesta anterior no era un objeto JSON completo. Reintenta desde cero y devuelve SOLO un objeto JSON válido, completo y compacto. No uses Markdown. Respeta exactamente las claves y restricciones del esquema indicado.' }
+        ];
+      }
+    }
+  }
+  if (!draft) throw new Error('No se pudo recuperar JSON válido tras dos intentos: ' + (parseError?.message || 'respuesta vacía'));
   const allowed = new Set(evidence.map(evidenceId));
   const errors = validateDraft(draft, allowed);
   if (errors.length) throw new Error('Borrador rechazado: ' + errors.join(' '));
@@ -131,16 +184,24 @@ async function main() {
     console.log('[CHINT draft] No hay candidatos recientes con descubrimiento bibliográfico completo y al menos dos proveedores independientes.');
     return;
   }
+  const failures = [];
   for (const { candidate, evidence } of eligible) {
-    const generated = await generateDraft(candidate, evidence);
-    draftsStore.drafts.push(generated);
-    console.log('[CHINT draft] Borrador creado para: ' + candidate.title);
+    try {
+      const generated = await generateDraft(candidate, evidence);
+      draftsStore.drafts.push(generated);
+      draftsStore.updatedAt = new Date().toISOString();
+      await writeJson('content/drafts.json', draftsStore);
+      console.log('[CHINT draft] Borrador creado para: ' + candidate.title);
+    } catch (error) {
+      failures.push({ title: candidate.title, message: error.message });
+      console.error('[CHINT draft] Candidato omitido; se continúa con el siguiente: ' + candidate.title + ' — ' + error.message);
+    }
   }
-  draftsStore.updatedAt = new Date().toISOString();
-  await writeJson('content/drafts.json', draftsStore);
+  console.log(JSON.stringify({ generated: eligible.length - failures.length, failed: failures.length, failures }, null, 2));
+  if (failures.length === eligible.length) throw new Error('Ninguno de los candidatos elegibles produjo un borrador válido.');
 }
 if (require.main === module) main().catch(error => {
   console.error('[CHINT draft] Error fatal:', error);
   process.exitCode = 1;
 });
-module.exports = { approvedEvidence, eligibleEvidence, validateDraft, extractResponse, evidenceId };
+module.exports = { approvedEvidence, eligibleEvidence, validateDraft, extractResponse, parseJsonObject, evidenceId };
