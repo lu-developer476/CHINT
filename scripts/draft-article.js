@@ -170,7 +170,7 @@ async function generateDraft(candidate, evidence) {
       messages[0],
       {
         role: 'user',
-        content: prompt + '\\n\\nREINTENTO: produce un JSON completo, sin razonamiento visible ni Markdown. Mantén exactamente tres secciones; cada párrafo debe tener entre 350 y 500 caracteres. Prioriza terminar el objeto JSON antes que añadir extensión. No agregues claves.'
+        content: prompt + '\n\nREINTENTO: produce un JSON completo, sin razonamiento visible ni Markdown. Mantén exactamente tres secciones; cada párrafo debe tener entre 350 y 500 caracteres. Prioriza terminar el objeto JSON antes que añadir extensión. No agregues claves.'
       }
     ];
     const response = await fetch(endpoint, {
