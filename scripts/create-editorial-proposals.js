@@ -49,11 +49,12 @@ function validateGeneratedArticle(article) {
     if (typeof article?.[key] !== 'string' || !article[key].trim()) errors.push(key + ' es obligatorio.');
   }
   if (!CATEGORIES.includes(article?.category)) errors.push('Categoría fuera del catálogo.');
-  if (!Array.isArray(article?.tags) || article.tags.length < 2) errors.push('Se requieren al menos dos etiquetas.');
+  if (typeof article?.excerpt === 'string' && (article.excerpt.trim().length < 140 || article.excerpt.trim().length > 280)) errors.push('excerpt debe tener entre 140 y 280 caracteres.');
+  if (!Array.isArray(article?.tags) || article.tags.length < 2 || article.tags.length > 6 || article.tags.some(tag => typeof tag !== 'string' || !tag.trim())) errors.push('Se requieren entre dos y seis etiquetas válidas.');
   if (typeof article?.conclusion !== 'string' || article.conclusion.trim().length < 100) errors.push('La conclusión debe tener al menos 100 caracteres.');
-  if (!Array.isArray(article?.sections) || article.sections.length < 3) errors.push('Se requieren al menos tres secciones.');
+  if (!Array.isArray(article?.sections) || article.sections.length < 3 || article.sections.length > 5) errors.push('Se requieren entre tres y cinco secciones.');
   for (const [index, section] of (article?.sections || []).entries()) {
-    if (!section.heading || !Array.isArray(section.paragraphs) || !section.paragraphs.length) {
+    if (typeof section.heading !== 'string' || !section.heading.trim() || !Array.isArray(section.paragraphs) || section.paragraphs.length < 1 || section.paragraphs.length > 2) {
       errors.push('La sección ' + (index + 1) + ' está incompleta.');
       continue;
     }
