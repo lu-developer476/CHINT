@@ -110,7 +110,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if git diff --quiet -- editorial/proposals; then
+          if [ -z "$(git status --porcelain -- editorial/proposals)" ]; then
             echo "No hay propuestas editoriales nuevas."
             exit 0
           fi
