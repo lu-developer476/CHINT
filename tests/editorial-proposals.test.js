@@ -4,7 +4,7 @@ const { isEligible, slugify, parseJson, validateGeneratedArticle } = require('..
 
 function candidate(overrides = {}) {
   return {
-    id: 'candidate-1', status: 'new', sourceType: 'academic', priorityScore: 78,
+    id: 'candidate-1', status: 'new', sourceType: 'academic', priorityScore: 78, category: 'ciencia',
     title: 'A recent scientific study about learning systems',
     url: 'https://example.org/study', publishedAt: '2026-11-20T00:00:00.000Z',
     excerpt: 'A'.repeat(700),
