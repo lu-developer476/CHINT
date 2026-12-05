@@ -81,7 +81,7 @@ jobs:
           CHINT_VERIFY_MAX_ITEMS: "3"
         run: npm run verify:claims
         continue-on-error: true
-      - name: Redactar borradores con evidencia aprobada
+      - name: Generar propuestas editoriales con evidencia bibliográfica descubierta
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -103,10 +103,10 @@ jobs:
           git commit -m "chore(editorial): actualizar bandeja de investigación"
           git push
       - name: Preparar propuestas editoriales para revisión
-        if: always()
+        if: success()
         run: npm run propose
       - name: Abrir Pull Request editorial
-        if: always()
+        if: success()
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
