@@ -40,6 +40,9 @@ async function main() {
     if (proposal.reviewStatus !== 'pending_human_approval' || !proposal.article) continue;
     const article = proposal.article;
     if (known.has(article.id)) continue;
+    if (!Number.isFinite(article.editorialScore) || article.editorialScore < 85 || article.editorialScore > 100) {
+      throw new Error('La propuesta ' + proposal.proposalId + ' requiere editorialScore entre 85 y 100 antes de publicarse.');
+    }
 
     article.status = 'published';
     article.publishedAt = approvedAt;
