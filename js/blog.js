@@ -65,7 +65,7 @@
     if (article.readingMinutes) meta.appendChild(createElement('span', '', article.readingMinutes + ' min de lectura'));
     content.appendChild(meta);
 
-    const link = createElement('a', 'blog-card-link', 'Leer investigación →');
+    const link = createElement('a', 'blog-card-link', 'Leer investigación');
     link.href = articleUrl(article.slug);
     content.appendChild(link);
     card.appendChild(content);
@@ -103,11 +103,8 @@
       if (emptyState) emptyState.hidden = filtered.length > 0;
       if (emptyState) {
         emptyState.querySelector('h3').textContent = published.length === 0
-          ? 'La primera investigación está en camino.'
+          ? 'Próximamente'
           : 'No encontramos publicaciones.';
-        emptyState.querySelector('p').textContent = published.length === 0
-          ? 'Este espacio ya está preparado para recibir publicaciones de CHINT. Cuando se incorporen artículos, aparecerán aquí automáticamente.'
-          : 'Probá con otra búsqueda o seleccioná una categoría diferente.';
       }
     }
 
