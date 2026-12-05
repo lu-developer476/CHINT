@@ -346,7 +346,76 @@
         "editorialScore": 85,
         "approvalMethod": "manual_workflow_dispatch"
       }
+    },
+    {
+      "id": "2a29aa195cfa1f17646a",
+      "slug": "analisis-de-politicas-neuronales-para-la-programacion-en-modelos-max-plu",
+      "title": "Análisis de políticas neuronales para la programación en modelos max-plus conmutados",
+      "excerpt": "Un estudio propone una arquitectura de redes neuronales para optimizar sistemas de eventos discretos, buscando reducir la dependencia de búsquedas intensivas en tiempo de ejecución.",
+      "category": "inteligencia-artificial",
+      "status": "published",
+      "editorialScore": 85,
+      "publishedAt": "2026-12-05T22:49:17.046Z",
+      "tags": [
+        "inteligencia-artificial",
+        "ciencia"
+      ],
+      "readingMinutes": 2,
+      "sections": [
+        {
+          "heading": "Contexto de los sistemas de eventos discretos",
+          "paragraphs": [
+            "El trabajo parte de la premisa de que los sistemas de eventos discretos, regulados por sincronización y retardos, presentan linealidad en el álgebra max-plus. Una vez resueltos los conflictos de recursos, estos sistemas se comportan como lineales max-plus conmutados. El estudio señala que investigaciones anteriores emplearon esta recursión como un entorno de aprendizaje por refuerzo para talleres de trabajo repetitivos. Sin embargo, se identifica que las políticas de despacho lineales anteriores mostraban un rendimiento inferior al controlador predictivo de un solo paso (MPC-1+) en talleres de gran escala, a menos que se realizara una búsqueda exhaustiva de horarios."
+          ]
+        },
+        {
+          "heading": "Arquitectura de la política neuronal propuesta",
+          "paragraphs": [
+            "Para mitigar la necesidad de búsqueda en tiempo de prueba, los autores proponen una política más rica basada en el esquema de Giffler-Thompson. Esta arquitectura sustituye la puntuación lineal tradicional de 7 características por una red neuronal de 19 características. Adicionalmente, se integra una segunda red diseñada para aprender fechas de liberación dependientes del estado. Ambos componentes se entrenan conjuntamente mediante una actualización PPO adaptada a esta acción híbrida. Un aspecto técnico relevante es la normalización de características por periodo, lo que permite que la red sea aplicable a talleres de cualquier dimensión."
+          ]
+        },
+        {
+          "heading": "Evaluación de rendimiento y comparativa",
+          "paragraphs": [
+            "La investigación evalúa la propuesta en seis configuraciones distintas, con dimensiones de talleres que varían desde 3x3 hasta 10x5, considerando duraciones exactas y con ruido. Los resultados indican que la política greedy, sin necesidad de búsqueda en tiempo de prueba, obtuvo un costo medio inferior al del modelo MPC-1+ en todos los escenarios probados, con una mejora de entre el 6.0% y el 52.3%. Asimismo, se reporta una ventaja significativa en la velocidad de decisión, siendo entre 37 y 91 veces más rápida que el método de comparación en las pruebas realizadas."
+          ]
+        },
+        {
+          "heading": "Conclusión",
+          "paragraphs": [
+            "El estudio demuestra que una política de despacho neuronal más compleja puede superar la eficiencia de los controladores predictivos tradicionales en sistemas max-plus conmutados, eliminando la necesidad de búsquedas computacionales costosas. No obstante, los hallazgos se limitan a las seis configuraciones de talleres probadas y a la metodología de entrenamiento PPO empleada, dejando abierta la cuestión de su comportamiento en entornos de mayor complejidad no contemplados en este experimento."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models",
+          "url": "https://arxiv.org/abs/2612.04583"
+        }
+      ],
+      "editorialChecks": {
+        "criticalFailure": false,
+        "automatedScreening": {
+          "sourceEnabled": true,
+          "recentWithinSevenDays": true,
+          "noFuturePublicationDate": true,
+          "sourceMode": "primary_source_explainer",
+          "primarySourceOnly": true,
+          "bibliographicProviders": [
+            "OpenAlex",
+            "Crossref",
+            "Europe PMC"
+          ],
+          "independentEvidenceProviders": []
+        }
+      },
+      "editorialApproval": {
+        "approvedBy": "lu-developer476",
+        "approvedAt": "2026-12-05T22:49:17.046Z",
+        "editorialScore": 85,
+        "approvalMethod": "manual_workflow_dispatch"
+      }
     }
   ],
-  "updatedAt": "2026-12-05T22:48:33.258Z"
+  "updatedAt": "2026-12-05T22:49:17.046Z"
 }
