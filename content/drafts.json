@@ -1,199 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T20:49:41.573Z",
+  "updatedAt": "2026-12-05T20:51:21.363Z",
   "drafts": [
-    {
-      "id": "b311bd5eaa2dd7230d1d",
-      "candidateTitle": "Knowledge compression and reuse in AI and human contributions to mathematics",
-      "generatedAt": "2026-12-05T20:23:01.087Z",
-      "model": "@cf/google/gemma-4-26b-a4b-it",
-      "status": "rejected_insufficient_relevant_evidence",
-      "draft": {
-        "title": "Compresión de conocimiento y reutilización en la inteligencia artificial aplicada a las matemáticas",
-        "dek": "Un análisis sobre la deuda de compresión en la biblioteca Mathlib y su impacto en la capacidad de construcción de conocimiento matemático mediante agentes de IA.",
-        "summary": "El estudio investiga cómo la estructura de las pruebas matemáticas influye en su utilidad futura. Se introduce el concepto de 'deuda de compresión' para evaluar la eficiencia en la división de teoremas en lemas reutilizables, comparando el desempeño de agentes de IA de OpenAI con la producción humana en el entorno de Lean.",
-        "category": "inteligencia-artificial",
-        "sections": [
-          {
-            "heading": "Dimensiones de la compresión de conocimiento",
-            "paragraph": "La acumulación de conocimiento científico depende de la capacidad de comprimir información de manera efectiva. En el ámbito de la lógica formal, se proponen tres dimensiones críticas: la conceptual, la técnica y la deductiva. La deuda de compresión surge cuando un teorema se redacta de forma extensa sin fragmentarse en lemas nombrados que puedan ser aprovechados posteriormente. Este fenómeno sugiere que la falta de modularidad puede obstaculizar la progresión del conocimiento, similar a cómo otros sistemas requieren estructuras organizadas para su escalabilidad técnica.",
-            "source_ids": [
-              "openalex:https://openalex.org/W2247554185"
-            ]
-          },
-          {
-            "heading": "Correlación entre deuda y reutilización",
-            "paragraph": "La investigación plantea una hipótesis sobre la relación entre la estructura de una prueba y su probabilidad de ser utilizada por otros autores. Se observa que una mayor deuda de compresión podría correlacionarse negativamente con la reutilización de un teorema. Aunque la aplicación de métodos de correlación y regresión es estándar en el análisis de datos para validar estas tendencias, la evidencia actual en el estudio de Mathlib busca determinar si la complejidad no fragmentada actúa como una barrera para la construcción de nuevos resultados matemáticos.",
-            "source_ids": [
-              "crossref:10.2307/j.ctvc5pc9g.6"
-            ]
-          },
-          {
-            "heading": "Comparativa entre agentes de IA y humanos",
-            "paragraph": "Al evaluar 192 teoremas generados por agentes de IA de OpenAI frente a proyectos liderados por humanos, se busca establecer si la inteligencia artificial puede emular la eficiencia de compresión humana. La comparación no pretende validar la superioridad de un método sobre otro, sino identificar patrones de desarrollo. Se analiza si los modelos de IA tienden a generar estructuras más densas o menos modulares, lo que afectaría la integración de sus resultados en bibliotecas de conocimiento compartido como Lean.",
-            "source_ids": [
-              "crossref:10.18601/16923960.v16n1.01"
-            ]
-          }
-        ],
-        "conclusion": "El estudio identifica la deuda de compresión como un factor potencial que limita la reutilización de teoremas. Si bien se observa una tendencia en la comparación entre IA y humanos, la investigación subraya la necesidad de distinguir entre la capacidad de generar resultados y la capacidad de integrarlos en un ecosistema de conocimiento modular. Los límites actuales residen en la necesidad de validar si esta correlación es una regla estructural en la matemática formal o una característica específica de los conjuntos de datos analizados."
-      },
-      "references": [
-        {
-          "recordId": "crossref:10.18601/16923960.v16n1.01",
-          "provider": "Crossref",
-          "openAlexId": null,
-          "doi": "https://doi.org/10.18601/16923960.v16n1.01",
-          "title": "La regla de la división de la deuda en el regimen civil y la presunción de solidaridad en materia mercantil",
-          "publicationDate": "2019-01-17",
-          "workType": "journal-article",
-          "authors": [
-            "David Namén Baquero"
-          ],
-          "source": "Revista e-mercatoria",
-          "abstract": "Uno de los aspectos más inquietantes en el derecho de las obligaciones, es el atañedero a las obligaciones con sujeto plural. De antaño, en presencia de varios deudores, se consolidó la regla general de la mancomunidad, es decir, el acreedor debía dirigirse contra cada uno de sus deudores para satisfacer el pago de la deuda. Excepcionalmente, se permitió por mandato de la ley o mediante negocio jurídico, la posibilidad de que el acreedor, se dirigiera contra un solo deudor, para exigir el pago total de la obligación. Estos principios, han sido replanteados en la actualidad, donde la tendencia mayoritaria de los ordenamientos jurídicos, ha sido la de presumir, que en presencia de varios sujetos en el extremo pasivo de la obligación, estos se han obligado solidariamente, con lo que se ha planteado una decadencia del principio de la división de la deuda y el fortalecimiento de la presunción de solidaridad.",
-          "citedByCount": 0,
-          "url": "https://doi.org/10.18601/16923960.v16n1.01",
-          "primaryField": null
-        },
-        {
-          "recordId": "openalex:https://openalex.org/W2247554185",
-          "provider": "OpenAlex",
-          "openAlexId": "https://openalex.org/W2247554185",
-          "doi": null,
-          "title": "Plan de negocios para la creación de una escuela de postgrado en tecnologías informáticas y de telecomunicaciones en la FIEC-ESPOL",
-          "publicationDate": "2011-01-17",
-          "workType": "dissertation",
-          "authors": [
-            "Hortencia Esperanza Asanza Sanchez",
-            "Eddy Leonidas Bernal Encalada"
-          ],
-          "source": "Repositorio DSpace ESPOL (Escuela Superior Politécnica del Litoral)",
-          "abstract": "El presente trabajo muestra una propuesta para la formación de una Escuela de Posgrado en Tecnologías Informáticas y de Telecomunicaciones para la Facultad de Ingeniería en Electricidad y Computación, para ello, se dan primero las bases teóricas necesarias para la compresión de este proyecto, luego se desarrolla un plan de negocios que permite ver la oferta y la demanda que existe en nuestra ciudad, mostrando el mercado existente, en el cual, se analiza la competencia, nuestra posición competitiva, los factores críticos del éxito y nuestra ventaja competitiva y sus respectivas estrategias y planes de acción que permitan su consecución. Se elabora un modelo de calidad total con sus respectivos procesos, además se determinan los indicadores de calidad que permitirán monitorear nuestro proyecto. Se ha diseñado las mallas curriculares de las carreras propuestas, bajo criterios de competitividad e innovación y se muestran los perfiles profesionales con los que saldrán los estudiantes. Dentro de este plan también constan las características físico-ambientales de las aulas y oficinas, se muestra el perfil adecuado del personal docente a contratar, se plantea un modelo de estatuto y la est",
-          "citedByCount": 0,
-          "url": "https://openalex.org/W2247554185",
-          "primaryField": "Social Sciences"
-        },
-        {
-          "recordId": "crossref:10.2307/j.ctvc5pc9g.6",
-          "provider": "Crossref",
-          "openAlexId": null,
-          "doi": "https://doi.org/10.2307/j.ctvc5pc9g.6",
-          "title": "Correlación y regresión",
-          "publicationDate": "2018-01-19",
-          "workType": "book-chapter",
-          "authors": [],
-          "source": "Análisis exploratoria de datos",
-          "abstract": "",
-          "citedByCount": 0,
-          "url": "https://doi.org/10.2307/j.ctvc5pc9g.6",
-          "primaryField": null
-        }
-      ],
-      "editorialRejection": {
-        "rejectedAt": "2026-12-05T20:23:20.000Z",
-        "reason": "Las referencias recuperadas no guardan relación temática suficiente con el artículo. Se conserva el registro para auditoría; no se crea propuesta editorial ni se permite su publicación."
-      }
-    },
-    {
-      "id": "396ef690b603fb050c03",
-      "candidateTitle": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
-      "generatedAt": "2026-12-05T20:23:12.634Z",
-      "model": "@cf/google/gemma-4-26b-a4b-it",
-      "status": "rejected_insufficient_relevant_evidence",
-      "draft": {
-        "title": "La imposibilidad de la alineación universal: ¿Qué sacrificios son inevitables?",
-        "dek": "Un análisis sobre el cambio de paradigma necesario en la seguridad de la IA, transitando de la búsqueda de un objetivo fijo hacia la gestión de compensaciones y gobernanza de sistemas complejos.",
-        "summary": "El debate sobre la alineación de la inteligencia artificial sugiere que alcanzar un estado de concordancia total y universal es un objetivo inherentemente inalcanzable. Debido a las incompatibilidades derivadas de la elección social y los modelos de entrenamiento, la seguridad no debe entenderse como un estado final, sino como un proceso continuo de gestión de riesgos y compensaciones entre propiedades deseables.",
-        "category": "inteligencia-artificial",
-        "sections": [
-          {
-            "heading": "El mito de la alineación como objetivo estático",
-            "paragraph": "La concepción tradicional de la alineación de la IA como un objetivo fijo y alcanzable está siendo cuestionada por la necesidad de un enfoque dinámico. Se plantea que la alineación debe ser entendida como un proceso de interacción, adaptación y revisión constante. Esta perspectiva sugiere que la seguridad no es un parámetro que se establece una vez, sino una gestión continua de la evolución de los sistemas, similar a otros procesos de organización complejos donde la coordinación de objetivos puede presentar disparidades entre los distintos actores involucrados.",
-            "source_ids": [
-              "crossref:10.1787/888934073189"
-            ]
-          },
-          {
-            "heading": "Incompatibilidades fundamentales y elección social",
-            "paragraph": "Existen hipótesis que señalan la existencia de incompatibilidades fundamentales en la alineación de sistemas de propósito general. Estas limitaciones podrían derivar de los resultados de la elección social y de las dinámicas de los modelos de entrenamiento repetido, lo que impediría satisfacer todas las propiedades deseables de forma simultánea. Aunque la literatura técnica explora estas dimensiones, la evidencia actual no permite confirmar si estas restricciones son leyes matemáticas infranqueables o desafíos técnicos superables mediante nuevas arquitecturas de aprendizaje profundo.",
-            "source_ids": [
-              "openalex:https://openalex.org/W7237303990"
-            ]
-          },
-          {
-            "heading": "Hacia una gobernanza de compensaciones (trade-offs)",
-            "paragraph": "Dado que la perfección en la alineación parece teóricamente improbable, el desafío técnico y ético se desplaza hacia la gestión de compensaciones. En lugar de buscar una solución única, la investigación sugiere centrarse en la gobernanza de qué propiedades deben preservarse y cuáles pueden sacrificarse. Esto implica que la seguridad de la IA no puede depender exclusivamente de la alineación de valores, sino que requiere mecanismos de seguridad robustos a nivel de sistema que operen de manera independiente a la intención del modelo.",
-            "source_ids": [
-              "openalex:https://openalex.org/W7140966828",
-              "crossref:10.1787/888934073189"
-            ]
-          }
-        ],
-        "conclusion": "La alineación universal de la IA enfrenta límites teóricos derivados de la complejidad de los modelos y la diversidad de intereses. La evidencia sugiere que el enfoque debe evolucionar desde la búsqueda de una concordancia absoluta hacia una gestión pragmática de compensaciones y la implementación de salvaguardas sistémicas, reconociendo que la seguridad es un proceso de adaptación continua y no un estado de perfección técnica."
-      },
-      "references": [
-        {
-          "recordId": "openalex:https://openalex.org/W7237303990",
-          "provider": "OpenAlex",
-          "openAlexId": "https://openalex.org/W7237303990",
-          "doi": null,
-          "title": "Evaluación de Modelos de Aprendizaje Profundo y Series Temporales para la Detección de Amenazas en el Tráfico de Red",
-          "publicationDate": "2026-09-01",
-          "workType": "dissertation",
-          "authors": [
-            "Raimundo Jiménez Puerto"
-          ],
-          "source": "UNED repository",
-          "abstract": "Este trabajo aborda la detección de amenazas en el tráfico de red combinando modelos de aprendizaje profundo con técnicas de análisis de series temporales. El protocolo experimental comprueba si los registros de flujo incluidos en los datasets conservan su orden temporal y aplica un particionado temporal estricto al dataset seleccionado para la evaluación temporal de este trabajo, cuyos registros preservan dicho orden. La motivación principal surge de las limitaciones de los enfoques tradicionales basados en firmas y de la necesidad de detectar comportamientos maliciosos que no se manifiestan como eventos aislados, sino como patrones distribuidos en el tiempo. El estudio se apoya en una revisión del estado del arte sobre anomalías de red, representaciones de tráfico basadas en flujos, modelos de series temporales, arquitecturas de aprendizaje profundo y técnicas de explicabilidad. A partir de esta revisión, la metodología experimental evalúa detectores sobre tráfico NetFlow/IPFIX y presta especial atención a la fuga de información y a la preservación de la coherencia temporal durante el particionado de los datos. El trabajo evalúa comparativamente modelos clásicos y de aprendizaje ",
-          "citedByCount": 0,
-          "url": "https://openalex.org/W7237303990",
-          "primaryField": "Computer Science"
-        },
-        {
-          "recordId": "openalex:https://openalex.org/W7140966828",
-          "provider": "OpenAlex",
-          "openAlexId": "https://openalex.org/W7140966828",
-          "doi": null,
-          "title": "Evaluación de modelos fundacionales multimodales de deep learning para la clasificación de glaucoma a partir de imágenes de fondo de ojo",
-          "publicationDate": "2026-01-01",
-          "workType": "dissertation",
-          "authors": [
-            "Alba Lozano Guixa"
-          ],
-          "source": "Archivo Digital UPM (Universidad Politécnica de Madrid)",
-          "abstract": "La detección automática del glaucoma a partir de imágenes de fondo de ojo constituye una tarea de gran relevancia en oftalmología, ya que esta enfermedad es una de las principales causas de ceguera irreversible. El análisis de la morfología del nervio óptico presenta una elevada complejidad visual y variabilidad, lo que dificulta un diagnóstico preciso cuando depende exclusivamente de la interpretación clínica. En este contexto, el presente Trabajo de Fin de Grado se centra en la evaluación de modelos fundacionales multimodales de lenguaje e imagen aplicados a la clasificación de glaucoma. Concretamente, se analizan los modelos preentrenados FLAIR y KeepFIT, seleccionados por su especialización en el dominio oftalmológico, su disponibilidad pública y su capacidad para integrar conocimiento clínico mediante descripciones textuales. El estudio se realiza sobre una base de datos unificada construida a partir de conjuntos de datos públicos heterogéneos, sobre la que se aplica un pipeline de preprocesamiento orientado a reducir la variabilidad visual y mejorar la calidad de las imágenes. El objetivo principal ha sido analizar el rendimiento y la capacidad de generalización de ambos mode",
-          "citedByCount": 0,
-          "url": "https://openalex.org/W7140966828",
-          "primaryField": "Medicine"
-        },
-        {
-          "recordId": "crossref:10.1787/888934073189",
-          "provider": "Crossref",
-          "openAlexId": null,
-          "doi": "https://doi.org/10.1787/888934073189",
-          "title": "Graphique 5.4. La alineación de los objetivos de los proyectos es menor en la mayoría de los socios para el desarrollo",
-          "publicationDate": "2019-12-10",
-          "workType": "component",
-          "authors": [],
-          "source": null,
-          "abstract": "",
-          "citedByCount": 2,
-          "url": "https://doi.org/10.1787/888934073189",
-          "primaryField": null
-        }
-      ],
-      "editorialRejection": {
-        "rejectedAt": "2026-12-05T20:23:20.000Z",
-        "reason": "Las referencias recuperadas no guardan relación temática suficiente con el artículo. Se conserva el registro para auditoría; no se crea propuesta editorial ni se permite su publicación."
-      }
-    },
     {
       "id": "b311bd5eaa2dd7230d1d",
       "candidateTitle": "Knowledge compression and reuse in AI and human contributions to mathematics",
       "generatedAt": "2026-12-05T20:39:26.998Z",
       "model": "@cf/google/gemma-4-26b-a4b-it",
-      "status": "proposal_committed_for_review",
+      "status": "rejected_insufficient_relevant_evidence",
       "draft": {
         "title": "Análisis de la compresión de conocimiento y la deuda técnica en la formalización matemática mediante IA",
         "dek": "Un estudio sobre la biblioteca Mathlib (Lean) investiga cómo la estructura de los teoremas influye en su capacidad de ser reutilizados, introduciendo el concepto de deuda de compresión.",
@@ -278,15 +92,32 @@
           "primaryField": null
         }
       ],
-      "proposalPath": "editorial/proposals/b311bd5eaa2dd7230d1d.json",
-      "proposalCommittedAt": "2026-12-05T20:47:24.536Z"
+      "editorialRejection": {
+        "rejectedAt": "2026-12-05T20:51:21.363Z",
+        "reason": "Retirada tras una auditoría de pertinencia: las referencias no coinciden con los conceptos distintivos del título de la fuente principal o solo comparten vocabulario genérico. No se permite su publicación."
+      },
+      "attemptHistory": [
+        {
+          "status": "rejected_insufficient_relevant_evidence",
+          "generatedAt": "2026-12-05T20:23:01.087Z",
+          "rejectedAt": "2026-12-05T20:23:20.000Z",
+          "reason": "Las referencias recuperadas no guardan relación temática suficiente con el artículo. Se conserva el registro para auditoría; no se crea propuesta editorial ni se permite su publicación."
+        },
+        {
+          "status": "proposal_withdrawn_after_relevance_audit",
+          "generatedAt": "2026-12-05T20:39:26.998Z",
+          "withdrawnAt": "2026-12-05T20:51:21.363Z",
+          "proposalPath": "editorial/proposals/b311bd5eaa2dd7230d1d.json",
+          "reason": "Retirada tras una auditoría de pertinencia: las referencias no coinciden con los conceptos distintivos del título de la fuente principal o solo comparten vocabulario genérico. No se permite su publicación."
+        }
+      ]
     },
     {
       "id": "396ef690b603fb050c03",
       "candidateTitle": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
       "generatedAt": "2026-12-05T20:39:43.024Z",
       "model": "@cf/google/gemma-4-26b-a4b-it",
-      "status": "proposal_committed_for_review",
+      "status": "rejected_insufficient_relevant_evidence",
       "draft": {
         "title": "La imposibilidad de la alineación universal: ¿Qué sacrificios exige la IA?",
         "dek": "Un análisis sobre la transición de la alineación de la inteligencia artificial de un objetivo estático a un proceso de gestión de compensaciones y gobernanza de sistemas.",
@@ -374,15 +205,32 @@
           "primaryField": null
         }
       ],
-      "proposalPath": "editorial/proposals/396ef690b603fb050c03.json",
-      "proposalCommittedAt": "2026-12-05T20:47:24.536Z"
+      "editorialRejection": {
+        "rejectedAt": "2026-12-05T20:51:21.363Z",
+        "reason": "Retirada tras una auditoría de pertinencia: las referencias no coinciden con los conceptos distintivos del título de la fuente principal o solo comparten vocabulario genérico. No se permite su publicación."
+      },
+      "attemptHistory": [
+        {
+          "status": "rejected_insufficient_relevant_evidence",
+          "generatedAt": "2026-12-05T20:23:12.634Z",
+          "rejectedAt": "2026-12-05T20:23:20.000Z",
+          "reason": "Las referencias recuperadas no guardan relación temática suficiente con el artículo. Se conserva el registro para auditoría; no se crea propuesta editorial ni se permite su publicación."
+        },
+        {
+          "status": "proposal_withdrawn_after_relevance_audit",
+          "generatedAt": "2026-12-05T20:39:43.024Z",
+          "withdrawnAt": "2026-12-05T20:51:21.363Z",
+          "proposalPath": "editorial/proposals/396ef690b603fb050c03.json",
+          "reason": "Retirada tras una auditoría de pertinencia: las referencias no coinciden con los conceptos distintivos del título de la fuente principal o solo comparten vocabulario genérico. No se permite su publicación."
+        }
+      ]
     },
     {
       "id": "52142e77b878dee970a9",
       "candidateTitle": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
       "generatedAt": "2026-12-05T20:47:22.027Z",
       "model": "@cf/google/gemma-4-26b-a4b-it",
-      "status": "proposal_committed_for_review",
+      "status": "rejected_insufficient_relevant_evidence",
       "draft": {
         "title": "Evaluación de agentes de IA en entornos corporativos: El benchmark ORGWorld",
         "dek": "Un nuevo marco de evaluación busca medir la capacidad de los agentes de inteligencia artificial para integrarse como colaboradores en simulaciones de jornadas laborales complejas.",
@@ -523,15 +371,26 @@
           "primaryField": null
         }
       ],
-      "proposalPath": "editorial/proposals/52142e77b878dee970a9.json",
-      "proposalCommittedAt": "2026-12-05T20:47:24.536Z"
+      "editorialRejection": {
+        "rejectedAt": "2026-12-05T20:51:21.363Z",
+        "reason": "Retirada tras una auditoría de pertinencia: las referencias no coinciden con los conceptos distintivos del título de la fuente principal o solo comparten vocabulario genérico. No se permite su publicación."
+      },
+      "attemptHistory": [
+        {
+          "status": "proposal_withdrawn_after_relevance_audit",
+          "generatedAt": "2026-12-05T20:47:22.027Z",
+          "withdrawnAt": "2026-12-05T20:51:21.363Z",
+          "proposalPath": "editorial/proposals/52142e77b878dee970a9.json",
+          "reason": "Retirada tras una auditoría de pertinencia: las referencias no coinciden con los conceptos distintivos del título de la fuente principal o solo comparten vocabulario genérico. No se permite su publicación."
+        }
+      ]
     },
     {
       "id": "d2ca632a8f50e1c9c896",
       "candidateTitle": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
       "generatedAt": "2026-12-05T20:49:39.289Z",
       "model": "@cf/google/gemma-4-26b-a4b-it",
-      "status": "proposal_committed_for_review",
+      "status": "rejected_insufficient_relevant_evidence",
       "draft": {
         "title": "BankGateBench: Evaluación de la capacidad de escalamiento humano en agentes de IA bancaria",
         "dek": "Un nuevo benchmark analiza la eficacia de los modelos de lenguaje para identificar situaciones que requieren intervención humana basándose en regulaciones financieras complejas.",
@@ -633,8 +492,19 @@
           "primaryField": null
         }
       ],
-      "proposalPath": "editorial/proposals/d2ca632a8f50e1c9c896.json",
-      "proposalCommittedAt": "2026-12-05T20:49:41.573Z"
+      "editorialRejection": {
+        "rejectedAt": "2026-12-05T20:51:21.363Z",
+        "reason": "Retirada tras una auditoría de pertinencia: las referencias no coinciden con los conceptos distintivos del título de la fuente principal o solo comparten vocabulario genérico. No se permite su publicación."
+      },
+      "attemptHistory": [
+        {
+          "status": "proposal_withdrawn_after_relevance_audit",
+          "generatedAt": "2026-12-05T20:49:39.289Z",
+          "withdrawnAt": "2026-12-05T20:51:21.363Z",
+          "proposalPath": "editorial/proposals/d2ca632a8f50e1c9c896.json",
+          "reason": "Retirada tras una auditoría de pertinencia: las referencias no coinciden con los conceptos distintivos del título de la fuente principal o solo comparten vocabulario genérico. No se permite su publicación."
+        }
+      ]
     }
   ]
 }

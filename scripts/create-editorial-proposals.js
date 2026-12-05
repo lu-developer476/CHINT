@@ -20,6 +20,19 @@ function serializeJson(value) {
   return JSON.stringify(value, null, 2) + '\n';
 }
 
+function comparableTitle(value) {
+  return String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+}
+
+function isDuplicatePrimarySource(candidate, record) {
+  const candidateUrl = String(candidate?.url || '').trim().replace(/\/+$/, '').toLowerCase();
+  const recordUrl = String(record?.url || '').trim().replace(/\/+$/, '').toLowerCase();
+  if (candidateUrl && recordUrl && candidateUrl === recordUrl) return true;
+  const candidateTitle = comparableTitle(candidate?.title);
+  return Boolean(candidateTitle && candidateTitle === comparableTitle(record?.title));
+}
+
 async function readJson(file, fallback) {
   try { return JSON.parse(await fs.readFile(path.join(ROOT, file), 'utf8')); }
   catch (error) { if (error.code === 'ENOENT') return fallback; throw error; }
@@ -48,7 +61,7 @@ async function main() {
         : null));
     if (!candidate || !source || !draft.draft || !Array.isArray(draft.references)) continue;
 
-    const relevantReferences = draft.references.filter(record => isRelevantEvidenceRecord(candidate, record));
+    const relevantReferences = draft.references.filter(record => !isDuplicatePrimarySource(candidate, record) && isRelevantEvidenceRecord(candidate, record));
     const relevantProviders = new Set(relevantReferences.map(evidenceProvider).filter(Boolean));
     if (relevantReferences.length < 2 || relevantProviders.size < 2) {
       draft.status = 'rejected_insufficient_relevant_evidence';
@@ -150,4 +163,4 @@ async function main() {
 }
 
 if (require.main === module) main().catch(error => { console.error('[CHINT proposals]', error); process.exitCode = 1; });
-module.exports = { slugify, estimateReadingMinutes, serializeJson };
+module.exports = { slugify, estimateReadingMinutes, serializeJson, isDuplicatePrimarySource };

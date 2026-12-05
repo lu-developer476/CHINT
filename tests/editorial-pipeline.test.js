@@ -1,7 +1,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const { eligibleEvidence, validateDraft } = require('../scripts/draft-article');
-const { slugify, estimateReadingMinutes, serializeJson } = require('../scripts/create-editorial-proposals');
+const { slugify, estimateReadingMinutes, serializeJson, isDuplicatePrimarySource } = require('../scripts/create-editorial-proposals');
 
 function candidate(overrides = {}) {
   return {
@@ -80,4 +80,16 @@ test('proposal serialization writes valid JSON with a real trailing newline', ()
   assert.equal(serialized.endsWith('\n'), true);
   assert.doesNotThrow(() => JSON.parse(serialized));
   assert.equal(serialized.endsWith('\\n'), false);
+});
+
+
+test('does not count a duplicate of the primary source as supporting evidence', () => {
+  assert.equal(isDuplicatePrimarySource(
+    { title: 'The Impossibility of Universal Alignment', url: 'https://arxiv.org/abs/2601.00001' },
+    { title: 'The Impossibility of Universal Alignment', url: 'https://openalex.org/W123' }
+  ), true);
+  assert.equal(isDuplicatePrimarySource(
+    { title: 'Primary article', url: 'https://example.org/paper' },
+    { title: 'Independent supporting paper', url: 'https://example.org/ref' }
+  ), false);
 });

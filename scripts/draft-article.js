@@ -82,8 +82,8 @@ function evidenceProvider(record) { return record.provider || String(record.reco
 const EVIDENCE_STOPWORDS = new Set((
   'the and for with from into onto about over under between through while where when what which that this these those their them they your yours our ours its are was were been being has have had does did doing can could should would may might must not no nor but or if then than also very more most less such only other another each both all any some same different new first second third ' +
   'el la los las de del y en por para con sin sobre entre que se un una unos unas al como mas menos este esta estos estas ese esa esos esas sus su es son fue fueron puede pueden debe deben hay no pero tambien desde hasta tras hacia durante mediante donde cual cuales quien quienes porque segun cada todo toda todos todas otros otras ' +
-  'artificial intelligence inteligencia artificial ai model models modelo modelos study studies estudio estudios research investigacion investigaciones paper papers article articles articulo articulos technology tecnologia tecnologias system systems sistema sistemas framework approach method methods metodo metodos methodology analysis analisis evaluation evaluacion based using use used via work works trabajo trabajos'
-).split(/\\s+/));
+  'artificial intelligence inteligencia artificial ai model models modelo modelos study studies estudio estudios research investigacion investigaciones paper papers article articles articulo articulos technology tecnologia tecnologias system systems sistema sistemas framework approach method methods metodo metodos methodology analysis analisis evaluation evaluacion based using use used via work works trabajo trabajos human humans humano humana humanos humanas contribution contributions'
+).split(/\s+/));
 const EVIDENCE_ALIASES = new Map([
   ['mathematical','mathematics'],['mathematics','mathematics'],['matematica','mathematics'],['matematicas','mathematics'],
   ['compression','compression'],['compressed','compression'],['compressing','compression'],['compresion','compression'],
@@ -95,10 +95,17 @@ const EVIDENCE_ALIASES = new Map([
   ['proof','proof'],['proofs','proof'],['prueba','proof'],['pruebas','proof'],
   ['lemma','lemma'],['lemmas','lemma'],['lema','lemma'],['lemas','lemma'],
   ['universal','universal'],['universality','universal'],['universalidad','universal'],
-  ['impossibility','impossibility'],['impossible','impossibility'],['imposibilidad','impossibility']
+  ['impossibility','impossibility'],['impossible','impossibility'],['imposibilidad','impossibility'],
+  ['agent','agent'],['agents','agent'],['agente','agent'],['agentes','agent'],
+  ['coworker','coworker'],['coworkers','coworker'],
+  ['environment','environment'],['environments','environment'],
+  ['benchmark','benchmark'],['benchmarking','benchmark'],
+  ['banking','banking'],['bancario','banking'],['bancaria','banking'],
+  ['escalation','escalation'],['escalamiento','escalation'],['derivacion','escalation'],
+  ['regulation','regulation'],['regulacion','regulation']
 ]);
 function evidenceTerms(value) {
-  const tokens = String(value || '').normalize('NFD').replace(/[\\u0300-\\u036f]/g, '')
+  const tokens = String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
     .toLowerCase().match(/[a-z0-9]{3,}/g) || [];
   return [...new Set(tokens.map(token => EVIDENCE_ALIASES.get(token) || token))]
     .filter(token => token.length >= 4 && !EVIDENCE_STOPWORDS.has(token));
@@ -108,13 +115,48 @@ function candidateTopicText(candidate) {
   return [candidate?.title, research.summary, research.topic].filter(Boolean).join(' ');
 }
 function isRelevantEvidenceRecord(candidate, record) {
-  const topicTerms = evidenceTerms(candidateTopicText(candidate));
+  // Solo se usan conceptos distintivos del título de la fuente principal.
+  // El resumen del modelo puede introducir términos ambiguos que generan coincidencias falsas.
+  const topicTerms = evidenceTerms(candidate?.title);
   const titleTerms = new Set(evidenceTerms(record?.title));
   const contentTerms = new Set(evidenceTerms([record?.title, record?.abstract, record?.source].filter(Boolean).join(' ')));
-  const topicMatches = topicTerms.filter(term => contentTerms.has(term));
   const titleMatches = topicTerms.filter(term => titleTerms.has(term));
-  const minimumMatches = topicTerms.length >= 4 ? 2 : 1;
-  return topicTerms.length >= 2 && topicMatches.length >= minimumMatches && titleMatches.length >= 1;
+  const contentMatches = topicTerms.filter(term => contentTerms.has(term));
+  const minimumTitleMatches = topicTerms.length >= 4 ? 2 : 1;
+  const minimumContentMatches = topicTerms.length >= 4 ? 3 : 2;
+  return topicTerms.length >= 2 &&
+    titleMatches.length >= minimumTitleMatches &&
+    contentMatches.length >= minimumContentMatches;
+}
+
+function upsertDraftById(drafts, generated) {
+  const matches = drafts.filter(item => item?.id === generated.id);
+  const firstIndex = drafts.findIndex(item => item?.id === generated.id);
+  const history = [
+    ...(Array.isArray(generated.attemptHistory) ? generated.attemptHistory : []),
+    ...matches.flatMap(item => [
+      ...(Array.isArray(item.attemptHistory) ? item.attemptHistory : []),
+      ...(item.editorialRejection ? [{
+        status: item.status || 'rejected_insufficient_relevant_evidence',
+        generatedAt: item.generatedAt || null,
+        ...item.editorialRejection
+      }] : [])
+    ])
+  ];
+  const uniqueHistory = [];
+  const seenHistory = new Set();
+  for (const entry of history) {
+    const key = JSON.stringify(entry);
+    if (!seenHistory.has(key)) {
+      seenHistory.add(key);
+      uniqueHistory.push(entry);
+    }
+  }
+  const nextDraft = { ...generated };
+  if (uniqueHistory.length) nextDraft.attemptHistory = uniqueHistory;
+  const output = drafts.filter(item => item?.id !== generated.id);
+  output.splice(firstIndex < 0 ? output.length : Math.min(firstIndex, output.length), 0, nextDraft);
+  return output;
 }
 
 function selectEvidenceForPrompt(evidence, limit = 10) {
@@ -381,7 +423,7 @@ async function main() {
   for (const { candidate, evidence } of eligible) {
     try {
       const generated = await generateDraft(candidate, evidence);
-      draftsStore.drafts.push(generated);
+      draftsStore.drafts = upsertDraftById(draftsStore.drafts || [], generated);
       draftsStore.updatedAt = new Date().toISOString();
       await writeJson('content/drafts.json', draftsStore);
       console.log('[CHINT draft] Borrador creado para: ' + candidate.title);
@@ -397,4 +439,4 @@ if (require.main === module) main().catch(error => {
   console.error('[CHINT draft] Error fatal:', error);
   process.exitCode = 1;
 });
-module.exports = { approvedEvidence, eligibleEvidence, validateDraft, extractResponse, responseDiagnostics, parseJsonObject, evidenceId, evidenceProvider, selectEvidenceForPrompt, applyCitationRepair, hasOnlyCitationErrors, candidateTopicText, isRelevantEvidenceRecord };
+module.exports = { approvedEvidence, eligibleEvidence, validateDraft, extractResponse, responseDiagnostics, parseJsonObject, evidenceId, evidenceProvider, selectEvidenceForPrompt, applyCitationRepair, hasOnlyCitationErrors, candidateTopicText, isRelevantEvidenceRecord, upsertDraftById };

@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { approvedEvidence, validateDraft, extractResponse, responseDiagnostics, parseJsonObject, selectEvidenceForPrompt, applyCitationRepair, hasOnlyCitationErrors, isRelevantEvidenceRecord, evidenceProvider } = require('../scripts/draft-article');
+const { approvedEvidence, validateDraft, extractResponse, responseDiagnostics, parseJsonObject, selectEvidenceForPrompt, applyCitationRepair, hasOnlyCitationErrors, isRelevantEvidenceRecord, evidenceProvider, upsertDraftById } = require('../scripts/draft-article');
 function approvedCandidate() {
   return {
     editorialApproval: { approvedBy: 'editor@example.org', approvedAt: '2026-12-04T00:00:00.000Z', rationale: 'Revisión editorial inicial documentada.' },
@@ -203,4 +203,56 @@ test('exports evidenceProvider for the editorial proposal pipeline', () => {
   assert.equal(evidenceProvider({ recordId: 'crossref:10.1234/example' }), 'Crossref');
   assert.equal(evidenceProvider({ recordId: 'europepmc:123456' }), 'Europe PMC');
   assert.equal(evidenceProvider({}), null);
+});
+
+
+test('matches literature against distinctive candidate-title anchors, not generic summary vocabulary', () => {
+  const cases = [
+    {
+      candidate: { title: 'Knowledge compression and reuse in AI and human contributions to mathematics' },
+      unrelated: [
+        { title: 'La regla de la división de la deuda en el régimen civil y la presunción de solidaridad en materia mercantil', abstract: 'La división de la deuda en el derecho de las obligaciones.' },
+        { title: 'Plan de negocios para la creación de una escuela de postgrado en tecnologías informáticas y de telecomunicaciones', abstract: 'Bases teóricas para la comprensión de un proyecto de formación.' },
+        { title: '¿Por qué los humanos que utilizamos la IA necesitamos a Tomás de Aquino y Aristóteles?', abstract: 'Reflexiones sobre el procesamiento humano de información mediante inteligencia artificial.' }
+      ],
+      related: { title: 'Knowledge compression and reuse for formal mathematical proofs', abstract: 'Reusable theorem lemmas in mathematical knowledge libraries.' }
+    },
+    {
+      candidate: { title: 'The Impossibility of Universal Alignment: What Must be Sacrificed?' },
+      unrelated: [
+        { title: 'Evaluación de modelos fundacionales multimodales de deep learning para la clasificación de glaucoma' },
+        { title: 'Diseño de un modelo de diagnóstico e implementación de TIC basado en conocimiento organizacional' },
+        { title: 'Reimaginando la agencia de datos en sistemas agénticos para la interacción humano-datos' }
+      ],
+      related: { title: 'The impossibility of universal AI alignment under social choice constraints', abstract: 'A formal analysis of universal alignment and unavoidable trade-offs.' }
+    },
+    {
+      candidate: { title: 'ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments' },
+      unrelated: [
+        { title: 'Una técnica para la optimización de indicadores técnicos bursátiles mediante algoritmos evolutivos' },
+        { title: 'Investigación 5.0: Inteligencia artificial, creatividad humana y producción científica' },
+        { title: 'Medición de la capacidad dinámica de absorción en gerencia de proyectos para empresas del sector TIC' },
+        { title: 'Eficacia y limitaciones de los sistemas biométricos en la verificación de identidad' },
+        { title: 'Método para la verificación de sistemas híbridos basado en propagación de etiquetas' }
+      ],
+      related: { title: 'Benchmarking collaborative AI agents as coworkers in realistic company environments', abstract: 'A benchmark of agent collaboration across realistic enterprise workflows.' }
+    }
+  ];
+
+  for (const item of cases) {
+    for (const record of item.unrelated) assert.equal(isRelevantEvidenceRecord(item.candidate, record), false, record.title);
+    assert.equal(isRelevantEvidenceRecord(item.candidate, item.related), true, item.related.title);
+  }
+});
+
+test('upserts a regenerated draft by ID and preserves rejected attempts as history', () => {
+  const previous = [
+    { id: 'same-id', status: 'rejected_insufficient_relevant_evidence', generatedAt: '2026-12-01T00:00:00.000Z', editorialRejection: { rejectedAt: '2026-12-01T00:01:00.000Z', reason: 'First rejection' } },
+    { id: 'other-id', status: 'draft_pending_editorial_review' },
+    { id: 'same-id', status: 'rejected_insufficient_relevant_evidence', generatedAt: '2026-12-02T00:00:00.000Z', editorialRejection: { rejectedAt: '2026-12-02T00:01:00.000Z', reason: 'Second rejection' } }
+  ];
+  const updated = upsertDraftById(previous, { id: 'same-id', status: 'draft_pending_editorial_review', generatedAt: '2026-12-03T00:00:00.000Z' });
+  assert.equal(updated.filter(item => item.id === 'same-id').length, 1);
+  assert.equal(updated.find(item => item.id === 'other-id') !== undefined, true);
+  assert.deepEqual(updated.find(item => item.id === 'same-id').attemptHistory.map(item => item.reason), ['First rejection', 'Second rejection']);
 });
