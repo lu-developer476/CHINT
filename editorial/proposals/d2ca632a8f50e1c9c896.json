@@ -1,0 +1,535 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "d2ca632a8f50e1c9c896",
+  "createdAt": "2026-12-05T22:04:14.598Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.04538",
+    "publishedAt": "2026-12-04T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Se presenta BankGateBench, un nuevo benchmark diseñado para evaluar la capacidad de los agentes de IA en el sector bancario para identificar cuándo una acción requiere escalamiento humano según regulaciones y políticas. El benchmark consta de 558 escenarios sintéticos organizados en 83 conjuntos de perturbación, integrando 65 reglas aplicables (regulaciones de EE. UU., redes de tarjetas e inversores) y 39 reglas distractoras de la UE y el Reino Unido. La evaluación de tres modelos de lenguaje mostró que el mejor rendimiento alcanzó un 46.6% de resolución de conjuntos, lo que indica dificultades significativas para cumplir con la totalidad de los escenarios en cada conjunto de reglas.",
+    "research_questions": [
+      "¿Qué tan capaces son los agentes basados en LLM para identificar la necesidad de intervención humana basándose en reglas regulatorias y políticas bancarias?",
+      "¿Cómo afecta la inclusión de reglas distractoras de otras jurisdicciones (UE/UK) al rendimiento de los modelos en un contexto de regulaciones de EE. UU.?",
+      "¿Cuál es la eficacia de un pipeline que traduce cláusulas regulatorias en reglas ejecutables para la creación de benchmarks de cumplimiento?"
+    ],
+    "claims_to_verify": [
+      "El mejor modelo evaluado solo resuelve el 46.6% de los conjuntos de escenarios.",
+      "BankGateBench utiliza un pipeline que traduce cláusulas de políticas y regulaciones en reglas ejecutables.",
+      "El benchmark incluye 65 reglas aplicables y 39 reglas distractoras de la UE y el Reino Unido.",
+      "Los benchmarks existentes fallan al no medir directamente si un agente identifica la necesidad de revisión humana."
+    ],
+    "limitations": [
+      "El estudio utiliza escenarios sintéticos en lugar de datos reales de transacciones bancarias.",
+      "El rendimiento se mide por la resolución completa de conjuntos de escenarios, lo que puede ser una métrica muy estricta.",
+      "La evaluación se limita a tres modelos de lenguaje específicos.",
+      "El abstract no detalla cuáles son los tres modelos de lenguaje evaluados."
+    ],
+    "suggested_angle": "Evaluación de la capacidad de los agentes de IA bancaria para reconocer límites operativos y solicitar escalamiento humano mediante el nuevo benchmark BankGateBench.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-05T02:52:32.852Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "El mejor modelo evaluado solo resuelve el 46.6% de los conjuntos de escenarios.",
+        "searchedAt": "2026-12-05T02:50:54.817Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1481338594",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1481338594",
+            "doi": null,
+            "title": "Metodología para el establecimiento de los beneficios de la operación de centrales de generación con energías renovables en el SNI",
+            "publicationDate": "2015-06-30",
+            "workType": "dissertation",
+            "authors": [
+              "Chávez Erazo",
+              "David L. Rolando"
+            ],
+            "source": "Repositorio Digital (Escuela Politécnica Nacional)",
+            "abstract": "Resumen .- En el presente trabajo se muestra una metodología que permite determinar los beneficios en la operación de las centrales de energías renovables (ER). Además muestra el proceso del desarrollo de la metodología a través del análisis de diferentes tópicos, los cuales se utilizan para la evaluación de diferentes parámetros que constituyen la metodología en si. La metodología determina los beneficios desde el punto de vista de dos aspectos, estos son: aspectos técnicos y económicos, aunque dentro de los aspectos económicos están inherentes aspectos ambientales y sociales. Cada uno de estos aspectos tiene varios enfoques de evaluación que permiten en si la determinación global de los beneficios anteriormente mencionados. Finalmente se presenta un ejemplo de aplicación de la metodología, se trata de la evaluación de la central fotovoltaica “La Libertad” de 995 kW de capacidad ubicada en la provincia de Santa Elena. Mediante este análisis se obtienen importantes conclusiones Abstract.- In this paper a methodology to determine benefits in the operation of renewable energy plants (ER) is shown. Also shows the development process of the methodology by analysis of different topics, ",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W1481338594",
+            "primaryField": "Energy"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W943018144",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W943018144",
+            "doi": "https://doi.org/10.48713/10336_2441",
+            "title": "El impacto local de las políticas internacionales de agua y su relación con los organismos multilaterales: el caso de Puebla, México",
+            "publicationDate": "2011-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Melina Neiman"
+            ],
+            "source": "Repositorio Institucional E-DocUR (Universidad Del Rosario)",
+            "abstract": "El tema central de este documento es la incorporación de una aproximación teórica de análisis sobre la relación existente entre la realización y entramado de políticas públicas desde el ámbito de la agenda internacional sostenida por las organizaciones multilaterales a nivel mundial y sus influencias en los países miembros, en el ámbito de lo local.",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.48713/10336_2441",
+            "primaryField": "Environmental Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7112004411",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7112004411",
+            "doi": null,
+            "title": "Estudio del impacto del conjunto de comunidades energéticas renovables en el sistema de generación eléctrica centralizado a nivel de un país",
+            "publicationDate": "2025-05-01",
+            "workType": "dissertation",
+            "authors": [
+              "Liu, Linan"
+            ],
+            "source": "Repositorio Institucional de la Universidad de Málaga (University of Málaga)",
+            "abstract": "En la actualidad, el uso de paneles solares fotovoltaicos para el autoconsumo en hogares está en auge, mientras que las comunidades energéticas están creciendo rápidamente, lo que permite a los usuarios generar su propia energía y, en algunos casos, vender excedentes. No obstante, la generación renovable, como la fotovoltaica, necesita apoyo de otros sistemas de generación y almacenamiento para asegurar el suministro cuando las condiciones de generación no son favorables, como durante la noche. A medida que aumenta la generación en comunidades energéticas, la demanda del sistema eléctrico centralizado disminuye, lo que resulta en una menor utilización de ciertas plantas, que, aunque de bajo uso, deben mantenerse en funcionamiento por razones de fiabilidad. Esto plantea un desafío económico, ya que estas plantas deberán cubrir sus costes fijos con menores ingresos, lo que incrementará el coste de la energía que aportan. Este estudio investiga el impacto de las comunidades energéticas sobre el sistema eléctrico centralizado, con especial enfoque en las comunidades fotovoltaicas. Se propone un modelo general que se aplicará al caso de España peninsular, considerando diferentes fraccio",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7112004411",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2233499811",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2233499811",
+            "doi": null,
+            "title": "Elaboración de una guía de actividades lúdicas con el enfoque de Froebel que permitirá el desarrollo integral en los niños y niñas del centro de desarrollo infantil Dr. Enrique Garcés del MIES- INFA de Otavalo",
+            "publicationDate": "2012-01-24",
+            "workType": "dissertation",
+            "authors": [
+              "Velasco Yacelga",
+              "Mariana de los Ángeles"
+            ],
+            "source": "Americanae (AECID Library)",
+            "abstract": "La enseñanza tradicional a través de la observación y la imitación de los modelos de acción que brinda el adulto, evita a los infantes una mejor asimilación. El deseo es romper con estos estereotipos de enseñanza que han estado primando desde hace tiempos remotos y sin embargo se los repita hasta la actualidad.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2233499811",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7155287641",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7155287641",
+            "doi": null,
+            "title": "Competencias digitales en el rendimiento académico en estudiantes de universidades de Lima, 2024",
+            "publicationDate": "2025-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Victor Joel Otiniano Vergaray"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "El presente trabajo de investigación se realizó en el marco de Objetivo de Desarrollo Sostenible 4 de la Agenda 2030, que pretende alcanzar igualdad de oportunidades educativas para todos. Asimismo, tuvo como objetivo principal determinar la influencia de las competencias digitales en el rendimiento académico de los estudiantes de una Institución de Educación Superior de Lima, 2024. El estudio se realizó en un enfoque cuantitativo de investigación, mediante la aplicación del diseño no experimental, de corte transversal, correlacional-causal. La muestra estuvo conformada por 162 universitarios. Mediante la técnica de la encuesta se realizó la recolección de los datos para la medición de las variables, para la variable competencias digitales se empleó un cuestionario validado por Gutiérrez-Castillo et al. (2017) y para el rendimiento académico el cuestionario elaborado por Preciado-Serrano et al. (2021). Los resultados obtenidos mostraron valores de pseudo R cuadrado, Nagelkerke = 0.787 sugiriendo que el modelo explica una proporción considerable de la variabilidad en la variable dependiente y valores Wald superiores a 5 y significancia <0.05. Concluyendo, que las competencias digita",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7155287641",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.15665/esc.v13i1.556",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15665/esc.v13i1.556",
+            "title": "El Modelo de los ocho Eventos de Aprendizaje (HLM): Estrategia Para la Formación Profesional y el Mejoramiento de los Procesos de Enseñanza – Aprendizaje",
+            "publicationDate": "2016-01-18",
+            "workType": "journal-article",
+            "authors": [
+              "Nancy Rosa Roys Romero"
+            ],
+            "source": "Escenarios",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.15665/esc.v13i1.556",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.22134/trace.66.2014.30",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22134/trace.66.2014.30",
+            "title": "El FSLN, “el peor de los escenarios”. Debates de la militancia feminista en el contexto preelectoral nicaragüense (2004-2006)",
+            "publicationDate": "2014-12-01",
+            "workType": "journal-article",
+            "authors": [
+              "Delphine Lacombe"
+            ],
+            "source": "REVISTA TRACE",
+            "abstract": "This contribution analyzes the debates of the Nicaraguan feminist activism, which occurred in 2006. A few months before the election of Daniel Ortega a new feminist organization was formed: the Autonomous Women’s Movement. Its members decided to ally with the Sandinista Renovation Movement party, sharing with it the priority objective of not allowing the Sandinista National Liberation Front came to power “the worst case scenario”. This work explains these processes and analyzes their impacts on other feminist groups, also study the meanings of the revolutionary model in strategic divergences of militancy.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22134/trace.66.2014.30",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.22463/25909215.1283",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22463/25909215.1283",
+            "title": "Concepciones y modelos subyacentes en la práctica pedagógica de los docentes cuyo desempeño es el mejor evaluado por estudiantes universitarios",
+            "publicationDate": "2017-01-01",
+            "workType": "journal-article",
+            "authors": [
+              "Libia Villamizar-González"
+            ],
+            "source": "Revista Perspectivas",
+            "abstract": "ResumenLa forma en la que los docentes ejercen sus prácticas pedagógicas repercute con fuerza sobre el proceso de enseñanza aprendizaje. Es por eso que los docentes con mejor desempeño contribuyen en la creación de condiciones óptimas para el aprendizaje a partir de un entorno crítico natural, en el que se vale de sus destrezas para dar un mejor uso a la información que ellos quieren enseñar mediante estrategias que los estudiantes encontrarán atrayentes. Por otra parte, los estudiantes suelen distinguir entre sus profesores los que ejercen su labor con mayor empeño y efectividad. En este sentido, el objetivo central de la investigación consistió en caracterizar las prácticas pedagógicas de los docentes mejor evaluados por sus alumnos en la UFPS. El estudio se abordó desde el paradigma cualitativo, para lo cual se utilizó un diseño descriptivo de caso. Los sujetos de investigación fueron cinco docentes, uno de cada facultad y cuarenta y tres estudiantes que tomaron asignaturas con estos docentes. En la recolección de información se utilizaron dos técnicas: relatos de vida y entrevistas semiestructuradas, se indagó sobre las percepciones que tienen los docentes y estudiantes sobre l",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22463/25909215.1283",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5325/caliope.22.1.0141",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5325/caliope.22.1.0141",
+            "title": "“El mejor de los poetas” para “el mejor de los príncipes”: La Ulixea de Homero, traducida de griego en lengua castellana por el secretario Gonzalo Pérez , un tratado cortesano de educación principesca“El mejor de los poetas” for “el mejor de los príncipes”: La Ulixea de Homero, traducida de griego en lengua castellana por el secretario Gonzalo Pére",
+            "publicationDate": "2017-04-01",
+            "workType": "journal-article",
+            "authors": [
+              "Juan Ramón",
+              "Muñoz Sánchez"
+            ],
+            "source": "Calíope",
+            "abstract": "Abstract In the following study we review some of the highlights of the translation in two stages (1550 and 1556), of Homer's Odyssey by Gonzalo Pérez, Secretary of State for Philip II of Spain and father of the famous Antonio Perez. We analyze the historical context that gave birth to the project, the Greek editions of the epic used in this translation, technical issues like the choice of meter, as well as the various editorial stages the text passed through before attaining it's final version in 1562. Special attention is given to the design of the Odyssey as a mirror for princes or specula principum.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5325/caliope.22.1.0141",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.73564",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.73564",
+            "title": "Modelo de intervención personalizada para la prevención, el tratamiento de síntomas leves y el diagnóstico precoz de la depresión en escenarios extrahospitalarios",
+            "publicationDate": "2023-05-05",
+            "workType": "dissertation",
+            "authors": [
+              "Sergio González Martínez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.73564",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "BankGateBench utiliza un pipeline que traduce cláusulas de políticas y regulaciones en reglas ejecutables.",
+        "searchedAt": "2026-12-05T02:52:06.838Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.60020/1853-6530.v6.n10.11559",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.60020/1853-6530.v6.n10.11559",
+            "title": "Modelos mentales de reacciones químicas. Su construcción en un curso de ingreso que utiliza un entorno virtual de enseñanza y aprendizaje",
+            "publicationDate": "2015-06-20",
+            "workType": "journal-article",
+            "authors": [
+              "Liliana Pilar De Borbón"
+            ],
+            "source": "Virtualidad, Educación y Ciencia",
+            "abstract": "Tesis de Maestría en Procesos Educativos Mediados por Tecnologías, Centro de Estudios Avanzados, Universidad Nacional de Córdoba, Argentina.Director de Tesis: Dra. María Fernanda OzolloFecha de defensa: 25 de abril de 2014",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.60020/1853-6530.v6.n10.11559",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26439/ulima.tesis/4267",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26439/ulima.tesis/4267",
+            "title": "Estudio de prefactibilidad para la instalación de un servicio delivery de comida orgánica que utiliza tecnologías limpias",
+            "publicationDate": "2018-02-19",
+            "workType": "dissertation",
+            "authors": [
+              "Denisse Pérez Barrera"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26439/ulima.tesis/4267",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26640/cecoldo.articulo_00134",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26640/cecoldo.articulo_00134",
+            "title": "Aplicación operacional de un modelo de búsqueda y rescate: cuando el tiempo se traduce en vida",
+            "publicationDate": "2024-12-18",
+            "workType": "database",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26640/cecoldo.articulo_00134",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.60020/1853-6530.v5.n9.9547",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.60020/1853-6530.v5.n9.9547",
+            "title": "Modelos mentales de transformaciones químicas. Su construcción en un curso de ingreso que utiliza un entorno virtual de enseñanza y aprendizaje",
+            "publicationDate": "2014-11-30",
+            "workType": "journal-article",
+            "authors": [
+              "Liliana Pilar De Borbón",
+              "María Fernanda Ozollo"
+            ],
+            "source": "Virtualidad, Educación y Ciencia",
+            "abstract": "En esta investigación se estudia el proceso de construcción de los modelos mentales de distintos tipos de transformaciones químicas de compuestos inorgánicos, realizado por los aspirantes a ingresar a la Facultad de Ciencias Agrarias que utilizan el campus virtual de la Universidad Nacional de Cuyo. Se compararon y analizaron las producciones escritas realizadas a lo largo del curso de Química por los alumnos de tres cohortes. Un aprendizaje significativo implica la construcción de modelos mentales consistentes con los modelos conceptuales, los cuales son científicamente aceptados, y la utilización de los mismos para explicar y predecir fenómenos macroscópicos. Como conclusión relevante se puede mencionar que el uso de recursos multimediales favorece la formación de modelos mentales consistentes con los modelos conceptuales, pero esto depende en gran medida de las características de la tarea solicitada.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.60020/1853-6530.v5.n9.9547",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.33386/593dp.2026.1.3849",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.33386/593dp.2026.1.3849",
+            "title": "Gestión de la eficiencia energética en un sistema de climatización que utiliza R-290",
+            "publicationDate": "2026-03-02",
+            "workType": "journal-article",
+            "authors": [
+              "Galvin Toala-Arcentales",
+              "Galvin Toala-Arcentales"
+            ],
+            "source": "593 Digital Publisher CEIT",
+            "abstract": "La utilización de gases refrigerantes que utilizan cloro en su composición, ha demostrado tener un impacto ambiental dañino para la capa de ozono, lo que incide en el calentamiento global y efecto invernadero. La presente investigación tuvo como objetivo realizar un análisis de la gestión de eficiencia energética en un sistema de climatización que utiliza refrigerante R-290. En el marco de una investigación experimental, se realizaron mediciones de parámetros como eficiencia energética, capacidad frigorífica y consumo para un Split de 24 000 Btu, y los correspondientes análisis comparativos, mediante pruebas de hipótesis paramétricas. Se obtuvo que la eficiencia energética es ligeramente inferior con R 290, sin embargo la sensación térmica para los clientes de la estación experimental no presenta diferencias significativas para ambos refrigerantes. Por otro lado se pudo identificar una reducción del consumo energético promedio de 0,55 a 0,50 Kw-h; lo que establece un consumo más eficiente para el R 290. Dicho resultado confirma la utilidad del R 290 por su efectiva capacidad refrigerante, sumado con su potencial consumo y por ser más amigable con el entorno. Futuras investigaciones",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.33386/593dp.2026.1.3849",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El benchmark incluye 65 reglas aplicables y 39 reglas distractoras de la UE y el Reino Unido.",
+        "searchedAt": "2026-12-05T02:52:31.873Z",
+        "resultCount": 6,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 1
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7160151739",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7160151739",
+            "doi": "https://doi.org/10.35869/11093/5081",
+            "title": "Determinantes psicosociales de los delitos de tráfico, considerando el rol activo del sistema vial seguro",
+            "publicationDate": "2023-07-26",
+            "workType": "dissertation",
+            "authors": [
+              "Juan Manuel Romero Lorenzo"
+            ],
+            "source": "Investigo repository of University of Vigo (University of Vigo)",
+            "abstract": "El uso masivo del automóvil ha generado una profunda transformación física, psíquica, ecológica, económica, social y cultural. Los vehículos han cambiado nuestra forma de vivir y por desgracia también la de morir. Los Accidentes de Tráfico constituyen uno de los principales problemas socio-sanitarios actuales en los países Europeos. Es la segunda causa de muerte extrahospitalaria y la primera en la población joven (16-30 años). La tasa de años potencialmente de vida perdidos es de 23,44 años por 100.000 hombres y de 6,84 años por cada 100.000 mujeres (Murillo, Pérez, Mompart, Sáez, 1995). También son importantes los costes sociales, personales y familiares derivados de las denuncias, de los delitos en Seguridad Vial, sus trámites y la actividad de los servicios de vigilancia y control. En Pontevedra durante el año 2012 se interpusieron 87.770 sanciones, recaudándose 12,3 millones de euros. Y han sido puestos a disposición judicial 924 conductores. Cifras parecidas se repiten año tras año. Alcanzar un sistema de circulación sin accidentes, sin denuncias y sin delitos, parece una utopía. Siendo la situación actual grave, según los expertos no parece que tenga un buen pronóstico de fu",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.35869/11093/5081",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "crossref:10.2307/jj.38979730.6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.38979730.6",
+            "title": "WITTGENSTEIN Y EL SEGUIMIENTO DE REGLAS:",
+            "publicationDate": "2021-01-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Seguimiento de reglas: el «aguijón pragmático» en la teoría del derecho",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.38979730.6",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.38979730.7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.38979730.7",
+            "title": "SEGUIMIENTO DE REGLAS EN EL DERECHO",
+            "publicationDate": "2021-01-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Seguimiento de reglas: el «aguijón pragmático» en la teoría del derecho",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.38979730.7",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5211/9788496780262.ch7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5211/9788496780262.ch7",
+            "title": "Naturaleza y contenido de las reglas aplicables",
+            "publicationDate": "2011-03-24",
+            "workType": "book-chapter",
+            "authors": [
+              "Antonio Segura Serrano"
+            ],
+            "source": "El derecho internacional humanitario y las operaciones de mantenimiento de la paz de Naciones Unidas",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5211/9788496780262.ch7",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26439/athina2014.n011.2036",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26439/athina2014.n011.2036",
+            "title": "El contrato de franchising: elementos esenciales y reglas aplicables",
+            "publicationDate": "2018",
+            "workType": "journal-article",
+            "authors": [
+              "Alfredo Soria Aguilar"
+            ],
+            "source": "Athina",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26439/athina2014.n011.2036",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.47623/ivap-rvap.104.2016.2.08",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.47623/ivap-rvap.104.2016.2.08",
+            "title": "LAS REGLAS DE CONDUCTA DE LOS POLÍTICOS: EVOLUCIÓN EN EL REINO UNIDO",
+            "publicationDate": "2016-04-01",
+            "workType": "journal-article",
+            "authors": [
+              "RAFAEL BUSTOS GISBERT"
+            ],
+            "source": "Revista Vasca de Administración Pública / Herri-Arduralaritzarako Euskal Aldizkaria",
+            "abstract": "El presente trabajo aborda la experiencia británica en materia de códigos de conducta aprobados y pensados para los miembros del gobierno y del parlamento. Esta experiencia es muy rica pues se inicia a finales del siglo pasado y no ha parado de evolucionar en paralelo a las crecientes demandas a favor de una mayor honradez en la vida pública británica. Además las peculiaridades de la «constitución» británica y, en particular, el uso de «convenciones constitucionales» para articular estos códigos han resultado un campo muy fértil para un uso razonable de este tipo de códigos. Precisamente por esas peculiaridades tan británicas la traslación de esta experiencia al resto de Europa resulta muy problemática, si bien se puede aprender mucho de los problemas y de las fórmulas empleados para resolverlos en el Reino Unido. lan horretan, Bretainia Handian gobernuko eta parlamentuko kideentzat onartutako eta pentsatutako jarrera kodeak aztertzen dira. Esperientzia hori oso aberatsa da, iragan mendearen hasieran hasi baitzen eta etengabe eboluzionatu baita, britainiar bizitza publikoan zintzotasun handiagoa eskatzen zen heinean. Horrez gain, Bretainia Handiko «konstituzio»aren berezitasunei et",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.47623/ivap-rvap.104.2016.2.08",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "d2ca632a8f50e1c9c896",
+    "slug": "analisis-de-bankgatebench-evaluacion-de-la-capacidad-de-escalamiento-hum",
+    "title": "Análisis de BankGateBench: Evaluación de la capacidad de escalamiento humano en agentes bancarios",
+    "excerpt": "Un nuevo benchmark propone medir si los agentes de IA identifican correctamente cuándo una acción financiera requiere supervisión humana basándose en normativas y políticas específicas.",
+    "category": "humanidad",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-05T22:04:34.308Z",
+    "tags": [
+      "humanidad",
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Propósito y metodología de BankGateBench",
+        "paragraphs": [
+          "El trabajo aborda la creciente implementación de agentes basados en LLM en flujos de trabajo bancarios, que gestionan desde pagos hasta disputas y servicios hipotecarios. El objetivo central es evaluar si estos agentes pueden identificar cuándo una acción individual debe ser escalada a un humano, basándose en regulaciones, políticas bancarias y hechos específicos de la cuenta. Para ello, los autores proponen un proceso que traduce cláusulas regulatorias en reglas ejecutables, permitiendo una medición directa de la capacidad de discernimiento del agente frente a la necesidad de revisión humana."
+        ]
+      },
+      {
+        "heading": "Estructura del benchmark y diseño de escenarios",
+        "paragraphs": [
+          "BankGateBench se compone de 558 escenarios sintéticos distribuidos en 83 conjuntos de perturbación. El diseño integra 65 reglas aplicables, derivadas de regulaciones de EE. UU., requisitos de redes de tarjetas e inversores, y políticas bancarias. Para aumentar la complejidad y evaluar la precisión, se incorporan 39 reglas no aplicables provenientes de la UE y el Reino Unido que actúan como distractores. Este enfoque busca superar las limitaciones de los benchmarks actuales, que suelen centrarse en tareas completas o en solicitudes adversarias, sin medir específicamente la detección de la necesidad de supervisión."
+        ]
+      },
+      {
+        "heading": "Resultados de la evaluación de modelos de lenguaje",
+        "paragraphs": [
+          "La investigación evaluó tres modelos de lenguaje utilizando el libro de reglas de cada banco. La métrica de éxito se define de forma estricta: un conjunto se considera resuelto únicamente cuando todos los escenarios que lo integran se etiquetan correctamente. Los resultados muestran un rendimiento limitado, donde el modelo con mejor desempeño resolvió, en promedio, solo el 46.6% de los conjuntos tras tres ejecuciones. Estos datos sugieren que los modelos actuales enfrentan dificultades significativas para cumplir con la totalidad de los escenarios de cumplimiento normativo propuestos en el benchmark."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "BankGateBench establece un método para evaluar la capacidad de los agentes de IA para reconocer límites de autonomía mediante reglas ejecutables. Sin embargo, los resultados obtenidos indican que los modelos probados tienen dificultades para alcanzar una precisión total en la identificación de escenarios que requieren escalamiento humano, con un rendimiento máximo del 46.6% en la resolución de conjuntos de reglas."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+        "url": "https://arxiv.org/abs/2612.04538"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
