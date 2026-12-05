@@ -1,0 +1,591 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "2a29aa195cfa1f17646a",
+  "createdAt": "2026-12-05T22:06:43.406Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.04583",
+    "publishedAt": "2026-12-04T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio investiga la optimización de sistemas de eventos discretos mediante modelos lineales max-plus conmutados. El trabajo propone una política de despacho neuronal que utiliza una red con 19 características y una segunda red para fechas de liberación dependientes del estado, entrenadas mediante PPO. A diferencia de los métodos previos que requerían una búsqueda intensiva de horarios para competir con el control predictivo basado en modelos (MPC-1+), esta política greedy elimina la necesidad de búsqueda en tiempo de prueba. En pruebas con talleres de tamaños 3x3 a 10x5, la política neuronal superó al MPC-1+ en costo medio (entre un 6.0% y 52.3%) y fue entre 37 y 91 veces más rápida.",
+    "research_questions": [
+      "¿Puede una política de despacho neuronal más rica eliminar la necesidad de búsqueda de horarios en tiempo de ejecución?",
+      "¿Cómo se compara el rendimiento de una política neuronal greedy frente a un controlador predictivo basado en modelos (MPC-1+) en términos de costo y velocidad?",
+      "¿Es transferible una política neuronal entrenada en entornos max-plus a talleres de diferentes tamaños?"
+    ],
+    "claims_to_verify": [
+      "La política neuronal greedy tiene un costo medio inferior al MPC-1+ en todos los escenarios probados (6.0-52.3%).",
+      "La política neuronal es entre 37 y 91 veces más rápida que el MPC-1+ al no requerir búsqueda en tiempo de prueba.",
+      "El uso de una red con 19 características y una red para fechas de liberación mejora el desempeño respecto al despacho lineal previo.",
+      "La arquitectura permite que una red funcione en talleres de cualquier tamaño mediante la normalización de características y puntuaciones por operación."
+    ],
+    "limitations": [
+      "El abstract se corta abruptamente al final ('It al'), omitiendo conclusiones o detalles adicionales.",
+      "Los resultados se limitan a seis configuraciones específicas de talleres (de 3x3 a 10x5).",
+      "No se detallan las métricas exactas de 'costo' utilizadas en la comparación."
+    ],
+    "suggested_angle": "Eficiencia computacional y superioridad de costos de las políticas neuronales frente al control predictivo tradicional en la programación de talleres mediante álgebra max-plus.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-05T11:41:05.737Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "La política neuronal greedy tiene un costo medio inferior al MPC-1+ en todos los escenarios probados (6.0-52.3%).",
+        "searchedAt": "2026-12-05T11:40:41.792Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.36446/rlfp128",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36446/rlfp128",
+            "title": "Mitigación y la adaptación al cambio climático en los Tribunales:",
+            "publicationDate": "2023-04-07",
+            "workType": "journal-article",
+            "authors": [
+              "Mª Concepción Gimeno Presa"
+            ],
+            "source": "Revista Latinoamericana de Filosofía Política",
+            "abstract": "La falta de respuesta de los Estados a los problemas derivados del calentamiento global propició la aparición de los denominados litigios climáticos a principios del siglo. Si bien la mayoría de ellos no prosperaron, en los últimos años han aumentado considerablemente. Este trabajo analiza la evolución de estos procesos, y cómo una interpretación más laxa de la doctrina de la cuestión política por parte de los tribunales, facilitó ese incremento. También aborda la relevancia que los litigios climáticos están teniendo, en el desarrollo de las estrategias de mitigación y adaptación al cambio climático. El estudio mostrará que la vía judicial ha resultado efectiva solo a la hora de exigir a los gobiernos medidas encaminadas a la mitigación. Por último, se analiza algunas de las razones, que están obstaculizando acudir a la justicia para exigir la toma de medidas capaces de afrontar lo impactos del cambio climático.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.36446/rlfp128",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.29393/tmudec-14pl1qe14",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.29393/tmudec-14pl1qe14",
+            "title": "¿Qué efectos tiene un shock puro de política monetaria en el consumo de los chilenos? considerando la heterogeneidad de los agentes económicos.",
+            "publicationDate": "2025-11-05",
+            "workType": "dissertation",
+            "authors": [
+              "Luis Alfredo Pino Sandoval"
+            ],
+            "source": null,
+            "abstract": "Este estudio analiza los efectos de los shocks puros de política monetaria en el consumo de los hogares en Chile, utilizando un modelo VAR con instrumentos externos para superar la endogeneidad de la política monetaria. Los resultados muestran que los shocks monetarios reducen significativamente el consumo agregado, y su impacto varía según el nivel de ingresos de los hogares. Los hogares de menores ingresos presentan mayores propensiones marginales a consumir y son más sensibles al crecimiento económico, mientras que los hogares de ingresos altos responden más a los cambios en las tasas de interés debido a su mayor acceso al crédito. Además, la inflación afecta negativamente a todos los grupos, aunque de forma más intensa a los hogares de menores ingresos. Estos hallazgos subrayan la necesidad de diseñar políticas monetarias diferenciadas que consideren la heterogeneidad económica, promoviendo mayor equidad en los efectos de las decisiones de política.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.29393/tmudec-14pl1qe14",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15220/978-92-806-4653-5-sp",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15220/978-92-806-4653-5-sp",
+            "title": "Completar la Escuela: Un Derecho para Crecer, un Deber para Compartir. (Todos Los Niños en la Escuela en 2015: Iniciativa Global por los Niños de la Escuela)",
+            "publicationDate": "2012",
+            "workType": "book",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 7,
+            "url": "https://doi.org/10.15220/978-92-806-4653-5-sp",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15665/esc.v11i2.114",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15665/esc.v11i2.114",
+            "title": "Integración de la Pedagogía una Educación Social al Contexto Universitario: Un Compromiso de Todos",
+            "publicationDate": "2014-08-04",
+            "workType": "journal-article",
+            "authors": [
+              "Manuel Antonio Pérez Herrera"
+            ],
+            "source": "Escenarios",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.15665/esc.v11i2.114",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.3f462563w",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.3f462563w",
+            "title": "La reforma política en México, 2009-2010: un estudio de evaluación beneficio-costo",
+            "publicationDate": "2021-11-04",
+            "workType": "dissertation",
+            "authors": [
+              "Gerardo Hernández Hernández"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.3f462563w",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La política neuronal es entre 37 y 91 veces más rápida que el MPC-1+ al no requerir búsqueda en tiempo de prueba.",
+        "searchedAt": "2026-12-05T11:41:00.561Z",
+        "resultCount": 9,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 4
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7220684068",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7220684068",
+            "doi": "https://doi.org/10.5281/zenodo.23197906",
+            "title": "Análisis descriptivo. Control predictivo basado en modelos (MPC) en procesos industriales",
+            "publicationDate": "2026-10-06",
+            "workType": "article",
+            "authors": [
+              "Juan José Pérez Insuasti",
+              "Víctor Manuel Flores-Andino"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "relevante en la ingeniería de procesos industriales, sustentado en tres elementos estructurales: modelo de predicción, función de costo optimizable y horizonte deslizante. La creciente integración del MPC con inteligencia artificial y arquitecturas distribuidas justifica una revisión actualizada de su estado del arte. Objetivo: Es por eso que, se desarrolla una revisión exhaustiva del MPC en procesos industriales, abarcando sus fundamentos matemáticos, variantes algorítmicas, implementación práctica y aplicaciones sectoriales. Metodología: La metodología adoptada es de nivel descriptivo con enfoque de análisis-síntesis, basada en investigación bibliográfica no sistemática sobre fuentes publicadas predominantemente entre 2024 y 2026, consultadas en Scopus, IEEE Xplore, ScienceDirect, Web of Science y Google Scholar. Resultados: Los resultados evidencian que, el MPC lineal, no lineal, robusto, estocástico, distribuido y económico presentan madurez diferenciada según escala de implementación, con costos que oscilan entre USD 5,000–50,000 a escala de laboratorio y USD 300,000–2,500,000 a escala industrial, y retornos documentados entre 5% y 28.86% en eficiencia operativa. La integració",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.23197906",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7132991266",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7132991266",
+            "doi": null,
+            "title": "Descripción de la relación médico-paciente en un servicio de consulta externa en el mes de agosto de 2020",
+            "publicationDate": "2020-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Daniela Pinilla Ballén",
+              "Yesica U. Aguilar Jiménez",
+              "Sandra Milena González Henao",
+              "Lorena Maria Adarve Lopez"
+            ],
+            "source": "Repositorio Institucional-Universidad Catolica de Manizales",
+            "abstract": "El Sistema General de Seguridad Social en Salud (SGSSS) de Colombia fue creado en el año de 1993 (Ley 100). Es un sistema de salud de competencia regulada, basado en la mezcla pública -privada cuyas principales fuentes de financiamiento son las cotizaciones de empleados y empleadores, que financian el régimen contributivo, y los recursos fiscales obtenidos por medio de impuestos generales, que financian el régimen subsidiado. Las Empresas Promotoras de Salud-EPS son entidades públicas y privadas que operan como aseguradoras y administradoras. Las Instituciones Prestadoras de Servicios (IPS) se encargan de proveer los servicios de atención a los usuarios, de acuerdo con las prestaciones o beneficios definidos en el Plan Obligatorio de Salud-POS.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7132991266",
+            "primaryField": "Health Professions"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2900989179",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2900989179",
+            "doi": null,
+            "title": "Los sistemas personalizados de dosificación y su aportación a la seguridad de los pacientes",
+            "publicationDate": "2017-07-17",
+            "workType": "dissertation",
+            "authors": [
+              "Héctor R. Loscertales"
+            ],
+            "source": "Dipòsit Digital de la Universitat de Barcelona (Universitat de Barcelona)",
+            "abstract": "Los Sistemas Personalizados de Dosificación (SPD) son un sistema de reacondicionado donde el farmacéutico organiza los medicamentos de forma farmacéutica sólida que toma un determinado paciente durante una semana, siguiendo la pauta prescrita. El uso de los SPD está incluido en las prácticas y políticas de salud de diferentes países con el objetivo de facilitar la administración de los medicamentos por parte de los pacientes para, a su vez, aumentar la adherencia a los tratamientos. Existen pocos datos sobre la estabilidad de los medicamentos en dispositivos tipo SPD, constituyéndose en un tema de investigación prioritario y de interés en cuanto a la seguridad del paciente, ya que son muchos los medicamentos potencialmente inestables y potencialmente utilizables en SPDs para los que no existe información contrastada. La presente Tesis se presenta como un compendio de 4 artículos publicados en revistas indexadas con factor de impacto. En la primera publicación, se evalúa las características de transmisión de vapor de humedad de uno de los SPD más comúnmente usados en España, para conocer si éste cumple o no con los requisitos establecidos por la farmacopea americana (USP) para este ",
+            "citedByCount": 5,
+            "url": "https://openalex.org/W2900989179",
+            "primaryField": "Health Professions"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2979054221",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2979054221",
+            "doi": null,
+            "title": "Agentes software emocionales para la recuperación automática de sesiones de video-streaming con dispositivos móviles",
+            "publicationDate": "2016-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Espino Espino",
+              "Francisco José"
+            ],
+            "source": "Acceda (Universidad de Las Palmas de Gran Canaria)",
+            "abstract": "Programa de doctorado: Tecnologías de la Información y sus Aplicaciones. La fecha de lectura es la fecha de publicación.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2979054221",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "crossref:10.4067/s0718-33992014000200004",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4067/s0718-33992014000200004",
+            "title": "Dos es más que uno, pero menos que tres: El voto disidente en decisiones judiciales sometidas al estándar de prueba de la \"duda razonable\"",
+            "publicationDate": "2014",
+            "workType": "journal-article",
+            "authors": [
+              "Rodrigo Coloma Correa"
+            ],
+            "source": "Política criminal",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.4067/s0718-33992014000200004",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.uv59fxgen",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.uv59fxgen",
+            "title": "La bicicleta es diez veces más importante que el coche eléctrico para reducir emisiones en las ciudades",
+            "publicationDate": "2021-04-23",
+            "workType": "posted-content",
+            "authors": [
+              "Christian Brand"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.uv59fxgen",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.55783/amf.s210108",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.55783/amf.s210108",
+            "title": "«A veces la solución es más fácil de lo que parece»",
+            "publicationDate": "2025-01-01",
+            "workType": "journal-article",
+            "authors": [
+              "Alicia Julia Smit"
+            ],
+            "source": "Actualización en Medicina de Familia",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.55783/amf.s210108",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.29166/pr.vi1.10259",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.29166/pr.vi1.10259",
+            "title": "El Nuevo Hardware Desarrollado Por El MIT Ofrece Una Inteligencia Artificial Que Es Al Menos 1 Millón De Veces Más Rápido Que El Cerebro Humano",
+            "publicationDate": "2023-08-03",
+            "workType": "journal-article",
+            "authors": [
+              "Jorge Chimarro"
+            ],
+            "source": "PRAXIS",
+            "abstract": "A medida que el aprendizaje automático demanda más tiempo, energía y recursos, surge el aprendizaje profundo analógico como alternativa eficiente. Este campo propone realizar enormes volúmenes de cálculos usando solo una fracción del consumo digital tradicional. Para ello emplea matrices de resistencias programables y transistores dispuestos en capas complejas que actúan como núcleos de procesamiento. Estas estructuras permiten crear sinapsis artificiales y construir redes capaces de imitar el funcionamiento de las neuronas digitales.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.29166/pr.vi1.10259",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.22201/fcpys.2448492xe.1992.149.51074",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22201/fcpys.2448492xe.1992.149.51074",
+            "title": "Del antagonismo a la cooperación entre el Este y el Oeste para la búsqueda de un mundo más humano",
+            "publicationDate": "2015-08-10",
+            "workType": "journal-article",
+            "authors": [
+              "Francisco R. Dávila Aldás",
+              "Edgar Ortiz"
+            ],
+            "source": "Revista Mexicana de Ciencias Políticas y Sociales",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22201/fcpys.2448492xe.1992.149.51074",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El uso de una red con 19 características y una red para fechas de liberación mejora el desempeño respecto al despacho lineal previo.",
+        "searchedAt": "2026-12-05T11:41:03.307Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7219467286",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7219467286",
+            "doi": null,
+            "title": "Propuesta de una metodología para el diseño y recomendaciones para evaluación de planes de contingencia para redes de telecomunicaciones en el Ecuador",
+            "publicationDate": "2011-08-25",
+            "workType": "dissertation",
+            "authors": [
+              "Juan Francisco Aguirre Aguirre"
+            ],
+            "source": "Repositorio Digital (Escuela Politécnica Nacional)",
+            "abstract": "El presente trabajo busca presentar toda la teoría involucrada dentro del diseño de un plan de contingencia, se buscará guiar el análisis de riesgos, proponer las herramientas adecuadas para evaluar dichos riesgos y proponer procedimientos básicos para diagramar un plan de contingencia, generar un mapa de riesgos y evaluar al plan como un todo que debe implementarse en un modelo de gestión de calidad total. Adicional se presentan las características más generales del desarrollo de las telecomunicaciones en el Ecuador y estadísticas referenciales tomadas de los organismos regulatorios correspondientes.",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W7219467286",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3093714601",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3093714601",
+            "doi": null,
+            "title": "Propuesta de mejora en el proceso productivo de una Empresa metal mecánica que produce tapas corona para botellas de vidrio",
+            "publicationDate": "2019-05-09",
+            "workType": "dissertation",
+            "authors": [
+              "Luis Antonio La Pierre Quispe",
+              "Evelyn Mylena Palomino Astuhuamán"
+            ],
+            "source": "Repositorio Académico UPC (Universidad Peruana de Ciencias Aplicadas)",
+            "abstract": "El objetivo del presente trabajo es identificar la situación problemática y determinar los problemas de la empresa Packaging Products del Perú S.A. basándonos en la información y data recopilada. En PPP la cantidad de tapas producidas es insuficiente para cubrir la demanda debido a la mala planificación de ésta, que conlleva a incurrir en altos costos. Sobre la base de este marco descriptivo, se identifican los motivos, evidencias y lo que se plantea para mejorar. La presente tesis se divide en tres partes. El primer capítulo es una recopilación teórica necesaria para el tema a tratar, que se encuentra disponible en artículos académicos indexados de la base de datos de la Universidad Peruana de Ciencias Aplicadas y libros de Ingeniería Industrial actualizados. Además de presentar información sobre la gestión de procesos, también se presentan casos de éxitos que nos serán de utilidad en la propuesta de solución. El segundo capítulo describe la situación actual de la empresa PPP S.A. Asimismo, se realiza la identificación de los problemas del área de operaciones, en la que se involucran directamente el área de planeamiento y producción, se reconocen las causas sustentadas en informac",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W3093714601",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4410616910",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4410616910",
+            "doi": "https://doi.org/10.19083/tesis/683828",
+            "title": "Propuesta de una metodología de gestión de inventario para mejorar el nivel de stock y el tiempo de entrega de pedidos aplicando el pronóstico de la demanda y Lean Service en una Pyme comercializadora de calzado importado.",
+            "publicationDate": "2024-09-09",
+            "workType": "dissertation",
+            "authors": [
+              "Tello Barrios, Nicole Caroline"
+            ],
+            "source": "Universidad Peruana de Ciencias Aplicadas (UPC)",
+            "abstract": "Durante la pandemia el sector comercio fue el más afectado, específicamente las empresas comercializadoras de calzado importado experimentaron una caída del 30% en 2020, así originando millones de pérdidas. No obstante, a partir del 2021, dicho sector evidencia una notoria recuperación en su reactivación económica, pero a su misma vez presenta un mercado altamente complejo y competitivo por naturaleza. Esto conlleva a uno de los principales problemas que deben enfrentar estas empresas que es la gestión de sus inventarios, como proceso interno toda organización, puesto que no manejar una cantidad óptima de inventarios según la demanda proyectada les conduce a acumular productos innecesarios que tienden a incrementar sus costos y reducir la rentabilidad. Por ello, la presente investigación tiene como principal objetivo diseñar una metodología de gestión de inventario que integre las herramientas de Gestión de la Demanda y Lean Service, para mejorar el nivel de stock de las Pymes comercializadoras. Al finalizar la investigación, se presentan los beneficios que se pueden obtener si se adopta la propuesta de mejora en las Pymes comercializadora que intentan romper la tradicionalidad en ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.19083/tesis/683828",
+            "primaryField": "Decision Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2990767853",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2990767853",
+            "doi": null,
+            "title": "Mejora del desempeño de la distribución logística de mercancías",
+            "publicationDate": "2019-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Jackeline Lizalda Ibarguen"
+            ],
+            "source": "El Repositorio Academico Digital de la UANL (Universidad Autónoma de Nuevo León)",
+            "abstract": "Objetivos y método de estudio: ´ La presente investigación contiene una propuesta de análisis de la información almacenada por tecnologías de la información como el Sistema para la Gestión del Transporte o TMS por su nombre en inglés (Transportation Management System), utilizando técnicas de pronósticos tradicionales como el modelo autor regresivo integrado de media móvil o ARIMA por su nombre en inglés (Autoregressive Integrated Moving Average) y herramientas de análisis de datos como Machine Learning (ML), a través de las Redes Neuronales Artificiales (RNA), con el fin de obtener predicciones de la demanda de transporte que permitan combatir la incertidumbre de los mercados dinámicos actuales. La metodología del estudio fue divida en 3 secciones, empezando por la revisión de literatura para posteriormente realizar la propuesta metodológica, que finalmente",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2990767853",
+            "primaryField": "Decision Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7221741856",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7221741856",
+            "doi": null,
+            "title": "Propuesta de implementación de una metodología de gestión de proyectos y estimación de costos, con un sistema de control, para una empresa de consultoría minera",
+            "publicationDate": "2026-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Gian Marco Meza González",
+              "Carmen Rosa Rivas Cordero"
+            ],
+            "source": "Communities in DSpace (Pontifical Catholic University of Peru)",
+            "abstract": "El presente trabajo tiene como objetivo optimizar la gestión de proyectos en una empresa de consultoría del sector minero peruano, mediante el desarrollo de una propuesta integral que incluye una metodología de gestión de proyectos, un sistema de control y una metodología de estimación de costos. En la primera etapa se realizó la descripción de la empresa, considerando aspectos como su especialidad, sector, organización y definiciones estratégicas, así como el levantamiento del flujo de procesos. Posteriormente, se analizó la situación actual mediante herramientas como el FODA y el análisis PESTEL, identificándose cinco problemas principales: la ausencia de una metodología de gestión de proyectos estandarizada, dificultades en la asignación de tareas, falta de seguimiento adecuado del progreso de los proyectos, incumplimiento en la entrega de informes de avance solicitados por los clientes, e incertidumbre respecto al costo de los proyectos. Después, se identificaron las causas de estos problemas mediante diagramas de Ishikawa, las cuales fueron evaluadas según su impacto y probabilidad de ocurrencia, determinándose cinco causas críticas. Con base en ello, se seleccionaron las cont",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7221741856",
+            "primaryField": "Decision Sciences"
+          },
+          {
+            "recordId": "crossref:10.53094/jjqm4081",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.53094/jjqm4081",
+            "title": "Educación para la salud: una experiencia para implementar el uso de la mascarilla en el alumnado con discapacidad visual",
+            "publicationDate": "2021-06",
+            "workType": "journal-article",
+            "authors": [
+              "N. Rodríguez Mena",
+              "B. Campos Rodríguez"
+            ],
+            "source": "RED Visual: Revista Especializada en Discapacidad Visual",
+            "abstract": "La sociedad actual es la sociedad de la imagen. Durante la pandemia, de continuo a los niños y niñas en los hogares, a través de la gran pantalla, se les ofrece como patrón o modelo personas que llevan mascarilla, y es así como su uso se convierte en algo cotidiano. Ante una discapacidad visual, el mensaje que les llega resulta sesgado, pobre, distorsionado e incluso nulo. Las oportunidades de aprendizaje se ven así limitadas, de ahí la necesidad de considerar importante incentivar este hecho nuevo e impactante para todos desde el binomio familia-docente. Tratar de normalizar e instaurar el uso de la mascarilla como práctica habitual en el día a día entre la población más joven pasa a ser una tarea fundamental con un marcado carácter educativo. El personal docente del Equipo Específico de Atención al Alumnado con Discapacidad Visual de Málaga, conscientes de esto, pasan a incorporar este aspecto en el Plan Educativo y a trabajar con el alumnado desde el área de autonomía: educación para la salud. A continuación, se expondrá la experiencia de trabajo desarrollada y que debe ser entendida partiendo del contexto espacio-temporal en el que se generó.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.53094/jjqm4081",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvckq8nx.9",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvckq8nx.9",
+            "title": "LA NUEVA RED DE AUTOBUSES DE BARCELONA",
+            "publicationDate": "2016-07-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Diseño de información",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctvckq8nx.9",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.4t64gn33v",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.4t64gn33v",
+            "title": "El salón de baile, una organización lúdica y de liberación con tradición",
+            "publicationDate": "2021-04-13",
+            "workType": "dissertation",
+            "authors": [
+              "Adriana Montoya Romero"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.4t64gn33v",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.7764/tesisuc/com/28257",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/tesisuc/com/28257",
+            "title": "Recomendaciones de instalación para una comunidad de aprendizaje profesional docente : el caso de la red de maestros de maestros, análisis de características y participación de audiencias.",
+            "publicationDate": "2023-03-06",
+            "workType": "dissertation",
+            "authors": [
+              "Manuel Iván Rodríguez Calderón"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.7764/tesisuc/com/28257",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15359/ru.31-2.1",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15359/ru.31-2.1",
+            "title": "Comparación de los resultados en la resolución de ambigüedades para una red de estaciones GNSS en Europa con el uso de datos GPS y la combinación con datos GLONASS, utilizando el programa de procesamiento Bernese",
+            "publicationDate": "2017-07-29",
+            "workType": "journal-article",
+            "authors": [
+              "Diana Paniagua-Jiménez",
+              "Jose Valverde-Calderón"
+            ],
+            "source": "Uniciencia",
+            "abstract": "Los parámetros de la ambigüedad en las ecuaciones de observación originales son números enteros. Técnicamente son necesarios dos pasos para fijar las ambigüedades: primero, los parámetros son estimados como valores reales; en el segundo paso se fijan a números enteros. La fijación de las ambigüedades disminuye el número de parámetros a estimar en el ajuste final, lo cual lleva a un ahorro en número de elementos que se almacena en la memoria, en el tiempo invertido en el procesamiento y una mejora en la calidad del cálculo de las coordenadas. Se efectuó la comparación entre los resultados de dos procesamientos de la misma red: en el primero, se procesaron solo observaciones GPS; en el segundo cálculo, se procesaron de forma conjunta observaciones GPS y GLONASS. La red usada en el proyecto está conformada por 25 estaciones GNSS, ubicadas en Europa. El procesamiento se efectuó con el programa Bernese 5.2. Se concluyó que la selección de la estrategia para fijar ambigüedades es un aspecto que debe analizarse detenidamente, debido al impacto que tiene el método de cálculo seleccionado sobre los resultados finales y el tiempo de procesamiento requerido.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15359/ru.31-2.1",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "2a29aa195cfa1f17646a",
+    "slug": "analisis-de-politicas-neuronales-para-la-programacion-en-modelos-max-plu",
+    "title": "Análisis de políticas neuronales para la programación en modelos max-plus conmutados",
+    "excerpt": "Un estudio propone una arquitectura de redes neuronales para optimizar sistemas de eventos discretos, buscando reducir la dependencia de búsquedas intensivas en tiempo de ejecución.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-05T22:06:45.839Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Contexto de los sistemas de eventos discretos",
+        "paragraphs": [
+          "El trabajo parte de la premisa de que los sistemas de eventos discretos, regulados por sincronización y retardos, presentan linealidad en el álgebra max-plus. Una vez resueltos los conflictos de recursos, estos sistemas se comportan como lineales max-plus conmutados. El estudio señala que investigaciones anteriores emplearon esta recursión como un entorno de aprendizaje por refuerzo para talleres de trabajo repetitivos. Sin embargo, se identifica que las políticas de despacho lineales anteriores mostraban un rendimiento inferior al controlador predictivo de un solo paso (MPC-1+) en talleres de gran escala, a menos que se realizara una búsqueda exhaustiva de horarios."
+        ]
+      },
+      {
+        "heading": "Arquitectura de la política neuronal propuesta",
+        "paragraphs": [
+          "Para mitigar la necesidad de búsqueda en tiempo de prueba, los autores proponen una política más rica basada en el esquema de Giffler-Thompson. Esta arquitectura sustituye la puntuación lineal tradicional de 7 características por una red neuronal de 19 características. Adicionalmente, se integra una segunda red diseñada para aprender fechas de liberación dependientes del estado. Ambos componentes se entrenan conjuntamente mediante una actualización PPO adaptada a esta acción híbrida. Un aspecto técnico relevante es la normalización de características por periodo, lo que permite que la red sea aplicable a talleres de cualquier dimensión."
+        ]
+      },
+      {
+        "heading": "Evaluación de rendimiento y comparativa",
+        "paragraphs": [
+          "La investigación evalúa la propuesta en seis configuraciones distintas, con dimensiones de talleres que varían desde 3x3 hasta 10x5, considerando duraciones exactas y con ruido. Los resultados indican que la política greedy, sin necesidad de búsqueda en tiempo de prueba, obtuvo un costo medio inferior al del modelo MPC-1+ en todos los escenarios probados, con una mejora de entre el 6.0% y el 52.3%. Asimismo, se reporta una ventaja significativa en la velocidad de decisión, siendo entre 37 y 91 veces más rápida que el método de comparación en las pruebas realizadas."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio demuestra que una política de despacho neuronal más compleja puede superar la eficiencia de los controladores predictivos tradicionales en sistemas max-plus conmutados, eliminando la necesidad de búsquedas computacionales costosas. No obstante, los hallazgos se limitan a las seis configuraciones de talleres probadas y a la metodología de entrenamiento PPO empleada, dejando abierta la cuestión de su comportamiento en entornos de mayor complejidad no contemplados en este experimento."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models",
+        "url": "https://arxiv.org/abs/2612.04583"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

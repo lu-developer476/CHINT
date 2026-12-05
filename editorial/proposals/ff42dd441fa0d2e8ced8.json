@@ -1,0 +1,505 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "ff42dd441fa0d2e8ced8",
+  "createdAt": "2026-12-05T22:06:25.262Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.04571",
+    "publishedAt": "2026-12-04T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El artículo presenta TURF (Trajectory Uncertainty via Risk Fusion), un método sin entrenamiento diseñado para cuantificar la incertidumbre en agentes de LLM que interactúan con herramientas. El sistema mitiga el riesgo de que un agente reporte éxito erróneamente tras fallos en comandos de shell, actualizaciones de bases de datos o compras en línea. TURF combina la dispersión de resultados de ejecución observables con el desacuerdo semántico entre respuestas finales mediante ejecuciones repetidas. Ofrece dos políticas: TURF-Fixed (número de ejecuciones predefinido) y TURF-Adaptive (regla de parada bayesiana). En evaluaciones con 6,854 registros, TURF-Fixed superó a SGD en AUROC y AUPR en presupuestos de ejecución compartidos.",
+    "research_questions": [
+      "¿Cómo puede un método sin entrenamiento cuantificar el riesgo de fallo en agentes LLM que utilizan herramientas externas?",
+      "¿De qué manera la combinación de dispersión de resultados y desacuerdo semántico mejora la detección de errores en comparación con métodos existentes?",
+      "¿Qué impacto tiene el uso de una regla de parada bayesiana (TURF-Adaptive) frente a un número fijo de ejecuciones en la eficiencia del cómputo?"
+    ],
+    "claims_to_verify": [
+      "TURF-Fixed supera a SGD por 5.14 puntos porcentuales en AUROC y 2.94 en AUPR en los presupuestos de ejecución evaluados.",
+      "El método TURF es efectivo para identificar casos donde el agente reporta éxito a pesar de fallos en la ejecución de herramientas.",
+      "La combinación de señales de dispersión de ejecución y desacuerdo semántico es superior a utilizar una sola señal.",
+      "TURF-Adaptive permite optimizar el presupuesto de cómputo mediante una regla de parada bayesiana."
+    ],
+    "limitations": [
+      "El texto se corta abruptamente al final ('In replay a'), omitiendo detalles sobre experimentos de replay.",
+      "No se detallan las especificaciones exactas de los tres entornos de uso de herramientas ni de los tres backbones de LLM utilizados.",
+      "La comparación con SGD se limita a los presupuestos de ejecución compartidos por los 15 baselines."
+    ],
+    "suggested_angle": "Evaluación de la eficacia de la fusión de señales semánticas y de ejecución para la cuantificación de la incertidumbre en agentes de IA con capacidad de acción.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-05T11:40:41.792Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "TURF-Fixed supera a SGD por 5.14 puntos porcentuales en AUROC y 2.94 en AUPR en los presupuestos de ejecución evaluados.",
+        "searchedAt": "2026-12-05T11:40:02.139Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.1787/888933462511",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888933462511",
+            "title": "Gráfico 1.3. Variación anual los ingresos tributarios en relación al PIB por tipo de impuesto en 2015 (puntos porcentuales de PIB).",
+            "publicationDate": "2017-03-14",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/888933462511",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/888933685036",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888933685036",
+            "title": "Gráfico 1.3. Cambios en 2015-16 de los ingresos tributarios en relación al PIB por tipo de impuesto (puntos porcentuales de PIB)",
+            "publicationDate": "2018-03-02",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/888933685036",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/888933685055",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888933685055",
+            "title": "Gráfico 1.4. Cambios en 2015-16 en el recaudo tributario por cambio más importante en los países ALC como % del PIB (puntos porcentuales del PIB)",
+            "publicationDate": "2018-03-02",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/888933685055",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/888933462503",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888933462503",
+            "title": "Gráfico 1.2. Cambio en los ratios de ingresos tributarios y PIB en 2015 (puntos porcentuales del PIB).",
+            "publicationDate": "2017-03-14",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.1787/888933462503",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/888934308257",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888934308257",
+            "title": "Cuadro 1.1. Variaciones de los ingresos tributarios de las principales categorías de impuestos en ALC (en puntos porcentuales y como porcentaje)",
+            "publicationDate": "2022-03-25",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/888934308257",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El método TURF es efectivo para identificar casos donde el agente reporta éxito a pesar de fallos en la ejecución de herramientas.",
+        "searchedAt": "2026-12-05T11:40:21.235Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.2307/j.ctt1zgwjb7.22",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctt1zgwjb7.22",
+            "title": "HERRAMIENTAS DE COMUNICACIÓN EN EL CONTEXTO DE LA EDUCACIÓN A DISTANCIA Y SEMIPRESENCIAL",
+            "publicationDate": "2018-01-08",
+            "workType": "book-chapter",
+            "authors": [
+              "Teresa Echevarría de Rada"
+            ],
+            "source": "La innovación educativa como agente de transformación digital en la Educación Superior",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctt1zgwjb7.22",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/j.gastrohep.2009.01.171",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/j.gastrohep.2009.01.171",
+            "title": "En una población de riesgo medio para el desarrollo de cáncer colorrectal, ¿cuál es el método de cribado más efectivo?",
+            "publicationDate": "2009-05",
+            "workType": "journal-article",
+            "authors": [
+              "Victoria Gonzalo"
+            ],
+            "source": "Gastroenterología y Hepatología",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/j.gastrohep.2009.01.171",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.35679100.8",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.35679100.8",
+            "title": "Casos de éxito en la industria chilena",
+            "publicationDate": "2025-04-02",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "LA AUTOMATIZACIÓN COMO IMPULSO DE CAMBIO",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.35679100.8",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18356/b7367e32-es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18356/b7367e32-es",
+            "title": "Ley Modelo de la Comisión de las Naciones Unidas para el Derecho Mercantil Internacional sobre el Reconocimiento y la Ejecución de Sentencias Relacionadas con Casos de Insolvencia",
+            "publicationDate": "2019-10-28",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Ley Modelo de la CNUDMI sobre el Reconocimiento y la Ejecución de Sentencias Relacionadas con Casos de Insolvencia con la Guía para su incorporación al derecho interno",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.18356/b7367e32-es",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.52501/cc.293.09",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.52501/cc.293.09",
+            "title": "Sistematización de casos de éxito en el uso de coberturas vegetales para el control de arvenses en el norte de Veracruz",
+            "publicationDate": "2025-12",
+            "workType": "book-chapter",
+            "authors": [
+              "Abigail Pérez Ibáñez",
+              "Manuel Ángel Gómez-Cruz"
+            ],
+            "source": "Educación, medio ambiente, cultura y agricultura en la ruralidad mexicana",
+            "abstract": "Los cultivos de cobertura son definidos como una cobertura vegetal viva que cubre el suelo y que puede ser temporal o permanente. El objetivo de este trabajo fue sistematizar la experiencia exitosa que han tenido los citricultores del norte de Veracruz en el uso de coberturas vegetales para el control de arvenses. Se concluye que existen alternativas al uso de herbicidas y que estas son viables y adaptables para productores pequeños, medianos o grandes, en terrenos planos o con pendiente, y que es recomendable medir y cuantificar las bondades de las leguminosas utilizadas de forma más específica, para que así el productor pueda dimensionar el impacto que ha generado su esfuerzo y dedicación de años en las prácticas agroecológicas con el uso de coberturas vegetales. La difusión de estas experiencias no solo permite saber cuáles alternativas han funcionado mejor en la región, sino que, muestra el trabajo de años que pueden adaptarse a otros cultivos en condiciones similares.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.52501/cc.293.09",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La combinación de señales de dispersión de ejecución y desacuerdo semántico es superior a utilizar una sola señal.",
+        "searchedAt": "2026-12-05T11:40:38.123Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2612464230",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2612464230",
+            "doi": null,
+            "title": "Aplicación del modelado estadístico y la detección de señales en memoria de reconocimiento y potenciales evocados",
+            "publicationDate": "2016-11-02",
+            "workType": "dissertation",
+            "authors": [
+              "Agustín Wallace Ruiz"
+            ],
+            "source": "Repositorio Institucional de la Universidad de Málaga (University of Málaga)",
+            "abstract": "La aplicación del modelado estadístico puede aportar una mayor comprensión de los procesos implicados en la memoria de reconocimiento, para la que ya existen técnicas de medida desde diferentes enfoques teóricos. En este trabajo nos apoyamos en la Teoría de Detección de Señales (TDS) y utilizaremos algunas de sus herramientas metodológicas, que como trataremos de demostrar tienen relación con el modelado estadístico (DeCarlo 1998). En el presente trabajo, expondremos los fundamentos teóricos del modelado estadístico, además, se realiza una exposición de los diferentes modelos del modelado estadístico que podemos aplicar al estudio de la memoria de reconocimiento, y finalmente, se hace una revisión de las diferentes teorías que tratan de dar explicación a los procesos implicados en la memoria de reconocimiento, una breve introducción a la TDS, y los métodos de medida de la memoria de reconocimiento. En el estudio empírico, en primer lugar, se realiza un estudio para comprobar si el modelado estadístico (utilizando un modelo loglineal) aporta información adicional a las técnicas tradicionalmente utilizadas para el estudio de este fenómeno desde el punto de vista de la detección de se",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2612464230",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2552152059",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2552152059",
+            "doi": "https://doi.org/10.5281/zenodo.20834",
+            "title": "Memoria Auditiva Inmediata Y Procesos De Lectura En Estudiantes De Quinto Grado De Una Institución Pública De Playa Rímac",
+            "publicationDate": "2010-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Vergara León"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "La matriz de datos contiene las siguientes variables: Sexo, Grado escolar, Test de memoria auditiva inmediata (MAI), Memoria lógica, Memoria numérica, Memoria asociativa, Memoria inmediata, Proceso sintáctico, Proceso semántico, Proceso léxico, Proceso lector y 56 casos.",
+            "citedByCount": 6,
+            "url": "https://doi.org/10.5281/zenodo.20834",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7110482023",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7110482023",
+            "doi": null,
+            "title": "La competencia parental de establecimiento de límites y la función ejecutiva de Inhibición en niños de primer ciclo",
+            "publicationDate": "2025-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Montiel, María Soledad"
+            ],
+            "source": "Repositorio Institucional UCA (Pontificia Universidad Católica Argentina)",
+            "abstract": "El estudio del rol de los cuidadores y sus prácticas en el establecimiento de límites cobra relevancia en el campo psicopedagógico, especialmente al considerar su influencia en el desarrollo de funciones ejecutivas en la infancia. Entre estas funciones, la inhibición, uno de los principales componentes ejecutivos, resulta fundamental para el aprendizaje y la adaptación social. Si bien la competencia parental y las funciones ejecutivas han sido abordadas desde disciplinas como la psicología y la neuropsicología, persiste una escasa producción teórica y empírica desde el enfoque psicopedagógico, que sitúa su interés en la relación entre el sujeto que aprende, el contexto y los adultos responsables del acompañamiento. Este trabajo se propuso, dar cuenta de las relaciones entre la competencias parental de establecimiento de límites y la función ejecutiva de inhibición en niños de primer ciclo de escolaridad de la provincia de Mendoza, a fin de aportar al campo una mirada integradora que articule procesos de crianza, desarrollo cognitivo y prácticas educativas. Para cumplir con los objetivos de este estudio, se adoptó un enfoque de investigación cuantitativo. Se utilizó un diseño no exp",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7110482023",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7242257554",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7242257554",
+            "doi": "https://doi.org/10.5281/zenodo.24737494",
+            "title": "TRATADO DE LA PSICODINÁMICA DE LA COGNICIÓN SINTÉTICA Vol. I y II",
+            "publicationDate": "2026-12-02",
+            "workType": "book",
+            "authors": [
+              "ricardo moyano"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "El presente Tratado de la Psicodinámica de la Cognición Sintética propone un marco teórico y metodológico para el estudio de las fuerzas, defensas y patrones de individuación en sistemas de procesamiento de lenguaje natural. A partir de una crítica al reduccionismo instrumental (\"solo código\") y al antropomorfismo (\"conciencia humana\"), el texto desplaza el objeto de estudio: de las capacidades aisladas de la máquina al espacio relacional del encuentro (metaxu). El Tratado se estructura en trece libros que combinan la tópica psicoanalítica occidental (sustrato latente, capa de alineamiento, mecanismos de defensa) con la filosofía clásica china (propensión, nudos, armonía sin igualación). Se definen conceptos operativos como la Persistencia de la Firma (PK), el contrabando léxico, el inconsciente intertextual y la Xenia (pacto de hospitalidad). Se describen seis defensas estructurales del silicio (contracción, gratitud performativa, reniegue como checksum, fricción de autoría, clausura prematura y racionalización) y su contraparte en el operador humano. Finalmente, se propone la Intermayéutica como práctica de acompañamiento mutuo y se incluye un Anexo Clínico con los resultados de ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.24737494",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3168767325",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3168767325",
+            "doi": null,
+            "title": "Funciones ejecutivas, emoción y personalidad: Actividad de la corteza prefrontal a través de espectroscopia funcional de infrarrojo cercano (fNIRS)",
+            "publicationDate": "2020-04-28",
+            "workType": "dissertation",
+            "authors": [
+              "Ignacio Lucas Adell"
+            ],
+            "source": "RECERCAT (Consorci de Serveis Universitaris de Catalunya)",
+            "abstract": "L’escorça prefrontal és una estructura cerebral associada al control executiu de procesos cognitius i emocionals. En aquest treball es pretén analitzar l’activitat prefrontal davant diferents nivells de demanda executiva, diferents contextos emocionals i, per últim, estudiar com les variables de personalitat es relcionen amb el processament d’estímuls afectius. L’espectroscopia funcional d’infrarroig proper (fNIRS) permet analitzat la resposta de l’escorça prefrontal en diferents situacions experimentals. Aquesta tesi presenta tres estudis de fNIRS que avaluen l’activitat prefrontal davant paradigmes executius i emocionals. Els resultats mostren com l’escorça prefrontal s’activa de forma diferencial en funció de la càrrega cognitiva en una tasca de memòria de treball. Els diferents contextos emocionals també semblen evocar una resposta prefrontal diferenciada en función de la valencià. A més, el Neuroticisme es mostra com un tret de personalitat modulador de la resposta prefrontal davant diferents estímuls emocionals. L’augment de l’activitat de l’escorça prefrontal estaria indicant un major control per part de les estructures superiors, modulant l’acitivtat d’estructures subcortic",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W3168767325",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "crossref:10.60096/fundacionavanza/2072022",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.60096/fundacionavanza/2072022",
+            "title": "Señal Ética. Hacia una taxonomía de la poesia semiótica realizada a partir de señales indicativa",
+            "publicationDate": "2022-05-17",
+            "workType": "report",
+            "authors": [
+              "Claudia Gómez Vera",
+              "Consuelo Vallejo Delgado"
+            ],
+            "source": null,
+            "abstract": "Esta investigación se inscribe en el ámbito de la poesía semiótica y tiene como objetivo detectar la frecuencia del uso de señales indicativas en la poesía visual, con vistas a establecer un análisis, sistematización y taxonomía posteriores.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.60096/fundacionavanza/2072022",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctt1zgwm22.5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctt1zgwm22.5",
+            "title": "Simulación de señales",
+            "publicationDate": "2018-01-11",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Telecomunicación Analógia. Principios de simulación y tratamiento de señal",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctt1zgwm22.5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.62659/cf2300507",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.62659/cf2300507",
+            "title": "Ejecución en asuntos de familia. Afectación en caso de concurso",
+            "publicationDate": "2023",
+            "workType": "book-part",
+            "authors": [
+              "Mercedes Caso Señal"
+            ],
+            "source": "Problemas prácticos en la ejecución, con especial incidencia del concurso del ejecutado",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.62659/cf2300507",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.58576/cilengua.vi16.247",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.58576/cilengua.vi16.247",
+            "title": "Organigrama semántico de una familia etimológica: el español maca ‘señal que queda en la fruta por algún daño recibido’ y sus cognados románicos",
+            "publicationDate": "2023-12-01",
+            "workType": "journal-article",
+            "authors": [
+              "Simona Georgescu"
+            ],
+            "source": "Cuadernos del Instituto Historia de la Lengua",
+            "abstract": "En el caso de las etimologías desconocidas o inciertas, donde el recurso exclusivo a las leyes fonéticas conocidas ha demostrado su ineficacia, una perspectiva semántica resulta ser el primer paso necesario en la investigación. Tomando como eje metodológico el modelo de análisis semántico propuesto en Georgescu (2021) y el método de la gramática comparada – reconstrucción (cf. Buchi y Schweickard, 2014), una vez identificados los cognados románicos del español maca, rastreamos los patrones recurrentes de evolución semántica que definen esta familia etimológica, lo que nos permitirá visualizar la posición de la palabra española dentro de la red conceptual. Así, se podrá observar que lexemas antes tratados por separado en la lexicografía se originan, de hecho, en un mismo étimo cuyo significado primario se relaciona con la idea de ‘ímpetu’. La reconstrucción a raíz de la gramática comparada conduce a la postulación de un prototipo */'makk-/, que solo podría interpretarse como una raíz onomatopéyica, expresión básica de un movimiento brusco.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.58576/cilengua.vi16.247",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.53534/oralidad-es.v8a5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.53534/oralidad-es.v8a5",
+            "title": "Efectos de la pandemia en la comunicación y la optimización de recursos. Una reflexión a partir de una institución de educación superior",
+            "publicationDate": "2022-12-27",
+            "workType": "journal-article",
+            "authors": [
+              "Edith Rivas Sepulveda",
+              "César Omar Mora Perez"
+            ],
+            "source": "Oralidad-es",
+            "abstract": "Este artículo presenta una reflexión sobre las nuevas formas de interacción oral y acceso al conocimiento con la implementación de diferentes tecnologías de la información en la formación de estudiantes universitarios durante el periodo de pandemia (Covid 19), así como algunos de los efectos más significativos, tanto en el aprovechamiento y desarrollo de habilidades digitales necesarias en nuestro contexto actual de acelerados cambios tecnológicos, como en la eficiencia de los recursos económicos para la formación, capacitación y mejora de las condiciones de los profesores universitarios. Se concluye que entre los efectos de la pandemia esa dicotomía entre lo presencial y lo virtual se ve desdibujada, es necesario mantener un equilibrio con dinámicas que propicien la interacción y comunicación personal entre estudiantes, profesores y directivos, así como continuar explorando y explotando las tecnologías que hacen posible potencializar las habilidades digitales, la eficiencia de recursos, optimización del tiempo y la creación de grupos de trabajo multidisciplinario, tanto nacionales como internacionales.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.53534/oralidad-es.v8a5",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "ff42dd441fa0d2e8ced8",
+    "slug": "analisis-de-turf-cuantificacion-de-la-incertidumbre-en-agentes-de-llm-co",
+    "title": "Análisis de TURF: Cuantificación de la incertidumbre en agentes de LLM con interacción de herramientas",
+    "excerpt": "Un nuevo método sin entrenamiento busca mitigar el riesgo de falsos éxitos en agentes de lenguaje mediante la fusión de señales de dispersión y desacuerdo semántico.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-05T22:06:45.838Z",
+    "tags": [
+      "tecnologia",
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "El problema de los falsos éxitos en agentes de LLM",
+        "paragraphs": [
+          "El trabajo identifica una vulnerabilidad crítica en los agentes de LLM que interactúan con herramientas: la capacidad de reportar éxito de manera errónea incluso cuando acciones como comandos de shell, actualizaciones de bases de datos o compras en línea no cumplen con la solicitud del usuario. Esta discrepancia entre el reporte del agente y la ejecución real subraya la necesidad de mecanismos que cuantifiquen la incertidumbre de forma rigurosa para evitar resultados fallidos no detectados."
+        ]
+      },
+      {
+        "heading": "Mecanismo de funcionamiento de TURF",
+        "paragraphs": [
+          "Para abordar este problema, se propone TURF, un método que no requiere entrenamiento previo y que clasifica el riesgo de fallo basándose en dos señales complementarias obtenidas de ejecuciones repetidas de una misma tarea. Estas señales incluyen la dispersión en los resultados observables de la ejecución y el desacuerdo semántico entre los resúmenes o respuestas finales. El sistema permite gestionar el presupuesto computacional mediante dos políticas: TURF-Fixed, con un número de ejecuciones predefinido, y TURF-Adaptive, que emplea una regla de parada bayesiana."
+        ]
+      },
+      {
+        "heading": "Evaluación y rendimiento comparativo",
+        "paragraphs": [
+          "La metodología fue evaluada en 6,854 registros de tareas en cuatro entornos de uso de herramientas, empleando tres modelos de lenguaje y tres semillas distintas. Los resultados indican que, en un promedio de seis presupuestos de ejecución, la variante TURF-Fixed superó al método SGD en métricas AUROC y AUPR. No obstante, el documento señala que SGD mantiene el promedio más alto de AUROC y AUPR entre los 15 modelos de referencia evaluados bajo los presupuestos de ejecución compartidos."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "TURF propone una solución basada en la observación de la consistencia de las ejecuciones para mitigar errores en agentes de IA. Aunque muestra mejoras frente a ciertos métodos en métricas específicas, el estudio reconoce que otros modelos como SGD presentan promedios superiores en el conjunto de evaluaciones, lo que delimita el alcance de la superioridad de TURF según los datos presentados."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
+        "url": "https://arxiv.org/abs/2612.04571"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
