@@ -5,7 +5,7 @@ const MODEL = process.env.CLOUDFLARE_AI_MODEL || '@cf/google/gemma-4-26b-a4b-it'
 const MAX_ITEMS = Math.max(1, Math.min(2, Number(process.env.CHINT_PROPOSAL_MAX_ITEMS || 1)));
 const MAX_TOKENS = Math.max(900, Math.min(2400, Number(process.env.CHINT_PROPOSAL_MAX_TOKENS || 1800)));
 const CATEGORIES = ['inteligencia-artificial', 'ciencia', 'tecnologia', 'biotecnologia', 'humanidad', 'futuro'];
-const EXCLUDED = /\b(buy verified|verified accounts|casino|sportsbook|betting|loan approval|crypto giveaway|essay writing service|adult dating)\b/i;
+const EXCLUDED = /\\b(buy verified|verified accounts|casino|sportsbook|betting|loan approval|crypto giveaway|essay writing service|adult dating|forex signals|buy followers|cheap loans|telegram promotion)\\b/i;
 
 function slugify(value) {
   return String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
