@@ -56,7 +56,7 @@ async function main() {
     proposal.publishedAt = approvedAt;
     proposal.approval = article.editorialApproval;
     await writeJson(relative, proposal);
-    const markdownPath = path.join(ROOT, relative.replace(/\\.json$/, '.md'));
+    const markdownPath = path.join(ROOT, relative.slice(0, -5) + '.md');
     try {
       let markdown = await fs.readFile(markdownPath, 'utf8');
       markdown = markdown.replace('Propuesta editorial pendiente de aprobación humana. No está publicada.', 'Artículo publicado tras aprobación editorial.');
