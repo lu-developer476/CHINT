@@ -55,3 +55,26 @@ test('manual approval rejects already published proposals', () => {
     approvedBy: 'lu-developer476', approvedAt: '2026-12-05T22:00:00.000Z'
   }), /pendiente de aprobación/);
 });
+
+
+test('manual approval accepts a clearly labelled primary-source explainer without fabricated secondary citations', () => {
+  const item = proposal();
+  item.source = { url: 'https://arxiv.org/abs/2612.04372' };
+  item.article.sources = [
+    { title: 'Original paper', url: 'https://arxiv.org/abs/2612.04372' }
+  ];
+  item.article.editorialChecks.automatedScreening = {
+    sourceMode: 'primary_source_explainer',
+    primarySourceOnly: true,
+    independentEvidenceProviders: []
+  };
+  const result = approveProposal(item, {
+    proposalId: item.proposalId,
+    editorialScore: 90,
+    approvedBy: 'lu-developer476',
+    approvedAt: '2026-12-05T22:00:00.000Z'
+  });
+  assert.equal(result.article.status, 'published');
+  assert.equal(result.article.sources.length, 1);
+  assert.equal(result.article.editorialChecks.automatedScreening.sourceMode, 'primary_source_explainer');
+});
