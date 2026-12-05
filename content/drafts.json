@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T20:39:43.024Z",
+  "updatedAt": "2026-12-05T20:47:22.028Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -369,6 +369,153 @@
           "abstract": "Los agentes autónomos de IA están transformando la relación de las personas con sus datos, actuando como intermediarios que perciben, razonan y operan sobre la información con supervisión humana limitada. Este artículo investiga la convergencia de los principios de Interacción Humano-Datos (HDI) y las arquitecturas modernas de agentes IA, tomando como referencia el Agent Development Kit (ADK) de Google. A partir de los fundamentos de HDI —legibilidad, agencia y negociabilidad— introducimos un modelo triádico Humano-Agente-Datos (HAD) que captura los desafíos de las experiencias de datos mediadas por agentes. El análisis expone tensiones entre autonomía y control, transparencia y eficiencia de delegación, y gobernanza individual frente a colectiva. Traducimos estas ideas en siete principios de diseño centrados en el usuario y un conjunto de extensiones arquitectónicas para ADK (delegación graduada, responsabilidad epistémica y permisos negociables), y discutimos sus implicaciones para el RGPD, el AI Act y la ENIA 2.0. Se incluye un escenario ilustrativo, una comparativa de plataformas y un protocolo de evaluación piloto con usuarios que operacionaliza las métricas de legibilidad y p",
           "citedByCount": 0,
           "url": "https://doi.org/10.65234/interaccion.147",
+          "primaryField": null
+        }
+      ]
+    },
+    {
+      "id": "52142e77b878dee970a9",
+      "candidateTitle": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "generatedAt": "2026-12-05T20:47:22.027Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "draft": {
+        "title": "Evaluación de agentes de IA en entornos corporativos: El benchmark ORGWorld",
+        "dek": "Un nuevo marco de evaluación busca medir la capacidad de los agentes de inteligencia artificial para integrarse como colaboradores en simulaciones de jornadas laborales complejas.",
+        "summary": "El estudio ORGWorld propone un cambio de paradigma en la evaluación de la inteligencia artificial, pasando de tareas aisladas a la simulación de entornos empresariales integrales. Mediante 56 escenarios y la interacción con colegas simulados, se pretende observar la autonomía y coordinación de los agentes en contextos de gestión de proyectos y cumplimiento de normativas internas.",
+        "category": "inteligencia-artificial",
+        "sections": [
+          {
+            "heading": "Estructura y diseño del entorno ORGWorld",
+            "paragraph": "El benchmark ORGWorld se distingue por su arquitectura de simulación, diseñada para replicar la complejidad de una organización real. A diferencia de las pruebas convencionales, este modelo integra 56 entornos empresariales distintos y nueve sistemas de negocio operativos. La estructura permite que los agentes de IA no solo ejecuten comandos, sino que operen bajo un manual de empresa y gestionen restricciones temporales durante jornadas de nueve horas. Aunque la literatura técnica sobre la optimización de parámetros y la gestión de datos es amplia, la implementación de este nivel de complejidad en entornos simulados representa un desafío metodológico para la validación de la autonomía operativa en la inteligencia artificial.",
+            "source_ids": [
+              "openalex:https://openalex.org/W1862939202",
+              "crossref:10.12804/urosario9789585000001.14"
+            ]
+          },
+          {
+            "heading": "Capacidad de coordinación y gestión de obligaciones",
+            "paragraph": "Uno de los ejes centrales de la investigación es la capacidad de los agentes para inferir obligaciones y coordinarse con 15 colegas simulados. El objetivo es determinar si la IA puede realizar tareas interdepartamentales sin supervisión constante, adaptándose a cambios en las prioridades. Este proceso de interacción social y profesional se asemeja a la necesidad de establecer marcos de competencia y habilidades en entornos humanos. No obstante, la transición de la automatización de tareas simples a la gestión de proyectos complejos requiere una reflexión sobre la validez del conocimiento generado y la capacidad de los algoritmos para comprender la dinámica de un equipo de trabajo real.",
+            "source_ids": [
+              "openalex:https://openalex.org/W7226005859",
+              "crossref:10.37774/9789275328330"
+            ]
+          },
+          {
+            "heading": "Metodologías de verificación y desafíos técnicos",
+            "paragraph": "La eficacia de ORGWorld depende de su metodología de verificación, la cual incluye revisión experta, solvabilidad y procesos programáticos. La implementación de sistemas de verificación es crítica para garantizar la precisión en entornos digitales, enfrentando retos similares a los de la biometría o la gestión de datos sensibles. Si bien la automatización puede acelerar procesos, la literatura advierte sobre la dependencia de datos extensos y la necesidad de métodos híbridos para asegurar la fiabilidad. La capacidad de los agentes para cumplir con procedimientos internos debe ser contrastada rigurosamente para evitar que la eficiencia algorítmica comprometa la integridad de los procesos organizacionales.",
+            "source_ids": [
+              "crossref:10.47796/ing.v7i00.1099",
+              "crossref:10.20868/upm.thesis.1050"
+            ]
+          }
+        ],
+        "conclusion": "ORGWorld establece un marco ambicioso para evaluar la IA como colaborador, centrándose en la autonomía y la coordinación interdepartamental. Los hallazgos preliminares sugieren que la complejidad del entorno es un factor determinante para la validez del benchmark, aunque la capacidad real de los agentes para gestionar la incertidumbre y la ética profesional sigue siendo una hipótesis sujeta a verificación mediante metodologías de control rigurosas."
+      },
+      "references": [
+        {
+          "recordId": "openalex:https://openalex.org/W1862939202",
+          "provider": "OpenAlex",
+          "openAlexId": "https://openalex.org/W1862939202",
+          "doi": null,
+          "title": "Una técnica para la optimización de los parámetros de indicadores técnicos bursátiles mediante algoritmos evolutivos multi-objetivo",
+          "publicationDate": "2013-01-25",
+          "workType": "dissertation",
+          "authors": [
+            "Diego José Bodas Sagi"
+          ],
+          "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+          "abstract": "En este trabajo se presenta una técnica para la optimización de los parámetros de indicadores técnicos bursátiles. Fruto del trabajo teórico realizado se ha conseguido desarrollar una herramienta que asesora al inversor en su operativa bursátil, proponiendo operaciones de compra y venta. El proceso de búsqueda es realizado por algoritmos evolutivos multi-objetivo de forma dinámica. Se actúa en un entorno multi-objetivo con el fin de introducir en la ejecución objetivos que permitan modelar el perfil de riesgo del inversor y minimizar los costes de transacción. Esta técnica se ha validado empleando datos reales de cotización y enfrentándola con los resultados conseguidos en otras investigaciones. Además, se proponen ciertos esquemas de paralelización con el fin de reducir el tiempo de cómputo.",
+          "citedByCount": 0,
+          "url": "https://openalex.org/W1862939202",
+          "primaryField": "Decision Sciences"
+        },
+        {
+          "recordId": "openalex:https://openalex.org/W7226005859",
+          "provider": "OpenAlex",
+          "openAlexId": "https://openalex.org/W7226005859",
+          "doi": "https://doi.org/10.64230/ypaahj26",
+          "title": "INVESTIGACIÓN 5.0: Inteligencia artificial, creatividad humana y producción científica: un nuevo paradigma para la ciencia del futuro",
+          "publicationDate": "2026-11-12",
+          "workType": "book",
+          "authors": [
+            "Rafael Romero-Carazas",
+            "Julio César Andrade Palacios",
+            "José-Ricardo Arias-Espinoza",
+            "Milton Gabriel Del Hierro Mosquera"
+          ],
+          "source": null,
+          "abstract": "La llegada de la inteligencia artificial a la investigación científica ha transformado el trabajo cotidiano en laboratorios y universidades, mientras las tareas que requerían semanas o meses de dedicación especializada, como el análisis masivo de publicaciones, la formulación de hipótesis o la estructuración de diseños metodológicos, hoy pueden acelerarse mediante herramientas algorítmicas. En América Latina, y de manera particular en el Ecuador, donde la ciencia se desarrolla a menudo con recursos presupuestarios limitados, este avance ofrece una oportunidad valiosa para reducir brechas históricas. Sin embargo, la automatización en la generación de textos y análisis no resuelve las preguntas esenciales sobre la validez del conocimiento ni sobre la atribución de la autoría intelectual. Por ello, la reflexión sobre el uso de la IA en la ciencia supera el terreno estrictamente tecnológico y se convierte en una exigencia ética y epistemológica ineludible para la comunidad universitaria y para la sociedad. Frente a las posturas extremas que oscilan entre la fascinación tecnológica acrítica y el rechazo rotundo, el libro plantea una perspectiva ponderada y reflexiva. Su premisa central ",
+          "citedByCount": 0,
+          "url": "https://doi.org/10.64230/ypaahj26",
+          "primaryField": "Computer Science"
+        },
+        {
+          "recordId": "crossref:10.12804/urosario9789585000001.14",
+          "provider": "Crossref",
+          "openAlexId": null,
+          "doi": "https://doi.org/10.12804/urosario9789585000001.14",
+          "title": "Medición de la capacidad dinámica de absorción en gerencia de proyectos con datos simulados para empresas del sector TIC",
+          "publicationDate": "2023",
+          "workType": "book-chapter",
+          "authors": [
+            "William Fajardo-Moreno"
+          ],
+          "source": "Dirección y gestión de proyectos. Perspectiva ética",
+          "abstract": "",
+          "citedByCount": 1,
+          "url": "https://doi.org/10.12804/urosario9789585000001.14",
+          "primaryField": null
+        },
+        {
+          "recordId": "crossref:10.47796/ing.v7i00.1099",
+          "provider": "Crossref",
+          "openAlexId": null,
+          "doi": "https://doi.org/10.47796/ing.v7i00.1099",
+          "title": "Eficacia y limitaciones de los sistemas biométricos en la verificación de identidad: Una revisión sistemática",
+          "publicationDate": "2024-12-27",
+          "workType": "journal-article",
+          "authors": [
+            "Bruno Samir Bocanegra Chistama",
+            "Fernando Arturo Fernández Salvo",
+            "Alberto Carlos Mendoza De Los Santos"
+          ],
+          "source": "INGENIERÍA INVESTIGA",
+          "abstract": "La digitalización y automatización crecientes demandan métodos avanzados y seguros para el control de acceso. Este estudio sintetizó herramientas de inteligencia artificial (IA) aplicadas en este campo, mediante una revisión de literatura en bases como Scopus, SciELO e IEEE Xplore, utilizando PRISMA y VOSviewer. El análisis bibliométrico identificó a China, India, Estados Unidos y Corea del Sur como líderes en investigación, destacando términos como machine learning, deep learning, criptografía y biometría, junto con tecnologías emergentes como blockchain e IoT. Machine learning y deep learning sobresalieron como técnicas predominantes, mientras que blockchain aportó transparencia en la gestión de datos sensibles. Sin embargo, desafíos como altos costos, dependencia de datos extensos y preocupaciones de privacidad limitan su implementación. Se recomienda explorar métodos híbridos, optimizar los modelos de IA y reducir la dependencia de datos para mejorar la seguridad y la adopción de estas tecnologías",
+          "citedByCount": 0,
+          "url": "https://doi.org/10.47796/ing.v7i00.1099",
+          "primaryField": null
+        },
+        {
+          "recordId": "crossref:10.37774/9789275328330",
+          "provider": "Crossref",
+          "openAlexId": null,
+          "doi": "https://doi.org/10.37774/9789275328330",
+          "title": "Conjunto de herramientas de verificación de la competencia. Garantizar la competencia de los proveedores de atención directa en la aplicación de la iniciativa Hospital Amigo del Niño: Anexo web F. Estudios de casos para la verificación de los conocimientos, las habilidades y las actitudes",
+          "publicationDate": "2024",
+          "workType": "edited-book",
+          "authors": [],
+          "source": null,
+          "abstract": "El nuevo paso dos de la IHAN se centra en la verificación para garantizar que los prestadores de atención directa tengan los conocimientos, la competencia y las habilidades para apoyar la lactancia materna, sobre todo durante los primeros días en los servicios de maternidad. Se ha diseñado este Conjunto de herramientas de verificación de la competencia para ayudar a los países y a los sistemas de atención de salud a vincular de manera viable las competencias con la práctica clínica. El principio y la práctica de la verificación de la competencia están sólidamente establecidos en los servicios profesionales y clínicos. Sin embargo, la aplicación real de la verificación de la competencia es bastante más compleja, y los detalles del proceso son especialmente importantes. La verificación de la competencia es esencialmente “la prueba” de si un prestador de atención puede hacer el trabajo de forma precisa, sensible y correcta. Si un prestador de atención directa no puede demostrar claramente su competencia en una tarea, entonces se hace necesaria la formación o capacitación básica o de refuerzo. En la sección 1 se describe el marco de competencias. Hay 16 competencias específicas de mane",
+          "citedByCount": 0,
+          "url": "https://doi.org/10.37774/9789275328330",
+          "primaryField": null
+        },
+        {
+          "recordId": "crossref:10.20868/upm.thesis.1050",
+          "provider": "Crossref",
+          "openAlexId": null,
+          "doi": "https://doi.org/10.20868/upm.thesis.1050",
+          "title": "Método para la verificación de sistemas híbridos basado en la propagación de etiquetas",
+          "publicationDate": "2022-10-10",
+          "workType": "dissertation",
+          "authors": [
+            "Jaime Ramírez Rodríguez"
+          ],
+          "source": null,
+          "abstract": "",
+          "citedByCount": 0,
+          "url": "https://doi.org/10.20868/upm.thesis.1050",
           "primaryField": null
         }
       ]
