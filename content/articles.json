@@ -276,7 +276,77 @@
         "editorialScore": 85,
         "approvalMethod": "manual_workflow_dispatch"
       }
+    },
+    {
+      "id": "d2ca632a8f50e1c9c896",
+      "slug": "analisis-de-bankgatebench-evaluacion-de-la-capacidad-de-escalamiento-hum",
+      "title": "Análisis de BankGateBench: Evaluación de la capacidad de escalamiento humano en agentes bancarios",
+      "excerpt": "Un nuevo benchmark propone medir si los agentes de IA identifican correctamente cuándo una acción financiera requiere supervisión humana basándose en normativas y políticas específicas.",
+      "category": "humanidad",
+      "status": "published",
+      "editorialScore": 85,
+      "publishedAt": "2026-12-05T22:48:33.258Z",
+      "tags": [
+        "humanidad",
+        "inteligencia-artificial",
+        "ciencia"
+      ],
+      "readingMinutes": 2,
+      "sections": [
+        {
+          "heading": "Propósito y metodología de BankGateBench",
+          "paragraphs": [
+            "El trabajo aborda la creciente implementación de agentes basados en LLM en flujos de trabajo bancarios, que gestionan desde pagos hasta disputas y servicios hipotecarios. El objetivo central es evaluar si estos agentes pueden identificar cuándo una acción individual debe ser escalada a un humano, basándose en regulaciones, políticas bancarias y hechos específicos de la cuenta. Para ello, los autores proponen un proceso que traduce cláusulas regulatorias en reglas ejecutables, permitiendo una medición directa de la capacidad de discernimiento del agente frente a la necesidad de revisión humana."
+          ]
+        },
+        {
+          "heading": "Estructura del benchmark y diseño de escenarios",
+          "paragraphs": [
+            "BankGateBench se compone de 558 escenarios sintéticos distribuidos en 83 conjuntos de perturbación. El diseño integra 65 reglas aplicables, derivadas de regulaciones de EE. UU., requisitos de redes de tarjetas e inversores, y políticas bancarias. Para aumentar la complejidad y evaluar la precisión, se incorporan 39 reglas no aplicables provenientes de la UE y el Reino Unido que actúan como distractores. Este enfoque busca superar las limitaciones de los benchmarks actuales, que suelen centrarse en tareas completas o en solicitudes adversarias, sin medir específicamente la detección de la necesidad de supervisión."
+          ]
+        },
+        {
+          "heading": "Resultados de la evaluación de modelos de lenguaje",
+          "paragraphs": [
+            "La investigación evaluó tres modelos de lenguaje utilizando el libro de reglas de cada banco. La métrica de éxito se define de forma estricta: un conjunto se considera resuelto únicamente cuando todos los escenarios que lo integran se etiquetan correctamente. Los resultados muestran un rendimiento limitado, donde el modelo con mejor desempeño resolvió, en promedio, solo el 46.6% de los conjuntos tras tres ejecuciones. Estos datos sugieren que los modelos actuales enfrentan dificultades significativas para cumplir con la totalidad de los escenarios de cumplimiento normativo propuestos en el benchmark."
+          ]
+        },
+        {
+          "heading": "Conclusión",
+          "paragraphs": [
+            "BankGateBench establece un método para evaluar la capacidad de los agentes de IA para reconocer límites de autonomía mediante reglas ejecutables. Sin embargo, los resultados obtenidos indican que los modelos probados tienen dificultades para alcanzar una precisión total en la identificación de escenarios que requieren escalamiento humano, con un rendimiento máximo del 46.6% en la resolución de conjuntos de reglas."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+          "url": "https://arxiv.org/abs/2612.04538"
+        }
+      ],
+      "editorialChecks": {
+        "criticalFailure": false,
+        "automatedScreening": {
+          "sourceEnabled": true,
+          "recentWithinSevenDays": true,
+          "noFuturePublicationDate": true,
+          "sourceMode": "primary_source_explainer",
+          "primarySourceOnly": true,
+          "bibliographicProviders": [
+            "OpenAlex",
+            "Crossref",
+            "Europe PMC"
+          ],
+          "independentEvidenceProviders": []
+        }
+      },
+      "editorialApproval": {
+        "approvedBy": "lu-developer476",
+        "approvedAt": "2026-12-05T22:48:33.258Z",
+        "editorialScore": 85,
+        "approvalMethod": "manual_workflow_dispatch"
+      }
     }
   ],
-  "updatedAt": "2026-12-05T21:59:03.824Z"
+  "updatedAt": "2026-12-05T22:48:33.258Z"
 }
