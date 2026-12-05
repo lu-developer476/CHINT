@@ -138,7 +138,76 @@
         "editorialScore": 85,
         "approvalMethod": "manual_workflow_dispatch"
       }
+    },
+    {
+      "id": "52142e77b878dee970a9",
+      "slug": "analisis-del-benchmark-orgworld-para-la-evaluacion-de-agentes-de-ia-en-e",
+      "title": "Análisis del benchmark ORGWorld para la evaluación de agentes de IA en entornos corporativos",
+      "excerpt": "Un nuevo marco de evaluación propone simular jornadas laborales completas para medir la capacidad de los agentes de inteligencia artificial en la gestión de responsabilidades y la coordinación interdepartamental.",
+      "category": "inteligencia-artificial",
+      "status": "published",
+      "editorialScore": 85,
+      "publishedAt": "2026-12-05T21:58:49.302Z",
+      "tags": [
+        "inteligencia-artificial",
+        "ciencia"
+      ],
+      "readingMinutes": 2,
+      "sections": [
+        {
+          "heading": "Propósito y diseño del entorno de simulación",
+          "paragraphs": [
+            "El trabajo presenta ORGWorld como una respuesta a la limitación de los benchmarks actuales, los cuales ofrecen evidencia insuficiente sobre la capacidad de los agentes para cumplir responsabilidades organizacionales bajo demandas combinadas. El entorno propuesto consta de 56 simulaciones de empresas, donde cada una representa una jornada laboral de nueve horas. Estas simulaciones integran nueve sistemas de negocio, un manual de empresa y la presencia de 15 colegas simulados, buscando replicar la complejidad de un entorno de trabajo real donde las tareas no son aisladas."
+          ]
+        },
+        {
+          "heading": "Dinámicas de trabajo y requisitos de ejecución",
+          "paragraphs": [
+            "La metodología de ORGWorld exige que los agentes realicen tareas operativas rutinarias junto con proyectos interdepartamentales cuyas subtareas dependen de la interacción con otros colegas. Para completar una jornada con éxito, el agente debe ser capaz de inferir obligaciones, repriorizar el trabajo ante cambios en las condiciones y coordinarse bajo restricciones temporales. El sistema requiere que el agente siga los procedimientos de la empresa a través de pasos dependientes, manteniendo el progreso de sus responsabilidades conforme surgen nuevos eventos durante el día."
+          ]
+        },
+        {
+          "heading": "Mecanismos de verificación y evaluación",
+          "paragraphs": [
+            "La validación de los resultados en este benchmark se realiza mediante una combinación de revisión experta, comprobaciones de solvencia y verificación programática. Se evalúan específicamente los resultados de negocio, la ocurrencia de acciones prohibidas y el cumplimiento de restricciones temporales. Un día laboral se considera resuelto únicamente cuando se completan todas las responsabilidades requeridas y no se ha incurrido en ninguna acción prohibida. El estudio aplica este marco de evaluación a 18 modelos de frontera, incluyendo Claude Fable 5.2."
+          ]
+        },
+        {
+          "heading": "Conclusión",
+          "paragraphs": [
+            "ORGWorld establece un marco de evaluación complejo que trasciende las pruebas de tareas simples al introducir la dimensión temporal y la interdependencia organizacional. Sin embargo, el éxito de los agentes queda sujeto a la capacidad de gestionar la incertidumbre y la coordinación sin supervisión, un área donde la evidencia de fiabilidad actual sigue siendo un objeto de estudio mediante este nuevo benchmark."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+          "url": "https://arxiv.org/abs/2612.04464"
+        }
+      ],
+      "editorialChecks": {
+        "criticalFailure": false,
+        "automatedScreening": {
+          "sourceEnabled": true,
+          "recentWithinSevenDays": true,
+          "noFuturePublicationDate": true,
+          "sourceMode": "primary_source_explainer",
+          "primarySourceOnly": true,
+          "bibliographicProviders": [
+            "OpenAlex",
+            "Crossref",
+            "Europe PMC"
+          ],
+          "independentEvidenceProviders": []
+        }
+      },
+      "editorialApproval": {
+        "approvedBy": "lu-developer476",
+        "approvedAt": "2026-12-05T21:58:49.302Z",
+        "editorialScore": 85,
+        "approvalMethod": "manual_workflow_dispatch"
+      }
     }
   ],
-  "updatedAt": "2026-12-05T21:51:58.890Z"
+  "updatedAt": "2026-12-05T21:58:49.302Z"
 }
