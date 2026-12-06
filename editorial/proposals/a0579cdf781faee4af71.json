@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "a0579cdf781faee4af71",
+  "createdAt": "2026-12-06T20:09:52.220Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.04688",
+    "publishedAt": "2026-12-04T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio presenta Paper2Frame, un marco diseñado para que agentes de LLM conviertan algoritmos de artículos de investigación en código funcional integrado dentro de frameworks existentes. A diferencia de los sistemas actuales que generan repositorios independientes, Paper2Frame utiliza un mapa de puntos de extensión y componentes reutilizables para asegurar que el comportamiento específico del algoritmo se inserte correctamente sin alterar el núcleo del framework. Para la evaluación, proponen FrameJudge, un sistema que mide el éxito de la ejecución, la precisión del algoritmo y la fidelidad al framework. La metodología se validó implementando 12 artículos en tres frameworks de aprendizaje federado (FL).",
+    "research_questions": [
+      "¿Cómo puede un agente de LLM integrar un algoritmo de un artículo de investigación en un framework existente sin modificar su código base?",
+      "¿De qué manera el uso de un mapa de puntos de extensión mejora la implementación de algoritmos en comparación con la generación de repositorios independientes?",
+      "¿Qué eficacia tiene el sistema FrameJudge para evaluar la precisión y la fidelidad de la implementación respecto al framework y al artículo original?"
+    ],
+    "claims_to_verify": [
+      "Paper2Frame permite implementar algoritmos reutilizando componentes base de un framework mediante un mapa de puntos de extensión.",
+      "FrameJudge es capaz de evaluar de forma independiente el éxito de ejecución, la precisión del algoritmo y la fidelidad al framework.",
+      "El sistema fue probado con éxito en 12 artículos aplicados a tres frameworks de aprendizaje federado (FL)."
+    ],
+    "limitations": [
+      "La evidencia se limita a la aplicación en algoritmos de aprendizaje federado (FL) con estructuras complejas.",
+      "No se especifica el rendimiento comparativo directo frente a otros agentes de codificación más allá de la mención a sistemas de repositorios independientes."
+    ],
+    "suggested_angle": "La transición de la generación de código aislado a la integración modular de algoritmos de investigación en frameworks existentes mediante agentes de IA.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-05T20:12:42.260Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "Paper2Frame permite implementar algoritmos reutilizando componentes base de un framework mediante un mapa de puntos de extensión.",
+        "searchedAt": "2026-12-05T20:12:34.802Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.11144/javeriana.10554.34097",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.11144/javeriana.10554.34097",
+            "title": "Diseñar e implementar un sistema integrado de puntos de acceso Wi-Fi",
+            "publicationDate": "2022-07-26",
+            "workType": "dissertation",
+            "authors": [
+              "Antonio María Pérez"
+            ],
+            "source": null,
+            "abstract": "Los puntos de acceso Wi-Fi permiten la conectividad en cualquier momento y lugar donde se tenga cobertura. Su sencillez y facilidad de uso hacen que rápidamente se estén desplegando en lugares que tienden a atraer a los usuarios nómadas. Sin embargo, su uso en muchos puntos tiende a una baja utilización y no son rentables. Con el propósito de mitigar las causas de esta baja utilización y poder aumentar el uso de puntos de acceso Wi-Fi para servicio público, es necesario diseñar e implementar en un único dispositivo, un sistema integrado de Access Point Wi-Fi que integre varios métodos de acceso a través de portales cautivos, con despliegue de publicidad controlada no invasiva, un servidor AAA y una interfaz de gestión web para toda la solución.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.11144/javeriana.10554.34097",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35537/10915/44914",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/44914",
+            "title": "¿Cómo implementar un Registro de Cáncer de Base Poblacional?",
+            "publicationDate": "2019-09-02",
+            "workType": "dissertation",
+            "authors": [
+              "Andrea Perinetti"
+            ],
+            "source": null,
+            "abstract": "Tanto a nivel mundial como a nivel regional el cáncer es la segunda causa de muerte en ambos sexos. Se estima que más del 40% de los casos se pueden prevenir. Un Registro de Cáncer de base Poblacional (RCBP) es el método más eficaz para proporcionar la información necesaria para el funcionamiento de un Programa de Control del Cáncer ya que actúa como instrumento para evaluar la magnitud del problema, fijar objetivos, definir estrategias y evaluar el impacto de las políticas implementadas. El objetivo de este proyecto fue elaborar un programa de trabajo para desarrollar e implementar un RCBP en el Partido de General Pueyrredón (PGP) a partir de las estrategias identificadas en el contexto actual del PGP. Siguiendo la metodología sugerida por Matus se identificaron y describieron los actores individuales (anatomopatólogos y oncólogos) e institucionales (sector público y privado) que intervienen en el diagnóstico y tratamiento del cáncer en el PGP. Luego se desarrolló un algoritmo para la recolección de información y construcción de una base de datos. Con el objetivo de realizar una línea de base acerca de la situación local de cáncer se calcularon las tasas de incidencia de cáncer du",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/44914",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.11606/t.18.2003.tde-14102003-113629",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.11606/t.18.2003.tde-14102003-113629",
+            "title": "Otimização de componentes de concreto pré-moldado protendidos mediante algoritmos genéticos",
+            "publicationDate": "2015-10-16",
+            "workType": "dissertation",
+            "authors": [
+              "Vanessa Cristina de Castilho"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.11606/t.18.2003.tde-14102003-113629",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.42",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.42",
+            "title": "Diseño de un estabilizador de sistemas de potencia neuro-borroso adaptativo ajustado mediante algoritmos genéticos",
+            "publicationDate": "2022-10-10",
+            "workType": "dissertation",
+            "authors": [
+              "José Jesús Fraile Ardanuy"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.42",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4995/thesis/10251/86222",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/thesis/10251/86222",
+            "title": "Diseño e implementación de un sistema de control de robots mediante la ingeniería del software basada en componentes. Aplicación a un robot paralelo de 3DOF",
+            "publicationDate": "2017-09-01",
+            "workType": "dissertation",
+            "authors": [
+              "Jose Ignacio Cazalilla Morenas"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.4995/thesis/10251/86222",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "FrameJudge es capaz de evaluar de forma independiente el éxito de ejecución, la precisión del algoritmo y la fidelidad al framework.",
+        "searchedAt": "2026-12-05T20:12:35.491Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.1016/s1888-9700(25)00013-1",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/s1888-9700(25)00013-1",
+            "title": "¿Es capaz de reducir la incidencia de hipotensión intradiálisis el ajuste de la ultrafiltración guiada por la medida del volumen absoluto de sangre respecto al ajuste estándar?",
+            "publicationDate": "2024",
+            "workType": "journal-article",
+            "authors": [
+              "Juan Manuel Buades Fuster"
+            ],
+            "source": "NefroPlus",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/s1888-9700(25)00013-1",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26871/edunica.189",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26871/edunica.189",
+            "title": "El algoritmo de la república: El núcleo esencial del derecho, la fórmula política y nuestra arquitectura constitucional: un método para evaluar la procedibilidad de acción de protección",
+            "publicationDate": "2026-04-14",
+            "workType": "edited-book",
+            "authors": [
+              "Fernando Patricio Moreno",
+              "Pedro Andrés Moreno"
+            ],
+            "source": null,
+            "abstract": "El libro analiza el problema central de la determinación de la vulneración de derechos fundamentales en el marco del constitucionalismo ecuatoriano posterior a la Constitución de 2008. Partiendo del modelo neoconstitucionalista, se sostiene que la mera consagración formal de derechos resulta insuficiente sin garantías que aseguren su eficacia normativa. En este contexto, la acción de protección plantea una cuestión metodológica fundamental: establecer cuándo una afectación constituye una verdadera vulneración constitucional. La investigación identifica las limitaciones de la jurisprudencia constitucional y del principio de proporcionalidad como herramientas para resolver este problema, y propone como alternativa la construcción de un método basado en la teoría del núcleo esencial de los derechos. A partir de un enfoque dogmático, epistemológico y funcional, se desarrolla el concepto de “fórmula política constitucional” como criterio para identificar el contenido constitucionalmente protegido de los derechos fundamentales. El principal aporte de la obra consiste en la formulación de un método operativo —denominado “algoritmo de la República”— que permite evaluar la procedibilidad de",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26871/edunica.189",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.23850/22565035.945",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.23850/22565035.945",
+            "title": "Calidad: instrumento capaz de garantizar el éxito de la gestión a largo plazo. Evolución del significado de calidad",
+            "publicationDate": "2002-06-21",
+            "workType": "journal-article",
+            "authors": [
+              "Evaristo Gutiérrez"
+            ],
+            "source": "Informador Técnico",
+            "abstract": "Se analiza la evolución que ha experimentado el significado de la calidad ya que históricamente han sucedido dos formas de afrontar la calidad: el autocontrol y el control externo, las cuales se han implementado mediante sistemas de calidad basados en diversos modelos establecidos a partir de desarrollos de expertos, exigencias de grandes empresas o, simplemente, fruto de un trabajo de mejora diario.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.23850/22565035.945",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.62659/se0800501",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.62659/se0800501",
+            "title": "Conclusiones del Seminario La Ejecución Provisional. Madrid, del 28 al 30 de mayo de 2008",
+            "publicationDate": "2009",
+            "workType": "book-part",
+            "authors": [],
+            "source": "La ejecución provisional",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.62659/se0800501",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvm7bbdh.16",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvm7bbdh.16",
+            "title": "El título ejecutivo en la Unión Europea:",
+            "publicationDate": "2012-12-20",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El título ejecutivo: presupuesto de ejecución e instrumento de intimación al pago",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctvm7bbdh.16",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El sistema fue probado con éxito en 12 artículos aplicados a tres frameworks de aprendizaje federado (FL).",
+        "searchedAt": "2026-12-05T20:12:37.049Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7219545311",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7219545311",
+            "doi": null,
+            "title": "Plataformas distribuidas para reconocimiento de placas en sistemas inteligentes de transporte : desarrollo de la aplicación de reconocimiento de placas sobre jetson.",
+            "publicationDate": "2026-09-28",
+            "workType": "dissertation",
+            "authors": [
+              "S.S.(Santiago Sebastián) Pila Vizuete"
+            ],
+            "source": "Repositorio Digital (Escuela Politécnica Nacional)",
+            "abstract": "El trabajo presentado a continuación muestra el desarrollo e implementación de un sistema de reconocimiento automático de placas vehiculares (ALPR) y optimizado para su ejecución en dispositivos edge, específicamente en un dispositivo NVIDIA Jetson Nano que cuenta con diversas restricciones de memoria y procesamiento. Para esto se propone una arquitectura que está basada en un pipeline modular que se compone de tres etapas principales: detección de placas mediante redes neuronales convolucionales ligeras (CNN), extracciones de regiones de interés (ROI) y reconocimiento óptico de caracteres optimizado (OCR) mediante el uso de modelos ligeros y técnicas de preprocesamiento adaptativo. Los resultados que se obtuvieron muestran un comportamiento estable del sistema, presentando una precisión en detección en un rango de 0.9 – 1.00, y una exactitud de reconocimiento en OCR superior al 90% por carácter y un rendimiento computacional en tiempo real aproximado entre 6 a 10 FPS en el dispositivo edge. Además, el consumo de memoria se mantiene entre 1.0 y 1.3 GB en promedio confirmando la viabilidad del sistema en este tipo de dispositivos.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7219545311",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7226021687",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7226021687",
+            "doi": "https://doi.org/10.64644/9789907956313_4",
+            "title": "Inteligencia artificial en el borde para salud digital sobre redes de telecomunicaciones con conectividad limitada",
+            "publicationDate": "2026-11-12",
+            "workType": "book-chapter",
+            "authors": [
+              "Leandro Antonio Pazmiño Ortiz"
+            ],
+            "source": null,
+            "abstract": "La salud digital basada en dispositivos conectados puede ampliar la monitorización y el apoyo clínico más allá del hospital, pero los enfoques dependientes de la nube pierden resiliencia cuando la conectividad es intermitente, costosa o de baja capacidad. Este capítulo presenta una revisión sistematizada de la literatura sobre inteligencia artificial en el borde (Edge AI) aplicada a la salud digital, con un periodo de cobertura bibliográfica comprendido entre el 1 de enero de 2020 y el 9 de septiembre de 2026 y una búsqueda ejecutada y auditada el 9 de septiembre de 2026 en PubMed y OpenAlex, reportada conforme a PRISMA 2020 y PRISMA-S. Se identificaron 1 031 registros (296 en PubMed y 735 en OpenAlex). Un identificador de PubMed no pudo recuperarse en la exportación, por lo que el conjunto auditable previo a la deduplicación quedó en 1 030 registros; tras eliminar 140 duplicados por DOI y 11 tipos de publicación manifiestamente no elegibles, se cribaron 879 registros por título y resumen. Se buscaron 248 informes primarios a texto completo, de los cuales se recuperaron 129; la evaluación a texto completo produjo un corpus primario de 86 estudios con ejecución demostrada de IA en e",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64644/9789907956313_4",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7225502322",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7225502322",
+            "doi": null,
+            "title": "Diseño de un modelo conceptual basado en tecnología blockchain para la detección y prevención temprana de fraudes en transacciones de pago móvil en plataformas fin-tech del Ecuador",
+            "publicationDate": "2026-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Andy Gabriel Sisalema Gualuntuña"
+            ],
+            "source": "Repositorio Digital de la Universidad Central del Ecuador",
+            "abstract": "La presente investigación aborda la problemática del fraude digital en el ecosistema Fintech del Ecuador, con especial énfasis en las amenazas de Account Takeover (ATO) y Smurfing. El objetivo principal fue diseñar un modelo conceptual basado en tecnología blockchain para la detección y prevención temprana de fraudes en transacciones de pago móvil. La metodología empleada se definió como un proyecto factible de enfoque mixto, estructurado bajo el marco de desarrollo RUP. El modelo resultante propone una arquitectura híbrida que optimiza el rendimiento mediante la separación de capas: una capa off-chain dedicada al análisis predictivo a través de modelos de Inteligencia Artificial (redes neuronales LSTM y algoritmos XGBoost) y una capa on-chain sustentada en la red permisionada Hyperledger Besu con el algoritmo de consenso QBFT. La solución integra el uso de contratos inteligentes como \"Guardianes Activos\" para la ejecución de bloqueos autónomos y aplica técnicas de Crypto-shredding para garantizar el cumplimiento de la Ley Orgánica de Protección de Datos Personales (LOPDP). La validación técnica del diseño se realizó mediante el juicio de cinco expertos de alto nivel, obteniendo un",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7225502322",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7160838628",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7160838628",
+            "doi": "https://doi.org/10.5281/zenodo.20129332",
+            "title": "INNOVACIÓN CIENTÍFICA Y TECNOLÓGICA PARA EL DESARROLLO DE NUESTRA COMUNIDAD",
+            "publicationDate": "2016-12-12",
+            "workType": "book",
+            "authors": [
+              "JORGE MATA",
+              "Mabel Vazquez",
+              "Juan Ivan Nieto Hipolito"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "Libro de memorias del simposio 2016, centrado en la relación entre investigación científica y desarrollo comunitario. Los trabajos presentan proyectos con impacto directo en la comunidad local, abarcando áreas como ingeniería civil, tecnología educativa, salud comunitaria y diseño de productos. Enfatiza el compromiso social de la investigación universitaria en Baja California.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.20129332",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7132130189",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7132130189",
+            "doi": null,
+            "title": "Diseño e implementación de protocolo de control escalable en redes IoT para entornos 6G",
+            "publicationDate": "2023-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "David Carrascal"
+            ],
+            "source": "e_Buah",
+            "abstract": "En este Trabajo Fin de Máster (TFM) se presenta el diseño e implementación de un pro tocolo de control escalable de redes Internet of Things (IoT) para entornos Software-Defined Networking (SDN) en la nueva generación de redes móviles, la Sexta Generación de redes móviles (6G). Dicho protocolo de control seguirá un paradigma de control de tipo in-band, con el cual se dotará de conectividad a los nodos de la red con el ente de control, empleando el plano de datos para la transmisión de información de control. En aras de completar el proyecto, se ha partido del análisis de las necesidades y caracteris ticas de las distintas tecnologías que se emplearán en ejecución de los objetivos predefinidos y así discernir aquellas herramientas necesarias para la implementación del protocolo con trol. Una vez seleccionadas las herramientas, se han estudiado a fondo para realizar una implementación optimizada en la medida de lo posible. Este proyecto ha concluido con la validación mediante emulación del protocolo desarrollado para comprobar el correcto fun cionamiento del mismo en distintos casos de uso.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7132130189",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "crossref:10.1353/hpn.2023.a913697",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1353/hpn.2023.a913697",
+            "title": "\"Se fue una parte de mi corazón con él\": El uso de la metáfora en artículos de prensa sobre desapariciones en Nuevo León, México",
+            "publicationDate": "2023-12",
+            "workType": "journal-article",
+            "authors": [
+              "Olga Salazar Pozos",
+              "James Ramsburg",
+              "Yoko Hama"
+            ],
+            "source": "Hispania",
+            "abstract": "Resumen: La Guerra contra el narcotráfico en México (2006–) ha devenido en una crisis de derechos humanos y en estos últimos dieciséis años ha sumado más de cien mil casos de desaparición. Considerando esto, el presente estudio propone un análisis crítico del discurso (van Dijk 2016; Fairclough 1995) de la cobertura mediática de tales desapariciones y examina las características textuales y su impacto en la ideología socialmente dominante. El enfoque son las metáforas en los artículos de prensa local sobre desapariciones en Nuevo León, estado del noreste con una de las más altas tasas de desaparición en el país. Los datos provienen del Observatorio sobre Desapariciones e Impunidad en México (Universidad de Minnesota), y se analizaron 138 artículos del periódico El Norte sobre 130 víctimas entre 2010 y 2016. A través de un análisis cualitativo y longitudinal de los datos se identificó el empleo de las metáforas para tres fines: criticar a los perpetradores y al Estado y criminalizar o provocar empatía para las víctimas y sus familiares. Estas, tanto reflejaron las actitudes de las principales fuentes de los periodistas (actores estatales, organizaciones de la sociedad civil y famili",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1353/hpn.2023.a913697",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.wsg7w3x9r",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.wsg7w3x9r",
+            "title": "El Sistema Nacional de Trasplantes: éxito organizativo mantenido en el tiempo",
+            "publicationDate": "2021-04-28",
+            "workType": "posted-content",
+            "authors": [
+              "Carmen Heredero"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.wsg7w3x9r",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1515/9783112312773-008",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1515/9783112312773-008",
+            "title": "6. El aprendizaje por el éxito",
+            "publicationDate": "1971-12-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El aprender",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1515/9783112312773-008",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20511/pyr2019.v7n2.292",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20511/pyr2019.v7n2.292",
+            "title": "Aptitud cognitiva y compromiso motivacional en el éxito educativo de estudiantes con y sin dificultades de aprendizaje",
+            "publicationDate": "2019-02-19",
+            "workType": "journal-article",
+            "authors": [
+              "Fernando Oliveira Pereira"
+            ],
+            "source": "Propósitos y Representaciones",
+            "abstract": "&lt;p&gt;La estructura de la actividad mental y el consiguiente desarrollo de sus componentes funcionalmente afectan la calidad del desempeño de los estudiantes. Esta investigación tuvo como objetivo conocer la diferencia entre algunos detalles estruturales de los niveles psicológicos de la funcionalidad de los alumnos con y sin dificultades de aprendizaje. Investigación de predominancia cuantitativa y de tipología experimental, teniendo por variables independientes la edad, el año escolar, las retenciones escolares, la aptitud cognitiva y la motivación para aprender y por variables dependientes el rendimiento o éxito escolar. La muestra de esta investigación consistió en un contingente de 550 estudiantes: 275 con y 275 sin dificultades de aprendizaje. Los instrumentos metodológicos usados fueron la entrevista psicológica, cuestionários sociodemográficos, de registro del desempeño de los estudiantes en los tres períodos de los dos últimos años escolares y de evaluación de los maestros y de los padres sobre las habilidades de los alumnos para aprender y la motivación para estudiar. Los resultados muestran que los componentes de la actividad de aprendizaje – aptitud cognitiva, compro",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.20511/pyr2019.v7n2.292",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.55777/rea.v11i22.1086",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.55777/rea.v11i22.1086",
+            "title": "INTELIGENCIA EMOCIONAL Y ESTILOS DE APRENDIZAJE APLICADOS EN EL GRADO UNIVERSITARIO DE TURISMO EN TENERIFE",
+            "publicationDate": "2018-11-15",
+            "workType": "journal-article",
+            "authors": [
+              "Almudena Barrientos Báez"
+            ],
+            "source": "Revista de Estilos de Aprendizaje",
+            "abstract": "Las evidencias recabadas por los estudios realizados en los últimos años apuntan a que son numerosos los beneficios que reporta el buen manejo de las habilidades emocionales dentro de los Estilos de Aprendizaje. Proponemos una investigación que evidencie los beneficios del desarrollo de la Inteligencia Emocional (IE) en las aulas porque al igual que los Estilos de Aprendizaje, pertenece al ámbito del desarrollo académico, social y personal.&#x0D; El objetivo fundamental es analizar el significado de la IE y las emociones desde una perspectiva crítica y profesional en el ámbito del Turismo y la Educación, así como mostrar que su aplicación reporta beneficios probados en los discentes. Además, fundamentar teóricamente la necesidad de la educación emocional en el Grado de Turismo, analizar el conocimiento sobre la IE que tienen los alumnos y averiguar si se produce un aprendizaje en IE conforme suceden los distintos cursos académicos que forman el Grado. Sugerimos que se instaure en el plan de estudios del Grado en Turismo ejercicios de educación de la IE que permitan desarrollar la solidaridad, tolerancia, razonamiento esquemático, y la capacidad de dirigir pensamientos en los moment",
+            "citedByCount": 6,
+            "url": "https://doi.org/10.55777/rea.v11i22.1086",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "a0579cdf781faee4af71",
+    "slug": "analisis-de-paper2frame-generacion-de-codigo-condicionada-por-frameworks",
+    "title": "Análisis de Paper2Frame: Generación de código condicionada por frameworks mediante agentes de IA",
+    "excerpt": "Un nuevo enfoque propuesto para la integración de algoritmos de investigación en entornos de software preexistentes mediante el uso de mapas de puntos de extensión.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-06T20:09:54.524Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Limitaciones de los sistemas actuales de conversión",
+        "paragraphs": [
+          "Los sistemas convencionales de conversión de artículos a código suelen generar repositorios independientes para cada algoritmo. Esta metodología presenta dificultades para la investigación científica, ya que los investigadores requieren ejecutar algoritmos dentro de marcos de trabajo compartidos para garantizar una evaluación y un mantenimiento consistentes. La implementación manual en estos entornos exige reutilizar componentes base y situar el comportamiento específico en puntos de extensión precisos sin alterar el núcleo del sistema, una tarea compleja para los agentes de IA actuales."
+        ]
+      },
+      {
+        "heading": "Arquitectura de Paper2Frame y metodología",
+        "paragraphs": [
+          "El framework Paper2Frame propone una estrategia de planificación previa a la escritura de código. El sistema construye un mapa de componentes reutilizables y puntos de extensión a partir del código fuente del framework original. Esto permite determinar la ubicación exacta de cada elemento del algoritmo antes de iniciar la generación. El objetivo es asegurar que la lógica específica del artículo se inserte correctamente en la estructura existente, respetando la integridad del código central del framework y facilitando la interoperabilidad entre diferentes algoritmos."
+        ]
+      },
+      {
+        "heading": "Evaluación mediante FrameJudge y validación",
+        "paragraphs": [
+          "Para medir la eficacia de estas implementaciones, los autores proponen FrameJudge, un sistema de evaluación que genera criterios de calificación basados de forma independiente en el artículo y en el framework. Este método analiza tres dimensiones: el éxito de la ejecución, la precisión del algoritmo y la fidelidad al framework. La propuesta se validó mediante la implementación de 12 artículos en tres frameworks de aprendizaje federado (FL), un área caracterizada por poseer estructuras algorítmicas de alta complejidad técnica."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "Paper2Frame busca resolver la fragmentación de repositorios en la investigación mediante la integración condicionada a frameworks. Aunque el estudio demuestra su aplicabilidad en estructuras complejas de aprendizaje federado, la eficacia del sistema depende de la capacidad de los agentes para mapear correctamente los puntos de extensión y la precisión de la métrica FrameJudge para distinguir entre fidelidad al framework y exactitud algorítmica."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents",
+        "url": "https://arxiv.org/abs/2612.04688"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

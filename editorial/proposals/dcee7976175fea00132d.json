@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "dcee7976175fea00132d",
+  "createdAt": "2026-12-06T20:09:39.224Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.04639",
+    "publishedAt": "2026-12-04T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio presenta el GenAI Workbench (GAIW), un entorno para evaluar agentes de modelos de lenguaje extenso (LLM) en el diseño de ingeniería aeroespacial mediante el simulador RocketPy. Se evaluaron seis configuraciones de modelos de pesos abiertos en tres tareas: predicción de apogeo, generación de diseño y reparación de fallos de estabilidad. Los resultados muestran que, en la predicción de apogeo, la mayoría de las configuraciones no superan una suposición constante bajo un margen de tolerancia del 10%. En la tarea de generación, un modelo de 72 mil millones de parámetros logró diseños válidos en 51 de 66 ejecuciones, aunque se detectó una inconsistencia en la definición de los coeficientes de arrastre.",
+    "research_questions": [
+      "¿Cómo rinden los agentes de LLM en tareas de diseño aeroespacial bajo diferentes presupuestos de tokens y llamadas al simulador?",
+      "¿Pueden los agentes de LLM superar una suposición constante en tareas de predicción de apogeo de cohetes?",
+      "¿Qué impacto tiene la definición de la tarea en la validez de los diseños generados por modelos de gran escala?"
+    ],
+    "claims_to_verify": [
+      "Cinco configuraciones de modelos no muestran una ventaja clara en la tasa de aprobación frente a una suposición constante en la predicción de apogeo.",
+      "Un modelo de razonamiento logra aprobar 34 de 66 ejecuciones con un gasto aproximado de 35,000 tokens por predicción.",
+      "Un modelo de 72B parámetros completa 51 de 66 ejecuciones de generación con un diseño que pasa la simulación.",
+      "La tarea de generación dejó los coeficientes de arrastre a discreción del modelo, lo que afectó la auditoría de los diseños aceptados."
+    ],
+    "limitations": [
+      "El extracto no detalla las seis configuraciones específicas de modelos evaluadas.",
+      "La información sobre la re-simulación tras la auditoría de los coeficientes de arrastre está incompleta en el texto proporcionado.",
+      "No se especifican los presupuestos exactos de llamadas al simulador para cada configuración."
+    ],
+    "suggested_angle": "Evaluación de la eficacia y los costes operativos de los agentes de IA en la resolución de problemas críticos de ingeniería aeroespacial.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-05T20:12:34.801Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "Cinco configuraciones de modelos no muestran una ventaja clara en la tasa de aprobación frente a una suposición constante en la predicción de apogeo.",
+        "searchedAt": "2026-12-05T20:12:22.537Z",
+        "resultCount": 9,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 4
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7112025096",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7112025096",
+            "doi": null,
+            "title": "Análisis comparativo de la eficiencia en la gestión de recursos: bancos vs. cooperativas de ahorro y crédito en Ecuador",
+            "publicationDate": "2025-10-28",
+            "workType": "dissertation",
+            "authors": [
+              "Eraso Cisneros, Byron"
+            ],
+            "source": "Repositori ObertUDL (University of Lleida)",
+            "abstract": "L'estudi va avaluar l'eficiència de bancs i cooperatives d'estalvi i crèdit a l'Equador entre el 2015 i el 2023, aplicant el model d'Anàlisi Envoltant de Dades (DEA) per mesurar el seu exercici financer i operatiu. Els resultats van indicar que les cooperatives presenten una eficiència relativa superior als bancs, destacant-se per una gestió més eficient dels de COVID-19. Malgrat la disminució general de l'eficiència entre 2020 i 2021, les cooperatives van mostrar més resiliència a causa del seu enfocament flexible i comunitari. sostenibilitat del sector. Es recomana enfortir l'anàlisi de tendències econòmiques, adoptar estratègies cooperativistes a la banca tradicional, millorar els models d'avaluació amb noves variables i optimitzar costos mitjançant digitalització i automatització.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7112025096",
+            "primaryField": "Decision Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7141641892",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7141641892",
+            "doi": "https://doi.org/10.61728/ae20253691",
+            "title": "Redes y palabras: Una perspectiva crítica y creativa sobre la inteligencia artificial y la educación",
+            "publicationDate": "2025-11-12",
+            "workType": "book",
+            "authors": [
+              "Mónica Muñoz Muñoz",
+              "Alejandra Ariadna Romero Moyano",
+              "Nydia Leticia Olvera Castillo"
+            ],
+            "source": null,
+            "abstract": "De acuerdo con los días de Alan Turing, la inteligencia artificial tiene 80 años. El primer ChatGPT, el modelo de IA que desde la lingüística se puede explicar con el generativismo chomskiano, surgió en 2018. Sin embargo, la versión aparecida en Noviembre de 2022 en el contexto de las humanidades, de la educación de la realización de textos y construcción de narrativas, es decir, en el campo de la investigación universitaria y áreas como la nuestra está transformando nuestra manea de comunicarnos, de aprender y de interactuar con el conocimiento. Nos toca comprender y aprender a convivir con quien a primera vista parece un enemigo inteligente. Las interrogantes sobre la relación entre la inteligencia artificial y las disciplinas humanísticas son complejas. ¿Cómo está la IA modificando nuestra comprensión de los textos literarios? ¿Qué implica el uso de algoritmos para la creación literaria y la interpretación de lenguajes? ¿Cuáles son las implicaciones éticas que debemos considerar al incorporar tecnologías avanzadas en el análisis lingüístico o en la producción cultural? Por todo lo anterior, el Cuerpo Académico 255 de la Universidad Autónoma de Zacatecas, «Competencias lingüístic",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.61728/ae20253691",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4307330327",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4307330327",
+            "doi": "https://doi.org/10.24275/uami.qv33rw86x",
+            "title": "El comportamiento estructural y estratégico en el nacimiento, crecimiento y desarrollo de la pequeña empresa: el caso de Presta Plus en León, Guanajuato",
+            "publicationDate": "2006-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Julián Mauricio Rosales Cabrera"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.24275/uami.qv33rw86x",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4327503527",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4327503527",
+            "doi": "https://doi.org/10.25100/peu.308",
+            "title": "Sociedad colombiana: cifras y tendencias",
+            "publicationDate": "2018-06-25",
+            "workType": "book",
+            "authors": [
+              "Beatríz Castro Carvajal"
+            ],
+            "source": "Editorial Universidad del Valle eBooks",
+            "abstract": "El libro recoge la mayoría de las ponencias presentadas en el X Coloquio Nacional de Sociología La sociedad colombiana, cifras y tendencias, organizado por el Departamento de Ciencias Sociales de la Facultad de Ciencias Sociales y Económicas de la Universidad del Valle en abril de 2008. El tema propuesto en el Coloquio fue el del examen de las cifras y datos que pueden servir para tener una idea más precisa de la sociedad colombiana, más allá del estereotipo ya internacionalizado que la relaciona con fenómenos recurrentes de pobreza, conflicto y violencia, centrándose en las debates que tiene que ver con las cifras y su producción y la que se relaciona con los usos políticos y sociales de los datos y cifras por parte de la sociedad de los poderes constituidos. En la primera parte del libro encontrarán dos artículos sobre el Brasil centrados en el análisis de las relaciones raciales, consideradas sobre todo a través de datos estadísticos escritos por un académico norteamericano y un académica brasilera. La segunda parte de la publicación comprende artículos que reflexionan sobre el papel del Departamento Administrativo Nacional de Estadística (DANE), la institución gubernamental que",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.25100/peu.308",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "crossref:10.32468/be.98",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.32468/be.98",
+            "title": "Modelos de duración: una aplicación en el caso de la inflación y la tasa de interés",
+            "publicationDate": "1998-07",
+            "workType": "report",
+            "authors": [
+              "Hugo Oliveros"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.32468/be.98",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31876/rcs.v31i4.44841",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31876/rcs.v31i4.44841",
+            "title": "Modelos ARIMA y Regresión Multivariable para la predicción de la tasa representativa del mercado en Colombia",
+            "publicationDate": "2025",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Revista de Ciencias Sociales",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31876/rcs.v31i4.44841",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.17579/sepd2021p008s",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.17579/sepd2021p008s",
+            "title": "PREVALENCIA, CLÍNICA Y TASA DE VACUNACIÓN FRENTE A LA COVID 19 EN UNA POBLACIÓN DE PACIENTES DIAGNOSTICADOS DE ESQUIZOFRENIA DUAL",
+            "publicationDate": "2021",
+            "workType": "proceedings-article",
+            "authors": [],
+            "source": "LIBRO COMUNICACIONES",
+            "abstract": "INTRODUCCIÓN A 19 de agosto de 2021 los casos diagnosticados en España de COVID 19 son 4.758.003, con una prevalencia de 10,03%. El 72,4% de la población andaluza mayor de 12 años tienen la pauta de vacunación completa. OBJETIVOS El objetivo principal de nuestro estudio es calcular la prevalencia de infección por COVID 19 en una población de pacientes diagnosticados de esquizofrenia dual. Como objetivos secundarios: En los casos confirmados de infección por COVID 19, ver su evolución clínica, determinando la tasa de ingreso en planta COVID, ingreso en U.C.I. y mortalidad. Calcular el porcentaje de pacientes con pauta de vacunación completa. MATERIAL Y MÉTODOS Estudio descriptivo retrospectivo. La población de estudio está conformada por pacientes diagnosticados de esquizofrenia dual (según criterios de la DSM 5) y que en los dos años previos al inicio de la pandemia por COVID 19, tuvieron al menos un ingreso en la Unidad de Hospitalización de Salud Mental del Hospital Universitario Virgen Macarena. Se considera infección por COVID 19 la confirmada por PCR. Los datos de infección, evolución clínica y vacunación se obtuvieron de la historia clínica del paciente. RESULTADOS De los 28 ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.17579/sepd2021p008s",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.17579/sepd2021p008v",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.17579/sepd2021p008v",
+            "title": "PREVALENCIA, CLÍNICA Y TASA DE VACUNACIÓN FRENTE A LA COVID 19 EN UNA POBLACIÓN DE PACIENTES DIAGNOSTICADOS DE ESQUIZOFRENIA DUAL",
+            "publicationDate": "2021",
+            "workType": "proceedings-article",
+            "authors": [],
+            "source": "LIBRO COMUNICACIONES",
+            "abstract": "INTRODUCCIÓN A 19 de agosto de 2021 los casos diagnosticados en España de COVID 19 son 4.758.003, con una prevalencia de 10,03%. El 72,4% de la población andaluza mayor de 12 años tienen la pauta de vacunación completa. OBJETIVOS El objetivo principal de nuestro estudio es calcular la prevalencia de infección por COVID 19 en una población de pacientes diagnosticados de esquizofrenia dual. Como objetivos secundarios: En los casos confirmados de infección por COVID 19, ver su evolución clínica, determinando la tasa de ingreso en planta COVID, ingreso en U.C.I. y mortalidad. Calcular el porcentaje de pacientes con pauta de vacunación completa. MATERIAL Y MÉTODOS Estudio descriptivo retrospectivo. La población de estudio está conformada por pacientes diagnosticados de esquizofrenia dual (según criterios de la DSM 5) y que en los dos años previos al inicio de la pandemia por COVID 19, tuvieron al menos un ingreso en la Unidad de Hospitalización de Salud Mental del Hospital Universitario Virgen Macarena. Se considera infección por COVID 19 la confirmada por PCR. Los datos de infección, evolución clínica y vacunación se obtuvieron de la historia clínica del paciente. RESULTADOS De los 28 ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.17579/sepd2021p008v",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.17579/sepd2021p028s",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.17579/sepd2021p028s",
+            "title": "COMPARATIVA DE PREVALENCIA Y TASA DE VACUNACION FRENTE A LA COVID 19 EN UNA POBLACIÓN DE PACIENTES DIAGNOSTICADOS DE DEPRESIÓN DUAL Y DEPRESIÓN NO DUAL",
+            "publicationDate": "2021",
+            "workType": "proceedings-article",
+            "authors": [],
+            "source": "LIBRO COMUNICACIONES",
+            "abstract": "OBJETIVOS A 19 de agosto de 2021, los casos diagnosticados en Andalucía de COVID 19 son 752.356, con una prevalencia de 8,84%, teniendo el 72,4% de la población andaluza mayor de 12 años la pauta de vacunación completa. El objetivo principal es calcular la prevalencia de infección por COVID 19 y tasa de vacunación en una población de pacientes diagnosticados de depresión dual; y el objetivo secundario, es comparar dichos datos, con los calculados en pacientes diagnosticados de depresión no dual. MATERIAL Y METODOS Estudio descriptivo retrospectivo. La población de estudio está conformada por pacientes diagnosticados de depresión dual y de depresión no dual (según criterios de la DSM 5) y que, en los dos años previos al inicio de la pandemia, tuvieron al menos un ingreso en la Unidad de Hospitalización de Salud Mental del Hospital Virgen Macarena. Los datos de infección y vacunación se obtuvieron de la historia clínica del paciente. RESULTADOS Y CONCLUSIONES De los 10 pacientes diagnosticados de depresión dual, la prevalencia de infección por COVID 19, desde el inicio de la pandemia es 0%, y de los 30 pacientes diagnosticados de depresión no dual, la prevalencia es del 3,33% (1/28),",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.17579/sepd2021p028s",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Un modelo de razonamiento logra aprobar 34 de 66 ejecuciones con un gasto aproximado de 35,000 tokens por predicción.",
+        "searchedAt": "2026-12-05T20:12:27.901Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.7764/tesisuc/ing/62861",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/tesisuc/ing/62861",
+            "title": "Un modelo de solución aproximado para el prediseño optimizado de edificios de madera prefabricada con el sistema marco-plataforma",
+            "publicationDate": "2023-03-14",
+            "workType": "dissertation",
+            "authors": [
+              "José Ignacio Macherone Chaparro"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/tesisuc/ing/62861",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.5347",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.5347",
+            "title": "Desarrollo y validación de un modelo computacional para la predicción y caracterización de procesos de tratamiento térmico superficial de materiales con láser",
+            "publicationDate": "2022-10-10",
+            "workType": "dissertation",
+            "authors": [
+              "Ángel García Beltrán"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.5347",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5944/bicim2022.316",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5944/bicim2022.316",
+            "title": "Modelo termodinámico de un motor de ignición por chispa que funciona con mezclas de gasolina con aditivos oxigenantes",
+            "publicationDate": "2022",
+            "workType": "proceedings-article",
+            "authors": [],
+            "source": "Congreso Iberoamericano de Ingeniería Mecánica-CIBIM 2022",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5944/bicim2022.316",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4995/thesis/10251/7025",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/thesis/10251/7025",
+            "title": "Propuesta de un nuevo modelo para la predicción de bajas en licitaciones de Construcción",
+            "publicationDate": "2015-07-12",
+            "workType": "dissertation",
+            "authors": [
+              "Pablo Ballesteros Pérez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4995/thesis/10251/7025",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.05741r73v",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.05741r73v",
+            "title": "Descripción de la hidrodinámica en un reactor de lecho empacado mediante un modelo aproximado y su efecto en la transferencia de calor en ausencia y en presencia de reacción",
+            "publicationDate": "2020-06-17",
+            "workType": "dissertation",
+            "authors": [
+              "Gustavo Aparicio Mauricio"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.05741r73v",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Un modelo de 72B parámetros completa 51 de 66 ejecuciones de generación con un diseño que pasa la simulación.",
+        "searchedAt": "2026-12-05T20:12:32.047Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.14201/gredos.145241",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.145241",
+            "title": "Diseño e implementación de un modelo individual para la simulación de la propagación de malware en redes de sensores inalámbricas",
+            "publicationDate": "2023-06-13",
+            "workType": "dissertation",
+            "authors": [
+              "Farrah Kristel Batista Guerra"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.145241",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35376/10324/13155",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35376/10324/13155",
+            "title": "Generación sistemática de un modelo de gestión y control de ensayos de máquinas eléctricas para la determinación de sus parámetros característicos y su implementación en un entorno industrial",
+            "publicationDate": "2019-06-13",
+            "workType": "dissertation",
+            "authors": [
+              "Moisés Luis San Martín Ojeda"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35376/10324/13155",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.732",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.732",
+            "title": "Simulación del proceso de tendido en un enlace submarino mediante un modelo matemático analítico de los parámetros determinantes del mismo",
+            "publicationDate": "2022-10-10",
+            "workType": "dissertation",
+            "authors": [
+              "Raúl Cabanes Martínez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.732",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.1c18dg441",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.1c18dg441",
+            "title": "La organización como lenguaje: modelo con aplicación a la simulación de un caso de transferencia de software",
+            "publicationDate": "2024-11-11",
+            "workType": "dissertation",
+            "authors": [
+              "Luis Felipe Pacheco Llanes"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.1c18dg441",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24254/cnib.15.9",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24254/cnib.15.9",
+            "title": "Comparación de concentración de materia gris mediante un modelo de muestra completa y separada con DARTEL: un estudio de VBM",
+            "publicationDate": "2017-08-29",
+            "workType": "dissertation",
+            "authors": [
+              "M. Ramírez-Meza"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24254/cnib.15.9",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "dcee7976175fea00132d",
+    "slug": "evaluacion-de-agentes-de-ia-en-el-diseno-aeroespacial-mediante-el-genai",
+    "title": "Evaluación de agentes de IA en el diseño aeroespacial mediante el GenAI Workbench",
+    "excerpt": "Un estudio analiza la capacidad de agentes basados en modelos de lenguaje extenso para realizar tareas de ingeniería de cohetes utilizando el simulador RocketPy.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-06T20:09:54.523Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Metodología y arquitectura del GenAI Workbench",
+        "paragraphs": [
+          "El estudio introduce el GenAI Workbench (GAIW), un entorno de evaluación donde agentes con roles de planificador, generador, crítico y ejecutor interactúan con el simulador de vuelo RocketPy. El objetivo es medir el desempeño de agentes de modelos de lenguaje extenso (LLM) en tareas de ingeniería aeroespacial bajo presupuestos variables de tokens y llamadas al simulador. La investigación se estructuró en tres tareas específicas: la predicción de apogeo sin asistencia, la generación de diseños y la reparación de fallos de estabilidad previamente introducidos en el sistema."
+        ]
+      },
+      {
+        "heading": "Resultados en predicción y generación de diseños",
+        "paragraphs": [
+          "En la tarea de predicción de apogeo, los resultados indican que cinco de las seis configuraciones evaluadas no mostraron una ventaja clara en su tasa de aprobación frente a una suposición constante, utilizando un margen de tolerancia del 10%. Por otro lado, en la tarea de generación de diseño, un modelo de 72 mil millones de parámetros logró diseños válidos en 51 de 66 ejecuciones. No obstante, el análisis detectó una limitación crítica: la definición de la tarea permitía que el modelo determinara los coeficientes de arrastre, lo que introdujo una inconsistencia técnica en los diseños aceptados."
+        ]
+      },
+      {
+        "heading": "Análisis de capacidades y limitaciones de los modelos",
+        "paragraphs": [
+          "El estudio destaca la variabilidad en el uso de recursos, observando que un modelo de razonamiento logró superar 34 de 66 ejecuciones de predicción con un gasto aproximado de 35,000 tokens por predicción. La investigación subraya la importancia de auditar los diseños aceptados, ya que la autonomía de los modelos en parámetros físicos, como los coeficientes de arrastre, puede comprometer la integridad del proceso de ingeniería. Los datos sugieren que la eficacia de los agentes está condicionada tanto por la arquitectura del modelo como por la precisión de las restricciones impuestas en la tarea."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio demuestra que, si bien los agentes de IA pueden generar diseños que cumplen con ciertos criterios de validación, presentan dificultades para superar métodos de estimación simples en tareas predictivas y muestran vulnerabilidades cuando se les permite definir parámetros físicos críticos. La investigación resalta la necesidad de marcos de evaluación que consideren estrictamente el presupuesto de cómputo y la precisión de las definiciones de las tareas de ingeniería."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Agentic Aerospace Engineering Design Case Study Using GenAI Workbench",
+        "url": "https://arxiv.org/abs/2612.04639"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
