@@ -4,12 +4,6 @@
 
 CHINT es un sitio editorial estático con un blog dinámico y un pipeline de investigación asistido por IA. El proyecto conserva sus páginas HTML y usa archivos JSON versionados como fuente de contenido.
 
-## Sitio
-
-- Sitio publicado: https://chint.netlify.app/
-- Repositorio: https://github.com/lu-developer476/CHINT
-- Rama principal: `main`
-
 ## Tecnologías
 
 - HTML5 semántico, CSS3 y JavaScript sin framework.
