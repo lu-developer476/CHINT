@@ -1,0 +1,630 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "d95533a14f08b912803b",
+  "createdAt": "2026-12-06T11:38:43.045Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.04598",
+    "publishedAt": "2026-12-04T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Se presenta AudioAgentBench, un nuevo benchmark de trazas fijas diseñado para evaluar agentes de voz multivuelta en tareas del mundo real, como programación de citas y pedidos de comestibles. A diferencia de los métodos tradicionales que solo miden el estado final, este enfoque permite una evaluación reproducible a nivel de turno en aspectos como el uso de herramientas, seguimiento de estado y manejo de ambigüedades. El estudio evalúa siete sistemas de agentes de voz mediante 420 sesiones continuas. Los resultados muestran que el modelo con mejor desempeño alcanza una tasa de éxito promedio del 80.3%, aunque no existe un modelo dominante claro, ya que los intervalos de confianza se solapan y ningún modelo lidera en más de dos tareas.",
+    "research_questions": [
+      "¿Cómo afecta la evaluación a nivel de turno en comparación con la evaluación del estado final de la base de datos en agentes de voz?",
+      "¿Qué tan consistentes son los sistemas de agentes de voz actuales en tareas multivuelta que requieren uso de herramientas y seguimiento de estado?",
+      "¿Existe un modelo de agente de voz que supere significativamente a los demás en todas las dimensiones de AudioAgentBench?"
+    ],
+    "claims_to_verify": [
+      "El modelo con mejor desempeño logra una tasa de éxito promedio del 80.3%.",
+      "AudioAgentBench permite evitar el doble conteo de errores en cascada mediante realineación y absorción de penalizaciones.",
+      "Los cuatro modelos superiores presentan intervalos de confianza del 95% que se solapan.",
+      "Ningún modelo evaluado lidera en más de dos de las seis tareas propuestas."
+    ],
+    "limitations": [
+      "El estudio se limita a siete sistemas de agentes de voz evaluados.",
+      "Los resultados muestran una falta de dominancia clara entre los modelos líderes debido al solapamiento de intervalos de confianza.",
+      "La evaluación se basa en 221 turnos de audio pregrabados."
+    ],
+    "suggested_angle": "Análisis de la capacidad de los agentes de voz para gestionar errores en cascada y mantener la precisión en interacciones multivuelta complejas.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-05T19:32:54.521Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "El modelo con mejor desempeño logra una tasa de éxito promedio del 80.3%.",
+        "searchedAt": "2026-12-05T19:32:33.539Z",
+        "resultCount": 11,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 1
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7155276365",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7155276365",
+            "doi": null,
+            "title": "Desempeño reproductivo de cuyes (Cavia porcellus) criados en dos sistemas de producción, en una granja comercial de la “Asociación de Criadores de cuyes del Centro”",
+            "publicationDate": "2023-12-19",
+            "workType": "dissertation",
+            "authors": [
+              "Josías Luna Chura"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "La presente investigación se realizó en las instalaciones de la Granja Marro de la Asociación de Criadores de Cuyes del Centro – ACRICUCEN – Huancayo, con el objetivo de evaluar el desempeño reproductivo de cuyes criados en dos sistemas de producción, se utilizaron 120 cuyes hembras mejoradas, de 900 g de peso vivo, de la Granja Marro, distribuidos bajo un diseño de bloques completamente aleatorizado con disposición factorial, con método robusto basadas en medias truncadas, con dos tratamientos y cada tratamiento con doce repeticiones, el factor bloque (tres bloques) controló las épocas de inicio del ensayo (tiempos). Los tratamientos fueron los sistemas de producción: sistema de producción tecnificado (SPT) y sistema de producción control (SPC); las variables evaluadas fueron: fertilidad, tamaño de camada, viabilidad al nacimiento y viabilidad al destete. Se encontró que hubo diferencia estadística significativa (p 0.05); para las variables viabilidad al nacimiento y viabilidad al destete, hubo diferencia estadística significativa (p<0.05), sometidas al factor sistema de producción",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7155276365",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1553804973",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1553804973",
+            "doi": null,
+            "title": "El mercado de trabajo bajo el nuevo régimen económico en Argentina",
+            "publicationDate": "1999-01-01",
+            "workType": "book",
+            "authors": [
+              "Óscar Altimir",
+              "Luis Beccaria"
+            ],
+            "source": "DIGITAL REPOSITORY Economic Commission for Latin America and the Caribbean (United Nations)",
+            "abstract": "El documento analiza los efectos del proceso de estabilización y reforma estructural de los años noventa sobre el comportamiento del empleo y las remuneraciones. El mercado de trabajo, que fue sujeto de adecuaciones en su marco institucional acordes con las encaradas en otras áreas, no acompañó el éxito que el país registró en cuanto a estabilidad y crecimiento. El escaso impacto de la expansión de la producción sobre la ocupación que se observó entre 1991 y 1995 contribuyó a elevar el desempleo -que alcanzó valores inéditos para el país—y se constituyó en la principal preocupación económica. La baja elasticidad empleo-producto obedeció al mejor aprovechamiento de la capacidad instalada ociosa y de la mano de obra ocupada en la producción pero, principalmente, al impacto de la reestructuración productiva derivada de la apertura, la desregulación y las privatizaciones así como de la reanimación de la inversión y de la apreciación cambiaria. Tales factores provocaron la sustitución de trabajo por capital e insumos importados así como la elevación de la productividad conjunta de los factores. El hecho que la lenta evolución del empleo formal no derivase en un crecimiento compensador d",
+            "citedByCount": 174,
+            "url": "https://openalex.org/W1553804973",
+            "primaryField": "Economics, Econometrics and Finance"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W597515478",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W597515478",
+            "doi": "https://doi.org/10.13140/rg.2.1.2249.3520",
+            "title": "Plan de implementación para una franquicia de comida rápida en la Selva Peruana Pucallpa, una ciudad con perspectivas",
+            "publicationDate": "2013-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Repositorio Academicoupc",
+              "Rosa Liliana Basto Muñoz"
+            ],
+            "source": "renati",
+            "abstract": "El proyecto se centra en llevar a la Selva Peruana, específicamente a la ciudad de Pucallpa (Capital del departamento de Ucayali), la misma oferta de comida rápida que es experimentada en Lima, tanto por jóvenes como por familias; asimismo, busca impulsar el desarrollo y cambios en el estilo de vida del poblador pucallpeño y en general, del poblador de la Selva Peruana. Para ello, describiremos la situación actual del mercado de franquicias en nuestro país, analizaremos al interno y externo de la organización, e identificaremos algunas alternativas de restaurantes de comida rápida que podrían ser instaladas en la ciudad de Pucallpa. Una vez identificada la franquicia que será instalada en Pucallpa, elaboraremos el Plan Operativo de Marketing, cabe resaltar que muchas de las acciones operativas a realizar se encuentran escritas en los manuales y/o procedimientos. Adicionalmente, se describen algunos detalles que podrían aplicarse a manera de adaptación al mercado de Pucallpa. Posteriormente, el análisis financiero, mostrará las perspectivas positivas que se presentan en este tipo de negocios y en un mercado virgen. Finalmente, haremos una breve definición de mercado y realizaremos u",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.13140/rg.2.1.2249.3520",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2791370096",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2791370096",
+            "doi": null,
+            "title": "Competencias profesionales genéricas de los estudiantes de postgrado en Gestión del Talento Humano de una universidad privada del Perú",
+            "publicationDate": "2018-02-22",
+            "workType": "dissertation",
+            "authors": [
+              "Vanessa Liseth Moreno Benites",
+              "Diana Milagros Valverde Rondo"
+            ],
+            "source": "Americanae (AECID Library)",
+            "abstract": "La presente investigación tiene por objetivo determinar las competencias profesionales genéricas de los estudiantes activos del programa de postgrado en Gestión del Talento Humano de una Universidad Privada del norte del Perú. La población muestra estuvo conformada por 33 estudiantes activos del programa de postgrado en Gestión del Talento Humano de una Universidad Privada del Norte del Perú. Para el cumplimiento de los objetivos se utilizó como instrumento un cuestionario basado en el Proyecto Alfa Tuning para América Latina, aplicada a la población muestra para definir las competencias profesionales genéricas. La investigación del presente trabajo fue de tipo descriptivo, pues se analizó las competencias profesionales genéricas de la población en estudio a partir de los resultados obtenidos del cuestionario aplicado buscando describir como estas actúan y se manifiestan en un momento específico. Los resultados obtenidos mostraron que la competencia profesional genérica con mayor nivel en los estudiantes es la capacidad de trabajo en equipo con un 84.1% y la de menor nivel es la capacidad de comunicación en un segundo idioma con un 39.4%. Como conclusión, se determinó las competenc",
+            "citedByCount": 6,
+            "url": "https://openalex.org/W2791370096",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2245976935",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2245976935",
+            "doi": null,
+            "title": "El servicio de Internet con acceso móvil en el Ecuador",
+            "publicationDate": "2013-02-01",
+            "workType": "dissertation",
+            "authors": [
+              "Morales Arévalo",
+              "Flavio David"
+            ],
+            "source": "Repositorio Institucional de la Universidad de las Fuerzas Armadas ESPE (Universidad de las Fuerzas Armadas ESPE)",
+            "abstract": "El acceso a Internet a través de dispositivos móviles permite la unión de dos grandes. Por un lado, la telefonía móvil celular con su gran capacidad de alcanzar a las masas y por otro, el acceso a un mundo de información y contenidos propios de Internet. En Ecuador, la telefonía móvil cuya penetración ya superó el 100%, pasará de ser un mercado solo de voz y mensajes de texto hacia una evolución de navegación en Internet y redes sociales. En este contexto, es importante determinar el aporte significativo que el Internet móvil está brindando al Ecuador y valorar el grado de conectividad existente; para así poder definir si la brecha digital del acceso a Internet se va a acortar a través del móvil en nuestro país. Este artículo aporta con datos estadísticos y análisis de la evolución del servicio de Internet móvil en el período 2003-2011; tiempo en el cual las operadoras móviles han ofrecido el servicio en nuestro país...",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2245976935",
+            "primaryField": "Economics, Econometrics and Finance"
+          },
+          {
+            "recordId": "crossref:10.5867/medwave.2011.08.5102",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5867/medwave.2011.08.5102",
+            "title": "Comparación del promedio de una muestra con el promedio del universo",
+            "publicationDate": "2011-08-01",
+            "workType": "journal-article",
+            "authors": [
+              "Fernando Quevedo"
+            ],
+            "source": "Medwave",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5867/medwave.2011.08.5102",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/888934094621",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888934094621",
+            "title": "Gráfico 3.2. Tasa de crecimiento promedio anual del empleo en el sector público, 2011-2018",
+            "publicationDate": "2020-03-17",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/888934094621",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.mk61rh69c",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.mk61rh69c",
+            "title": "Diagnóstico del modelo organizacional: Sistema de Evaluación del Desempeño (SED) en el funcionamiento de una organización gubernamental, el caso de Fondo Nacional para el Fomento de las Artesanías (FONART)",
+            "publicationDate": "2026-02-11",
+            "workType": "dissertation",
+            "authors": [
+              "Guillermo Cruz Cruz"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.mk61rh69c",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.30827/digibug.67219",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.30827/digibug.67219",
+            "title": "Análisis de la relación del modelo de recompensa total (salario, beneficios sociales y recompensas psicológicas) con la satisfacción, desempeño y el compromiso del trabajador",
+            "publicationDate": "2021-03-16",
+            "workType": "dissertation",
+            "authors": [
+              "Jesica Müller"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.30827/digibug.67219",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4272/978-84-9745-061-4.ch7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4272/978-84-9745-061-4.ch7",
+            "title": "Introduccion del concepto de riesgo en el modelo de valoracion de clientes: Generacion de la tasa de descuento de flujos",
+            "publicationDate": "2011-01-19",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Un modelo integral de gestion del valor de clientes: Una nueva forma de gestion en banca",
+            "abstract": "",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.4272/978-84-9745-061-4.ch7",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:38648647",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24875/acm.m24000095",
+            "title": "Clinical practice guidelines for diagnostic and treatment of the chronic heart failure.",
+            "publicationDate": "2024-01-01",
+            "workType": null,
+            "authors": [
+              "Pavía-López AA",
+              "Magaña-Serrano JA",
+              "Cigarroa-López JA",
+              "Chávez-Mendoza A",
+              "Mayorga-Butrón JL",
+              "Araiza-Garaygordobil D",
+              "Ivey-Miranda JB",
+              "Méndez-Machado GF"
+            ],
+            "source": "Archivos de cardiologia de Mexico",
+            "abstract": "Chronic heart failure continues to be one of the main causes of impairment in the functioning and quality of life of people who suffer from it, as well as one of the main causes of mortality in our country and around the world. Mexico has a high prevalence of risk factors for developing heart failure, such as high blood pressure, diabetes, and obesity, which makes it essential to have an evidence-based document that provides recommendations to health professionals involved in the diagnosis and treatment of these patients. This document establishes the clinical practice guide (CPG) prepared at the initiative of the Mexican Society of Cardiology (SMC) in collaboration with the Iberic American Agency for the Development and Evaluation of Health Technologies, with the purpose of establishing recommendations based on the best available evidence and agreed upon by an interdisciplinary group of experts. This document complies with international quality standards, such as those described by the US Institute of Medicine (IOM), the National Institute of Clinical Excellence (NICE), the Intercollegiate Network for Scottish Guideline Development (SIGN) and the Guidelines International Network (",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.24875/acm.m24000095",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      },
+      {
+        "claim": "AudioAgentBench permite evitar el doble conteo de errores en cascada mediante realineación y absorción de penalizaciones.",
+        "searchedAt": "2026-12-05T19:32:34.905Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.62659/cf1500405",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.62659/cf1500405",
+            "title": "El concepto de empleador en el marco del artículo 15 de los convenios para evitar la doble imposición y el desplazamiento temporal de trabajadores",
+            "publicationDate": "2015",
+            "workType": "book-part",
+            "authors": [
+              "Félix Alberto Vega Borrego"
+            ],
+            "source": "Tributación internacional: Derecho de la Unión Europea y convenio de doble imposición",
+            "abstract": "En este trabajo se analizan algunos aspectos fiscales ligados al desplazamiento temporal internacional de trabajadores, particularmente la posibilidad de que estén sujetos a tributación en el país donde no son residentes, pero se desplazan a realizar un trabajo cuando resulta de aplicación un convenio para evitar la doble imposición. Desde esta perspectiva, se analiza el concepto de empleador del artículo 15.2.b) del Modelo de la OCDE, modelo que siguen la mayoría de convenios españoles. Este precepto autoriza al Estado donde se desarrolla la actividad a gravar el salario de un no residente cuando su remuneración es pagada por, o en nombre de, un empleador que es residente en ese Estado.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.62659/cf1500405",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvs09qhj.10",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvs09qhj.10",
+            "title": "EL CONVENIO ENTRE EL REINO DE ESPAÑA Y LA REPÚBLICA DE PANAMÁ PARA EVITAR LA DOBLE IMPOSICIÓN EN MATERIA DE IMPUESTOS SOBRE LA RENTA Y SOBRE EL PATRIMONIO Y PREVENIR LA EVASIÓN FISCAL Y SU PROTOCOLO",
+            "publicationDate": "2013-11-28",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La inversión empresarial en la República de Panamá",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.2307/j.ctvs09qhj.10",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26439/ulima.tesis/9558",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26439/ulima.tesis/9558",
+            "title": "La doble no imposición en aplicación de los convenios para evitar la doble imposición",
+            "publicationDate": "2019-12-17",
+            "workType": "dissertation",
+            "authors": [
+              "Alfredo-Adolfo Blas-Cervantes,"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26439/ulima.tesis/9558",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.7764/tesisuc/ing/21198",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/tesisuc/ing/21198",
+            "title": "Efecto del ángulo de incidencia en el coeficiente de absorción y metodología para la fabricación de superficies craneales mediante doblado láser.",
+            "publicationDate": "2023-03-14",
+            "workType": "dissertation",
+            "authors": [
+              "Felipe Ignacio Cook Hernández"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/tesisuc/ing/21198",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvs09qhj.11",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvs09qhj.11",
+            "title": "ESTUDIO ESPECIAL DE LAS DISPOSICIONES SOBRE BENEFICIOS EMPRESARIALES, PRESTACIÓN DE SERVICIOS, GANANCIAS DE CAPITAL Y RENTAS PASIVAS EN EL CONVENIO PARA EVITAR LA DOBLE IMPOSICIÓN INTERNACIONAL ENTRE ESPAÑA Y PANAMÁ",
+            "publicationDate": "2013-11-28",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La inversión empresarial en la República de Panamá",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctvs09qhj.11",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Los cuatro modelos superiores presentan intervalos de confianza del 95% que se solapan.",
+        "searchedAt": "2026-12-05T19:32:47.472Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1500591662",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1500591662",
+            "doi": null,
+            "title": "Significado de los intervalos de confianza para los estudiantes de Ingeniería en México",
+            "publicationDate": "2008-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Eusebio Olivo"
+            ],
+            "source": "Institutional Repository of the University of Granada (University of Granada)",
+            "abstract": "El uso de intervalos de es uno de los metodos sugeridos por diferentes asociaciones profesionales, como la American Psychological Association (APA) o la American Educational Research Association (AERA), para complementar los contrastes de hipotesis y mejorar de este modo los errores denunciados en la practica de la inferencia, Por otro lado, la investigacion didactica centrada en el intervalo de confianza es todavia muy incipiente. El objetivo central de este trabajo generar informacion sobre el significado personal que los estudiantes de las carreras de ingenieria asignan a los intervalos de confianza, como un primer paso para explicar los posibles errores y dificultades y, posteriormente disenar propuestas didacticas que permitan superarlos. Mas especificamente, nuestra investigacion se orienta a la construccion de un instrumento de evaluacion riguroso de dicho significado personal, apoyandonos en el enfoque ontosemiotico de la cognicion matematica (EOS). Fundamentados en el marco teorico citado, el estudio historico y de las investigaciones previas, realizaremos un analisis de contenido detallado de una muestra de libros de textos orientados a la ensenanza de estadistica en inge",
+            "citedByCount": 41,
+            "url": "https://openalex.org/W1500591662",
+            "primaryField": "Mathematics"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W250271976",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W250271976",
+            "doi": "https://doi.org/10.18294/relais.2014.369-400",
+            "title": "Establecimiento del Modelo de Agregación más Adecuado para Ingeniería del Software",
+            "publicationDate": "2014-12-27",
+            "workType": "article",
+            "authors": [
+              "Hernán Guillermo Amatriain",
+              "Eduardo Diez",
+              "Rodolfo Alfredo Bertone",
+              "Enrique Fernández"
+            ],
+            "source": "Revista Latinoamericana de Ingenieria de Software",
+            "abstract": "Antecedentes: la síntesis cuantitativa consiste en integrar los resultados de un conjunto de experimentos, previamente identificados, en una medida resumen. Al realizar este tipo de síntesis, se busca hallar un resultado que sea resumen representativo de los resultados de los estudios individuales, y por tanto que signifique una mejora sobre las estimaciones individuales. Este tipo de procedimientos recibe el nombre de Agregación o Meta-Análisis. Existen dos estrategias a la hora de agregar un conjunto de experimentos, la primera parte del supuesto de que las diferencias en los resultados de un experimento a otro obedecen a un error aleatorio propio de la experimentación y de que existe un único resultado o tamaño de efecto que es compartido por toda la población, la segunda estrategia parte del supuesto de que no existe un único tamaño de efecto representativo de toda la población, sino que dependiendo del origen o momento en que se realicen los experimentos los resultados van a modificarse debido a la influencia de variables no controladas, a pesar de esto puede obtenerse un promedio de los distintos resultados para una conclusión general. A la primera de las estrategias se la de",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.18294/relais.2014.369-400",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4230399958",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4230399958",
+            "doi": "https://doi.org/10.35537/10915/44268",
+            "title": "Establecimiento del Modelo de Agregación más apropiado para Ingeniería del Software",
+            "publicationDate": "2014-12-05",
+            "workType": "dissertation",
+            "authors": [
+              "Hernán Guillermo Amatriain"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "Antecedentes: la síntesis cuantitativa consiste en integrar los resultados de un conjunto de experimentos, previamente identificados, en una medida resumen. Al realizar este tipo de síntesis, se busca hallar un resultado que sea resumen representativo de los resultados de los estudios individuales, y por tanto que signifique una mejora sobre las estimaciones individuales. Este tipo de procedimientos recibe el nombre de Agregación o Meta-Análisis. Existen dos estrategias a la hora de agregar un conjunto de experimentos, la primera parte del supuesto de que las diferencias en los resultados de un experimento a otro obedecen a un error aleatorio propio de la experimentación y de que existe un único resultado o tamaño de efecto que es compartido por toda la población, la segunda estrategia parte del supuesto de que no existe un único tamaño de efecto representativo de toda la población, sino que dependiendo del origen o momento en que se realicen los experimentos los resultados van a modificarse debido a la influencia de variables no controladas, a pesar de esto puede obtenerse un promedio de los distintos resultados para una conclusión general. A la primera de las estrategias se la de",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/44268",
+            "primaryField": "Decision Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1556796697",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1556796697",
+            "doi": null,
+            "title": "Reporte del tamaño del efecto en los artículos de tres revistas de psicología peruanas en los años 2008 al 2012",
+            "publicationDate": "2014-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Castillo Blanco",
+              "Ronald Wilfredo Castillo Blanco"
+            ],
+            "source": "Cybertesis (National University of San Marcos)",
+            "abstract": "El objetivo de esta investigación es mostrar la frecuencia con la que se reporta las medidas del tamaño del efecto en las publicaciones de artículos cuantitativos con análisis inferencial en tres revistas de Psicología peruanas durante los años 2008 al 2012, en donde se hace consideración de la institución de procedencia, año de publicación y procedencia del autor. Este estudio corresponde a una investigación de revisión metodológica de investigación, en el que mediante estadísticos descriptivos se determina el número de publicaciones que en su análisis hacen cálculo del tamaño del efecto. Se seleccionaron 135 artículos en donde se usa la inferencia estadística para el análisis de resultados, encontrándose que solo se presentó la medida descrita en 12 de ellos (9%), de las que ocho y cuatro corresponden a autores nacionales e internacionales, respectivamente. Se discute sobre los resultados que evidencian escaso reporte e interpretación en el contexto local del tamaño del efecto, reporte e interpretación que es sugerida y exigida por editores de revistas internacionales y por la normas de la American Psychological Association (APA) en su manual de publicaciones desde su cuarta edic",
+            "citedByCount": 21,
+            "url": "https://openalex.org/W1556796697",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4408308278",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4408308278",
+            "doi": "https://doi.org/10.32870/ar.v1i2.228",
+            "title": "Confianza en los institutos electorales en México. Importancia de las características individuales y los factores contextuales",
+            "publicationDate": "2024-12-18",
+            "workType": "article",
+            "authors": [
+              "Juan Jesús Ramírez Ramírez",
+              "Thania Mireli Arreola Díaz",
+              "Luis Alfonso Chumacero Delgado",
+              "Denisse Osiris González Figueroa",
+              "Laisha Naomi Morales Barranco"
+            ],
+            "source": "Acta Republicana Política y Sociedad",
+            "abstract": "La confianza hacia los institutos electorales es trascendente, pues ésta repercute en cuánto se confía en el régimen democrático. ¿Qué caracteriza a las personas que confían más en los institutos electorales en México,cuáles son los factores que se relacionan con una mayor confianza? Usando datos de la ENCIG 2023, se prueban hipótesis sobre la relación que los factores políticos e institucionales, así como la confianza a dependencias políticas e interpersonal tienen con la confianza hacia los institutos electorales. Con base en más de 20,000 observaciones, los modelos de regresión múltiple y logística muestran que la confianza hacia institutos electorales depende del partido gobernante y el índice de estado de Derecho en la entidad, así como de la confianza en comisiones de DDHH, a jueces y medios de comunicación.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.32870/ar.v1i2.228",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.1787/888933419536",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888933419536",
+            "title": "Correlaciones condicionales entre las medidas de competencias y los ingresos laborales en Bolivia, Colombia y Perú (con intervalos de confianza del 95%)",
+            "publicationDate": "2016-09-30",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/888933419536",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/888933419545",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888933419545",
+            "title": "Efectos de tamaño de las correlaciones condicionales entre las medidas de competencias y los resultados laborales en Colombia (con intervalos de confianza del 95%)",
+            "publicationDate": "2016-09-30",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.1787/888933419545",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5962/bhl.title.152000",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5962/bhl.title.152000",
+            "title": "Tarifa de los precios a que se han de vender los tabacos, y demas efectos estancados en las tercenas y estanquillos del vireynato del Perù, conforme al actual sistema, y superiores resoluciones que rigen in manejo de estas reales rentas",
+            "publicationDate": "1813",
+            "workType": "monograph",
+            "authors": [
+              "Pedro Truxillo"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5962/bhl.title.152000",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5565/rev/ec/v31n1.764",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5565/rev/ec/v31n1.764",
+            "title": "¿Los modelos atómicos de Thomson y Rutherford que se presentan habitualmente en las clases se corresponden con sus aportaciones?",
+            "publicationDate": "2012-12-11",
+            "workType": "journal-article",
+            "authors": [
+              "Josep Lluís Domènech Blanco",
+              "Joaquín Martínez Torregrosa",
+              "Franciso Savall Alemany"
+            ],
+            "source": "Enseñanza de las Ciencias. Revista de investigación y experiencias didácticas",
+            "abstract": "Los modelos de Thomson y Rutherford constituyen el punto de partida del estudio de la estructura atómica de todos los cursos de Química. En este trabajo mostramos que la presentación que se suele hacer en la enseñanza de dichos modelos está bastante alejada de las aportaciones realizadas en su momento por Thomson y Rutherford.",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.5565/rev/ec/v31n1.764",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.19083/tesis/652559",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.19083/tesis/652559",
+            "title": "Impacto de las importaciones de los medicamentos (Oncológicos, VIH) en materia tributaria y dilemas éticos que se presentan en los Resultados Financieros de las empresas del Sector Farmacéutico de Lima Metropolitana durante el periodo 2018",
+            "publicationDate": "2021-07-21",
+            "workType": "dissertation",
+            "authors": [
+              "Diego Fernando Calampa Salvador",
+              "Renato Junior Peri Abarca"
+            ],
+            "source": null,
+            "abstract": "La presente investigación fue realizada para determinar los impactos de las importaciones en materia tributaria y dilemas éticos que se presentan en los Resultados Financieros de las empresas del Sector Farmacéutico de Lima Metropolitana durante el periodo 2018. Para ello, la investigación se basará en la normatividad que existe en la actualidad sobre el tema de importaciones y sus contingencias tributarias. Por otro lado, también se basará en las diferentes investigaciones que se han realizado hasta el momento en materia ética que conllevan a un impacto en los Resultados Financieros. Para validar nuestra hipótesis general y específica, hemos realizado trabajos de campo a las principales empresas farmacéuticas de nuestra muestra en Lima Metropolitana, para la cual hemos realizado una encuesta a cada personal que trabaje en el área de contabilidad o impuestos. Por otro lado, se realizó entrevistas a los principales expertos en temas tributarios y éticos del sector. Finalmente, hemos realizado un (1) caso práctico para evaluar el impacto de nuestro trabajo de investigación A partir de los datos analizados, concluimos que hay un impacto en materia tributaria y dilemas éticos de las em",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.19083/tesis/652559",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "d95533a14f08b912803b",
+    "slug": "analisis-de-audioagentbench-un-nuevo-marco-para-la-evaluacion-de-agentes",
+    "title": "Análisis de AudioAgentBench: Un nuevo marco para la evaluación de agentes de voz multivuelta",
+    "excerpt": "El estudio propone un benchmark de trazas fijas para medir la capacidad de los agentes de voz en tareas complejas, analizando errores en cascada y el seguimiento de estados.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-06T11:38:45.277Z",
+    "tags": [
+      "humanidad",
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Limitaciones de los métodos de evaluación actuales",
+        "paragraphs": [
+          "El trabajo identifica que los benchmarks existentes para agentes de voz suelen centrarse en el estado final de la base de datos o en la precisión de las herramientas por llamada individual. Esta metodología presenta una limitación crítica: oculta los errores en cascada que ocurren durante una interacción prolongada. Para mitigar esto, AudioAgentBench introduce un sistema de trazas fijas que permite una evaluación detallada de aspectos como el seguimiento de estado, el manejo de ambigüedades y el uso de bases de conocimiento en entornos de múltiples turnos."
+        ]
+      },
+      {
+        "heading": "Arquitectura y metodología de AudioAgentBench",
+        "paragraphs": [
+          "La propuesta consiste en un benchmark compuesto por seis tareas multivuelta que incluyen 221 turnos de audio pregrabado. El conjunto de datos integra esquemas de herramientas, bases de conocimiento y variantes de audio tanto de síntesis de voz (TTS) como grabaciones humanas. Para la evaluación, se emplea un juez basado en modelos de lenguaje extenso (LLM) que compara las salidas de los modelos con llamadas de herramientas de referencia. Este proceso utiliza técnicas de realineación y absorción de penalizaciones para evitar el doble conteo de errores derivados de fallos previos."
+        ]
+      },
+      {
+        "heading": "Resultados del desempeño de los sistemas evaluados",
+        "paragraphs": [
+          "Se sometieron siete sistemas de agentes de voz a 420 ejecuciones de sesiones continuas. Aunque el modelo con mayor desempeño alcanzó una tasa de éxito promedio del 80.3%, el estudio señala la ausencia de un líder indiscutible. Los cuatro modelos superiores presentan intervalos de confianza del 95% que se solapan entre sí, y ningún sistema logró liderar en más de dos de las tareas evaluadas. Estos datos sugieren una competencia técnica muy ajustada entre los sistemas actuales bajo las condiciones de este nuevo marco de evaluación."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "AudioAgentBench ofrece una herramienta para la evaluación reproducible de agentes de voz, permitiendo identificar fallos en la progresión de tareas. Si bien el rendimiento máximo alcanza un 80.3%, la superposición de los intervalos de confianza y la falta de un modelo dominante en múltiples tareas indican que la fiabilidad absoluta en entornos multivuelta sigue siendo un desafío técnico sin resolver."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
+        "url": "https://arxiv.org/abs/2612.04598"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

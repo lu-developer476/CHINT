@@ -1,0 +1,688 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "ff45f87e18cc3e5a0496",
+  "createdAt": "2026-12-06T11:38:27.944Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.04595",
+    "publishedAt": "2026-12-04T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio propone un asistente de juego integrado en el dispositivo diseñado para mitigar las curvas de aprendizaje en juegos de estrategia complejos. A diferencia de los asistentes actuales que dependen de modelos de visión costosos o fuentes comunitarias no verificadas, este sistema lee directamente el estado del juego desde el motor y utiliza documentación redactada por desarrolladores. La arquitectura emplea un modelo de lenguaje pequeño (LLM) que opera localmente, utilizando un enfoque de agentes para planificar y refinar respuestas mediante un pipeline de recuperación híbrido y una herramienta de consulta de datos dinámicos. El sistema fue implementado y evaluado en la fase por turnos de Total War: Pharaoh.",
+    "research_questions": [
+      "¿Cómo puede un asistente de juego basado en un LLM local reducir los costes de consulta y la dependencia de modelos de visión costosos?",
+      "¿Es efectiva una arquitectura de agentes que combine recuperación de datos estáticos (documentación) con datos dinámicos (estado del juego) para responder preguntas complejas?",
+      "¿Qué capacidad tiene un modelo de lenguaje pequeño para razonar sobre el estado de un juego de estrategia en tiempo real?"
+    ],
+    "claims_to_verify": [
+      "El asistente reduce los costes de consulta al ejecutarse localmente en el dispositivo.",
+      "La arquitectura de agentes permite mejorar la precisión mediante la iteración entre planificación y consulta de herramientas.",
+      "El uso de documentación de desarrolladores ofrece una alternativa más fiable que las fuentes comunitarias no verificadas.",
+      "El sistema es capaz de manejar razonamiento sobre el estado del juego y conversaciones de múltiples turnos."
+    ],
+    "limitations": [
+      "La implementación presentada se limita únicamente a la sección por turnos de Total War: Pharaoh.",
+      "El abstract no proporciona los resultados cuantitativos específicos de la evaluación de las 336 preguntas.",
+      "No se detalla el rendimiento exacto o la latencia del LLM pequeño en diferentes hardware de usuario."
+    ],
+    "suggested_angle": "La transición de asistentes de juego basados en la nube y visión artificial hacia agentes locales integrados directamente en el motor del juego para mayor eficiencia y precisión.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-05T19:32:33.539Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "El asistente reduce los costes de consulta al ejecutarse localmente en el dispositivo.",
+        "searchedAt": "2026-12-05T19:32:21.996Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2597082512",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2597082512",
+            "doi": null,
+            "title": "EL IMPACTO DEL USO DE DISPOSITIVOS POWER LINE COMUNICATION EN LA MEJORA DE LAS LABORES ACADÉMICAS Y ADMINISTRATIVAS DEL CETPRO SAN LUIS GONZAGA EN EL 2014",
+            "publicationDate": "2016-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Jhon Harold Carmelo Moreno",
+              "Jhayson Ceyer Diaz Cordova"
+            ],
+            "source": "Repositorio Institucional Universidad de Huanuco",
+            "abstract": "El propósito del presente estudio fue investigar y comprobar la implementación y uso de los dispositivos Power Line Comunications en la mejora de las actividades administrativas y académicas del CETPRO San Luis Gonzaga. La metodología que se empleó en la investigación corresponde a un enfoque cuantitativo, el tipo de investigación es aplicativo, de nivel explicativo y el diseño de investigación es cuasi experimental y el diseño es de pre y post evaluación. El tamaño de la muestra está compuesta por 15 trabajadores del CETPRO San Luis Gonzaga, se obtuvo la muestra de forma no aleatoria, e intencional, escogiendo a los 15 trabajadores que conforman la plana docente y administrativa de los cuales: 12 trabajadores formaron son docentes, y 03 administrativos. Para el recojo de los datos se utilizaron el cuestionario de encuesta. Los resultados fueron procesados mediante el paquete estadístico SPSS. Se concluye a nivel global, una influencia muy favorable del uso de los dispositivos Power Line Comunications en la mejora de las labores académicas mas no las administrativas, se evidencia que la mejora radica en las labores académicas ya que en esta se hace el mayor uso de la red de datos d",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2597082512",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7113489160",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7113489160",
+            "doi": null,
+            "title": "Desarrollo e integración de un sistema basado en IA, para la consulta de información en el sector asegurador",
+            "publicationDate": "2025-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Cubino Cubino, Hugo"
+            ],
+            "source": "UVaDOC UVaDOC University of Valladolid Documentary Repository (University of Valladolid)",
+            "abstract": "Motivación: Durante unas prácticas en una entidad tecnológica del sector asegurador, se evidenció el retraso digital en la gestión documental, caracterizada por procesos manuales, lentos y propensos a errores, lo que motivó la búsqueda de soluciones inteligentes que mejoren la eficiencia y precisión en la consulta de información. Objetivo: Diseñar, desarrollar e integrar un sistema basado en inteligencia artificial, utilizando la técnica de Generación Aumentada por Recuperación (RAG), que permita realizar consultas precisas y en lenguaje natural sobre documentación técnica aseguradora. Tareas: El proyecto ha implicado la planificación y análisis del problema, la investigación de tecnologías RAG, el diseño arquitectónico del sistema en microservicios, el desarrollo de una API REST con backend FastAPI y frontend React, la integración de modelos de lenguaje y bases vectoriales (FAISS), y la implementación de funcionalidades de consulta y gestión documental con pruebas comparativas. Resultados: El sistema desarrollado permite realizar consultas semánticas rápidas y fiables, demostrando un rendimiento superior en precisión, trazabilidad y tiempo de respuesta frente a métodos tradicional",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7113489160",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7225517171",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7225517171",
+            "doi": null,
+            "title": "Nova: diseño e implementación de un asistente doméstico por control de voz con integración de inteligencia artificial conversacional y dispositivos inteligentes",
+            "publicationDate": "2026-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Joel Oscar Martín Gutiérrez"
+            ],
+            "source": "RIULL (Universidad de La Laguna)",
+            "abstract": "La inteligencia artificial es uno de los campos que más rápidamente ha evolucionado en los últimos años, suponiendo una revolución para muchos aspectos de la vida en un corto espacio de tiempo. Han pasado de ser inicialmente herramientas experimentales a los motores de una nueva revolución tecnológica con aún grandes posibilidades desconocidas por delante. En este trabajo de fin de grado se plantea unir dos campos que están en plena expansión: el IoT (Internet of Things) y el PLN (Procesamiento de Lenguaje Natural), con el uso de la inteligencia artificial como elemento integrador para darle un grado más de complejidad. A pesar del auge que ha tenido la domótica, los asistentes comerciales con dispositivos como Alexa o Google Home, siguen teniendo limitaciones importantes a la hora de comprender órdenes de un cierto orden de complejidad, y es que estas están fuertemente limitadas debido a que no son herramientas inteligentes como tal. El objetivo principal de este proyecto es el diseño y desarrollo de un asistente virtual inteligente capaz de gestionar elementos del hogar mediante voz, integrando la potencia de los nuevos modelos de IA de ejecución local para ofrecer una experienci",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7225517171",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4221001977",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4221001977",
+            "doi": "https://doi.org/10.4995/thesis/10251/181492",
+            "title": "Especificación y desarrollo de una pasarela física y virtual para interoperabilidad de dispositivos heterogéneos en el ámbito de Internet de las Cosas",
+            "publicationDate": "2022-02-18",
+            "workType": "dissertation",
+            "authors": [
+              "Eneko Olivares Gorriti"
+            ],
+            "source": "RiuNet (Universitat Politècnica de València)",
+            "abstract": "[EN] In recent years, the Internet of Things (``IoT\") has evolved from being simply an academic concept, built around communication protocols and devices, to an ecosystem with industrial and business applications with unprecedented technological and social implications. Thanks to new emerging wireless access networks, improved sensors and embedded systems with increasingly efficient and inexpensive processors, a large number of objects (both in our daily lives and in industrial systems and processes) are interconnected with each other, moving information from the physical world to Internet applications and services. Through IoT gateways, devices that interact with the physical world are able to connect to communication networks and exchange information. There are several challenges that gateways must face in their role within the Internet of Things, including scalability, security, device management and, recently, interoperability. The lack of interoperability between devices causes major technological and business problems, such as the impossibility of connecting non-interoperable IoT devices to heterogeneous IoT platforms, the impossibility of developing IoT applications that exp",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4995/thesis/10251/181492",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7167653978",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7167653978",
+            "doi": null,
+            "title": "Asistente de concentración impulsado por inteligencia artificial para estudiantes universitarios",
+            "publicationDate": "2024-11-29",
+            "workType": "dissertation",
+            "authors": [
+              "Gonzalo Guaimas"
+            ],
+            "source": "Repositorio Institucional UCASAL",
+            "abstract": "En los últimos años, se observó un creciente uso de las redes sociales entre los jóvenes. Ha emergido como una actividad de ocio significativa, que conduce a una distracción en todo momento del día. Este proyecto se enfoca particularmente en las distracciones causadas por el teléfono celular en las sesiones de estudio de alumnos universitarios. Las constantes alertas de notificaciones del dispositivo celular conllevan a la revisión de las mismas todo el tiempo, esto se asemeja a un comportamiento adictivo, consumiendo e interrumpiendo la concentración del estudiante. Estos nuevos hábitos impactan en la productividad o rendimiento académico de los jóvenes estudiantes, sin lugar a duda. Este trabajo busca desarrollar una aplicación que funcione como herramienta para mejorar la concentración del estudiante en sus sesiones de estudio marcada por la técnica Pomodoro, y además, la misma podrá detectar diferentes estados de la concentración del estudiante, por lo que se hará uso de la inteligencia artificial, la cual podrá detectar, por medio de la cámara web si el individuo se encuentra concentrado, desconcentrado o usando el celular. De esta manera, se obtendrá un seguimiento de la conc",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7167653978",
+            "primaryField": "Decision Sciences"
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctt1w76t1t.13",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctt1w76t1t.13",
+            "title": "El interés general versus el interés particular en los conflictos ambientales y la consulta previa",
+            "publicationDate": "2017-10-27",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "De la consulta previa al consentimiento libre, previo e informado a pueblos indígenas en Colombia",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.2307/j.ctt1w76t1t.13",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4272/978-84-9745-200-7.ch6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4272/978-84-9745-200-7.ch6",
+            "title": "Los sistemas de costes tradicionales y el lean manufacturing",
+            "publicationDate": "2011-01-19",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La gestion de costes en Lean Manufacturing. Como evaluar las mejoras en costes en un sistema Lean",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.4272/978-84-9745-200-7.ch6",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5821/dissertation-2117-95017",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5821/dissertation-2117-95017",
+            "title": "Contribución al estudio del efecto de la alta velocidad en el consumo de energia y en los costes de explotación del ferrocarril",
+            "publicationDate": "2023-09-27",
+            "workType": "dissertation",
+            "authors": [
+              "Alberto García Álvarez"
+            ],
+            "source": null,
+            "abstract": "The thesis analyses the effect of an increase in speed on energy consumption, pollutant emissions and railway operating costs. Besides focusing on the direct consequences of speed variation, the analysis also considers the effects of the shift from the conventional railway system to the high-speed system. This change from one system to another is a far-reaching one, as speed is just one of many highly influential parameters that undergo substantial alterations (characteristics of the trains, curve radii, gradients, speed profile, signalling, etc.). Each of the two focal points of the study is given a certain methodological autonomy through the inclusion of its own state of the art (which is presented as the problem is discussed and analysed) and its specific development and modelling. The common aspects are tackled in a preliminary conceptual chapter on high speed and its economic and social effects, and are simultaneously illustrated with reference to example cases. The final sections are devoted to conclusions, future lines of research, and the bibliography. A down-top methodology is used for the analysis in question, based on the events or physical inducers that produce the cons",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5821/dissertation-2117-95017",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.59590/upsjb/fcs.enferm/tesis/5020",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.59590/upsjb/fcs.enferm/tesis/5020",
+            "title": "Actitud de los familiares sobre el cuidado en el hogar de pacientes con esquizofrenia consulta externa adultos en el Hospital Hermilio Valdizán diciembre 2022",
+            "publicationDate": "2025-11-19",
+            "workType": "dissertation",
+            "authors": [
+              "Cecilia Micaela Aguirre Giron"
+            ],
+            "source": null,
+            "abstract": "Introducción: La esquizofrenia es un trastorno mental que se caracteriza por lo cambios en el ámbito cognitivo, perceptivo, emocional y conductualde quienes la padecen y por lo cual requerirán de apoyo y cuidado tanto familiar como de profesionales de la salud. La presente investigación tiene como Objetivo: Determinar la actitud de los familiares hacia el cuidado en el hogar de pacientes con esquizofrenia. Metodología: estudio de enfoque cuantitativo, método descriptivo, de corte transversal. La población estuvo conformada por 40 familiares cuidadores de pacientes esquizofrénicos; por lo tanto, en este estudio deinvestigación se utiliza la técnica de la encuesta y como instrumento el cuestionario Escala tipo Likert, siendo aplicado previo consentimiento informado. Resultados: Los familiares cuidadores de pacientes con esquizofrenia en el hogar en su mayoría tienen edades entre 41 a 59 años 35%, género femenino 67%, parentesco con el paciente mamá 37,5% y grado de instrucción nivel secundaria 55%. En cuanto a la Actitud del Familiar Cuidador se halló que: hay actitud favorable 52% y actitud no favorable 48%. Según la dimensión Cognitivo tienen actitud favorable 58% y actitud no favo",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.59590/upsjb/fcs.enferm/tesis/5020",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv1cfthq0.15",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv1cfthq0.15",
+            "title": "El dispositivo",
+            "publicationDate": "2020-09-17",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Baúl de juegos internacional",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv1cfthq0.15",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La arquitectura de agentes permite mejorar la precisión mediante la iteración entre planificación y consulta de herramientas.",
+        "searchedAt": "2026-12-05T19:32:30.901Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7224315250",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7224315250",
+            "doi": "https://doi.org/10.65011/prismaods.v5.i5.377",
+            "title": "El Futuro de la Arquitectura Actual, en la Era de la Inteligencia Artificial (IA)",
+            "publicationDate": "2026-10-26",
+            "workType": "article",
+            "authors": [
+              "Marbella Galarza Bautista",
+              "Randy Soto Alarcón",
+              "Francisco Omar Lagarda-García",
+              "Vicente Rendón Hidalgo",
+              "María del Rosario Dolores-Mijangos"
+            ],
+            "source": "Prisma ODS Revista Multidisciplinaria sobre Desarrollo Sostenible",
+            "abstract": "La Inteligencia Artificial (IA) generativa se ha convertido en una herramienta que ha revolucionado la industria creativa, incluida la arquitectura, al ofrecer nuevas posibilidades para la generación de arte, diseño y contenido con la menor intervención humana. En este contexto, el presente artículo analiza la integración de la IA generativa en la arquitectura actual con los retos que plantea en torno a la autoría, originalidad, valor artístico, propiedad intelectual y autenticidad. De igual forma aborda los desafíos que han surgido en el entorno actual y como se pueden resolver bajo un entorno profesional que un arquitecto lleva a cabo en su día a día. En este sentido, resulta importante considerar que la integración de la IA generativa dentro de la arquitectura no solamente implica una transformación en las herramientas utilizadas para diseñar, sino también una modificación en la manera en que se entiende el proceso creativo y profesional. La investigación se desarrolló bajo un enfoque cualitativo, mediante una revisión documental de literatura académica especializada, organizada y analizada a partir de categorías relacionadas con el impacto técnico, creativo y ético de estas tec",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.65011/prismaods.v5.i5.377",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1556524050",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1556524050",
+            "doi": "https://doi.org/10.31428/10317/1022",
+            "title": "Métodos para la comparación de alternativas mediante un Sistema de Ayuda a la Decisión SAD y “Soft Computing\"",
+            "publicationDate": "2009-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "María Socorro García-Cascales"
+            ],
+            "source": "Digital Repository (Polytechnic University of Cartagena)",
+            "abstract": "[ENG] The process of solving problems that making a project supposes is divided into two essential parts: the creative problem which poses the need to find solutions, and the problem of evaluation and decision making which implies the need to choose from all the solutions generated, the optimum option, or that which best satisfies the objectives. In many situations, human beings must make decisions. Those people who must accept the responsibility of taking difficult decisions with consequences that will influence the project or the organization they belong to or manage, are subjected to professional and emotional stresses. These difficult decisions are characterised by observing opposing interests having elements of uncertainty, involving different people in the decision or possessing elements which are difficult to value. Since 1965 when Lofti Zadeh introduced the “fuzzy” concept which permitted an element to belong to a set in a gradual way, and not in an absolute way as classical set theory established, that is to say, admitting belonging valued in the interval [0,1] instead of in the set , the applications and developments based on this simple concept have evolved to such an ex",
+            "citedByCount": 62,
+            "url": "https://doi.org/10.31428/10317/1022",
+            "primaryField": "Decision Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7215290281",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7215290281",
+            "doi": null,
+            "title": "Diseño e implementación de arquitecturas basadas en agentes LLM para la planificación de trayectorias de drones en lenguaje natural",
+            "publicationDate": "2026-07-21",
+            "workType": "dissertation",
+            "authors": [
+              "Pablo Fernández Barrera"
+            ],
+            "source": "Archivo Digital UPM (Universidad Politécnica de Madrid)",
+            "abstract": "The integration of Large Language Models (LLMs) into robotic platforms has marked a paradigma shift in Imman-robot interaction, moving from rigid, command-based programming toward intuitive, semantic-driven mission planning. However, the translation of bighlevel human intent into precise, deterministic flight trajectories remains a critical challenge due to the stochastic nature of probabilistic language generation and the complexity of spatial reasoning in three-dimensional environments. m the present study, the capabilities of LLMs to function as autonomous high-level planners for Unmanned Aerial Systems (UAS) are analyzed. We propose a framework that bridges the gap between natural language and the robotic control layer, specifically leveraging the ROS? middleware and the Aerostack? software stack. This is achieved through a comparative analysis of three distinet architectural paradigms: direct zero- shot generation, tool-angmented agentic workflows for deterministic code synthesis, and decoupled hierarchical planning. Ey implementing a Model Context Protocol (MCP) server for lfeeyele automation and a multimodal “LLM-as-a-Judge” feedback loop for visual validation, we test the s",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7215290281",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3046372299",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3046372299",
+            "doi": null,
+            "title": "Simulación de planificación de acciones en vehículos aéreos no tripulados aplicados a la ganadería de precisión",
+            "publicationDate": "2019-04-25",
+            "workType": "dissertation",
+            "authors": [
+              "Miguel García Serrano"
+            ],
+            "source": "Archivo Digital UPM (Universidad Politécnica de Madrid)",
+            "abstract": "El creciente aumento de la población se traduce en una creciente demanda alimenticia que se debe suplir. Esto exige que se busquen nuevas técnicas que permitan generar una mayor producción de alimentos. Desde hace décadas se emplea la tecnología para mejorar los cultivos haciéndolos más eficientes, como sistemas automáticos de fertilización y riego, o en las explotaciones ganaderas, como granjas automáticas lecheras, donde la leche se extrae de las vacas sin que ninguna persona tenga que intervenir. Con el avance producido en los últimos años en el área de la telecomunicación y con el abaratamiento de determinados servicios, hardware y software, se ha hecho posible emplear tecnologías en sectores económicos de distinto tipo en los que hace un par de décadas era impensable. Tal es el caso del sector agropecuario, en el que en los últimos años se ha hecho común el uso de la tecnología GPS, sensores de humedad, térmicos, incluso sistemas autónomos para el control de la maquinaria de los cultivos y de las explotaciones ganaderas. Por otro lado, debido a la proliferación de los vehículos aéreos no tripulados (VANT), o UAVs por sus siglas en inglés (Unmanned Aerial Vehicles), también con",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W3046372299",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7161713919",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7161713919",
+            "doi": "https://doi.org/10.35537/10915/194710",
+            "title": "Modelización y simulación basada en agentes aplicada a la arquitectura de entrada/salida de los computadores paralelos",
+            "publicationDate": "2026-03-20",
+            "workType": "dissertation",
+            "authors": [
+              "Diego Encinas"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "Los sistemas de Computación de Altas Prestaciones (HPC, High Performance Computing) han incrementado significativamente su capacidad de cómputo, pero el Sistema de Entrada/Salida no ha evolucionado al mismo ritmo. Para reducir esta brecha, estos sistemas emplean redes de alta velocidad y sistemas de almacenamiento diseñados para Entrada/Salida (E/S) paralela. Pero su administración depende de una pila de software encargada de organizar los distintos módulos de la arquitectura, lo que introduce complejidad debido a la interacción entre el hardware y el software de E/S. Para optimizar esta interacción, es fundamental evaluar el rendimiento del sistema bajo distintas configuraciones. Esto permite, por ejemplo, ajustar la relación entre nodos de cómputo y servidores de datos o determinar el tamaño óptimo de fragmentación de archivos. Sin embargo, realizar pruebas en sistemas en producción presenta desafíos, como restricciones de acceso y limitaciones de hardware. En este contexto, disponer de una herramienta que permita estimar el comportamiento del sistema en distintos escenarios resulta clave. La modelización y la simulación son estrategias efectivas para predecir el impacto de difer",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/194710",
+            "primaryField": "Decision Sciences"
+          },
+          {
+            "recordId": "crossref:10.32991/2237-2717.2025v15i1.p369-384",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.32991/2237-2717.2025v15i1.p369-384",
+            "title": "¿Agentes o Herramientas? Una Reflexión sobre la Posición Histórica de los Perros durante la Colonización de la Patagonia Austral (1870-1940)",
+            "publicationDate": "2025-03-14",
+            "workType": "journal-article",
+            "authors": [
+              "Ricardo Morales"
+            ],
+            "source": "Historia Ambiental Latinoamericana y Caribeña (HALAC) revista de la Solcha",
+            "abstract": "The purpose of the following essay is to reflect on the role of dogs (Canis Familiaris) as key actors during the colonization process of southern Patagonia between the late 19th and early 20th centuries. According to the settlers themselves, dogs were a fundamental support in consolidating the effective occupation of this territory. Primarily used in tasks related to estancias, dogs were a substantial part of the work of shepherds, collaborating during the territorial domination proposed by the new occupants. The appearance of dogs in the regional historiography of southern Patagonia situates them as an accessory tool within the repertoire of colonial artifacts used. However, a review from Animal Studies allows us to understand dogs as protagonists of the southern colonization, as their behavior facilitated the colonization process. Nevertheless, elevating the figure of shepherd dogs as historical actors raises different theoretical and methodological questions. To what extent is it possible to talk about the non-human role? How to determine the agency of this species? What can dogs transmit about the transformation of the southern Patagonian territory? What type of records provide",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.32991/2237-2717.2025v15i1.p369-384",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.19083/tesis/654979",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.19083/tesis/654979",
+            "title": "Propuesta de un proceso de Planeamiento, Ejecución y Control de la Producción mediante herramientas de gestión por procesos con la finalidad de mejorar la productividad de las mypes del sector de uvas de mesa en la provincia de Ica",
+            "publicationDate": "2022-08-02",
+            "workType": "dissertation",
+            "authors": [
+              "Juan Jose Sebastian Carranza Duran",
+              "Yordi Heyse Cabrera Barrios"
+            ],
+            "source": null,
+            "abstract": "El crecimiento económico disminuye el nivel de pobreza de un país. En Perú, la mayor concentración de empresas son mypes que generan empleabilidad en la población. Las mypes agrícolas enfrentan un gran problema que es la baja productividad. El sector de uvas en el Perú ha tenido un gran desarrollo en los indicadores como la producción y el área cosechada, pero el rendimiento es menor que otros países. Por ello, es fundamental realizar el diagnóstico respectivo para identificar las causas del problema de la zona. El diagnóstico se logró mediante entrevistas a profundidad a 53 productores de uvas en la provincia de Ica. En los primeros resultados se encontró que las actividades de producción se realizan en base a las experiencias que adquirieron de sus ancestros, lo que genera una baja productividad. Además, se tuvo que identificar los factores que afectan a 3 procesos relacionados con la gestión de calidad, planeamiento y control de la producción, y la gestión logística. La presente investigación propone diseñar un proceso de planeamiento, ejecución y control de la producción mediante las herramientas de gestión por procesos con la finalidad de incrementar la productividad de uvas e",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.19083/tesis/654979",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.30827/digibug.64819",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.30827/digibug.64819",
+            "title": "Mejora de aspectos de la calidad de vida mediante la Planificación Centrada en la Persona (PCP)",
+            "publicationDate": "2020-12-16",
+            "workType": "dissertation",
+            "authors": [
+              "Desirée Guerrero Moreno"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.30827/digibug.64819",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.12795/jdu.2018.i01.70",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.12795/jdu.2018.i01.70",
+            "title": "¿Cómo mejorar los resultados de pruebas obje-tivas en ingeniería? ¿cómo mejorar el análisis y la relación entre conceptos de arquitectura? Dos ciclos de mejora docente",
+            "publicationDate": "2018",
+            "workType": "journal-article",
+            "authors": [
+              "Jose Adolfo Herrera Martin"
+            ],
+            "source": "JORNADAS DE FORMACIÓN E INNOVACIÓN DOCENTE DEL PROFESORADO",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.12795/jdu.2018.i01.70",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.37774/9789275329283",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.37774/9789275329283",
+            "title": "Lista de verificación para la planificación de la preparación frente a pandemias causadas por agentes patógenos respiratorios",
+            "publicationDate": "2024",
+            "workType": "edited-book",
+            "authors": [],
+            "source": null,
+            "abstract": "Esta lista de verificación es una herramienta operativa diseñada para ayudar a las autoridades nacionales a elaborar o revisar los planes nacionales de preparación ante pandemias causadas por patógenos respiratorios, incluidos la gripe y los coronavirus. Presenta acciones prioritarias que los países pueden implementar de inmediato para mejorar su preparación ante una pandemia. La herramienta está alineada con la iniciativa de Preparación y Resiliencia frente a Amenazas Emergentes (PRET) y su enfoque innovador para mejorar la preparación ante emergencias de salud pública. El Módulo 1 de PRET, centrado en patógenos respiratorios, ofrece una herramienta esencial para que los países desarrollen o actualicen sus planes nacionales, reconociendo que los sistemas y capacidades establecidos para un patógeno pueden aplicarse a otros con modos de transmisión similares. Este enfoque multisectorial e integrado, promovido por la iniciativa PRET, incorpora las lecciones aprendidas de la pandemia de COVID-19 y otras emergencias recientes. Además, la lista destaca la importancia de la equidad y la inclusión, garantizando que los enfoques de preparación abarcan a toda la sociedad y estén alineados c",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.37774/9789275329283",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El uso de documentación de desarrolladores ofrece una alternativa más fiable que las fuentes comunitarias no verificadas.",
+        "searchedAt": "2026-12-05T19:32:31.992Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2530629921",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2530629921",
+            "doi": null,
+            "title": "Metodología para la documentación del patrimonio cultural edificado de la ciudad de Cuenca",
+            "publicationDate": "2016-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Segarra Narváez",
+              "Maria Elena Veronica"
+            ],
+            "source": "Repositorio Institucional (Universidad de Cuenca)",
+            "abstract": "A fin de mantener viva la herencia de la arquitectura de nuestra ciudad, es innegable la importancia de documentar la información obtenida durante una intervención en el patrimonio edificado. En una época en donde prima la optimización de los recursos tanto humanos como económicos es necesario tener una mirada holística que permita aprovechar de la mejor manera las técnicas y sistemas disponibles para la documentación patrimonial. El problema relacionado con la pérdida y falta de organización de la informaciónpatrimonial, en donde se carece de protocolos establecidos para la creación, almacenamiento y difusión; genera la necesidad de que actores públicos y privados encargados de la conservación y gestiónpatrimonial, cuenten con una guía para los procesos de documentación del patrimonio edificado. Esta tesis, por lo tanto, tiene como propósito integrar los procesos de documentación y conservación patrimonial a través del diseño de una metodología para la documentación del patrimonio edificado de la ciudad de Cuenca, que permita de una manera sencilla y ordenada, almacenar y utilizar la información que se genera durante las intervenciones patrimoniales sin dejar de lado, el antes y d",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W2530629921",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7134095385",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7134095385",
+            "doi": null,
+            "title": "Estrategias de periodismo digital de Manuela Camacho en TikTok para defensa de la mujer en el Perú en el 2024",
+            "publicationDate": "2025-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Ericka Ibett Yaringaño Aricutipa"
+            ],
+            "source": "Repositorio Institucional USIL (Universidad San Ignacio de Loyola)",
+            "abstract": "En los últimos años el periodismo ha evolucionado y ahora tiene nuevas herramientas digitales gracias a la tecnología. Ya no estamos frente al periodismo tradicional ni solo digital, que abrió nuevos campos como los sitios web, blogs periodísticos, portales, etc. Ahora estamos frente a una nueva realidad donde las redes sociales se han vuelto plataformas para difundir noticias, logrando que exista una gran variedad de contenido periodístico móvil. En esta investigación hablaremos sobre el caso de la periodista Manuela Camacho y su cuenta de TikTok @manuela_camacho, dónde difunde contenido de noticias por medio de esta red social. El objetivo general es analizar las estrategias de periodismo digital de @manuela_camacho para la defensa de la mujer en el Perú en el 2024. La metodología es de enfoque cualitativo permitirá explorar y explicar el fenómeno, a través de la recolección y análisis de datos no cuantitativos. De método estudio de caso. El diseño de la investigación es descriptivo y para la recolección de datos se utilizó los instrumentos de análisis de contenido y entrevistas a expertos. Los principales resultados que se encontraron son que Manuela Camacho es una periodista di",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7134095385",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7135318040",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7135318040",
+            "doi": null,
+            "title": "Aplicaciones móviles de salud en el envejecimiento saludable de adultos mayores en el marco de atención primaria",
+            "publicationDate": "2024-05-17",
+            "workType": "dissertation",
+            "authors": [
+              "Rebeca Rosales Sáenz"
+            ],
+            "source": "Investigative News in Education (Universidad de Costa Rica)",
+            "abstract": "En la era de la tecnología móvil y el envejecimiento de la población, la atención primaria de salud enfrenta desafíos para promover el envejecimiento saludable en los adultos mayores. Las aplicaciones móviles de salud, herramientas prometedoras en un mundo digitalizado, pueden ayudar a superar estos desafíos. El presente estudio se centra en la evaluación de las aplicaciones móviles de salud diseñadas para abordar las necesidades de salud específicas de esta población que se encuentra en crecimiento rápido y constante. A través de una revisión sistemática exhaustiva de estudios internacionales y nacionales, se analizará la efectividad y el beneficio del uso de estas aplicaciones en la promoción del envejecimiento saludable. Además, se explorará la posibilidad de adaptar y hacer uso de estas tecnologías en el contexto de la atención primaria de Costa Rica, con los recursos con los que cuenta el Sistema Nacional de Salud actualmente.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7135318040",
+            "primaryField": "Health Professions"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7122352445",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7122352445",
+            "doi": null,
+            "title": "Estudio de la viabilidad técnica y económica de una aplicación móvil para la gestión de residuos en una smart city",
+            "publicationDate": "2025-10-01",
+            "workType": "dissertation",
+            "authors": [
+              "Tatiana Brunoldi Pérez"
+            ],
+            "source": "Repositorio Institucional de la Universidad de Málaga (University of Málaga)",
+            "abstract": "Este TFG analiza la viabilidad técnica y económica de una aplicación móvil diseñada para mejorar la gestión de residuos en una smart city, con el objetivo de promover su reducción y correcta segregación mediante el modelo de pago por generación (PxG). El proyecto se enmarca en el contexto normativo de la Ley 7/2022 de residuos y suelos contaminados (Del Estado, 2022), y se centra en fomentar la participación ciudadana y optimizar el proceso de reciclaje a través de funcionalidades digitales. La propuesta para el posible desarrollo de la aplicación se elaboró utilizando la metodología ágil Scrum, con un enfoque iterativo y centrado en el usuario para asegurar su adaptación a las necesidades reales. El prototipo incluye herramientas para el registro digital de residuos, notificaciones personalizadas y un sistema de incentivos diseñado para motivar a los usuarios a adoptar hábitos responsables. Los resultados muestran que la solución es técnicamente viable y económicamente sostenible, con potencial para contribuir a la economía circular y mejorar la sostenibilidad en entornos urbanos.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7122352445",
+            "primaryField": "Environmental Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W598404541",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W598404541",
+            "doi": null,
+            "title": "Metodología de buenas prácticas en la gestión de tecnología, para implementar Itil a los requisitos de computación en la nube en una Empresa de Administración Financiera.",
+            "publicationDate": "2013-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Cepeda Aguilar",
+              "Efrén Emiliano"
+            ],
+            "source": "Repositorio Digital de la Universidad Central del Ecuador",
+            "abstract": "Computación en la Nube es un modelo de prestación de servicios de negocio y de tecnología, que permite el acceso sobre demanda a recursos compartidos de cómputo (redes, servidores, aplicaciones, servicios, entre otros), de una manera fácil, rápida y con facilidades de servicio según sean las necesidades. Un usuario o empresa que requiera utilizar el modelo de cómputo en Computación en la Nube podría hacerlo de una manera fácil y simplificada, con solo requerir de un computador y un enlace de datos (internet), aprovechando los beneficios en la agilidad, facilidad de uso, fiabilidad, movilidad, escalabilidad, innovación y reducción de costos que ofrece los servicios de Computación en la Nube. La implementación de ITIL en la estandarización de los procesos de TI, sea este proporcionado por el Centro de Computo, o por los servicios de Computación en la Nube, es esencial para el seguimiento de la prestación de servicios referente a los acuerdos de nivel de seguridad y cumplimiento. El objetivo principal es diseñar una metodología de buenas prácticas en la gestión de tecnología para implementar ITIL a los requisitos de Computación en la Nube, en una empresa de Administración Financiera, ",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W598404541",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "crossref:10.24965/da.v0i232-233.5310",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24965/da.v0i232-233.5310",
+            "title": "Participación de las Comunidades Autónomas en la formación de la posición que el Estado ha de trasladar a las Instituciones comunitarias",
+            "publicationDate": "1992-06-01",
+            "workType": "journal-article",
+            "authors": [
+              "Alberto Pérez Calvo"
+            ],
+            "source": "Documentación Administrativa",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24965/da.v0i232-233.5310",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.29166/pr.vi1.10259",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.29166/pr.vi1.10259",
+            "title": "El Nuevo Hardware Desarrollado Por El MIT Ofrece Una Inteligencia Artificial Que Es Al Menos 1 Millón De Veces Más Rápido Que El Cerebro Humano",
+            "publicationDate": "2023-08-03",
+            "workType": "journal-article",
+            "authors": [
+              "Jorge Chimarro"
+            ],
+            "source": "PRAXIS",
+            "abstract": "A medida que el aprendizaje automático demanda más tiempo, energía y recursos, surge el aprendizaje profundo analógico como alternativa eficiente. Este campo propone realizar enormes volúmenes de cálculos usando solo una fracción del consumo digital tradicional. Para ello emplea matrices de resistencias programables y transistores dispuestos en capas complejas que actúan como núcleos de procesamiento. Estas estructuras permiten crear sinapsis artificiales y construir redes capaces de imitar el funcionamiento de las neuronas digitales.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.29166/pr.vi1.10259",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.62059/latarxiv.preprints.575",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.62059/latarxiv.preprints.575",
+            "title": "Biblioteca y Ruralidad: Dos casos que vinculan el uso de las TIC en acciones de resistencia, desde las bibliotecas públicas y comunitarias de Nariño (Colombia).",
+            "publicationDate": "2025-11-11",
+            "workType": "posted-content",
+            "authors": [
+              "Vladimir Hernández Botina"
+            ],
+            "source": null,
+            "abstract": "In Nariño (Colombia), libraries—beyond being spaces for access to information—constitute community-based possibilities of resistance that, by integrating the use of technologies, amplify their capacity to influence the transformation of imaginaries and the construction of public policies. This paper examines this phenomenon through the review of two case studies: The use of ICTs for the defense of the páramo ecosystem by the Biblioteca Saberes de los Machines in Cumbal, Nariño. The use of ICTs in fifteen public libraries of Nariño as a response to the COVID-19 emergency.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.62059/latarxiv.preprints.575",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvfb6zt4.5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvfb6zt4.5",
+            "title": "El modelo cooperativo:",
+            "publicationDate": "2018-12-31",
+            "workType": "book-chapter",
+            "authors": [
+              "Eba Gaminde Egia"
+            ],
+            "source": "Fomento del cooperativismo como alternativa económica y social sostenible",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.2307/j.ctvfb6zt4.5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.yyxwvm534",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.yyxwvm534",
+            "title": "¿Por qué nos atrae más “una hamburguesa sin carne” que una “hamburguesa de guisante”? El curioso efecto de las etiquetas",
+            "publicationDate": "2026-05-14",
+            "workType": "posted-content",
+            "authors": [
+              "Arancha Larrañaga",
+              "Jenny Quintero"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.yyxwvm534",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "ff45f87e18cc3e5a0496",
+    "slug": "analisis-de-una-arquitectura-de-asistente-de-juego-integrada-en-el-dispo",
+    "title": "Análisis de una arquitectura de asistente de juego integrada en el dispositivo",
+    "excerpt": "Propuesta de un sistema basado en modelos de lenguaje pequeños para la asistencia dinámica en juegos de estrategia mediante la lectura directa del motor de juego.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-06T11:38:45.276Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Limitaciones de los métodos de asistencia actuales",
+        "paragraphs": [
+          "El estudio identifica que los juegos de estrategia presentan curvas de aprendizaje pronunciadas debido a la interconexión de mecánicas complejas. Los métodos tradicionales de aprendizaje suelen ser estáticos y difíciles de mantener conforme el juego evoluciona. Por otro lado, los asistentes de terceros actuales presentan deficiencias técnicas, ya que dependen de modelos de visión computacional costosos o de fuentes de la comunidad cuya exactitud no está verificada, lo que plantea riesgos de precisión para el usuario."
+        ]
+      },
+      {
+        "heading": "Arquitectura del agente y procesamiento de datos",
+        "paragraphs": [
+          "La propuesta consiste en un asistente que funciona localmente en el dispositivo para minimizar los costes de consulta. El sistema emplea una arquitectura de agentes donde un LLM pequeño planifica y refina respuestas de forma iterativa. Para ello, utiliza dos herramientas principales: un pipeline de recuperación híbrido basado en datos preprocesados y una herramienta de consulta de estado de juego. Este enfoque permite leer la información directamente desde el motor del juego y utilizar documentación redactada por los propios desarrolladores."
+        ]
+      },
+      {
+        "heading": "Implementación y alcance de la evaluación",
+        "paragraphs": [
+          "La arquitectura se implementó específicamente para la fase de juego por turnos de Total War: Pharaoh. La evaluación del agente se realizó mediante un conjunto de 336 preguntas diseñadas para medir diferentes capacidades del sistema, incluyendo el conocimiento de datos estáticos del juego, el razonamiento sobre el estado dinámico de la partida y la gestión de conversaciones de múltiples turnos. El trabajo se centra en demostrar la viabilidad de este modelo de ejecución local frente a soluciones basadas en la nube."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El trabajo propone una alternativa técnica a los asistentes de juego convencionales mediante el uso de modelos locales y datos directos del motor. Aunque la arquitectura busca resolver problemas de coste y veracidad, su eficacia queda delimitada a la implementación en la fase por turnos de un título específico y a la capacidad de respuesta ante los tipos de preguntas evaluados en el estudio."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "A Game-Integrated On-Device Gaming Assistant",
+        "url": "https://arxiv.org/abs/2612.04595"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
