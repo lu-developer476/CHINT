@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T02:12:20.496Z",
+  "updatedAt": "2026-12-06T11:38:43.045Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -593,6 +593,106 @@
       ],
       "proposalPath": "editorial/proposals/1214bee6fac562ec6db3.json",
       "proposalCommittedAt": "2026-12-06T02:12:20.496Z"
+    },
+    {
+      "id": "ff45f87e18cc3e5a0496",
+      "candidateTitle": "A Game-Integrated On-Device Gaming Assistant",
+      "generatedAt": "2026-12-06T11:38:27.944Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de una arquitectura de asistente de juego integrada en el dispositivo",
+        "dek": "Propuesta de un sistema basado en modelos de lenguaje pequeños para la asistencia dinámica en juegos de estrategia mediante la lectura directa del motor de juego.",
+        "summary": "El documento presenta una arquitectura de agente diseñada para asistir a jugadores en entornos de estrategia complejos, utilizando un modelo de lenguaje pequeño (LLM) que opera localmente para reducir costes y mejorar la precisión mediante el uso de datos oficiales del desarrollador.",
+        "category": "inteligencia-artificial",
+        "sections": [
+          {
+            "heading": "Limitaciones de los métodos de asistencia actuales",
+            "paragraph": "El estudio identifica que los juegos de estrategia presentan curvas de aprendizaje pronunciadas debido a la interconexión de mecánicas complejas. Los métodos tradicionales de aprendizaje suelen ser estáticos y difíciles de mantener conforme el juego evoluciona. Por otro lado, los asistentes de terceros actuales presentan deficiencias técnicas, ya que dependen de modelos de visión computacional costosos o de fuentes de la comunidad cuya exactitud no está verificada, lo que plantea riesgos de precisión para el usuario.",
+            "source_ids": [
+              "primary:ff45f87e18cc3e5a0496"
+            ]
+          },
+          {
+            "heading": "Arquitectura del agente y procesamiento de datos",
+            "paragraph": "La propuesta consiste en un asistente que funciona localmente en el dispositivo para minimizar los costes de consulta. El sistema emplea una arquitectura de agentes donde un LLM pequeño planifica y refina respuestas de forma iterativa. Para ello, utiliza dos herramientas principales: un pipeline de recuperación híbrido basado en datos preprocesados y una herramienta de consulta de estado de juego. Este enfoque permite leer la información directamente desde el motor del juego y utilizar documentación redactada por los propios desarrolladores.",
+            "source_ids": [
+              "primary:ff45f87e18cc3e5a0496"
+            ]
+          },
+          {
+            "heading": "Implementación y alcance de la evaluación",
+            "paragraph": "La arquitectura se implementó específicamente para la fase de juego por turnos de Total War: Pharaoh. La evaluación del agente se realizó mediante un conjunto de 336 preguntas diseñadas para medir diferentes capacidades del sistema, incluyendo el conocimiento de datos estáticos del juego, el razonamiento sobre el estado dinámico de la partida y la gestión de conversaciones de múltiples turnos. El trabajo se centra en demostrar la viabilidad de este modelo de ejecución local frente a soluciones basadas en la nube.",
+            "source_ids": [
+              "primary:ff45f87e18cc3e5a0496"
+            ]
+          }
+        ],
+        "conclusion": "El trabajo propone una alternativa técnica a los asistentes de juego convencionales mediante el uso de modelos locales y datos directos del motor. Aunque la arquitectura busca resolver problemas de coste y veracidad, su eficacia queda delimitada a la implementación en la fase por turnos de un título específico y a la capacidad de respuesta ante los tipos de preguntas evaluados en el estudio."
+      },
+      "references": [
+        {
+          "recordId": "primary:ff45f87e18cc3e5a0496",
+          "provider": "Fuente primaria",
+          "title": "A Game-Integrated On-Device Gaming Assistant",
+          "abstract": "arXiv:2612.04595v1 Announce Type: new Abstract: Strategy games layer many complex, interconnected mechanics, resulting in steep learning curves for new players. Traditional onboarding approaches can alleviate some of these learning barriers, but they are often static and expensive to maintain as the game evolves. Recent third-party game assistants aim to provide more dynamic assistance. However, they often rely on expensive vision models and tend to depend on community sources of unverified accuracy. To address these limitations, we propose an on-device game assistant that reads game state directly from the engine, draws on developer-authored documentation, and runs locally to keep query cost low. We present an agentic architecture in which a small on-device LLM iteratively plans, queries, and refines its response using two tools: a hybrid retrieval pipeline over preprocessed game data and a game state retrieval tool for querying dynamic game data. We discuss how we implemented the architecture for the turn-based portion of Total War: Pharaoh. We evaluate the resulting agent on 336 questions covering static game knowledge, game-state reasoning, multi-turn conversations, and out-of-",
+          "publicationDate": "2026-12-04T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.04595",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "d95533a14f08b912803b",
+      "candidateTitle": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
+      "generatedAt": "2026-12-06T11:38:43.045Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de AudioAgentBench: Un nuevo marco para la evaluación de agentes de voz multivuelta",
+        "dek": "El estudio propone un benchmark de trazas fijas para medir la capacidad de los agentes de voz en tareas complejas, analizando errores en cascada y el seguimiento de estados.",
+        "summary": "El documento presenta AudioAgentBench, una metodología diseñada para evaluar agentes de voz en tiempo real mediante tareas multivuelta. A diferencia de los métodos tradicionales, este enfoque permite una evaluación reproducible a nivel de turno, abordando la complejidad de la interacción humana y el uso de herramientas.",
+        "category": "tecnologia",
+        "sections": [
+          {
+            "heading": "Limitaciones de los métodos de evaluación actuales",
+            "paragraph": "El trabajo identifica que los benchmarks existentes para agentes de voz suelen centrarse en el estado final de la base de datos o en la precisión de las herramientas por llamada individual. Esta metodología presenta una limitación crítica: oculta los errores en cascada que ocurren durante una interacción prolongada. Para mitigar esto, AudioAgentBench introduce un sistema de trazas fijas que permite una evaluación detallada de aspectos como el seguimiento de estado, el manejo de ambigüedades y el uso de bases de conocimiento en entornos de múltiples turnos.",
+            "source_ids": [
+              "primary:d95533a14f08b912803b"
+            ]
+          },
+          {
+            "heading": "Arquitectura y metodología de AudioAgentBench",
+            "paragraph": "La propuesta consiste en un benchmark compuesto por seis tareas multivuelta que incluyen 221 turnos de audio pregrabado. El conjunto de datos integra esquemas de herramientas, bases de conocimiento y variantes de audio tanto de síntesis de voz (TTS) como grabaciones humanas. Para la evaluación, se emplea un juez basado en modelos de lenguaje extenso (LLM) que compara las salidas de los modelos con llamadas de herramientas de referencia. Este proceso utiliza técnicas de realineación y absorción de penalizaciones para evitar el doble conteo de errores derivados de fallos previos.",
+            "source_ids": [
+              "primary:d95533a14f08b912803b"
+            ]
+          },
+          {
+            "heading": "Resultados del desempeño de los sistemas evaluados",
+            "paragraph": "Se sometieron siete sistemas de agentes de voz a 420 ejecuciones de sesiones continuas. Aunque el modelo con mayor desempeño alcanzó una tasa de éxito promedio del 80.3%, el estudio señala la ausencia de un líder indiscutible. Los cuatro modelos superiores presentan intervalos de confianza del 95% que se solapan entre sí, y ningún sistema logró liderar en más de dos de las tareas evaluadas. Estos datos sugieren una competencia técnica muy ajustada entre los sistemas actuales bajo las condiciones de este nuevo marco de evaluación.",
+            "source_ids": [
+              "primary:d95533a14f08b912803b"
+            ]
+          }
+        ],
+        "conclusion": "AudioAgentBench ofrece una herramienta para la evaluación reproducible de agentes de voz, permitiendo identificar fallos en la progresión de tareas. Si bien el rendimiento máximo alcanza un 80.3%, la superposición de los intervalos de confianza y la falta de un modelo dominante en múltiples tareas indican que la fiabilidad absoluta en entornos multivuelta sigue siendo un desafío técnico sin resolver."
+      },
+      "references": [
+        {
+          "recordId": "primary:d95533a14f08b912803b",
+          "provider": "Fuente primaria",
+          "title": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
+          "abstract": "arXiv:2612.04598v1 Announce Type: new Abstract: Realtime voice agents increasingly support appointment scheduling, grocery orders, and event planning. Reliable deployment requires accurate listening, grounded tool use, state tracking, knowledge base access, and recovery from user corrections. Existing benchmarks often score final database state or per-call tool accuracy, obscuring cascading errors. We introduce AudioAgentBench, a fixed-trace benchmark with six multi-turn tasks, 221 turns of prerecorded audio, golden tool calls, tool schemas, knowledge bases, and matched TTS and human-recorded variants. Fixed audio traces enable reproducible turn-level evaluation across tool use, state tracking, ambiguity handling, knowledge grounding, and instruction following. An LLM judge compares model outputs against golden tool calls, task state, and knowledge bases, using realignment and penalty absorption to avoid double-counting cascading errors. We evaluate seven realtime voice agent systems across 420 continuous session runs. The top model achieves an 80.3% average pass rate, but the top four models have overlapping 95% confidence intervals, and no model leads on more than two tasks. Acro",
+          "publicationDate": "2026-12-04T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.04598",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
