@@ -484,7 +484,76 @@
         "editorialScore": 85,
         "approvalMethod": "manual_workflow_dispatch"
       }
+    },
+    {
+      "id": "4db82f0a6090c53cee24",
+      "slug": "analisis-de-la-trazabilidad-en-el-model-context-protocol-auditoria-de-pr",
+      "title": "Análisis de la trazabilidad en el Model Context Protocol: Auditoría de procesos compartidos y en caché",
+      "excerpt": "Un estudio técnico evalúa la capacidad de los sistemas de rastreo para distinguir el origen de las respuestas en aplicaciones MCP, diferenciando entre lecturas directas, trabajos compartidos y resultados reutilizados.",
+      "category": "inteligencia-artificial",
+      "status": "published",
+      "editorialScore": 85,
+      "publishedAt": "2026-12-06T03:11:44.654Z",
+      "tags": [
+        "inteligencia-artificial",
+        "ciencia"
+      ],
+      "readingMinutes": 2,
+      "sections": [
+        {
+          "heading": "El problema de la procedencia en las respuestas de herramientas",
+          "paragraphs": [
+            "El trabajo plantea un desafío fundamental en la auditoría de asistentes que utilizan herramientas: la incapacidad de determinar si una respuesta correcta proviene de una lectura de archivo directa, de la unión a una tarea ya en curso o del uso de un resultado almacenado en caché. Esta distinción es crítica para la trazabilidad, ya que cada escenario responde a preguntas de auditoría diferentes. Los autores proponen una metodología que separa la solicitud que inicia el trabajo, la llamada que lo ejecuta y las solicitudes que finalmente reciben el resultado para permitir un análisis granular."
+          ]
+        },
+        {
+          "heading": "Metodología de comparación y capacidades de rastreo",
+          "paragraphs": [
+            "Para evaluar la precisión de los registros, el estudio compara los datos de aplicaciones MCP y herramientas de rastreo con registros independientes de llamadas a herramientas, aperturas de archivos, escrituras en caché y entregas. Se observa que el rastreo nativo logra recuperar la delegación de tareas siempre que se conserven los intervalos (spans) requeridos. Asimismo, se analiza cómo un indicador de caché estándar permite distinguir las ejecuciones posteriores, aunque presenta limitaciones al agrupar al solicitante que comparte un trabajo pendiente con aquel que inició originalmente la operación."
+          ]
+        },
+        {
+          "heading": "Resultados en entornos FastMCP y sistemas de control",
+          "paragraphs": [
+            "En pruebas realizadas con diez ejecuciones de FastMCP, se identificó que las referencias de productor proporcionadas por la aplicación logran sobrevivir al camino de caché nativo. Además, el historial completo de escritura permitió identificar los llenados de datos probados. El estudio utiliza sistemas de flujo de trabajo y procedencia existentes como controles positivos para validar estos hallazgos. El enfoque no busca calificar la falta de información como un fallo o una operación no autorizada, sino identificar qué registros específicos son capaces de responder a preguntas de auditoría concretas."
+          ]
+        },
+        {
+          "heading": "Conclusión",
+          "paragraphs": [
+            "El estudio concluye que la capacidad de auditar el origen de una respuesta en MCP depende de la disponibilidad de registros específicos. Si bien el rastreo nativo y las referencias de productor pueden identificar la delegación y el historial de escritura, la efectividad está condicionada a la retención de datos técnicos como los intervalos de rastreo y la gestión de indicadores de caché."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Which Read Supplied That Reply? Auditing Shared and Cached MCP Work",
+          "url": "https://arxiv.org/abs/2612.04590"
+        }
+      ],
+      "editorialChecks": {
+        "criticalFailure": false,
+        "automatedScreening": {
+          "sourceEnabled": true,
+          "recentWithinSevenDays": true,
+          "noFuturePublicationDate": true,
+          "sourceMode": "primary_source_explainer",
+          "primarySourceOnly": true,
+          "bibliographicProviders": [
+            "OpenAlex",
+            "Crossref",
+            "Europe PMC"
+          ],
+          "independentEvidenceProviders": []
+        }
+      },
+      "editorialApproval": {
+        "approvedBy": "lu-developer476",
+        "approvedAt": "2026-12-06T03:11:44.654Z",
+        "editorialScore": 85,
+        "approvalMethod": "manual_workflow_dispatch"
+      }
     }
   ],
-  "updatedAt": "2026-12-06T03:11:25.185Z"
+  "updatedAt": "2026-12-06T03:11:44.654Z"
 }
