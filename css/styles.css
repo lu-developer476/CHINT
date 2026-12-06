@@ -832,15 +832,24 @@ body.light-theme .site-header .site-navigation .controls-menu{background:rgba(24
 @media(prefers-reduced-motion:reduce){.site-header *,.site-header *:before,.site-header *:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
 
 
-/* NAVBAR: normal document flow across every CHINT page */
+/* NAVBAR: permanece visible y acompaña el scroll en todas las páginas */
 .site-header {
-  position: static !important;
-  inset: auto !important;
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 1000 !important;
+  inset-inline: auto !important;
   transform: none !important;
   display: grid;
   grid-template-columns: minmax(3.1rem, 1fr) auto minmax(3.1rem, 1fr);
   align-items: center;
   justify-items: stretch;
+  width: 100%;
+  max-width: 100%;
+  padding-inline: max(1rem, calc((100vw - 1180px) / 2));
+  background: color-mix(in srgb, var(--bg-main) 90%, transparent);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 8px 24px rgba(0,0,0,.16);
 }
 .site-header .site-brand {
   grid-column: 2;
@@ -866,4 +875,11 @@ body.light-theme .site-header .site-navigation .controls-menu{background:rgba(24
   left: auto;
   margin: 0;
   transform: none;
+}
+@media(max-width:600px) {
+  .site-header {
+    width: 100%;
+    min-height: 94px;
+    padding-inline: .625rem;
+  }
 }
