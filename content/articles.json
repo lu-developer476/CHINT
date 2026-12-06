@@ -692,7 +692,76 @@
         "editorialScore": 90,
         "approvalMethod": "manual_workflow_dispatch"
       }
+    },
+    {
+      "id": "a0579cdf781faee4af71",
+      "slug": "analisis-de-paper2frame-generacion-de-codigo-condicionada-por-frameworks",
+      "title": "Análisis de Paper2Frame: Generación de código condicionada por frameworks mediante agentes de IA",
+      "excerpt": "Un nuevo enfoque propuesto para la integración de algoritmos de investigación en entornos de software preexistentes mediante el uso de mapas de puntos de extensión.",
+      "category": "inteligencia-artificial",
+      "status": "published",
+      "editorialScore": 85,
+      "publishedAt": "2026-12-06T20:19:10.360Z",
+      "tags": [
+        "inteligencia-artificial",
+        "ciencia"
+      ],
+      "readingMinutes": 2,
+      "sections": [
+        {
+          "heading": "Limitaciones de los sistemas actuales de conversión",
+          "paragraphs": [
+            "Los sistemas convencionales de conversión de artículos a código suelen generar repositorios independientes para cada algoritmo. Esta metodología presenta dificultades para la investigación científica, ya que los investigadores requieren ejecutar algoritmos dentro de marcos de trabajo compartidos para garantizar una evaluación y un mantenimiento consistentes. La implementación manual en estos entornos exige reutilizar componentes base y situar el comportamiento específico en puntos de extensión precisos sin alterar el núcleo del sistema, una tarea compleja para los agentes de IA actuales."
+          ]
+        },
+        {
+          "heading": "Arquitectura de Paper2Frame y metodología",
+          "paragraphs": [
+            "El framework Paper2Frame propone una estrategia de planificación previa a la escritura de código. El sistema construye un mapa de componentes reutilizables y puntos de extensión a partir del código fuente del framework original. Esto permite determinar la ubicación exacta de cada elemento del algoritmo antes de iniciar la generación. El objetivo es asegurar que la lógica específica del artículo se inserte correctamente en la estructura existente, respetando la integridad del código central del framework y facilitando la interoperabilidad entre diferentes algoritmos."
+          ]
+        },
+        {
+          "heading": "Evaluación mediante FrameJudge y validación",
+          "paragraphs": [
+            "Para medir la eficacia de estas implementaciones, los autores proponen FrameJudge, un sistema de evaluación que genera criterios de calificación basados de forma independiente en el artículo y en el framework. Este método analiza tres dimensiones: el éxito de la ejecución, la precisión del algoritmo y la fidelidad al framework. La propuesta se validó mediante la implementación de 12 artículos en tres frameworks de aprendizaje federado (FL), un área caracterizada por poseer estructuras algorítmicas de alta complejidad técnica."
+          ]
+        },
+        {
+          "heading": "Conclusión",
+          "paragraphs": [
+            "Paper2Frame busca resolver la fragmentación de repositorios en la investigación mediante la integración condicionada a frameworks. Aunque el estudio demuestra su aplicabilidad en estructuras complejas de aprendizaje federado, la eficacia del sistema depende de la capacidad de los agentes para mapear correctamente los puntos de extensión y la precisión de la métrica FrameJudge para distinguir entre fidelidad al framework y exactitud algorítmica."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents",
+          "url": "https://arxiv.org/abs/2612.04688"
+        }
+      ],
+      "editorialChecks": {
+        "criticalFailure": false,
+        "automatedScreening": {
+          "sourceEnabled": true,
+          "recentWithinSevenDays": true,
+          "noFuturePublicationDate": true,
+          "sourceMode": "primary_source_explainer",
+          "primarySourceOnly": true,
+          "bibliographicProviders": [
+            "OpenAlex",
+            "Crossref",
+            "Europe PMC"
+          ],
+          "independentEvidenceProviders": []
+        }
+      },
+      "editorialApproval": {
+        "approvedBy": "lu-developer476",
+        "approvedAt": "2026-12-06T20:19:10.360Z",
+        "editorialScore": 85,
+        "approvalMethod": "manual_workflow_dispatch"
+      }
     }
   ],
-  "updatedAt": "2026-12-06T16:04:10.410Z"
+  "updatedAt": "2026-12-06T20:19:10.360Z"
 }
