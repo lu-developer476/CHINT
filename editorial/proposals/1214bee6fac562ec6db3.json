@@ -1,0 +1,710 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "1214bee6fac562ec6db3",
+  "createdAt": "2026-12-06T02:12:18.179Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.04593",
+    "publishedAt": "2026-12-04T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este artículo de posición propone una transición en la comunicación científica: pasar de los archivos PDF estáticos a los Modelos de Mundo Científicos (SWM). Los autores argumentan que, aunque los modelos fundacionales y los grafos de conocimiento han avanzado, el tratamiento actual de la literatura como documentos aislados o simples embeddings ignora la estructura epistémica subyacente. Un SWM permitiría representar de forma dinámica y estructurada las afirmaciones científicas, las dependencias causales, la incertidumbre y la procedencia, tratando el conocimiento no como una colección de documentos, sino como un sistema evolutivo de interacciones entre evidencia y claims.",
+    "research_questions": [
+      "¿Cómo puede la transición de PDFs estáticos a Modelos de Mundo Científicos (SWM) mejorar la representación de la estructura epistémica?",
+      "¿De qué manera los avances en modelos fundacionales y grafos de conocimiento pueden integrarse para modelar dependencias causales y la incertidumbre en la ciencia?",
+      "¿Qué limitaciones presentan los métodos actuales basados en embeddings y documentos estáticos para capturar el conocimiento científico dinámico?"
+    ],
+    "claims_to_verify": [
+      "La comunicación científica actual falla al tratar la literatura principalmente como PDFs estáticos o embeddings.",
+      "Los modelos actuales no logran representar adecuadamente la estructura epistémica (afirmaciones, causalidad, incertidumbre y procedencia).",
+      "El conocimiento científico debe modelarse como un sistema dinámico de interacciones en lugar de una colección de documentos independientes.",
+      "Los avances en modelos fundacionales permiten nuevos paradigmas en la comprensión de la literatura y el razonamiento con recuperación aumentada (RAG)."
+    ],
+    "limitations": [
+      "El texto es un 'position paper', lo que implica una propuesta teórica más que una validación empírica.",
+      "No se detallan los mecanismos técnicos específicos para la implementación de los SWM.",
+      "No se presenta una comparación cuantitativa con los métodos actuales de embeddings o grafos de conocimiento."
+    ],
+    "suggested_angle": "La evolución de la literatura científica de documentos estáticos a sistemas dinámicos de conocimiento estructurado mediante Modelos de Mundo Científicos.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-05T19:32:21.996Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "La comunicación científica actual falla al tratar la literatura principalmente como PDFs estáticos o embeddings.",
+        "searchedAt": "2026-12-05T19:32:01.748Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7160982228",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7160982228",
+            "doi": "https://doi.org/10.5281/zenodo.20159788",
+            "title": "ARQUITECTURA DE UN AGENTE AUTÓNOMO BASADO EN LLM PARA LA FACTURACIÓN ELECTRÓNICA EN ERP",
+            "publicationDate": "2026-03-18",
+            "workType": "dissertation",
+            "authors": [
+              "Araceli Velázquez Gutiérrez"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "Resumen La emisión de comprobantes fiscales digitales (CFDI 4.0) representa un desafío normativo de alto rigor para las microempresas mexicanas, donde la correcta clasificación de productos según los catálogos del SAT es crítica. No obstante, la captura manual genera errores sistemáticos y omisiones que comprometen la integridad fiscal. Esta investigación emplea la metodología de Investigación en Ciencias del Diseño (DSR) para diseñar, implementar y evaluar un agente inteligente autónomo, SCIVBott, integrado a un sistema ERP local en el estado de Michoacán. El artefacto se fundamenta en una arquitectura de Generación Aumentada por Recuperación (RAG) que utiliza el modelo de embeddings mxbai-embed-large-v1 ejecutadolocalmente mediante Ollama, con almacenamiento vectorial en PostgreSQL (pgvector) y orquestación en la plataforma n8n. Los resultados demuestran que esta arquitectura local elimina las alucinaciones críticas observadas en modelos generativos de propósito general. La evaluación experimental reveló que la curación y reducción del espacio vectorial, pasando de 52,517 a menos de 800 registros específicos por giro, permitió identificar que el 42.6% de las clasificaciones manua",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.20159788",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1586483065",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1586483065",
+            "doi": null,
+            "title": "Inteligencia de negocios y automatización en la gestión de puntos y fuerza de ventas en una Empresa de Tecnología",
+            "publicationDate": "2011-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "R. Minuesa Sánchez",
+              "Javier Andrés"
+            ],
+            "source": "Universidad de Chile",
+            "abstract": "El siguiente es un proyecto realizado para Hewlett-Packard Chile, filial de HP Company, la cual vende productos de computación y ofrece servicios y soluciones tecnológicas. La empresa se divide funcionalmente en Imagen e Impresión, Sistemas Personales y Enterprise Business. El presente proyecto abordará las dos primeras áreas. La memoria cubre el campo de Aplicaciones de Inteligencia de Negocios y surge de la necesidad de la empresa de implementar herramientas de gestión para automatizar el control sobre los Puntos de Venta y la Fuerza de Venta a lo largo de Chile. Una herramienta capaz de entregar información útil en la toma de decisiones es fundamental para una empresa de la envergadura y tamaño de HP, la que cuenta con la mayor participación de mercado en el área de la tecnología. El trabajo se compone de un análisis de la situación actual, un levantamiento de los procesos relacionados con la entrega de reportes y un rediseño sobre éstos para que puedan ser implementados en un sistema de información. Los requerimientos y principales necesidades de la empresa son descritos, para posteriormente diseñar e implementar una solución rentable de Inteligencia de Negocios que automatice ",
+            "citedByCount": 12,
+            "url": "https://openalex.org/W1586483065",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7117942726",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7117942726",
+            "doi": null,
+            "title": "Propuesta de un modelo de planeación tecnológica para la Corporación Autónoma Regional del Centro de Antioquia - CORANTIOQUIA",
+            "publicationDate": "2023-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Juan David Arango Franco"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "Este trabajo de grado aborda la planeación tecnológica en entidades públicas y en especial en las Corporaciones Autónomas Regionales (CAR), proponiendo un modelo aplicable a la Corporación Autónoma Regional del Centro de Antioquia (CORANTIOQUIA), teniendo en cuenta los lineamientos definidos por el Gobierno Nacional y sus diferentes entes que imparten orientaciones como el Ministerio de Tecnologías de la Información y las Comunicaciones (MINTIC), el Departamento Nacional de Planeación (DNP), el Ministerio de Medio Ambiente y Desarrollo Sostenible, entre otros. Es pertinente para CORANTIOQUIA, poder contar con un modelo de planeación tecnológica que ayude a orientar sus esfuerzos, teniendo en cuenta que la institución actualmente no tiene un plan de tecnología, que en los años 2016 y 2019 CORANTIOQUIA planificó diferentes Planes Estratégicos en Tecnologías de la Información y las Comunicaciones (PETI), sin embargo, la ejecución de estos proyectos de actualización tecnológica no se llevó a cabo por diferentes razones administrativas, políticas y presupuestales, por tanto, se busca encontrar un modelo que facilite la adopción de un plan tecnológico acorde a las necesidades y particula",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7117942726",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4288975348",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4288975348",
+            "doi": "https://doi.org/10.17075/csp.2019",
+            "title": "Cultura, sentido e política. O(s) sentido(s) da(s) cultura(s) II",
+            "publicationDate": "2019-01-01",
+            "workType": "book",
+            "authors": [
+              "Consello da Cultura Galega",
+              "Ramón Maíz Suárez"
+            ],
+            "source": "Consello da Cultura Galega eBooks",
+            "abstract": "diferentes correntes de pensamento que atenden á significación e ás varias formas de representación da cultura.O volume, por forza, só contén os textos redactados polos diferentes autores e autoras; mais no repositorio do Consello da Cultura Galega están accesibles en aberto non só as gravacións das conferencias senón tamén os debates a que deron lugar, en interacción co público, entre o que se conta un selecto grupo de convidados e convidadas que tiñan acceso previo aos textos e opinión meditada. Este novo volume recolle un debate coral, co contributo de vinte e cinco intelectuais, tan variados coma representativos, que poñen o foco sobre o concepto plural de cultura para nos mostraren con olladas diversas as moitas maneiras de entendela, e as súas implicacións. Reflexionouse sobre Europa en clave de fortaleza coa análise das diferentes formas de valados, fronteiras, exilios e demais movementos migratorios; expuxéronse as múltiples formas de discriminación (sexo, raza, xénero, orientación, capacidades…), articuladas nunha realidade complexa na que cómpre analizar non só os oprimidos senón tamén a súa relación cos grupos opresores; seguindo o ditado da actualidade, prestouse atenci",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.17075/csp.2019",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7166320495",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7166320495",
+            "doi": "https://doi.org/10.35537/10915/196246",
+            "title": "Instrumental en Endodoncia: Clasificación, características y usos",
+            "publicationDate": "2026-01-01",
+            "workType": "book",
+            "authors": [
+              "Georgina Valeria Santangelo",
+              "Martín Lucas Gandara"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "El presente libro de cátedra ofrece al alumno de grado y al odontólogo general una revisión actualizada de los avances en endodoncia manual y rotatoria, proporcionando información práctica y detallada sobre la utilización y las características del instrumental endodóntico. El lector podrá comprender en profundidad cada una de las herramientas, con el objetivo de optimizar la eficacia y la seguridad en los tratamientos endodónticos.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/196246",
+            "primaryField": "Dentistry"
+          },
+          {
+            "recordId": "crossref:10.3916/c08-1997-11",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3916/c08-1997-11",
+            "title": "La comunicación como espacio y el espacio para la comunicación",
+            "publicationDate": "1997-03-01",
+            "workType": "journal-article",
+            "authors": [
+              "Miguel Reyes-Torres"
+            ],
+            "source": "Comunicar",
+            "abstract": "El proceso natural de la comunicación es una forma de relación en que las personas aportan y comparten parte de su esencia. La educación, entendida como un proceso de diálogo en que convergen comunicaciones interpersonales, colectivas y objetivas, se convierte en un espacio comunicativo en el que los medios tienen su marcada influencia. En este artículo se analiza, desde un punto filosófico, la complejidad de la realidad comunicativa y se repara en la importancia de considerar, desde el punto de vista educativo, las implicaciones que tiene el uso de las tecnologías y medios de comunicación en los procesos formativos.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3916/c08-1997-11",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.52203/pangea.v12i1.132",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.52203/pangea.v12i1.132",
+            "title": "La Comunicación Responsable como dimensión de estudio en la literatura científica: estado de la cuestión",
+            "publicationDate": "2022-01-07",
+            "workType": "journal-article",
+            "authors": [
+              "Hilda Gabriela Hernández Flores",
+              "J. Roberto Sánchez Reina",
+              "Ruth Scarlett Robles Avalos"
+            ],
+            "source": "Pangea. Revista de Red Académica Iberoamericana de Comunicación",
+            "abstract": "La comunicación responsable (CR) es un concepto emergente en todos los contextos que implican comunicación pública. A pesar de que el término ha empezado a ser usado cada vez con mayor frecuencia, su conceptualización aún resulta compleja debido a su constante confusión con otras con otras nociones. Este artículo presenta el estado de la cuestión en torno al estudio de la Comunicación Responsable. Se busca con ello contribuir a la construcción de un modelo general y teorías que permitan explorar la comunicación responsable de forma holística. Se realizó una revisión sistemática del concepto en la producción científica entre 2010-2021. Los resultados evidencian la Comunicación Responsable como objeto de estudio presente en distintos ámbitos. Se demuestra también que la producción académica sobre el tema empieza a repuntar a partir de la década de 2010. A pesar de que la investigación académica ha recalcado su importancia, el estudio de prácticas que delineen y fomenten esta perspectiva continúa siendo una tarea pendiente.",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.52203/pangea.v12i1.132",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18225/ci.inf.v53i1.7505",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18225/ci.inf.v53i1.7505",
+            "title": "Innovación en la comunicación científica: el cambio al flujo continuo de la publicación científica en la revista rca",
+            "publicationDate": "2025-03-07",
+            "workType": "journal-article",
+            "authors": [
+              "Priscila Gonçalves Soares",
+              "Gustavo Henrique de Araújo Freire"
+            ],
+            "source": "Ciência da Informação",
+            "abstract": "Las revistas científicas brasileñas enfrentan una serie de desafíos para adaptarse a los cambios en el entorno editorial, como la transición al acceso abierto y el flujo continuo. Este trabajo tiene como objetivo analizar las innovaciones editoriales llevadas a cabo en la Revista Conhecimento em Ação (RCA) de la UFRJ. Metodológicamente, se utiliza una investigación aplicada y exploratoria, con un estudio de caso realizado en la RCA. Los resultados indican que la adopción del flujo continuo ha mejorado los tiempos de evaluación y revisión, además de traer un mayor dinamismo al proceso editorial. Se concluye que la innovación es crucial para la relevancia de las revistas brasileñas en el escenario mundial, y para facilitar la difusión y visibilidad de la investigación.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18225/ci.inf.v53i1.7505",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.7195/ri14.v12i2.723",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7195/ri14.v12i2.723",
+            "title": "El ingenio como clave de éxito en el actual sector de la comunicación corporativa",
+            "publicationDate": "2014-07-01",
+            "workType": "journal-article",
+            "authors": [
+              "Carmen Llorente Barroso"
+            ],
+            "source": "Revista ICONO 14. Revista científica de Comunicación y Tecnologías emergentes",
+            "abstract": "Reseña del libro “How to get your message across: Últimas tendencias creativas y procesos de innovación en campañas de comunicación”",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7195/ri14.v12i2.723",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.56754/0718-4867.2024.3527",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.56754/0718-4867.2024.3527",
+            "title": "La comunicación en/de la investigación social: una revisión de la literatura científica iberoamericana reciente",
+            "publicationDate": "2024-04-15",
+            "workType": "journal-article",
+            "authors": [
+              "Daniela Bruno",
+              "Verónica Becerro",
+              "Flavia Demonte"
+            ],
+            "source": "Perspectivas de la comunicación",
+            "abstract": "Introducción: En la actualidad, entre los múltiples debates asociados a la tecnociencia se encuentra la preocupación por el rol de la comunicación y la tecnología en un contexto cultural, científico y tecnológico caracterizado por la renovación de las instituciones sociales involucradas en la ciencia. Objetivos: Explorar la función de la comunicación en los nuevos contextos, reconstruyendo modelos y racionalidades imperantes. Metodología: Realizamos una revisión de la literatura sobre investigaciones recientes realizadas en países iberoamericanos. Resultados: La comunicación de la ciencia está siendo paulatinamente integrada a la labor esperable de los/las investigadores, aunque el modelo de comunicación imperante es todavía difusionista. Discusión: Si bien se reconocen las potencialidades de las redes sociales, se advierte un déficit formativo en el desarrollo de estas competencias, un desaprovechamiento de las mismas y un énfasis en la comunicación entre especialistas, todo ello coadyuvado por las lógicas de productividad del trabajo científico. Conclusiones: Son necesarias discusiones sobre la ciencia y la tecnología para repensar el modelo de comunicación imperante y abogar por",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.56754/0718-4867.2024.3527",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Los modelos actuales no logran representar adecuadamente la estructura epistémica (afirmaciones, causalidad, incertidumbre y procedencia).",
+        "searchedAt": "2026-12-05T19:32:04.535Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4404231486",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4404231486",
+            "doi": "https://doi.org/10.33064/uaa/978-607-8972-61-6",
+            "title": "La medicina en vivo. Cuestiones filosóficas sobre la salud y la enfermedad",
+            "publicationDate": "2024-11-11",
+            "workType": "book",
+            "authors": [
+              "Mario Gensollen",
+              "José Alejandro Mosqueda Esparza",
+              "Alger Sans Pinillos",
+              "José Luis Quintanar Stephano",
+              "Anna Estany",
+              "Jorge Pablo Oseguera Gamba",
+              "María Leonor Tobar Bohórquez",
+              "Ximena Andrea González-Grandón"
+            ],
+            "source": "Universidad Autónoma de Aguascalientes eBooks",
+            "abstract": "En las últimas décadas, las sociedades de cualquier parte del mundo han mostrado una madurez significativa en cuanto a la conciencia del valor de la vida en cualquiera de sus manifestaciones. Sin embargo, las diferentes conductas que nos acercan a dicha conciencia se pueden orientar a un bien común a través de la reflexión, nos aproximan a lo más íntimo de nuestra propia y casi exclusiva naturaleza, el humanismo. Las reflexiones que nos brinda este libro, La medicina en vivo. Cuestiones filosóficas sobre la salud y la enfermedad, son una señal de madurez social que se dirige a uno de los factores clave donde el analista puede ser objeto de su propia experiencia. Favorecer la vida ya sea en su concepción, preservación o en su calidad, son competencia de principios que pueden ser arropados desde la perspectiva de la ética. El binomio salud-enfermedad está íntimamente ligado a la toma de decisiones donde lo correcto o lo incorrecto son conceptos que se vuelcan hacia lo tangible, pero que en ciertas condiciones los límites son muy sutiles y que por tanto son necesario fortalecerlos y definirlos. El análisis profundo presentado en los 13 capítulos que comprende este libro ayuda a defini",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.33064/uaa/978-607-8972-61-6",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7239418176",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7239418176",
+            "doi": "https://doi.org/10.70577/x0rfnk72",
+            "title": "Epistemologías emergentes ante la transformación de la ciencia contemporánea",
+            "publicationDate": "2026-11-24",
+            "workType": "book",
+            "authors": [
+              "Karina Marisol Pillajo Pila",
+              "Rodolfo Marlon Mina Angulo",
+              "Edisson Santiago Palate Labre",
+              "Julio Alfredo Castillo Guillin",
+              "Ronald Alberto Contento Castillo",
+              "Pedro Luis Jacome–Estrella"
+            ],
+            "source": null,
+            "abstract": "Epistemologías emergentes ante la transformación de la ciencia contemporánea examina los principales cambios que están redefiniendo la manera de producir, validar, comunicar y comprender el conocimiento científico. La obra parte de la revisión de conceptos clásicos como objetividad, racionalidad, verdad, neutralidad y evidencia, para mostrar su desplazamiento hacia perspectivas que reconocen incertidumbre, complejidad, pluralidad y carácter situado de la investigación. A lo largo de seis capítulos se analizan las nuevas formas de producción y validación del saber, la ciencia abierta, la reproducibilidad, la transparencia, la colaboración y la participación ciudadana; así como la integración disciplinar, la transdisciplinariedad, los campos híbridos y el diálogo entre saberes científicos, locales y tradicionales. La obra también aborda el impacto de la digitalización, la inteligencia artificial, el big data, la automatización, los algoritmos y las plataformas digitales sobre la práctica científica. Asimismo, se examinan la reconfiguración de la autoridad científica, la confianza pública, la desinformación y las nuevas relaciones entre ciencia y sociedad. El recorrido culmina con las",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.70577/x0rfnk72",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7233639058",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7233639058",
+            "doi": null,
+            "title": "Economías para la transformación y la sostenibilidad de la vida. Economías sociales, solidarias y populares",
+            "publicationDate": "2023-01-01",
+            "workType": "book",
+            "authors": [
+              "Paula Arzadun",
+              "Rodolfo Pastore",
+              "De Fino, Emanuel, editor"
+            ],
+            "source": "TEC repository (Technological Institute of Costa Rica)",
+            "abstract": "Instituto Tecnológico de Costa Rica. Escuela de Administración de Empresas, 2023",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7233639058",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1902960892",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1902960892",
+            "doi": null,
+            "title": "Sin garantías: trayectorias y problemáticas en estudios culturales",
+            "publicationDate": "2010-01-01",
+            "workType": "book",
+            "authors": [
+              "Stuart Hall"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "Incluye artículos publicados durante varias décadas por Stuart Hall, que hacen referencia a la historia y característica de los estudios culturales y a la teoría política y cultural contemporánea. Contribuye a renovar el pensamiento teórico pero también a complejizarlo desde algunos de sus postulados básicos: la crítica al eurocentrismo, la radical opción transdisciplinaria, la profunda posición deconstrutivista, la apuesta por un pensamiento complejo y la necesidad de terminar posicionándose “sin garantías” ante lo que sucede.",
+            "citedByCount": 364,
+            "url": "https://openalex.org/W1902960892",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2575684214",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2575684214",
+            "doi": null,
+            "title": "Análisis discursivo de los titulares de prensa sobre la inmigración marroquí (2007-2013)",
+            "publicationDate": "2016-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Iman Chaoudri"
+            ],
+            "source": "RUA, Repositorio Institucional de la Universidad de Alicante (Universidad de Alicante)",
+            "abstract": "Esta tesis nace con la intención de buscar entre los titulares de la prensa española sobre la inmigración marroquí un común denominador que nos permita caracterizar y definir en un marco general el discurso periodístico que predomina en la prensa. También de forma más profunda se buscarán los aspectos pragmalingüísticos con los que se construye cada uno de los titulares de nuestro corpus. Para seguir una metodología de análisis hemos hecho uso de estudios previos, así como de la clasificación de titulares establecida por Teun Van Dijk en 1999, que nos permitirá hacer una catalogación adecuada para nuestro posterior análisis global. También hacemos uso de múltiples recursos para un análisis más profundo, los cuales están explicados en el correspondiente apartado de la tesis. Tras realizar todo el análisis tenemos datos suficientes para catalogar cada uno de los diferentes diarios según el tipo de discurso que predomina y del que hacen uso en sus titulares. Con ello podemos predecir con bastante exactitud futuras líneas de discurso en este aspecto. También encontramos una categoría que sale de lo establecido y que vemos importante destacar por su discurso más humano y en concordia co",
+            "citedByCount": 4,
+            "url": "https://openalex.org/W2575684214",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.83910/explicum.662fac68",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.83910/explicum.662fac68",
+            "title": "Más allá del Softmax: la hiper-verdad neutrosófica y la incertidumbre de los modelos de lenguaje",
+            "publicationDate": "2026-10-27",
+            "workType": "posted-content",
+            "authors": [],
+            "source": null,
+            "abstract": "Descubre cómo los modelos de lenguaje pueden expresar más de lo que la lógica probabilística tradicional permite. En un experimento reciente, al permitir a los modelos declarar verdad, indeterminación y falsedad por separado, se observó un fenómeno llamado hiper-verdad. Este enfoque, basado en la lógica neutrosófica, desafía el colapso de incertidumbre que provoca la capa Softmax tradicional. Analizamos los resultados de 300 llamadas a modelos de OpenAI y cómo este método podría redefinir el manejo de la incertidumbre en inteligencia artificial.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.83910/explicum.662fac68",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uama.6743.9466",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uama.6743.9466",
+            "title": "Evaluación de la respuesta estructural considerando la incertidumbre en los parámetros del suelo en los efectos de interacción dinámica suelo estructura",
+            "publicationDate": "2023-03-07",
+            "workType": "dissertation",
+            "authors": [
+              "Sergio Rodríguez Magaña"
+            ],
+            "source": null,
+            "abstract": "Expressions to estimate the magnitude of the interval in which the change in the design spectrum ordinate fluctuate are proposed, considering the effects of inertial interaction due to the uncertainty in the dynamic properties of soil. These properties are obtained from cone penetration test (CPT) and geophysical test for the clays of the Valley of Mexico, with soil periods between 1.64 and 1.9 seconds. The influence of the variability on the dynamic properties of the site, necessary for the application of the Complementary Technical Standards of Mexico City for seismic design (NTC-DS, 2020), is assessed. The properties that have the greatest influence on the interaction factor are characterized by means of probability plots. These expressions are proposed to consider the uncertainty in the shear wave velocity (Vs) and are a function of the slenderness (He/Rh), soil layer thickness (Hs/Rh) and depth foundation (D/Rh) ratios, these take into account the branch of the design spectrum in which reinforced concrete, and steel structural systems are found, considering fixed-base.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uama.6743.9466",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.6035/14021.2017.135365",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.6035/14021.2017.135365",
+            "title": "Modelos de comunicación actuales. Análisis de los Premios a la Eficacia (2010-2015)",
+            "publicationDate": "2020-02-05",
+            "workType": "dissertation",
+            "authors": [
+              "Pablo Vázquez Cagiao"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.6035/14021.2017.135365",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.47470",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.47470",
+            "title": "Reducción de la incertidumbre de los modelos de distribución de especies con datos ecológicos y paleoecológicos.",
+            "publicationDate": "2017-08-30",
+            "workType": "dissertation",
+            "authors": [
+              "Elena Moreno Amat"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.47470",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.30827/acfs.v40i0.886",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.30827/acfs.v40i0.886",
+            "title": "LA ESTRUCTURA FILOSÓFICA DE LOS MODELOS PROCEDIMENTALISTAS DE JUSTICIA: LOS MODELOS DE ‘ÉTICA DISCURSIVA’ DE JÜRGEN HABERMAS Y DE KARL-OTTO APEL",
+            "publicationDate": "2006-12-05",
+            "workType": "journal-article",
+            "authors": [
+              "Juan Antonio Gómez García"
+            ],
+            "source": "Anales de la Cátedra Francisco Suárez",
+            "abstract": "Este trabajo trata de explicitar la comunidad estructural que, desde el punto de vista filosófico propio de una hermenéutica deudora del método de análisis de las estructuras de pensamiento desarrollado por André de Muralt, existe entre los modelos de ética discursiva de fundamentación y explicación de lo político (específicamente de lo justo), expresados en las posturas teóricas de Jürgen Habermas y de Karl-Otto Apel, y los modelos iusnaturalistas modernos. En última instancia, se pretende poner de manifiesto el estrecho vínculo filosófico existente entre ambos, con el objeto de clarificar la discusión filosófico-política y jurídica actual, donde estos modelos tienen una pujanza especial, para constatar finalmente que se trata de variaciones (más o menos sofisticadas) sobre un mismo tema, ya explicitado en la Modernidad.",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.30827/acfs.v40i0.886",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El conocimiento científico debe modelarse como un sistema dinámico de interacciones en lugar de una colección de documentos independientes.",
+        "searchedAt": "2026-12-05T19:32:11.654Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7172217231",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7172217231",
+            "doi": "https://doi.org/10.5281/zenodo.21763107",
+            "title": "Tratado de Ingeniería para un Motor Universal de Descubrimiento Científico Autónomo",
+            "publicationDate": "2026-08-02",
+            "workType": "article",
+            "authors": [
+              "Fermin Ulaneo"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "Resumen La Ingeniería del Descubrimiento Científico Autónomo se define como la disciplina que estudia el diseño, análisis, validación e implementación de arquitecturas capaces de producir conocimiento científico nuevo mediante procesos integrados de representación formal del conocimiento, razonamiento lógico, inferencia matemática, simulación física, experimentación automatizada, aprendizaje continuo y validación epistemológica. Su objeto de estudio no es la inteligencia artificial, sino el proceso de producción de conocimiento científico verificable. Su unidad fundamental no es el algoritmo. Es el ciclo epistemológico completo. Su variable de interés no es la precisión. Es el incremento verificable del conocimiento humano. Palabras clave Ingeniería del Descubrimiento Científico Epistemología Computacional Arquitecturas Cognitivas Razonamiento Científico Conocimiento Formal Ingeniería Cognitiva Descubrimiento Automatizado Experimentación Autónoma Laboratorios Inteligentes Gemelos Digitales Representación del Conocimiento Grafos Científicos Inferencia Bayesiana Teoría de la Validación Optimización Científica Metaaprendizaje IA Científica Computación Científica Simulación Multiescala",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.21763107",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2126092243",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2126092243",
+            "doi": null,
+            "title": "Modelos de administración de redes heterogéneas de computadores: sistema de regeneración de nodos de red",
+            "publicationDate": "2001-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Francisco Maciá Pérez"
+            ],
+            "source": "RUA, Repositorio Institucional de la Universidad de Alicante (Universidad de Alicante)",
+            "abstract": "En esta tesis realizamos un estudio detallado sobre los problemas de administracion de sistemas informaticos y redes de computadores, centrandonos fundamentalmente en la regeneracion autonoma de dichos sistemas, con independencia de su naturaleza y de la de sus componentes, Todo ello mediante la obtencion de un sistema de regeneracion de nodos de red -lo que hemos convenido en denominar NRS- que se cumpla una serie de requisitos encaminados a conseguir un sistema que pueda adaptarse a configuraciones muy variadas. Hemos dividido el trabajo en cinco areas fundamentales: * Una revision del estado del arte sobre aspectos referentes a la gestion de sistemas informaticos y redes de comunicaciones. * Especificacion de un modelos de servicios de red generico que permite la integracion de los distintos servicios y aplicaciones y la gestion de las tecnologias que los sustentan. * El propio sistema de regeneracion de nodos, planteado como un sevicio mas, integrado en el modelo de gestion anterior. * Un sistema hardware/software acelerador de la plataforma propuesta. Se presenta un dispositivo fisico especifico capaza de albergar una version embebida de esa plataforma. * Un estudio sobre dive",
+            "citedByCount": 13,
+            "url": "https://openalex.org/W2126092243",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1486332718",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1486332718",
+            "doi": "https://doi.org/10.4995/thesis/10251/3442",
+            "title": "Propuesta de una arquitectura tolerante a fallos basada en agentes inteligentes para el control de un robot móvil",
+            "publicationDate": "2007-11-28",
+            "workType": "dissertation",
+            "authors": [
+              "Maria Guadalupe Alexandres García"
+            ],
+            "source": "RiuNet (Universitat Politècnica de València)",
+            "abstract": "Este trabajo se centra en tolerar los fallos a nivel hardware y software en el sistema de control de un robot móvil, de tal manera que la supervisión, detección y recuperación de fallos se implementa independientemente al sistema de control y la plataforma en la que se desarrolla el robot. Esto se logra mediante el diseño de una arquitectura tolerante a fallos implementada con un Sistema Multiagente (MAS). Este sistema lo integran un grupo de agentes encargados de la detección y diagnóstico de fallos. La arquitectura tolerante a fallos está integrada por dos tipos de agentes principalmente los que se encargan de detectar y recuperar fallos a nivel de software (tareas) y los encargados de tolerar los fallos a nivel hardware (sensores, actuadores, memorias, controladores de red, microcontroladores, etc.). Estos agentes tolerantes a fallos ejecutan los mecanismos tolerantes a fallos de una manera muy simple haciendo acopio de una de sus características que es la intercomunicación y cooperación entre ellos, pudiendo así: detectar, aislar, reconfigurar y tratar de recuperar a un componente ante fallos (a nivel hardware y software) que se presenten durante el funcionamiento de robot. Par",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.4995/thesis/10251/3442",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4417340148",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4417340148",
+            "doi": "https://doi.org/10.54188/pcae/3",
+            "title": "La emoción: El eslabón ante el reto de la educación universal en el sistema media superior de la Universidad de Guadalajara",
+            "publicationDate": "2025-01-01",
+            "workType": "book-chapter",
+            "authors": [
+              "Sandra Elizabeth Cobián Pozos"
+            ],
+            "source": "El Colegio de Morelos eBooks",
+            "abstract": "¿Cómo enseñar sistemas dinámicos? ¿Qué aspectos se deben tomar en cuenta para la enseñanza de la lengua, la literatura y las matemáticas? ¿La emoción ayuda a fomentar la inclusión en el aula? ¿Qué lecturas se pueden fomentar a las infancias en condición de vulnerabilidad? ¿Las fake news ayudan a desarrollar el pensamiento crítico? ¿Pedagogía o andragogía? ¿Cuál es la función del docente en la enseñanza aprendizaje a nivel superior actualmente? ¿De políticas públicas a prácticas pedagógicas feministas? ¿Qué son las pedagogías activas? Estas preguntas reflejan el contenido de este libro, en el que se exponen diversas reflexiones acerca de la educación actual, como las políticas públicas, la filosofía, la cognición, la etnología, la tecnología, la enseñanza y la pedagogía. Cada capítulo no solo abona a la investigación sobre uno de los temas de urgencia global como lo es la calidad educativa, considerada uno de los Objetivos de Desarrollo Sostenible de la agenda 2030, sino que además propone acercamientos, resultados, experiencias pedagógicas y de enseñanza diversas en pro de una educación alternativa, nueva y actual, tanto en el nivel básico como en el medio superior y superior.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.54188/pcae/3",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2990116046",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2990116046",
+            "doi": null,
+            "title": "Optimización de la tasa de producción de un proceso de fabricación de una empresa maderera mediante simulación de eventos discretos",
+            "publicationDate": "2018-07-01",
+            "workType": "dissertation",
+            "authors": [
+              "Tutor Roca",
+              "Santiago José"
+            ],
+            "source": "RUC (Universidade Da Coruña)",
+            "abstract": "Resumen: En el presente trabajo se lleva a cabo el estudio y la simulación de un proceso de fabricación de una empresa maderera mediante simulación de eventos discretos (DES). Para ello y, en primer lugar, se ha diseñado el diagrama de flujo correspondiente al proceso de fabricación. A continuación, se ha realizado una recopilación de los diversos datos y parámetros que caracterizan el sistema, introduciéndolos posteriormente en un software de simulación de eventos discretos, ExtendSim. Una vez implementado el modelo en dicho programa, se desarrollan y se estudian los distintos escenarios para determinar cuál de ellos es más productivo además de detectar y aliviar los cuellos de botella del proceso, aumentando, por tanto, la productividad final. Por último, para la consecución de tal fin, se han efectuado experimentaciones con los diferentes modelos obtenidos, así como un análisis de los resultados de los mismos. Se trata de un caso real en colaboración con la empresa Asimov Efficiency S.L.",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2990116046",
+            "primaryField": "Decision Sciences"
+          },
+          {
+            "recordId": "crossref:10.4995/thesis/10251/35191",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/thesis/10251/35191",
+            "title": "Desarrollo de un Modelo Dinámico Reducido de un Sistema de Refrigeración Industrial basado en el Ciclo de Compresión de Vapor",
+            "publicationDate": "2015-09-24",
+            "workType": "dissertation",
+            "authors": [
+              "VÍCTOR MILIÁN SÁNCHEZ"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.4995/thesis/10251/35191",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.28998/rexd.v22.18176",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.28998/rexd.v22.18176",
+            "title": "GESTÃO DO CONHECIMENTO CIENTÍFICO NO SISTEMA PENITENCIÁRIO DE ALAGOAS: UMA PROPOSTA DE OBSERVATÓRIO DE POLÍTICAS PENAIS",
+            "publicationDate": "2025-08-29",
+            "workType": "journal-article",
+            "authors": [
+              "FABIANA MARIA SANTOS PROCÓPIO",
+              "ANDREW BEHEREGARAI FINGER"
+            ],
+            "source": "REVISTA ELETRÔNICA EXTENSÃO EM DEBATE",
+            "abstract": "O objetivo deste estudo consiste em propor um modelo de observatório para gestão do conhecimento proveniente de pesquisas científicas desenvolvidas no sistema penitenciário, a ser implantado em uma escola de administração penitenciária, sendo, porém, aplicável a organizações similares. Para tanto, foi realizada uma pesquisa descritiva, de abordagem qualitativa, com método de estudo de caso, levantamento bibliográfico e documental. Os resultados indicam que o modelo de Observatório Científico proposto por Farias e Maia (2020) pode ser aplicado na administração penitenciária, tornando-se uma estratégia, técnica e política, apta a contribuir de forma significativa para a GC de evidências científicas e, também, aproximação com as IES e popularização da ciência, atuando como balizador na efetivação das políticas públicas penais.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.28998/rexd.v22.18176",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.28993",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.28993",
+            "title": "Desarrollo de un sistema basado en el conocimiento para la definición de líneas de montaje aeronáuticas en la fase conceptual : Aplicación a una aeroestructura aeronáutica",
+            "publicationDate": "2022-10-10",
+            "workType": "dissertation",
+            "authors": [
+              "Fernando Más Morate"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.28993",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.140417",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.140417",
+            "title": "La reflexión docente como estrategia para adquirir conocimiento práctico: interacciones de supervisión en el Prácticum",
+            "publicationDate": "2019-12-13",
+            "workType": "dissertation",
+            "authors": [
+              "Raquel Gómez Sánchez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.140417",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.3145/epi.2007.nov.09",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3145/epi.2007.nov.09",
+            "title": "Aplicación de un nuevo sistema de indización en una colección de recursos especializados en ciencias de la educación",
+            "publicationDate": "2007-01-01",
+            "workType": "journal-article",
+            "authors": [
+              "Mariòngels Granados",
+              "Anna Nicolau"
+            ],
+            "source": "El Profesional de la Informacion",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.3145/epi.2007.nov.09",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "1214bee6fac562ec6db3",
+    "slug": "hacia-los-modelos-de-mundo-cientificos-propuesta-para-una-comunicacion-e",
+    "title": "Hacia los Modelos de Mundo Científicos: Propuesta para una Comunicación Epistémica Dinámica",
+    "excerpt": "Un análisis sobre la propuesta de transicionar de documentos PDF estáticos hacia sistemas de Modelos de Mundo Científicos (SWM) para capturar la estructura del conocimiento.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-06T02:12:20.355Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Limitaciones del paradigma de documentos estáticos",
+        "paragraphs": [
+          "El documento identifica una deficiencia fundamental en la gestión actual de la literatura científica: el tratamiento de la información como una colección de archivos PDF estáticos o simples representaciones vectoriales (embeddings). Según el autor, este enfoque actual no logra capturar la estructura epistémica subyacente de la ciencia. Al centrarse en el documento como unidad aislada, se omiten elementos críticos como las dependencias causales, la incertidumbre inherente a los hallazgos y la procedencia de la información, lo que impide una comprensión profunda de la red de conocimiento."
+        ]
+      },
+      {
+        "heading": "La propuesta de los Modelos de Mundo Científicos (SWM)",
+        "paragraphs": [
+          "Frente a las limitaciones detectadas, el trabajo propone una transición hacia los Modelos de Mundo Científicos (SWM). Esta propuesta sugiere que el conocimiento científico no debe entenderse como un conjunto de documentos independientes, sino como un sistema dinámico y evolutivo de afirmaciones y evidencias que interactúan entre sí. El objetivo de implementar un SWM es permitir que la comunicación científica pase de ser un artefacto estático a un modelo capaz de representar de forma estructurada y legible por máquinas la complejidad de las interacciones científicas."
+        ]
+      },
+      {
+        "heading": "Contexto tecnológico y convergencia de modelos",
+        "paragraphs": [
+          "La propuesta se sitúa en un contexto de avances significativos en modelos fundacionales, los cuales han mejorado la capacidad de los sistemas de aprendizaje automático para procesar y generar texto científico. El artículo señala que existe una demanda creciente de representaciones estructuradas, reflejada en el uso de grafos de conocimiento y ontologías. Sin embargo, el texto subraya que, a pesar de estas herramientas, la transición hacia un modelo de mundo sigue siendo una necesidad para alcanzar nuevos paradigmas en la inteligencia artificial aplicada a la ciencia y al razonamiento aumentado por recuperación."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El artículo plantea la hipótesis de que la comunicación científica debe evolucionar hacia los SWM para hacer explícito el conocimiento implícito. Si bien reconoce el potencial de los modelos fundacionales y los grafos de conocimiento, advierte que el modelo actual basado en PDFs es insuficiente para representar la estructura causal y la incertidumbre de la ciencia."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Scholarly Communication Should Employ World Models to Make Implicit Knowledge Explicit",
+        "url": "https://arxiv.org/abs/2612.04593"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

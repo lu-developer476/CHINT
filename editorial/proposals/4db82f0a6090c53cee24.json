@@ -1,0 +1,450 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "4db82f0a6090c53cee24",
+  "createdAt": "2026-12-06T02:12:02.846Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.04590",
+    "publishedAt": "2026-12-04T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio investiga la trazabilidad en el Model Context Protocol (MCP) para determinar el origen exacto de las respuestas de las herramientas. Los autores distinguen entre la solicitud que inicia el trabajo, la llamada que lo ejecuta y las solicitudes que reciben el resultado. Mediante la comparación de registros de aplicaciones MCP con datos independientes de llamadas a herramientas, aperturas de archivos y escrituras en caché, el estudio evalúa qué sistemas de rastreo pueden identificar si una respuesta proviene de una lectura directa, de un trabajo compartido o de un resultado cacheado. Los resultados muestran que el rastreo nativo y las referencias de productor pueden recuperar la delegación y el historial de escritura.",
+    "research_questions": [
+      "¿Cómo pueden los sistemas de auditoría distinguir entre una lectura directa de un archivo, el uso de trabajo compartido o la recuperación de un resultado cacheado en aplicaciones MCP?",
+      "¿Qué capacidad tienen las herramientas de rastreo nativas y las aplicaciones MCP para reconstruir la procedencia de una respuesta?",
+      "¿Qué registros específicos permiten identificar la delegación de tareas y el historial de escritura en la caché?"
+    ],
+    "claims_to_verify": [
+      "El rastreo nativo puede recuperar la delegación de tareas si se conservan los spans requeridos.",
+      "Una bandera de caché estándar puede distinguir hits posteriores pero agrupa a los llamantes que comparten trabajo pendiente.",
+      "Las referencias de productor proporcionadas por la aplicación sobreviven al camino de caché nativo en ejecuciones de FastMCP.",
+      "El historial de escritura completo permite identificar los llenados de caché probados."
+    ],
+    "limitations": [
+      "El estudio se basa en diez ejecuciones de FastMCP para ciertas mediciones.",
+      "La capacidad de respuesta depende de la retención de spans específicos en el rastreo nativo.",
+      "No se trata la falta de información como una operación fallida o no autorizada, lo que limita la interpretación de la seguridad."
+    ],
+    "suggested_angle": "Análisis de la capacidad de auditoría y trazabilidad de la procedencia de datos en arquitectos de herramientas bajo el protocolo MCP.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-05T11:41:41.048Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "El rastreo nativo puede recuperar la delegación de tareas si se conservan los spans requeridos.",
+        "searchedAt": "2026-12-05T11:41:05.737Z",
+        "resultCount": 6,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 1
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7215634255",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7215634255",
+            "doi": null,
+            "title": "SueñoAncestral. Obra Enrique Vergara Montero. Museo de Arqueología, Antropología e Historia, Universidad Nacional de Trujillo, Perú",
+            "publicationDate": "2021-08-14",
+            "workType": "article",
+            "authors": [
+              "Yanina Aguilar",
+              "Silvia Cornero",
+              "María Teresita de Haro",
+              "María Laura Gili",
+              "Ariel Ponce",
+              "Claudia P. Varela",
+              "César Gálvez Mora",
+              "Alicia Lodeserto"
+            ],
+            "source": "ANTI",
+            "abstract": "La diversidad temática casi siempre se corresponde con la de la realidad misma. Los trabajos que integran este volumen de ANTI fueron expuestos en el XIV Coloquio Binacional Argentino Peruano, celebrado en Buenos Aires en 2019. De su lectura puede extraerse tanto conocimientos como conceptos pero antes que nada una construcción epistémica rigurosa en torno a estudios de orientación latinoamericana tanto en el pasado como en el presente. Los autores muestran inspiración en problemas relacionados con la estructura social, los procesos históricos, la cultura y el museo. Ana RocchiettiDirectora - Editora",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7215634255",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "crossref:10.51987/evidencia.v18i2.6310",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.51987/evidencia.v18i2.6310",
+            "title": "Rastreo de cáncer de ovario: se reafirma la recomendación de la fuerza de tareas de los EE.UU.",
+            "publicationDate": "2015-07-01",
+            "workType": "journal-article",
+            "authors": [
+              "Gloria Salvo"
+            ],
+            "source": "Evidencia, actualizacion en la práctica ambulatoria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.51987/evidencia.v18i2.6310",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvqmp2nn.31",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvqmp2nn.31",
+            "title": "TRES RETRATOS QUE SE “CONSERVAN” EN EL CONVENTO DE TLATELOLCO TRES RETRATOS QUE SE “CONSERVAN” EN EL CONVENTO DE TLATELOLCO",
+            "publicationDate": "2018-08-27",
+            "workType": "book-chapter",
+            "authors": [
+              "Robert H. Barlow",
+              "Robert H. Barlow"
+            ],
+            "source": "Tlatelolco a través de los tiempos",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctvqmp2nn.31",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.nsnyda65d",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.nsnyda65d",
+            "title": "¿Cómo se puede saber la apariencia de los dinosaurios si solo tenemos sus huesos?",
+            "publicationDate": "2025-07-17",
+            "workType": "posted-content",
+            "authors": [
+              "Xabier Suberbiola"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.nsnyda65d",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.51987/evidencia.v13i1.5762",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.51987/evidencia.v13i1.5762",
+            "title": "Recomendaciones 2009 para el rastreo del cáncer de mama de la fuerza de tareas preventiva de los EE.UU.",
+            "publicationDate": "2010-04-01",
+            "workType": "journal-article",
+            "authors": [
+              "Agustin Ciapponi",
+              "Yamila De Vas"
+            ],
+            "source": "Evidencia, actualizacion en la práctica ambulatoria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.51987/evidencia.v13i1.5762",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.37767/2683-8761(2024)001",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.37767/2683-8761(2024)001",
+            "title": "La ley \"bases\" y el agravamiento de la indemnización de los despidos discriminatorios, si se paga un poco más se puede discriminar",
+            "publicationDate": "2024-10-28",
+            "workType": "journal-article",
+            "authors": [
+              "Ricardo Francisco Seco"
+            ],
+            "source": "Revista de Estudio de Derecho Laboral y Derecho Procesal Laboral │Universidad Blas Pascal",
+            "abstract": "Sumario I.-Introducción. II.-Lo que se entiende por discriminación. III.-Derecho a no ser discriminado. IV.-Concepto de despido discriminatorio. V.-Carga de la prueba en los despidos discriminatorios. VI.-Agravamiento indemnizatorio en caso de despido discriminatorio en el DNU N°70/2023. VII.- Ley de Bases y Puntos de Partida para la Libertad de los Argentinos, ley 27.742 (B.O.,8/7/2024). VIII.- Conclusión.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.37767/2683-8761(2024)001",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Una bandera de caché estándar puede distinguir hits posteriores pero agrupa a los llamantes que comparten trabajo pendiente.",
+        "searchedAt": "2026-12-05T11:41:34.226Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.18235/0011902",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18235/0011902",
+            "title": "El estado que rinde: reflexiones sobre una idea a la que le ha llegado la hora pero cuya implantación aun está pendiente",
+            "publicationDate": "2003-12-11",
+            "workType": "report",
+            "authors": [
+              "Allen Schick"
+            ],
+            "source": null,
+            "abstract": "El Estado-nación contemporáneo existe para rendir, proporcionando servicios a los ciudadanos. El grado en que el Estado rinde influencia el bienestar económico y social de los ciudadanos, su posición en las elecciones, los programas y el comportamiento de políticos y funcionarios y las relaciones entre gobernantes y gobernados.",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.18235/0011902",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.3145/epi.2017.nov.02",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3145/epi.2017.nov.02",
+            "title": "Visualización de datos: una imagen puede valer más que mil números, pero no siempre más que mil palabras",
+            "publicationDate": "2017-11-12",
+            "workType": "journal-article",
+            "authors": [
+              "Alberto Cairo"
+            ],
+            "source": "El Profesional de la Información",
+            "abstract": "",
+            "citedByCount": 11,
+            "url": "https://doi.org/10.3145/epi.2017.nov.02",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.e7tapper9",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.e7tapper9",
+            "title": "¿Puede una discusión en el trabajo mejorar la creatividad de los equipos?",
+            "publicationDate": "2025-03-06",
+            "workType": "posted-content",
+            "authors": [
+              "Brad Harris"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.e7tapper9",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.31663463.29",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.31663463.29",
+            "title": "LOS MÚSICOS DE LA BANDERA",
+            "publicationDate": "2025-04-12",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La Melilla que yo viví",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.31663463.29",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.29043/cesmeca.rep.665",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.29043/cesmeca.rep.665",
+            "title": "Pero me gusta lo bueno. Una lectura ética de los corridos que hablan del narcotráfico y de los narcotraficantes",
+            "publicationDate": "2008",
+            "workType": "book",
+            "authors": [
+              "María Luisa De la Garza Chávez"
+            ],
+            "source": null,
+            "abstract": "Pero me gusta lo bueno. Una lectura ética de los corridos que hablan del narcotráfico y de los narcotraficantes es una obra que analiza las representaciones sociales que ponen en circulación los corridos que tienen por tema el mundo del narcotráfico, desde los que denuncian la complicidad y la corrupción de las autoridades mexicanas y estadounidenses, hasta los que enaltecen abiertamente a los narcotraficantes.",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.29043/cesmeca.rep.665",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Las referencias de productor proporcionadas por la aplicación sobreviven al camino de caché nativo en ejecuciones de FastMCP.",
+        "searchedAt": "2026-12-05T11:41:37.056Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.62659/se2500401",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.62659/se2500401",
+            "title": "Conclusiones del Seminario La Ley por el Derecho a la Vivienda. Tratamiento de las Cuestiones Procesales y Materiales en Arrendamientos, Ocupación y Ejecuciones Hipotecarias. Madrid del 22 al 24 de octubre de 2025",
+            "publicationDate": "2025",
+            "workType": "book-part",
+            "authors": [],
+            "source": "La ley por el derecho a la vivienda. Tratamiento de las cuestiones procesales y materiales en arrendamientos, ocupación y ejecuciones hipotecarias",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.62659/se2500401",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv13vdgfx.9",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv13vdgfx.9",
+            "title": "EL CAMINO HACIA LA DESCENTRALIZACIÓN DE LA APLICACIÓN DE LA NORMATIVA ANTITRUST",
+            "publicationDate": "2014-09-15",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Public Enforcement y descentralización en la aplicación de las normas de libre competencia en la Comunidad Europea y en España",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv13vdgfx.9",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.62659/cf1804602",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.62659/cf1804602",
+            "title": "Aplicación práctica del protocolo de actuación frente al acoso sexual, al acoso por razón de sexo, al acoso discriminatorio y frente a todas las formas de acoso y violencia en la carrera judicial: Conclusiones",
+            "publicationDate": "2019",
+            "workType": "book-part",
+            "authors": [],
+            "source": "Aplicación práctica del protocolo de actuación frente al acoso sexual, al acoso por razón de sexo, al acoso discriminatorio y frente a todas las formas de acoso y violencia en la carrera judicial",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.62659/cf1804602",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24215/27187470e025",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24215/27187470e025",
+            "title": "Voyant Tools en su aplicación al estudio de las novelas de Rosalía de Castro (1859-1881)",
+            "publicationDate": "2021-12-15",
+            "workType": "journal-article",
+            "authors": [
+              "Laura Camino Plaza"
+            ],
+            "source": "Publicaciones de la Asociación Argentina de Humanidades Digitales",
+            "abstract": "Voyant Tools es una herramienta muy útil en el estudio distante de textos literarios, que permite realizar de manera simultánea análisis interpretativos refinados, recuentos cuantitativos y visualizaciones. En este trabajo se mostrarán algunas de estas funcionalidades tomando como campo de pruebas la producción narrativa de Rosalía de Castro (1837-1885), una figura icónica de la cultura gallega y una de las autoras más influyentes de la España decimonónica.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24215/27187470e025",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.55996/manguare.v3i2.250",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.55996/manguare.v3i2.250",
+            "title": "En camino a la aplicación del modelo feminista de prevención de las violencias: Mica. Una mirada al enfoque de adaptabilidad o contextualización en las intervenciones para la prevención de la violencia basada en género",
+            "publicationDate": "2024-08-05",
+            "workType": "journal-article",
+            "authors": [
+              "Sara Indira Ramírez Zubillaga"
+            ],
+            "source": "Revista Intercultural Manguaré",
+            "abstract": "Este artículo de investigación examina de cerca la problemática de la violencia de género en regiones específicas y propone el Modelo MICA (Mujeres Independientes Con Autonomía) impulsado por el Comité de Latinoamérica y el Caribe para la Defensa de los Derechos de la Mujer​ - CLADEM Perú, como una estrategia innovadora para su prevención y mitigación. A medida que la violencia de género sigue siendo una preocupación global, se vuelve esencial aplicar el enfoque en las diversas estrategias efectivas que existen para combatir la violencia basada en género. El estudio se basa en una revisión sistemática de intervenciones para la prevención de violencia basada en género, que cuenten con evaluaciones de impacto (en sus distintas versiones o enfoques), en las que se haya identificado deficiencias en la necesidad de contextualización y adaptabilidad que cada territorio exige. Esta revisión de literatura permitirá identificar las brechas en la adaptabilidad y contextualización que existen en las intervenciones que aplica el Estado peruano. Proponemos una metodología que permita mediante una aproximación cualitativa (a través de entrevistas y estudios de casos) que se identifiquen los patr",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.55996/manguare.v3i2.250",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "4db82f0a6090c53cee24",
+    "slug": "analisis-de-la-trazabilidad-en-el-model-context-protocol-auditoria-de-pr",
+    "title": "Análisis de la trazabilidad en el Model Context Protocol: Auditoría de procesos compartidos y en caché",
+    "excerpt": "Un estudio técnico evalúa la capacidad de los sistemas de rastreo para distinguir el origen de las respuestas en aplicaciones MCP, diferenciando entre lecturas directas, trabajos compartidos y resultados reutilizados.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-06T02:12:20.351Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "El problema de la procedencia en las respuestas de herramientas",
+        "paragraphs": [
+          "El trabajo plantea un desafío fundamental en la auditoría de asistentes que utilizan herramientas: la incapacidad de determinar si una respuesta correcta proviene de una lectura de archivo directa, de la unión a una tarea ya en curso o del uso de un resultado almacenado en caché. Esta distinción es crítica para la trazabilidad, ya que cada escenario responde a preguntas de auditoría diferentes. Los autores proponen una metodología que separa la solicitud que inicia el trabajo, la llamada que lo ejecuta y las solicitudes que finalmente reciben el resultado para permitir un análisis granular."
+        ]
+      },
+      {
+        "heading": "Metodología de comparación y capacidades de rastreo",
+        "paragraphs": [
+          "Para evaluar la precisión de los registros, el estudio compara los datos de aplicaciones MCP y herramientas de rastreo con registros independientes de llamadas a herramientas, aperturas de archivos, escrituras en caché y entregas. Se observa que el rastreo nativo logra recuperar la delegación de tareas siempre que se conserven los intervalos (spans) requeridos. Asimismo, se analiza cómo un indicador de caché estándar permite distinguir las ejecuciones posteriores, aunque presenta limitaciones al agrupar al solicitante que comparte un trabajo pendiente con aquel que inició originalmente la operación."
+        ]
+      },
+      {
+        "heading": "Resultados en entornos FastMCP y sistemas de control",
+        "paragraphs": [
+          "En pruebas realizadas con diez ejecuciones de FastMCP, se identificó que las referencias de productor proporcionadas por la aplicación logran sobrevivir al camino de caché nativo. Además, el historial completo de escritura permitió identificar los llenados de datos probados. El estudio utiliza sistemas de flujo de trabajo y procedencia existentes como controles positivos para validar estos hallazgos. El enfoque no busca calificar la falta de información como un fallo o una operación no autorizada, sino identificar qué registros específicos son capaces de responder a preguntas de auditoría concretas."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio concluye que la capacidad de auditar el origen de una respuesta en MCP depende de la disponibilidad de registros específicos. Si bien el rastreo nativo y las referencias de productor pueden identificar la delegación y el historial de escritura, la efectividad está condicionada a la retención de datos técnicos como los intervalos de rastreo y la gestión de indicadores de caché."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Which Read Supplied That Reply? Auditing Shared and Cached MCP Work",
+        "url": "https://arxiv.org/abs/2612.04590"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
