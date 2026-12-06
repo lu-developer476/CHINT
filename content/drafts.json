@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:06:45.970Z",
+  "updatedAt": "2026-12-06T02:12:18.179Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -489,6 +489,106 @@
       ],
       "proposalPath": "editorial/proposals/2a29aa195cfa1f17646a.json",
       "proposalCommittedAt": "2026-12-05T22:06:45.970Z"
+    },
+    {
+      "id": "4db82f0a6090c53cee24",
+      "candidateTitle": "Which Read Supplied That Reply? Auditing Shared and Cached MCP Work",
+      "generatedAt": "2026-12-06T02:12:02.846Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la trazabilidad en el Model Context Protocol: Auditoría de procesos compartidos y en caché",
+        "dek": "Un estudio técnico evalúa la capacidad de los sistemas de rastreo para distinguir el origen de las respuestas en aplicaciones MCP, diferenciando entre lecturas directas, trabajos compartidos y resultados reutilizados.",
+        "summary": "El documento investiga la dificultad de auditar la procedencia exacta de la información en el Model Context Protocol (MCP). El análisis se centra en la distinción entre la solicitud inicial, la ejecución de la tarea y la recepción del resultado, evaluando la eficacia de las herramientas de rastreo actuales frente a registros independientes de archivos y caché.",
+        "category": "inteligencia-artificial",
+        "sections": [
+          {
+            "heading": "El problema de la procedencia en las respuestas de herramientas",
+            "paragraph": "El trabajo plantea un desafío fundamental en la auditoría de asistentes que utilizan herramientas: la incapacidad de determinar si una respuesta correcta proviene de una lectura de archivo directa, de la unión a una tarea ya en curso o del uso de un resultado almacenado en caché. Esta distinción es crítica para la trazabilidad, ya que cada escenario responde a preguntas de auditoría diferentes. Los autores proponen una metodología que separa la solicitud que inicia el trabajo, la llamada que lo ejecuta y las solicitudes que finalmente reciben el resultado para permitir un análisis granular.",
+            "source_ids": [
+              "primary:4db82f0a6090c53cee24"
+            ]
+          },
+          {
+            "heading": "Metodología de comparación y capacidades de rastreo",
+            "paragraph": "Para evaluar la precisión de los registros, el estudio compara los datos de aplicaciones MCP y herramientas de rastreo con registros independientes de llamadas a herramientas, aperturas de archivos, escrituras en caché y entregas. Se observa que el rastreo nativo logra recuperar la delegación de tareas siempre que se conserven los intervalos (spans) requeridos. Asimismo, se analiza cómo un indicador de caché estándar permite distinguir las ejecuciones posteriores, aunque presenta limitaciones al agrupar al solicitante que comparte un trabajo pendiente con aquel que inició originalmente la operación.",
+            "source_ids": [
+              "primary:4db82f0a6090c53cee24"
+            ]
+          },
+          {
+            "heading": "Resultados en entornos FastMCP y sistemas de control",
+            "paragraph": "En pruebas realizadas con diez ejecuciones de FastMCP, se identificó que las referencias de productor proporcionadas por la aplicación logran sobrevivir al camino de caché nativo. Además, el historial completo de escritura permitió identificar los llenados de datos probados. El estudio utiliza sistemas de flujo de trabajo y procedencia existentes como controles positivos para validar estos hallazgos. El enfoque no busca calificar la falta de información como un fallo o una operación no autorizada, sino identificar qué registros específicos son capaces de responder a preguntas de auditoría concretas.",
+            "source_ids": [
+              "primary:4db82f0a6090c53cee24"
+            ]
+          }
+        ],
+        "conclusion": "El estudio concluye que la capacidad de auditar el origen de una respuesta en MCP depende de la disponibilidad de registros específicos. Si bien el rastreo nativo y las referencias de productor pueden identificar la delegación y el historial de escritura, la efectividad está condicionada a la retención de datos técnicos como los intervalos de rastreo y la gestión de indicadores de caché."
+      },
+      "references": [
+        {
+          "recordId": "primary:4db82f0a6090c53cee24",
+          "provider": "Fuente primaria",
+          "title": "Which Read Supplied That Reply? Auditing Shared and Cached MCP Work",
+          "abstract": "arXiv:2612.04590v1 Announce Type: new Abstract: An assistant asks a tool for a report. The reply is correct, but it does not say whether the tool read the file, joined another request already reading it, or reused an older result. Those are different answers to an audit question. We separate the request that started the work, the call that performed it, and the requests that received the result. We measure what published MCP applications and tracing tools record about these roles, checking their answers against independent records of tool calls, file opens, cache writes, and deliveries. Native tracing recovered delegation when the required spans were retained. A stock cache flag distinguished later hits but grouped a caller that shared pending work with the caller that started it. In ten FastMCP runs, application-provided producer references survived the native cache path; complete write history also identified the tested fills. Existing provenance and workflow systems provided additional positive controls. These results identify which records can answer which audit questions, without treating missing information as a failed or unauthorized operation.",
+          "publicationDate": "2026-12-04T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.04590",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "1214bee6fac562ec6db3",
+      "candidateTitle": "Scholarly Communication Should Employ World Models to Make Implicit Knowledge Explicit",
+      "generatedAt": "2026-12-06T02:12:18.179Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Hacia los Modelos de Mundo Científicos: Propuesta para una Comunicación Epistémica Dinámica",
+        "dek": "Un análisis sobre la propuesta de transicionar de documentos PDF estáticos hacia sistemas de Modelos de Mundo Científicos (SWM) para capturar la estructura del conocimiento.",
+        "summary": "Este borrador analiza un artículo de posición que plantea la necesidad de evolucionar la comunicación científica. El texto argumenta que el formato actual de PDF y el uso de embeddings limitan la representación de la estructura epistémica, proponiendo el uso de Modelos de Mundo Científicos para integrar afirmaciones, causalidad y procedencia.",
+        "category": "inteligencia-artificial",
+        "sections": [
+          {
+            "heading": "Limitaciones del paradigma de documentos estáticos",
+            "paragraph": "El documento identifica una deficiencia fundamental en la gestión actual de la literatura científica: el tratamiento de la información como una colección de archivos PDF estáticos o simples representaciones vectoriales (embeddings). Según el autor, este enfoque actual no logra capturar la estructura epistémica subyacente de la ciencia. Al centrarse en el documento como unidad aislada, se omiten elementos críticos como las dependencias causales, la incertidumbre inherente a los hallazgos y la procedencia de la información, lo que impide una comprensión profunda de la red de conocimiento.",
+            "source_ids": [
+              "primary:1214bee6fac562ec6db3"
+            ]
+          },
+          {
+            "heading": "La propuesta de los Modelos de Mundo Científicos (SWM)",
+            "paragraph": "Frente a las limitaciones detectadas, el trabajo propone una transición hacia los Modelos de Mundo Científicos (SWM). Esta propuesta sugiere que el conocimiento científico no debe entenderse como un conjunto de documentos independientes, sino como un sistema dinámico y evolutivo de afirmaciones y evidencias que interactúan entre sí. El objetivo de implementar un SWM es permitir que la comunicación científica pase de ser un artefacto estático a un modelo capaz de representar de forma estructurada y legible por máquinas la complejidad de las interacciones científicas.",
+            "source_ids": [
+              "primary:1214bee6fac562ec6db3"
+            ]
+          },
+          {
+            "heading": "Contexto tecnológico y convergencia de modelos",
+            "paragraph": "La propuesta se sitúa en un contexto de avances significativos en modelos fundacionales, los cuales han mejorado la capacidad de los sistemas de aprendizaje automático para procesar y generar texto científico. El artículo señala que existe una demanda creciente de representaciones estructuradas, reflejada en el uso de grafos de conocimiento y ontologías. Sin embargo, el texto subraya que, a pesar de estas herramientas, la transición hacia un modelo de mundo sigue siendo una necesidad para alcanzar nuevos paradigmas en la inteligencia artificial aplicada a la ciencia y al razonamiento aumentado por recuperación.",
+            "source_ids": [
+              "primary:1214bee6fac562ec6db3"
+            ]
+          }
+        ],
+        "conclusion": "El artículo plantea la hipótesis de que la comunicación científica debe evolucionar hacia los SWM para hacer explícito el conocimiento implícito. Si bien reconoce el potencial de los modelos fundacionales y los grafos de conocimiento, advierte que el modelo actual basado en PDFs es insuficiente para representar la estructura causal y la incertidumbre de la ciencia."
+      },
+      "references": [
+        {
+          "recordId": "primary:1214bee6fac562ec6db3",
+          "provider": "Fuente primaria",
+          "title": "Scholarly Communication Should Employ World Models to Make Implicit Knowledge Explicit",
+          "abstract": "arXiv:2612.04593v1 Announce Type: new Abstract: This position paper argues that: \"scholarly communication should transition from static PDFs to Scientific World Models (SWMs).\" Recent advances in foundation models have significantly improved the ability of machine learning (ML) systems to process and generate scientific text, enabling new paradigms in artificial intelligence (AI) for science, literature understanding, and retrieval-augmented reasoning. In parallel, knowledge graphs (KGs) and ontologies reflect a growing demand for structured and machine-interpretable representations of scientific knowledge. However, current approaches still treat scientific literature primarily as static PDFs or embeddings, thereby failing to represent its underlying epistemic structure-namely, scientific claims, causal dependencies, uncertainty, and provenance. We argue that this limitation is fundamental: scientific knowledge is not a collection of independent documents, but a dynamically evolving system of interacting claims and evidence that should be modeled as a world model (WM). To address this, we propose that scholarly communication should transition from static PDF artifacts to Scientific",
+          "publicationDate": "2026-12-04T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.04593",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
