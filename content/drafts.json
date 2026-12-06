@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T11:38:45.418Z",
+  "updatedAt": "2026-12-06T20:09:52.221Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -697,6 +697,106 @@
       ],
       "proposalPath": "editorial/proposals/d95533a14f08b912803b.json",
       "proposalCommittedAt": "2026-12-06T11:38:45.418Z"
+    },
+    {
+      "id": "dcee7976175fea00132d",
+      "candidateTitle": "Agentic Aerospace Engineering Design Case Study Using GenAI Workbench",
+      "generatedAt": "2026-12-06T20:09:39.224Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Evaluación de agentes de IA en el diseño aeroespacial mediante el GenAI Workbench",
+        "dek": "Un estudio analiza la capacidad de agentes basados en modelos de lenguaje extenso para realizar tareas de ingeniería de cohetes utilizando el simulador RocketPy.",
+        "summary": "El documento presenta el GenAI Workbench (GAIW), un marco diseñado para evaluar agentes de modelos de lenguaje (LLM) en tareas de diseño aeroespacial. A través de 5,940 ejecuciones, se testearon seis configuraciones de modelos de pesos abiertos en predicción de apogeo, generación de diseños y reparación de fallos de estabilidad, revelando limitaciones significativas en la precisión predictiva y la consistencia técnica de los modelos.",
+        "category": "inteligencia-artificial",
+        "sections": [
+          {
+            "heading": "Metodología y arquitectura del GenAI Workbench",
+            "paragraph": "El estudio introduce el GenAI Workbench (GAIW), un entorno de evaluación donde agentes con roles de planificador, generador, crítico y ejecutor interactúan con el simulador de vuelo RocketPy. El objetivo es medir el desempeño de agentes de modelos de lenguaje extenso (LLM) en tareas de ingeniería aeroespacial bajo presupuestos variables de tokens y llamadas al simulador. La investigación se estructuró en tres tareas específicas: la predicción de apogeo sin asistencia, la generación de diseños y la reparación de fallos de estabilidad previamente introducidos en el sistema.",
+            "source_ids": [
+              "primary:dcee7976175fea00132d"
+            ]
+          },
+          {
+            "heading": "Resultados en predicción y generación de diseños",
+            "paragraph": "En la tarea de predicción de apogeo, los resultados indican que cinco de las seis configuraciones evaluadas no mostraron una ventaja clara en su tasa de aprobación frente a una suposición constante, utilizando un margen de tolerancia del 10%. Por otro lado, en la tarea de generación de diseño, un modelo de 72 mil millones de parámetros logró diseños válidos en 51 de 66 ejecuciones. No obstante, el análisis detectó una limitación crítica: la definición de la tarea permitía que el modelo determinara los coeficientes de arrastre, lo que introdujo una inconsistencia técnica en los diseños aceptados.",
+            "source_ids": [
+              "primary:dcee7976175fea00132d"
+            ]
+          },
+          {
+            "heading": "Análisis de capacidades y limitaciones de los modelos",
+            "paragraph": "El estudio destaca la variabilidad en el uso de recursos, observando que un modelo de razonamiento logró superar 34 de 66 ejecuciones de predicción con un gasto aproximado de 35,000 tokens por predicción. La investigación subraya la importancia de auditar los diseños aceptados, ya que la autonomía de los modelos en parámetros físicos, como los coeficientes de arrastre, puede comprometer la integridad del proceso de ingeniería. Los datos sugieren que la eficacia de los agentes está condicionada tanto por la arquitectura del modelo como por la precisión de las restricciones impuestas en la tarea.",
+            "source_ids": [
+              "primary:dcee7976175fea00132d"
+            ]
+          }
+        ],
+        "conclusion": "El estudio demuestra que, si bien los agentes de IA pueden generar diseños que cumplen con ciertos criterios de validación, presentan dificultades para superar métodos de estimación simples en tareas predictivas y muestran vulnerabilidades cuando se les permite definir parámetros físicos críticos. La investigación resalta la necesidad de marcos de evaluación que consideren estrictamente el presupuesto de cómputo y la precisión de las definiciones de las tareas de ingeniería."
+      },
+      "references": [
+        {
+          "recordId": "primary:dcee7976175fea00132d",
+          "provider": "Fuente primaria",
+          "title": "Agentic Aerospace Engineering Design Case Study Using GenAI Workbench",
+          "abstract": "arXiv:2612.04639v1 Announce Type: new Abstract: Large language model (LLM) agents that revise engineering designs are evaluated against simulators, yet scores rarely state the task demand measured or the budget spent. This paper presents the GenAI Workbench (GAIW), in which planner, generator, critic, and runner roles carry out three separately scored tasks on rocket designs, namely unaided apogee prediction, design generation, and repair of a seeded stability failure, with all simulation delegated to the RocketPy flight simulator. Six open-weight model configurations were evaluated on 66 tasks under independently varied LLM-token and simulator-call budgets, for 5,940 runs in total. First, when asked for the number before any working, five configurations show no clear pass-rate advantage over a constant guess in apogee prediction under a 10% tolerance. One reasoning model passes 34 of 66 runs at about 35,000 tokens per prediction. Second, the 72-billion-parameter model ends 51 of 66 generation runs with a passing design, but the generation task definition left the drag coefficients to the model, a gap that was found by auditing every accepted design. On re-simulation with the task'",
+          "publicationDate": "2026-12-04T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.04639",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "a0579cdf781faee4af71",
+      "candidateTitle": "Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents",
+      "generatedAt": "2026-12-06T20:09:52.220Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de Paper2Frame: Generación de código condicionada por frameworks mediante agentes de IA",
+        "dek": "Un nuevo enfoque propuesto para la integración de algoritmos de investigación en entornos de software preexistentes mediante el uso de mapas de puntos de extensión.",
+        "summary": "El estudio introduce Paper2Frame, un sistema diseñado para que agentes de modelos de lenguaje extenso (LLM) traduzcan algoritmos de artículos científicos en código funcional que se integre directamente en frameworks establecidos, evitando la creación de repositorios aislados.",
+        "category": "inteligencia-artificial",
+        "sections": [
+          {
+            "heading": "Limitaciones de los sistemas actuales de conversión",
+            "paragraph": "Los sistemas convencionales de conversión de artículos a código suelen generar repositorios independientes para cada algoritmo. Esta metodología presenta dificultades para la investigación científica, ya que los investigadores requieren ejecutar algoritmos dentro de marcos de trabajo compartidos para garantizar una evaluación y un mantenimiento consistentes. La implementación manual en estos entornos exige reutilizar componentes base y situar el comportamiento específico en puntos de extensión precisos sin alterar el núcleo del sistema, una tarea compleja para los agentes de IA actuales.",
+            "source_ids": [
+              "primary:a0579cdf781faee4af71"
+            ]
+          },
+          {
+            "heading": "Arquitectura de Paper2Frame y metodología",
+            "paragraph": "El framework Paper2Frame propone una estrategia de planificación previa a la escritura de código. El sistema construye un mapa de componentes reutilizables y puntos de extensión a partir del código fuente del framework original. Esto permite determinar la ubicación exacta de cada elemento del algoritmo antes de iniciar la generación. El objetivo es asegurar que la lógica específica del artículo se inserte correctamente en la estructura existente, respetando la integridad del código central del framework y facilitando la interoperabilidad entre diferentes algoritmos.",
+            "source_ids": [
+              "primary:a0579cdf781faee4af71"
+            ]
+          },
+          {
+            "heading": "Evaluación mediante FrameJudge y validación",
+            "paragraph": "Para medir la eficacia de estas implementaciones, los autores proponen FrameJudge, un sistema de evaluación que genera criterios de calificación basados de forma independiente en el artículo y en el framework. Este método analiza tres dimensiones: el éxito de la ejecución, la precisión del algoritmo y la fidelidad al framework. La propuesta se validó mediante la implementación de 12 artículos en tres frameworks de aprendizaje federado (FL), un área caracterizada por poseer estructuras algorítmicas de alta complejidad técnica.",
+            "source_ids": [
+              "primary:a0579cdf781faee4af71"
+            ]
+          }
+        ],
+        "conclusion": "Paper2Frame busca resolver la fragmentación de repositorios en la investigación mediante la integración condicionada a frameworks. Aunque el estudio demuestra su aplicabilidad en estructuras complejas de aprendizaje federado, la eficacia del sistema depende de la capacidad de los agentes para mapear correctamente los puntos de extensión y la precisión de la métrica FrameJudge para distinguir entre fidelidad al framework y exactitud algorítmica."
+      },
+      "references": [
+        {
+          "recordId": "primary:a0579cdf781faee4af71",
+          "provider": "Fuente primaria",
+          "title": "Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents",
+          "abstract": "arXiv:2612.04688v1 Announce Type: new Abstract: LLM agents can turn the algorithm from a research paper into working code. Existing paper-to-code systems generate a separate standalone repository for each algorithm, while researchers collect and run algorithms inside a shared framework for consistent evaluation and maintenance. Implementing a paper inside such a framework requires reusing the base components that the framework shares across algorithms and placing each algorithm-specific behavior at the extension point where it belongs, without changing the core code of the framework. We propose Paper2Frame, which implements an algorithm on top of a framework by determining where each element of the algorithm belongs before writing code, using a map of extension points and reusable components that it builds from the framework source. To evaluate such implementations, we propose FrameJudge, which writes grading criteria from the paper and the framework separately and grades run success, algorithm accuracy, and framework faithfulness as three separate measures. We implement and evaluate 12 papers on three frameworks in federated learning (FL), whose algorithms have a complex structure",
+          "publicationDate": "2026-12-04T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.04688",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
