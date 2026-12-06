@@ -761,7 +761,76 @@
         "editorialScore": 85,
         "approvalMethod": "manual_workflow_dispatch"
       }
+    },
+    {
+      "id": "dcee7976175fea00132d",
+      "slug": "evaluacion-de-agentes-de-ia-en-el-diseno-aeroespacial-mediante-el-genai",
+      "title": "Evaluación de agentes de IA en el diseño aeroespacial mediante el GenAI Workbench",
+      "excerpt": "Un estudio analiza la capacidad de agentes basados en modelos de lenguaje extenso para realizar tareas de ingeniería de cohetes utilizando el simulador RocketPy.",
+      "category": "inteligencia-artificial",
+      "status": "published",
+      "editorialScore": 90,
+      "publishedAt": "2026-12-06T20:19:26.351Z",
+      "tags": [
+        "inteligencia-artificial",
+        "ciencia"
+      ],
+      "readingMinutes": 2,
+      "sections": [
+        {
+          "heading": "Metodología y arquitectura del GenAI Workbench",
+          "paragraphs": [
+            "El estudio introduce el GenAI Workbench (GAIW), un entorno de evaluación donde agentes con roles de planificador, generador, crítico y ejecutor interactúan con el simulador de vuelo RocketPy. El objetivo es medir el desempeño de agentes de modelos de lenguaje extenso (LLM) en tareas de ingeniería aeroespacial bajo presupuestos variables de tokens y llamadas al simulador. La investigación se estructuró en tres tareas específicas: la predicción de apogeo sin asistencia, la generación de diseños y la reparación de fallos de estabilidad previamente introducidos en el sistema."
+          ]
+        },
+        {
+          "heading": "Resultados en predicción y generación de diseños",
+          "paragraphs": [
+            "En la tarea de predicción de apogeo, los resultados indican que cinco de las seis configuraciones evaluadas no mostraron una ventaja clara en su tasa de aprobación frente a una suposición constante, utilizando un margen de tolerancia del 10%. Por otro lado, en la tarea de generación de diseño, un modelo de 72 mil millones de parámetros logró diseños válidos en 51 de 66 ejecuciones. No obstante, el análisis detectó una limitación crítica: la definición de la tarea permitía que el modelo determinara los coeficientes de arrastre, lo que introdujo una inconsistencia técnica en los diseños aceptados."
+          ]
+        },
+        {
+          "heading": "Análisis de capacidades y limitaciones de los modelos",
+          "paragraphs": [
+            "El estudio destaca la variabilidad en el uso de recursos, observando que un modelo de razonamiento logró superar 34 de 66 ejecuciones de predicción con un gasto aproximado de 35,000 tokens por predicción. La investigación subraya la importancia de auditar los diseños aceptados, ya que la autonomía de los modelos en parámetros físicos, como los coeficientes de arrastre, puede comprometer la integridad del proceso de ingeniería. Los datos sugieren que la eficacia de los agentes está condicionada tanto por la arquitectura del modelo como por la precisión de las restricciones impuestas en la tarea."
+          ]
+        },
+        {
+          "heading": "Conclusión",
+          "paragraphs": [
+            "El estudio demuestra que, si bien los agentes de IA pueden generar diseños que cumplen con ciertos criterios de validación, presentan dificultades para superar métodos de estimación simples en tareas predictivas y muestran vulnerabilidades cuando se les permite definir parámetros físicos críticos. La investigación resalta la necesidad de marcos de evaluación que consideren estrictamente el presupuesto de cómputo y la precisión de las definiciones de las tareas de ingeniería."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Agentic Aerospace Engineering Design Case Study Using GenAI Workbench",
+          "url": "https://arxiv.org/abs/2612.04639"
+        }
+      ],
+      "editorialChecks": {
+        "criticalFailure": false,
+        "automatedScreening": {
+          "sourceEnabled": true,
+          "recentWithinSevenDays": true,
+          "noFuturePublicationDate": true,
+          "sourceMode": "primary_source_explainer",
+          "primarySourceOnly": true,
+          "bibliographicProviders": [
+            "OpenAlex",
+            "Crossref",
+            "Europe PMC"
+          ],
+          "independentEvidenceProviders": []
+        }
+      },
+      "editorialApproval": {
+        "approvedBy": "lu-developer476",
+        "approvedAt": "2026-12-06T20:19:26.351Z",
+        "editorialScore": 90,
+        "approvalMethod": "manual_workflow_dispatch"
+      }
     }
   ],
-  "updatedAt": "2026-12-06T20:19:10.360Z"
+  "updatedAt": "2026-12-06T20:19:26.351Z"
 }
