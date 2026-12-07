@@ -830,7 +830,77 @@
         "editorialScore": 90,
         "approvalMethod": "manual_workflow_dispatch"
       }
+    },
+    {
+      "id": "d4813a5e8fc345dfd51f",
+      "slug": "alineacion-de-caracteristicas-mediante-campos-de-desplazamiento-para-la",
+      "title": "Alineación de características mediante campos de desplazamiento para la predicción de dinámica multiescala",
+      "excerpt": "Un análisis sobre la propuesta de corregir el desalineamiento espacial en arquitecturas encoder-decoder causado por la advección en flujos turbulentos.",
+      "category": "tecnologia",
+      "status": "published",
+      "editorialScore": 90,
+      "publishedAt": "2026-12-07T02:33:13.354Z",
+      "tags": [
+        "tecnologia",
+        "inteligencia-artificial",
+        "ciencia"
+      ],
+      "readingMinutes": 2,
+      "sections": [
+        {
+          "heading": "El desafío de la multiescala en la turbulencia",
+          "paragraphs": [
+            "La predicción precisa de la dinámica de la turbulencia requiere considerar interacciones entre características de escalas muy diversas. Las arquitecturas jerárquicas de resolución múltiple, como las redes U-Net convolucionales o Swin U-Nets, se utilizan para procesar estas interacciones de manera eficiente, manteniendo un coste computacional que escala linealmente con el tamaño del sistema. Estas estructuras emplean conexiones de salto para transferir información de la misma escala desde el codificador hacia el decodificador, facilitando el aprendizaje de rasgos multiescala."
+          ]
+        },
+        {
+          "heading": "El problema del desalineamiento por advección",
+          "paragraphs": [
+            "En flujos dependientes del tiempo, el fenómeno de la advección transporta las estructuras entre los instantes de entrada y de predicción. Esto genera un problema crítico: las características del codificador, derivadas del estado inicial, pueden quedar espacialmente desalineadas con las características del decodificador que intentan reconstruir el estado futuro. Dado que las conexiones de salto convencionales fusionan características basándose en índices de cuadrícula coincidentes, este desajuste espacial puede obstaculizar la transferencia de información relevante de escala fina."
+          ]
+        },
+        {
+          "heading": "Propuesta de alineación mediante campos de desplazamiento",
+          "paragraphs": [
+            "Para abordar este desajuste espacial, el trabajo introduce el uso de campos de desplazamiento predichos por el propio decodificador. El objetivo de esta técnica es deformar (warp) los mapas de características del codificador, logrando una alineación espacial con las características del decodificador antes de proceder a su fusión mediante las conexiones de salto. Esta metodología busca corregir la discrepancia introducida por el movimiento de las estructuras, permitiendo una integración más efectiva de la información multiescala durante el proceso de reconstrucción."
+          ]
+        },
+        {
+          "heading": "Conclusión",
+          "paragraphs": [
+            "El estudio identifica que la advección rompe la eficacia de las conexiones de salto tradicionales en modelos encoder-decoder al desplazar las estructuras físicas. La propuesta de utilizar campos de desplazamiento predichos por el decodificador para deformar los mapas del codificador se presenta como una solución técnica para este desalineamiento, aunque el extracto no detalla la validación empírica de su eficacia frente a otros métodos."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Decoder-Predicted Skip Alignment for Multiscale Dynamics with Advection",
+          "url": "https://arxiv.org/abs/2612.04779"
+        }
+      ],
+      "editorialChecks": {
+        "criticalFailure": false,
+        "automatedScreening": {
+          "sourceEnabled": true,
+          "recentWithinSevenDays": true,
+          "noFuturePublicationDate": true,
+          "sourceMode": "primary_source_explainer",
+          "primarySourceOnly": true,
+          "bibliographicProviders": [
+            "OpenAlex",
+            "Crossref",
+            "Europe PMC"
+          ],
+          "independentEvidenceProviders": []
+        }
+      },
+      "editorialApproval": {
+        "approvedBy": "lu-developer476",
+        "approvedAt": "2026-12-07T02:33:13.354Z",
+        "editorialScore": 90,
+        "approvalMethod": "manual_workflow_dispatch"
+      }
     }
   ],
-  "updatedAt": "2026-12-06T20:19:26.351Z"
+  "updatedAt": "2026-12-07T02:33:13.354Z"
 }
