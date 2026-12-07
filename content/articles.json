@@ -900,7 +900,76 @@
         "editorialScore": 90,
         "approvalMethod": "manual_workflow_dispatch"
       }
+    },
+    {
+      "id": "e14f72dd0200d5249084",
+      "slug": "analisis-de-psycogsim-simulacion-de-entrevistas-psiquiatricas-mediante-m",
+      "title": "Análisis de PsyCogSim: Simulación de entrevistas psiquiátricas mediante modelos cognitivos",
+      "excerpt": "Un nuevo sistema multi-agente busca dotar a los modelos de lenguaje de mecanismos psicológicos estables para mejorar la calidad de las transcripciones de entrevistas clínicas.",
+      "category": "inteligencia-artificial",
+      "status": "published",
+      "editorialScore": 90,
+      "publishedAt": "2026-12-07T02:33:48.474Z",
+      "tags": [
+        "inteligencia-artificial",
+        "ciencia"
+      ],
+      "readingMinutes": 2,
+      "sections": [
+        {
+          "heading": "Arquitectura del sistema PsyCogSim",
+          "paragraphs": [
+            "El trabajo propone PsyCogSim, un sistema de entrevistas psiquiátricas sintéticas basado en múltiples agentes. A diferencia de las implementaciones estándar de modelos de lenguaje extensos (LLM), este enfoque integra un modelo cognitivo inspirado en la terapia cognitivo-conductual (TCC). Dicho modelo tiene como objetivo guiar procesos psicológicos específicos como la evaluación emocional, la revelación de información, la evitación, la defensividad, el afrontamiento y la sensibilidad interpersonal, buscando una mayor coherencia en la simulación."
+          ]
+        },
+        {
+          "heading": "Metodología de evaluación y comparación",
+          "paragraphs": [
+            "Para validar el sistema, los investigadores generaron transcripciones comparativas utilizando perfiles de pacientes idénticos, aplicando el condicionamiento del modelo cognitivo (CM) en un grupo y omitiéndolo en otro. La evaluación se realizó mediante jueces basados en LLM a través de 11 dimensiones ordinales, que incluyen la integración relacional, el vínculo evolutivo, el afecto encarnado y la especificidad funcional. Se emplearon modelos mixtos de enlace acumulativo para controlar variables como la longitud de la transcripción y el agrupamiento de perfiles."
+          ]
+        },
+        {
+          "heading": "Resultados del condicionamiento cognitivo",
+          "paragraphs": [
+            "Los datos indican que el condicionamiento por modelo cognitivo se asoció con mejores calificaciones en 10 de las 11 dimensiones evaluadas. Los odds ratios estimados para estas mejoras oscilaron entre 1.78 y 15.29, con una mediana de 2.94. El estudio también observó que la longitud de las transcripciones presentaba asociaciones pequeñas con las calificaciones en la mayoría de las dimensiones. Estos resultados sugieren que la integración de mecanismos de TCC influye en la calidad de la simulación clínica respecto a los modelos sin dicho condicionamiento."
+          ]
+        },
+        {
+          "heading": "Conclusión",
+          "paragraphs": [
+            "PsyCogSim demuestra que la integración de un modelo cognitivo basado en TCC mejora significativamente la calidad de las transcripciones de entrevistas psiquiátricas simuladas en casi todas las dimensiones evaluadas. No obstante, el estudio se limita a la comparación de transcripciones mediante jueces de LLM y la observación de asociaciones estadísticas, sin establecer una validación clínica externa definitiva."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation",
+          "url": "https://arxiv.org/abs/2612.04775"
+        }
+      ],
+      "editorialChecks": {
+        "criticalFailure": false,
+        "automatedScreening": {
+          "sourceEnabled": true,
+          "recentWithinSevenDays": true,
+          "noFuturePublicationDate": true,
+          "sourceMode": "primary_source_explainer",
+          "primarySourceOnly": true,
+          "bibliographicProviders": [
+            "OpenAlex",
+            "Crossref",
+            "Europe PMC"
+          ],
+          "independentEvidenceProviders": []
+        }
+      },
+      "editorialApproval": {
+        "approvedBy": "lu-developer476",
+        "approvedAt": "2026-12-07T02:33:48.474Z",
+        "editorialScore": 90,
+        "approvalMethod": "manual_workflow_dispatch"
+      }
     }
   ],
-  "updatedAt": "2026-12-07T02:33:13.354Z"
+  "updatedAt": "2026-12-07T02:33:48.474Z"
 }
