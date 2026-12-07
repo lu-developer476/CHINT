@@ -1,0 +1,578 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "dff7648d0c6aa951b9d9",
+  "createdAt": "2026-12-07T12:59:57.828Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.06323",
+    "publishedAt": "2026-12-07T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio investiga por qué los agentes de LLM personalizados fallan al actualizar preferencias implícitas derivadas de eventos de la vida, a diferencia de las declaraciones explícitas. Mediante un nuevo marco de diagnóstico que separa la inferencia de eventos de la recuperación de memoria, se evaluaron nueve modelos en 27,720 ítems. Los resultados muestran que, mientras los modelos procesan revisiones explícitas con precisión casi perfecta, su capacidad para reconocer revisiones implícitas es extremadamente baja (2.2% a 13.3%), situándose por debajo del azar. Esto contrasta con la capacidad humana, que alcanza un 93.3% de precisión. El déficit no se atribuye a fallos de recuperación en contextos largos ni a la falta de cómputo en tiempo de prueba.",
+    "research_questions": [
+      "¿Por qué los agentes de LLM fallan en la actualización de preferencias implícitas a pesar de su éxito con declaraciones explícitas?",
+      "¿Es el fallo en la inferencia de preferencias un problema de recuperación de memoria o de capacidad de razonamiento?",
+      "¿Cómo difiere la capacidad de los modelos de IA frente a la capacidad humana para resolver señales de preferencia implícitas?"
+    ],
+    "claims_to_verify": [
+      "Los modelos de LLM muestran una precisión de entre 2.2% y 13.3% en el reconocimiento de revisiones de preferencia implícitas.",
+      "El fallo en la actualización de preferencias no es un problema de recuperación de memoria de contexto largo.",
+      "El aumento del cómputo en tiempo de prueba (test-time computation) no resuelve el cuello de botella de la inferencia implícita.",
+      "Los anotadores humanos resuelven las señales implícitas con una precisión del 93.3%.",
+      "Existe una disociación entre la capacidad de procesar revisiones explícitas y las implícitas en los modelos evaluados."
+    ],
+    "limitations": [
+      "El texto se corta abruptamente al final ('dissociation be'), impidiendo conocer la conclusión completa sobre los rastros de razonamiento.",
+      "No se especifican los nombres de los nueve modelos evaluados en el fragmento proporcionado.",
+      "No se detalla la metodología exacta para aislar la inferencia de la recuperación de memoria."
+    ],
+    "suggested_angle": "La brecha crítica entre la capacidad de procesamiento de instrucciones explícitas y la comprensión de señales contextuales implícitas en la alineación de agentes de IA.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-07T12:56:42.752Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "Los modelos de LLM muestran una precisión de entre 2.2% y 13.3% en el reconocimiento de revisiones de preferencia implícitas.",
+        "searchedAt": "2026-12-07T12:55:31.212Z",
+        "resultCount": 6,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 1
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7150934709",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7150934709",
+            "doi": "https://doi.org/10.5281/zenodo.19445607",
+            "title": "Ontología del Lenguaje",
+            "publicationDate": "2026-04-07",
+            "workType": "book",
+            "authors": [
+              "Jose Fernández Tamames"
+            ],
+            "source": "PhilPapers (PhilPapers Foundation)",
+            "abstract": "Este tratado investiga el lenguaje humano usando la inteligencia artificial como reactivo analítico. La IA generativa, al producir por primera vez lenguaje con la forma del razonamiento sin agente que lo sostenga, permite separar dos clases de operaciones sobre el conocimiento constituido en el lenguaje —el precipitado lingüístico—: operaciones dentro del precipitado (recuperación, composición inferencial, traducción entre marcos, detección de patrones, generación de variaciones, verificación de consistencia), que la IA ejecuta genuinamente y que revelan que esa parte del razonamiento nunca requirió agencia; y operaciones sobre el precipitado (evaluación bajo incertidumbre, ponderación entre marcos, juicio sobre la singularidad del caso, cuestionamiento de marcos, firma), que la IA simula y cuya simulación revela que requieren un agente de estructura tripartita —suspensión, evaluación, compromiso—. Una genealogía de las tecnologías del lenguaje (habla, escritura, imprenta, computación, IA generativa) muestra que cada externalización es un acto del agente, no un efecto determinista de la tecnología, y que la IA generativa completa la serie al alcanzar al meta-medio mismo. Una taxono",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.19445607",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "crossref:10.26462/28.2.7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26462/28.2.7",
+            "title": "ENTRE LA TIERRA Y EL PASTO: PREFERENCIA DE MICRO-HÁBITAT EN Allocosa sp. (LYCOSIDAE), UNA ARAÑA LOBO DE LOS PASTIZALES URUGUAYOS",
+            "publicationDate": "2019-12-26",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Boletín de la Sociedad Zoológica del Uruguay",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.26462/28.2.7",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1590/1983-3652.2026.63123",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1590/1983-3652.2026.63123",
+            "title": "Evaluación de la calidad de escritura en ensayos argumentativos: comparación entre Grandes Modelos de Lenguaje (LLM) y revisiones humanas basadas en una rúbrica",
+            "publicationDate": "2026",
+            "workType": "journal-article",
+            "authors": [
+              "Steffanie Kloss",
+              "Maximiliano Cordovez-Fernández",
+              "Cristóbal Bustamante"
+            ],
+            "source": "Texto Livre",
+            "abstract": "Resumen La evaluación automática de la escritura se ha consolidado como una alternativa prometedora para agilizar y mejorar la retroalimentación en el aprendizaje a causa del desarrollo de la Inteligencia Artificial Generativa (IAG) con los Grandes Modelos de Lenguaje (LLM) como ChatGPT de OpenAI. De este modo, la retroalimentación formativa que proporcionan las IAs tienen el potencial de influir en la autorregulación y la mejora continua del desempeño académico del estudiantado. De acuerdo con este contexto, el objetivo de este trabajo es determinar el grado de fiabilidad interjueces en la evaluación de ensayos argumentativos realizada por modelos de lenguaje (GPTo3-mini-high y GPT-4), comparándola con la evaluación de un experto humano mediante la rúbrica analítica RUBRIAR. Se utilizó un enfoque cuantitativo para determinar el grado de concordancia entre las evaluaciones realizadas por el experto y las realizadas por los modelos ChatGPT personalizados en 46 ensayos argumentativos escritos por estudiantes universitarios de primer año. Los hallazgos revelan que la evaluación efectuada por los LLM es similar a la del humano experto, especialmente en la dimensión de ajuste al género ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1590/1983-3652.2026.63123",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.30462/9788429028140/",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.30462/9788429028140/",
+            "title": "La telemedicina. Una aproximación a los distintos modelos de regulación en el marco europeo",
+            "publicationDate": "2024-02-16",
+            "workType": "monograph",
+            "authors": [
+              "Sandra Camacho Clavijo"
+            ],
+            "source": null,
+            "abstract": "&lt;p class=\"Contra\"&gt;El presente trabajo estudia el concepto de la telemedicina a trav&eacute;s del riguroso an&aacute;lisis de los distintos modelos de regulaci&oacute;n en pa&iacute;ses como Alemania, Austria, Francia, Espa&ntilde;a e Italia. En primer lugar, se examina el concepto de telemedicina, sus caracter&iacute;sticas y su clasificaci&oacute;n legal para, con posterioridad, estudiar la equivalencia funcional entre el acto m&eacute;dico y el acto de telemedicina. Esta equivalencia implica una nueva concepci&oacute;n de la relaci&oacute;n personal e inmediata entre m&eacute;dico y paciente, que es analizada en sistemas jur&iacute;dicos como Francia, Italia, Alemania, Austria o Espa&ntilde;a. Tambi&eacute;n se estudian los dos principios que garantizan la percepci&oacute;n m&eacute;dica del paciente en la telemedicina: a) El principio de conocimiento previo del paciente y; 2&ordm;) La valoraci&oacute;n m&eacute;dica sobre la idoneidad y suficiencia del tratamiento a distancia. En el trabajo se realiza un amplio an&aacute;lisis de la regulaci&oacute;n de estos principios en los diferentes ordenamientos jur&iacute;dicos estudiados. Asimismo, se parte del modelo de regulaci&o",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.30462/9788429028140/",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv14jx73r.6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv14jx73r.6",
+            "title": "LOS TEXTOS ESCOLARES DE CIENCIAS SOCIALES Y SU ANÁLISIS DEL PERIODO DE LA VIOLENCIA:",
+            "publicationDate": "2019-06-17",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Una historia difícil de narrar",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.2307/j.ctv14jx73r.6",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.68038/bk.6h9yoe",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.68038/bk.6h9yoe",
+            "title": "Inteligencia Artificial e Identidad: Sesgos Culturales en Modelos de IA Generativa, Religiosidad popular, masculinidades y culturas regionales en los LLM: Una mirada comunicacional.",
+            "publicationDate": "2026",
+            "workType": "monograph",
+            "authors": [
+              "Gabriel Pérez Salazar"
+            ],
+            "source": null,
+            "abstract": "El libro “Inteligencia Artificial e Identidad: Sesgos Culturales en Modelos de IA Generativa. Religiosidad popular, masculinidades y culturas regionales en los LLM: Una mirada comunicacional”, de Gabriel Pérez Salazar, aborda algunos efectos del entrenamiento de los grandes modelos de lenguaje, en términos de las hegemonías, desigualdades y procesos de invisibilización que tienen lugar en relación con las respuestas generadas por estos dispositivos. Con base en una explicación de la forma en que operan los LLM, se plantean tres abordajes que empíricamente muestran cómo tales sistemas de base algorítmica tienen una tendencia a homogeneizar y estandarizar sus salidas, que, en torno a la religiosidad popular, las masculinidades y las identidades culturales locales, tienen como efecto la imposición de valores mayoritariamente hegemónicos, que se derivan de la prevalencia de contenidos y visiones fuertemente asociadas al llamado Norte Global. Desde una perspectiva crítica, en las conclusiones se destaca el hallazgo de diversos tipos de injusticias epistémicas que incluyen tanto el borrado algorítmico de diversos tipos de minoría cultural del Sur Global, como la frecuente generación de a",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.68038/bk.6h9yoe",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El fallo en la actualización de preferencias no es un problema de recuperación de memoria de contexto largo.",
+        "searchedAt": "2026-12-07T12:55:48.904Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1897095163",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1897095163",
+            "doi": null,
+            "title": "Un campo cargado de futuro. El estudio de la comunicación en América Latina",
+            "publicationDate": "1991-01-01",
+            "workType": "book",
+            "authors": [
+              "Raúl Fuentes Navarro"
+            ],
+            "source": "ITESO Institutional Repository (ReI) (Western Institute of Technology and Higher Education)",
+            "abstract": "Contribuye al mejoramiento constante de la formación profesional del comunicador social, tanto en sus aspectos científicos, tecnológicos y éticos, como en lo referente a la adquisición de una conciencia social de actitud favorable al desarrollo independiente y al progreso social, considerando las distintas realidades nacionales. Propicia, además, la investigación científica entrechamente vinculada a la docencia, que realice contribuciones originales en el campo de la cultura y de la comunicación social; con preferencia aquella que esté comprometida con los objetivos de desarrollo nacional de cada país y de América Latina.",
+            "citedByCount": 35,
+            "url": "https://openalex.org/W1897095163",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4312564983",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4312564983",
+            "doi": "https://doi.org/10.17579/abstractbooksepd2022.ps098",
+            "title": "PATOLOGÍA DUAL AGUDOS Y TERAPIA OCUPACIONAL: TRABAJANDO LA RECUPERACIÓN DESDE EL MOMENTO DE INGRESO.",
+            "publicationDate": "2022-01-01",
+            "workType": "conference-paper",
+            "authors": [],
+            "source": "ABSTRACT BOOK 2022",
+            "abstract": "Introducción: Siguiendo las recomendaciones en la atención a la patología dual, la Terapia Ocupacional (TO) ofrece espacios de trabajo desde el primer momento de ingreso. Objetivos: Establecer el tiempo que tarda en vincularse a los espacios de TO un paciente que ingresa en la Unidad de Patología Dual de Agudos (UPDA). Metodología: Estudio descriptivo en el que se incluyen los pacientes vinculados al programa de Terapia Ocupacional en la UPDA durante el segundo trimestre del 2022. Se incluyen las variables: diagnóstico, sustancia principal de consumo, días que tardan en vincularse a los espacios de TO tras el ingreso, régimen de ingreso y reingreso. Resultados: De los 68 pacientes que se incluyen en el estudio el 17.65% de la muestra no se vincula al programa de TO por barrera idiomática (16.66%), no quieren vincularse (25%) o presentan sintomatología que les impide participar. De los pacientes que sí se vincularon al programa se concluye que:  Por grupo diagnóstico, la mayor prevalencia fue de psicosis (21.42%) seguido de “Otros” (14.28%), Esquizofrenia paranoide (12.5%) y Trastornos adaptativos (12.5%).  Por sustancia principal de consumo la mayor prevalencia fue de cánnabis (3",
+            "citedByCount": 224,
+            "url": "https://doi.org/10.17579/abstractbooksepd2022.ps098",
+            "primaryField": "Health Professions"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3168414473",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3168414473",
+            "doi": "https://doi.org/10.18800/derechopucp.202101.003",
+            "title": "¿Cómo enverdecer el derecho comunitario andino?: propuestas para insertar políticas de precios al carbono en un contexto de recuperación verde de la Comunidad Andina",
+            "publicationDate": "2021-05-26",
+            "workType": "article",
+            "authors": [
+              "Pablo Peña",
+              "María Ángela Sasaki Otani",
+              "Carlos Trinidad Alvarado"
+            ],
+            "source": "Derecho PUCP",
+            "abstract": "La crisis global de la pandemia ha generado una valiosa oportunidad para impulsar, a nivel de los bloques de integración regional, políticas de recuperación verde que estén estrechamente alineadas a las políticas climáticas, incluyendo la fijación de precios al carbono. El Pacto Verde de la Unión Europea (UE) es un ejemplo en este sentido. Este artículo propone que la Comunidad Andina (CAN) siga ese ejemplo, estableciendo políticas de precios al carbono dentro del marco normativo comunitario, adaptándolas a su nivel de integración regional y a las necesidades de sus países miembros. Planteamos cinco ideas de políticas de precios al carbono que los países andinos podrían adoptar en el marco de la CAN: eliminar progresivamente los subsidios a los combustibles fósiles, regular ajustes fiscales al carbono en frontera, crear un impuesto regional al carbono, definir un precio social al carbono de referencia y establecer un mercado regional de carbono. Para concretarlas, la CAN puede optar entre establecer legislación comunitaria de uniformización o de armonización. Consideramos que la armonización es el mejor camino porque permitiría fijar una meta realista y viable, dejando en libertad ",
+            "citedByCount": 8,
+            "url": "https://doi.org/10.18800/derechopucp.202101.003",
+            "primaryField": "Economics, Econometrics and Finance"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3087441115",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3087441115",
+            "doi": null,
+            "title": "Memoria de prácticas en el Museo de Prehistoria y Arqueología de Cantabria (MUPAC)",
+            "publicationDate": "2020-06-01",
+            "workType": "dissertation",
+            "authors": [
+              "Francisco Otí Carral"
+            ],
+            "source": "UCrea (University of Cantabria)",
+            "abstract": "RESUMEN: A pesar del auge de las nuevas tecnologías (TIC), los estudios sobre el público en línea y la difusión del museo hacia el exterior son realidades que han estado olvidadas durante mucho tiempo, dado que, por diversas razones, hasta ahora son pocos los investigadores españoles que lo han tomado como objeto de estudio. Lo cierto es que para el MUPAC es uno de los problemas más importantes pendientes todavía de resolver. En este trabajo pretendemos realizar un primer análisis sobre estas cuestiones para poder establecer, en última instancia, una puesta en valor sobre esta institución en su público más esquivo, el virtual.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W3087441115",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W79056918",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W79056918",
+            "doi": null,
+            "title": "Software para el Apoyo en la Continuidad de Negocio y Recuperación en Caso de Desastres en la Empresa",
+            "publicationDate": "2009-04-29",
+            "workType": "dissertation",
+            "authors": [
+              "Gonzalez Cobas",
+              "Jéssica Verónica"
+            ],
+            "source": "UPCommons institutional repository (Universitat Politècnica de Catalunya)",
+            "abstract": "En la actualidad, para el correcto funcionamiento de una empresa ya sea tecnológica o bancaria, es necesario considerar cualquier escenario de operación, incluyendo los casos de desastre. De ahí aparecen los planes de Continuidad y contingencia del Negocio (PCN) cuyo objetivo básico es evitar a toda costa que la actividad de la empresa se paralice y así evitar las pérdidas que se producirían, tanto las tangibles (económicas) como las intangibles (imagen respecto al cliente). El objetivo de este Trabajo Final de Carrera (realizado en la empresa DiRecSer) es la elaboración de una herramienta web para el control y ejecución de PCNs de forma remota. Un PCN es un conjunto de procedimientos, informes y políticas que deben formar parte de la organización de una empresa para prepararla para cualquier acontecimiento inesperado que pueda afectar a su operativa habitual. Todo PCN consta de una estrategia de metodología (análisis, diseño e implementación), una estrategia de pruebas y mantenimiento (asegurar el control y funcionamiento del plan) y finalmente una fase posterior de actualización continuada del PCN. La herramienta a implementar debe reflejar cada uno de estos aspectos y servir com",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W79056918",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "crossref:10.15517/dre.v10i2.6137",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15517/dre.v10i2.6137",
+            "title": "LA PRODUCCIÓN DE VEHÍCULOS DE MEMORIA COLECTIVA Y SU RECEPCIÓN COMO PROBLEMA METODOLÓGICO EN EL CONTEXTO DE LA MUNDIALIZACIÓN",
+            "publicationDate": "2009-08-05",
+            "workType": "journal-article",
+            "authors": [
+              "Oriester Abarca Hernández"
+            ],
+            "source": "Diálogos Revista Electrónica",
+            "abstract": "The aim of this paper is to examine some methodological problems related to receipt of official vehicles (produced by the state) of collective memory, it also exposes the problem of reductionism in which some historiographical works have incurred in taking the nationstate as a single frame of reference.",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.15517/dre.v10i2.6137",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.55996/manguare.v1i2.117",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.55996/manguare.v1i2.117",
+            "title": "RECUPERACIÓN DE LA MEMORIA HISTÓRICA EN EL CONTEXTO DE LA AMAZONIA PERUANA",
+            "publicationDate": "2023-01-11",
+            "workType": "journal-article",
+            "authors": [
+              "Jackeline Ontibón Ramírez"
+            ],
+            "source": "Revista Intercultural Manguaré",
+            "abstract": "En el presente ensayo reflexionamos sobre la historia de la Amazonía peruana, a partir de dos sucesos acontecidos en este campo: el boom del caucho y el baguazo. Creemos que conservar en la memoria colectiva ambos sucesos, pese ser dolorosos, provoca una especia de liberación crítica frente a posturas que por el contrario procuran naturalizar y justificar el ejercicio la violencia contra la población indígena.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.55996/manguare.v1i2.117",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvm7bdr7.21",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvm7bdr7.21",
+            "title": "Memoria de largo plazo",
+            "publicationDate": "2007-02-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "En busca de la memoria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctvm7bdr7.21",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.17075/enhhp.2017.002",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.17075/enhhp.2017.002",
+            "title": "Innovación social: Análisis de los beneficios de la recuperación del huso horario que corresponde a España",
+            "publicationDate": "2017-03-24",
+            "workType": "book-chapter",
+            "authors": [
+              "José María Fernández-Crehuet"
+            ],
+            "source": "¿Es nuestro huso horario un problema?",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.17075/enhhp.2017.002",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5944/signa.vol25.2016.16910",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5944/signa.vol25.2016.16910",
+            "title": "La memoria de la Guerra Civil en viñetas: \"El arte de volar\" y \"Un largo silencio\" = Spanish Civil War memory comic strips: \"El arte de volar\" y \"Un largo silencio\"",
+            "publicationDate": "2016-01-01",
+            "workType": "journal-article",
+            "authors": [
+              "Javier Sánchez Zapatero"
+            ],
+            "source": "Signa: Revista de la Asociación Española de Semiótica",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.5944/signa.vol25.2016.16910",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El aumento del cómputo en tiempo de prueba (test-time computation) no resuelve el cuello de botella de la inferencia implícita.",
+        "searchedAt": "2026-12-07T12:56:05.948Z",
+        "resultCount": 8,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 3
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7218305892",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7218305892",
+            "doi": null,
+            "title": "Optimización y paralelización de cómputo para extracción de características de estrellas variables periódicas",
+            "publicationDate": "2025-05-30",
+            "workType": "dissertation",
+            "authors": [
+              "Felipe Clariá Dambolena"
+            ],
+            "source": "Repositorio Digital de la UNC (National University of Cordoba)",
+            "abstract": "Tesis (Lic. en Ciencias de la Computación)--Universidad Nacional de Córdoba, Facultad de Matemática, Astronomía, Física y Computación, 2025.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7218305892",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7160672486",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7160672486",
+            "doi": null,
+            "title": "Rompiendo barreras en el análisis de datos: R4XCL un puente de integración entre R y Excel",
+            "publicationDate": "2026-05-07",
+            "workType": "dissertation",
+            "authors": [
+              "Minor Bonilla Gómez"
+            ],
+            "source": "Investigative News in Education (Universidad de Costa Rica)",
+            "abstract": "En la era de los datos, la brecha entre las herramientas de análisis accesibles y las plataformas de rigor científico representa un obstáculo para la toma de decisiones informada y la reproducibilidad de la investigación. Este trabajo de tesis presenta el diseño, desarrollo y documentación de R4XCL, una herramienta de libre distribución diseñada para integrar el poder computacional y estadístico del lenguaje de programación R directamente en el entorno de Microsoft Excel. Utilizando Basic Excel R Toolkit BERT (s.f.), como puente tecnológico, la solución permite a usuarios sin conocimientos de programación ejecutar análisis de datos avanzados, funciones matemáticas y visualizaciones complejas, tratándolas como funciones nativas de Microsoft Excel. El objetivo principal es la democratización del conocimiento técnico, eliminando las barreras de entrada al análisis de datos avanzado para un amplio espectro de profesionales y académicos familiarizados con Microsoft Excel. R4XCL no solo optimiza la gestión y el despliegue de funcionalidades de R directamente en Microsoft Excel, mediante un repositorio local de librerías, sino que también establece un precedente en la integración de model",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W7160672486",
+            "primaryField": "Mathematics"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7221334886",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7221334886",
+            "doi": "https://doi.org/10.5281/zenodo.23286728",
+            "title": "Procesamiento de Lenguaje Natural (NLP) y Visión Artificial para la Estandarización de Planos Eléctricos",
+            "publicationDate": "2026-10-10",
+            "workType": "article",
+            "authors": [
+              "Gaciel Islas Avila"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "La documentación eléctrica generada en campo (croquis a mano alzada, levantamientos y diagramasunifilares redibujados) presenta una variabilidad topológica y gráfica que impide su procesamientoautomático con reglas fijas. Este documento propone y detalla una arquitectura de referencia quecombina Visión Artificial (preprocesamiento, detección de símbolos, reconocimiento óptico decaracteres y reconstrucción de conectividad) con Procesamiento de Lenguaje Natural (normalizaciónde anotaciones, reconocimiento de entidades, extracción de relaciones y resolución contra un catálogonormativo) para producir una representación estructurada y verificable del plano.A partir de dicha representación se derivan, de forma determinista y trazable, las listas de materiales(BOM) por tipo de estructura (RD3, VD3, AD3) y se integran directamente en hojas de cálculo paragenerar inventarios sin captura manual. Se describen contratos de datos, estrategias de evaluación,controles de calidad con revisión humana por excepción, aspectos de seguridad y confidencialidad, yuna hoja de ruta de adopción por fases.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.23286728",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv1tqcx90.8",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv1tqcx90.8",
+            "title": "El test de inferencia en la determinación del hecho negativo",
+            "publicationDate": "2021-01-21",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La prueba diabólica penal",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv1tqcx90.8",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.yeq33mwr3",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.yeq33mwr3",
+            "title": "El cuello de botella del mundo: quién manda de verdad en el estrecho de Ormuz",
+            "publicationDate": "2026-04-20",
+            "workType": "posted-content",
+            "authors": [
+              "Julián Silva"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.yeq33mwr3",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31819/9783964562456-006",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31819/9783964562456-006",
+            "title": "¿Tiempo andino o tiempo europeo? El cómputo cumulativo y retroactivo de Guarnan Poma de Ayala",
+            "publicationDate": "1991-12-31",
+            "workType": "book-chapter",
+            "authors": [
+              "Pierre Duviols"
+            ],
+            "source": "La concepción de tiempo y espacio en el mundo andino",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31819/9783964562456-006",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.62659/se1601301",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.62659/se1601301",
+            "title": "Conclusiones del Seminario La prueba en el Proceso Civil. Madrid, del 2 al 4 de noviembre de 2016",
+            "publicationDate": "2016",
+            "workType": "book-part",
+            "authors": [],
+            "source": "La prueba en el proceso civil",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.62659/se1601301",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.62659/se0800301",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.62659/se0800301",
+            "title": "Conclusiones del Seminario La Prueba en el Proceso Penal: Especial Referencia a la Prueba Indiciaria. Madrid, del 7 al 9 de mayo de 2008",
+            "publicationDate": "2009",
+            "workType": "book-part",
+            "authors": [],
+            "source": "La prueba en el proceso penal: especial referencia a la prueba indiciaria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.62659/se0800301",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "dff7648d0c6aa951b9d9",
+    "slug": "analisis-de-la-incapacidad-de-los-agentes-llm-para-la-actualizacion-de-p",
+    "title": "Análisis de la incapacidad de los agentes LLM para la actualización de preferencias implícitas",
+    "excerpt": "Un estudio identifica una brecha crítica entre la capacidad de los modelos de lenguaje para procesar instrucciones explícitas y su dificultad para inferir cambios de preferencia a partir de eventos de la vida.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-07T13:00:27.163Z",
+    "tags": [
+      "tecnologia",
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Marco de diagnóstico y metodología de evaluación",
+        "paragraphs": [
+          "El trabajo propone un nuevo marco de diagnóstico diseñado para aislar la capacidad de inferencia de preferencias a partir de eventos implícitos de la simple recuperación de memoria estándar. El estudio evalúa nueve modelos distintos utilizando un conjunto de 27,720 ítems para determinar si la alineación entre el usuario y el asistente es una capacidad aislada del modelo o una propiedad del sistema de interacción acoplado. Este enfoque busca entender cómo los cambios en las circunstancias de vida, comunicados mediante eventos y no declaraciones, afectan la actualización de la asistencia personalizada."
+        ]
+      },
+      {
+        "heading": "Discrepancia entre procesamiento explícito e implícito",
+        "paragraphs": [
+          "Los resultados revelan una disparidad notable en el desempeño de los modelos: mientras que los asistentes respetan las revisiones de preferencias declaradas explícitamente con una precisión casi perfecta, su capacidad para reconocer revisiones implícitas es extremadamente baja, situándose entre el 2.2% y el 13.3%. Este rendimiento se encuentra significativamente por debajo del nivel del azar. En contraste, los anotadores humanos demostraron una alta capacidad de resolución, alcanzando un 93.3% de precisión general y un 90.0% en subconjuntos estrictamente inequívocos."
+        ]
+      },
+      {
+        "heading": "Límites de la capacidad de cómputo y recuperación",
+        "paragraphs": [
+          "El estudio analiza las posibles causas de este déficit, descartando que se trate de un fallo en la recuperación de información en contextos largos o de una limitación que pueda resolverse mediante el incremento del cómputo en tiempo de prueba. La investigación sugiere que la dificultad no reside en la memoria del modelo, sino en la desconexión entre la detección de eventos y la inferencia de la nueva preferencia. Los rastros de razonamiento evaluados a ciegas indican una disociación que impide que los modelos actuales repliquen la legibilidad de las señales implícitas que los humanos procesan con facilidad."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio concluye que los agentes LLM actuales poseen una capacidad robusta para seguir instrucciones explícitas, pero carecen de la competencia necesaria para la inferencia de preferencias implícitas derivadas de eventos. Se establece que este déficit no es un problema de memoria o de potencia de cálculo, sino una limitación fundamental en la capacidad de razonamiento para conectar eventos con cambios de preferencia, una tarea que los humanos ejecutan con una precisión muy superior."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+        "url": "https://arxiv.org/abs/2612.06323"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

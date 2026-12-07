@@ -1,0 +1,596 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "5bf6ba9b9a78018f37f3",
+  "createdAt": "2026-12-07T13:00:24.172Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.06327",
+    "publishedAt": "2026-12-07T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio evalúa la capacidad de siete modelos de lenguaje de gran tamaño (LLM) para realizar análisis de decisiones de forma autónoma utilizando el diagrama de influencia 'Oil Wildcatter'. Los resultados muestran una diferencia crítica en el método de ejecución: la resolución directa en contexto presenta fallos en la integración de pasos y problemas de condicionamiento numérico, mientras que la delegación de la tarea a la escritura de código mejora drásticamente la precisión. Específicamente, la resolución mediante programación alcanzó un 82% de éxito frente al 39% de la respuesta directa. No obstante, persisten errores de especificación silenciosos, como la inclusión errónea de costos hundidos en el análisis.",
+    "research_questions": [
+      "¿Cuál es la diferencia en la tasa de éxito entre la resolución directa de problemas de decisión en contexto y la delegación de la tarea a la generación de código?",
+      "¿Qué mecanismos causan el fallo en la integración de pasos cuando los LLM realizan cálculos directamente?",
+      "¿Qué tipos de errores de especificación lógica persisten incluso en los modelos más potentes al formular problemas de decisión?"
+    ],
+    "claims_to_verify": [
+      "La delegación de la tarea a código aumenta la precisión del 39% al 82% en el problema Oil Wildcatter.",
+      "La resolución directa en contexto requiere un campo de razonamiento previo al resultado numérico para corregir defectos de salida estructurada.",
+      "Los modelos más fuertes logran formular correctamente problemas de decisión en lenguaje natural en el 100% de los casos probados (128/128).",
+      "Existe un error recurrente de especificación donde se tratan los costos hundidos como relevantes para la decisión."
+    ],
+    "limitations": [
+      "El estudio se limita a siete modelos de cuatro proveedores distintos.",
+      "La evaluación se basa en un problema de decisión específico (Oil Wildcatter).",
+      "Los resultados de formulación pueden verse afectados por la naturaleza de las especificaciones de lenguaje natural utilizadas.",
+      "El texto se corta antes de completar la comparación de errores entre modelos específicos (GPT-4o)."
+    ],
+    "suggested_angle": "La superioridad de la delegación de tareas a código frente al razonamiento directo para garantizar la precisión en el análisis de decisiones complejo.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-07T12:58:07.229Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "La delegación de la tarea a código aumenta la precisión del 39% al 82% en el problema Oil Wildcatter.",
+        "searchedAt": "2026-12-07T12:56:42.753Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.2307/j.ctvjk2x61.6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvjk2x61.6",
+            "title": "La búsqueda del “subiecto” perdido",
+            "publicationDate": "2017-03-08",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Senderos en la niebla. Repensar el papel de la educación y la tarea de la universidad",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctvjk2x61.6",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18800/themis.202401.001",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18800/themis.202401.001",
+            "title": "El problema de la codificación en la actualidad y el paradigma del Código Civil. Celebremos y reflexionemos",
+            "publicationDate": "2024-10-17",
+            "workType": "journal-article",
+            "authors": [
+              "Mauro Grondona"
+            ],
+            "source": "THEMIS Revista de Derecho",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18800/themis.202401.001",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5514/rmac.v48.i2.84463",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5514/rmac.v48.i2.84463",
+            "title": "Frecuencia y tipos de retroalimentación sobre la precisión del responder en una tarea de discriminación condicional",
+            "publicationDate": "2022-12-29",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Revista Mexicana de Análisis de la Conducta",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5514/rmac.v48.i2.84463",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.38979746.9",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.38979746.9",
+            "title": "EL FENÓMENO DE LA DELEGACIÓN DE COMPETENCIAS EN EL MARCO DEL CUMPLIMIENTO NORMATIVO",
+            "publicationDate": "2021-06-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La responsabilidad penal del compliance officer",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.38979746.9",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.30972/rfce.015351",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.30972/rfce.015351",
+            "title": "El problema del derecho a la identidad en el Código Civil y Comercial de la Nación",
+            "publicationDate": "2015-09-08",
+            "workType": "journal-article",
+            "authors": [
+              "José Miguel Cruz"
+            ],
+            "source": "Revista de la Facultad de Ciencias Económicas",
+            "abstract": "Este trabajo ha visto la luz con la modesta intención de resaltar uno de los desaciertos que contiene el código civil y comercial en materia de filiación e identidad: la adopción de un sistema que restringe el acceso a la información identificatoria del donante al concebido por las técnicas de reproducción humana asistida. Con apoyo en la legislación y la jurisprudencia pertinente es que se propone una eventual reforma del art. 564 adoptando un régimen más favorable al concebido por las técnicas de referencia en concordancia con el sistema de derechos humanos.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.30972/rfce.015351",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La resolución directa en contexto requiere un campo de razonamiento previo al resultado numérico para corregir defectos de salida estructurada.",
+        "searchedAt": "2026-12-07T12:56:52.498Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7213708078",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7213708078",
+            "doi": null,
+            "title": "Desarrollo de un sistema basado en múltiples LLMs mediante técnicas de ensamblaje para la mejora de la calidad de la información",
+            "publicationDate": "2026-07-01",
+            "workType": "dissertation",
+            "authors": [
+              "Marcos de Miguel Vara"
+            ],
+            "source": "Archivo Digital UPM (Universidad Politécnica de Madrid)",
+            "abstract": "El presente Trabajo de Fin de Grado aborda el diseño, la implementación y la evaluación empírica de un sistema de ensamblaje multi-agente de Modelos de Lenguaje de Gran Tamaño (LLMs) basado en técnicas de fusión a nivel de salida (late fusion). En el paradigma actual de la Inteligencia Artificial, los modelos individuales se enfrentan a limitaciones críticas como las alucinaciones por desbordamiento estocástico. La hipótesis central de esta investigación sostiene que la combinación de las predicciones de múltiples modelos heterogéneos mediante mecanismos de agregación permite mitigar los errores individuales. El estudio analiza comparativamente cuatro paradigmas de consenso en el espacio de predicción: la Votación por Mayoría (MV) como base de acuerdo simple, el algoritmo de Peso Óptimo (OW) fundamentado en la asignación dinámica de pesos según la tasa de acierto histórico por dominio, el método de Popularidad Sorprendente Inversa (ISP) orientado a penalizar matemáticamente la correlación de errores compartidos mediante matrices de covarianza, y la Mezcla de Expertos en Razonamiento (MoRE), que opera delegando el control de la respuesta final al agente catalogado estadísticamente c",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7213708078",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7160982228",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7160982228",
+            "doi": "https://doi.org/10.5281/zenodo.20159788",
+            "title": "ARQUITECTURA DE UN AGENTE AUTÓNOMO BASADO EN LLM PARA LA FACTURACIÓN ELECTRÓNICA EN ERP",
+            "publicationDate": "2026-03-18",
+            "workType": "dissertation",
+            "authors": [
+              "Araceli Velázquez Gutiérrez"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "Resumen La emisión de comprobantes fiscales digitales (CFDI 4.0) representa un desafío normativo de alto rigor para las microempresas mexicanas, donde la correcta clasificación de productos según los catálogos del SAT es crítica. No obstante, la captura manual genera errores sistemáticos y omisiones que comprometen la integridad fiscal. Esta investigación emplea la metodología de Investigación en Ciencias del Diseño (DSR) para diseñar, implementar y evaluar un agente inteligente autónomo, SCIVBott, integrado a un sistema ERP local en el estado de Michoacán. El artefacto se fundamenta en una arquitectura de Generación Aumentada por Recuperación (RAG) que utiliza el modelo de embeddings mxbai-embed-large-v1 ejecutadolocalmente mediante Ollama, con almacenamiento vectorial en PostgreSQL (pgvector) y orquestación en la plataforma n8n. Los resultados demuestran que esta arquitectura local elimina las alucinaciones críticas observadas en modelos generativos de propósito general. La evaluación experimental reveló que la curación y reducción del espacio vectorial, pasando de 52,517 a menos de 800 registros específicos por giro, permitió identificar que el 42.6% de las clasificaciones manua",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.20159788",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7126363993",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7126363993",
+            "doi": null,
+            "title": "Desarrollo de una aplicación móvil para la resolución de problemas de optimización del cálculo diferencial",
+            "publicationDate": "2020-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Julián David Arévalo Garcia",
+              "Camilo Sebastian Guerrero Briceño"
+            ],
+            "source": "Ciencia Unisalle (Universidad de La Salle)",
+            "abstract": "El presente trabajo consiste en el desarrollo de una aplicación móvil que facilite la comprensión de un problema de optimización en los estudiantes de cálculo diferencial, y a su vez de soporte al proyecto de investigación “Aprendiendo a solucionar problemas de optimización del cálculo diferencial a través de tecnología móvil”. Este trabajo es efectuado por los autores como auxiliares del proyecto de investigación. Las actividades que se tendrán en cuenta en el desarrollo incluyen un levantamiento de requerimientos en bases de datos sobre las aplicaciones móviles existentes en el mercado y un análisis en el aprendizaje de las matemáticas, en especial del tema solución de problemas de máximos y mínimos de una función en el área de cálculo diferencial, por medio de dispositivos móviles. La metodología por desarrollar utilizará las etapas de recolección de información, validación de la investigación, diagrama de procesos, diseño de bases de datos e interfaces y validación de funcionalidad del aplicativo. La recolección consiste en revisar artículos científicos, revistas y bases de datos las cuales contengan relación con la temática propuesta, la otra parte de esta etapa es realizar un",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7126363993",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7202016407",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7202016407",
+            "doi": null,
+            "title": "Desarrollo de un prototipo de Chatbot Educativo para apoyo en la adopción de prácticas ágiles en estudiantes universitarios de Computación",
+            "publicationDate": "2026-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Andy Joel Macas Moreno"
+            ],
+            "source": "Universidad Politécnica Salesiana Repositorio Digital (Universidad Politécnica Salesiana)",
+            "abstract": "Los estudiantes de carreras de Tecnología, y en particular los de Computación, tropiezan al aplicar Scrum y Kanban en sus proyectos académicos. Las dudas aparecen fuera del horario de clases, cuando ya no queda a quién preguntar, y el material disponible mezcla guías oficiales, blogs y foros de rigor desigual. Este trabajo presenta un prototipo de chatbot educativo que responde preguntas sobre prácticas ágiles y fundamenta cada respuesta en fuentes verificadas como la Guía de Scrum, la Guía de Kanban y el Manifiesto Ágil. El prototipo se construyó sobre FastAPI, LangChain y ChromaDB. Su capa de proveedores admite cinco motores intercambiables (OpenAI, Anthropic, Google, DeepSeek y Ollama) mediante el patrón Factory. Cada respuesta atraviesa un flujo de generación aumentada por recuperación que consulta una base vectorial de documentos curados, y ese anclaje mantiene a raya las alucinaciones. La calidad se evaluó contra la norma ISO/IEC 25010 combinando pruebas funcionales con pytest, pruebas de carga con JMeter, análisis estático con flake8, mypy y pylint, la evaluación del pipeline RAG sobre un dataset verificado y una sesión con usuarios reales. La matriz reúne 118 casos automati",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7202016407",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4303969323",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4303969323",
+            "doi": "https://doi.org/10.20868/upm.thesis.1946",
+            "title": "Metodología para la definición de requisitos en proyectos de data mining",
+            "publicationDate": "2009-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "José Alberto Gallardo Arancibia"
+            ],
+            "source": null,
+            "abstract": "In the last few years, the development of a significant amount of Data Mining projects has been done and the forecast is that this quantity will increase in the near future. The causes that stimulate this increase are many; mainly, the great amount of data that is daily generated and stored in the organization’s data bases, the impossibility to process and analyze big data volumes with classical analysis methods and the need in the organizations to discover patterns, relations, rules and useful associations in them, that would provide relevant information or knowledge for the decision making process. When the challenge of beginning a Data Mining Project is taken, the elicitation, analysis and modeling of the user’s requirements (Requirements Engineering process) become outstanding activities for the project success. Nevertheless, these activities are the less explored, due to the inexistence of ad-hoc techniques, procedures or methods for these purposes. Although in the Situation Assessment task, that belongs to the first phase (Business Understanding), of the CRISP-DM (Cross Industry Standard Process for Data Mining) standard process, one of the most used process in the industrial",
+            "citedByCount": 22,
+            "url": "https://doi.org/10.20868/upm.thesis.1946",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "crossref:10.26820/recimundo/1.5.2017.408-466",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26820/recimundo/1.5.2017.408-466",
+            "title": "Efectos del impuesto a la salida de divisas en la inversión extranjera directa en Ecuador, período 2012-2015",
+            "publicationDate": "2017-12-20",
+            "workType": "database",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.26820/recimundo/1.5.2017.408-466",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.7764/tesisuc/edu/64437",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/tesisuc/edu/64437",
+            "title": "Potenciar la recuperación de aprendizajes no desarrollados en contexto de pandemia : constituyendo un Equipo de Liderazgo Instruccional (ELI) para relevar aprendizajes claves en Razonamiento Matemático",
+            "publicationDate": "2023-04-11",
+            "workType": "dissertation",
+            "authors": [
+              "Catalina Muñoz Romero"
+            ],
+            "source": null,
+            "abstract": "Este trabajo de investigación-acción, valora el proceso de implementación de prácticas de liderazgo instruccional en un liceo técnico profesional de la comuna de Santiago, para potenciar la recuperación de aprendizajes descendidos en contexto de pandemia en la asignatura de matemática en segundo medio, utilizando horas de libre disposición. En este establecimiento se constituye un Equipo de Liderazgo Instruccional (ELI), conformado por el director, coordinadores y docentes, quienes buscan reducir las brechas de aprendizaje utilizando la asignatura de Razonamiento Matemático de 2° Medio, mediante la estrategia didáctica del aula invertida. Levantando datos de la institución, resultados de evaluaciones y entrevistas semiestructuradas, se recoge el impacto de las prácticas desarrolladas, en las que destacan los espacios de participación docente en la toma de decisiones pedagógicas y en la capacidad de resolución que tiene este espacio. Desde los resultados en evaluaciones y el análisis de las entrevistas, se releva una apreciación positiva de las medidas implementadas, sin embargo, se concluye que esto corresponde a una tarea paulatina con foco sostenido en la mejora. Además, destaca ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/tesisuc/edu/64437",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35763/aiem.v1i8.122.g108",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35763/aiem.v1i8.122.g108",
+            "title": "La resolución de problemas en los libros de texto: un instrumento para su análisis",
+            "publicationDate": "2019-07-04",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35763/aiem.v1i8.122.g108",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35763/aiem.v1i8.122.g110",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35763/aiem.v1i8.122.g110",
+            "title": "La resolución de problemas en los libros de texto: un instrumento para su análisis",
+            "publicationDate": "2019-07-04",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35763/aiem.v1i8.122.g110",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.2321985.12",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.2321985.12",
+            "title": "LA INFLUENCIA DE LA LITIGIOSIDAD EN LA CULTURA",
+            "publicationDate": "2011-04-25",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Derecho, cultura y ritual",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.2321985.12",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Los modelos más fuertes logran formular correctamente problemas de decisión en lenguaje natural en el 100% de los casos probados (128/128).",
+        "searchedAt": "2026-12-07T12:57:07.415Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1534160464",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1534160464",
+            "doi": "https://doi.org/10.5821/dissertation-2117-93828",
+            "title": "Factores que facilitan el éxito y la continuidad de los equipos de mejora en la empresas industriales. Modelo de implantación, aplicación y medición de los resultados en una empresa piloto",
+            "publicationDate": "2005-05-16",
+            "workType": "dissertation",
+            "authors": [
+              "Antonio Robert Gadea"
+            ],
+            "source": "UPCommons institutional repository (Universitat Politècnica de Catalunya)",
+            "abstract": "Des de l'inici de la meva activitat laboral a final dels anys setanta he viscut experiències de implantació de Equips de Millora en diverses empreses del nostre entorn industrial, algunes de les quals formaven part de grups multinacionals. Aquestes experiències seguient els mètodes de diversos experts internacionals. Malgrat els esforços esmerçats en el llançament, en molts casos aquests no es veien recompensats pels resultats obtinguts, i l'activitat dels Equips s'anava progressivament abandonant. Tanmateix els experts, tant els tècnics com els psicòlegs industrials, han continuat sempre afirmant la bondat d'aquestes pràctiques, que s'ofereixen en el mercat sota denominacions com «Mètode Juran», «Mètode Deming» o «Six Sigma». ¿Perquè una activitat en teoria tant beneficiosa és tan difícil de portar a la pràctica? ¿Quins són els factors que afavoreixen l'èxit i la continuïtat dels Equips? L'estudi de les principals metodologies disponibles en el mercat, dels mecanismes del procés d'aprenentatge, de les informacions aportades per un grup de 15 empreses, i de la experiència pròpia en una empresa pilot ens ha permès proposar i provar un model que dona resposta a les preguntes exposade",
+            "citedByCount": 6,
+            "url": "https://doi.org/10.5821/dissertation-2117-93828",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2980230381",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2980230381",
+            "doi": "https://doi.org/10.23857/978-9942-8594-0-2",
+            "title": "Los Procesos de Aprendizaje en la Educación",
+            "publicationDate": "2019-08-15",
+            "workType": "book",
+            "authors": [
+              "Monserrate Dalila del Roció Alcívar Cedeño",
+              "Norma Lastenia Pazmiño",
+              "Marjorie Mariana Gómez Zambrano",
+              "Mélida Asunción Barreto Pico",
+              "Nancy Lorena Reyes Mero",
+              "Yester Marllory López Zambrano"
+            ],
+            "source": "Casa Editora del Polo eBooks",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.23857/978-9942-8594-0-2",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2968353162",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2968353162",
+            "doi": null,
+            "title": "Modelo afectivo-cognitivo basado en el perfil de los estudiantes durante el aprendizaje de matemáticas con un Sistema Tutor Inteligente",
+            "publicationDate": "2018-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Huerta Pacheco",
+              "Nery Sofía"
+            ],
+            "source": "DSpace (Universidad Veracruzana)",
+            "abstract": "La presente investigación analiza el efecto que muestran las características y preferencias de los estudiantes en el logro cognitivo y el afecto, ya que actualmente existen diversos modelos afectivos y cognitivos que han sido reportados, sin embargo, hasta el momento hay un limitado desarrollo debido a la complejidad de los mismos. Los marcos teóricos proponen un vínculo afectivo-cognitivo, que aún no ha sido evaluado empíricamente en México.",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2968353162",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2497531328",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2497531328",
+            "doi": "https://doi.org/10.5821/dissertation-2117-96138",
+            "title": "Efecto de un modelo de enseñanza utilizando el \"Humor\" y la \"Simpatía\" en el aprendizaje de conceptos de física",
+            "publicationDate": "2016-01-13",
+            "workType": "dissertation",
+            "authors": [
+              "Martha Dumois González"
+            ],
+            "source": "UPCommons institutional repository (Universitat Politècnica de Catalunya)",
+            "abstract": "The problem of academic achievement on the basic concepts of mechanical physics in the preparatory course of Introduction to Physics, and attitude of students to the course are the triggers for this study, on the development of a methodology, of teaching and learning using humor and sympathy as teaching tools. The hypothesis of this research suggests that the teaching model humorous constructivism increases the academic achievement of typical students of the course Introduction to Physics that offers the Polytechnic University of Puerto Rico. Behaviorist, constructivist, connectivist randomly assigned as the control groups, and the experimental group, the humorous constructivist model, to test this hypothesis, were the models used. The humorous constructivist model includes teaching strategies focused on the integration of everyday problems presented in a humorous, interesting and entertaining way. Statistical analysis was performed by comparing the results of the Force Concept Inventory (FCI), offered as recommended by its authors as pre and post tests. They were compared using the Tukey test, and this revealed that the humorous constructivist and constructivist learning models im",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.5821/dissertation-2117-96138",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2611853016",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2611853016",
+            "doi": null,
+            "title": "Diseño de módulos de instrucción para el concepto de aproximación local en el marco de las fases de aprendizaje del modelo de Van Hiele",
+            "publicationDate": "2005-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Edison Darío Vasco Agudelo",
+              "Jorge Beltrán"
+            ],
+            "source": "Institutional Repository University of Antioquia (University of Antioquia)",
+            "abstract": "RESUMEN: En los trabajos de exploración del modelo educativo de van Hiele, reportados hasta la fecha, se ha explorado como los alumnos manifiestan su razonamiento. En este trabajo se diseñan por primera vez, y de manera rigurosamente comprobada, los módulos de instrucción que el maestro debe seguir para propiciar el progreso de un alumno en su nivel de razonamiento relativo al concepto de aproximacion local y para llevar al alumno hasta las puertas de la formalización de las nociones fundamentales del análisis matemático.",
+            "citedByCount": 5,
+            "url": "https://openalex.org/W2611853016",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.31819/9783968691688-013",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31819/9783968691688-013",
+            "title": "Figure",
+            "publicationDate": "2021-12-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "\"Discurso filosófico sobre el lenguaje de los animales\" en una traducción ¿novohispana?",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31819/9783968691688-013",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.51438/djnammour2021",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.51438/djnammour2021",
+            "title": "El efecto dominó en los casos de drogadicción: el principio de “tratamiento en lugar de judicialización” avanza en los juzgados luego de una decisión histórica de casación",
+            "publicationDate": "2021",
+            "workType": "journal-article",
+            "authors": [
+              "Karim Nammour"
+            ],
+            "source": "Derecho en breve",
+            "abstract": "Este artículo discute los distintos caminos que se tomaron en el transcurso del litigio estratégico que apuntaba a consagrar el derecho de los familiares de las personas desaparecidas durante la guerra civil en el Líbano a saber qué pasó con ellas, o como se denominó, \"el derecho a saber\". Además, aborda los motivos por los que utilizar el litigio estratégico permite trasladar efectivamente un tema de la arena política a la judicial; los criterios que utiliza y las cosideraciones hechas en la selección de los casos, y los métodos de trabajo. Finalmente, el artículo plantea las herramientas que se deben tener en cuenta para estar preparado para abordar las acciones de la corte en los medios, y combatir cualquier reincidencia judicial al respecto o cualquier intervención de los poderes políticos que pretenda reorientar la corte o prevenir la implementación de sus fallos.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.51438/djnammour2021",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.59760/8733057.09",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.59760/8733057.09",
+            "title": "Mujeres en los sistemas de comisiones de los Congresos subnacionales en México: Más allá de la representación descriptiva",
+            "publicationDate": "2020-05-11",
+            "workType": "book-chapter",
+            "authors": [
+              "Erika García-Méndez"
+            ],
+            "source": "Mujeres y administración pública en los órdenes de gobierno en México. Capacidad de decisión y poder en el espacio público",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.59760/8733057.09",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5209/esmp.69212",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5209/esmp.69212",
+            "title": "Product placement en el videoclip musical mainstream: análisis de los casos más visualizados en YouTube de 2015 a 2019",
+            "publicationDate": "2020-10-29",
+            "workType": "journal-article",
+            "authors": [
+              "Ana Sedeño-Valdellos",
+              "Hanna Schubert"
+            ],
+            "source": "Estudios sobre el Mensaje Periodístico",
+            "abstract": "The phenomenon of product placement develops transversally in all current audiovisual formats. However, a greater presence of brands has been observed in messages such as music video, central formats on social networks of audiovisual content such as YouTube. The study is carried out on a sample of 125 most viewed music videos, in which the brands and types of products, the location, presence and place of the location, as well as other variables of appreciation are analyzed. After a few years where the advertising technique remained stagnant in this format, an important increase is found, as well as a location profile that prioritizes luxury objects, clothing from well-known brands, and an integration profile.",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.5209/esmp.69212",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.25009/stoa.2026.33.2834",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.25009/stoa.2026.33.2834",
+            "title": "Goethe, en los límites del lenguaje",
+            "publicationDate": "2026-02-15",
+            "workType": "journal-article",
+            "authors": [
+              "Emiliano Mendoza Solís"
+            ],
+            "source": "Stoa",
+            "abstract": "El artículo analiza la concepción del tiempo histórico, a la luz del método denominado por Walter Benjamin “historia de los problemas”. Este particular procedimiento de contrastación de visiones del mundo, es aplicado con el propósito de analizar el pensamiento de Goethe y particularmente algunos pasajes de su obra cumbre, Fausto. El análisis da lugar al esclarecimiento de la idea de lenguaje, de paisaje y la función del símbolo como elementos constitutivos de la visión del mundo de Goethe frente a la concepción de Herder y del Primer romanticismo alemán (Frühromantik).",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.25009/stoa.2026.33.2834",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "5bf6ba9b9a78018f37f3",
+    "slug": "analisis-de-la-capacidad-de-los-modelos-de-lenguaje-en-la-resolucion-aut",
+    "title": "Análisis de la capacidad de los modelos de lenguaje en la resolución autónoma de problemas de decisión",
+    "excerpt": "Un estudio sobre el diagrama de influencia 'Oil Wildcatter' revela que la delegación de tareas a la programación supera significativamente la resolución directa en contexto de los LLM.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-07T13:00:27.164Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Metodología y enfoque del estudio",
+        "paragraphs": [
+          "La investigación evalúa el desempeño de siete modelos de lenguaje pertenecientes a cuatro proveedores distintos. El experimento utiliza como base el diagrama de influencia 'Oil Wildcatter', un problema de decisión clásico con una solución conocida. El objetivo principal es determinar si estos modelos pueden ejecutar análisis de decisiones de manera autónoma y correcta, analizando cómo varía el éxito dependiendo de si el cálculo se realiza directamente en el contexto del modelo o si se delega la tarea mediante la creación de código de programación."
+        ]
+      },
+      {
+        "heading": "Resultados de la resolución en contexto frente a la programación",
+        "paragraphs": [
+          "Se observa una disparidad crítica en la precisión según el método empleado. Al realizar la computación directamente en el contexto, los modelos muestran fiabilidad en tareas de un solo paso si se corrige un defecto de salida estructurada, pero fallan al integrar múltiples pasos o presentan problemas de condicionamiento numérico. En contraste, la delegación a código permite que los modelos alcancen un 82% de respuestas correctas en la resolución de arriba hacia abajo, frente a solo un 39% cuando responden de forma directa, según los datos analizados."
+        ]
+      },
+      {
+        "heading": "Limitaciones y errores de especificación",
+        "paragraphs": [
+          "A pesar de la eficacia de la programación, el estudio identifica la persistencia de errores de especificación silenciosos. Se detectó que los modelos pueden formular problemas de decisión de manera incorrecta al incluir elementos irrelevantes, como el tratamiento de costos hundidos como factores decisivos. Por ejemplo, en las pruebas de formulación, se registraron errores específicos en modelos como DeepSeek. Esto indica que, aunque la capacidad de codificación es superior, la comprensión lógica de las premisas del problema sigue siendo un punto de vulnerabilidad."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio concluye que la delegación de tareas de análisis de decisión a la escritura de código es un método más robusto que la resolución directa en los LLM. Sin embargo, la capacidad de los modelos para interpretar correctamente las especificaciones lógicas sigue siendo limitada, manifestándose en errores de formulación que pueden comprometer la validez del análisis final."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+        "url": "https://arxiv.org/abs/2612.06327"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
