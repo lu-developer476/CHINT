@@ -1,6 +1,6 @@
 # Análisis de TURF: Cuantificación de la incertidumbre en agentes de LLM con interacción de herramientas
 
-> Propuesta editorial pendiente de aprobación humana. No está publicada.
+> Artículo publicado tras aprobación editorial manual.
 
 Un nuevo método sin entrenamiento busca mitigar el riesgo de falsos éxitos en agentes de lenguaje mediante la fusión de señales de dispersión y desacuerdo semántico.
 
