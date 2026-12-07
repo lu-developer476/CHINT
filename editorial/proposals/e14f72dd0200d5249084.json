@@ -1,0 +1,528 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "e14f72dd0200d5249084",
+  "createdAt": "2026-12-07T02:23:35.529Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.04775",
+    "publishedAt": "2026-12-04T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio presenta PsyCogSim, un sistema de simulación de entrevistas psiquiátricas basado en múltiples agentes que utiliza un modelo cognitivo inspirado en la terapia cognitivo-conductual (TCC). A diferencia de otros pacientes simulados por LLM, PsyCogSim integra mecanismos psicológicos estables como la evaluación emocional, la evitación y la sensibilidad interpersonal. Los investigadores compararon transcripciones generadas con y sin este condicionamiento cognitivo (CM) utilizando perfiles de pacientes idénticos. Los resultados indican que el condicionamiento CM mejora las calificaciones en 10 de 11 dimensiones evaluadas (como la integración relacional y el afecto encarnado), con una mediana de odds ratio de 2.94, demostrando una mayor calidad en la simulación clínica.",
+    "research_questions": [
+      "¿Puede un modelo cognitivo basado en TCC mejorar la estabilidad de los mecanismos psicológicos en pacientes simulados por LLM?",
+      "¿Cómo afecta el condicionamiento de un modelo cognitivo (CM) a la calidad de las transcripciones de entrevistas psiquiátricas en dimensiones clínicas específicas?",
+      "¿Qué relación existe entre la longitud de la transcripción y las calificaciones de calidad en la simulación de entrevistas?"
+    ],
+    "claims_to_verify": [
+      "El condicionamiento CM mejora las calificaciones ordinales en 10 de las 11 dimensiones evaluadas.",
+      "Los odds ratios para el condicionamiento CM oscilan entre 1.78 y 15.29.",
+      "PsyCogSim utiliza un modelo basado en TCC para guiar la evaluación emocional, la evitación y la defensa.",
+      "La longitud de la transcripción muestra asociaciones pequeñas con las calificaciones en 10 de 11 dimensiones."
+    ],
+    "limitations": [
+      "La evaluación de la calidad depende de jueces basados en LLM.",
+      "El estudio utiliza modelos de enlace acumulativo mixtos que deben considerar el agrupamiento de perfiles de pacientes.",
+      "No se especifica la naturaleza de la undécima dimensión donde el CM no mostró asociación significativa."
+    ],
+    "suggested_angle": "Evaluación de la eficacia de los modelos cognitivos basados en TCC para aumentar la fidelidad clínica de los pacientes sintéticos en la formación psiquiátrica.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-05T20:12:53.373Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "El condicionamiento CM mejora las calificaciones ordinales en 10 de las 11 dimensiones evaluadas.",
+        "searchedAt": "2026-12-05T20:12:42.261Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7225491787",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7225491787",
+            "doi": null,
+            "title": "Workshops sobre conservación de energía para estudiantes de Tercero de B.G.U.: Implementación basada en condiciones de aprendizaje",
+            "publicationDate": "2024-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Alex Augusto Pico Estrada"
+            ],
+            "source": "Repositorio Digital de la Universidad Central del Ecuador",
+            "abstract": "La investigación se centra en el desarrollo e implementación del programa educativo EduFit LAND, una herramienta tecnológica diseñada para generar workshops personalizados en base a las condiciones particulares de aprendizaje de estudiantes de Tercero de Bachillerato. El estudio identificó los estilos de aprendizaje, inteligencias múltiples y niveles socioeconómicos de una muestra considerable de varios paralelos, información que sirvió como base para el desarrollo del software. El programa, que alcanzó 73 versiones en su fase Beta, fue sometido a un proceso de pilotaje y mejora continua, evidenciando un incremento del 21.62% en el rendimiento académico tras las correcciones implementadas. Los resultados mostraron una predominancia del estilo de aprendizaje reflexivo, destacando las inteligencias musical e intrapersonal, con una población estudiantil mayoritariamente de nivel socioeconómico medio y alto. La investigación demuestra que la personalización de los workshops según las condiciones de aprendizaje contribuye significativamente a la mejora del proceso de enseñanza-aprendizaje en los contenidos de conservación de la energía.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7225491787",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2832085647",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2832085647",
+            "doi": null,
+            "title": "Enseñanza tradicional y su influencia en el rendimiento académico en Matemática de los estudiantes de educación secundaria de la I.E. Martín de la Riva y Herrera. Lamas – 2016",
+            "publicationDate": "2016-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Mirena Mendoza Sánchez"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "La presente tesis titulada “Enseñanza tradicional y su influencia en el rendimiento académico en Matemática de los estudiantes de educación secundaria de la I.E. Martín De La Riva y Herrera. Lamas – 2016” cuyo objetivo fue determinar la influencia de la enseñanza tradicional en el rendimiento académico en matemática de los estudiantes del tercer grado de educación secundaria de la Institución educativa Martín de la Riva y Herrera- Lamas, es una investigación que se desarrolló en un lapso de seis meses, el método que se empleó fue el preexperimental, la población está constituida por 132 estudiantes de ambos sexos, en una muestra no probabilística por conveniencia conformada por 26 estudiantes del tercer grado del nivel secundario. Se utilizó como instrumentos de investigación dos evaluaciones de matemática diseñadas por el ministerio de educación las cuales consisten en una evaluación diagnóstica y la otra evaluación de salida (offline). Los principales resultados a los que arribamos es que la enseñanza tradicional no influye significativamente en el rendimiento académico en matemática de los estudiantes del tercer grado de la institución educativa Martín de la Riva y Herrera.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2832085647",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2969833239",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2969833239",
+            "doi": "https://doi.org/10.20511/usil.thesis/2657",
+            "title": "Componentes cognitivos y emocionales: Su influencia sobre el rendimiento académico en estudiantes de posgrado en educación, región Callao",
+            "publicationDate": "2011-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "María del Carmen Blásquez Quintana"
+            ],
+            "source": "Universidad San Ignacio de Loyola",
+            "abstract": "La presente investigación estudia la influencia de la capacidad intelectual, los estilos de pensamiento y el componente emocional sobre el rendimiento académico en estudiantes de Maestría en Educación que enseñan en escuelas estatales en una Región del Perú. Los datos se obtuvieron mediante la aplicación del Test de Matrices Progresivas de Raven, el Cuestionario de Estilos de Pensamiento de Sternberg y el Inventario del Componente Emocional de Baron, estableciendo la validez y la confiabilidad de los instrumentos. En el análisis descriptivo se encontró que la mayoría de participantes presenta un componente intelectual superior al promedio, preferencias por los estilos de pensamiento ejecutivo, jerárquico, local, externo y conservador, resaltando el componente emocional desarrollado. La muestra femenina presenta asociaciones positivas entre los componentes intelectual, estilos de pensamiento, componente emocional y el rendimiento académico. Finalmente, se hallan asociaciones negativas en la misma muestra entre los estilos de pensamiento oligárquico, conservador y anárquico en relación al rendimiento académico.",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.20511/usil.thesis/2657",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7225526349",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7225526349",
+            "doi": null,
+            "title": "Diseño e implementación de la batería de test D.R.N.S. para el mejoramiento de los procesos de selección en los aspirantes al bachillerato técnico del SECAP – CERFIN Quito",
+            "publicationDate": "2012-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Darwin Raúl Noroña-Salcedo"
+            ],
+            "source": "Repositorio Digital de la Universidad Central del Ecuador",
+            "abstract": "Trabajo de grado académico en Psicología Industrial, sobre, Orientación Profesional, Psicometría, específicamente Elección de profesión. El objetivo fundamental es Mejorar los procesos de selección de especialidad en el Bachillerato técnico, a través de la construcción y adaptación de una batería de test. La orientación profesional inadecuada a través de test no válidos, produce elecciones de carrera incorrectas; por tanto se pretende probar que las pruebas psicológicas válidas y confiables permiten una selección eficiente. Se fundamenta teóricamente en la psicometría, propuesta por Binet yCattel, basada en la cuantificación de las diferencias individuales; tratado en cuatro capítulos: tests psicológicos, intereses, inteligencia numérica, personalidad, selección de personal. Investigación correlacional no experimental. A cuatrocientos un aspirantes al bachillerato técnico, se ha evaluado intereses, personalidad, e inteligencia numérica, cuyos resultados han permitido ubicar a cada aspirante en la especialidad correspondiente, al cabo de un año se ha evaluado y relacionado el aprovechamiento de este grupo con el grupo que promovido a segundo año de bachillerato. Se ha visualizado me",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W7225526349",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2765731152",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2765731152",
+            "doi": null,
+            "title": "Técnica Didáctica “FIN” para mejorar el Aprendizaje en Matemática en los niños(as) de 3º y 4º grado de aula multigrado de la Institución Educativa Nº 0013 del caserío de Santa Rosa – Saposoa – 2015",
+            "publicationDate": "2016-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Socorro Hidalgo Ruiz"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "El objetivo del presente estudio fue determinar la influencia de la Técnica Didáctica “FIN” en el aprendizaje de matemática de los niños/as de 3° y 4° grado de aula multigrado de la Institución Educativa N° 0013 del caserío de Santa Rosa – Saposoa, 2015; constituyéndose un aporte didáctico para la gestión del aula en escuelas de acción multigrado. El tipo y diseño de investigación fue pre experimental; para ello, se utilizó el diseño de pre y post test con un solo grupo” con una muestra de 20 estudiantes seleccionados de manera no probabilística e intencional, a quienes se aplicó una prueba escrita; dicho instrumento fue validado mediante juicio de expertos. Se empleó técnicas estadísticas descriptivas como la frecuencia absoluta, el porcentaje, la media y desviación estándar; así como, la t de student. Los resultados indican una mejora significativa en el aprendizaje de la matemática; distinguiéndose que el 65% de niños/as de tercer y cuarto grado (13) alcanzaron el logro previsto, el 25% de los niños/as (06) se ubicaron el proceso y solamente un escaso 10% de estudiantes (02) se quedaron en inicio. Además, según la prueba de hipótesis general se obtuvo una t calculada (t c = 4.68",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2765731152",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.1787/728554272345",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/728554272345",
+            "title": "Cuadro 5.1. Impacto de las variables de remesas en las calificaciones otorgadas por las ACC, 1993-2006",
+            "publicationDate": "2009-10-14",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/728554272345",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35376/10324/52107",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35376/10324/52107",
+            "title": "Las dimensiones emocional y creativa en la educación patrimonial desde el ámbito de las CCSS. Evaluación de programas",
+            "publicationDate": "2022-03-02",
+            "workType": "dissertation",
+            "authors": [
+              "Carlos Munilla Garrido"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35376/10324/52107",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvr339pw.7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvr339pw.7",
+            "title": "Condicionamiento competencial en las funciones de apoyo y control del arbitraje",
+            "publicationDate": "2017-10-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El arbitraje entre la autonomía de la voluntad de las partes y el control judicial",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.2307/j.ctvr339pw.7",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4995/thesis/10251/230805",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/thesis/10251/230805",
+            "title": "El rol financiero de las empresas automotrices frente a las calificaciones ESG",
+            "publicationDate": "2025-12-19",
+            "workType": "dissertation",
+            "authors": [
+              "Sorely Amparo García Gutiérrez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4995/thesis/10251/230805",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.62659/cf1202203",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.62659/cf1202203",
+            "title": "El proceso de impugnación de las calificaciones registrales",
+            "publicationDate": "2013",
+            "workType": "book-part",
+            "authors": [
+              "Antonio García Martínez"
+            ],
+            "source": "Encuentro con las Cámaras de Comercio (2012)",
+            "abstract": "En torno al \"recurso judicial\" contra las calificaciones negativas del registrador y las resoluciones expresas y presuntas de la Dirección General de los Registros y del Notariado en materia del recurso contra las calificaciones registrales se sigue manteniendo un vívido debate, reflejo del persistente desacuerdo sobre sus propiedades necesarias o esenciales, que trasciende lo puramente académico, por las diferentes consecuencias, de alcance práctico innegable, que resultan de atribuirle una u otra caracterización. Aun siendo muchas las cuestiones discutidas o polémicas, este trabajo se centra en las dos a las que se atribuye mayor significación, referidas al ámbito objetivo y subjetivo del proceso y a la necesidad de su adecuada delimitación.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.62659/cf1202203",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Los odds ratios para el condicionamiento CM oscilan entre 1.78 y 15.29.",
+        "searchedAt": "2026-12-05T20:12:47.428Z",
+        "resultCount": 6,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 1
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7171475656",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7171475656",
+            "doi": null,
+            "title": "Alopecia Areata: Estudio de las Nuevas Perspectivas de Tratamiento y de su Impacto en la Calidad de Vida y Salud Sexual",
+            "publicationDate": "2026-05-06",
+            "workType": "dissertation",
+            "authors": [
+              "Daniel Muñoz‐Barba"
+            ],
+            "source": "Institutional Repository of the University of Granada (University of Granada)",
+            "abstract": "La alopecia areata (AA) es una enfermedad autoinmune crónica caracterizada por la pérdida no cicatricial del cabello, cuya fisiopatología implica la pérdida del privilegio inmunológico del folículo piloso. En los últimos años, los avances en la comprensión de sus mecanismos inmunopatogénicos han permitido identificar dianas terapéuticas específicas, destacando la vía JAK-STAT, cuya modulación ha revolucionado el abordaje de las formas extensas de la enfermedad. No obstante, la evidencia científica disponible acerca de la efectividad y seguridad de los inhibidores de JAK (iJAK) en condiciones de práctica clínica real, así como sobre los factores predictores de respuesta terapéutica, continúa siendo limitada. Paralelamente, aunque diferentes estudios han evaluado el impacto que la AA tiene sobre la calidad de vida de los pacientes, la mayoría se han centrado en evaluar las alteraciones del estado de ánimo de los mismos y de sus convivientes. Existen determinadas esferas de la calidad de vida relacionada con la salud (CVRS) como el impacto de la enfermedad a largo plazo o sobre la salud sexual, que continúan siendo escasamente exploradas en estudios de investigación e infravalorados d",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7171475656",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "crossref:10.36576/summa.1766",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36576/summa.1766",
+            "title": "Relación de la Comisión internacional para el diálogo entre los Discípulos de Cristo y la Iglesia católica (1977-1981)",
+            "publicationDate": "1984-01-01",
+            "workType": "journal-article",
+            "authors": [
+              "Comisión Internacional para el diálogo entre los..."
+            ],
+            "source": "Diálogo Ecuménico",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.36576/summa.1766",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv31vqp02.5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv31vqp02.5",
+            "title": "Los Horcones:",
+            "publicationDate": "2020-01-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Me voy para estudiar, estudio para volver",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv31vqp02.5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.21142/tl.2014.385",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.21142/tl.2014.385",
+            "title": "El efecto de la política económica en los ratios de riesgo de crédito del Sistema Bancario Peruano entre los años 2002-2001",
+            "publicationDate": "2025-10-13",
+            "workType": "dissertation",
+            "authors": [
+              "Fredy Edwinn Sánchez Cárdenas"
+            ],
+            "source": null,
+            "abstract": "La presente tesis buscar evaluar la posibilidad de un efecto inverso y significativo en términos econométricos de la política fiscal en los Ratios de Riesgo de Crédito (RRC) diferenciado por tipo de producto bancario y moneda. A su vez también se busca la posibilidad de un efecto directo y significativo en términos econométricos de la política monetaria en los Ratios de Riesgo de Crédito diferenciado por tipo de producto bancario y moneda. Para ello, esta investigación se enmarca en un análisis econométrico de largo plazo, en la economía peruana entre los años 2002 y 2011.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.21142/tl.2014.385",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31948/editorialunimar.238.c434",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31948/editorialunimar.238.c434",
+            "title": "La comunicación alternativa en la conservación del Parque Nacional Natural Doña Juana – Cascabel en el Centro Educativo El Troje vereda El Troje (La Cruz, Nariño) entre los años 2017-2019",
+            "publicationDate": "2025",
+            "workType": "book-chapter",
+            "authors": [
+              "Ana María Narváez Muñoz"
+            ],
+            "source": "Comunicación, sociedad y cultura. Experiencias de comunicación para el cambio social en Nariño",
+            "abstract": "El municipio de El Troje, cercano al Parque Nacional Natural Complejo Volcánico Doña Juana - Cascabel, tiene una larga historia de utilización de los recursos naturales con fines domésticos, como la reserva de árboles para combustible y actividades del hogar. En él se practicaba la cacería, y el agua se destinaba para diferentes trabajos diarios, generando con ello diferentes problemáticas que hoy afectan esta región. Por tanto, surge esta iniciativa, orientada a proteger y conservar el entorno y convertir a la población en guardiana protectora del parque y, a la vez, que demuestren su entrega, necesaria para el bien de la comunidad y del Centro Educativo El Troje. Esta experiencia de investigación se desarrolló bajo el paradigma cualitativo, método inductivo y tipo exploratorio-descriptivo. El material metodológico y didáctico para el proceso de formación audiovisual y sensibilización ambiental se diseñó incorporando herramientas didácticas. Los contenidos y actividades estuvieron situados en alentar la creatividad de los niños, acudiendo a su capacidad observadora para enfocar sus ideas en la conservación del medio ambiente.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31948/editorialunimar.238.c434",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv1ks0bwt.5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv1ks0bwt.5",
+            "title": "Entre los saberes y el poder.",
+            "publicationDate": "2012-01-01",
+            "workType": "book-chapter",
+            "authors": [
+              "Mauro Benente"
+            ],
+            "source": "Universidad y conflictividad social",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv1ks0bwt.5",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "PsyCogSim utiliza un modelo basado en TCC para guiar la evaluación emocional, la evitación y la defensa.",
+        "searchedAt": "2026-12-05T20:12:49.087Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.20868/upm.thesis.3474",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.3474",
+            "title": "Evaluación ambiental estratégica: desarrollo de un modelo metodológico para la evaluación de la sostenibilidad ambiental en la planificación urbanística",
+            "publicationDate": "2022-06-10",
+            "workType": "dissertation",
+            "authors": [
+              "Mauricio Gómez Villarino"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.3474",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.zk51vh30x",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.zk51vh30x",
+            "title": "Aplicación de un algoritmo basado en un \"modelo de medición\" para la detección de errores en la medidas experimentales de impedancia",
+            "publicationDate": "2024-07-04",
+            "workType": "dissertation",
+            "authors": [
+              "René Antaño López"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.zk51vh30x",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.36576/summa.180601",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36576/summa.180601",
+            "title": "Propuesta de un Modelo de Gobernanza Ética de la Inteligencia Artificial en Salud para la Provincia de Mendoza, Argentina, basado en el Modelo de la Quíntuple Hélice",
+            "publicationDate": "2026-10-06",
+            "workType": "dissertation",
+            "authors": [
+              "María Florencia Ojeda García"
+            ],
+            "source": null,
+            "abstract": "El presente trabajo de fin de máster propone un modelo de gobernanza ética para la implementación de la inteligencia artificial en el sistema de salud de la Provincia de Mendoza, Argentina, basado en el modelo de la Quíntuple Hélice. Mediante una metodología cualitativa, descriptiva, analítica, comparada y propositiva, se analiza el marco jurídico argentino y provincial, los principales estándares internacionales y la literatura científica especializada. Los resultados evidencian que, si bien existen avances en materia de transformación digital, historia clínica electrónica y protección de datos, persisten brechas regulatorias e institucionales para garantizar una gobernanza ética integral. Como respuesta, se propone un modelo que articula la acción coordinada del Estado, la academia, la industria, las organizaciones de la sociedad civil y la ciudadanía, incorporando mecanismos de coordinación, evaluación de impacto algorítmico, supervisión humana, auditoría y participación. Se concluye que la gobernanza ética y la colaboración entre los actores de la Quíntuple Hélice constituyen condiciones indispensables para una implementación responsable, transparente y centrada en las personas",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.36576/summa.180601",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.5125",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.5125",
+            "title": "Un modelo neuronal basado en la metaplasticidad para la clasificación de objetos en señales 1-d y 2-d",
+            "publicationDate": "2022-10-10",
+            "workType": "dissertation",
+            "authors": [
+              "Alexis Enrique Marcano Cedeño"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.5125",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.33502",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.33502",
+            "title": "Evaluación para el aprendizaje en la asignatura sistemas operativos en modalidad online: un estudio cualitativo basado en la taxonomía de Bloom",
+            "publicationDate": "2022-10-10",
+            "workType": "dissertation",
+            "authors": [
+              "Sonia Pamplona Roche"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.33502",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "e14f72dd0200d5249084",
+    "slug": "analisis-de-psycogsim-simulacion-de-entrevistas-psiquiatricas-mediante-m",
+    "title": "Análisis de PsyCogSim: Simulación de entrevistas psiquiátricas mediante modelos cognitivos",
+    "excerpt": "Un nuevo sistema multi-agente busca dotar a los modelos de lenguaje de mecanismos psicológicos estables para mejorar la calidad de las transcripciones de entrevistas clínicas.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-07T02:23:53.980Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Arquitectura del sistema PsyCogSim",
+        "paragraphs": [
+          "El trabajo propone PsyCogSim, un sistema de entrevistas psiquiátricas sintéticas basado en múltiples agentes. A diferencia de las implementaciones estándar de modelos de lenguaje extensos (LLM), este enfoque integra un modelo cognitivo inspirado en la terapia cognitivo-conductual (TCC). Dicho modelo tiene como objetivo guiar procesos psicológicos específicos como la evaluación emocional, la revelación de información, la evitación, la defensividad, el afrontamiento y la sensibilidad interpersonal, buscando una mayor coherencia en la simulación."
+        ]
+      },
+      {
+        "heading": "Metodología de evaluación y comparación",
+        "paragraphs": [
+          "Para validar el sistema, los investigadores generaron transcripciones comparativas utilizando perfiles de pacientes idénticos, aplicando el condicionamiento del modelo cognitivo (CM) en un grupo y omitiéndolo en otro. La evaluación se realizó mediante jueces basados en LLM a través de 11 dimensiones ordinales, que incluyen la integración relacional, el vínculo evolutivo, el afecto encarnado y la especificidad funcional. Se emplearon modelos mixtos de enlace acumulativo para controlar variables como la longitud de la transcripción y el agrupamiento de perfiles."
+        ]
+      },
+      {
+        "heading": "Resultados del condicionamiento cognitivo",
+        "paragraphs": [
+          "Los datos indican que el condicionamiento por modelo cognitivo se asoció con mejores calificaciones en 10 de las 11 dimensiones evaluadas. Los odds ratios estimados para estas mejoras oscilaron entre 1.78 y 15.29, con una mediana de 2.94. El estudio también observó que la longitud de las transcripciones presentaba asociaciones pequeñas con las calificaciones en la mayoría de las dimensiones. Estos resultados sugieren que la integración de mecanismos de TCC influye en la calidad de la simulación clínica respecto a los modelos sin dicho condicionamiento."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "PsyCogSim demuestra que la integración de un modelo cognitivo basado en TCC mejora significativamente la calidad de las transcripciones de entrevistas psiquiátricas simuladas en casi todas las dimensiones evaluadas. No obstante, el estudio se limita a la comparación de transcripciones mediante jueces de LLM y la observación de asociaciones estadísticas, sin establecer una validación clínica externa definitiva."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation",
+        "url": "https://arxiv.org/abs/2612.04775"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

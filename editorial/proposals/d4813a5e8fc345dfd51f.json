@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "d4813a5e8fc345dfd51f",
+  "createdAt": "2026-12-07T02:23:51.884Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.04779",
+    "publishedAt": "2026-12-04T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio aborda el desafío de predecir la dinámica de la turbulencia debido a su naturaleza multiescala. En arquitecturas encoder-decoder (como U-Nets), las conexiones de salto (skip connections) tradicionales transfieren información de la misma escala, pero fallan en flujos dependientes del tiempo donde la advección desplaza las estructuras. Esto provoca un desalineamiento espacial entre las características del encoder (basadas en el input) y las del decoder (usadas para la predicción futura). Los autores proponen introducir campos de desplazamiento predichos por el decoder para deformar los mapas de características del encoder, alineándolos espacialmente antes de la fusión para mejorar la transferencia de información de escala fina.",
+    "research_questions": [
+      "¿Cómo afecta el desalineamiento espacial causado por la advección a la eficacia de las skip connections tradicionales en modelos encoder-decoder para turbulencia?",
+      "¿Puede la predicción de campos de desplazamiento por parte del decoder mitigar la pérdida de información de escala fina en flujos dependientes del tiempo?",
+      "¿De qué manera la alineación espacial de características mejora la capacidad de aprendizaje de interacciones multiescala en la dinámica de fluidos?"
+    ],
+    "claims_to_verify": [
+      "Las skip connections convencionales fallan en flujos con advección debido al desalineamiento entre las características del encoder y el decoder.",
+      "La introducción de campos de desplazamiento predichos por el decoder permite deformar (warp) los mapas de características del encoder.",
+      "La alineación espacial de las características antes de la fusión mejora la transferencia de información de escala fina.",
+      "El método propuesto aborda el problema de la naturaleza multiescala de la turbulencia de manera más efectiva que las arquitecturas jerárquicas estándar."
+    ],
+    "limitations": [
+      "El resumen no proporciona resultados cuantitativos ni métricas de mejora comparativa.",
+      "No se especifica el tipo de datos de turbulencia o el dataset utilizado para la validación.",
+      "No se detalla el costo computacional adicional de calcular los campos de desplazamiento.",
+      "Falta información sobre la arquitectura específica del modelo de predicción de desplazamiento."
+    ],
+    "suggested_angle": "Optimización de la transferencia de información multiescala en modelos de aprendizaje profundo para fluidos mediante la corrección de desalineamientos por advección.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-05T20:21:53.240Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "Las skip connections convencionales fallan en flujos con advección debido al desalineamiento entre las características del encoder y el decoder.",
+        "searchedAt": "2026-12-05T20:21:09.390Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.59590/upsjb/fcs.med.hum/tesis/2831",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.59590/upsjb/fcs.med.hum/tesis/2831",
+            "title": "Relacion entre los Grados de Anemia Gestacional con las Características Perinatales en Gestantes del Hospital Barranca Cajatambo en el Año 2019",
+            "publicationDate": "2023-07-19",
+            "workType": "dissertation",
+            "authors": [
+              "Gabriela Milagros Vidal Barazorda"
+            ],
+            "source": null,
+            "abstract": "Objetivo: Determinar la relación entre los grados de anemia gestacional con las características perinatales en gestantes del Hospital Barranca Cajatambo en el año 2019 Materiales y Métodos: Es una investigación descriptiva, correlacional, transversa. Se utilizó una población de 124 gestantes con diferentes grados de anemia. La recolección de datos se realizó mediante una ficha de recolección de datos. Su posterior análisis estadístico fue a través del programa Microsoft Excel y SPSS versión 25. Resultados: Se tuvo una edad promedio de 25,3 ± 0,6 años, siendo la edad mínima 14 y la máxima 42 años respectivamente. Así también se evidencia, que la hemoglobina promedio encontrada en las gestantes fue de 9,2 ± 0,1 mg/dl, la edad gestacional promedio fue de 38,5 ± 0,1 semanas teniendo como edad gestacional mínima de 35 y máxima 42 semanas, y, finalmente el peso promedio de los recién nacidos fue de 2728,3 ± 38,6 gramos habiéndose presentado recién nacidos con peso mínimo de 1954 gramos y peso máximo de 4100 gramos. En el presente estudio se evidenció que los factores asociados a las características perinatales son el grado de instrucción, la anemia gestacional, la administración de hierr",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.59590/upsjb/fcs.med.hum/tesis/2831",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.21664/2238-8869.2025v14i1.p124-144",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.21664/2238-8869.2025v14i1.p124-144",
+            "title": "INFLUENCIA DEL AUTOCONCEPTO ESTUDIANTIL Y LAS CARACTERÍSTICAS DEL CUERPO ACADÉMICO EN EL RENDIMIENTO ESTUDIANTIL",
+            "publicationDate": "2025-02-18",
+            "workType": "journal-article",
+            "authors": [
+              "Liliana Pedraja-Rejas",
+              "César Lecaros",
+              "Carolane Riquelme"
+            ],
+            "source": "Fronteira: Journal of Social, Technological and Environmental Science",
+            "abstract": "La presente investigación se enmarca en explorar la relación entre el autoconcepto estudiantil, las características de los académicos y sus respectivas influencias en el rendimiento académico. Para cumplir este objetivo se realizó un estudio cuantitativo, efectuando un análisis de regresión lineal múltiple en una muestra compuesta por 170 estudiantes de las carreras de tres carreras, pertenecientes a dos universidades regionales. Los resultados del estudio indican que existe una relación significativa entre las variables. Por un lado, se concluye que un autoconcepto positivo se asocia con un mejor rendimiento académico, lo que corrobora la importancia de considerar factores psicológicos y emocionales en el proceso educativo. Por otro lado, se observó que la percepción que poseen los estudiantes sobre las características de sus profesores también influye de manera importante en su rendimiento académico. Aquellas características positivas de los docentes (tales como buen manejo de temas, empatía y motivación hacia sus estudiantes) mejoran la experiencia educativa en los estudiantes y, en consecuencia, mejoran también su desempeño. Finalmente, pese a las limitaciones del estudio, el a",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.21664/2238-8869.2025v14i1.p124-144",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv253f5h2.6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv253f5h2.6",
+            "title": "CONSECUENCIAS PARA EL CARIBE DEL RESTABLECIMIENTO DE LAS RELACIONES ENTRE CUBA Y ESTADOS UNIDOS",
+            "publicationDate": "2017-01-01",
+            "workType": "book-chapter",
+            "authors": [
+              "Marlén Sánchez Gutiérrez"
+            ],
+            "source": "Cuba en sus relaciones con el resto del Caribe",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv253f5h2.6",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.12804/tj9789587843989.02",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.12804/tj9789587843989.02",
+            "title": "El deber de investigar en el Sistema Interamericano de Protección de los Derechos Humanos: las tensiones entre los derechos de las víctimas y las garantías del debido proceso del acusado",
+            "publicationDate": "2020",
+            "workType": "book-chapter",
+            "authors": [
+              "Ingrid Rodríguez-Valenzuela"
+            ],
+            "source": "Reflexiones sobre el Sistema Interamericano de Derechos Humanos",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.12804/tj9789587843989.02",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.12795/tpdm.2021.i2.03",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.12795/tpdm.2021.i2.03",
+            "title": "Tratamiento de la inserción sociolaboral de las mujeres víctimas de violencia de género en los instrumentos convencionales del Derecho del Trabajo y en el Derecho Comparado, con especial atención de las dobles o triples vulnerabilidades.",
+            "publicationDate": "2021",
+            "workType": "journal-article",
+            "authors": [
+              "Emilia Castellano Burguillo"
+            ],
+            "source": "Trabajo, persona, derecho, mercado. Revista de estudios sobre ciencias del trabajo y protección social",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.12795/tpdm.2021.i2.03",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La introducción de campos de desplazamiento predichos por el decoder permite deformar (warp) los mapas de características del encoder.",
+        "searchedAt": "2026-12-05T20:21:25.740Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.2307/j.ctvr43hxb.5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvr43hxb.5",
+            "title": "La Consultoría para los Derechos Humanos y el Desplazamiento, el observatorio del desplazamiento interno y el refugio por la violencia en Colombia",
+            "publicationDate": "2019-04-24",
+            "workType": "book-chapter",
+            "authors": [
+              "Marco Rom Erosilva"
+            ],
+            "source": "Defensa de los derechos humanos de los migrantes y refugiados",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.2307/j.ctvr43hxb.5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4272/978-84-9745-432-2.ch2",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4272/978-84-9745-432-2.ch2",
+            "title": "Los salarios minimos profesionales amparados por la ley alemana de desplazamiento del trabajador; Los salarios minimos profesionales amparados por la ley alemana (renovada) de condiciones de trabajo minimas y El incumplimiento por Alemania del articulo 4, apartado 1 de la Carta Social Europea",
+            "publicationDate": "2011-01-19",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El salario minimo en Alemania",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4272/978-84-9745-432-2.ch2",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31819/9783964565525-003",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31819/9783964565525-003",
+            "title": "INTRODUCCIÓN",
+            "publicationDate": "2006-12-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Amor sensual por el cielo",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31819/9783964565525-003",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.17533/udea.esde.v72n160a04",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.17533/udea.esde.v72n160a04",
+            "title": "El precedente judicial y el acceso a la ayuda humanitaria por parte de la población víctima del desplazamiento forzado: análisis de los fallos de tutela proferidos por los Jueces del Circuito de Medellín en los años 2012 y 2013",
+            "publicationDate": "2015-12",
+            "workType": "journal-article",
+            "authors": [
+              "Jorge Luis Montoya Villegas"
+            ],
+            "source": "Estudios de Derecho",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.17533/udea.esde.v72n160a04",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.12795/9788447227235",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.12795/9788447227235",
+            "title": "El suelo de la ciudad de Sevilla: características y mapas geotécnicos basados en resultados experimentales",
+            "publicationDate": "2026",
+            "workType": "edited-book",
+            "authors": [
+              "Isabel González de León"
+            ],
+            "source": null,
+            "abstract": "Todas las estructuras se apoyan en el terreno, convirtiéndose este en un elemento que debe ser considerado desde la fase inicial del proyecto, ya que sus propiedades afectarán a la concepción estructural del edificio, incluyendo sus cimientos. Sin embargo, estimar las características mecánicas del terreno es una tarea compleja. De entre todos los materiales de construcción que intervienen en un edificio, el suelo es el más heterogéneo y difícil de examinar. A esto se une que sus propiedades cambian con el paso de los años. La presente publicación contextualiza la ciudad de Sevilla desde la perspectiva geotécnica, hidrológica y sísmica. En base a resultados de estudios geotécnicos realizados en la ciudad de Sevilla entre 2001-2024, aporta valores de las principales propiedades geotécnicas de cada uno de los estratos y una serie de mapas orientativos, donde se proporcionan las profundidades de techo y de resistencia de los estratos, la profundidad del nivel freático y las velocidades de ondas de corte Vs30.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.12795/9788447227235",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La alineación espacial de las características antes de la fusión mejora la transferencia de información de escala fina.",
+        "searchedAt": "2026-12-05T20:21:43.007Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1485455483",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1485455483",
+            "doi": "https://doi.org/10.4995/thesis/10251/6285",
+            "title": "Contribución a la autolocalización de robots móviles basada en la fusión de información multisensorial.",
+            "publicationDate": "2009-09-25",
+            "workType": "dissertation",
+            "authors": [
+              "DANILO ALFONZO NAVARRO GARCÍA"
+            ],
+            "source": "RiuNet (Universitat Politècnica de València)",
+            "abstract": "Los primeros robots operaban en entornos especialmente preparados para ellos. Cada componente de su espacio de trabajo se encontraba situado en una posición y orientación predefinidas, de modo que el robot conocía a priori y con exactitud el escenario donde se encontraba. En la actualidad muchas de las aplicaciones requieren que los robots tengan rasgos de autonomía como son la capacidad para identificar mediante sus sensores las características que tiene el entorno, la capacidad para autolocalizarse dentro del mismo, y la capacidad para navegar por su espacio de trabajo respondiendo a las variaciones temporales que vayan surgiendo. A pesar de que los resultados obtenidos en el campo de la construcción de mapas y auto-localización de robot móviles son abundantes y muy significativos, aun existen problemas por resolver sobre todo los vinculados al uso de sensores imprecisos y de bajo costo, ya que la información obtenida con estos sensores resulta poco fiable al momento de integrarla a las distintas aplicaciones en este tipo de sistemas. Este trabajo se centra en el estudio y modelado de sensores de bajo costo de uso típico en robótica móvil (codificadores rotativos, sensores de ult",
+            "citedByCount": 6,
+            "url": "https://doi.org/10.4995/thesis/10251/6285",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7237369180",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7237369180",
+            "doi": null,
+            "title": "Nuevas perspectivas de abordaje global en el tratamiento de las lesiones traumáticas de la mano. Efecto de la inmovilización de la muñeca.",
+            "publicationDate": "2026-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Leire Cruz Gambero"
+            ],
+            "source": "Repositorio Institucional de la Universidad de Málaga (University of Málaga)",
+            "abstract": "La mano humana es el resultado de una compleja adaptación evolutiva que transformó un miembro originalmente destinado a la locomoción en una estructura altamente especializada para la manipulación fina y la interacción con el entorno. Este proceso estuvo acompañado por cambios anatómicos en el hombro, la escápula, la muñeca y el pulgar, que facilitaron primero la braquiación en primates y posteriormente la manipulación de objetos tras la adopción de la bipedestación en los homínidos. No obstante, esta especialización funcional también implica una mayor vulnerabilidad, haciendo que la mano y la muñeca sean especialmente propensas a lesiones como fracturas, luxaciones, tendinopatías y lesiones ligamentosas. El abordaje terapéutico de estas lesiones depende de factores como el tipo y estabilidad de la fractura, la afectación articular, la edad y las demandas funcionales del paciente. El tratamiento puede ser conservador, mediante inmovilización, o quirúrgico, utilizando distintos métodos de fijación. La recuperación funcional se evalúa tanto con medidas clínicas objetivas como con cuestionarios autorreportados que valoran dolor, función y calidad de vida. Un aspecto clave en la rehabi",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7237369180",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4404821559",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4404821559",
+            "doi": "https://doi.org/10.20420/1786.2024.745",
+            "title": "Realidad extendida: Nuevas tecnologías en la mejora de la docencia",
+            "publicationDate": "2024-01-01",
+            "workType": "book",
+            "authors": [
+              "Pedro Ángel Castro Alonso"
+            ],
+            "source": null,
+            "abstract": "La educación enfrenta desafíos constantes y se está transformando con la incorporación de entornos virtuales, centrados en la administración de recursos y la participación interactiva del estudiante. Herramientas como la realidad extendida (XR), que incluye realidad virtual, aumentada y mixta están revolucionando el proceso de enseñanza-aprendizaje. La realidad extendida crea entornos inmersivos que permiten experiencias prácticas y simulaciones realistas en diversos campos. Además, la realidad aumentada superpone imágenes y datos digitales al entorno real, enriqueciendo la experiencia educativa. Esto facilita el aprendizaje activo y la retención de información mediante la estimulación cognitiva, sensorial y emocional. La realidad extendida también fomenta la colaboración y el trabajo en equipo, ya que permite a los estudiantes interactuar en un entorno virtual compartido, independientemente de su ubicación geográfica. Esto es especialmente útil en programas de educación a distancia, donde los estudiantes pueden participar en laboratorios virtuales y proyectos colaborativos sin necesidad de estar físicamente presentes. En resumen, la realidad extendida está transformando la educaci",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.20420/1786.2024.745",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W49073199",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W49073199",
+            "doi": null,
+            "title": "La distribución espacial de la innovación y la creatividad en el distrito 22@ Barcelona",
+            "publicationDate": "2010-10-01",
+            "workType": "dissertation",
+            "authors": [
+              "Lorena Cárdenas Guzmán"
+            ],
+            "source": "UPCommons institutional repository (Universitat Politècnica de Catalunya)",
+            "abstract": "El presente trabajo realiza una búsqueda bibliográfica de los conceptos relacionados a las ciudades del conocimiento, así como los orígenes de estas, pasando por conceptos económicos y de urbanismo que juegan un papel importante en la configuración de dichas ciudades. En un mundo globalizado en donde la economía y las personas están dentro de diferentes clases, según el nivel de producción (Clase Creativa), es importante considerar los factores que hacen que las empresas decidan instalarse en estas ciudades del conocimiento y que con esto se generen ciudades productivas y competitivas. Estos conceptos se reflejan en el proyecto 22@Barcelona, desarrollado poco antes del 2000, como ciudad digital pionera. Sin embargo, como todo proyecto es importante realizar una evaluación a lo largo del tiempo, para comprobar si el hecho de existir un espacio delimitado por la característica de actividades de la innovación y la creatividad, hace que las empresas decidan instalarse en este espacio, o son otros los factores que se toman en cuenta para esta instalación. El presente trabajo muestra a nivel gráfico la distribución espacial que han tenido las empresas relacionadas a usos intensivos de te",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W49073199",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7132219808",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7132219808",
+            "doi": null,
+            "title": "Estudio de las posibilidades de transmisión de energía solar de satélite a la Tierra",
+            "publicationDate": "2022-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Sergio Ruiz Barajas"
+            ],
+            "source": "e_Buah",
+            "abstract": "En este trabajo se aborda lo que a día de hoy está siendo considerado un problema bastante serio y una de las mayores preocupaciones de nuestro tiempo: el cambio climático y la emisión de gases de efecto invernadero. Es sabido por todos que dicho problema surge de la quema de combustibles fósiles para la generación de energía. Sin embargo, se presentará lo que puede ser una alternativa y un avance para conseguir uno de los objetivos del siglo XXI: conseguir formas de energía libres de gases de efecto invernadero. La energía solar espacial o energía solar basada en el espacio se presenta como una nueva forma de fuente de energía, totalmente sostenible y con cero emisiones de gases de efecto invernadero. Dicha tecnología, como se verá en el desarrollo del trabajo, es algo bastante novedoso y está en una fase temprana, a pesar de que ha habido bastantes países y proyectos implicados a lo largo del siglo XX. Se repasarán todos estos experimentos y se intentará demostrar el avance en las variables importantes que interesan, como son datos de eficiencia, pérdidas... En todos estos ensayos de laboratorio, se ha demostrado la efectividad de la transmisión de potencia a nivel inalámbrico y ",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7132219808",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.54198",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.54198",
+            "title": "Modelo de fusión holónica de información para la mejora de la calidad de la información en redes peer-to-peer con recursos limitados",
+            "publicationDate": "2019-03-07",
+            "workType": "dissertation",
+            "authors": [
+              "Horacio Paggi Straneo"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.54198",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35869/11093/504",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35869/11093/504",
+            "title": "Propuesta de una metodología para la mejora de la transferencia de información en la documentación gráfica de ingeniería",
+            "publicationDate": "2026-04-30",
+            "workType": "dissertation",
+            "authors": [
+              "Jose Antonio Alonso Rodriguez"
+            ],
+            "source": null,
+            "abstract": "Todos los ingenieros y arquitectos tenemos formada una idea de lo que es un plano y conocemos las reglas y normas para su elaboración. Lo que no es tan frecuente es considerar el plano bajo la perspectiva de un documento para la comunicación. Cabe hacernos la siguiente pregunta: después de haber realizado un plano conforme a las normas y reglamentos vigentes, ¿estamos comunicando adecuadamente la idea que pretendemos? Es fácil observar que en muchas ocasiones, aunque los planos estén correctamente realizados desde un punto de vista normativo o técnico, no funcionan correctamente como elemento de transmisión del mensaje que se quiere transmitir. En la realidad los documentos gráficos de la ingeniería no han sido objeto de estudio más allá de algunos aspectos formales para establecer formatos, normas, etc. Apenas han sido objeto fundamental de estudio como elemento y medio de comunicación. En esta tesis se estudian dichos documentos gráficos bajo las perspectivas de la lingüística y de la comunicación. Se trata de concebir los documentos gráficos de la ingeniería bajo la óptica de la comunicación, es decir, considerarlos como elementos y medios para comunicar ideas o instrucciones. P",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35869/11093/504",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv10rr91d.5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv10rr91d.5",
+            "title": "LA INFORMACIÓN CONTABLE EN LA FASE PREPARATORIA DE LA FUSIÓN",
+            "publicationDate": "2010-01-07",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El derecho contable de fusiones y escisiones",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv10rr91d.5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31428/10317/12529",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31428/10317/12529",
+            "title": "Lograr la alineación estratégica de negocio y las tecnologías de la información a través de Arquitecturas Empresariales: Revisión de la Literatura",
+            "publicationDate": "2024-03-05",
+            "workType": "proceedings-article",
+            "authors": [
+              "Vargas Alix",
+              "Boza Andrés",
+              "Cuenca Llanos"
+            ],
+            "source": "XV Congreso de Ingeniería de Organización",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31428/10317/12529",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15332/tg.pre.2020.00123",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15332/tg.pre.2020.00123",
+            "title": "La transferencia del conocimiento en las empresas de tecnología de la información",
+            "publicationDate": "2017",
+            "workType": "monograph",
+            "authors": [
+              "Diana Catalina Vargas Buitrago"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.15332/tg.pre.2020.00123",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "d4813a5e8fc345dfd51f",
+    "slug": "alineacion-de-caracteristicas-mediante-campos-de-desplazamiento-para-la",
+    "title": "Alineación de características mediante campos de desplazamiento para la predicción de dinámica multiescala",
+    "excerpt": "Un análisis sobre la propuesta de corregir el desalineamiento espacial en arquitecturas encoder-decoder causado por la advección en flujos turbulentos.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-07T02:23:53.982Z",
+    "tags": [
+      "tecnologia",
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "El desafío de la multiescala en la turbulencia",
+        "paragraphs": [
+          "La predicción precisa de la dinámica de la turbulencia requiere considerar interacciones entre características de escalas muy diversas. Las arquitecturas jerárquicas de resolución múltiple, como las redes U-Net convolucionales o Swin U-Nets, se utilizan para procesar estas interacciones de manera eficiente, manteniendo un coste computacional que escala linealmente con el tamaño del sistema. Estas estructuras emplean conexiones de salto para transferir información de la misma escala desde el codificador hacia el decodificador, facilitando el aprendizaje de rasgos multiescala."
+        ]
+      },
+      {
+        "heading": "El problema del desalineamiento por advección",
+        "paragraphs": [
+          "En flujos dependientes del tiempo, el fenómeno de la advección transporta las estructuras entre los instantes de entrada y de predicción. Esto genera un problema crítico: las características del codificador, derivadas del estado inicial, pueden quedar espacialmente desalineadas con las características del decodificador que intentan reconstruir el estado futuro. Dado que las conexiones de salto convencionales fusionan características basándose en índices de cuadrícula coincidentes, este desajuste espacial puede obstaculizar la transferencia de información relevante de escala fina."
+        ]
+      },
+      {
+        "heading": "Propuesta de alineación mediante campos de desplazamiento",
+        "paragraphs": [
+          "Para abordar este desajuste espacial, el trabajo introduce el uso de campos de desplazamiento predichos por el propio decodificador. El objetivo de esta técnica es deformar (warp) los mapas de características del codificador, logrando una alineación espacial con las características del decodificador antes de proceder a su fusión mediante las conexiones de salto. Esta metodología busca corregir la discrepancia introducida por el movimiento de las estructuras, permitiendo una integración más efectiva de la información multiescala durante el proceso de reconstrucción."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio identifica que la advección rompe la eficacia de las conexiones de salto tradicionales en modelos encoder-decoder al desplazar las estructuras físicas. La propuesta de utilizar campos de desplazamiento predichos por el decodificador para deformar los mapas del codificador se presenta como una solución técnica para este desalineamiento, aunque el extracto no detalla la validación empírica de su eficacia frente a otros métodos."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Decoder-Predicted Skip Alignment for Multiscale Dynamics with Advection",
+        "url": "https://arxiv.org/abs/2612.04779"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
