@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T02:23:54.126Z",
+  "updatedAt": "2026-12-07T13:00:24.172Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -905,6 +905,106 @@
       ],
       "proposalPath": "editorial/proposals/d4813a5e8fc345dfd51f.json",
       "proposalCommittedAt": "2026-12-07T02:23:54.126Z"
+    },
+    {
+      "id": "dff7648d0c6aa951b9d9",
+      "candidateTitle": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "generatedAt": "2026-12-07T12:59:57.828Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la incapacidad de los agentes LLM para la actualización de preferencias implícitas",
+        "dek": "Un estudio identifica una brecha crítica entre la capacidad de los modelos de lenguaje para procesar instrucciones explícitas y su dificultad para inferir cambios de preferencia a partir de eventos de la vida.",
+        "summary": "La investigación examina por qué los asistentes de IA personalizados fallan al interpretar cambios en las preferencias de los usuarios que no se comunican de forma directa. Mediante un marco de diagnóstico que separa la inferencia de la recuperación de memoria, se observa que los modelos operan con éxito ante declaraciones explícitas, pero muestran un rendimiento significativamente inferior al azar cuando deben deducir cambios a partir de eventos implícitos, contrastando con la alta precisión humana.",
+        "category": "tecnologia",
+        "sections": [
+          {
+            "heading": "Marco de diagnóstico y metodología de evaluación",
+            "paragraph": "El trabajo propone un nuevo marco de diagnóstico diseñado para aislar la capacidad de inferencia de preferencias a partir de eventos implícitos de la simple recuperación de memoria estándar. El estudio evalúa nueve modelos distintos utilizando un conjunto de 27,720 ítems para determinar si la alineación entre el usuario y el asistente es una capacidad aislada del modelo o una propiedad del sistema de interacción acoplado. Este enfoque busca entender cómo los cambios en las circunstancias de vida, comunicados mediante eventos y no declaraciones, afectan la actualización de la asistencia personalizada.",
+            "source_ids": [
+              "primary:dff7648d0c6aa951b9d9"
+            ]
+          },
+          {
+            "heading": "Discrepancia entre procesamiento explícito e implícito",
+            "paragraph": "Los resultados revelan una disparidad notable en el desempeño de los modelos: mientras que los asistentes respetan las revisiones de preferencias declaradas explícitamente con una precisión casi perfecta, su capacidad para reconocer revisiones implícitas es extremadamente baja, situándose entre el 2.2% y el 13.3%. Este rendimiento se encuentra significativamente por debajo del nivel del azar. En contraste, los anotadores humanos demostraron una alta capacidad de resolución, alcanzando un 93.3% de precisión general y un 90.0% en subconjuntos estrictamente inequívocos.",
+            "source_ids": [
+              "primary:dff7648d0c6aa951b9d9"
+            ]
+          },
+          {
+            "heading": "Límites de la capacidad de cómputo y recuperación",
+            "paragraph": "El estudio analiza las posibles causas de este déficit, descartando que se trate de un fallo en la recuperación de información en contextos largos o de una limitación que pueda resolverse mediante el incremento del cómputo en tiempo de prueba. La investigación sugiere que la dificultad no reside en la memoria del modelo, sino en la desconexión entre la detección de eventos y la inferencia de la nueva preferencia. Los rastros de razonamiento evaluados a ciegas indican una disociación que impide que los modelos actuales repliquen la legibilidad de las señales implícitas que los humanos procesan con facilidad.",
+            "source_ids": [
+              "primary:dff7648d0c6aa951b9d9"
+            ]
+          }
+        ],
+        "conclusion": "El estudio concluye que los agentes LLM actuales poseen una capacidad robusta para seguir instrucciones explícitas, pero carecen de la competencia necesaria para la inferencia de preferencias implícitas derivadas de eventos. Se establece que este déficit no es un problema de memoria o de potencia de cálculo, sino una limitación fundamental en la capacidad de razonamiento para conectar eventos con cambios de preferencia, una tarea que los humanos ejecutan con una precisión muy superior."
+      },
+      "references": [
+        {
+          "recordId": "primary:dff7648d0c6aa951b9d9",
+          "provider": "Fuente primaria",
+          "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+          "abstract": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the assistant is therefore a property of the coupled interaction system rather than a capability of the model in isolation. We introduce a novel diagnostic framework that rigorously isolates implicit event-to-preference inference from standard memory retrieval. Evaluating nine models on 27,720 items, we find that assistants honor explicitly declared revisions with near-perfect accuracy but barely recognize revisions implied by events, performing significantly below chance at 2.2 to 13.3\\%. These implicit signals are nevertheless highly legible to humans, as annotators resolve them at 93.3\\% accuracy, maintaining 90.0\\% on strictly unambiguous subsets where model accuracy falls to 2.2\\%. We demonstrate that this deficit is neither a long-context retrieval failure nor a bottleneck solvable by increased test-time computation. Blind-scored reasoning traces reveal a dissociation be",
+          "publicationDate": "2026-12-07T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.06323",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "5bf6ba9b9a78018f37f3",
+      "candidateTitle": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "generatedAt": "2026-12-07T13:00:24.172Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la capacidad de los modelos de lenguaje en la resolución autónoma de problemas de decisión",
+        "dek": "Un estudio sobre el diagrama de influencia 'Oil Wildcatter' revela que la delegación de tareas a la programación supera significativamente la resolución directa en contexto de los LLM.",
+        "summary": "El trabajo investiga si los modelos de lenguaje de gran tamaño pueden realizar análisis de decisiones de forma autónoma. Mediante el uso del problema clásico 'Oil Wildcatter', se comparan dos metodologías: la computación directa en el contexto del modelo y la delegación de la tarea a la escritura de código. Los resultados sugieren que, aunque la resolución directa presenta fallos de integración y errores numéricos, la generación de programas mejora la precisión, aunque persisten errores de especificación lógica.",
+        "category": "inteligencia-artificial",
+        "sections": [
+          {
+            "heading": "Metodología y enfoque del estudio",
+            "paragraph": "La investigación evalúa el desempeño de siete modelos de lenguaje pertenecientes a cuatro proveedores distintos. El experimento utiliza como base el diagrama de influencia 'Oil Wildcatter', un problema de decisión clásico con una solución conocida. El objetivo principal es determinar si estos modelos pueden ejecutar análisis de decisiones de manera autónoma y correcta, analizando cómo varía el éxito dependiendo de si el cálculo se realiza directamente en el contexto del modelo o si se delega la tarea mediante la creación de código de programación.",
+            "source_ids": [
+              "primary:5bf6ba9b9a78018f37f3"
+            ]
+          },
+          {
+            "heading": "Resultados de la resolución en contexto frente a la programación",
+            "paragraph": "Se observa una disparidad crítica en la precisión según el método empleado. Al realizar la computación directamente en el contexto, los modelos muestran fiabilidad en tareas de un solo paso si se corrige un defecto de salida estructurada, pero fallan al integrar múltiples pasos o presentan problemas de condicionamiento numérico. En contraste, la delegación a código permite que los modelos alcancen un 82% de respuestas correctas en la resolución de arriba hacia abajo, frente a solo un 39% cuando responden de forma directa, según los datos analizados.",
+            "source_ids": [
+              "primary:5bf6ba9b9a78018f37f3"
+            ]
+          },
+          {
+            "heading": "Limitaciones y errores de especificación",
+            "paragraph": "A pesar de la eficacia de la programación, el estudio identifica la persistencia de errores de especificación silenciosos. Se detectó que los modelos pueden formular problemas de decisión de manera incorrecta al incluir elementos irrelevantes, como el tratamiento de costos hundidos como factores decisivos. Por ejemplo, en las pruebas de formulación, se registraron errores específicos en modelos como DeepSeek. Esto indica que, aunque la capacidad de codificación es superior, la comprensión lógica de las premisas del problema sigue siendo un punto de vulnerabilidad.",
+            "source_ids": [
+              "primary:5bf6ba9b9a78018f37f3"
+            ]
+          }
+        ],
+        "conclusion": "El estudio concluye que la delegación de tareas de análisis de decisión a la escritura de código es un método más robusto que la resolución directa en los LLM. Sin embargo, la capacidad de los modelos para interpretar correctamente las especificaciones lógicas sigue siendo limitada, manifestándose en errores de formulación que pueden comprometer la validez del análisis final."
+      },
+      "references": [
+        {
+          "recordId": "primary:5bf6ba9b9a78018f37f3",
+          "provider": "Fuente primaria",
+          "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+          "abstract": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on where the computation is done. Computed in context, narrow single-step tasks are reliable once a previously unrecognized structured-output defect is fixed (a reasoning field must precede the numeric answer), but integration across steps fails through several distinct mechanisms, and one representation can make a step numerically ill-conditioned. Delegated to code, the picture changes. Across the seven models, writing a program yields a fully correct top-down answer in 82% of runs versus 39% answering directly (60% under a looser tolerance); given only a natural-language specification, the four strongest models wrote a correct solver passing 29 ground-truth tests in 20 of 20 attempts, and formulated four plain-English decision problems correctly in 128 of 128 runs. What remains are silent specification errors: chiefly treating a sunk cost as decision-relevant (21 of 32 formulation runs for DeepSeek; GPT-4o's p",
+          "publicationDate": "2026-12-07T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.06327",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
