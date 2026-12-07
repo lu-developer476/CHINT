@@ -969,7 +969,76 @@
         "editorialScore": 90,
         "approvalMethod": "manual_workflow_dispatch"
       }
+    },
+    {
+      "id": "5bf6ba9b9a78018f37f3",
+      "slug": "analisis-de-la-capacidad-de-los-modelos-de-lenguaje-en-la-resolucion-aut",
+      "title": "Análisis de la capacidad de los modelos de lenguaje en la resolución autónoma de problemas de decisión",
+      "excerpt": "Un estudio sobre el diagrama de influencia 'Oil Wildcatter' revela que la delegación de tareas a la programación supera significativamente la resolución directa en contexto de los LLM.",
+      "category": "inteligencia-artificial",
+      "status": "published",
+      "editorialScore": 85,
+      "publishedAt": "2026-12-07T13:13:22.621Z",
+      "tags": [
+        "inteligencia-artificial",
+        "ciencia"
+      ],
+      "readingMinutes": 2,
+      "sections": [
+        {
+          "heading": "Metodología y enfoque del estudio",
+          "paragraphs": [
+            "La investigación evalúa el desempeño de siete modelos de lenguaje pertenecientes a cuatro proveedores distintos. El experimento utiliza como base el diagrama de influencia 'Oil Wildcatter', un problema de decisión clásico con una solución conocida. El objetivo principal es determinar si estos modelos pueden ejecutar análisis de decisiones de manera autónoma y correcta, analizando cómo varía el éxito dependiendo de si el cálculo se realiza directamente en el contexto del modelo o si se delega la tarea mediante la creación de código de programación."
+          ]
+        },
+        {
+          "heading": "Resultados de la resolución en contexto frente a la programación",
+          "paragraphs": [
+            "Se observa una disparidad crítica en la precisión según el método empleado. Al realizar la computación directamente en el contexto, los modelos muestran fiabilidad en tareas de un solo paso si se corrige un defecto de salida estructurada, pero fallan al integrar múltiples pasos o presentan problemas de condicionamiento numérico. En contraste, la delegación a código permite que los modelos alcancen un 82% de respuestas correctas en la resolución de arriba hacia abajo, frente a solo un 39% cuando responden de forma directa, según los datos analizados."
+          ]
+        },
+        {
+          "heading": "Limitaciones y errores de especificación",
+          "paragraphs": [
+            "A pesar de la eficacia de la programación, el estudio identifica la persistencia de errores de especificación silenciosos. Se detectó que los modelos pueden formular problemas de decisión de manera incorrecta al incluir elementos irrelevantes, como el tratamiento de costos hundidos como factores decisivos. Por ejemplo, en las pruebas de formulación, se registraron errores específicos en modelos como DeepSeek. Esto indica que, aunque la capacidad de codificación es superior, la comprensión lógica de las premisas del problema sigue siendo un punto de vulnerabilidad."
+          ]
+        },
+        {
+          "heading": "Conclusión",
+          "paragraphs": [
+            "El estudio concluye que la delegación de tareas de análisis de decisión a la escritura de código es un método más robusto que la resolución directa en los LLM. Sin embargo, la capacidad de los modelos para interpretar correctamente las especificaciones lógicas sigue siendo limitada, manifestándose en errores de formulación que pueden comprometer la validez del análisis final."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+          "url": "https://arxiv.org/abs/2612.06327"
+        }
+      ],
+      "editorialChecks": {
+        "criticalFailure": false,
+        "automatedScreening": {
+          "sourceEnabled": true,
+          "recentWithinSevenDays": true,
+          "noFuturePublicationDate": true,
+          "sourceMode": "primary_source_explainer",
+          "primarySourceOnly": true,
+          "bibliographicProviders": [
+            "OpenAlex",
+            "Crossref",
+            "Europe PMC"
+          ],
+          "independentEvidenceProviders": []
+        }
+      },
+      "editorialApproval": {
+        "approvedBy": "lu-developer476",
+        "approvedAt": "2026-12-07T13:13:22.621Z",
+        "editorialScore": 85,
+        "approvalMethod": "manual_workflow_dispatch"
+      }
     }
   ],
-  "updatedAt": "2026-12-07T02:33:48.474Z"
+  "updatedAt": "2026-12-07T13:13:22.621Z"
 }
