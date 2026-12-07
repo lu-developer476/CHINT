@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T20:09:54.702Z",
+  "updatedAt": "2026-12-07T02:23:51.884Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -801,6 +801,106 @@
       ],
       "proposalPath": "editorial/proposals/a0579cdf781faee4af71.json",
       "proposalCommittedAt": "2026-12-06T20:09:54.702Z"
+    },
+    {
+      "id": "e14f72dd0200d5249084",
+      "candidateTitle": "PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation",
+      "generatedAt": "2026-12-07T02:23:35.529Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de PsyCogSim: Simulación de entrevistas psiquiátricas mediante modelos cognitivos",
+        "dek": "Un nuevo sistema multi-agente busca dotar a los modelos de lenguaje de mecanismos psicológicos estables para mejorar la calidad de las transcripciones de entrevistas clínicas.",
+        "summary": "El estudio presenta PsyCogSim, un sistema de simulación de pacientes basado en modelos de terapia cognitivo-conductual (TCC) para abordar la falta de estabilidad psicológica en los pacientes simulados por LLM actuales.",
+        "category": "inteligencia-artificial",
+        "sections": [
+          {
+            "heading": "Arquitectura del sistema PsyCogSim",
+            "paragraph": "El trabajo propone PsyCogSim, un sistema de entrevistas psiquiátricas sintéticas basado en múltiples agentes. A diferencia de las implementaciones estándar de modelos de lenguaje extensos (LLM), este enfoque integra un modelo cognitivo inspirado en la terapia cognitivo-conductual (TCC). Dicho modelo tiene como objetivo guiar procesos psicológicos específicos como la evaluación emocional, la revelación de información, la evitación, la defensividad, el afrontamiento y la sensibilidad interpersonal, buscando una mayor coherencia en la simulación.",
+            "source_ids": [
+              "primary:e14f72dd0200d5249084"
+            ]
+          },
+          {
+            "heading": "Metodología de evaluación y comparación",
+            "paragraph": "Para validar el sistema, los investigadores generaron transcripciones comparativas utilizando perfiles de pacientes idénticos, aplicando el condicionamiento del modelo cognitivo (CM) en un grupo y omitiéndolo en otro. La evaluación se realizó mediante jueces basados en LLM a través de 11 dimensiones ordinales, que incluyen la integración relacional, el vínculo evolutivo, el afecto encarnado y la especificidad funcional. Se emplearon modelos mixtos de enlace acumulativo para controlar variables como la longitud de la transcripción y el agrupamiento de perfiles.",
+            "source_ids": [
+              "primary:e14f72dd0200d5249084"
+            ]
+          },
+          {
+            "heading": "Resultados del condicionamiento cognitivo",
+            "paragraph": "Los datos indican que el condicionamiento por modelo cognitivo se asoció con mejores calificaciones en 10 de las 11 dimensiones evaluadas. Los odds ratios estimados para estas mejoras oscilaron entre 1.78 y 15.29, con una mediana de 2.94. El estudio también observó que la longitud de las transcripciones presentaba asociaciones pequeñas con las calificaciones en la mayoría de las dimensiones. Estos resultados sugieren que la integración de mecanismos de TCC influye en la calidad de la simulación clínica respecto a los modelos sin dicho condicionamiento.",
+            "source_ids": [
+              "primary:e14f72dd0200d5249084"
+            ]
+          }
+        ],
+        "conclusion": "PsyCogSim demuestra que la integración de un modelo cognitivo basado en TCC mejora significativamente la calidad de las transcripciones de entrevistas psiquiátricas simuladas en casi todas las dimensiones evaluadas. No obstante, el estudio se limita a la comparación de transcripciones mediante jueces de LLM y la observación de asociaciones estadísticas, sin establecer una validación clínica externa definitiva."
+      },
+      "references": [
+        {
+          "recordId": "primary:e14f72dd0200d5249084",
+          "provider": "Fuente primaria",
+          "title": "PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation",
+          "abstract": "arXiv:2612.04775v1 Announce Type: new Abstract: Large Language Model (LLM) based simulated patients can scale psychiatric interview research and training, but many lack stable psychological mechanisms across turns. We present PsyCogSim, a multi-agent synthetic psychiatric interview system that uses a cognitive behavioral therapy (CBT)-informed cognitive model. The cognitive model guides emotional appraisal, disclosure, avoidance, defensiveness, coping, and interpersonal sensitivity. We generate matched transcripts with and without the cognitive-model (CM) conditioning from identical patient profiles and evaluate them across 11 ordinal dimensions, including relational integration, developmental linkage, embodied affect, and functional specificity using LLM judges. We fit cumulative link mixed models, accounting for patient profile clustering, evaluation temperature, and transcript length. CM conditioning was associated with better ordinal ratings as per our pre-defined evaluation rubric in 10 of 11 dimensions, with estimated odds ratios ranging from 1.78 to 15.29 (median: 2.94). Transcript length showed small associations with ratings in 10 of 11 dimensions, with odds ratios ranging",
+          "publicationDate": "2026-12-04T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.04775",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "d4813a5e8fc345dfd51f",
+      "candidateTitle": "Decoder-Predicted Skip Alignment for Multiscale Dynamics with Advection",
+      "generatedAt": "2026-12-07T02:23:51.884Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Alineación de características mediante campos de desplazamiento para la predicción de dinámica multiescala",
+        "dek": "Un análisis sobre la propuesta de corregir el desalineamiento espacial en arquitecturas encoder-decoder causado por la advección en flujos turbulentos.",
+        "summary": "El documento aborda la dificultad de modelar la turbulencia debido a su naturaleza multiescala y propone una técnica para mitigar el desalineamiento espacial en las conexiones de salto de arquitecturas jerárquicas.",
+        "category": "tecnologia",
+        "sections": [
+          {
+            "heading": "El desafío de la multiescala en la turbulencia",
+            "paragraph": "La predicción precisa de la dinámica de la turbulencia requiere considerar interacciones entre características de escalas muy diversas. Las arquitecturas jerárquicas de resolución múltiple, como las redes U-Net convolucionales o Swin U-Nets, se utilizan para procesar estas interacciones de manera eficiente, manteniendo un coste computacional que escala linealmente con el tamaño del sistema. Estas estructuras emplean conexiones de salto para transferir información de la misma escala desde el codificador hacia el decodificador, facilitando el aprendizaje de rasgos multiescala.",
+            "source_ids": [
+              "primary:d4813a5e8fc345dfd51f"
+            ]
+          },
+          {
+            "heading": "El problema del desalineamiento por advección",
+            "paragraph": "En flujos dependientes del tiempo, el fenómeno de la advección transporta las estructuras entre los instantes de entrada y de predicción. Esto genera un problema crítico: las características del codificador, derivadas del estado inicial, pueden quedar espacialmente desalineadas con las características del decodificador que intentan reconstruir el estado futuro. Dado que las conexiones de salto convencionales fusionan características basándose en índices de cuadrícula coincidentes, este desajuste espacial puede obstaculizar la transferencia de información relevante de escala fina.",
+            "source_ids": [
+              "primary:d4813a5e8fc345dfd51f"
+            ]
+          },
+          {
+            "heading": "Propuesta de alineación mediante campos de desplazamiento",
+            "paragraph": "Para abordar este desajuste espacial, el trabajo introduce el uso de campos de desplazamiento predichos por el propio decodificador. El objetivo de esta técnica es deformar (warp) los mapas de características del codificador, logrando una alineación espacial con las características del decodificador antes de proceder a su fusión mediante las conexiones de salto. Esta metodología busca corregir la discrepancia introducida por el movimiento de las estructuras, permitiendo una integración más efectiva de la información multiescala durante el proceso de reconstrucción.",
+            "source_ids": [
+              "primary:d4813a5e8fc345dfd51f"
+            ]
+          }
+        ],
+        "conclusion": "El estudio identifica que la advección rompe la eficacia de las conexiones de salto tradicionales en modelos encoder-decoder al desplazar las estructuras físicas. La propuesta de utilizar campos de desplazamiento predichos por el decodificador para deformar los mapas del codificador se presenta como una solución técnica para este desalineamiento, aunque el extracto no detalla la validación empírica de su eficacia frente a otros métodos."
+      },
+      "references": [
+        {
+          "recordId": "primary:d4813a5e8fc345dfd51f",
+          "provider": "Fuente primaria",
+          "title": "Decoder-Predicted Skip Alignment for Multiscale Dynamics with Advection",
+          "abstract": "arXiv:2612.04779v1 Announce Type: new Abstract: A central challenge in learning the dynamics of turbulence is its multiscale nature: accurate prediction requires accounting for interactions across features of vastly different scales. Hierarchical multiresolution encoder-decoder architectures, such as convolutional U-Nets or Swin U-Nets, efficiently learn multiscale interactions by processing features at corresponding scale levels while maintaining a computational cost that scales linearly with system size. Skip connections transfer same-scale information from the encoder to the decoder. However, in time-dependent flows, advection transports structures between the input and prediction times. Encoder features derived from the input can therefore become spatially misaligned with decoder features used to reconstruct the future state. Because conventional skip connections fuse features at matching grid indices, this misalignment can hinder the transfer of relevant fine-scale information. We address this spatial mismatch directly by introducing decoder-predicted displacement fields that warp encoder feature maps, spatially aligning them with the decoder features before fusion through ski",
+          "publicationDate": "2026-12-04T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.04779",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
