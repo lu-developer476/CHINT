@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "eecc466dfdd5758b78d3",
+  "createdAt": "2026-12-08T04:11:43.379Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.06334",
+    "publishedAt": "2026-12-07T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El artículo presenta Structured Workflow Optimization (SWO), un marco de trabajo basado en la evaluación para la mejora iterativa y autónoma de agentes de IA. SWO aborda la necesidad de intervención humana en el despliegue de agentes complejos mediante el suministro de tres tipos de contexto estructurado al meta-optimizador: evidencia de fallos, una representación editable de componentes (prompts, herramientas, lógica de flujo y código) y memoria de optimización entre iteraciones. Los resultados muestran que SWO supera la auto-optimización nativa de agentes en los benchmarks tau-bench y VitaBench, logrando mejoras de hasta 21.0 puntos en Pass^1 en tau-bench.",
+    "research_questions": [
+      "¿Cómo puede un marco de optimización estructurada reducir la necesidad de intervención humana en el despliegue de agentes de IA?",
+      "¿De qué manera el uso de contexto estructurado (evidencia de fallos, superficies editables y memoria) mejora el rendimiento de los meta-optimizadores en comparación con métodos no restringidos?",
+      "¿Cuál es la eficacia de SWO en la mejora de la tasa de éxito en tareas complejas según los benchmarks tau-bench y VitaBench?"
+    ],
+    "claims_to_verify": [
+      "SWO mejora consistentemente la tasa de éxito en las tareas en los benchmarks tau-bench y VitaBench.",
+      "SWO supera el rendimiento de la auto-optimización nativa de agentes sin restricciones.",
+      "El marco logra una mejora de hasta 21.0 puntos en la métrica Pass^1 en el benchmark tau-bench.",
+      "El uso de memoria de optimización entre iteraciones ayuda a evitar actualizaciones redundantes o regresivas."
+    ],
+    "limitations": [
+      "No se detallan los recursos computacionales necesarios para ejecutar el proceso de optimización.",
+      "La evidencia se limita a los resultados en los benchmarks tau-bench y VitaBench.",
+      "No se especifica la arquitectura exacta del meta-optimizador utilizado."
+    ],
+    "suggested_angle": "Análisis de cómo la estructuración del contexto de error y la memoria iterativa permiten la transición de agentes de IA de sistemas estáticos a sistemas de auto-mejora autónomos.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-07T12:59:36.308Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "SWO mejora consistentemente la tasa de éxito en las tareas en los benchmarks tau-bench y VitaBench.",
+        "searchedAt": "2026-12-07T12:58:07.229Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.14201/gredos.110835",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.110835",
+            "title": "Gestión de Relaciones con los Clientes: Factores Críticos para el Éxito en la Implantación de las Soluciones Tecnológicas CRM en las Empresas",
+            "publicationDate": "2019-07-24",
+            "workType": "dissertation",
+            "authors": [
+              "Wander Trindade Venturini"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.14201/gredos.110835",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20983/novarua.2015.10.3",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20983/novarua.2015.10.3",
+            "title": "Los métodos estadísticos como fuente de mejora de la calidad en las empresas de manufactura",
+            "publicationDate": "2015",
+            "workType": "journal-article",
+            "authors": [
+              "Rosa Elba Corona Cortez"
+            ],
+            "source": "NovaRUA",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20983/novarua.2015.10.3",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.68495",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.68495",
+            "title": "La gestión de los grupos de interés como factor clave en el éxito del proyecto: una relación simbiótica para la mejora de la estrategia organizacional",
+            "publicationDate": "2021-09-13",
+            "workType": "dissertation",
+            "authors": [
+              "Diego Uribe Rodríguez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.68495",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5821/dissertation-2117-93828",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5821/dissertation-2117-93828",
+            "title": "Factores que facilitan el éxito y la continuidad de los equipos de mejora en la empresas industriales. Modelo de implantación, aplicación y medición de los resultados en una empresa piloto",
+            "publicationDate": "2023-09-08",
+            "workType": "dissertation",
+            "authors": [
+              "Antonio Robert Gadea"
+            ],
+            "source": null,
+            "abstract": "Des de l'inici de la meva activitat laboral a final dels anys setanta he viscut experiències de implantació de Equips de Millora en diverses empreses del nostre entorn industrial, algunes de les quals formaven part de grups multinacionals. Aquestes experiències seguient els mètodes de diversos experts internacionals. Malgrat els esforços esmerçats en el llançament, en molts casos aquests no es veien recompensats pels resultats obtinguts, i l'activitat dels Equips s'anava progressivament abandonant. Tanmateix els experts, tant els tècnics com els psicòlegs industrials, han continuat sempre afirmant la bondat d'aquestes pràctiques, que s'ofereixen en el mercat sota denominacions com «Mètode Juran», «Mètode Deming» o «Six Sigma».&lt;br/&gt;¿Perquè una activitat en teoria tant beneficiosa és tan difícil de portar a la pràctica? ¿Quins són els factors que afavoreixen l'èxit i la continuïtat dels Equips?&lt;br/&gt;L'estudi de les principals metodologies disponibles en el mercat, dels mecanismes del procés d'aprenentatge, de les informacions aportades per un grup de 15 empreses, i de la experiència pròpia en una empresa pilot ens ha permès proposar i provar un model que dona resposta a le",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5821/dissertation-2117-93828",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv2s0jc7r.78",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv2s0jc7r.78",
+            "title": "Mejora de la calidad del ambiente en las aulas de educación infantil.",
+            "publicationDate": "2022-04-06",
+            "workType": "book-chapter",
+            "authors": [
+              "Ana Castellano-Beltrán",
+              "María Navarro-Granados",
+              "Lucía Torres-Zaragoza"
+            ],
+            "source": "Buenas prácticas en la Educación Infantil.",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv2s0jc7r.78",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "SWO supera el rendimiento de la auto-optimización nativa de agentes sin restricciones.",
+        "searchedAt": "2026-12-07T12:58:35.900Z",
+        "resultCount": 4,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 4
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.35537/10915/44473",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/44473",
+            "title": "Métodos computacionales de optimización sin derivadas para minimización con restricciones",
+            "publicationDate": "2019-08-20",
+            "workType": "dissertation",
+            "authors": [
+              "María Belén Arouxét"
+            ],
+            "source": null,
+            "abstract": "La optimización sin derivadas es un área de creciente interés por su potencial relación con aplicaciones en otras disciplinas, dado que es frecuente no contar con una expresión explícita de las funciones involucradas en el problema de optimización sino sólo datos experimentales o simulaciones computacionales. Por lo tanto el objetivo general de este plan es desarrollar nuevos algoritmos eficientes y robustos basados en estrategias adecuadas, analizando su convergencia y validando los mismos mediante implementaciones y experimentación numérica. En este trabajo se propuso dos métodos de optimización sin derivadas basados en modelos de interpolación y región de confianza. El primer algoritmo desarrollado para este trabajo es el algoritmo TRB-POWELL [4]. TRB-Powell fue propuesto para resolver un problema de optimización irrestricto o con restricciones de caja sin derivadas basado en el método de Powell, NEWUOA [52, 53], para optimización (sin restricciones) sin derivadas. Inicialmente se ha considerado el problema irrestricto. El método NEWUOA, en cada iteración, construye un modelo de interpolación cuadrática de la función objetivo alrededor del iterado actual y este modelo es minimiz",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/44473",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5377/ref.v8i1.10085",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5377/ref.v8i1.10085",
+            "title": "Aplicación del Algoritmo Cuántico de Grover al problema de Optimización de Calendarización de Agentes (Sin restricciones)",
+            "publicationDate": "2020-07-27",
+            "workType": "journal-article",
+            "authors": [
+              "Aldo Flores"
+            ],
+            "source": "Revista de la Escuela de Física",
+            "abstract": "The following paper presents a curious use of Grover’s quantum algorithm to try to solve the optimization problem of agents schedulling. It begins with the statement of the schedulling problem and later it developes the algorithm in depth. Gives special attention to the process of inversion over the mean, showing explicitly the evolution of the quantumn states on every iteration of the algorithm. Finally, exposes the theoretical limits of the algorithm.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5377/ref.v8i1.10085",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35869/11093/9779",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35869/11093/9779",
+            "title": "Monitorización de la carga y optimización del entrenamiento y la competición en el fútbol: impacto de los juegos reducidos sobre el rendimiento",
+            "publicationDate": "2025-08-01",
+            "workType": "dissertation",
+            "authors": [
+              "Vicente De Dios Álvarez"
+            ],
+            "source": null,
+            "abstract": "La monitorización y el control de la carga en el fútbol son fundamentales para optimizar el rendimiento y reducir el riesgo de lesiones. La cuantificación y planificación semanal de la carga deben considerar la competición como referencia para ajustar de manera precisa las cargas de entrenamiento. El análisis de las fases más exigentes del partido permite identificar los momentos de mayor demanda física y táctica, facilitando la comparación con los juegos reducidos. Estas tareas pueden replicar, en cierta medida, las exigencias del partido, aunque su efectividad varía según las modificaciones en su diseño. El uso de juegos reducidos en los entrenamientos constituye una herramienta clave para mejorar el rendimiento, ya que permite ajustes específicos en función de objetivos físicos, técnicos y tácticos. Comprender cómo variables como el tamaño del campo, el número de jugadores o las reglas afectan la intensidad y la carga es esencial para su aplicación eficiente en el entrenamiento. En este contexto, esta tesis busca establecer relaciones claras entre la competición, la programación de la carga y el uso de juegos reducidos, proporcionando un enfoque basado en la evidencia para optim",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35869/11093/9779",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami/dcbi/mix/v17n1/frasabe",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami/dcbi/mix/v17n1/frasabe",
+            "title": "Algunos problemas de optimización con restricciones",
+            "publicationDate": "2026-09-15",
+            "workType": "journal-article",
+            "authors": [
+              "Francisco Javier Sánchez Bernabé"
+            ],
+            "source": "Mixba'al",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami/dcbi/mix/v17n1/frasabe",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El marco logra una mejora de hasta 21.0 puntos en la métrica Pass^1 en el benchmark tau-bench.",
+        "searchedAt": "2026-12-07T12:58:52.326Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.7764/tesisuc/edu/15763",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/tesisuc/edu/15763",
+            "title": "Análisis del director escolar en el marco jurídico fundamentado en una reforma basada en estándares : una aproximación desde el movimiento de la mejora escolar",
+            "publicationDate": "2023-03-09",
+            "workType": "dissertation",
+            "authors": [
+              "Enrique Vásquez Romero"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/tesisuc/edu/15763",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.11144/javeriana.10554.36621",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.11144/javeriana.10554.36621",
+            "title": "El Smart Power en la política exterior de la Unión Europea en el marco de la lucha contra el terrorismo islámico desde el 11-S (2001) hasta el 2016",
+            "publicationDate": "2022-07-25",
+            "workType": "dissertation",
+            "authors": [
+              "Jennifer García Quintero"
+            ],
+            "source": null,
+            "abstract": "En los últimos cincuenta años Europa se ha esforzado por desarrollar una política común en materia de seguridad y defensa que le permita actuar con personalidad jurídica y con una sola voz en el escenario internacional. Como producto de dichos intentos, la Unión Europea creó formalmente la Política Exterior y de Seguridad Común (PESC) mediante la firma del Tratado de Maastricht (1992). Sin embargo, los eventos ocurridos desde el 11 de septiembre de 2001 (11-S) la han llevado a adecuar y replantear las medidas adoptadas con el compromiso de luchar contra el terrorismo. Debido a esto, se han publicado dos Estrategias de Seguridad (2003 y 2016) con el propósito de avanzar y consolidar tanto la seguridad interna en un espacio de libre circulación de personas, como la seguridad global. Dado que el nuevo contexto ha obligado a la Unión a adecuar sus necesidades para hacer frente a uno de los principales desafíos del siglo XXI; este trabajo plantea que en el marco de la lucha contra el terrorismo islámico promovida desde el 11-S, la Unión Europea ha combinado exitosamente recursos de Soft y Hard Power que le han otorgado cierta legitimidad y prestigio a nivel internacional.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.11144/javeriana.10554.36621",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.19083/tesis/624863",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.19083/tesis/624863",
+            "title": "Propuesta de mejora en el proceso de gestión humana basado en gestión del conocimiento para la mejora en la productividad en una empresa de la industria de plástico",
+            "publicationDate": "2019-04-17",
+            "workType": "dissertation",
+            "authors": [
+              "Rosa Ysabel Campos Ruiz"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 13,
+            "url": "https://doi.org/10.19083/tesis/624863",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4000/criticon.1193",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4000/criticon.1193",
+            "title": "Métrica y secreto en Lope de Vega: el endecasílabo encadenado en la Parte XI (El amigo hasta la muerte y El mayordomo de la duquesa de Amalfi)",
+            "publicationDate": "2014",
+            "workType": "journal-article",
+            "authors": [
+              "Antonio Sánchez Jiménez"
+            ],
+            "source": "Criticón",
+            "abstract": "Lope de Vega usó los endecasílabos encadenados con rima interna en 16 comedias, dos de las cuales se concentran en la Parte XI (1618). Este trabajo repasa la información existente sobre esa forma métrica y analiza su uso en las dos comedias de la Parte XI, en las que sirve para evocar el tema del secreto.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4000/criticon.1193",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.57027/eikasia.58.2772",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.57027/eikasia.58.2772",
+            "title": "Una muestra del papel de la métrica en la argumentación filológica: el fraseo en el portugués de Camões",
+            "publicationDate": "2026-09-12",
+            "workType": "journal-article",
+            "authors": [
+              "Javier Arias Navarro"
+            ],
+            "source": "Eikasía Revista de Filosofía",
+            "abstract": "Los esquemas o padrones métricos del verso y del arte poético han constituido siempre una fuente de valor incalculable para la lingüística. De hecho, desde un punto de vista histórico, algunos de los más notables desarrollos en el campo (la fonología praguense, o destacados descubrimientos en el ámbito de la gramática comparada de las lenguas indoeuropeas, conducentes, por ejemplo, a la teoría laringal o al establecimiento del fraseo en Homero, por citar sólo algunos) pueden retrotraerse a la investigación métrica. Además, el uso de argumentos de naturaleza métrica ha desempeñado un papel esencial en la crítica y fijación de textos, dentro de la escuela inaugurada por Karl Lachmann, que se prolonga en la obra de autores como Paul Maas. Por desgracia, con el colapso de la tradición en gran parte de nuestras instituciones académicas (notoriamente, las universidades), el uso de tales instrumentos se ha convertido en una rareza, cuando no en una reliquia a la que se mira con una mezcla de suficiencia e irónica altivez. De resultas de ello, no son pocos los estudiosos que acaban por olvidar el hecho de que las técnicas sólo pueden superarse en sus propios término",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.57027/eikasia.58.2772",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "eecc466dfdd5758b78d3",
+    "slug": "analisis-del-marco-swo-para-la-optimizacion-de-flujos-de-trabajo-en-agen",
+    "title": "Análisis del marco SWO para la optimización de flujos de trabajo en agentes de IA",
+    "excerpt": "Un nuevo enfoque basado en la evaluación busca reducir la intervención humana en el despliegue de agentes autónomos mediante la estructuración de la evidencia de fallos y la memoria de optimización.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-08T04:12:18.720Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "El problema de la intervención humana en agentes complejos",
+        "paragraphs": [
+          "El despliegue fiable de agentes de inteligencia artificial requiere actualmente un esfuerzo humano considerable para inspeccionar fallos e identificar causas raíz. Según el estudio, la complejidad aumenta cuando los errores pueden originarse en diversos componentes como prompts, herramientas, lógica de enrutamiento, estructura del flujo o código ejecutable. Esta dependencia de la supervisión manual representa un desafío crítico a medida que los sistemas de agentes crecen en sofisticación técnica."
+        ]
+      },
+      {
+        "heading": "Arquitectura y componentes del marco SWO",
+        "paragraphs": [
+          "El marco SWO introduce un método de mejora iterativa basado en la evaluación mediante tres pilares de contexto estructurado. Primero, proporciona evidencia estructurada de los fallos detectados. Segundo, ofrece una representación de superficie editable que abarca prompts, herramientas, andamiaje de flujo y código. Finalmente, implementa una memoria de optimización entre iteraciones que registra intervenciones previas y sus resultados para evitar actualizaciones redundantes o regresivas."
+        ]
+      },
+      {
+        "heading": "Evaluación de rendimiento en benchmarks",
+        "paragraphs": [
+          "Los resultados presentados en el trabajo indican que SWO mejora la tasa de éxito en las tareas evaluadas en comparación con la auto-optimización nativa sin restricciones. En la familia de benchmarks tau-bench y en VitaBench, el sistema mostró un rendimiento superior. Específicamente, el estudio reporta que SWO logra una mejora de hasta 21.0 puntos en la métrica Pass^1 dentro del entorno de pruebas tau-bench, validando su capacidad de optimización dirigida."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El marco SWO propone una solución estructurada para la mejora autónoma de agentes de IA, utilizando memoria y evidencia de fallos para guiar al meta-optimizador. Aunque los resultados en tau-bench y VitaBench muestran mejoras significativas en la métrica Pass^1, el estudio se centra en la optimización de componentes específicos del flujo de trabajo para mitigar la necesidad de intervención humana constante."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+        "url": "https://arxiv.org/abs/2612.06334"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
