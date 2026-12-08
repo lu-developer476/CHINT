@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T04:12:18.865Z",
+  "updatedAt": "2026-12-08T18:03:35.786Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -1113,6 +1113,106 @@
       ],
       "proposalPath": "editorial/proposals/0883d2ff28b187df0a40.json",
       "proposalCommittedAt": "2026-12-08T04:12:18.865Z"
+    },
+    {
+      "id": "2053c92aa955ef95d874",
+      "candidateTitle": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+      "generatedAt": "2026-12-08T18:03:23.892Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la precisión de masa de lenguaje en la minería de procesos",
+        "dek": "Evaluación de la propuesta Language-Mass Precision (LMP) como un enfoque basado en la teoría de la medida para abordar lenguajes infinitos.",
+        "summary": "El documento presenta la Language-Mass Precision (LMP), una métrica diseñada para evaluar la precisión en modelos de procesos mediante el uso de medidas de referencia, permitiendo trabajar con lenguajes infinitos y la atribución de imprecisión a nivel de traza.",
+        "category": "tecnologia",
+        "sections": [
+          {
+            "heading": "Fundamentos de la métrica LMP",
+            "paragraph": "La investigación propone la Language-Mass Precision (LMP) como una medida basada en cocientes para evaluar la precisión en la minería de procesos. A diferencia de los métodos convencionales, la LMP define la precisión mediante la masa de las trazas observadas admitidas por el modelo dividida por la masa de todo el lenguaje del modelo. Es importante señalar que estas masas no se presentan como frecuencias empíricas ni constituyen un modelo estocástico del proceso, sino que derivan de una medida de referencia fija de soporte completo.",
+            "source_ids": [
+              "primary:2053c92aa955ef95d874"
+            ]
+          },
+          {
+            "heading": "Propiedades matemáticas y consistencia",
+            "paragraph": "El trabajo sostiene que la LMP logra definir la precisión de lenguaje de manera consistente incluso para lenguajes infinitos, permitiendo una atribución aditiva de la imprecisión a nivel de traza. Según los autores, la métrica cumple con los axiomas de precisión establecidos por Tax et al., logra separar la precisión de la aptitud (fitness) y mantiene la invariancia ante la equivalencia de lenguaje. Además, la propuesta penaliza la sobregeneralización y permite un cómputo exacto eficiente para lenguajes de modelos regulares bajo un prior geométrico.",
+            "source_ids": [
+              "primary:2053c92aa955ef95d874"
+            ]
+          },
+          {
+            "heading": "Evaluación y estabilidad del modelo",
+            "paragraph": "Para validar la propuesta, se realizaron evaluaciones utilizando tres registros de eventos reales de naturaleza heterogénea. Los resultados indicados en el estudio sugieren que las clasificaciones de los modelos mantienen una estabilidad considerable frente a variaciones en el prior de las trazas. Asimismo, la métrica demuestra ser robusta ante el submuestreo de los registros de eventos. No obstante, el alcance de estos hallazgos se limita a la capacidad de la métrica para mantener rankings estables bajo las condiciones de prueba descritas.",
+            "source_ids": [
+              "primary:2053c92aa955ef95d874"
+            ]
+          }
+        ],
+        "conclusion": "La LMP se presenta como una alternativa teórica que utiliza la teoría de la medida para resolver limitaciones en la evaluación de lenguajes infinitos. Sus principales fortalezas residen en el cumplimiento de axiomas de precisión y la capacidad de atribución aditiva, aunque su aplicación práctica se basa en la estabilidad observada en registros específicos y bajo supuestos de priors geométricos."
+      },
+      "references": [
+        {
+          "recordId": "primary:2053c92aa955ef95d874",
+          "provider": "Fuente primaria",
+          "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+          "abstract": "arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a quotient-based measure of model-language precision, defined as the mass of observed traces admitted by the model divided by the mass of the entire model language. These masses are not empirical frequencies and do not constitute a stochastic model of the process. Rather, they are derived from a a fixed, full-support, reference measure that renders language precision well-defined for infinite languages and supports additive trace-level attribution of imprecision. We demonstrate that LMP satisfies the precision axioms of Tax et al. LMP separates precision from fitness, respects language inclusion, penalises overgeneralisation, and remains invariant under model-language equivalence. Under a geometric prior, LMP enables efficient exact computation for regular model languages. Evaluation on three heterogeneous real event logs shows that model rankings are largely stable under trace-prior variations and robust to log subsampling.",
+          "publicationDate": "2026-12-07T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.06345",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "7dbd5e93e67656f7b9e0",
+      "candidateTitle": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+      "generatedAt": "2026-12-08T18:03:35.786Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de TRACE-Bench: Evaluación de la estimación causal mediante agentes en entornos de texto con desplazamientos de distribución",
+        "dek": "Un nuevo marco de evaluación revela las limitaciones de los modelos de lenguaje extensos en la estimación del efecto promedio del tratamiento bajo cambios de covariables y mecanismos causales.",
+        "summary": "El estudio introduce TRACE-Bench, un benchmark diseñado para medir la capacidad de los agentes de IA para realizar inferencia causal a partir de narrativas textuales. La investigación destaca la falta de fiabilidad de los LLM genéricos frente a estimadores estadísticos estructurados cuando existen cambios en las poblaciones de origen y destino.",
+        "category": "inteligencia-artificial",
+        "sections": [
+          {
+            "heading": "El desafío de la inferencia causal en datos textuales",
+            "paragraph": "La estimación del efecto promedio del tratamiento (ATE) es un pilar de la inferencia causal, pero su aplicación a covariables de texto abierto presenta dificultades técnicas significativas. El problema radica en la necesidad de conectar la información contenida en narrativas individuales con el efecto de una población objetivo, especialmente cuando las poblaciones de origen y destino presentan diferencias en sus covariables y mecanismos causales. Aunque los modelos de lenguaje extensos (LLMs) poseen capacidades de razonamiento matemático e interpretación de texto, el documento señala que estas facultades no garantizan por sí solas la obtención de estimaciones de efecto fiables.",
+            "source_ids": [
+              "primary:7dbd5e93e67656f7b9e0"
+            ]
+          },
+          {
+            "heading": "TRACE-Bench y la insuficiencia de los agentes genéricos",
+            "paragraph": "Para abordar esta brecha, se presenta TRACE-Bench, un benchmark de extremo a extremo construido a partir de narrativas sociales para evaluar la estimación del ATE en dominios con desplazamientos. Los resultados preliminares indican que los agentes de LLM genéricos, incluyendo aquellos basados en estimación directa o en enfoques de planificación, resultan poco fiables en este entorno de evaluación. En contraste, los estimadores estadísticos estructurados mantienen una competitividad notable, lo que sugiere que la capacidad de procesamiento de lenguaje no se traduce automáticamente en precisión para la inferencia causal bajo condiciones de cambio de distribución.",
+            "source_ids": [
+              "primary:7dbd5e93e67656f7b9e0"
+            ]
+          },
+          {
+            "heading": "Propuesta de un marco adaptativo: TRACE",
+            "paragraph": "Como respuesta a estas limitaciones, se propone TRACE, un marco de trabajo adaptativo al cambio que busca retener la información transferible de la fuente mientras adapta los mecanismos que varían. Este marco incluye dos componentes: TRACE-AGENT, que aprende y adapta contextos de lenguaje natural para la estimación causal antes de una agregación de robustez doble, y TRACE-NN, una realización neural aumentada por factores que prescinde del uso de LLMs. El enfoque busca mitigar la falta de fiabilidad observada en los agentes convencionales mediante una estructura que integra la adaptación de contextos y la robustez estadística.",
+            "source_ids": [
+              "primary:7dbd5e93e67656f7b9e0"
+            ]
+          }
+        ],
+        "conclusion": "El trabajo identifica una desconexión entre las capacidades de razonamiento de los LLM y la precisión necesaria para la estimación causal en entornos de texto con desplazamientos de distribución. Mediante TRACE-Bench, se evidencia la necesidad de marcos especializados como TRACE para gestionar la variabilidad de las poblaciones, aunque la eficacia total de estas propuestas queda sujeta a la capacidad de adaptación de sus componentes ante cambios en los mecanismos causales."
+      },
+      "references": [
+        {
+          "recordId": "primary:7dbd5e93e67656f7b9e0",
+          "provider": "Fuente primaria",
+          "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+          "abstract": "arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in individual narratives to a target-population effect, even when source and target populations differ in their covariates and causal mechanisms. Large language models (LLMs) can interpret text and perform mathematical reasoning, but those abilities alone do not ensure reliable effect estimates. To study this gap, we introduce TRACE-Bench, an end-to-end benchmark built from social narratives for evaluating ATE estimation across shifted source and target domains. Generic LLM agents, including direct estimation and planning-based approaches, are unreliable on this benchmark, while structured statistical estimators remain competitive. We therefore propose TRACE, a shift-adaptive framework that retains transferable source information and adapts the mechanisms that change. TRACE-AGENT learns and adapts natural-language contexts for causal estimation before doubly robust aggregation. TRACE-NN is an LLM-free, factor-augmented neural realization of ",
+          "publicationDate": "2026-12-07T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.06351",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
