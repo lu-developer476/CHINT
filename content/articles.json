@@ -1385,7 +1385,77 @@
         "editorialScore": 90,
         "approvalMethod": "manual_workflow_dispatch"
       }
+    },
+    {
+      "id": "2053c92aa955ef95d874",
+      "slug": "analisis-de-la-precision-de-masa-de-lenguaje-en-la-mineria-de-procesos",
+      "title": "Análisis de la precisión de masa de lenguaje en la minería de procesos",
+      "excerpt": "Evaluación de la propuesta Language-Mass Precision (LMP) como un enfoque basado en la teoría de la medida para abordar lenguajes infinitos.",
+      "category": "tecnologia",
+      "status": "published",
+      "editorialScore": 85,
+      "publishedAt": "2026-12-08T21:28:09.654Z",
+      "tags": [
+        "tecnologia",
+        "inteligencia-artificial",
+        "ciencia"
+      ],
+      "readingMinutes": 2,
+      "sections": [
+        {
+          "heading": "Fundamentos de la métrica LMP",
+          "paragraphs": [
+            "La investigación propone la Language-Mass Precision (LMP) como una medida basada en cocientes para evaluar la precisión en la minería de procesos. A diferencia de los métodos convencionales, la LMP define la precisión mediante la masa de las trazas observadas admitidas por el modelo dividida por la masa de todo el lenguaje del modelo. Es importante señalar que estas masas no se presentan como frecuencias empíricas ni constituyen un modelo estocástico del proceso, sino que derivan de una medida de referencia fija de soporte completo."
+          ]
+        },
+        {
+          "heading": "Propiedades matemáticas y consistencia",
+          "paragraphs": [
+            "El trabajo sostiene que la LMP logra definir la precisión de lenguaje de manera consistente incluso para lenguajes infinitos, permitiendo una atribución aditiva de la imprecisión a nivel de traza. Según los autores, la métrica cumple con los axiomas de precisión establecidos por Tax et al., logra separar la precisión de la aptitud (fitness) y mantiene la invariancia ante la equivalencia de lenguaje. Además, la propuesta penaliza la sobregeneralización y permite un cómputo exacto eficiente para lenguajes de modelos regulares bajo un prior geométrico."
+          ]
+        },
+        {
+          "heading": "Evaluación y estabilidad del modelo",
+          "paragraphs": [
+            "Para validar la propuesta, se realizaron evaluaciones utilizando tres registros de eventos reales de naturaleza heterogénea. Los resultados indicados en el estudio sugieren que las clasificaciones de los modelos mantienen una estabilidad considerable frente a variaciones en el prior de las trazas. Asimismo, la métrica demuestra ser robusta ante el submuestreo de los registros de eventos. No obstante, el alcance de estos hallazgos se limita a la capacidad de la métrica para mantener rankings estables bajo las condiciones de prueba descritas."
+          ]
+        },
+        {
+          "heading": "Conclusión",
+          "paragraphs": [
+            "La LMP se presenta como una alternativa teórica que utiliza la teoría de la medida para resolver limitaciones en la evaluación de lenguajes infinitos. Sus principales fortalezas residen en el cumplimiento de axiomas de precisión y la capacidad de atribución aditiva, aunque su aplicación práctica se basa en la estabilidad observada en registros específicos y bajo supuestos de priors geométricos."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+          "url": "https://arxiv.org/abs/2612.06345"
+        }
+      ],
+      "editorialChecks": {
+        "criticalFailure": false,
+        "automatedScreening": {
+          "sourceEnabled": true,
+          "recentWithinSevenDays": true,
+          "noFuturePublicationDate": true,
+          "sourceMode": "primary_source_explainer",
+          "primarySourceOnly": true,
+          "bibliographicProviders": [
+            "OpenAlex",
+            "Crossref",
+            "Europe PMC"
+          ],
+          "independentEvidenceProviders": []
+        }
+      },
+      "editorialApproval": {
+        "approvedBy": "lu-developer476",
+        "approvedAt": "2026-12-08T21:28:09.654Z",
+        "editorialScore": 85,
+        "approvalMethod": "manual_workflow_dispatch"
+      }
     }
   ],
-  "updatedAt": "2026-12-08T04:24:34.188Z"
+  "updatedAt": "2026-12-08T21:28:09.654Z"
 }
