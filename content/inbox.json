@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T04:07:36.763Z",
+  "updatedAt": "2026-12-08T04:11:25.451Z",
   "candidates": [
     {
       "id": "dff7648d0c6aa951b9d9",
@@ -1453,7 +1453,477 @@
         "ciencia"
       ],
       "status": "new",
-      "priorityScore": 77
+      "priorityScore": 77,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-08T04:07:52.725Z",
+        "research": {
+          "summary": "El documento presenta OwnPI, un agente de investigación de IA diseñado para ejecutar flujos de trabajo científicos de extremo a extremo, desde la formulación de preguntas iniciales hasta la preparación de manuscritos. Su arquitectura separa un núcleo de investigación general de extensiones específicas de dominio. Actualmente, OwnPI se especializa en neurociencia, integrando una base de conocimientos jerárquica y un conjunto de herramientas para flujos de trabajo con datos cerebrales. El sistema utiliza ciclos iterativos de producción y revisión para gestionar objetivos de investigación y trayectorias de proyectos a largo plazo, con el objetivo final de acelerar el ritmo de la investigación científica mediante la automatización de procesos.",
+          "research_questions": [
+            "¿Cómo puede una arquitectura de agente de IA coordinar tareas científicas sostenidas en un flujo de trabajo de extremo a extremo?",
+            "¿De qué manera la separación entre un núcleo de investigación general y extensiones de dominio mejora la especialización en áreas como la neurociencia?",
+            "¿Qué eficacia tienen los ciclos iterativos de producción-revisión en la gestión de proyectos de investigación a largo plazo?"
+          ],
+          "claims_to_verify": [
+            "OwnPI puede realizar investigación de extremo a extremo desde la pregunta inicial hasta el manuscrito.",
+            "La arquitectura de OwnPI permite la separación entre un núcleo general y extensiones de dominio específicas.",
+            "El sistema es capaz de gestionar procesos y planes en trayectorias de investigación de larga duración.",
+            "OwnPI incluye un toolkit específico para flujos de trabajo de investigación de datos cerebrales."
+          ],
+          "limitations": [
+            "El enfoque actual de OwnPI está limitado a la neurociencia y áreas estrechamente relacionadas.",
+            "La evidencia presentada es un anuncio de tipo 'new' (arXiv) y no detalla resultados experimentales comparativos.",
+            "No se especifica la capacidad de generalización del agente fuera de su dominio especializado actual."
+          ],
+          "suggested_angle": "Análisis de la arquitectura de OwnPI como un modelo de agente de IA especializado para la automatización de flujos de trabajo científicos complejos.",
+          "confidence": "high"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-08T04:08:28.353Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "OwnPI puede realizar investigación de extremo a extremo desde la pregunta inicial hasta el manuscrito.",
+            "searchedAt": "2026-12-08T04:08:17.516Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 0
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.26754/ojs_artigrama/artigrama.2003188366",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.26754/ojs_artigrama/artigrama.2003188366",
+                "title": "Coleccionismo y colecciones de la laca extremo oriental en España desde la época del arte namban hasta el siglo XX",
+                "publicationDate": "2003-12-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Yayoi Kawamura"
+                ],
+                "source": "Artigrama",
+                "abstract": "Desde la apertura de las grandes rutas marítimas hacia Oriente la laca extremo oriental urushi ocupó un lugar de prestigio entre las muestras exóticas orientales, que principalmente llegaban a la Península por el puerto lisboeta. El coleccionismo de los miembros de la Casa de Austria en los siglos XVI y XVII mostró gran interés en ella. Los objetos lacados del periodo namban de sus colecciones participaron en la formación de las «cámaras de maravillas», e incluso de los «relicarios» de los conventos de fundación real. Durante el siglo XVIII, el coleccionismo de la laca se unió a la moda chinesca, y la bahía de Cádiz se convirtió en el lugar de tráfico y comercio de estos objetos. En la Edad Contemporánea, motivado por la política aperturista del nuevo gobierno japonés (1868-), las exposiciones universales, como la de Barcelona (1888) en el caso español, se convirtieron en vehículo de transmisión del arte japonés provocando, de nuevo, la fiebre coleccionista de las obras de urushi.",
+                "citedByCount": 3,
+                "url": "https://doi.org/10.26754/ojs_artigrama/artigrama.2003188366",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.3726/978-3-0351-0658-9",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.3726/978-3-0351-0658-9",
+                "title": "Colloquium Salutis",
+                "publicationDate": "2013-11-15",
+                "workType": "monograph",
+                "authors": [
+                  "Eleazar EscobarCardona"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.3726/978-3-0351-0658-9",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.46652/religacionpress.395",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.46652/religacionpress.395",
+                "title": "Metodología de Investigación Científica en Acción. Guía para elaborar la tesis: desde proyecto inicial hasta el informe final",
+                "publicationDate": "2026-04-09",
+                "workType": "monograph",
+                "authors": [
+                  "Jesús Vilchez Guizado",
+                  "Julia Ángela Ramón Ortiz"
+                ],
+                "source": null,
+                "abstract": "Este libro de Metodología de la Investigación Científica en Acción tiene como objetivo ofrecer al lector los fundamentos teóricos y prácticos de la metodología de investigación científica, permitiéndole diseñar, ejecutar y comunicar proyectos de investigación de manera rigurosa, sistemática y ética. Inicia con la definición de conceptos básicos para incursionar en el proceso de investigación, comenzando por la identificación y delimitación del problema, seguida de la formulación de objetivos y preguntas de investigación. Posteriormente, aborda la construcción del marco teórico, donde se analizan conceptos, teorías previas y antecedentes que permiten sustentar la hipótesis o las proposiciones de trabajo. En seguida, se hace una exposición detallada del diseño metodológico, donde se explican las diferencias entre los enfoques cuantitativo, cualitativo y mixto, así como los tipos o niveles de estudio (exploratorio, descriptivo, correlacional y explicativo). También describe los métodos de recolección de datos —encuestas, entrevistas, observación y experimentos— y los criterios para seleccionar muestras representativas. El libro incluye asimismo algunas pautas para el análisis de datos",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.46652/religacionpress.395",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.61303/2735668x.v1i1.9",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.61303/2735668x.v1i1.9",
+                "title": "Educación y diversidad cultural. Reflexiones sobre formación inicial docente y educación intercultural en el extremo norte de Chile",
+                "publicationDate": "2022-11-30",
+                "workType": "journal-article",
+                "authors": [
+                  "Eugenio Sánchez Espinoza"
+                ],
+                "source": "Ducere. Revista de Investigación Educativa",
+                "abstract": "La diversidad cultural existente en nuestro país, y particularmente en las regiones del norte de Chile, es una realidad que está determinada por una rica y profunda historia expuesta a flujos migratorios en diferentes épocas. Pero también debido a la presencia de comunidades de pueblos originarios aymaras y quechua. Este contexto trasciende a las aulas, lo que se traduce en un desafío permanente para los(as) docentes en ejercicio y para las instituciones que brindan una formación inicial en este ámbito. A través de una revisión documental, este estudio discute y problematiza algunos conceptos vinculados a la formación inicial en contexto de diversidad. Como resultado, producto de la reflexión y revisión, se asume que la perspectiva intercultural tanto en la formación inicial, como en el ejercicio docente es aún una situación pendiente y que solamente se asiste a la inclusión de ella en ciertas acciones programática en la formación inicial y en las prácticas educativas.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.61303/2735668x.v1i1.9",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.18800/9786123173722.008",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.18800/9786123173722.008",
+                "title": "Carlos de la Riva : el deslumbramiento de un artista ante China",
+                "publicationDate": "2018",
+                "workType": "book-chapter",
+                "authors": [
+                  "Tito Cáceres Cuadros"
+                ],
+                "source": "Extremo occidente y extremo oriente: herencias asiáticas en la América hispánica",
+                "abstract": "Carlos de la Riva escribió Donde nace la aurora. Estampas de la nueva China en 1961, luego de su viaje por Oriente en 1959. Siendo pintor y escritor, le fue fácil tomar notas de su viaje y compilar algunas de sus ideas. Queda claro, pues, que se trata del testimonio de un artista «comprometido», de un verdadero engagé político y cultural. El libro no es del típico viajero que describe, sino la del hábil creador que recrea su estancia apelando a la comparación entre dos mundos, dos concepciones y dos universos culturales. Su mayor asombro es haber perdido allí la «extranjeridad» que había sentido en los países europeos al inicio de su viaje. Uno de los capítulos sobre la visita a las trece tumbas de la dinastía Ming le permite historiar un poco y oponer el «renmin» (el «pueblo», de donde, en esta nueva china, «el “renmin”» está «trabajando para el “renmin”»). Igualmente, aprovecha para analizar los conflictos sociales, las guerras y revueltas campesinas, los diálogos con gente del pueblo y la lectura de muchos autores clásicos, desde Confucio hasta Mao Tse-Tung, viendo en este último su poesía y su filosofía política.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.18800/9786123173722.008",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "La arquitectura de OwnPI permite la separación entre un núcleo general y extensiones de dominio específicas.",
+            "searchedAt": "2026-12-08T04:08:19.329Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 0
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.20868/upm.thesis.55878",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.20868/upm.thesis.55878",
+                "title": "Sobre como la evolución permite transitar entre interacciones ecológicas: un modelo de dinámica de poblaciones unificado",
+                "publicationDate": "2019-09-16",
+                "workType": "dissertation",
+                "authors": [
+                  "Luciano Stucchi Portocarrero"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.20868/upm.thesis.55878",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.35537/10915/63910",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.35537/10915/63910",
+                "title": "Un estudio comparativo en Extensiones de Seguridad para el Sistema de Nombres de Dominio (DNS)",
+                "publicationDate": "2019-09-02",
+                "workType": "dissertation",
+                "authors": [
+                  "Ernesto Sánchez"
+                ],
+                "source": null,
+                "abstract": "La obra presenta un caso de estudio para la alternativa DNSSEC, donde se exponen los resultados de la implementación de dicha alternativa. Se analiza el impacto en cuanto a consumo de recursos (tiempos de respuestas, cantidad de consultas, carga de tráfico), frente a una implementación basada en DNS estándar.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.35537/10915/63910",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.24275/uami.sf268528t",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24275/uami.sf268528t",
+                "title": "Estudio de la dinámica de la separación de un soluto en un sistema de emulsión doble",
+                "publicationDate": "2021-10-12",
+                "workType": "dissertation",
+                "authors": [
+                  "Abigail Cervantes de la Rosa"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24275/uami.sf268528t",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.36980/10540.9909",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.36980/10540.9909",
+                "title": "SAN CRISTÓBAL DE LA LAGUNA: UN ESTUDIO DESDE LA ARQUEOLOGÍA DE LA ARQUITECTURA",
+                "publicationDate": "2019",
+                "workType": "journal-article",
+                "authors": [],
+                "source": "SAN CRISTÓBAL DE LA LAGUNA: UN ESTUDIO DESDE LA ARQUEOLOGÍA DE LA ARQUITECTURA",
+                "abstract": "",
+                "citedByCount": 4,
+                "url": "https://doi.org/10.36980/10540.9909",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.24275/uami.6q182k26v",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24275/uami.6q182k26v",
+                "title": "Separación ciega de fuentes en el dominio de la frecuencia para la detección y extracción de estertores crepitantes simulados en sonidos pulmonares multicanales",
+                "publicationDate": "2021-04-13",
+                "workType": "dissertation",
+                "authors": [
+                  "Martín Emiliano Rodríguez García"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24275/uami.6q182k26v",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "El sistema es capaz de gestionar procesos y planes en trayectorias de investigación de larga duración.",
+            "searchedAt": "2026-12-08T04:08:26.031Z",
+            "resultCount": 11,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 1
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W205022646",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W205022646",
+                "doi": "https://doi.org/10.26153/tsw/47809",
+                "title": "\"El proceso de integración Mercosur: de las políticas migratorias y de seguridad a las trayectorias de los inmigrantes\"",
+                "publicationDate": "2005-12-01",
+                "workType": "book",
+                "authors": [
+                  "Susana Novick",
+                  "Alejandro Hener",
+                  "Pablo Dalle"
+                ],
+                "source": "Repositorio Digital Institucional de la Universidad de Buenos Aires (Universidad de Buenos Aires)",
+                "abstract": "Los trabajos que aquí se presentan analizan el fenómeno de las migraciones en el espacio de una reciente integración regional. El abordaje no resulta fácil, pues a las ya conocidas complejidades del fenómeno demográfico, se le suman las propias de un contemporáneo panorama configurado por la voluntad política de varios países del Cono Sur de aliarse frente a un orden internacional cada vez más asimétrico e injusto. El primer trabajo describe las transformaciones en la política migratoria argentina, colocando el énfasis en la dimensión supranacional surgida y en la ideología que subyace a la nueva normativa. El segundo artículo examina el universo de discursos presente en la formulación de dos políticas de seguridad de alcance nacional, al interior del Mercosur: el Plan Nacional de Prevención del Delito de la Argentina y el Plan Nacional de Seguridad Pública de Brasil. Mediante el análisis de los documentos y los datos suministrados por informantes clave, se avanza en la comprensión de las definiciones de delito y delincuente presentes en las nuevas políticas de control del delito. El tercer estudio aborda las trayectorias migratorias de cuatro inmigrantes brasileros que arribar",
+                "citedByCount": 16,
+                "url": "https://doi.org/10.26153/tsw/47809",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W3120326807",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W3120326807",
+                "doi": "https://doi.org/10.21678/978-9972-57-458-0",
+                "title": "La minería en el Perú: balance y perspectivas de cinco décadas de investigación",
+                "publicationDate": "2021-01-01",
+                "workType": "book",
+                "authors": [
+                  "Hernán Manrique López",
+                  "Cynthia A. Sanborn"
+                ],
+                "source": "Universidad del Pacífico eBooks",
+                "abstract": "El objetivo de este trabajo es contribuir a los esfuerzos por comprender la situación de la minería en el Perú, no solo la actual sino también la del pasado. Esta investigación representa un esfuerzo de largo aliento que comprende la compilación y revisión de la literatura publicada sobre la minería en el Perú en las últimas cinco décadas. Con ello, este trabajo buscar identificar los principales hallazgos, lecciones y brechas de la literatura, así como proponer una agenda de investigación con la esperanza de servir como referencia para investigadores y estudiantes de ciencias sociales –y posiblemente de otras áreas disciplinarias–, así como de insumo para mejores políticas públicas.",
+                "citedByCount": 66,
+                "url": "https://doi.org/10.21678/978-9972-57-458-0",
+                "primaryField": "Environmental Science"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W1663728759",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W1663728759",
+                "doi": null,
+                "title": "Sistema de Control de Bienes de larga duración para optimizar su utilización en el Consorcio de Gobiernos Provinciales del Ecuador - CONGOPE",
+                "publicationDate": "2012-06-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Gallegos Delgado",
+                  "Wendy Verónica"
+                ],
+                "source": "Repositorio Digital de la Universidad Central del Ecuador",
+                "abstract": "El manejo administrativo de los Bienes de Larga Duración en el Consorcio de Gobiernos Provinciales del Ecuador CONGOPE no cuenta con lineamientos específicos en distintos procedimientos como la inexistencia de registros actualizados de los bienes, falta de procedimientos, carencia de métodos de codificación, escasas políticas para dar de baja a los bienes obsoletos, hechos que en el futuro podrían alterar la información financiera de la entidad. Al aplicar un sistema de control de Bienes de Larga Duración para optimizar su utilización permitirá establecer los mecanismos y políticas necesarios en el manejo de los Bienes de Larga Duración, así mismo, dará a conocer la información detallada y ordenada de cada uno de los procedimientos que se lleven a cabo, desde el requerimiento del activo, su adquisición, codificación, registro, asignación de su custodio, y bajas en sus distintas modalidades.",
+                "citedByCount": 1,
+                "url": "https://openalex.org/W1663728759",
+                "primaryField": "Business, Management and Accounting"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W1565032003",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W1565032003",
+                "doi": null,
+                "title": "Aplicación de sistemas pasivos para el tratamiento de soluciones residuales de procesos de cianuración en minería de oro",
+                "publicationDate": "2005-03-04",
+                "workType": "dissertation",
+                "authors": [
+                  "Rodrigo Álvarez"
+                ],
+                "source": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+                "abstract": "La minería extractiva del más preciado de los metales, el oro, utiliza desde hace más de un siglo una técnica de recuperación basada en un proceso de lixiviación denominado cianuración, en el que se emplea como reactivo un compuesto (bajo diferentes formas)altamente tóxico para cualquier forma de vida: el cianuro. De forma simultánea al resurgir de la industria del oro (últimas décadas del siglo pasado), ha crecido el interés y la preocupación socio-económica, a nivel mundial, en cuanto a la problemática ambiental que implica la manipulación de sustancias tan peligrosas. Además, los métodos que se emplean a escala industrial para la \"detoxificación\" de los residuos de los procesos de cianuración implican una importante inversión en infraestructura y unos costes de operación y mantenimiento nada despreciables. La problemática se agrava, más aún, cuando la extracción del oro termina y la planta de cianuración se clausura, ya que en este momento, habrá que tratar miles de metros cúbicos de solución cianurada y los costes asociados a los tratamientos convencionales de oxidación resultan difíciles de gestionar. Por otra parte, desde hace un cuarto de siglo se vienen empleando exitosamen",
+                "citedByCount": 18,
+                "url": "https://openalex.org/W1565032003",
+                "primaryField": "Environmental Science"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W2321465994",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2321465994",
+                "doi": null,
+                "title": "Formalidad e informalidad en el proceso de aprender a enseñar",
+                "publicationDate": "2009-01-01",
+                "workType": "article",
+                "authors": [
+                  "Carlos Marcelo García"
+                ],
+                "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+                "abstract": "Resumen basado en el de la publicación. Monográfico con el título: 'La formación de profesores de Educación Secundaria'",
+                "citedByCount": 81,
+                "url": "https://openalex.org/W2321465994",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "crossref:10.7764/tesisuc/med/103171",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.7764/tesisuc/med/103171",
+                "title": "El sistema de cuidados de larga duración en Chile, de cara al envejecimiento poblacional",
+                "publicationDate": "2025-11-03",
+                "workType": "dissertation",
+                "authors": [
+                  "Carolina Schlesinger Faccini"
+                ],
+                "source": null,
+                "abstract": "El envejecimiento poblacional y el aumento de la dependencia plantean desafíos para los sistemas de salud y seguridad social, especialmente en países de América Latina. Esto ha llevado a los países a desarrollar sistemas de cuidados de larga duración para atender las necesidades particulares de una población envejecida. No obstante, estos sistemas son muy incipientes en Latinoamérica y su consolidación es cada vez más urgente. La tesis examina los sistemas de cuidados de larga duración en Chile, Uruguay, Colombia y Portugal, con un enfoque en las dimensiones de gobernanza, financiamiento, información, fuerza laboral, prestación de servicios e innovación, propuestos por la OPS. A través de un análisis comparativo, se identifican buenas prácticas y desafíos, destacando cómo los determinantes sociales de la salud influyen en el acceso y calidad de los cuidados.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.7764/tesisuc/med/103171",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.11156/aibr.140207",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.11156/aibr.140207",
+                "title": "«Igual esto de cuidar es algo que tiene futuro»: Trayectorias laborales de hombres extranjeros en los cuidados de larga duración",
+                "publicationDate": "2019-05-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Yolanda Bodoque-Puerta",
+                  "Montserrat Soronellas-Masdeu",
+                  "María Offenhenden"
+                ],
+                "source": "AIBR, Revista de Antropologia Iberoamericana",
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.11156/aibr.140207",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.24275/uama.7010.10153",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24275/uama.7010.10153",
+                "title": "El concepto de larga duración en la obra de Fernand Braudel 1923-1958. Una propuesta de investigación desde la historia conceptual",
+                "publicationDate": "2024-02-22",
+                "workType": "dissertation",
+                "authors": [
+                  "Luis Alberto Garduño Bringas"
+                ],
+                "source": null,
+                "abstract": "Se revisa la obra de Fernand Braudel a partir del análisis del concepto de larga duración. La importancia de este concepto radica en que en él se sintetiza la propuesta braudeliana de una nueva teoría del tiempo histórico, además de funcionar como organizador de las distintas temáticas abordadas en su producción intelectual. Con el objetivo de trabajar el concepto de larga duración desde una perspectiva historiográfica, nos acercamos a la historia conceptual cuyo mayor representante es el historiador alemán Reinhart Koselleck. La historia conceptual nos permitió diferenciar el concepto de larga duración del conjunto de términos que componen la obra de Braudel. Para la historia conceptual los conceptos son palabras que enuncian una estructura de repetición en la que se acumulan capas de significado, por lo que es imposible establecer definiciones de ellos. La ambigüedad que distingue a los conceptos de las palabras comunes obliga a los historiadores de los conceptos a realizar una interpretación de estos conceptos.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24275/uama.7010.10153",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.11156/aibr.v14i2.72616",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.11156/aibr.v14i2.72616",
+                "title": "«Igual esto de cuidar es algo que tiene futuro»: Trayectorias laborales de hombres extranjeros en los cuidados de larga duración",
+                "publicationDate": "2019-05-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Yolanda Bodoque-Puerta",
+                  "Montserrat Soronellas-Masdeu",
+                  "María Offenhenden"
+                ],
+                "source": "AIBR. Revista de Antropología Iberoamericana",
+                "abstract": "En España, el envejecimiento de la población y otras situaciones de dependencia han supuesto en los últimos años un aumento de las necesidades de cuidados. La debilidad de unas políticas públicas que han priorizado la gestión privatizada de los servicios de cuidado y las transferencias económicas a las familias ha fortalecido un sector laboral que está escasamente valorado, fuertemente feminizado, muy precarizado y que además cuenta con una alta participación de trabajadoras migrantes. En el contexto de una progresiva mercantilización e internacionalización del trabajo reproductivo, en este artículo nos interesamos por la creciente presencia de hombres de origen extranjero en el trabajo remunerado de cuidados de larga duración. En base a una investigación etnográfica, exploramos la situación de estos hombres inmigrantes, examinando sus itinerarios profesionales, la forma como se han insertado en el sector laboral y las condiciones laborales.",
+                "citedByCount": 4,
+                "url": "https://doi.org/10.11156/aibr.v14i2.72616",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.70635/riej.vi10.21",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.70635/riej.vi10.21",
+                "title": "Presidio perpetuo. Condenas de larga duración, constitucionalidad y eficacia en el sistema penal.",
+                "publicationDate": "2025-06-30",
+                "workType": "journal-article",
+                "authors": [
+                  "Paulo Gonzalez Sanchez"
+                ],
+                "source": "Revista de Estudios Judiciales",
+                "abstract": "¿Cuál es el fin de la imposición de una pena? La opinión pública demanda, con fervor, justicia y seguridad, y es precisamente éste el conflicto: la tensión entre seguridad y dignidad humana. Observamos atónitos cómo se exigen, y aprueban, penas más prolongadas, incluso perpetuas, lo que, como contrapartida, no deriva en una disminución delictual, menos en más seguridad. Por su parte, se reconoce constitucional y convencionalmente el respeto irrestricto a la dignidad humana y el desprecio a los tratos crueles, inhumanos o degradantes. En medio de estas dos, se justifica la pena en una aparente conciliación, siempre que, aunque perpetua, establezca un mecanismo de revisión. El trabajo normativo eleva penas e implanta perpetuas, so pretexto de un presunto deber de protección, que no conlleva mejoras sustanciales sin una política criminal de fondo. En este proceso, la resocialización es olvidada en favor de la mera exclusión del individuo.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.70635/riej.vi10.21",
+                "primaryField": null
+              },
+              {
+                "recordId": "europepmc:33410315",
+                "provider": "Europe PMC",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.3324/haematol.2020.s3",
+                "title": "LXII Congreso Nacional de la SEHH, XXXVI Congreso Nacional de la SETH Virtual, 26-30 de octubre, 2020.",
+                "publicationDate": "2020-10-23",
+                "workType": null,
+                "authors": [
+                  "The Authors"
+                ],
+                "source": "Haematologica",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.3324/haematol.2020.s3",
+                "primaryField": "Biomedicina"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "2053c92aa955ef95d874",
@@ -1472,7 +1942,527 @@
         "ciencia"
       ],
       "status": "new",
-      "priorityScore": 77
+      "priorityScore": 77,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-08T04:08:05.176Z",
+        "research": {
+          "summary": "El estudio propone la 'Language-Mass Precision' (LMP), una nueva medida de precisión en minería de procesos diseñada para manejar lenguajes infinitos mediante un enfoque de teoría de la medida. A diferencia de las medidas tradicionales, la LMP utiliza una medida de referencia de soporte completo para definir la precisión como un cociente de masas, permitiendo la atribución aditiva de la imprecisión a nivel de traza. La métrica cumple con los axiomas de precisión de Tax et al., separa la precisión de la aptitud (fitness) y es invariante ante la equivalencia de lenguaje. Evaluaciones en tres registros de eventos reales muestran estabilidad en el ranking de modelos frente a variaciones de prior y submuestreo.",
+          "research_questions": [
+            "¿Cómo puede definirse la precisión de un modelo de proceso cuando el lenguaje del modelo es infinito?",
+            "¿Es posible desarrollar una medida de precisión que permita la atribución aditiva de la imprecisión a nivel de traza?",
+            "¿Cómo se comporta la medida LMP en términos de estabilidad frente a variaciones en los priors de las trazas y el submuestreo de logs?"
+          ],
+          "claims_to_verify": [
+            "LMP satisface los axiomas de precisión establecidos por Tax et al.",
+            "LMP permite la separación entre la precisión y la aptitud (fitness) del modelo.",
+            "LMP es invariante bajo la equivalencia de lenguaje del modelo.",
+            "Bajo un prior geométrico, LMP permite el cómputo exacto y eficiente para lenguajes de modelos regulares.",
+            "Los rankings de modelos obtenidos con LMP son estables ante variaciones de prior y submuestreo de logs."
+          ],
+          "limitations": [
+            "El abstract no especifica la naturaleza exacta de la 'medida de referencia de soporte completo' utilizada.",
+            "No se detallan las características específicas de los tres registros de eventos heterogéneos utilizados para la evaluación.",
+            "El abstract indica que el resumen está 'en proceso' (in process), lo que podría implicar que la versión actual es preliminar."
+          ],
+          "suggested_angle": "Evaluación de la Language-Mass Precision (LMP) como una solución teórica y práctica para la medición de precisión en modelos de procesos con lenguajes infinitos.",
+          "confidence": "high"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-08T04:10:48.351Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "LMP satisface los axiomas de precisión establecidos por Tax et al.",
+            "searchedAt": "2026-12-08T04:08:28.353Z",
+            "resultCount": 6,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 1
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W1594419368",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W1594419368",
+                "doi": null,
+                "title": "Carlos Graef Fernández : obra científica",
+                "publicationDate": "1993-01-01",
+                "workType": "book",
+                "authors": [
+                  "Carlos Graef Fernández",
+                  "José Luis Fernández Chapou",
+                  "Alfonso Mondragón Ballesteros"
+                ],
+                "source": "Repositorio Institucional Zaloamati (Universidad Autónoma Metropolitana)",
+                "abstract": "Volumen, en el que se recoge la obra científica de don Carlos Graef Fernández. PALABRAS CLAVE: Physics",
+                "citedByCount": 1,
+                "url": "https://openalex.org/W1594419368",
+                "primaryField": "Physics and Astronomy"
+              },
+              {
+                "recordId": "crossref:10.26439/ulima.tesis/8042",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.26439/ulima.tesis/8042",
+                "title": "Incorporación y aplicación de los procesos establecidos por los tratados internacionales suscritos por el Perú en la restitución internacional de menores de edad",
+                "publicationDate": "2019-03-05",
+                "workType": "dissertation",
+                "authors": [
+                  "Víctor Manuel Cruz Serpa"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.26439/ulima.tesis/8042",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.31428/10317/10102",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.31428/10317/10102",
+                "title": "Preciriego: Un proyecto de colaboración público‐privada para adaptar la irrigación de precisión al riego por goteo de los cultivos leñosos",
+                "publicationDate": "2021-10-19",
+                "workType": "dissertation",
+                "authors": [
+                  "L González Gómez"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.31428/10317/10102",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.12795/vico.2018.i32.50",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.12795/vico.2018.i32.50",
+                "title": "Los dos axiomas de Vico",
+                "publicationDate": "2019",
+                "workType": "journal-article",
+                "authors": [
+                  "Donald Phillip Verene"
+                ],
+                "source": "Cuadernos sobre Vico",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.12795/vico.2018.i32.50",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.12804/urosario9789587849974.01",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.12804/urosario9789587849974.01",
+                "title": "La responsabilidad estatal por los daños causados como consecuencia del comportamiento de los grupos armados: algunos parámetros jurisprudenciales establecidos por el Consejo de Estado de Colombia",
+                "publicationDate": "2022",
+                "workType": "book-chapter",
+                "authors": [
+                  "Hugo Andrés Arenas Mendoza"
+                ],
+                "source": "La responsabilidad estatal por los daños causados por los grupos armados en la jurisprudencia del Consejo de Estado de Colombia",
+                "abstract": "",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.12804/urosario9789587849974.01",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.31003/uspnf_m17116_02_02",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.31003/uspnf_m17116_02_02",
+                "title": "〈477〉 Umbrales de Informe Establecidos por el Usuario",
+                "publicationDate": "2024-02-08",
+                "workType": "standard",
+                "authors": [],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.31003/uspnf_m17116_02_02",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "LMP permite la separación entre la precisión y la aptitud (fitness) del modelo.",
+            "searchedAt": "2026-12-08T04:09:39.926Z",
+            "resultCount": 10,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W1749620406",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W1749620406",
+                "doi": null,
+                "title": "Marcadores de estrés oxidativo como herramienta para optimizar la intensidad del entrenamiento de nadadores en hipoxia frente a normoxia",
+                "publicationDate": "2013-01-28",
+                "workType": "dissertation",
+                "authors": [
+                  "Silvana Nóbrega Gomes"
+                ],
+                "source": "Institutional Repository of the University of Granada (University of Granada)",
+                "abstract": "Tesis Univ. Granada. Departamento de Fisiología y Departamento de Educación Física y Deportiva. Leída el 11 de junio de 2012",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W1749620406",
+                "primaryField": "Medicine"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7160405247",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7160405247",
+                "doi": "https://doi.org/10.37527/2009.59.2.010",
+                "title": "Identificación, cuantificación y determinación del perfil de sensibilidad a antibióticos de bacterias prebióticas adicionadas a productos de consumo frecuente en Costa Rica",
+                "publicationDate": "2026-05-02",
+                "workType": "article",
+                "authors": [
+                  "Manuela Córdoba",
+                  "Carolina Chaves",
+                  "María Laura Arias"
+                ],
+                "source": "Archivos Latinoamericanos de Nutrición",
+                "abstract": "En los últimos años, debido a la alta demanda de los productos adicionados con probióticos y los múltiples beneficios nutricionales y terapéuticos asociados, la investigación sobre estos microorganismos ha progresado considerablemente, se han realizado avances notables en su selección y caracterización. De manera general, diversas entidades como la Organización Mundial de la Salud (OMS) y la Organización de las Naciones Unidas para la agricultura y la alimentación (FAO) recomiendan que se declare en la etiqueta del producto, tanto la especie como la cantidad de microorganismos probióticos viables presentes. En este trabajo se analizaron seis productos adicionados con probióticos, con el fin de evaluar su concentración a lo largo de la vida útil del producto, se identificaron las cepas aisladas para corroborar la información declarada en la etiqueta y se determinó su perfil de susceptibilidad a antibióticos. Como resultado del análisis se encontró que las cepas adicionadas a los productos evaluados se mantienen en concentraciones aceptables durante los 28 días de vida útil de los productos. La identificación de las cepas aisladas no coincidió, en varios casos, con la estipulada por ",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.37527/2009.59.2.010",
+                "primaryField": "Agricultural and Biological Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7160239308",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7160239308",
+                "doi": "https://doi.org/10.37527/2009.59.2.005",
+                "title": "Prevalencia de deficiencia de hierro y de anemia por deficiencia de hierro en adolescentes embarazadas del noroeste de México, 2007-2008",
+                "publicationDate": "2026-05-02",
+                "workType": "article",
+                "authors": [
+                  "Rosa Olivia Méndez Estrada",
+                  "Bertha I. Pacheco",
+                  "Hypathia Noriega Verdugo",
+                  "Luis Quihui",
+                  "Guadalupe Morales",
+                  "Mauro E Valencia J."
+                ],
+                "source": "Archivos Latinoamericanos de Nutrición",
+                "abstract": "La anemia por deficiencia de hierro (Fe) es un problema de salud pública mundial, principalmente en niños y en mujeres en edad fértil. Las adolescentes requieren cubrir las demandas de Fe propias del crecimiento acelerado y del inicio de la menstruación y en adolescentes embarazadas se agrega el crecimiento de los tejidos fetales. El objetivo de este estudio fue determinar la prevalencia de deficiencia de Fe y de anemia por deficiencia de Fe en adolescentes embarazadas del noroeste de México. Participaron 186 mujeres menores de 19 años de edad, comprendidas en el primer o segundo trimestre del embarazo y atendidas en Centros de Salud Públicos de la ciudad de Hermosillo, Sonora. Se aplicaron cuestionarios sobre el nivel socioeconómico e información dietaria mediante la aplicación de recordatorio de 24 horas. Se cuantificó hemoglobina (Hb), hematocrito, ferritina y protoporfirina eritrocitaria. De acuerdo a los valores de Hb y ferritina, se agruparon como normales (37.4% de las voluntarias), como deficientes de Fe sin anemia (55.5%) y con anemia por deficiencia de Fe (7.1%). En este último grupo, seis participantes clasificaron con anemia moderada y siete con anemia ligera. Las varia",
+                "citedByCount": 8,
+                "url": "https://doi.org/10.37527/2009.59.2.005",
+                "primaryField": "Medicine"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7160399132",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7160399132",
+                "doi": "https://doi.org/10.37527/2009.59.2.014",
+                "title": "Evaluación física y química de filetes de bagre (Pseudoplatystoma sp.) salados en salmuera empacados al vacío y almacenados en refrigeración",
+                "publicationDate": "2026-05-02",
+                "workType": "article",
+                "authors": [
+                  "Diana Rodríguez",
+                  "Marinela Barrero",
+                  "Makie Kodaira"
+                ],
+                "source": "Archivos Latinoamericanos de Nutrición",
+                "abstract": "El salado es un proceso artesanal que incluye la adición de sal al músculo de pescado (seco-salado) y almacenado hasta su venta. Uno de los factores que limita la calidad del pescado salado es la oxidación de los lípidos por el contacto con el oxigeno y en consecuencia el oscurecimiento de la carne, por lo que una alternativa para mejorar la calidad de dichos productos sería el salado en soluciones de salmuera saturada. El propósito del presente estudio fue evaluar la conservación de filetes de bagre en una solución de salmuera al 36% empacado al vacío, almacenados a temperatura ambiente (27°C), y de refrigeración como una alternativa para mantener la calidad y aumentar el tiempo de vida útil de estas especies de pescado con alta demanda al sur de Venezuela. Las muestras fueron obtenidas en San Fernando de Apure, Edo. Apure; fileteados y sometidos a un ensalmuerado con una solución de cloruro de sodio (NaCl) al 36% en una relación 1:2 pescado:salmuera durante nueve días. Los resultados mostraron diferencias significativas (P< 0,05) en los parámetros de humedad, concentración de sal, y AW. Los filetes que fueron empacados al vacío y almacenados a 4ºC resultaron significativamente di",
+                "citedByCount": 9,
+                "url": "https://doi.org/10.37527/2009.59.2.014",
+                "primaryField": "Agricultural and Biological Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7133465742",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7133465742",
+                "doi": null,
+                "title": "Economic technical study for the implementation of a program integrity and reliability evaluation of oil facilities 3",
+                "publicationDate": "2013-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Ilvar Jose Vanegas"
+                ],
+                "source": "Universidad Industrial de Santander",
+                "abstract": "El presente trabajo producto de una revisión cuidadosa de la literatura disponible y de discusiones del tema con profesionales altamente experimentados, conocedores de la industria del petróleo sobre el tema de integridad mecánica y confiablidad de activos para el procesamiento de hidrocarburos. Parte de la problemática actual Colombiana donde la Inspección de Integridad Mecánica sobre los activos productivos de la Industria de los hidrocarburos se realiza únicamente a equipo nuevo dejando de un lado la Inspección sobre equipo en servicio con un breve diagnóstico de los operadores de campos de producción en lo referente a: objetivos, manejo del riesgo, mantenimiento, desempeño y seguimiento de la confiabiabilidad operacional de los activos de superficie. Contiene una visión clara y sencilla sin entrar en el fundamento científico, más bien el fundamento práctico que le permita a la Gerencia entender su aplicabilidad económicamente sustentable y que genere valor sobre los activos en cuatro tópicos importantes: el primero la regulación y normatividad internacional en que se fundamentan los conceptos, el segundo las características técnicas y del conocimiento del recurso humano necesar",
+                "citedByCount": 1,
+                "url": "https://openalex.org/W7133465742",
+                "primaryField": "Engineering"
+              },
+              {
+                "recordId": "crossref:10.4067/s0718-33052023000100218",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.4067/s0718-33052023000100218",
+                "title": "Modelo de relación entre la actitud y aptitud en la tipología del emprendedor",
+                "publicationDate": "2023-09",
+                "workType": "journal-article",
+                "authors": [
+                  "Jorge Luís Inche Mitma",
+                  "Alfonso Ramón Chung Pinzás"
+                ],
+                "source": "Ingeniare. Revista chilena de ingeniería",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.4067/s0718-33052023000100218",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.20868/upm.thesis.55878",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.20868/upm.thesis.55878",
+                "title": "Sobre como la evolución permite transitar entre interacciones ecológicas: un modelo de dinámica de poblaciones unificado",
+                "publicationDate": "2019-09-16",
+                "workType": "dissertation",
+                "authors": [
+                  "Luciano Stucchi Portocarrero"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.20868/upm.thesis.55878",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.46735/iaap-pub.22.61",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.46735/iaap-pub.22.61",
+                "title": "La separación de poderes entre la realidad y el mito fundacional. La evolución de las relaciones entre los Poderes del Estado",
+                "publicationDate": "2022-09-11",
+                "workType": "book-chapter",
+                "authors": [
+                  "Ignacio Granado Hijelmo"
+                ],
+                "source": "Las relaciones entre los Poderes del Estado: Separación, Colaboración y Conflicto: XIX Jornadas de Estudio del Gabinete Jurídico de la Junta de Andalucía. Sevilla, noviembre de 2017",
+                "abstract": "SUMARIO: I. Planteamiento. II. El poder en general. III. El poder político. IV. El origen y la titularidad del poder político estatal. V. Tipología del poder político estatal. VI. La dinámica del poder estatal: la doctrina del abuso de poder. VII. Las funciones del estado. VIII. El poder legislativo. IX. El poder ejecutivo. X. El poder judicial. XI. La doctrina de la separación de poderes. XII. Panorama actual de interferencias en la división de poderes. XIII. Nuevos poderes y funciones. XIV. Conclusiones.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.46735/iaap-pub.22.61",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.30687/mdccc/2280-8841/2023/01/006",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.30687/mdccc/2280-8841/2023/01/006",
+                "title": "Los dibujos del escenógrafo Charles Ciceri (1782-1868) El mundo a escena: entre la evocación romántica y la precisión positivista",
+                "publicationDate": "2023-12-04",
+                "workType": "journal-article",
+                "authors": [
+                  "Tomás Muñoz"
+                ],
+                "source": "MDCCC 1800",
+                "abstract": "Set designers’ drawings have a similar instrumental character to painters’ drawings, but unlike painters’ drawings, set designers’ drawings refer to works that are not exhibited in museums, are not studied by art historians and, for the most part, are not preserved. These circumstances explain the usual reluctance to approach set designers’ drawings. However, these drawings have similar characteristics to those of contemporary painters and can give a very accurate picture of the spirit of an era. This is the case with the drawings of Charles Ciceri (1782‑1868), chief decorator at the Paris Opera and the most important set designer of the first half of the 19th century. His drawings, of unquestionable mastery, represent a wide repertoire of sets imbued with a romantic spirit: ancient ruins, medieval fantasies, orientalist evocations, picturesque natures, etc. The typology of the drawings is also varied: sketches from life, sketches and drawings as inventions for final works (decorations, in the case of Ciceri) and drawings with an autonomous value. The variety of techniques and typologies of Ciceri’s drawings is similar to that of the most important painters of the time, although th",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.30687/mdccc/2280-8841/2023/01/006",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.63406/rcc.v3n2.2025.68",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.63406/rcc.v3n2.2025.68",
+                "title": "La separación funcional entre evaluación y acreditación como principio de gobernanza del aseguramiento de la calidad: Propuesta de un modelo híbrido para los institutos superiores tecnológicos del Ecuador.",
+                "publicationDate": "2025-12-19",
+                "workType": "journal-article",
+                "authors": [
+                  "Juan Pablo Morales Aldean"
+                ],
+                "source": "Revista Científica Consultina",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.63406/rcc.v3n2.2025.68",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "LMP es invariante bajo la equivalencia de lenguaje del modelo.",
+            "searchedAt": "2026-12-08T04:10:25.338Z",
+            "resultCount": 8,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 3
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W2513828636",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2513828636",
+                "doi": "https://doi.org/10.35537/10915/54351",
+                "title": "Integrabilidad en la correspondencia AdS/CFT",
+                "publicationDate": "2016-08-22",
+                "workType": "dissertation",
+                "authors": [
+                  "Fidel I. Schaposnik Massolo"
+                ],
+                "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+                "abstract": "Este trabajo de tesis se aboca al estudio de la correspondencia AdS/CFT, concentr andose espec camente en las estructuras integrables presentes en este contexto. El objetivo del trabajo es la obtenci on de resultados exactos, que proporcionan una corroboraci on altamente no trivial de la conjetura a la vez que esclarecen aspectos relevantes tanto de la teor a de cuerdas como de las teor as de campos conformes.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.35537/10915/54351",
+                "primaryField": "Physics and Astronomy"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W161062596",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W161062596",
+                "doi": null,
+                "title": "Fundamentos de los ordenadores. V.2: Elementos de metateoría",
+                "publicationDate": "1984-01-01",
+                "workType": "book",
+                "authors": [
+                  "Fernando Sáez Vacas",
+                  "Gregorio Fernández Fernández"
+                ],
+                "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+                "abstract": "Este libro ha sido escrito con el propósito de servir de texto a los estudiantes de la asignatura FUNDAMENTOS DE ORDENADORES en tercer curso del Plan de Estudios llamado \"1.964 modificado\" de la Escuela Técnica Superior de Ingenieros de Telecomunicación de Madrid, curso que hizo su debut en el período académico 1.977-78. De conformidad con este propósito se ha suprimido toda tendencia al lucimiento o a la erudición en aras de un mejor rendimiento didáctico de los conceptos básicos",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W161062596",
+                "primaryField": "Computer Science"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W194353384",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W194353384",
+                "doi": null,
+                "title": "Construcción axiomática con base en las alineaciones",
+                "publicationDate": "1989-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Fidel Higuera Garrido"
+                ],
+                "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+                "abstract": "Desde mis estudios de licenciatura, he sentido una granatracciôn por la Geometria Axéomâtica, encuadrada en el contextematemàtico -filosôfico de los fundamentos, de la distincién cadavez môs nitida entre la mera description del mundo fîsico y la desnudez de la verdad matemética, que no précisa de ninguna referenda a lo real y que, en conocida frase de Einstein, \"En la medida en que se refieren a la realidad, las leyesde la Matemética no son ciertas; y en la medida en que son ciertas, no se refieren a la realidad\". He seguido con mucho interés la evoluciôn del pensamientomatemàtico, desde la primera organization deductiva de la Katercâtica griega que ha llegado a nosotros y que constituye el punto departida para toda elaboraciôn cientifica: \"Los Elementos\" de Euclides (14). El profesor Abellanas (1) hace una interesante y razonada consideration de la matemética de \"Los Elementos\", como fotografia de la infancia de nuestra matemética actual: en ella va estânprésentés todos los rasgos (léase, problemas fondamentales) de lamatemética de hoy. Los reiterados esfuerzos para demostrar el V Postulado de -Euclides, estimulan el sentido trîtico de los matemâticos posteriores y la comprobaciôn",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W194353384",
+                "primaryField": "Mathematics"
+              },
+              {
+                "recordId": "crossref:10.25100/lenguaje.v40i1.4946",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.25100/lenguaje.v40i1.4946",
+                "title": "Percepción del lector bilingüe sobre la equivalencia en la traducción de unidades fraseológicas. Estudio empírico",
+                "publicationDate": "2012-06-30",
+                "workType": "journal-article",
+                "authors": [
+                  "Germán Darío Mira"
+                ],
+                "source": "Lenguaje",
+                "abstract": "En este trabajo realizamos un análisis contrastivo mediante encuestas a hablantes bilingües de español e inglés, con el fin de medir su percepción sobre la equivalencia de la traducción al inglés de una muestra de un corpus de unidades fraseológicas tomadas de la novela Rosario Tijeras. Los resultados de este trabajo permiten, en primer lugar, determinar cómo el lector bilingüe de la versión en inglés “percibe” contrastivamente el sentido del texto en la versión española y, en segundo lugar, extraer conclusiones sobre los hallazgos traductológicos observados, desde una perspectiva pragmalingüística.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.25100/lenguaje.v40i1.4946",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctvq2w0q4.12",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctvq2w0q4.12",
+                "title": "Clasificación del dolo – Orígenes del equívoco",
+                "publicationDate": "2019-06-01",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Fundamentos de la teoría significativa de la imputación",
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.2307/j.ctvq2w0q4.12",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctvq2w0q4.20",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctvq2w0q4.20",
+                "title": "Determinación del dolo significativo",
+                "publicationDate": "2019-06-01",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Fundamentos de la teoría significativa de la imputación",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctvq2w0q4.20",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctvq2w0q4.7",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctvq2w0q4.7",
+                "title": "Nota del autor",
+                "publicationDate": "2019-06-01",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Fundamentos de la teoría significativa de la imputación",
+                "abstract": "",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.2307/j.ctvq2w0q4.7",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.31428/10317/10110",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.31428/10317/10110",
+                "title": "Límite de la zona saturada bajo riego por goteo superficial. Modelo analítico y empírico",
+                "publicationDate": "2021-10-19",
+                "workType": "dissertation",
+                "authors": [
+                  "A. del Vigo"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.31428/10317/10110",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "7dbd5e93e67656f7b9e0",
@@ -1491,7 +2481,449 @@
         "ciencia"
       ],
       "status": "new",
-      "priorityScore": 77
+      "priorityScore": 77,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-08T04:08:17.307Z",
+        "research": {
+          "summary": "El estudio presenta TRACE-Bench, un benchmark diseñado para evaluar la estimación del efecto promedio del tratamiento (ATE) a partir de narrativas textuales en escenarios con cambios en las covariables y en la distribución posterior. La investigación identifica que los agentes de modelos de lenguaje extensos (LLMs), tanto en estimación directa como en enfoques basados en planificación, muestran falta de fiabilidad en este benchmark frente a estimadores estadísticos estructurados. Como solución, se propone TRACE, un marco adaptativo al cambio que incluye TRACE-AGENT, que utiliza contextos de lenguaje natural para la estimación causal antes de una agregación de robustez doble, y TRACE-NN, una realización neural aumentada por factores que no depende de LLMs.",
+          "research_questions": [
+            "¿Cómo pueden los modelos de lenguaje evaluar la estimación del efecto promedio del tratamiento (ATE) cuando las covariables son textos de naturaleza abierta?",
+            "¿Qué tan fiables son los agentes de LLM genéricos en la estimación causal bajo desplazamientos de dominio (covariate y posterior shift)?",
+            "¿Puede un marco adaptativo como TRACE mejorar la precisión de la estimación causal en comparación con los agentes de LLM estándar?"
+          ],
+          "claims_to_verify": [
+            "Los agentes de LLM genéricos son poco fiables para la estimación de ATE en el benchmark TRACE-Bench.",
+            "Los estimadores estadísticos estructurados mantienen una competitividad alta frente a los agentes de LLM en este contexto.",
+            "El marco TRACE permite retener información transferible de la fuente mientras adapta los mecanismos que cambian.",
+            "TRACE-AGENT utiliza contextos de lenguaje natural para la estimación causal antes de la agregación de robustez doble.",
+            "TRACE-NN es una implementación neural que no requiere el uso de LLMs."
+          ],
+          "limitations": [
+            "La evidencia proporcionada no detalla los resultados cuantitativos específicos de la comparación entre TRACE y los métodos base.",
+            "No se especifica la composición exacta de las 'narrativas sociales' utilizadas para construir el benchmark.",
+            "El texto del resumen se corta abruptamente al describir TRACE-NN."
+          ],
+          "suggested_angle": "Evaluación de la capacidad de los agentes de IA para realizar inferencia causal robusta a partir de datos textuales en entornos de distribución cambiante.",
+          "confidence": "high"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-08T04:11:25.451Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "Los agentes de LLM genéricos son poco fiables para la estimación de ATE en el benchmark TRACE-Bench.",
+            "searchedAt": "2026-12-08T04:10:48.351Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 0
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.20868/upm.thesis.39115",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.20868/upm.thesis.39115",
+                "title": "Desarrollo de metodologías para mejorar la estimación de los hidrogramas de diseño para el cálculo de los órganos de desagüe de las presas",
+                "publicationDate": "2017-03-30",
+                "workType": "dissertation",
+                "authors": [
+                  "Antonio Jiménez Álvarez"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.20868/upm.thesis.39115",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv1ks0gq5.10",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv1ks0gq5.10",
+                "title": "LA INTERVENCIÓN PROVOCADA EN LOS AGENTES DE LA EDIFICACIÓN",
+                "publicationDate": "2021-02-08",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "La responsabilidad solidaria de los agentes de la edificación",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctv1ks0gq5.10",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.35376/10324/4437",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.35376/10324/4437",
+                "title": "Modelos para la estimación del carbono en la biomasa de los sistemas forestales: influencia de la selvicultura en los socks de carbono",
+                "publicationDate": "2019-06-13",
+                "workType": "dissertation",
+                "authors": [
+                  "Ricardo Ruiz-Peinado Gertrudix"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.35376/10324/4437",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv1ks0gq5.8",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv1ks0gq5.8",
+                "title": "LA RESPONSABILIDAD SOLIDARIA EN LOS AGENTES DE LA EDIFICACIÓN",
+                "publicationDate": "2021-02-08",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "La responsabilidad solidaria de los agentes de la edificación",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctv1ks0gq5.8",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv1ks0gq5.7",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv1ks0gq5.7",
+                "title": "EL CONTEXTO NORMATIVO DE LA RESPONSABILIDAD DE LOS AGENTES DE LA EDIFICACIÓN",
+                "publicationDate": "2021-02-08",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "La responsabilidad solidaria de los agentes de la edificación",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctv1ks0gq5.7",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "Los estimadores estadísticos estructurados mantienen una competitividad alta frente a los agentes de LLM en este contexto.",
+            "searchedAt": "2026-12-08T04:10:50.315Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 0
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.46990/iquatro.2024.08.22.3",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.46990/iquatro.2024.08.22.3",
+                "title": "Resultados generales del proceso de resiliencia de las estudiantes universitarias que son directivas de una micro o pequeña empresa frente a los obstáculos de su contexto",
+                "publicationDate": "2024-09-19",
+                "workType": "book-chapter",
+                "authors": [
+                  "Nuria Beatriz Peña Ahumada"
+                ],
+                "source": "El proceso de resiliencia de las estudiantes universitarias que son directivas de una micro o pequeña empresa frente a los obstáculos de su contexto. Estudio bajo una nueva propuesta de perspectiva cualitativa en México y Perú.",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.46990/iquatro.2024.08.22.3",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.64628/aao.qsqmvxpeq",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.64628/aao.qsqmvxpeq",
+                "title": "Los test de antígenos frente a la COVID-19: una herramienta que debe ser interpretada en un contexto clínico",
+                "publicationDate": "2020-09-24",
+                "workType": "posted-content",
+                "authors": [
+                  "Ignacio López-Goñi"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.64628/aao.qsqmvxpeq",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv19x5g5.5",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv19x5g5.5",
+                "title": "Contexto histórico social",
+                "publicationDate": "2018-05-31",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Una ciudad histórica frente a los retos del urbanismo moderno",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctv19x5g5.5",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.46990/iquatro.2024.08.22.2",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.46990/iquatro.2024.08.22.2",
+                "title": "Estrategia metodológica del proceso de resiliencia de las estudiantes universitarias que son directivas de una micro o pequeña empresa frente a los obstáculos de su contexto. Estudio bajo una nueva propuesta de perspectiva cualitativa en México y Perú",
+                "publicationDate": "2024-09-19",
+                "workType": "book-chapter",
+                "authors": [
+                  "Nuria Beatriz Peña Ahumada"
+                ],
+                "source": "El proceso de resiliencia de las estudiantes universitarias que son directivas de una micro o pequeña empresa frente a los obstáculos de su contexto. Estudio bajo una nueva propuesta de perspectiva cualitativa en México y Perú.",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.46990/iquatro.2024.08.22.2",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.14201/gredos.144214",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.14201/gredos.144214",
+                "title": "Presentación y alcances de la figura del profesor Pastor en el contexto del sistema educativo chileno: una propuesta frente a los desafíos de la profesión docente",
+                "publicationDate": "2020-12-03",
+                "workType": "dissertation",
+                "authors": [
+                  "Rodrigo Valenzuela Ríos"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.14201/gredos.144214",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "El marco TRACE permite retener información transferible de la fuente mientras adapta los mecanismos que cambian.",
+            "searchedAt": "2026-12-08T04:10:51.592Z",
+            "resultCount": 10,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W7240093251",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7240093251",
+                "doi": "https://doi.org/10.83384/dspace/1623",
+                "title": "El mundo del mecanizado perfecciona la calidad en el sector de automoción",
+                "publicationDate": "2006-01-01",
+                "workType": "article",
+                "authors": [
+                  "Sergio Miguel Alguacil Sánchez"
+                ],
+                "source": "UAX Archive",
+                "abstract": "Las empresas de mecanizado, con su variedad de productos, intentan ganar, especialmente, en agilidad de maniobra y rapidez de actuación, para aportar soluciones a los fabricantes de componentes del sector de automoción. Sus máquinas se diseñan para cubrir las necesidades de la industria que, cada vez más, demanda piezas complejas totalmente acabadas en una sola máquina, con un tiempo de producción optimizado y que requieren, al mismo tiempo, la mayor precisión.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.83384/dspace/1623",
+                "primaryField": "Engineering"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W2059989505",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2059989505",
+                "doi": null,
+                "title": "Agroindustria y pequeña agricultura: experiencias y opciones de transformación",
+                "publicationDate": "1998-01-01",
+                "workType": "preprint",
+                "authors": [
+                  "Alexander Schejtman"
+                ],
+                "source": "RePEc: Research Papers in Economics",
+                "abstract": "sobre Promoción de la integración social y económica de los pequeños y medianos agricultores a la agroindustria, conforme al convenio de cooperación suscrito entre la CEPAL y la Sociedad Alemana de Cooperación Técnica (GTZ), en representación del Gobierno de la República Federal de Alemania. El libro fue compilado por la Unidad de Desarrollo Agrícola de la CEPAL y por la Oficina Regional para América Latina y el Caribe de la FAO.Los textos incluidos en él son contribuciones personales de sus autores y las opiniones expresadas pueden no coincidir con las de las organizaciones.",
+                "citedByCount": 32,
+                "url": "https://openalex.org/W2059989505",
+                "primaryField": "Agricultural and Biological Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7221962903",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7221962903",
+                "doi": "https://doi.org/10.5281/zenodo.23405713",
+                "title": "The Lunar Threshold / El Umbral Lunar",
+                "publicationDate": "2026-10-15",
+                "workType": "article",
+                "authors": [
+                  "Rogelio Alejandro Henríquez Lepillán"
+                ],
+                "source": "Zenodo (CERN European Organization for Nuclear Research)",
+                "abstract": "Permanent human presence on the Moon is moving from plan to construction, yet no international mechanism coordinates the actors arriving at its south pole, and no shared ethical framework governs how human bodies will be adapted to live there. This paper argues that both gaps share a structure and call for a single principle. Among currently contemplated settlement destinations, the Moon is the nearest environment in which sustained human presence can be combined with comparatively short return to Earth: Earth is visible in its sky, signal delay is about 1.3 seconds and travel takes days. It is therefore a threshold where commitments can still be revised. From this the paper derives a principle of reversibility: no arrangement that forecloses future options, whether over shared lunar sites or over a person's own body, should become irreversible before it has been tested in reversible form under conditions that still allow return. The principle is grounded in the economics of irreversibility and option value, in work on transformative experience, and in the ethics of the future self. At the institutional level it yields use concessions that decay when unused, polar commons with rota",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5281/zenodo.23405713",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7240932049",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7240932049",
+                "doi": "https://doi.org/10.5281/zenodo.24664250",
+                "title": "TRATADO DOCTORAL INDEPENDIENTE EN INGENIERÍA NEUROCOGNITIVA, SIMBIOSIS HUMANO-INTELIGENCIA ARTIFICIAL Y SISTEMAS CIBERFÍSICOS DE DESTILACIÓN EPISTÉMICA T-INASIEC",
+                "publicationDate": "2026-11-29",
+                "workType": "book",
+                "authors": [
+                  "Fermin Ulaneo"
+                ],
+                "source": "Zenodo (CERN European Organization for Nuclear Research)",
+                "abstract": "TRATADO DOCTORAL INDEPENDIENTE EN INGENIERÍA NEUROCOGNITIVA, SIMBIOSIS HUMANO-INTELIGENCIA ARTIFICIAL Y SISTEMAS CIBERFÍSICOS DE DESTILACIÓN EPISTÉMICA T-INASIEC Título científico: Teoría General de las Arquitecturas de Simbiosis Cognitiva Bidireccional, Internalización Neurocomputacional del Conocimiento, Destilación Epistémica Multimodal y Ejecución Ciberfísica del Entendimiento Humano. El objeto central será investigar cómo construir arquitecturas tecnológicas que transformen conocimiento científico en modelos causales internalizados, competencias procedimentales, capacidad de decisión y ejecución material, mediante la interacción coordinada entre sistemas nerviosos humanos, inteligencia artificial, simulación computacional, interfaces sensoriales y plataformas industriales. La tesis no presupondrá que una persona pueda superar universalmente a una AGI. Investigará, en cambio, bajo qué condiciones una arquitectura humano-máquina puede alcanzar ventajas demostrables en comprensión situada, transferencia de conocimientos, intervención física, supervisión y resolución de problemas complejos. ESTRUCTURA GENERAL DEL TRATADO ÍNDICE PROPUESTO · 8 PARTES · 32 CAPÍTULOS PARTE I. FUNDAMEN",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5281/zenodo.24664250",
+                "primaryField": "Computer Science"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W4213003936",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W4213003936",
+                "doi": "https://doi.org/10.17583/rise.2019.4082",
+                "title": "RISE 8(1) Full Issue",
+                "publicationDate": "2019-02-25",
+                "workType": "article",
+                "authors": [
+                  "RISE Editors"
+                ],
+                "source": "International Journal of Sociology of Education",
+                "abstract": "The purpose of this study is to gain an in-depth understanding of the inclusion/ exclusion of non-hegemonic, affective-sexual identities in sex and affective education, based on the extent of their presence and how they are treated. The research was conducted from a qualitative perspective, using the case study research method. Findings show that the education practices examined in this study only treat these identities superficially, and often reproduce exclusionary, discriminatory or stigmatizing values. These findings reveal the need for non-heterosexual, affective-sexual relationships to be systematically included in our educational practices, to the same extent, and with the same depth of content, as heterosexual relationships, in order to avoid contributing to the exclusion of non-heterosexual persons, or to the reproduction and legitimization of heterocentric, stigmatizing, homophobic values and attitudes among students.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.17583/rise.2019.4082",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "crossref:10.52278/2738",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.52278/2738",
+                "title": "Mientras los años pasan ¿los juegos cambian? : la importancia del juego en el devenir histórico",
+                "publicationDate": "2021-08-18",
+                "workType": "journal-article",
+                "authors": [
+                  "Span, Ana Inés"
+                ],
+                "source": "RIDAA Tesis Unicen",
+                "abstract": "La elección de este tema, se origina por interrogantes que surgen desde el registro de situaciones lúdicas que realizan niños del Colegio Santo Domingo, Institución en la cual tengo inserción como docente de sala de 4 años en el turno mañana. De la observación diaria del alumnado, nace mi interés por conocer y comparar, si es que se dieron transformaciones en la manera de jugar que tienen en la actualidad dichos niños y las que poseían en su época sus padres y abuelos. La elección del grupo a tomar, es aleatoria, es una población con la cual tengo contacto diariamente y la investigación no se centra en lo que sucede en la sala sino, que la pretensión es trascender esas fronteras para ver el juego como fenómeno lúdico y sus transformaciones. Por tal motivo el período de tiempo a analizar en el trabajo es desde 1950 hasta la actualidad, teniendo en cuenta estas décadas como referencia para comparar con un abuelo de 65 años, un papá de 34 y niño de 4 años, y analizar el juego que tenían los adultos cuando eran niños. Diariamente, se pueden observar múltiples formatos de juegos, muchos de ellos son juegos tradicionales, algunos recreados y otros renovados e incluso nuevos. De estas sit",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.52278/2738",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.35537/10915/90225",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.35537/10915/90225",
+                "title": "Estudio de los mecanismos que median el ingreso de la ghrelina plasmática al cerebro",
+                "publicationDate": "2020-08-05",
+                "workType": "dissertation",
+                "authors": [
+                  "Maia Uriarte Donati"
+                ],
+                "source": null,
+                "abstract": "El objetivo general del presente plan de trabajo es estudiar el rol de la barrera sangre-líquido cefalorraquídeo (LCR) en el transporte de la ghrelina plasmática al cerebro. Los objetivos específicos a abordar son:1) Estudiar la capacidad de las células de la barrera sangre-LCR para transportar la ghrelina circulante al cerebro. 2) Desarrollar y caracterizar un cultivo primario de tanicitos para estudios in vitro. 3) Estudiar si el transporte de ghrelina a través de la barrera sangre-LCR depende del receptor de ghrelina (GHSR). 4) Estudiar los mecanismos moleculares por los cuales la ghrelina es incorporada en los tanicitos hipotalámicos.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.35537/10915/90225",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.15517/eci.v5i1.16782",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.15517/eci.v5i1.16782",
+                "title": "Los servicios móviles de información en el marco de la biblioteca académica",
+                "publicationDate": "2015-01-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Eder Ávila Barrientos"
+                ],
+                "source": "e-Ciencias de la Información",
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.15517/eci.v5i1.16782",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.12795/iestscientia.2018.i02.07",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.12795/iestscientia.2018.i02.07",
+                "title": "EL DERECHO A LA INFORMACIÓN CLASIFICADA EN EL MARCO JURÍDICO ESPAÑOL Y SU IMPACTO EN LOS DERECHOS DE LOS GRUPOS VULNERABLES: PROPUESTA PARA LA REFORMA DE LA LEY DE SECRETOS OFICIALES DE 1968.",
+                "publicationDate": "2018",
+                "workType": "journal-article",
+                "authors": [
+                  "Mª Dolores MATEO ALCARAZ"
+                ],
+                "source": "IUS ET SCIENTIA",
+                "abstract": "",
+                "citedByCount": 3,
+                "url": "https://doi.org/10.12795/iestscientia.2018.i02.07",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.3145/epi.2024.0604",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.3145/epi.2024.0604",
+                "title": "ChatGPT como fuente de información en la Educación Superior: valoración de los resultados que proporciona la IA generativa",
+                "publicationDate": "2025-01-03",
+                "workType": "journal-article",
+                "authors": [
+                  "Lucila Finkel",
+                  "Pilar Parra-Contreras",
+                  "Yolanda Martínez-Solana",
+                  "Carla Matos-Mejías"
+                ],
+                "source": "Profesional de la información",
+                "abstract": "La irrupción de ChatGPT 3 en noviembre de 2022, y sus distintas versiones posteriores hasta la actual 4-o, y su expansión y creciente utilización masiva, está planteando diferentes cuestiones de especial interés relacionadas con su uso como fuente de información en la Educación Superior. Siendo conscientes de que estamos asistiendo a la generalización de la Inteligencia Artificial (IA) generativa, este artículo parte de la idea de que es fundamental comprender cómo los estudiantes universitarios percibían y evaluaban ChatGPT 3 a los pocos meses de su lanzamiento. La investigación, llevada a cabo con una metodología mixta, analiza con métodos bivariados y de segmentación múltiple las 4.800 respuestas de estudiantes universitarios a una encuesta online, en la que debían indicar su grado de conocimiento y experiencia previa con la IA y sus valoraciones sobre la información proporcionada por ChatGPT. Por otro lado, a partir de un ejemplo sobre los atentados del 11-M, se ha realizado un análisis temático de las respuestas de ChatGPT, con una valoración experta. Los resultados obtenidos muestran que existen diferencias significativas en el grado de información del alumnado y su experienc",
+                "citedByCount": 8,
+                "url": "https://doi.org/10.3145/epi.2024.0604",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "b7c11d96b79e7e1881c9",

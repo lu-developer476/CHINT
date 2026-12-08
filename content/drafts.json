@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T13:00:27.338Z",
+  "updatedAt": "2026-12-08T04:12:16.378Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -1009,6 +1009,106 @@
       ],
       "proposalPath": "editorial/proposals/5bf6ba9b9a78018f37f3.json",
       "proposalCommittedAt": "2026-12-07T13:00:27.338Z"
+    },
+    {
+      "id": "eecc466dfdd5758b78d3",
+      "candidateTitle": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "generatedAt": "2026-12-08T04:11:43.379Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis del marco SWO para la optimización de flujos de trabajo en agentes de IA",
+        "dek": "Un nuevo enfoque basado en la evaluación busca reducir la intervención humana en el despliegue de agentes autónomos mediante la estructuración de la evidencia de fallos y la memoria de optimización.",
+        "summary": "El documento presenta Structured Workflow Optimization (SWO), un marco diseñado para la mejora iterativa de agentes de inteligencia artificial. El sistema propone un meta-optimizador que utiliza contextos estructurados para diagnosticar errores en prompts, herramientas y código, superando en rendimiento a la auto-optimización nativa en entornos de prueba específicos.",
+        "category": "inteligencia-artificial",
+        "sections": [
+          {
+            "heading": "El problema de la intervención humana en agentes complejos",
+            "paragraph": "El despliegue fiable de agentes de inteligencia artificial requiere actualmente un esfuerzo humano considerable para inspeccionar fallos e identificar causas raíz. Según el estudio, la complejidad aumenta cuando los errores pueden originarse en diversos componentes como prompts, herramientas, lógica de enrutamiento, estructura del flujo o código ejecutable. Esta dependencia de la supervisión manual representa un desafío crítico a medida que los sistemas de agentes crecen en sofisticación técnica.",
+            "source_ids": [
+              "primary:eecc466dfdd5758b78d3"
+            ]
+          },
+          {
+            "heading": "Arquitectura y componentes del marco SWO",
+            "paragraph": "El marco SWO introduce un método de mejora iterativa basado en la evaluación mediante tres pilares de contexto estructurado. Primero, proporciona evidencia estructurada de los fallos detectados. Segundo, ofrece una representación de superficie editable que abarca prompts, herramientas, andamiaje de flujo y código. Finalmente, implementa una memoria de optimización entre iteraciones que registra intervenciones previas y sus resultados para evitar actualizaciones redundantes o regresivas.",
+            "source_ids": [
+              "primary:eecc466dfdd5758b78d3"
+            ]
+          },
+          {
+            "heading": "Evaluación de rendimiento en benchmarks",
+            "paragraph": "Los resultados presentados en el trabajo indican que SWO mejora la tasa de éxito en las tareas evaluadas en comparación con la auto-optimización nativa sin restricciones. En la familia de benchmarks tau-bench y en VitaBench, el sistema mostró un rendimiento superior. Específicamente, el estudio reporta que SWO logra una mejora de hasta 21.0 puntos en la métrica Pass^1 dentro del entorno de pruebas tau-bench, validando su capacidad de optimización dirigida.",
+            "source_ids": [
+              "primary:eecc466dfdd5758b78d3"
+            ]
+          }
+        ],
+        "conclusion": "El marco SWO propone una solución estructurada para la mejora autónoma de agentes de IA, utilizando memoria y evidencia de fallos para guiar al meta-optimizador. Aunque los resultados en tau-bench y VitaBench muestran mejoras significativas en la métrica Pass^1, el estudio se centra en la optimización de componentes específicos del flujo de trabajo para mitigar la necesidad de intervención humana constante."
+      },
+      "references": [
+        {
+          "recordId": "primary:eecc466dfdd5758b78d3",
+          "provider": "Fuente primaria",
+          "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+          "abstract": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows grow more complex and failures can arise from prompts, tools, routing logic, workflow structure, or code. We introduce Structured Workflow Optimization (SWO), an evaluation-driven framework for iterative agent self-improvement. SWO provides the meta-optimizer with three forms of structured context: (1) structured failure evidence, (2) an explicit editable-surface representation over prompts, tools, workflow scaffolding, and executable code, and (3) cross-iteration optimization memory that records previous interventions and outcomes. This structure helps the optimizer diagnose failures, select appropriate intervention surfaces, and avoid redundant or regressive updates. Across the tau-bench benchmark family and VitaBench, SWO consistently improves task success and outperforms unconstrained native-agent self-optimization. SWO achieves up to a 21.0-point Pass^1 improvement on the tau-bench ",
+          "publicationDate": "2026-12-07T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.06334",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "0883d2ff28b187df0a40",
+      "candidateTitle": "OwnPI: Your Own Principal Investigator",
+      "generatedAt": "2026-12-08T04:12:16.378Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de OwnPI: Un agente de IA para la gestión de flujos de investigación científica",
+        "dek": "Exploración de la arquitectura de OwnPI, un sistema diseñado para coordinar procesos de investigación de extremo a extremo mediante un núcleo general y extensiones de dominio.",
+        "summary": "El documento presenta OwnPI, un agente de inteligencia artificial orientado a la automatización de la investigación científica. El sistema busca integrar tareas desde la formulación de preguntas iniciales hasta la redacción de manuscritos, utilizando una estructura que separa la gestión general de la especialización técnica en áreas como la neurociencia.",
+        "category": "inteligencia-artificial",
+        "sections": [
+          {
+            "heading": "Arquitectura y objetivos del sistema",
+            "paragraph": "El trabajo propone OwnPI como una solución al desafío de coordinar tareas dispersas en un flujo de trabajo de investigación sostenido. El sistema se estructura mediante un núcleo de investigación general que organiza el trabajo en etapas definidas. Este núcleo aplica ciclos iterativos de producción y revisión sobre los objetivos planteados, permitiendo una guía de alto nivel sobre la dirección del proyecto. Además, el agente está diseñado para gestionar el progreso y los planes en trayectorias de investigación de larga duración, buscando la automatización de procesos para acelerar el ritmo científico.",
+            "source_ids": [
+              "primary:0883d2ff28b187df0a40"
+            ]
+          },
+          {
+            "heading": "Especialización en neurociencia y herramientas de dominio",
+            "paragraph": "Aunque el núcleo de OwnPI es de carácter general, el modelo implementa extensiones específicas para adaptarse a dominios particulares. Actualmente, el enfoque se centra en la neurociencia y áreas relacionadas. Para lograr esto, el sistema integra una base de conocimientos jerárquica y un conjunto de herramientas diseñado específicamente para flujos de trabajo con datos cerebrales. Esta separación arquitectónica permite que el agente no solo gestione la lógica de la investigación, sino que también interactúe con herramientas técnicas necesarias para el análisis de datos especializados en este campo.",
+            "source_ids": [
+              "primary:0883d2ff28b187df0a40"
+            ]
+          },
+          {
+            "heading": "Alcance operativo y limitaciones del modelo",
+            "paragraph": "La capacidad de OwnPI se extiende desde la generación de una pregunta de investigación inicial hasta la preparación de un manuscrito científico y sus materiales complementarios. No obstante, el documento señala que la coordinación de estas tareas en flujos sostenidos sigue siendo un reto complejo. El alcance actual del sistema está delimitado por su especialización en neurociencia, lo que sugiere que su eficacia en otros campos dependería de la implementación de nuevas extensiones de dominio. El objetivo final es la automatización, pero la ejecución depende de la integración de su núcleo con herramientas específicas.",
+            "source_ids": [
+              "primary:0883d2ff28b187df0a40"
+            ]
+          }
+        ],
+        "conclusion": "OwnPI presenta una arquitectura dual que combina una gestión de proyectos de largo plazo con herramientas especializadas en neurociencia. Si bien busca automatizar el ciclo de investigación completo, su aplicación fuera de su dominio actual requiere extensiones adicionales y enfrenta el desafío técnico de mantener la coherencia en flujos de trabajo científicos complejos."
+      },
+      "references": [
+        {
+          "recordId": "primary:0883d2ff28b187df0a40",
+          "provider": "Fuente primaria",
+          "title": "OwnPI: Your Own Principal Investigator",
+          "abstract": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an initial question through the preparation of a scientific manuscript and its accompanying materials. OwnPI currently focuses on neuroscience and closely related areas, and its architecture separates a general research core from domain-specific extensions. The core organizes work into stages, applies iterative produce--review cycles to research objectives, and provides high-level guidance on the overall direction of a project. It also supports the management of research progress, ongoing processes, and plans over long-running research trajectories. The domain-specific extensions include a hierarchical knowledge base and an agent-facing toolkit for brain-data research workflows. Ultimately, OwnPI aims to automate as much of the research process as possible to accelerate the pace of scientific research. The source code and product downloads are available at https://github.com/yzz673/OwnPI.",
+          "publicationDate": "2026-12-07T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.06341",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
