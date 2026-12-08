@@ -1,0 +1,513 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "7dbd5e93e67656f7b9e0",
+  "createdAt": "2026-12-08T18:03:35.786Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.06351",
+    "publishedAt": "2026-12-07T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio presenta TRACE-Bench, un benchmark diseñado para evaluar la estimación del efecto promedio del tratamiento (ATE) a partir de narrativas textuales en escenarios con cambios en las covariables y en la distribución posterior. La investigación identifica que los agentes de modelos de lenguaje extensos (LLMs), tanto en estimación directa como en enfoques basados en planificación, muestran falta de fiabilidad en este benchmark frente a estimadores estadísticos estructurados. Como solución, se propone TRACE, un marco adaptativo al cambio que incluye TRACE-AGENT, que utiliza contextos de lenguaje natural para la estimación causal antes de una agregación de robustez doble, y TRACE-NN, una realización neural aumentada por factores que no depende de LLMs.",
+    "research_questions": [
+      "¿Cómo pueden los modelos de lenguaje evaluar la estimación del efecto promedio del tratamiento (ATE) cuando las covariables son textos de naturaleza abierta?",
+      "¿Qué tan fiables son los agentes de LLM genéricos en la estimación causal bajo desplazamientos de dominio (covariate y posterior shift)?",
+      "¿Puede un marco adaptativo como TRACE mejorar la precisión de la estimación causal en comparación con los agentes de LLM estándar?"
+    ],
+    "claims_to_verify": [
+      "Los agentes de LLM genéricos son poco fiables para la estimación de ATE en el benchmark TRACE-Bench.",
+      "Los estimadores estadísticos estructurados mantienen una competitividad alta frente a los agentes de LLM en este contexto.",
+      "El marco TRACE permite retener información transferible de la fuente mientras adapta los mecanismos que cambian.",
+      "TRACE-AGENT utiliza contextos de lenguaje natural para la estimación causal antes de la agregación de robustez doble.",
+      "TRACE-NN es una implementación neural que no requiere el uso de LLMs."
+    ],
+    "limitations": [
+      "La evidencia proporcionada no detalla los resultados cuantitativos específicos de la comparación entre TRACE y los métodos base.",
+      "No se especifica la composición exacta de las 'narrativas sociales' utilizadas para construir el benchmark.",
+      "El texto del resumen se corta abruptamente al describir TRACE-NN."
+    ],
+    "suggested_angle": "Evaluación de la capacidad de los agentes de IA para realizar inferencia causal robusta a partir de datos textuales en entornos de distribución cambiante.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-08T04:11:25.451Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "Los agentes de LLM genéricos son poco fiables para la estimación de ATE en el benchmark TRACE-Bench.",
+        "searchedAt": "2026-12-08T04:10:48.351Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.20868/upm.thesis.39115",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.39115",
+            "title": "Desarrollo de metodologías para mejorar la estimación de los hidrogramas de diseño para el cálculo de los órganos de desagüe de las presas",
+            "publicationDate": "2017-03-30",
+            "workType": "dissertation",
+            "authors": [
+              "Antonio Jiménez Álvarez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.20868/upm.thesis.39115",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv1ks0gq5.10",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv1ks0gq5.10",
+            "title": "LA INTERVENCIÓN PROVOCADA EN LOS AGENTES DE LA EDIFICACIÓN",
+            "publicationDate": "2021-02-08",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La responsabilidad solidaria de los agentes de la edificación",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv1ks0gq5.10",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35376/10324/4437",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35376/10324/4437",
+            "title": "Modelos para la estimación del carbono en la biomasa de los sistemas forestales: influencia de la selvicultura en los socks de carbono",
+            "publicationDate": "2019-06-13",
+            "workType": "dissertation",
+            "authors": [
+              "Ricardo Ruiz-Peinado Gertrudix"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.35376/10324/4437",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv1ks0gq5.8",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv1ks0gq5.8",
+            "title": "LA RESPONSABILIDAD SOLIDARIA EN LOS AGENTES DE LA EDIFICACIÓN",
+            "publicationDate": "2021-02-08",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La responsabilidad solidaria de los agentes de la edificación",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv1ks0gq5.8",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv1ks0gq5.7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv1ks0gq5.7",
+            "title": "EL CONTEXTO NORMATIVO DE LA RESPONSABILIDAD DE LOS AGENTES DE LA EDIFICACIÓN",
+            "publicationDate": "2021-02-08",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La responsabilidad solidaria de los agentes de la edificación",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv1ks0gq5.7",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Los estimadores estadísticos estructurados mantienen una competitividad alta frente a los agentes de LLM en este contexto.",
+        "searchedAt": "2026-12-08T04:10:50.315Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.46990/iquatro.2024.08.22.3",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.46990/iquatro.2024.08.22.3",
+            "title": "Resultados generales del proceso de resiliencia de las estudiantes universitarias que son directivas de una micro o pequeña empresa frente a los obstáculos de su contexto",
+            "publicationDate": "2024-09-19",
+            "workType": "book-chapter",
+            "authors": [
+              "Nuria Beatriz Peña Ahumada"
+            ],
+            "source": "El proceso de resiliencia de las estudiantes universitarias que son directivas de una micro o pequeña empresa frente a los obstáculos de su contexto. Estudio bajo una nueva propuesta de perspectiva cualitativa en México y Perú.",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.46990/iquatro.2024.08.22.3",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.qsqmvxpeq",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.qsqmvxpeq",
+            "title": "Los test de antígenos frente a la COVID-19: una herramienta que debe ser interpretada en un contexto clínico",
+            "publicationDate": "2020-09-24",
+            "workType": "posted-content",
+            "authors": [
+              "Ignacio López-Goñi"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.qsqmvxpeq",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv19x5g5.5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv19x5g5.5",
+            "title": "Contexto histórico social",
+            "publicationDate": "2018-05-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Una ciudad histórica frente a los retos del urbanismo moderno",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv19x5g5.5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.46990/iquatro.2024.08.22.2",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.46990/iquatro.2024.08.22.2",
+            "title": "Estrategia metodológica del proceso de resiliencia de las estudiantes universitarias que son directivas de una micro o pequeña empresa frente a los obstáculos de su contexto. Estudio bajo una nueva propuesta de perspectiva cualitativa en México y Perú",
+            "publicationDate": "2024-09-19",
+            "workType": "book-chapter",
+            "authors": [
+              "Nuria Beatriz Peña Ahumada"
+            ],
+            "source": "El proceso de resiliencia de las estudiantes universitarias que son directivas de una micro o pequeña empresa frente a los obstáculos de su contexto. Estudio bajo una nueva propuesta de perspectiva cualitativa en México y Perú.",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.46990/iquatro.2024.08.22.2",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.144214",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.144214",
+            "title": "Presentación y alcances de la figura del profesor Pastor en el contexto del sistema educativo chileno: una propuesta frente a los desafíos de la profesión docente",
+            "publicationDate": "2020-12-03",
+            "workType": "dissertation",
+            "authors": [
+              "Rodrigo Valenzuela Ríos"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.144214",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El marco TRACE permite retener información transferible de la fuente mientras adapta los mecanismos que cambian.",
+        "searchedAt": "2026-12-08T04:10:51.592Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7240093251",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7240093251",
+            "doi": "https://doi.org/10.83384/dspace/1623",
+            "title": "El mundo del mecanizado perfecciona la calidad en el sector de automoción",
+            "publicationDate": "2006-01-01",
+            "workType": "article",
+            "authors": [
+              "Sergio Miguel Alguacil Sánchez"
+            ],
+            "source": "UAX Archive",
+            "abstract": "Las empresas de mecanizado, con su variedad de productos, intentan ganar, especialmente, en agilidad de maniobra y rapidez de actuación, para aportar soluciones a los fabricantes de componentes del sector de automoción. Sus máquinas se diseñan para cubrir las necesidades de la industria que, cada vez más, demanda piezas complejas totalmente acabadas en una sola máquina, con un tiempo de producción optimizado y que requieren, al mismo tiempo, la mayor precisión.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.83384/dspace/1623",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2059989505",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2059989505",
+            "doi": null,
+            "title": "Agroindustria y pequeña agricultura: experiencias y opciones de transformación",
+            "publicationDate": "1998-01-01",
+            "workType": "preprint",
+            "authors": [
+              "Alexander Schejtman"
+            ],
+            "source": "RePEc: Research Papers in Economics",
+            "abstract": "sobre Promoción de la integración social y económica de los pequeños y medianos agricultores a la agroindustria, conforme al convenio de cooperación suscrito entre la CEPAL y la Sociedad Alemana de Cooperación Técnica (GTZ), en representación del Gobierno de la República Federal de Alemania. El libro fue compilado por la Unidad de Desarrollo Agrícola de la CEPAL y por la Oficina Regional para América Latina y el Caribe de la FAO.Los textos incluidos en él son contribuciones personales de sus autores y las opiniones expresadas pueden no coincidir con las de las organizaciones.",
+            "citedByCount": 32,
+            "url": "https://openalex.org/W2059989505",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7221962903",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7221962903",
+            "doi": "https://doi.org/10.5281/zenodo.23405713",
+            "title": "The Lunar Threshold / El Umbral Lunar",
+            "publicationDate": "2026-10-15",
+            "workType": "article",
+            "authors": [
+              "Rogelio Alejandro Henríquez Lepillán"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "Permanent human presence on the Moon is moving from plan to construction, yet no international mechanism coordinates the actors arriving at its south pole, and no shared ethical framework governs how human bodies will be adapted to live there. This paper argues that both gaps share a structure and call for a single principle. Among currently contemplated settlement destinations, the Moon is the nearest environment in which sustained human presence can be combined with comparatively short return to Earth: Earth is visible in its sky, signal delay is about 1.3 seconds and travel takes days. It is therefore a threshold where commitments can still be revised. From this the paper derives a principle of reversibility: no arrangement that forecloses future options, whether over shared lunar sites or over a person's own body, should become irreversible before it has been tested in reversible form under conditions that still allow return. The principle is grounded in the economics of irreversibility and option value, in work on transformative experience, and in the ethics of the future self. At the institutional level it yields use concessions that decay when unused, polar commons with rota",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.23405713",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7240932049",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7240932049",
+            "doi": "https://doi.org/10.5281/zenodo.24664250",
+            "title": "TRATADO DOCTORAL INDEPENDIENTE EN INGENIERÍA NEUROCOGNITIVA, SIMBIOSIS HUMANO-INTELIGENCIA ARTIFICIAL Y SISTEMAS CIBERFÍSICOS DE DESTILACIÓN EPISTÉMICA T-INASIEC",
+            "publicationDate": "2026-11-29",
+            "workType": "book",
+            "authors": [
+              "Fermin Ulaneo"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "TRATADO DOCTORAL INDEPENDIENTE EN INGENIERÍA NEUROCOGNITIVA, SIMBIOSIS HUMANO-INTELIGENCIA ARTIFICIAL Y SISTEMAS CIBERFÍSICOS DE DESTILACIÓN EPISTÉMICA T-INASIEC Título científico: Teoría General de las Arquitecturas de Simbiosis Cognitiva Bidireccional, Internalización Neurocomputacional del Conocimiento, Destilación Epistémica Multimodal y Ejecución Ciberfísica del Entendimiento Humano. El objeto central será investigar cómo construir arquitecturas tecnológicas que transformen conocimiento científico en modelos causales internalizados, competencias procedimentales, capacidad de decisión y ejecución material, mediante la interacción coordinada entre sistemas nerviosos humanos, inteligencia artificial, simulación computacional, interfaces sensoriales y plataformas industriales. La tesis no presupondrá que una persona pueda superar universalmente a una AGI. Investigará, en cambio, bajo qué condiciones una arquitectura humano-máquina puede alcanzar ventajas demostrables en comprensión situada, transferencia de conocimientos, intervención física, supervisión y resolución de problemas complejos. ESTRUCTURA GENERAL DEL TRATADO ÍNDICE PROPUESTO · 8 PARTES · 32 CAPÍTULOS PARTE I. FUNDAMEN",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.24664250",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4213003936",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4213003936",
+            "doi": "https://doi.org/10.17583/rise.2019.4082",
+            "title": "RISE 8(1) Full Issue",
+            "publicationDate": "2019-02-25",
+            "workType": "article",
+            "authors": [
+              "RISE Editors"
+            ],
+            "source": "International Journal of Sociology of Education",
+            "abstract": "The purpose of this study is to gain an in-depth understanding of the inclusion/ exclusion of non-hegemonic, affective-sexual identities in sex and affective education, based on the extent of their presence and how they are treated. The research was conducted from a qualitative perspective, using the case study research method. Findings show that the education practices examined in this study only treat these identities superficially, and often reproduce exclusionary, discriminatory or stigmatizing values. These findings reveal the need for non-heterosexual, affective-sexual relationships to be systematically included in our educational practices, to the same extent, and with the same depth of content, as heterosexual relationships, in order to avoid contributing to the exclusion of non-heterosexual persons, or to the reproduction and legitimization of heterocentric, stigmatizing, homophobic values and attitudes among students.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.17583/rise.2019.4082",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.52278/2738",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.52278/2738",
+            "title": "Mientras los años pasan ¿los juegos cambian? : la importancia del juego en el devenir histórico",
+            "publicationDate": "2021-08-18",
+            "workType": "journal-article",
+            "authors": [
+              "Span, Ana Inés"
+            ],
+            "source": "RIDAA Tesis Unicen",
+            "abstract": "La elección de este tema, se origina por interrogantes que surgen desde el registro de situaciones lúdicas que realizan niños del Colegio Santo Domingo, Institución en la cual tengo inserción como docente de sala de 4 años en el turno mañana. De la observación diaria del alumnado, nace mi interés por conocer y comparar, si es que se dieron transformaciones en la manera de jugar que tienen en la actualidad dichos niños y las que poseían en su época sus padres y abuelos. La elección del grupo a tomar, es aleatoria, es una población con la cual tengo contacto diariamente y la investigación no se centra en lo que sucede en la sala sino, que la pretensión es trascender esas fronteras para ver el juego como fenómeno lúdico y sus transformaciones. Por tal motivo el período de tiempo a analizar en el trabajo es desde 1950 hasta la actualidad, teniendo en cuenta estas décadas como referencia para comparar con un abuelo de 65 años, un papá de 34 y niño de 4 años, y analizar el juego que tenían los adultos cuando eran niños. Diariamente, se pueden observar múltiples formatos de juegos, muchos de ellos son juegos tradicionales, algunos recreados y otros renovados e incluso nuevos. De estas sit",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.52278/2738",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35537/10915/90225",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/90225",
+            "title": "Estudio de los mecanismos que median el ingreso de la ghrelina plasmática al cerebro",
+            "publicationDate": "2020-08-05",
+            "workType": "dissertation",
+            "authors": [
+              "Maia Uriarte Donati"
+            ],
+            "source": null,
+            "abstract": "El objetivo general del presente plan de trabajo es estudiar el rol de la barrera sangre-líquido cefalorraquídeo (LCR) en el transporte de la ghrelina plasmática al cerebro. Los objetivos específicos a abordar son:1) Estudiar la capacidad de las células de la barrera sangre-LCR para transportar la ghrelina circulante al cerebro. 2) Desarrollar y caracterizar un cultivo primario de tanicitos para estudios in vitro. 3) Estudiar si el transporte de ghrelina a través de la barrera sangre-LCR depende del receptor de ghrelina (GHSR). 4) Estudiar los mecanismos moleculares por los cuales la ghrelina es incorporada en los tanicitos hipotalámicos.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/90225",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15517/eci.v5i1.16782",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15517/eci.v5i1.16782",
+            "title": "Los servicios móviles de información en el marco de la biblioteca académica",
+            "publicationDate": "2015-01-01",
+            "workType": "journal-article",
+            "authors": [
+              "Eder Ávila Barrientos"
+            ],
+            "source": "e-Ciencias de la Información",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.15517/eci.v5i1.16782",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.12795/iestscientia.2018.i02.07",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.12795/iestscientia.2018.i02.07",
+            "title": "EL DERECHO A LA INFORMACIÓN CLASIFICADA EN EL MARCO JURÍDICO ESPAÑOL Y SU IMPACTO EN LOS DERECHOS DE LOS GRUPOS VULNERABLES: PROPUESTA PARA LA REFORMA DE LA LEY DE SECRETOS OFICIALES DE 1968.",
+            "publicationDate": "2018",
+            "workType": "journal-article",
+            "authors": [
+              "Mª Dolores MATEO ALCARAZ"
+            ],
+            "source": "IUS ET SCIENTIA",
+            "abstract": "",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.12795/iestscientia.2018.i02.07",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.3145/epi.2024.0604",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3145/epi.2024.0604",
+            "title": "ChatGPT como fuente de información en la Educación Superior: valoración de los resultados que proporciona la IA generativa",
+            "publicationDate": "2025-01-03",
+            "workType": "journal-article",
+            "authors": [
+              "Lucila Finkel",
+              "Pilar Parra-Contreras",
+              "Yolanda Martínez-Solana",
+              "Carla Matos-Mejías"
+            ],
+            "source": "Profesional de la información",
+            "abstract": "La irrupción de ChatGPT 3 en noviembre de 2022, y sus distintas versiones posteriores hasta la actual 4-o, y su expansión y creciente utilización masiva, está planteando diferentes cuestiones de especial interés relacionadas con su uso como fuente de información en la Educación Superior. Siendo conscientes de que estamos asistiendo a la generalización de la Inteligencia Artificial (IA) generativa, este artículo parte de la idea de que es fundamental comprender cómo los estudiantes universitarios percibían y evaluaban ChatGPT 3 a los pocos meses de su lanzamiento. La investigación, llevada a cabo con una metodología mixta, analiza con métodos bivariados y de segmentación múltiple las 4.800 respuestas de estudiantes universitarios a una encuesta online, en la que debían indicar su grado de conocimiento y experiencia previa con la IA y sus valoraciones sobre la información proporcionada por ChatGPT. Por otro lado, a partir de un ejemplo sobre los atentados del 11-M, se ha realizado un análisis temático de las respuestas de ChatGPT, con una valoración experta. Los resultados obtenidos muestran que existen diferencias significativas en el grado de información del alumnado y su experienc",
+            "citedByCount": 8,
+            "url": "https://doi.org/10.3145/epi.2024.0604",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "7dbd5e93e67656f7b9e0",
+    "slug": "analisis-de-trace-bench-evaluacion-de-la-estimacion-causal-mediante-agen",
+    "title": "Análisis de TRACE-Bench: Evaluación de la estimación causal mediante agentes en entornos de texto con desplazamientos de distribución",
+    "excerpt": "Un nuevo marco de evaluación revela las limitaciones de los modelos de lenguaje extensos en la estimación del efecto promedio del tratamiento bajo cambios de covariables y mecanismos causales.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-08T18:03:38.280Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "El desafío de la inferencia causal en datos textuales",
+        "paragraphs": [
+          "La estimación del efecto promedio del tratamiento (ATE) es un pilar de la inferencia causal, pero su aplicación a covariables de texto abierto presenta dificultades técnicas significativas. El problema radica en la necesidad de conectar la información contenida en narrativas individuales con el efecto de una población objetivo, especialmente cuando las poblaciones de origen y destino presentan diferencias en sus covariables y mecanismos causales. Aunque los modelos de lenguaje extensos (LLMs) poseen capacidades de razonamiento matemático e interpretación de texto, el documento señala que estas facultades no garantizan por sí solas la obtención de estimaciones de efecto fiables."
+        ]
+      },
+      {
+        "heading": "TRACE-Bench y la insuficiencia de los agentes genéricos",
+        "paragraphs": [
+          "Para abordar esta brecha, se presenta TRACE-Bench, un benchmark de extremo a extremo construido a partir de narrativas sociales para evaluar la estimación del ATE en dominios con desplazamientos. Los resultados preliminares indican que los agentes de LLM genéricos, incluyendo aquellos basados en estimación directa o en enfoques de planificación, resultan poco fiables en este entorno de evaluación. En contraste, los estimadores estadísticos estructurados mantienen una competitividad notable, lo que sugiere que la capacidad de procesamiento de lenguaje no se traduce automáticamente en precisión para la inferencia causal bajo condiciones de cambio de distribución."
+        ]
+      },
+      {
+        "heading": "Propuesta de un marco adaptativo: TRACE",
+        "paragraphs": [
+          "Como respuesta a estas limitaciones, se propone TRACE, un marco de trabajo adaptativo al cambio que busca retener la información transferible de la fuente mientras adapta los mecanismos que varían. Este marco incluye dos componentes: TRACE-AGENT, que aprende y adapta contextos de lenguaje natural para la estimación causal antes de una agregación de robustez doble, y TRACE-NN, una realización neural aumentada por factores que prescinde del uso de LLMs. El enfoque busca mitigar la falta de fiabilidad observada en los agentes convencionales mediante una estructura que integra la adaptación de contextos y la robustez estadística."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El trabajo identifica una desconexión entre las capacidades de razonamiento de los LLM y la precisión necesaria para la estimación causal en entornos de texto con desplazamientos de distribución. Mediante TRACE-Bench, se evidencia la necesidad de marcos especializados como TRACE para gestionar la variabilidad de las poblaciones, aunque la eficacia total de estas propuestas queda sujeta a la capacidad de adaptación de sus componentes ante cambios en los mecanismos causales."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+        "url": "https://arxiv.org/abs/2612.06351"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

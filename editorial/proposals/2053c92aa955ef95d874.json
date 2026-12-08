@@ -1,0 +1,592 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "2053c92aa955ef95d874",
+  "createdAt": "2026-12-08T18:03:23.892Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.06345",
+    "publishedAt": "2026-12-07T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio propone la 'Language-Mass Precision' (LMP), una nueva medida de precisión en minería de procesos diseñada para manejar lenguajes infinitos mediante un enfoque de teoría de la medida. A diferencia de las medidas tradicionales, la LMP utiliza una medida de referencia de soporte completo para definir la precisión como un cociente de masas, permitiendo la atribución aditiva de la imprecisión a nivel de traza. La métrica cumple con los axiomas de precisión de Tax et al., separa la precisión de la aptitud (fitness) y es invariante ante la equivalencia de lenguaje. Evaluaciones en tres registros de eventos reales muestran estabilidad en el ranking de modelos frente a variaciones de prior y submuestreo.",
+    "research_questions": [
+      "¿Cómo puede definirse la precisión de un modelo de proceso cuando el lenguaje del modelo es infinito?",
+      "¿Es posible desarrollar una medida de precisión que permita la atribución aditiva de la imprecisión a nivel de traza?",
+      "¿Cómo se comporta la medida LMP en términos de estabilidad frente a variaciones en los priors de las trazas y el submuestreo de logs?"
+    ],
+    "claims_to_verify": [
+      "LMP satisface los axiomas de precisión establecidos por Tax et al.",
+      "LMP permite la separación entre la precisión y la aptitud (fitness) del modelo.",
+      "LMP es invariante bajo la equivalencia de lenguaje del modelo.",
+      "Bajo un prior geométrico, LMP permite el cómputo exacto y eficiente para lenguajes de modelos regulares.",
+      "Los rankings de modelos obtenidos con LMP son estables ante variaciones de prior y submuestreo de logs."
+    ],
+    "limitations": [
+      "El abstract no especifica la naturaleza exacta de la 'medida de referencia de soporte completo' utilizada.",
+      "No se detallan las características específicas de los tres registros de eventos heterogéneos utilizados para la evaluación.",
+      "El abstract indica que el resumen está 'en proceso' (in process), lo que podría implicar que la versión actual es preliminar."
+    ],
+    "suggested_angle": "Evaluación de la Language-Mass Precision (LMP) como una solución teórica y práctica para la medición de precisión en modelos de procesos con lenguajes infinitos.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-08T04:10:48.351Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "LMP satisface los axiomas de precisión establecidos por Tax et al.",
+        "searchedAt": "2026-12-08T04:08:28.353Z",
+        "resultCount": 6,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 1
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1594419368",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1594419368",
+            "doi": null,
+            "title": "Carlos Graef Fernández : obra científica",
+            "publicationDate": "1993-01-01",
+            "workType": "book",
+            "authors": [
+              "Carlos Graef Fernández",
+              "José Luis Fernández Chapou",
+              "Alfonso Mondragón Ballesteros"
+            ],
+            "source": "Repositorio Institucional Zaloamati (Universidad Autónoma Metropolitana)",
+            "abstract": "Volumen, en el que se recoge la obra científica de don Carlos Graef Fernández. PALABRAS CLAVE: Physics",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W1594419368",
+            "primaryField": "Physics and Astronomy"
+          },
+          {
+            "recordId": "crossref:10.26439/ulima.tesis/8042",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26439/ulima.tesis/8042",
+            "title": "Incorporación y aplicación de los procesos establecidos por los tratados internacionales suscritos por el Perú en la restitución internacional de menores de edad",
+            "publicationDate": "2019-03-05",
+            "workType": "dissertation",
+            "authors": [
+              "Víctor Manuel Cruz Serpa"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26439/ulima.tesis/8042",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31428/10317/10102",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31428/10317/10102",
+            "title": "Preciriego: Un proyecto de colaboración público‐privada para adaptar la irrigación de precisión al riego por goteo de los cultivos leñosos",
+            "publicationDate": "2021-10-19",
+            "workType": "dissertation",
+            "authors": [
+              "L González Gómez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31428/10317/10102",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.12795/vico.2018.i32.50",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.12795/vico.2018.i32.50",
+            "title": "Los dos axiomas de Vico",
+            "publicationDate": "2019",
+            "workType": "journal-article",
+            "authors": [
+              "Donald Phillip Verene"
+            ],
+            "source": "Cuadernos sobre Vico",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.12795/vico.2018.i32.50",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.12804/urosario9789587849974.01",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.12804/urosario9789587849974.01",
+            "title": "La responsabilidad estatal por los daños causados como consecuencia del comportamiento de los grupos armados: algunos parámetros jurisprudenciales establecidos por el Consejo de Estado de Colombia",
+            "publicationDate": "2022",
+            "workType": "book-chapter",
+            "authors": [
+              "Hugo Andrés Arenas Mendoza"
+            ],
+            "source": "La responsabilidad estatal por los daños causados por los grupos armados en la jurisprudencia del Consejo de Estado de Colombia",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.12804/urosario9789587849974.01",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31003/uspnf_m17116_02_02",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31003/uspnf_m17116_02_02",
+            "title": "〈477〉 Umbrales de Informe Establecidos por el Usuario",
+            "publicationDate": "2024-02-08",
+            "workType": "standard",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31003/uspnf_m17116_02_02",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "LMP permite la separación entre la precisión y la aptitud (fitness) del modelo.",
+        "searchedAt": "2026-12-08T04:09:39.926Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1749620406",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1749620406",
+            "doi": null,
+            "title": "Marcadores de estrés oxidativo como herramienta para optimizar la intensidad del entrenamiento de nadadores en hipoxia frente a normoxia",
+            "publicationDate": "2013-01-28",
+            "workType": "dissertation",
+            "authors": [
+              "Silvana Nóbrega Gomes"
+            ],
+            "source": "Institutional Repository of the University of Granada (University of Granada)",
+            "abstract": "Tesis Univ. Granada. Departamento de Fisiología y Departamento de Educación Física y Deportiva. Leída el 11 de junio de 2012",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W1749620406",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7160405247",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7160405247",
+            "doi": "https://doi.org/10.37527/2009.59.2.010",
+            "title": "Identificación, cuantificación y determinación del perfil de sensibilidad a antibióticos de bacterias prebióticas adicionadas a productos de consumo frecuente en Costa Rica",
+            "publicationDate": "2026-05-02",
+            "workType": "article",
+            "authors": [
+              "Manuela Córdoba",
+              "Carolina Chaves",
+              "María Laura Arias"
+            ],
+            "source": "Archivos Latinoamericanos de Nutrición",
+            "abstract": "En los últimos años, debido a la alta demanda de los productos adicionados con probióticos y los múltiples beneficios nutricionales y terapéuticos asociados, la investigación sobre estos microorganismos ha progresado considerablemente, se han realizado avances notables en su selección y caracterización. De manera general, diversas entidades como la Organización Mundial de la Salud (OMS) y la Organización de las Naciones Unidas para la agricultura y la alimentación (FAO) recomiendan que se declare en la etiqueta del producto, tanto la especie como la cantidad de microorganismos probióticos viables presentes. En este trabajo se analizaron seis productos adicionados con probióticos, con el fin de evaluar su concentración a lo largo de la vida útil del producto, se identificaron las cepas aisladas para corroborar la información declarada en la etiqueta y se determinó su perfil de susceptibilidad a antibióticos. Como resultado del análisis se encontró que las cepas adicionadas a los productos evaluados se mantienen en concentraciones aceptables durante los 28 días de vida útil de los productos. La identificación de las cepas aisladas no coincidió, en varios casos, con la estipulada por ",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.37527/2009.59.2.010",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7160239308",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7160239308",
+            "doi": "https://doi.org/10.37527/2009.59.2.005",
+            "title": "Prevalencia de deficiencia de hierro y de anemia por deficiencia de hierro en adolescentes embarazadas del noroeste de México, 2007-2008",
+            "publicationDate": "2026-05-02",
+            "workType": "article",
+            "authors": [
+              "Rosa Olivia Méndez Estrada",
+              "Bertha I. Pacheco",
+              "Hypathia Noriega Verdugo",
+              "Luis Quihui",
+              "Guadalupe Morales",
+              "Mauro E Valencia J."
+            ],
+            "source": "Archivos Latinoamericanos de Nutrición",
+            "abstract": "La anemia por deficiencia de hierro (Fe) es un problema de salud pública mundial, principalmente en niños y en mujeres en edad fértil. Las adolescentes requieren cubrir las demandas de Fe propias del crecimiento acelerado y del inicio de la menstruación y en adolescentes embarazadas se agrega el crecimiento de los tejidos fetales. El objetivo de este estudio fue determinar la prevalencia de deficiencia de Fe y de anemia por deficiencia de Fe en adolescentes embarazadas del noroeste de México. Participaron 186 mujeres menores de 19 años de edad, comprendidas en el primer o segundo trimestre del embarazo y atendidas en Centros de Salud Públicos de la ciudad de Hermosillo, Sonora. Se aplicaron cuestionarios sobre el nivel socioeconómico e información dietaria mediante la aplicación de recordatorio de 24 horas. Se cuantificó hemoglobina (Hb), hematocrito, ferritina y protoporfirina eritrocitaria. De acuerdo a los valores de Hb y ferritina, se agruparon como normales (37.4% de las voluntarias), como deficientes de Fe sin anemia (55.5%) y con anemia por deficiencia de Fe (7.1%). En este último grupo, seis participantes clasificaron con anemia moderada y siete con anemia ligera. Las varia",
+            "citedByCount": 8,
+            "url": "https://doi.org/10.37527/2009.59.2.005",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7160399132",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7160399132",
+            "doi": "https://doi.org/10.37527/2009.59.2.014",
+            "title": "Evaluación física y química de filetes de bagre (Pseudoplatystoma sp.) salados en salmuera empacados al vacío y almacenados en refrigeración",
+            "publicationDate": "2026-05-02",
+            "workType": "article",
+            "authors": [
+              "Diana Rodríguez",
+              "Marinela Barrero",
+              "Makie Kodaira"
+            ],
+            "source": "Archivos Latinoamericanos de Nutrición",
+            "abstract": "El salado es un proceso artesanal que incluye la adición de sal al músculo de pescado (seco-salado) y almacenado hasta su venta. Uno de los factores que limita la calidad del pescado salado es la oxidación de los lípidos por el contacto con el oxigeno y en consecuencia el oscurecimiento de la carne, por lo que una alternativa para mejorar la calidad de dichos productos sería el salado en soluciones de salmuera saturada. El propósito del presente estudio fue evaluar la conservación de filetes de bagre en una solución de salmuera al 36% empacado al vacío, almacenados a temperatura ambiente (27°C), y de refrigeración como una alternativa para mantener la calidad y aumentar el tiempo de vida útil de estas especies de pescado con alta demanda al sur de Venezuela. Las muestras fueron obtenidas en San Fernando de Apure, Edo. Apure; fileteados y sometidos a un ensalmuerado con una solución de cloruro de sodio (NaCl) al 36% en una relación 1:2 pescado:salmuera durante nueve días. Los resultados mostraron diferencias significativas (P< 0,05) en los parámetros de humedad, concentración de sal, y AW. Los filetes que fueron empacados al vacío y almacenados a 4ºC resultaron significativamente di",
+            "citedByCount": 9,
+            "url": "https://doi.org/10.37527/2009.59.2.014",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7133465742",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7133465742",
+            "doi": null,
+            "title": "Economic technical study for the implementation of a program integrity and reliability evaluation of oil facilities 3",
+            "publicationDate": "2013-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Ilvar Jose Vanegas"
+            ],
+            "source": "Universidad Industrial de Santander",
+            "abstract": "El presente trabajo producto de una revisión cuidadosa de la literatura disponible y de discusiones del tema con profesionales altamente experimentados, conocedores de la industria del petróleo sobre el tema de integridad mecánica y confiablidad de activos para el procesamiento de hidrocarburos. Parte de la problemática actual Colombiana donde la Inspección de Integridad Mecánica sobre los activos productivos de la Industria de los hidrocarburos se realiza únicamente a equipo nuevo dejando de un lado la Inspección sobre equipo en servicio con un breve diagnóstico de los operadores de campos de producción en lo referente a: objetivos, manejo del riesgo, mantenimiento, desempeño y seguimiento de la confiabiabilidad operacional de los activos de superficie. Contiene una visión clara y sencilla sin entrar en el fundamento científico, más bien el fundamento práctico que le permita a la Gerencia entender su aplicabilidad económicamente sustentable y que genere valor sobre los activos en cuatro tópicos importantes: el primero la regulación y normatividad internacional en que se fundamentan los conceptos, el segundo las características técnicas y del conocimiento del recurso humano necesar",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W7133465742",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "crossref:10.4067/s0718-33052023000100218",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4067/s0718-33052023000100218",
+            "title": "Modelo de relación entre la actitud y aptitud en la tipología del emprendedor",
+            "publicationDate": "2023-09",
+            "workType": "journal-article",
+            "authors": [
+              "Jorge Luís Inche Mitma",
+              "Alfonso Ramón Chung Pinzás"
+            ],
+            "source": "Ingeniare. Revista chilena de ingeniería",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4067/s0718-33052023000100218",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.55878",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.55878",
+            "title": "Sobre como la evolución permite transitar entre interacciones ecológicas: un modelo de dinámica de poblaciones unificado",
+            "publicationDate": "2019-09-16",
+            "workType": "dissertation",
+            "authors": [
+              "Luciano Stucchi Portocarrero"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.55878",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.46735/iaap-pub.22.61",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.46735/iaap-pub.22.61",
+            "title": "La separación de poderes entre la realidad y el mito fundacional. La evolución de las relaciones entre los Poderes del Estado",
+            "publicationDate": "2022-09-11",
+            "workType": "book-chapter",
+            "authors": [
+              "Ignacio Granado Hijelmo"
+            ],
+            "source": "Las relaciones entre los Poderes del Estado: Separación, Colaboración y Conflicto: XIX Jornadas de Estudio del Gabinete Jurídico de la Junta de Andalucía. Sevilla, noviembre de 2017",
+            "abstract": "SUMARIO: I. Planteamiento. II. El poder en general. III. El poder político. IV. El origen y la titularidad del poder político estatal. V. Tipología del poder político estatal. VI. La dinámica del poder estatal: la doctrina del abuso de poder. VII. Las funciones del estado. VIII. El poder legislativo. IX. El poder ejecutivo. X. El poder judicial. XI. La doctrina de la separación de poderes. XII. Panorama actual de interferencias en la división de poderes. XIII. Nuevos poderes y funciones. XIV. Conclusiones.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.46735/iaap-pub.22.61",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.30687/mdccc/2280-8841/2023/01/006",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.30687/mdccc/2280-8841/2023/01/006",
+            "title": "Los dibujos del escenógrafo Charles Ciceri (1782-1868) El mundo a escena: entre la evocación romántica y la precisión positivista",
+            "publicationDate": "2023-12-04",
+            "workType": "journal-article",
+            "authors": [
+              "Tomás Muñoz"
+            ],
+            "source": "MDCCC 1800",
+            "abstract": "Set designers’ drawings have a similar instrumental character to painters’ drawings, but unlike painters’ drawings, set designers’ drawings refer to works that are not exhibited in museums, are not studied by art historians and, for the most part, are not preserved. These circumstances explain the usual reluctance to approach set designers’ drawings. However, these drawings have similar characteristics to those of contemporary painters and can give a very accurate picture of the spirit of an era. This is the case with the drawings of Charles Ciceri (1782‑1868), chief decorator at the Paris Opera and the most important set designer of the first half of the 19th century. His drawings, of unquestionable mastery, represent a wide repertoire of sets imbued with a romantic spirit: ancient ruins, medieval fantasies, orientalist evocations, picturesque natures, etc. The typology of the drawings is also varied: sketches from life, sketches and drawings as inventions for final works (decorations, in the case of Ciceri) and drawings with an autonomous value. The variety of techniques and typologies of Ciceri’s drawings is similar to that of the most important painters of the time, although th",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.30687/mdccc/2280-8841/2023/01/006",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.63406/rcc.v3n2.2025.68",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.63406/rcc.v3n2.2025.68",
+            "title": "La separación funcional entre evaluación y acreditación como principio de gobernanza del aseguramiento de la calidad: Propuesta de un modelo híbrido para los institutos superiores tecnológicos del Ecuador.",
+            "publicationDate": "2025-12-19",
+            "workType": "journal-article",
+            "authors": [
+              "Juan Pablo Morales Aldean"
+            ],
+            "source": "Revista Científica Consultina",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.63406/rcc.v3n2.2025.68",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "LMP es invariante bajo la equivalencia de lenguaje del modelo.",
+        "searchedAt": "2026-12-08T04:10:25.338Z",
+        "resultCount": 8,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 3
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2513828636",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2513828636",
+            "doi": "https://doi.org/10.35537/10915/54351",
+            "title": "Integrabilidad en la correspondencia AdS/CFT",
+            "publicationDate": "2016-08-22",
+            "workType": "dissertation",
+            "authors": [
+              "Fidel I. Schaposnik Massolo"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "Este trabajo de tesis se aboca al estudio de la correspondencia AdS/CFT, concentr andose espec camente en las estructuras integrables presentes en este contexto. El objetivo del trabajo es la obtenci on de resultados exactos, que proporcionan una corroboraci on altamente no trivial de la conjetura a la vez que esclarecen aspectos relevantes tanto de la teor a de cuerdas como de las teor as de campos conformes.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/54351",
+            "primaryField": "Physics and Astronomy"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W161062596",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W161062596",
+            "doi": null,
+            "title": "Fundamentos de los ordenadores. V.2: Elementos de metateoría",
+            "publicationDate": "1984-01-01",
+            "workType": "book",
+            "authors": [
+              "Fernando Sáez Vacas",
+              "Gregorio Fernández Fernández"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "Este libro ha sido escrito con el propósito de servir de texto a los estudiantes de la asignatura FUNDAMENTOS DE ORDENADORES en tercer curso del Plan de Estudios llamado \"1.964 modificado\" de la Escuela Técnica Superior de Ingenieros de Telecomunicación de Madrid, curso que hizo su debut en el período académico 1.977-78. De conformidad con este propósito se ha suprimido toda tendencia al lucimiento o a la erudición en aras de un mejor rendimiento didáctico de los conceptos básicos",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W161062596",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W194353384",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W194353384",
+            "doi": null,
+            "title": "Construcción axiomática con base en las alineaciones",
+            "publicationDate": "1989-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Fidel Higuera Garrido"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "Desde mis estudios de licenciatura, he sentido una granatracciôn por la Geometria Axéomâtica, encuadrada en el contextematemàtico -filosôfico de los fundamentos, de la distincién cadavez môs nitida entre la mera description del mundo fîsico y la desnudez de la verdad matemética, que no précisa de ninguna referenda a lo real y que, en conocida frase de Einstein, \"En la medida en que se refieren a la realidad, las leyesde la Matemética no son ciertas; y en la medida en que son ciertas, no se refieren a la realidad\". He seguido con mucho interés la evoluciôn del pensamientomatemàtico, desde la primera organization deductiva de la Katercâtica griega que ha llegado a nosotros y que constituye el punto departida para toda elaboraciôn cientifica: \"Los Elementos\" de Euclides (14). El profesor Abellanas (1) hace una interesante y razonada consideration de la matemética de \"Los Elementos\", como fotografia de la infancia de nuestra matemética actual: en ella va estânprésentés todos los rasgos (léase, problemas fondamentales) de lamatemética de hoy. Los reiterados esfuerzos para demostrar el V Postulado de -Euclides, estimulan el sentido trîtico de los matemâticos posteriores y la comprobaciôn",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W194353384",
+            "primaryField": "Mathematics"
+          },
+          {
+            "recordId": "crossref:10.25100/lenguaje.v40i1.4946",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.25100/lenguaje.v40i1.4946",
+            "title": "Percepción del lector bilingüe sobre la equivalencia en la traducción de unidades fraseológicas. Estudio empírico",
+            "publicationDate": "2012-06-30",
+            "workType": "journal-article",
+            "authors": [
+              "Germán Darío Mira"
+            ],
+            "source": "Lenguaje",
+            "abstract": "En este trabajo realizamos un análisis contrastivo mediante encuestas a hablantes bilingües de español e inglés, con el fin de medir su percepción sobre la equivalencia de la traducción al inglés de una muestra de un corpus de unidades fraseológicas tomadas de la novela Rosario Tijeras. Los resultados de este trabajo permiten, en primer lugar, determinar cómo el lector bilingüe de la versión en inglés “percibe” contrastivamente el sentido del texto en la versión española y, en segundo lugar, extraer conclusiones sobre los hallazgos traductológicos observados, desde una perspectiva pragmalingüística.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.25100/lenguaje.v40i1.4946",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvq2w0q4.12",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvq2w0q4.12",
+            "title": "Clasificación del dolo – Orígenes del equívoco",
+            "publicationDate": "2019-06-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Fundamentos de la teoría significativa de la imputación",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.2307/j.ctvq2w0q4.12",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvq2w0q4.20",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvq2w0q4.20",
+            "title": "Determinación del dolo significativo",
+            "publicationDate": "2019-06-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Fundamentos de la teoría significativa de la imputación",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctvq2w0q4.20",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvq2w0q4.7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvq2w0q4.7",
+            "title": "Nota del autor",
+            "publicationDate": "2019-06-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Fundamentos de la teoría significativa de la imputación",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.2307/j.ctvq2w0q4.7",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31428/10317/10110",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31428/10317/10110",
+            "title": "Límite de la zona saturada bajo riego por goteo superficial. Modelo analítico y empírico",
+            "publicationDate": "2021-10-19",
+            "workType": "dissertation",
+            "authors": [
+              "A. del Vigo"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31428/10317/10110",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "2053c92aa955ef95d874",
+    "slug": "analisis-de-la-precision-de-masa-de-lenguaje-en-la-mineria-de-procesos",
+    "title": "Análisis de la precisión de masa de lenguaje en la minería de procesos",
+    "excerpt": "Evaluación de la propuesta Language-Mass Precision (LMP) como un enfoque basado en la teoría de la medida para abordar lenguajes infinitos.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-08T18:03:38.279Z",
+    "tags": [
+      "tecnologia",
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Fundamentos de la métrica LMP",
+        "paragraphs": [
+          "La investigación propone la Language-Mass Precision (LMP) como una medida basada en cocientes para evaluar la precisión en la minería de procesos. A diferencia de los métodos convencionales, la LMP define la precisión mediante la masa de las trazas observadas admitidas por el modelo dividida por la masa de todo el lenguaje del modelo. Es importante señalar que estas masas no se presentan como frecuencias empíricas ni constituyen un modelo estocástico del proceso, sino que derivan de una medida de referencia fija de soporte completo."
+        ]
+      },
+      {
+        "heading": "Propiedades matemáticas y consistencia",
+        "paragraphs": [
+          "El trabajo sostiene que la LMP logra definir la precisión de lenguaje de manera consistente incluso para lenguajes infinitos, permitiendo una atribución aditiva de la imprecisión a nivel de traza. Según los autores, la métrica cumple con los axiomas de precisión establecidos por Tax et al., logra separar la precisión de la aptitud (fitness) y mantiene la invariancia ante la equivalencia de lenguaje. Además, la propuesta penaliza la sobregeneralización y permite un cómputo exacto eficiente para lenguajes de modelos regulares bajo un prior geométrico."
+        ]
+      },
+      {
+        "heading": "Evaluación y estabilidad del modelo",
+        "paragraphs": [
+          "Para validar la propuesta, se realizaron evaluaciones utilizando tres registros de eventos reales de naturaleza heterogénea. Los resultados indicados en el estudio sugieren que las clasificaciones de los modelos mantienen una estabilidad considerable frente a variaciones en el prior de las trazas. Asimismo, la métrica demuestra ser robusta ante el submuestreo de los registros de eventos. No obstante, el alcance de estos hallazgos se limita a la capacidad de la métrica para mantener rankings estables bajo las condiciones de prueba descritas."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "La LMP se presenta como una alternativa teórica que utiliza la teoría de la medida para resolver limitaciones en la evaluación de lenguajes infinitos. Sus principales fortalezas residen en el cumplimiento de axiomas de precisión y la capacidad de atribución aditiva, aunque su aplicación práctica se basa en la estabilidad observada en registros específicos y bajo supuestos de priors geométricos."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+        "url": "https://arxiv.org/abs/2612.06345"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
