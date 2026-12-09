@@ -1524,7 +1524,76 @@
         "editorialScore": 85,
         "approvalMethod": "manual_workflow_dispatch"
       }
+    },
+    {
+      "id": "7da526aeedea492ff336",
+      "slug": "analisis-del-marco-de-cuatro-niveles-para-la-interpretabilidad-en-modelo",
+      "title": "Análisis del marco de cuatro niveles para la interpretabilidad en modelos de aprendizaje automático",
+      "excerpt": "Una propuesta teórica que estructura la inteligencia en niveles composicionales: Reconocimiento, Comportamiento, Decisión y Predicción.",
+      "category": "inteligencia-artificial",
+      "status": "published",
+      "editorialScore": 85,
+      "publishedAt": "2026-12-09T05:11:08.111Z",
+      "tags": [
+        "inteligencia-artificial",
+        "ciencia"
+      ],
+      "readingMinutes": 2,
+      "sections": [
+        {
+          "heading": "Estructura de los niveles composicionales",
+          "paragraphs": [
+            "El trabajo propone un esquema de cuatro niveles para interpretar la inteligencia de los modelos de aprendizaje automático. El primer nivel, Reconocimiento, se limita a identificar qué es un objeto. El segundo, Comportamiento, especifica las funciones de dicho objeto y las acciones posibles de un agente con él. El tercer nivel, Decisión, implica la selección de una trayectoria entre diversas posibilidades para alcanzar un objetivo determinado. Este enfoque busca establecer un vocabulario explicativo donde cada nivel sirve de base para el siguiente, permitiendo una interpretación más profunda de los procesos internos del modelo."
+          ]
+        },
+        {
+          "heading": "El nivel de predicción y la complejidad contrafactual",
+          "paragraphs": [
+            "El cuarto nivel, denominado Predicción, se distingue de la extrapolación probabilística pasiva al plantear interrogantes sobre cómo evolucionarían los eventos si el agente hubiera tomado una decisión distinta. El autor diferencia este nivel de la predicción de próximo token, la cual puede operar de forma transversal en cualquier nivel del marco. El estudio aborda la objeción teórica de que la predicción es el componente primario, defendiendo en su lugar la naturaleza relacional y jerárquica de este nuevo modelo de interpretación para entender la causalidad y el razonamiento."
+          ]
+        },
+        {
+          "heading": "Limitaciones técnicas y alcance del estudio",
+          "paragraphs": [
+            "La investigación identifica una brecha significativa en las herramientas de interpretabilidad actuales, las cuales se concentran predominantemente en el Reconocimiento y la recuperación de hechos superficiales. El documento señala que, en los niveles de Decisión y Predicción, existe una dificultad técnica para especificar con precisión qué constituye una elección o un pronóstico óptimo. Para validar este marco, se realizaron cuatro estudios controlados utilizando arquitecturas de pesos abiertos, incluyendo modelos de mezcla de expertos (MoE) y de atención lineal híbrida, buscando observar la convergencia entre sistemas."
+          ]
+        },
+        {
+          "heading": "Conclusión",
+          "paragraphs": [
+            "El marco propuesto ofrece una estructura jerárquica para la interpretabilidad, moviéndose desde la identificación básica hacia la simulación de escenarios contrafactuales. Sin embargo, el trabajo reconoce que la transición hacia niveles superiores de decisión y predicción enfrenta desafíos metodológicos para definir criterios de optimización, lo que limita la eficacia de las herramientas de interpretación actuales frente a modelos de mayor complejidad."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+          "url": "https://arxiv.org/abs/2612.06379"
+        }
+      ],
+      "editorialChecks": {
+        "criticalFailure": false,
+        "automatedScreening": {
+          "sourceEnabled": true,
+          "recentWithinSevenDays": true,
+          "noFuturePublicationDate": true,
+          "sourceMode": "primary_source_explainer",
+          "primarySourceOnly": true,
+          "bibliographicProviders": [
+            "OpenAlex",
+            "Crossref",
+            "Europe PMC"
+          ],
+          "independentEvidenceProviders": []
+        }
+      },
+      "editorialApproval": {
+        "approvedBy": "lu-developer476",
+        "approvedAt": "2026-12-09T05:11:08.111Z",
+        "editorialScore": 85,
+        "approvalMethod": "manual_workflow_dispatch"
+      }
     }
   ],
-  "updatedAt": "2026-12-08T21:28:24.982Z"
+  "updatedAt": "2026-12-09T05:11:08.111Z"
 }
