@@ -1663,7 +1663,76 @@
         "editorialScore": 90,
         "approvalMethod": "manual_workflow_dispatch"
       }
+    },
+    {
+      "id": "5c6c5cfd79058fa197ca",
+      "slug": "analisis-de-harness-shift-procedimiento-para-la-automodificacion-de-agen",
+      "title": "Análisis de HARNESS-SHIFT: Procedimiento para la automodificación de agentes LLM ante cambios de distribución",
+      "excerpt": "Un nuevo estudio propone un método para revisar las reglas de decisión en agentes de lenguaje extenso, abordando la discrepancia entre pruebas de regresión y el desempeño bajo cambios en el flujo de trabajo.",
+      "category": "inteligencia-artificial",
+      "status": "published",
+      "editorialScore": 85,
+      "publishedAt": "2026-12-09T22:41:24.945Z",
+      "tags": [
+        "inteligencia-artificial",
+        "ciencia"
+      ],
+      "readingMinutes": 2,
+      "sections": [
+        {
+          "heading": "El problema de la distribución en agentes autoevolutivos",
+          "paragraphs": [
+            "La investigación identifica un desafío crítico en los agentes autoevolutivos: las modificaciones realizadas en el andamiaje que rodea al LLM pueden superar las pruebas de regresión estándar, pero generar decisiones divergentes cuando ocurre un cambio en la distribución del flujo de trabajo. Para mitigar esto, el método HARNESS-SHIFT propone adquirir resultados donde las ediciones admisibles presentan discrepancias, utilizando el consenso con la política original como un mecanismo de respaldo o fallback para asegurar la estabilidad del sistema."
+          ]
+        },
+        {
+          "heading": "Metodología de identificación y recuperación de objetivos",
+          "paragraphs": [
+            "El estudio caracteriza qué consultas diagnósticas pueden identificar cambios en la precisión, limitando estos cambios a la fracción de entradas donde una edición admisible altera la decisión. En experimentos con 24 episodios simulados, 19 presentaron un objetivo identificable de forma única. Los resultados muestran que un árbol de decisión simbólico logró recuperar el objetivo en todos los episodios identificables empleando 54 etiquetas, mientras que un modelo de lenguaje local tuvo éxito en 13 episodios utilizando 59 etiquetas."
+          ]
+        },
+        {
+          "heading": "Evaluación en escenarios de reembolsos internacionales",
+          "paragraphs": [
+            "En una prueba de reproducción de reembolsos offline con 4,324 prefijos de prueba internacionales, la política revisada mediante seis etiquetas dirigidas logró corregir diez falsos negativos en la actividad de 'Solicitar Pago'. Se observó que una regla de prefijo más corto basada únicamente en la fuente coincidió con las predicciones activas en el conjunto de prueba internacional. Cabe destacar que la revisión activa logró preservar la totalidad de las 9,576 predicciones de las pruebas domésticas realizadas."
+          ]
+        },
+        {
+          "heading": "Conclusión",
+          "paragraphs": [
+            "HARNESS-SHIFT ofrece un método para ajustar reglas de decisión en agentes LLM mediante la identificación de discrepancias bajo cambios de distribución. Si bien los resultados en simulaciones y pruebas de reembolsos muestran capacidad de corrección de errores sin afectar la estabilidad doméstica, la eficacia del método depende de la capacidad de las consultas diagnósticas para identificar objetivos y de la naturaleza de la distribución del flujo de trabajo."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+          "url": "https://arxiv.org/abs/2612.06385"
+        }
+      ],
+      "editorialChecks": {
+        "criticalFailure": false,
+        "automatedScreening": {
+          "sourceEnabled": true,
+          "recentWithinSevenDays": true,
+          "noFuturePublicationDate": true,
+          "sourceMode": "primary_source_explainer",
+          "primarySourceOnly": true,
+          "bibliographicProviders": [
+            "OpenAlex",
+            "Crossref",
+            "Europe PMC"
+          ],
+          "independentEvidenceProviders": []
+        }
+      },
+      "editorialApproval": {
+        "approvedBy": "lu-developer476",
+        "approvedAt": "2026-12-09T22:41:24.945Z",
+        "editorialScore": 85,
+        "approvalMethod": "manual_workflow_dispatch"
+      }
     }
   ],
-  "updatedAt": "2026-12-09T05:11:24.470Z"
+  "updatedAt": "2026-12-09T22:41:24.945Z"
 }
