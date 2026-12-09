@@ -46,7 +46,7 @@ function parseDate(value) {
 }
 
 function inferCategory(text, fallbackTopics = [], academicContext = '') {
-  const normalize = value => String(value || '').normalize('NFD').replace(/[\u0300-\\u036f]/g, '').toLowerCase();
+  const normalize = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const value = normalize([text, academicContext].filter(Boolean).join(' '));
   const context = normalize(academicContext);
 
