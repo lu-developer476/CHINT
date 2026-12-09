@@ -6,7 +6,9 @@ on:
       - main
     paths:
       - ".github/workflows/chint-collector.yml"
-      - "scripts/collect-news.js"\n      - "scripts/editorial-diversity.js"\n      - "content/categories.json"
+      - "scripts/collect-news.js"
+      - "scripts/editorial-diversity.js"
+      - "content/categories.json"
       - "scripts/enrich-with-ai.js"
       - "scripts/verify-claims.js"
       - "scripts/draft-article.js"
@@ -147,8 +149,10 @@ jobs:
             'inteligencia-artificial': 'Inteligencia artificial',
             'ciencia': 'Ciencia',
             'tecnologia': 'Tecnología',
-            'matematica': 'Matemática',
-            'salud': 'Salud'
+            'biotecnologia': 'Biotecnología',
+            'humanidad': 'Humanidad',
+            'naturaleza': 'Naturaleza',
+            'futuro': 'Futuro'
           };
           const lines = [
             `Hola @${process.env.GITHUB_REPOSITORY_OWNER}: CHINT generó ${ids.length} propuesta(s) editorial(es) nueva(s).`,
