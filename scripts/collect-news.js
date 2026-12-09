@@ -6,7 +6,8 @@ const Parser = require('rss-parser');
 const ROOT = path.resolve(__dirname, '..');
 const parser = new Parser({ timeout: 20000 });
 const MAX_INBOX_ITEMS = 1200;
-const LOOKBACK_DAYS = 7;
+const MAX_CANDIDATES_PER_CATEGORY = 300;
+const LOOKBACK_DAYS = Math.max(7, Math.min(30, Number(process.env.CHINT_LOOKBACK_DAYS || 30)));
 const OPENALEX_FIELDS_PER_RUN = Math.max(4, Math.min(8, Number(process.env.CHINT_OPENALEX_FIELDS_PER_RUN || 8)));
 const OPENALEX_RESULTS_PER_FIELD = Math.max(25, Math.min(100, Number(process.env.CHINT_OPENALEX_RESULTS_PER_FIELD || 100)));
 const USER_AGENT = 'CHINT-ResearchCollector/0.2 (+https://github.com/lu-developer476/CHINT)';
@@ -45,7 +46,7 @@ function parseDate(value) {
 }
 
 function inferCategory(text, fallbackTopics = [], academicContext = '') {
-  const normalize = value => String(value || '').normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase();
+  const normalize = value => String(value || '').normalize('NFD').replace(/[\u0300-\\u036f]/g, '').toLowerCase();
   const value = normalize([text, academicContext].filter(Boolean).join(' '));
   const context = normalize(academicContext);
 
@@ -67,7 +68,7 @@ function inferCategory(text, fallbackTopics = [], academicContext = '') {
   for (const [category, pattern] of fieldRules) if (pattern.test(context)) return category;
 
   const textRules = [
-    ['inteligencia-artificial', /\\bai\\b|artificial intelligence|machine learning|deep learning|neural network|generative ai|large language model|inteligencia artificial|aprendizaje automatico|computer vision|natural language processing/],
+    ['inteligencia-artificial', /\bai\b|artificial intelligence|machine learning|deep learning|neural network|generative ai|large language model|inteligencia artificial|aprendizaje automatico|computer vision|natural language processing/],
     ['naturaleza', /biodivers|ecolog|ecosystem|conservation|wildlife|species diversity|habitat|botan|zoolog|ornitholog|marine biology|oceanograph|forestry|environmental science|climate change|ecologia|ecosistema|conservacion|vida silvestre|biodiversidad|habitat|oceanografia|ciencias ambientales|cambio climatico|agricultur|soil science|plant science|animal science/],
     ['biotecnologia', /biotechnolog|genom|gene editing|crispr|biomechan|prosthe|neuroscien|biomedic|genetic|molecular biology|cell biology|medicine|medical|clinical|health|pharmacolog|biotecnologia|neurociencia|genetica|biologia molecular|biologia celular|medicina|clinica|salud|farmacolog/],
     ['humanidad', /social science|sociolog|anthropolog|psycholog|education|ethic|humanit|history|linguistic|political science|societ|human|etica|educacion|sociedad|antropologia|psicologia|historia|linguistica/],
@@ -145,6 +146,34 @@ function pruneFutureCandidates(candidates, processed, now = new Date()) {
 function pruneUnretainedProcessed(processed, newlyProcessedIds, retainedIds) {
   for (const id of newlyProcessedIds) {
     if (!retainedIds.has(id)) delete processed[id];
+  }
+  return processed;
+}
+
+function selectDiverseCandidates(candidates = [], limit = MAX_INBOX_ITEMS, perCategoryLimit = MAX_CANDIDATES_PER_CATEGORY) {
+  const groups = new Map();
+  for (const candidate of candidates || []) {
+    const category = ['inteligencia-artificial', 'ciencia', 'tecnologia', 'biotecnologia', 'humanidad', 'naturaleza', 'futuro'].includes(candidate?.category)
+      ? candidate.category
+      : 'ciencia';
+    if (!groups.has(category)) groups.set(category, []);
+    groups.get(category).push(candidate);
+  }
+  const compare = (a, b) =>
+    (Number(b?.priorityScore) || 0) - (Number(a?.priorityScore) || 0) ||
+    new Date(b?.publishedAt || b?.collectedAt || 0) - new Date(a?.publishedAt || a?.collectedAt || 0);
+  const capped = [...groups.values()].flatMap(group => group.sort(compare).slice(0, Math.max(1, perCategoryLimit)));
+  return capped.sort(compare).slice(0, Math.max(0, limit));
+}
+
+function releaseRecentOverflow(processed, retainedIds, now = new Date(), maxAgeDays = LOOKBACK_DAYS) {
+  const cutoff = now.getTime() - maxAgeDays * 86400000;
+  for (const [id, record] of Object.entries(processed || {})) {
+    if (retainedIds.has(id)) continue;
+    const firstSeen = record?.firstSeenAt ? new Date(record.firstSeenAt).getTime() : NaN;
+    // Recent overflow can be re-collected from rolling RSS feeds on the next run.
+    // Older IDs stay processed to avoid repeatedly fetching expired feed entries.
+    if (Number.isFinite(firstSeen) && firstSeen >= cutoff) delete processed[id];
   }
   return processed;
 }
@@ -403,11 +432,10 @@ async function main() {
     console.error('[CHINT OpenAlex] Error: ' + error.message);
   }
 
-  const candidates = [...existing.values()]
-    .sort((a, b) => (b.priorityScore || 0) - (a.priorityScore || 0) || new Date(b.publishedAt || b.collectedAt) - new Date(a.publishedAt || a.collectedAt))
-    .slice(0, MAX_INBOX_ITEMS);
+  const candidates = selectDiverseCandidates([...existing.values()], MAX_INBOX_ITEMS, MAX_CANDIDATES_PER_CATEGORY);
   const retainedIds = new Set(candidates.map(candidate => candidate.id));
   pruneUnretainedProcessed(state.processed, newlyProcessedIds, retainedIds);
+  releaseRecentOverflow(state.processed, retainedIds, now, LOOKBACK_DAYS);
   state.lastRunAt = now.toISOString();
   state.openAlex = {
     fieldsChecked: openAlexSummary?.fieldsChecked || [],
@@ -438,5 +466,5 @@ if (require.main === module) main().catch(error => {
 
 module.exports = {
   normalizeUrl, cleanText, inferCategory, candidateFromRss, candidateFromOpenAlex, includePriorityNatureField, includePriorityEditorialFields,
-  reconstructAbstract, scoreCandidate, selectFieldBatch, selectFieldsWithRetries, pruneUnretainedProcessed, pruneFutureCandidates, collectOpenAlex
+  reconstructAbstract, scoreCandidate, selectFieldBatch, selectFieldsWithRetries, pruneUnretainedProcessed, pruneFutureCandidates, selectDiverseCandidates, releaseRecentOverflow, collectOpenAlex
 };
