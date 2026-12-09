@@ -234,3 +234,16 @@ test('keeps enabled specialist feeds covering all seven editorial categories wit
     assert.ok(enabled.some(source => source.id === id), 'missing specialist feed ' + id);
   }
 });
+
+test('uses the specialist feed category over incidental keywords in an RSS title', () => {
+  const candidate = candidateFromRss({
+    title: 'AI methods reveal a new result in quantum physics',
+    link: 'https://example.org/physics',
+    pubDate: 'Fri, 04 Dec 2026 10:00:00 GMT',
+    contentSnippet: 'A specialist physics research update.'
+  }, {
+    id: 'nature-physics', name: 'Nature — Physics', type: 'scientific',
+    topics: ['ciencia', 'tecnologia'], primaryCategory: 'ciencia'
+  }, new Date('2026-12-04T12:00:00Z'));
+  assert.equal(candidate.category, 'ciencia');
+});
