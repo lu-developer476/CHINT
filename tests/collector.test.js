@@ -217,3 +217,20 @@ test('releases recent overflow IDs so rolling feeds can restore them to the bala
   releaseRecentOverflow(processed, new Set(['retained']), new Date('2026-12-30T00:00:00.000Z'), 30);
   assert.deepEqual(Object.keys(processed).sort(), ['oldOverflow', 'retained']);
 });
+
+const sourceCatalog = require('../content/sources.json');
+
+test('keeps enabled specialist feeds covering all seven editorial categories without duplicate IDs or URLs', () => {
+  const enabled = sourceCatalog.sources.filter(source => source.enabled);
+  const ids = enabled.map(source => source.id);
+  const urls = enabled.map(source => source.url);
+  assert.equal(new Set(ids).size, ids.length, 'source IDs must be unique');
+  assert.equal(new Set(urls).size, urls.length, 'source URLs must be unique');
+  const covered = new Set(enabled.flatMap(source => [source.primaryCategory, ...(source.topics || [])]).filter(Boolean));
+  for (const category of ['inteligencia-artificial', 'ciencia', 'tecnologia', 'biotecnologia', 'humanidad', 'naturaleza', 'futuro']) {
+    assert.ok(covered.has(category), 'missing source coverage for ' + category);
+  }
+  for (const id of ['nature-physics', 'nature-chemistry', 'nature-human-behaviour', 'nature-neuroscience', 'nature-genetics', 'nature-geoscience', 'plos-computational-biology', 'plos-genetics', 'plos-medicine']) {
+    assert.ok(enabled.some(source => source.id === id), 'missing specialist feed ' + id);
+  }
+});
