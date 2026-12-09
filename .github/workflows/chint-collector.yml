@@ -7,6 +7,8 @@ on:
     paths:
       - ".github/workflows/chint-collector.yml"
       - "scripts/collect-news.js"
+      - "scripts/editorial-diversity.js"
+      - "content/categories.json"
       - "scripts/enrich-with-ai.js"
       - "scripts/verify-claims.js"
       - "scripts/draft-article.js"
@@ -75,13 +77,13 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_AI_MODEL: "@cf/google/gemma-4-26b-a4b-it"
-          CHINT_AI_MAX_ITEMS: "3"
+          CHINT_AI_MAX_ITEMS: "8"
           CHINT_AI_MAX_TOKENS: "900"
         run: npm run research
         continue-on-error: true
       - name: Descubrir literatura relacionada con las afirmaciones
         env:
-          CHINT_VERIFY_MAX_ITEMS: "3"
+          CHINT_VERIFY_MAX_ITEMS: "8"
         run: npm run verify:claims
         continue-on-error: true
       - name: Generar propuestas editoriales con evidencia bibliográfica descubierta
@@ -89,7 +91,7 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_AI_MODEL: "@cf/google/gemma-4-26b-a4b-it"
-          CHINT_DRAFT_MAX_ITEMS: "2"
+          CHINT_DRAFT_MAX_ITEMS: "4"
           CHINT_DRAFT_MAX_TOKENS: "3000"
         run: npm run draft
       - name: Guardar bandeja de investigación
@@ -147,8 +149,10 @@ jobs:
             'inteligencia-artificial': 'Inteligencia artificial',
             'ciencia': 'Ciencia',
             'tecnologia': 'Tecnología',
-            'matematica': 'Matemática',
-            'salud': 'Salud'
+            'biotecnologia': 'Biotecnología',
+            'humanidad': 'Humanidad',
+            'naturaleza': 'Naturaleza',
+            'futuro': 'Futuro'
           };
           const lines = [
             `Hola @${process.env.GITHUB_REPOSITORY_OWNER}: CHINT generó ${ids.length} propuesta(s) editorial(es) nueva(s).`,

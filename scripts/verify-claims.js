@@ -2,7 +2,7 @@ const fs = require('node:fs/promises');
 const path = require('node:path');
 
 const ROOT = path.resolve(__dirname, '..');
-const MAX_CANDIDATES = Math.max(1, Math.min(3, Number(process.env.CHINT_VERIFY_MAX_ITEMS || 1)));
+const MAX_CANDIDATES = Math.max(1, Math.min(8, Number(process.env.CHINT_VERIFY_MAX_ITEMS || 6)));
 const MAX_CLAIMS = 3;
 const RESULTS_PER_PROVIDER = 5;
 const USER_AGENT = 'CHINT-EvidenceDiscovery/0.5 (+https://github.com/lu-developer476/CHINT)';
