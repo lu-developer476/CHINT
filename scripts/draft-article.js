@@ -1,9 +1,9 @@
 const fs = require('node:fs/promises');
 const path = require('node:path');
-const ROOT = path.resolve(__dirname, '..');
+const ROOT = path.resolve(__dirname, '..');\nconst { selectBalancedCandidates, categoryCountsFromContent } = require('./editorial-diversity');
 const MODEL = process.env.CLOUDFLARE_AI_MODEL || '@cf/google/gemma-4-26b-a4b-it';
 const MAX_TOKENS = Math.max(1200, Math.min(4000, Number(process.env.CHINT_DRAFT_MAX_TOKENS || 3000)));
-const MAX_DRAFTS = Math.max(1, Math.min(2, Number(process.env.CHINT_DRAFT_MAX_ITEMS || 1)));
+const MAX_DRAFTS = Math.max(1, Math.min(4, Number(process.env.CHINT_DRAFT_MAX_ITEMS || 3)));
 const CATEGORIES = ['inteligencia-artificial', 'ciencia', 'tecnologia', 'biotecnologia', 'humanidad', 'futuro'];
 const REQUIRED_PROVIDERS = ['OpenAlex', 'Crossref', 'Europe PMC'];
 
@@ -443,12 +443,19 @@ async function main() {
     console.log('[CHINT draft] Faltan secretos Cloudflare; se omite la redacción sin bloquear la recopilación.');
     return;
   }
-  const inbox = await readJson('content/inbox.json');
-  const draftsStore = await readJson('content/drafts.json');
+  const [inbox, draftsStore, articlesStore] = await Promise.all([
+    readJson('content/inbox.json'),
+    readJson('content/drafts.json'),
+    readJson('content/articles.json').catch(() => ({ articles: [] }))
+  ]);
   const existing = new Set((draftsStore.drafts || []).filter(item => item.status !== 'rejected_insufficient_relevant_evidence').map(item => item.id));
-  const eligible = (inbox.candidates || []).filter(candidate => !existing.has(candidate.id) && candidate.aiResearch?.research)
+  const eligibleItems = (inbox.candidates || []).filter(candidate => !existing.has(candidate.id) && candidate.aiResearch?.research)
     .map(candidate => ({ candidate, evidence: eligibleEvidence(candidate) }))
-    .filter(item => item.evidence.length >= 1).slice(0, MAX_DRAFTS);
+    .filter(item => item.evidence.length >= 1);
+  const categoryCounts = categoryCountsFromContent(articlesStore.articles || [], draftsStore.drafts || []);
+  const selectedCandidates = selectBalancedCandidates(eligibleItems.map(item => item.candidate), categoryCounts, MAX_DRAFTS);
+  const selectedIds = new Set(selectedCandidates.map(candidate => candidate.id));
+  const eligible = eligibleItems.filter(item => selectedIds.has(item.candidate.id));
   if (!eligible.length) {
     console.log('[CHINT draft] No hay candidatos recientes con descubrimiento bibliográfico válido ni una fuente primaria utilizable.');
     return;
