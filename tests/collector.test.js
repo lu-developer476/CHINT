@@ -144,3 +144,25 @@ test('parses Retry-After as seconds and as an HTTP date', () => {
   assert.equal(parseRetryAfter('Thu, 01 Jan 1970 00:00:05 GMT', 1000), 4000);
   assert.equal(parseRetryAfter(null, 1000), null);
 });
+
+
+test('includes Environmental Science in every OpenAlex batch without duplicating it', () => {
+  const { includePriorityNatureField } = require('../scripts/collect-news');
+  const fields = [
+    { id: 'F1', display_name: 'Chemistry' },
+    { id: 'F2', display_name: 'Environmental Science' },
+    { id: 'F3', display_name: 'Mathematics' }
+  ];
+  const selected = includePriorityNatureField(fields, [fields[0], fields[2]]);
+  assert.deepEqual(selected.map(field => field.id), ['F1', 'F3', 'F2']);
+  assert.deepEqual(includePriorityNatureField(fields, selected).map(field => field.id), ['F1', 'F3', 'F2']);
+});
+
+test('uses Agricultural and Biological Sciences when Environmental Science is absent', () => {
+  const { includePriorityNatureField } = require('../scripts/collect-news');
+  const fields = [
+    { id: 'F1', display_name: 'Chemistry' },
+    { id: 'F2', display_name: 'Agricultural and Biological Sciences' }
+  ];
+  assert.deepEqual(includePriorityNatureField(fields, [fields[0]]).map(field => field.id), ['F1', 'F2']);
+});
