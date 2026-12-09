@@ -45,11 +45,11 @@ function parseDate(value) {
 }
 
 function inferCategory(text, fallbackTopics = [], academicContext = '') {
-  const normalize = value => String(value || '').normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase();
+  const normalize = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const value = normalize([text, academicContext].filter(Boolean).join(' '));
   const context = normalize(academicContext);
   const rules = [
-    ['inteligencia-artificial', /\\bai\\b|artificial intelligence|machine learning|deep learning|neural network|generative ai|large language model|inteligencia artificial|aprendizaje automatico|computer vision|natural language processing/],
+    ['inteligencia-artificial', /\bai\b|artificial intelligence|machine learning|deep learning|neural network|generative ai|large language model|inteligencia artificial|aprendizaje automatico|computer vision|natural language processing/],
     ['naturaleza', /biodivers|ecolog|ecosystem|conservation|wildlife|species diversity|habitat|botan|zoolog|ornitholog|marine biology|oceanograph|forestry|environmental science|climate change|ecologia|ecosistema|conservacion|vida silvestre|biodiversidad|habitat|oceanografia|ciencias ambientales|cambio climatico|agricultur|soil science|plant science|animal science/],
     ['biotecnologia', /biotechnolog|genom|gene editing|crispr|biomechan|prosthe|neuroscien|biomedic|genetic|molecular biology|cell biology|medicine|medical|clinical|health|pharmacolog|biotecnologia|neurociencia|genetica|biologia molecular|biologia celular|medicina|clinica|salud|farmacolog/],
     ['humanidad', /social science|sociolog|anthropolog|psycholog|education|ethic|humanit|history|linguistic|political science|societ|human|etica|educacion|sociedad|antropologia|psicologia|historia|linguistica/],
