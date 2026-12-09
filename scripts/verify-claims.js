@@ -2,7 +2,8 @@ const fs = require('node:fs/promises');
 const path = require('node:path');
 
 const ROOT = path.resolve(__dirname, '..');
-const MAX_CANDIDATES = Math.max(1, Math.min(8, Number(process.env.CHINT_VERIFY_MAX_ITEMS || 6)));
+const { selectBalancedCandidates, categoryCountsFromContent } = require('./editorial-diversity');
+const MAX_CANDIDATES = Math.max(1, Math.min(8, Number(process.env.CHINT_VERIFY_MAX_ITEMS || 8)));
 const MAX_CLAIMS = 3;
 const RESULTS_PER_PROVIDER = 5;
 const USER_AGENT = 'CHINT-EvidenceDiscovery/0.5 (+https://github.com/lu-developer476/CHINT)';
@@ -184,12 +185,24 @@ async function discoverClaim(claim, searchedAt = new Date().toISOString()) {
   }
   return buildClaimEvidence(claim, records, searchedAt, providerStatus);
 }
+function selectCandidatesForEvidence(candidates = [], articles = [], drafts = [], limit = MAX_CANDIDATES) {
+  const pending = (candidates || []).filter(item =>
+    item?.aiResearch?.research?.claims_to_verify?.length &&
+    (!item.evidenceDiscovery || item.evidenceDiscovery.status === 'discovery_partial')
+  );
+  const counts = categoryCountsFromContent(articles, drafts);
+  return selectBalancedCandidates(pending, counts, limit);
+}
+
 async function main() {
-  const inbox = await readJson('content/inbox.json');
-  const candidates = (inbox.candidates || [])
-    .filter(item => item.aiResearch?.research?.claims_to_verify?.length &&
-      (!item.evidenceDiscovery || item.evidenceDiscovery.status === 'discovery_partial'))
-    .slice(0, MAX_CANDIDATES);
+  const [inbox, articlesStore, draftsStore] = await Promise.all([
+    readJson('content/inbox.json'),
+    readJson('content/articles.json').catch(() => ({ articles: [] })),
+    readJson('content/drafts.json').catch(() => ({ drafts: [] }))
+  ]);
+  const candidates = selectCandidatesForEvidence(
+    inbox.candidates || [], articlesStore.articles || [], draftsStore.drafts || [], MAX_CANDIDATES
+  );
   if (!candidates.length) {
     console.log('[CHINT evidence] No hay briefs pendientes de búsqueda de evidencia.');
     return;
@@ -222,6 +235,6 @@ if (require.main === module) main().catch(error => {
 });
 module.exports = {
   buildEvidenceQuery, normalizeOpenAlex, normalizeCrossref, normalizeEuropePmc,
-  deduplicateRecords, buildClaimEvidence, discoverClaim, reconstructAbstract, hasProviderFailures,
+  deduplicateRecords, buildClaimEvidence, discoverClaim, reconstructAbstract, hasProviderFailures, selectCandidatesForEvidence,
   successfulProviderCount, parseRetryAfter
 };
