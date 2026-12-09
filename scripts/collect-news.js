@@ -162,8 +162,23 @@ function selectDiverseCandidates(candidates = [], limit = MAX_INBOX_ITEMS, perCa
   const compare = (a, b) =>
     (Number(b?.priorityScore) || 0) - (Number(a?.priorityScore) || 0) ||
     new Date(b?.publishedAt || b?.collectedAt || 0) - new Date(a?.publishedAt || a?.collectedAt || 0);
-  const capped = [...groups.values()].flatMap(group => group.sort(compare).slice(0, Math.max(1, perCategoryLimit)));
-  return capped.sort(compare).slice(0, Math.max(0, limit));
+  for (const group of groups.values()) group.sort(compare);
+  const categories = ['inteligencia-artificial', 'ciencia', 'tecnologia', 'biotecnologia', 'humanidad', 'naturaleza', 'futuro'];
+  const selected = [];
+  const cap = Math.max(1, perCategoryLimit);
+  const max = Math.max(0, limit);
+  for (let round = 0; selected.length < max && round < cap; round++) {
+    let added = false;
+    for (const category of categories) {
+      const candidate = groups.get(category)?.[round];
+      if (!candidate) continue;
+      selected.push(candidate);
+      added = true;
+      if (selected.length >= max) break;
+    }
+    if (!added) break;
+  }
+  return selected;
 }
 
 function releaseRecentOverflow(processed, retainedIds, now = new Date(), maxAgeDays = LOOKBACK_DAYS) {
