@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "d2eda1d10157aa71ab22",
+  "createdAt": "2026-12-09T22:56:33.085Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.06780",
+    "publishedAt": "2026-12-07T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio presenta MSA-Evolver, un marco de optimización que utiliza modelos de lenguaje de gran tamaño (LLM) para abordar la predicción de conformaciones proteicas alternativas. Al reformular la predicción como un problema de búsqueda combinatoria en el espacio de los Alineamientos Múltiples de Secuencias (MSAs), el sistema permite a los LLM editar y explorar iterativamente MSAs mediante un espacio de acción unificado y una estrategia de razonamiento guiada por retroalimentación. El método busca identificar sub-MSAs informativos para mejorar la precisión en la detección de estados funcionales (como cambios apo-holo o proteínas de cambio de plegado) bajo presupuestos de plegamiento limitados.",
+    "research_questions": [
+      "¿Puede la reformulación de la predicción de conformación proteica como un problema de búsqueda combinatoria en el espacio de MSAs mejorar la precisión?",
+      "¿Es efectivo el uso de LLMs con estrategias de razonamiento multi-paso para la edición y refinamiento iterativo de MSAs?",
+      "¿Puede MSA-Evolver identificar sub-MSAs informativos de manera eficiente bajo presupuestos de plegamiento limitados?"
+    ],
+    "claims_to_verify": [
+      "MSA-Evolver mejora la precisión de la predicción de conformaciones alternativas (open-closed, inward-outward, apo-holo, etc.).",
+      "El marco permite la manipulación directa y la exploración iterativa de MSAs mediante un LLM.",
+      "El sistema identifica eficientemente sub-MSAs informativos bajo presupuestos de plegamiento limitados.",
+      "La estrategia de razonamiento multi-paso basada en retroalimentación permite refinar candidatos según trayectorias de búsqueda históricas."
+    ],
+    "limitations": [
+      "No se especifican los modelos de lenguaje (LLM) exactos utilizados en el marco.",
+      "No se detallan los métricas de rendimiento comparativas frente a métodos de optimización de MSA tradicionales.",
+      "No se proporciona información sobre el costo computacional de la estrategia de razonamiento multi-paso.",
+      "La evidencia sobre la eficacia en proteínas intrínsecamente desordenadas es mencionada pero no cuantificada en el resumen."
+    ],
+    "suggested_angle": "La transición de la predicción de estructuras proteicas basada en la divergencia hacia una búsqueda optimizada de información evolutiva mediante LLMs.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-09T22:54:36.799Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "MSA-Evolver mejora la precisión de la predicción de conformaciones alternativas (open-closed, inward-outward, apo-holo, etc.).",
+        "searchedAt": "2026-12-09T22:54:24.263Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.5821/dissertation-2117-96127",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5821/dissertation-2117-96127",
+            "title": "Estudio de la precisión del método de los componentes para la predicción del comportamiento rotacional de una basa de pilar : propuestas de mejora para el caso de estudio",
+            "publicationDate": "2023-10-10",
+            "workType": "dissertation",
+            "authors": [
+              "Jaume Alentorn Puigcerver"
+            ],
+            "source": null,
+            "abstract": "Connections between different structural elements, despite the fact that very often have been despised as structural components and have been considered as simple constructive details ,are key elements to guarantee a corree! force distribution and also to ensure a complete fitting between the model used in the design phase and the final built reality. Traditionally they have been design according only to the resistance criterion but, since the introduction of new standards as Eurocode, nowadays their calculation and design can be complemented with stiffness considerations and,still in an early development stage, with their rotation capacity or their ductility. This paper focuses on a particular type of connection: column bases. Besides to summarize all the theoretical approach of the componen! method,the Eurocode predictive method, it has been practically implemented to a specific column base example untilits predictive M-0 behaviour graphs have been obtained. The predicted behaviour of this worked example has been compared with the real ones, extracted from a finite element model appropriately tes ted and calibrated, with the main goal of determining the prediction precision of th",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5821/dissertation-2117-96127",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.5846",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.5846",
+            "title": "Alternativas para la mejora de la eficiencia energética de los acristalamientos: los vidrios dinámicos",
+            "publicationDate": "2022-05-18",
+            "workType": "dissertation",
+            "authors": [
+              "Carmen Giménez Molina"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.5846",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35869/11093/12621",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35869/11093/12621",
+            "title": "La mediación escolar y la cibermentoría como alternativas de resolución de conflictos para la mejora de la convivencia en el ámbito educativo gallego",
+            "publicationDate": "2026-09-24",
+            "workType": "dissertation",
+            "authors": [
+              "Ignacio Nicolás Fernández Sainz"
+            ],
+            "source": null,
+            "abstract": "La presente investigación tiene como objetivo diseñar, implementar y evaluar un programa educativo basado en la mediación escolar y la cibermentoría, orientado a la mejora de la convivencia escolar y la prevención del acoso y ciberacoso en Educación Secundaria Obligatoria. Se empleó un diseño cuasiexperimental con grupo control y grupo experimental, utilizando instrumentos estandarizados para la evaluación de los estilos de afrontamiento del conflicto y de las conductas de acoso y ciberacoso en un diseño pretest–postest. Los resultados evidencian una evolución positiva tras la implementación del programa. Se observa un incremento en el uso de estrategias colaborativas en la resolución de conflictos, así como una reducción significativa en la autopercepción de conductas agresivas, con un tamaño del efecto moderado. Asimismo, se identifican tendencias de mejora en diversas dimensiones relacionadas con la convivencia escolar. En consecuencia, el programa de mediación escolar y cibermentoría se configura como una estrategia educativa pertinente y prometedora para la promoción de la convivencia positiva, el desarrollo de habilidades socioemocionales y la prevención de conductas de riesg",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35869/11093/12621",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4995/thesis/10251/203125",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/thesis/10251/203125",
+            "title": "Metodología de análisis para la mejora de la predicción de las curvas características de bombas trabajando como turbina operando a velocidad variable",
+            "publicationDate": "2024-03-26",
+            "workType": "dissertation",
+            "authors": [
+              "Frank Alex Plua Aguirre"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4995/thesis/10251/203125",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/s0210-5691(04)70090-x",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/s0210-5691(04)70090-x",
+            "title": "Revisión sistemática de la precisión y la exactitud de la exploración clínica en la predicción de la recuperación neurológica de los pacientes en coma tras una parada cardíaca",
+            "publicationDate": "2004-01",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Medicina Intensiva",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/s0210-5691(04)70090-x",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El marco permite la manipulación directa y la exploración iterativa de MSAs mediante un LLM.",
+        "searchedAt": "2026-12-09T22:54:28.789Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.20960/angiologia.00426",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20960/angiologia.00426",
+            "title": "Optimización de la exploración ecodoppler mediante la manipulación de los controles del equipo (“Knobología”- Parte 1)",
+            "publicationDate": "2023",
+            "workType": "journal-article",
+            "authors": [
+              "Ana Begoña Arribas Díaz",
+              "Pilar Vela Orús"
+            ],
+            "source": "Angiología",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.20960/angiologia.00426",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20960/angiologia.00443",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20960/angiologia.00443",
+            "title": "Optimización de la exploración ecodóppler mediante la manipulación de los controles del equipo: “Knobología”. Cómo lo hago. Partee 2",
+            "publicationDate": "2023",
+            "workType": "journal-article",
+            "authors": [
+              "Ana Begoña Arribas Díaz",
+              "Pilar Vela Orús"
+            ],
+            "source": "Angiología",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20960/angiologia.00443",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.30973/progmat/2018.10.2/7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.30973/progmat/2018.10.2/7",
+            "title": "La importancia de la variación en el concepto de función: un caso de exploración mediante el uso de tecnología",
+            "publicationDate": "2018-06-30",
+            "workType": "journal-article",
+            "authors": [
+              "Magally Martínez Reyes",
+              "Anabelem Soberanes Martín",
+              "Juan Manuel Sánchez Soto"
+            ],
+            "source": "Programación Matemática y Software",
+            "abstract": "Este estudio presenta una propuesta para introducir el concepto de función real en el nivel superior, mediante un Escenario Didáctico Interactivo Computacional (EDIC) diseñado bajo un marco didáctico y una tecnología digital específicos. Para introducir el concepto de función se enfatiza el proceso de variación y la importancia de conceptos asociados como: raíces, dominio, y rango. En la literatura se menciona el grado de dificultad en la enseñanza y aprendizaje del concepto de función y la falta de habilidad del estudiante para realizar procesos de modelación de fenómenos que involucran a las funciones reales; por ello, para facilitar la comprensión de este concepto se busca promover en los estudiantes un pensamiento funcional a través de actividades didácticas mediante un problema que simula una situación real hasta llegar a la modelación y la expresión algebraica de la función, se explora una solución usando los diferentes registros de representación de un concepto matemático, y se reflexiona sobre los resultados que dan sentido al problema real. La experiencia se realiza con un grupo de 45 alumnos de la carrera de Ingeniería en Computación del Centro Universitario UAEM Valle de",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.30973/progmat/2018.10.2/7",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.6035/14107.2023.106936",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.6035/14107.2023.106936",
+            "title": "Evaluación de dispositivos de asistencia para la manipulación en actividades de la vida diaria incorporando el análisis del diseño afectivo mediante Eye-Tracking",
+            "publicationDate": "2023-11-28",
+            "workType": "dissertation",
+            "authors": [
+              "Vicente Bayarri-Porcar"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.6035/14107.2023.106936",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.21929/abanicomicrobiano/2025.7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.21929/abanicomicrobiano/2025.7",
+            "title": "Manipulación de la fermentación ruminal mediante electrofermentación",
+            "publicationDate": "2025-01-02",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Abanico Microbiano",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.21929/abanicomicrobiano/2025.7",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El sistema identifica eficientemente sub-MSAs informativos bajo presupuestos de plegamiento limitados.",
+        "searchedAt": "2026-12-09T22:54:33.378Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.5771/9789563926910-1",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5771/9789563926910-1",
+            "title": "Igual justicia bajo la ley. El sistema legal",
+            "publicationDate": "2019",
+            "workType": "book-chapter",
+            "authors": [
+              "Carroll C. Moreland"
+            ],
+            "source": "Igual justicia bajo la ley. El sistema legal",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5771/9789563926910-1",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31819/9783968690858-001",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31819/9783968690858-001",
+            "title": "La literatura bajo el franquismo: anomalías de un sistema",
+            "publicationDate": "2021-12-31",
+            "workType": "book-chapter",
+            "authors": [
+              "Fernando Larraz",
+              "Diego Santos Sánchez"
+            ],
+            "source": "Poéticas y cánones literarios bajo el franquismo",
+            "abstract": "",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.31819/9783968690858-001",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.152645",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.152645",
+            "title": "Estudio sobre la integración étnica bajo el Sistema Tusi: el caso de Laosicheng en Yongshun, China",
+            "publicationDate": "2023-05-19",
+            "workType": "dissertation",
+            "authors": [
+              "Liu Geliang"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.152645",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26820/recimundo/2.(3).julio.2018.169-198",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26820/recimundo/2.(3).julio.2018.169-198",
+            "title": "Sistema de Gestión Administrativa y la Gestión de Talento humano bajo el esquema del Sistema de Auditoria de Riesgo en el trabajo (SART). Caso de estudio: Facultad de Ciencias Naturales, Universidad de Guayaquil",
+            "publicationDate": "2018-07-30",
+            "workType": null,
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.26820/recimundo/2.(3).julio.2018.169-198",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.27939744.4",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.27939744.4",
+            "title": "PRESUPUESTOS PARA UN ANÁLISIS JURÍDICO DEL CLIMA Y SU RECONDUCCIÓN A SISTEMA",
+            "publicationDate": "2025-03-07",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El sistema administrativo del clima",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.27939744.4",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "d2eda1d10157aa71ab22",
+    "slug": "optimizacion-de-msas-mediante-llm-para-la-prediccion-de-conformaciones-p",
+    "title": "Optimización de MSAs mediante LLM para la predicción de conformaciones proteicas",
+    "excerpt": "El marco MSA-Evolver propone un cambio de paradigma al tratar la predicción de estructuras proteicas como un problema de búsqueda combinatoria en el espacio de alineamientos evolutivos.",
+    "category": "futuro",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-09T22:57:17.053Z",
+    "tags": [
+      "futuro",
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Reformulación del problema de predicción",
+        "paragraphs": [
+          "La identificación precisa de conformaciones proteicas alternativas constituye un desafío fundamental en la biología estructural, debido a que los estados funcionalmente relevantes suelen estar codificados por señales evolutivas escasas dentro de los grandes alineamientos de secuencias (MSAs). El trabajo propone reformular esta tarea, desplazando el enfoque desde la divergencia estructural hacia el descubrimiento de información evolutiva mediante un problema de búsqueda combinatoria en el espacio de los MSAs."
+        ]
+      },
+      {
+        "heading": "Arquitectura del marco MSA-Evolver",
+        "paragraphs": [
+          "El sistema introducido, denominado MSA-Evolver, permite que un modelo de lenguaje de gran tamaño (LLM) realice una manipulación directa y una exploración iterativa de los MSAs. Para lograrlo, el marco implementa un espacio de acción unificado diseñado para la edición de alineamientos y una estrategia de razonamiento de múltiples pasos guiada por retroalimentación. Este proceso permite al modelo evaluar y refinar candidatos basándose en las trayectorias de búsqueda históricas."
+        ]
+      },
+      {
+        "heading": "Alcance y aplicaciones en estados proteicos",
+        "paragraphs": [
+          "El marco busca identificar sub-MSAs informativos bajo presupuestos limitados de plegamiento, con el fin de mejorar la precisión en la predicción de diversas conformaciones. Entre las aplicaciones mencionadas se encuentran la detección de estados de proteínas de cambio de plegado (fold-switching), proteínas intrínsecamente desordenadas y transiciones específicas como los estados apo-holo, inward-outward o de configuración abierto-cerrado."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio plantea que el uso de LLMs para la edición de MSAs puede mejorar la detección de estados proteicos complejos. Sin embargo, el éxito del método depende de la capacidad del modelo para navegar eficazmente el espacio de búsqueda combinatoria y de la eficacia de la estrategia de razonamiento ante señales evolutivas dispersas."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Search, Edit, and Fold: LLM-Guided MSA Optimization for Protein Conformation Prediction",
+        "url": "https://arxiv.org/abs/2612.06780"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

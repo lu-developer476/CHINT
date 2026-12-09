@@ -1,0 +1,428 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "f4c55d00de52f1383a59",
+  "createdAt": "2026-12-09T22:57:03.986Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.07298",
+    "publishedAt": "2026-12-07T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio presenta EventGate, un programador de actualización basado en eventos diseñado para superposiciones de esports en vivo (Counter-Strike). El sistema busca optimizar la visualización de probabilidades de victoria por ronda, superando las limitaciones del muestreo de periodo fijo y la regla de 'última observación llevada hacia adelante' (LOCF). Al activar actualizaciones mediante cambios en el marcador, tiempos de espera de periodos de calma y disparadores de salud de equipo, EventGate logra reducir las llamadas al modelo en un 43.4% frente al muestreo de 10 segundos. Además, mejora la precisión del log loss mostrado y reduce significativamente el error de obsolescencia del temporizador en 2.3 millones de estados de juego.",
+    "research_questions": [
+      "¿Cómo puede un programador de actualizaciones basado en eventos optimizar la relación coste-precisión en las probabilidades de victoria de esports en comparación con el muestreo de periodo fijo?",
+      "¿Cuál es el presupuesto de latencia necesario para que el gating de eventos supere al muestreo de periodo T?",
+      "¿De qué manera la combinación de gating de eventos, tiempos de espera de periodos de calma y disparadores de salud de equipo afecta la eficiencia computacional y la precisión?"
+    ],
+    "claims_to_verify": [
+      "EventGate reduce las llamadas al modelo en un 43.4% en comparación con el muestreo de 10 segundos.",
+      "El sistema mejora el log loss mostrado en 0.00893 nats.",
+      "EventGate reduce hasta un 80.5% el error de obsolescencia del temporizador.",
+      "La combinación de gating de eventos, timeout de periodo de calma y disparador de salud de equipo alcanza la frontera de Pareto coste-precisión.",
+      "El presupuesto de latencia para superar al muestreo de periodo T es $\\Delta \\lesssim T/2$."
+    ],
+    "limitations": [
+      "El estudio se limita exclusivamente a estados de Counter-Strike 2 y CS:GO.",
+      "La evidencia se basa en un análisis de 2.3 millones de estados de juego, pero no se detallan otros entornos de esports.",
+      "No se especifica el hardware o la infraestructura de computación utilizada para medir el ahorro de recursos."
+    ],
+    "suggested_angle": "Optimización de la eficiencia computacional y la precisión de datos en tiempo real para transmisiones de esports mediante programación basada en eventos.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-09T22:55:09.775Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "EventGate reduce las llamadas al modelo en un 43.4% en comparación con el muestreo de 10 segundos.",
+        "searchedAt": "2026-12-09T22:54:49.959Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.21142/tl.2019.604",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.21142/tl.2019.604",
+            "title": "Utilidad del electrocorticograma en comparación con el estéreo electroencefalograma en las decisiones quirúrgicas de adultos jóvenes con síndrome convulsivo refractario al tratamiento",
+            "publicationDate": "2025-10-12",
+            "workType": "dissertation",
+            "authors": [
+              "Sonia Judith Alcántara Zapata"
+            ],
+            "source": null,
+            "abstract": "Objetivos: Determinar la utilidad del electrocorticograma en comparación con el estéreo electroencefalograma en las decisiones quirúrgicas de adultos jóvenes con síndrome convulsivo refractario al tratamiento. Materiales y métodos: Se realizó una Revisión Sistemática, donde se consideraron diferentes diseños de estudios como: guías de práctica clínica, ensayos clínicos, meta – análisis, estudios observacionales. Además, se excluyeron reporte de casos, revisiones sistemáticas y artículos de revisión. Resultados: En un estudio realizado a 15 pacientes con ambas técnicas e evidenció que el riesgo de infección neurológica fue mayor en los pacientes con ECoG en comparación con el SEEG (2.3% vs 0.8%) y el riesgo de hemorragia fue de 4% en ECoG comparado con el 1% del SEEG. Además, mostró que el mapeo del lenguaje con SEEG fue más seguro y un poco mejor tolerado que con el ECoG. Otro estudio realizado en 22 pacientes con SEEG reportó un solo caso de hemorragia post operatoria clínicamente asintomática y no hubo infecciones postoperatorias. Además, en otro estudio realizado en 28 pacientes ya operados se les realizó la reintervención quirúrgica y fueronexaminados a través de SEEG con epile",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.21142/tl.2019.604",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.19053/0121053x.1950",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.19053/0121053x.1950",
+            "title": "Cómo el periodismo hace cultura en el proceso por develar un modelo cultural en las llamadas revistas culturales",
+            "publicationDate": "2013-06-17",
+            "workType": "journal-article",
+            "authors": [
+              "Jairo Enrique Valderrama Valderrama"
+            ],
+            "source": "Cuadernos de Lingüística Hispánica",
+            "abstract": "Con base en una investigación cuyo objetivo central consiste en develar algún modelo de cultura de las revistas designadas como tales, se expone aquí un rastreo acerca de cómo el periodismoenriquece, altera, preserva o disminuye las características y manifestaciones propias de un grupo humano, independientemente de si la actividad informativa trata acerca de esos mismos asuntos.La información económica, política, deportiva, científica, etc. también va revestida de cultura, y en ésta parecen importar más la verosimilitud que la realidad misma, la posibilidad de creer en unaversión antes que en la verdad de ésta y, sobre todo, en manejar el llamado entretenimiento, que funciona como fortísima cortina de humo. La mayor parte de los motivos para ejercer un control recurrente de los contenidos masificados se ha centrado, primero, en la escritura oficial; luego, en las ideas propagadas que generó lainvención de la imprenta; más tarde, en los medios impresos y, en el último siglo, en los medios electrónicos de comunicación.Palabras clave: revistas culturales, cultura, periodismo.AbstractBased on a research study whose main objective consists in unveiling a model of culture in magazines de",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.19053/0121053x.1950",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.5076277.10",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.5076277.10",
+            "title": "UN MODELO INCOMPATIBLE CON LA CDPD",
+            "publicationDate": "2023-04-13",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El ingreso involuntario en el contexto de los derechos fundamentales de las personas con discapacidad.",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.5076277.10",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.21528/cbrn2009-058",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.21528/cbrn2009-058",
+            "title": "CONTROL DE VELOCIDAD CON CONPENSACIÓN DE DESLIZAMIENTO EN LAS RUEDAS DE UNA BASE HOLONÓMICA USANDO UN NEUROCRONTROLADOR BASADO EN EL MODELO NARMA-L2",
+            "publicationDate": "2016-12-05",
+            "workType": "proceedings-article",
+            "authors": [
+              "César A. Peña F.",
+              "Jés J. F. Cerqueira"
+            ],
+            "source": "Anais do 9. Congresso Brasileiro de Redes Neurais",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.21528/cbrn2009-058",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/888933663889",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888933663889",
+            "title": "Gráfico 1.28. Movilidad y emisiones de CO2 en las ciudades latinoamericanas, en comparación con el escenario base (2010-50)",
+            "publicationDate": "2018-02-16",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/888933663889",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El sistema mejora el log loss mostrado en 0.00893 nats.",
+        "searchedAt": "2026-12-09T22:54:55.826Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.32457/2050012728/9584202022",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.32457/2050012728/9584202022",
+            "title": "Practicar ejercicio mejora el sistema inmune en la adultez",
+            "publicationDate": "2020-01-26",
+            "workType": "report",
+            "authors": [
+              "Centro Comunicación de las Ciencias"
+            ],
+            "source": null,
+            "abstract": "¿Puede la actividad física mejorar el sistema inmunológico del adulto mayor? Es la pregunta que motivó a un grupo multidisciplinario de investigadores de la sede Talca de la Universidad Autónoma de Chile a realizar un estudio en personas de la tercera edad. A medida que envejecemos el número de linfocitos T -células fundamentales para la respuesta del cuerpo a las enfermedades- disminuye, al igual que aumenta la inflamación.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.32457/2050012728/9584202022",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.19083/tesis/625583",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.19083/tesis/625583",
+            "title": "Propuesta de mejora en el sistema de gestión de mantenimiento utilizando el RCM en el proceso de producción y extendido de asfalto",
+            "publicationDate": "2019-06-27",
+            "workType": "dissertation",
+            "authors": [
+              "Jaqueline Cormilluni Leandro"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.19083/tesis/625583",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.19083/tesis/625747",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.19083/tesis/625747",
+            "title": "Propuesta de mejora en el sistema productivo en una empresa de confecciones",
+            "publicationDate": "2019-07-03",
+            "workType": "dissertation",
+            "authors": [
+              "Claudia Pamela Rojas Villavicencio"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.19083/tesis/625747",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.6035/14103.2021.657418",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.6035/14103.2021.657418",
+            "title": "Oportunidades de mejora en la asistencia, derivación y el tratamiento de la paciente con osteoporosis posmenopáusica en el sistema sanitario español",
+            "publicationDate": "2021-06-04",
+            "workType": "dissertation",
+            "authors": [
+              "Laura Canals Ruiz"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.6035/14103.2021.657418",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvrzgxww.6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvrzgxww.6",
+            "title": "La eficiencia del Sistema Judicial español en el contexto europeo:",
+            "publicationDate": "2015-07-03",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Eficiencia y transparencia del sistema judicial español en el contexto europeo: Análisis comparativo y propuestas de mejora",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.2307/j.ctvrzgxww.6",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "EventGate reduce hasta un 80.5% el error de obsolescencia del temporizador.",
+        "searchedAt": "2026-12-09T22:55:02.364Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.4995/thesis/10251/31380",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/thesis/10251/31380",
+            "title": "El desarrollo del conocimiento constructivo militar: desde vitruvio hasta el Siglo XVII: Un estudio de los tratados de arquitectura militar.",
+            "publicationDate": "2015-09-15",
+            "workType": "dissertation",
+            "authors": [
+              "ALESSANDRO MRAKIC"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4995/thesis/10251/31380",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/3539284",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/3539284",
+            "title": "Literatura y Sociedad en América Latina (desde fines del XIX hasta el último tercio del XX): Un proyecto de Investigación",
+            "publicationDate": "1974-10",
+            "workType": "journal-article",
+            "authors": [
+              "Françoise Per̨us-Cueva",
+              "Francoise Perus-Cueva"
+            ],
+            "source": "Revista Mexicana de Sociología",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.2307/3539284",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31048/1852.4826.v9.n2.15892",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31048/1852.4826.v9.n2.15892",
+            "title": "La construcción de un espacio de frontera. Santiago del Estero, el Tucumán y el Chaco desde el prehispánico tardío hasta mediados del siglo XVIII",
+            "publicationDate": "2016-12-26",
+            "workType": "journal-article",
+            "authors": [
+              "Judith Farberman"
+            ],
+            "source": "Revista del Museo de Antropología",
+            "abstract": "El artículo se ocupa del proceso de fronterización del Salado en la larga duración. Se sostiene que en su tramo santiagueño dicho proceso fue tardío –no se registran ataques antes de 1685- y que en el largo paréntesis de relativa paz pudo intervenir la intermediación de los mataraes, un grupo tonocoté encomendado en los vecinos de Concepción del Bermejo y trasladado al Salado santiagueño en 1650. Por sus contactos con los indígenas de tierra adentro primero y su especialización como soldados étnicos posteriormente, el pueblo de indios de Matará funcionó como el núcleo del más importante dispositivo fronterizo de Santiago del Estero durante los siglos XVIII y XIX.",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.31048/1852.4826.v9.n2.15892",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.7764/tesisuc/arq/62826",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/tesisuc/arq/62826",
+            "title": "Permanencia y obsolescencia en el Observatorio Astronómico Cerro El Roble, intervenciones sobre un proyecto incompleto",
+            "publicationDate": "2023-03-29",
+            "workType": "dissertation",
+            "authors": [
+              "Catalina Quintana Vicuña"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/tesisuc/arq/62826",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv1s7chjn.7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv1s7chjn.7",
+            "title": "Cuerpo.",
+            "publicationDate": "2021-05-18",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El desencanto del Progreso. Para una crítica luddita de la tecnología",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv1s7chjn.7",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "f4c55d00de52f1383a59",
+    "slug": "analisis-de-eventgate-optimizacion-de-la-actualizacion-de-probabilidades",
+    "title": "Análisis de EventGate: Optimización de la actualización de probabilidades en superposiciones de esports",
+    "excerpt": "Un estudio propone un programador de actualización basado en eventos para mejorar la precisión y eficiencia computacional en la visualización de datos en vivo de Counter-Strike.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-09T22:57:17.054Z",
+    "tags": [
+      "biotecnologia",
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Problemática del muestreo de periodo fijo",
+        "paragraphs": [
+          "El trabajo identifica una ineficiencia en los sistemas actuales de superposición de esports, que utilizan la regla de última observación llevada hacia adelante (LOCF) entre llamadas al modelo. El uso de un muestreo de periodo fijo (polling) presenta un dilema: puede desperdiciar recursos computacionales mediante actualizaciones en momentos de juego inactivos o, por el contrario, mostrar probabilidades obsoletas tras eventos críticos como bajas o la colocación de una bomba. Esta falta de sincronía afecta la relevancia de la información presentada al espectador."
+        ]
+      },
+      {
+        "heading": "Arquitectura y mecanismos de EventGate",
+        "paragraphs": [
+          "Para resolver esto, se propone EventGate, un programador de actualización causal que mantiene el predictor fijo y activa actualizaciones solo ante cambios observados en el marcador. El enfoque combina el filtrado por eventos con un tiempo de espera de periodo de calma uniforme y un disparador basado en la salud acumulada del equipo. El estudio analiza un presupuesto de latencia donde este método supera al muestreo tradicional y propone técnicas de coalescencia para gestionar ráfagas de múltiples bajas, evitando así el sesgo de selección en el reloj de LOCF."
+        ]
+      },
+      {
+        "heading": "Evaluación empírica y rendimiento",
+        "paragraphs": [
+          "A través del análisis de más de 2.3 millones de estados de juego en Counter-Strike 2 y CS:GO, los autores reportan que EventGate reduce las llamadas al modelo en un 43.4% en comparación con un muestreo de 10 segundos. Asimismo, se observa una mejora en el log loss mostrado de 0.00893 nats y una reducción de hasta el 80.5% en el error de obsolescencia del temporizador. Estos resultados sugieren que el sistema alcanza la frontera de Pareto entre coste y precisión sin necesidad de implementar un modelo de cascada secundario."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "EventGate demuestra ser una alternativa eficiente al muestreo periódico en entornos de esports, logrando reducir significativamente el uso de cómputo y la obsolescencia de los datos. No obstante, su eficacia está supeditada al cumplimiento de presupuestos de latencia específicos y a la correcta detección de eventos en el marcador."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "EventGate: Event-Triggered Refresh Scheduling for Live Counter-Strike Round-Win Probability Displays",
+        "url": "https://arxiv.org/abs/2612.07298"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

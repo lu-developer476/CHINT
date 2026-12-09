@@ -1,0 +1,426 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "3e4b78dfc2f8a69f258d",
+  "createdAt": "2026-12-09T22:56:48.087Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.06844",
+    "publishedAt": "2026-12-07T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio presenta Predictive SaTE, un filtro de supervivencia de enlaces diseñado para redes de satélites de órbita baja (LEO). El sistema estima si los enlaces intersatelitales en un instante temporal permanecerán disponibles en el siguiente, eliminando enlaces de baja salud antes de la generación de rutas. Evaluado en una constelación tipo Starlink Shell-1 mediante simulación SGP4, el método aumentó la tasa media de satisfacción en 0.3001 respecto al baseline de snapshot. El clasificador alcanzó una precisión de 0.895, un recall de 0.851 y un F1 de 0.872 para enlaces que dejan de funcionar, capturando el 82.1% de la brecha entre el baseline y un oráculo.",
+    "research_questions": [
+      "¿Puede un filtro de supervivencia de enlaces mejorar la eficiencia del tráfico en redes LEO mediante la predicción de la disponibilidad de la topología?",
+      "¿Qué impacto tiene la eliminación de enlaces de baja salud en la tasa de satisfacción de la demanda en comparación con un enfoque basado únicamente en snapshots?",
+      "¿Cuál es la precisión y capacidad de recuperación del clasificador de supervivencia de enlaces para identificar enlaces que dejarán de estar disponibles?"
+    ],
+    "claims_to_verify": [
+      "Predictive SaTE aumenta la tasa media de satisfacción en 0.3001 sobre el baseline de snapshot.",
+      "El método captura el 82.1% de la brecha entre el baseline y el rendimiento de un oráculo.",
+      "El clasificador de supervivencia de enlaces logra una precisión de 0.895, un recall de 0.851 y un F1 de 0.872 para enlaces que mueren.",
+      "El uso de predicción de topología a corto plazo mejora la validez de las rutas bajo churn orbital simulado."
+    ],
+    "limitations": [
+      "Los resultados se basan en una simulación de una constelación tipo Starlink Shell-1, no en datos de red reales.",
+      "El estudio utiliza etiquetas derivadas de la geometría y un umbral de salud fijo.",
+      "La evaluación se limita a 100 snapshots separados por 120 segundos.",
+      "El texto de la evidencia está incompleto al final del abstract."
+    ],
+    "suggested_angle": "Evaluación de la eficacia de la predicción de supervivencia de enlaces para mitigar la obsolescencia de la topología en redes de satélites LEO.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-09T22:54:40.699Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "Predictive SaTE aumenta la tasa media de satisfacción en 0.3001 sobre el baseline de snapshot.",
+        "searchedAt": "2026-12-09T22:54:36.799Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.2307/jj.2322001.11",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.2322001.11",
+            "title": "LA LEGITIMIDAD DE LA INTERVENCIÓN PENAL EN EL DELITO DE CONDUCCIÓN CON UNA DETERMINADA TASA DE ALCOHOLEMIA",
+            "publicationDate": "2016-05-04",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La conducción con una determinada tasa de alcohol",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.2307/jj.2322001.11",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.54676/ofmq2457",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.54676/ofmq2457",
+            "title": "Tablero de control para el ODS 4: informe sobre el progreso hacia los puntos de referencia nacionales: foco en la tasa de niños fuera de la escuela",
+            "publicationDate": "2025",
+            "workType": "monograph",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.54676/ofmq2457",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35537/10915/59570",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/59570",
+            "title": "Satisfacción del usuario en el ámbito del sector público",
+            "publicationDate": "2019-09-02",
+            "workType": "dissertation",
+            "authors": [
+              "Leandro Rocca"
+            ],
+            "source": null,
+            "abstract": "El trabajo se basó en la investigación y el análisis del nivel de satisfacción de los usuarios del servicio brindado por el Departamento de Obras Particulares de la Municipalidad de Berisso. Para tal fin se utilizó el modelo Servqual (SERVice QUALity), que consiste en un cuestionario de preguntas estandarizadas. Esta metodología indaga acerca de cinco dimensiones: Elementos tangibles, Confiabilidad del servicio, Capacidad de respuesta, Seguridad y Empatía. A partir de los resultados de las encuestas realizadas se determinó el nivel de satisfacción de los usuarios para cada una de las dimensiones y para el servicio en general. También se realizó una comparación con el mismo servicio ofrecido por la Municipalidad de La Plata, para contar con un punto de referencia que permita enriquecer la información brindada por la evaluación realizada.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/59570",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.22267/rtend.171801.62",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22267/rtend.171801.62",
+            "title": "El comportamiento del precio del petróleo y la volatilidad en la tasa de cambio: análisis de impacto de las variaciones del WTI y de la tasa de interés referencia sobre la tasa de cambio nominal en Colombia, periodo 2013-2015",
+            "publicationDate": "2017-02-16",
+            "workType": "journal-article",
+            "authors": [
+              "Marcelo Meneses Rivera",
+              "Jessica Stephany Toro",
+              "Julio Cesár Riascos"
+            ],
+            "source": "Tendencias",
+            "abstract": "El objetivo de esta investigación reside en relacionar la tasa de interés de referencia, las cotizaciones del precio del petróleo y la tasa de cambio nominal, para determinar en qué medida cada una de estas variables exógenas afectan la tasa de cambio. La metodología utilizada para tal propósito consiste en esgrimir la teoría planteada por Mauricio Cárdenas (Introducción a la Economía Colombiana, 2013) y la implementación del modelo Mundell-Fleming. El análisis se hace mediante la implementación de modelos de regresión por Mínimos Cuadrados Ordinarios, GARCH, EGARCH y VAR. El estudio advierte que la tasa de cambio se vio afectada por elementos como: la cotización más baja del WTI, el desplome de las principales bolsas de valores del mundo, la decisión del Banco Central de Estados Unidos de mantener su tasa de interés de referencia y la devaluación de la moneda china, Yuan. El estudio concluye que los precios del crudo y la tasa de cambio están relacionados de manera negativa (tal y como lo sugieren AUTORES), por lo que una desvalorización en los precios del petróleo conduce a una depreciación del peso. De manera análoga, la tasa de interés de referencia está relacionada de manera i",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22267/rtend.171801.62",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15332/tg.mae.2020.0728",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15332/tg.mae.2020.0728",
+            "title": "Efecto de la inflación importada proveniente de los Estados Unidos sobre la tasa de cambio real en Colombia durante el período 1999 – 2014 aplicación de un modelo VAR sobre el caso colombiano",
+            "publicationDate": "2014",
+            "workType": "monograph",
+            "authors": [
+              "Paola Helena Bautista Valencia"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15332/tg.mae.2020.0728",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El método captura el 82.1% de la brecha entre el baseline y el rendimiento de un oráculo.",
+        "searchedAt": "2026-12-09T22:54:37.614Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.1787/24eee9c0-es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/24eee9c0-es",
+            "title": "¿Las estrategias de aprendizaje pueden reducir la brecha en el rendimiento entre los estudiantes favorecidos y desfavorecidos?",
+            "publicationDate": "2013-06-01",
+            "workType": "report",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/24eee9c0-es",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.7203/puv-oa-9788491338383",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7203/puv-oa-9788491338383",
+            "title": "Implicaciones del liderazgo femenino en la relación sostenible entre el bienestar y el rendimiento laboral. Un enfoque de género",
+            "publicationDate": "2025-11-12",
+            "workType": "edited-book",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7203/puv-oa-9788491338383",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.47197/retos.v0i32.56072",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.47197/retos.v0i32.56072",
+            "title": "Application of motion capture technology for sport performance analysis (El uso de la tecnología de captura de movimiento para el análisis del rendimiento deportivo)",
+            "publicationDate": "2017-07-01",
+            "workType": "journal-article",
+            "authors": [
+              "Basilio Pueo",
+              "Jose Manuel Jimenez-Olmedo"
+            ],
+            "source": "Retos",
+            "abstract": "In sport performance, motion capture aims at tracking and recording athletes’ human motion in real time to analyze physical condition, athletic performance, technical expertise and injury mechanism, prevention and rehabilitation. The aim of this paper is to systematically review the latest developments of motion capture systems for the analysis of sport performance. To that end, selected keywords were searched on studies published in the last four years in the electronic databases ISI Web of Knowledge, Scopus, PubMed and SPORTDiscus, which resulted in 892 potential records. After duplicate removal and screening of the remaining records, 81 journal papers were retained for inclusion in this review, distributed as 53 records for optical systems, 15 records for non-optical systems and 13 records for markerless systems. Resultant records were screened to distribute them according to the following analysis categories: biomechanical motion analysis, validation of new systems and performance enhancement. Although optical systems are regarded as golden standard with accurate results, the cost of equipment and time needed to capture and postprocess data have led researchers to test other te",
+            "citedByCount": 59,
+            "url": "https://doi.org/10.47197/retos.v0i32.56072",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvjhzppn.7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvjhzppn.7",
+            "title": "La estrategia como método",
+            "publicationDate": "2014-11-03",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El conocimiento de lo social",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctvjhzppn.7",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.53693/erppa/3.1.9",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.53693/erppa/3.1.9",
+            "title": "EL RECORRIDO DE LA MEMORIA. ENTRE EL PROBLEMA Y EL MÉTODO",
+            "publicationDate": "2022-07-14",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "REVISTA EQUINOCCIO",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.53693/erppa/3.1.9",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El clasificador de supervivencia de enlaces logra una precisión de 0.895, un recall de 0.851 y un F1 de 0.872 para enlaces que mueren.",
+        "searchedAt": "2026-12-09T22:54:39.307Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.7764/tesisuc/ing/2872",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/tesisuc/ing/2872",
+            "title": "Metodología para el desarrollo de un clasificador de múltiples vistas de radiografías : aplicación para la búsqueda de armas pequeñas dentro de equipajes",
+            "publicationDate": "2023-03-14",
+            "workType": "dissertation",
+            "authors": [
+              "Germán Mondragón González"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/tesisuc/ing/2872",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.0k225b79r",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.0k225b79r",
+            "title": "Estudio teórico de un nuevo mecanismo para la adición del radical nitrato a enlaces dobles",
+            "publicationDate": "2024-10-11",
+            "workType": "dissertation",
+            "authors": [
+              "Ana Rocío Cartas Rosado"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.0k225b79r",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.37811/cli_w1219",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.37811/cli_w1219",
+            "title": "Gestión de riesgos de modelo: Un enfoque desde la regresión bayesiana con enlaces asimétricos para la predicción de la morosidad crediticia",
+            "publicationDate": "2025-05-24",
+            "workType": "edited-book",
+            "authors": [
+              "Richard Fernando Fernández Vásquez",
+              "Solange Lesly Basualdo Najera"
+            ],
+            "source": null,
+            "abstract": "En el dinámico entorno financiero, uno de los mayores desafíos a los que se enfrentan las entidades bancarias es la adecuada gestión de riesgos de modelos con modelos estadísticos para la predicción de la morosidad crediticia. En particular, la morosidad de los clientes se ha convertido en un fenómeno recurrente que impacta directamente en la rentabilidad y estabilidad de las instituciones. Identificar de manera oportuna a los clientes con mayor propensión a incumplir sus obligaciones de pago no solo permite una mejor asignación de recursos, sino también la implementación de estrategias preventivas más efectivas, tomar decisiones informadas y cumplir con la regulación de la gestión de riesgos de modelo. Este libro se presenta como una contribución rigurosa y aplicada al campo de la gestión del riesgo, enfocándose en el uso de modelos estadísticos avanzados para la clasificación de clientes morosos. Específicamente, se analiza la efectividad de los modelos de regresión binaria bayesiana con enlaces asimétricos —cloglog, power logit y scobit— en la predicción de la morosidad crediticia en una Entidad Bancaria. A través de un enfoque comparativo y basado en evidencia empírica, se demu",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.37811/cli_w1219",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35376/10324/85188",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35376/10324/85188",
+            "title": "Reactividad de enlaces éster en agua subcrítica y supercrítica para el desarrollo avanzado de procesos y productos",
+            "publicationDate": "2026-07-03",
+            "workType": "dissertation",
+            "authors": [
+              "Enkeledo Menalla"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35376/10324/85188",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.55847/b6be3616",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.55847/b6be3616",
+            "title": "Ter de V / Ter que V",
+            "publicationDate": "2026-05-18",
+            "workType": "journal-article",
+            "authors": [
+              "Odete Pereira da Silva Menon"
+            ],
+            "source": "Enlaces",
+            "abstract": "The study deals with the differences between the EP (Portuguese European) and the BP (Brazilian Portuguese), in the use of [ter de V] and [ter que V] for the expression of the modality of injunction, of obligation to do something. In BP, both forms are used as two variants of the same variable. In EP, the two forms have (yet) distinctive meanings, because of linguistic tradition: ter que fazer corresponds to ter o que fazer, with a different meaning from [ter de V]. However, this situation seems to be changing: there are already occurrences of [ter que V] in written texts. So one wonders: the construction [ter que =o que V] would have become opaque in the EP? This would be the basic condition (one obsolete form gives way to another to settle in the language) to be used in the EP with the same referential value, constituting a sociolinguistic variable. And, as such, they also co-operate with other expressions of this type of modality, with the verbs precisar (to need to), dever (to have to). To illustrate this , a comparison will be made between two translations (EP and BP) of Dan Brown's Inferno because, as they constitute the same text, they allow a privileged contrast between the",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.55847/b6be3616",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "3e4b78dfc2f8a69f258d",
+    "slug": "analisis-de-predictive-sate-filtrado-de-supervivencia-de-enlaces-en-rede",
+    "title": "Análisis de Predictive SaTE: Filtrado de supervivencia de enlaces en redes LEO",
+    "excerpt": "Un nuevo enfoque de filtrado predictivo busca mitigar la obsolescencia de la información topológica en constelaciones de satélites de órbita baja mediante la estimación de la disponibilidad de enlaces intersatelitales.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-09T22:57:17.054Z",
+    "tags": [
+      "biotecnologia",
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "El problema de la topología obsoleta en redes LEO",
+        "paragraphs": [
+          "La ingeniería de tráfico en redes de satélites de órbita baja (LEO) enfrenta el desafío de operar con información topológica que puede quedar desactualizada antes de que se aplique una decisión de enrutamiento. El trabajo propone Predictive SaTE como una solución para este desfase temporal. Este método funciona mediante un filtro de supervivencia de enlaces que estima la disponibilidad de cada conexión intersatelital en un instante $G_t$ respecto al siguiente estado $G_{t+1}$, eliminando los bordes de baja salud antes de la fase de generación de rutas candidatas."
+        ]
+      },
+      {
+        "heading": "Metodología de evaluación y aislamiento de variables",
+        "paragraphs": [
+          "Para evaluar el diseño, los autores utilizaron una simulación de una constelación tipo Starlink Shell-1 generada mediante propagación SGP4, compuesta por 100 instantáneas con intervalos de 120 segundos. Un aspecto metodológico relevante es que el resolvedor de ingeniería de tráfico se mantuvo sin cambios, lo que permite aislar el efecto de la capacidad predictiva del algoritmo de asignación. La simulación incluyó asignaciones de gateway variables en el tiempo, demandas de pares de ciudades con distribución de Pareto y cinco semillas de tráfico distintas."
+        ]
+      },
+      {
+        "heading": "Resultados de la simulación y métricas de desempeño",
+        "paragraphs": [
+          "En el entorno simulado, el filtrado predictivo incrementó la tasa media de satisfacción en 0.3001 en comparación con el baseline de snapshot, capturando el 82.1% de la brecha existente entre dicho baseline y un modelo oráculo. El clasificador de supervivencia de enlaces reportó una precisión de 0.895, un recall de 0.851 y un F1 de 0.872 para la identificación de enlaces que dejan de funcionar. Estos datos sugieren que la predicción de la topología a corto plazo puede mejorar la validez de las rutas bajo condiciones de rotación orbital simulada."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "Predictive SaTE demuestra capacidad para mejorar la satisfacción de tráfico en redes LEO mediante la predicción de la disponibilidad de enlaces. No obstante, los resultados se basan en un entorno de simulación con etiquetas derivadas de la geometría y un umbral de salud fijo, lo que delimita el alcance de las conclusiones actuales."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Predictive SaTE: Predicting Link Survival for Traffic Engineering in Dynamic LEO Satellite Networks",
+        "url": "https://arxiv.org/abs/2612.06844"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
