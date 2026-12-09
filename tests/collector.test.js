@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { normalizeUrl, cleanText, inferCategory, candidateFromRss, candidateFromOpenAlex, reconstructAbstract, scoreCandidate, selectFieldBatch, selectFieldsWithRetries, pruneUnretainedProcessed, pruneFutureCandidates, includePriorityEditorialFields } = require('../scripts/collect-news');
+const { normalizeUrl, cleanText, inferCategory, candidateFromRss, candidateFromOpenAlex, reconstructAbstract, scoreCandidate, selectFieldBatch, selectFieldsWithRetries, pruneUnretainedProcessed, pruneFutureCandidates, includePriorityEditorialFields, selectDiverseCandidates, releaseRecentOverflow } = require('../scripts/collect-news');
 
 test('normalizes tracking parameters and URL fragments', () => {
   assert.equal(normalizeUrl('https://Example.org/article?utm_source=newsletter&id=42#section'), 'https://example.org/article?id=42');
@@ -184,4 +184,36 @@ test('prioritizes multiple underrepresented OpenAlex fields without duplicates',
   const selected = includePriorityEditorialFields(fields, [fields[4]]);
   assert.deepEqual(selected.map(field => field.id), ['F5', 'F1', 'F2', 'F3', 'F4']);
   assert.deepEqual(includePriorityEditorialFields(fields, selected).map(field => field.id), selected.map(field => field.id));
+});
+
+
+test('accepts RSS research within the configured 30-day discovery window', () => {
+  const now = new Date('2026-12-30T12:00:00.000Z');
+  const source = { id: 'test', name: 'Test feed', type: 'scientific', topics: ['ciencia'] };
+  const recent = candidateFromRss({ title: 'Research from three weeks ago', link: 'https://example.org/recent', pubDate: 'Tue, 09 Dec 2026 12:00:00 GMT' }, source, now);
+  const stale = candidateFromRss({ title: 'Research from two months ago', link: 'https://example.org/stale', pubDate: 'Thu, 01 Oct 2026 12:00:00 GMT' }, source, now);
+  assert.ok(recent);
+  assert.equal(stale, null);
+});
+
+test('caps each category before applying the global inbox limit', () => {
+  const candidates = [
+    ...Array.from({ length: 8 }, (_, i) => ({ id: 'ai-' + i, category: 'inteligencia-artificial', priorityScore: 100 - i })),
+    ...Array.from({ length: 5 }, (_, i) => ({ id: 'nature-' + i, category: 'naturaleza', priorityScore: 50 - i })),
+    ...Array.from({ length: 4 }, (_, i) => ({ id: 'science-' + i, category: 'ciencia', priorityScore: 40 - i }))
+  ];
+  const selected = selectDiverseCandidates(candidates, 20, 3);
+  assert.equal(selected.filter(item => item.category === 'inteligencia-artificial').length, 3);
+  assert.equal(selected.filter(item => item.category === 'naturaleza').length, 3);
+  assert.equal(selected.filter(item => item.category === 'ciencia').length, 3);
+});
+
+test('releases recent overflow IDs so rolling feeds can restore them to the balanced inbox', () => {
+  const processed = {
+    retained: { firstSeenAt: '2026-12-29T00:00:00.000Z' },
+    recentOverflow: { firstSeenAt: '2026-12-29T00:00:00.000Z' },
+    oldOverflow: { firstSeenAt: '2026-10-01T00:00:00.000Z' }
+  };
+  releaseRecentOverflow(processed, new Set(['retained']), new Date('2026-12-30T00:00:00.000Z'), 30);
+  assert.deepEqual(Object.keys(processed).sort(), ['oldOverflow', 'retained']);
 });
