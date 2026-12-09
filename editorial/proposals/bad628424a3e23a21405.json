@@ -1,0 +1,598 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "bad628424a3e23a21405",
+  "createdAt": "2026-12-09T20:24:16.642Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.06384",
+    "publishedAt": "2026-12-07T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El artículo presenta JASCO (Judging with Adaptive Selective Cascades Online), un marco de trabajo de bucle cerrado diseñado para controlar las tasas de error de los modelos de lenguaje grandes (LLMs) cuando actúan como jueces en entornos en línea. A diferencia de los métodos de juicio selectivo tradicionales que requieren datos de calibración previos al despliegue, JASCO integra la calibración de confianza en línea, el cascado adaptativo bajo un presupuesto de error compartido y la retroalimentación humana selectiva. Los resultados empíricos en PPE, RM-Bench y RewardBench 2 demuestran que JASCO mantiene tasas de error por debajo del 5% con una cobertura del 83.5% al 94.2%, superando al cascado de umbral fijo.",
+    "research_questions": [
+      "¿Cómo puede controlarse la tasa de error de los LLMs en entornos de juicio en línea sin datos de calibración previos al despliegue?",
+      "¿Es posible implementar un sistema de cascada adaptativo que opere bajo un presupuesto de error compartido?",
+      "¿Qué tan efectivo es el marco JASCO en comparación con los métodos de calibración offline en términos de la relación error-cobertura?"
+    ],
+    "claims_to_verify": [
+      "JASCO permite el control de errores en línea sin necesidad de datos de calibración previos al despliegue.",
+      "El marco establece un límite de error asintótico condicional para la cascada completa.",
+      "JASCO logra tasas de error inferiores al 5% con una cobertura de entre el 83.5% y el 94.2% en los benchmarks evaluados.",
+      "El rendimiento de JASCO es superior al de los métodos de cascada con umbral fijo.",
+      "JASCO ofrece compromisos de error-cobertura competitivos frente a métodos calibrados offline."
+    ],
+    "limitations": [
+      "La evidencia se limita a los resultados obtenidos en los benchmarks PPE, RM-Bench y RewardBench 2.",
+      "El estudio se centra en el control de errores mediante un presupuesto de error compartido, pero no detalla la eficiencia computacional del proceso de cascada.",
+      "No se especifica la escala de los modelos LLM utilizados para la validación."
+    ],
+    "suggested_angle": "Evaluación de la eficacia de JASCO como solución para la fiabilidad de los LLMs en tareas de juicio autónomo sin preparación previa de datos.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-08T18:03:11.932Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "JASCO permite el control de errores en línea sin necesidad de datos de calibración previos al despliegue.",
+        "searchedAt": "2026-12-08T18:01:36.617Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2755373300",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2755373300",
+            "doi": null,
+            "title": "Desarrollo de sensores para la monitorización en tiempo real de la fermentación del vino",
+            "publicationDate": "2017-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Francisco J. Segura Márquez"
+            ],
+            "source": "RUIdeRA - Institutional University Repository (University of Castilla-La Mancha)",
+            "abstract": "El vino sólo puede ser obtenido mediante fermentación alcohólica del mosto de uva, siendo esta etapa la más importante de la vinificación. Durante este proceso tienen lugar multitud de transformaciones, las cuales juegan un papel crucial en la calidad del vino. En vinos tintos, al mismo tiempo que la fermentación también tiene lugar la maceración, proceso en el que los componentes nobles de las uvas son extraídos para obtener vinos de mayor calidad y tipicidad. Por tanto, la fermentación alcohólica debe ser meticulosamente supervisada midiendo la cantidad de azúcar consumido, etanol formado, dióxido de carbono liberado o evolución de la población microbiana en cada uno de los depósitos de la bodega para anticiparse a su evolución y actuar rápidamente si fuera necesario. Sin embargo, la determinación de cualquiera de estos parámetros es de gran dificultad o conlleva técnicas tediosas que resultan poco prácticas para el seguimiento de la fermentación alcohólica en una bodega. Tradicionalmente, se ha utilizado la densidad dado que su determinación además de simple y rápida, es una medida aproximada de los componentes principales del mosto fermentando. No obstante, el elevado número de",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2755373300",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2766405320",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2766405320",
+            "doi": null,
+            "title": "Empleo de polielectrolitos inteligentes para desarrollar matrices insolubles con capacidad bioseparativa de enzimas de importancia biotecnológica",
+            "publicationDate": "2016-03-23",
+            "workType": "dissertation",
+            "authors": [
+              "Nadia Woitovich Valetti"
+            ],
+            "source": "Americanae (AECID Library)",
+            "abstract": "Con los avances de la ciencia moderna, principalmente en el campo de la biotecnología, la obtención de enzimas para uso industrial ha creado la necesidad de desarrollar nuevas metodologías para la purificación de las mismas. Los métodos de escalado clásicos para la purificación de enzimas emplean precipitación con sales o solventes. Dichas técnicas producen gran cantidad de residuos que muchas veces son difíciles de reciclar, incrementando los costos del proceso. Los nuevos protocolos deben reunir una serie de condiciones: ser económicos, con el mínimo de operaciones unitarias y, especialmente, ser amigables con el medio ambiente. En general, la macromolécula de interés se encuentra diluida en un sistema complejo junto con otras macromoléculas y, en algunos casos, otros componentes celulares. Uno de los principales desafíos del área de la biotecnología denominada bioseparación es encontrar nuevas metodologías con capacidad de separar y purificar la macromolécula de interés del resto de componentes no deseados. El proceso de bioseparación de proteínas se refiere a la separación y purificación de una proteína a partir de un producto complejo de diversas procedencias como puede ser an",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2766405320",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1710625273",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1710625273",
+            "doi": null,
+            "title": "Quiralidad en Estructuras Supramoleculares: Espectroscopías de Dicroísmo Circular (ECD, VCD y ROA)",
+            "publicationDate": "2014-09-23",
+            "workType": "dissertation",
+            "authors": [
+              "Belén Nieto‐Ortega"
+            ],
+            "source": "Repositorio Institucional de la Universidad de Málaga (University of Málaga)",
+            "abstract": "El término quiral procede de la palabra griega Kheir (χείρ) cuya traducción al castellano es mano. En la actualidad usamos la palabra quiral para definir aquellos objetos que, como la mano derecha y la mano izquierda, no son superponibles a su imagen especular. La utilización de la palabra quiralidad en el mundo molecular se la debemos a Lord Kelvin, (1824-1907) que la introdujo en 1884:“Llamo a cualquier figura geométrica, o grupo de puntos, quirales, y digo que tiene quiralidad, si su imagen en un espejo plano, diseñado idealmente, no puede coincidir consigo mismo.\" Hasta finales del siglo pasado el interés de las moléculas quirales se centraba en la industria y en investigaciones farmacológicas. En la actualidad otros campos de investigación, como la electrónica orgánica, tratan de aprovechar los beneficios estructurales y ópticos que pueden presentar los materiales quirales. Las propiedades de un material molecular dependen tanto de la naturaleza de sus constituyentes como de las interacciones entre ellos. La presencia de quiralidad en las moléculas orgánicas puede mejorar ambas características. Por un lado aporta una nueva propiedad al material, haciéndolo más selectivo (recon",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W1710625273",
+            "primaryField": "Chemistry"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3034864891",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3034864891",
+            "doi": null,
+            "title": "Caracterización de los aspectos evolutivos, bioquímicos y regulatorios del metabolismo del almidón",
+            "publicationDate": "2018-03-28",
+            "workType": "dissertation",
+            "authors": [
+              "Nicolás Hedín"
+            ],
+            "source": "Conicet",
+            "abstract": "El almidón es la principal forma de reserva de carbono en plantas superiores y constituye el polisacárido de mayor importancia en la dieta humana. Este polímero está formado por dos componentes mayoritarios: amilosa, que está compuesta predominantemente por cadenas lineales de glucosa con uniones α-1,4; y amilopectina, un α-1,4 glucano con ramificaciones en α-1,6. A través de la formación de los gránulos insolubles semicristalinos de almidón, las células logran mantener al mínimo el efecto osmótico que causaría esta gran cantidad de residuos de glucosa por separado. El complejo ordenamiento a nivel molecular de estas estructuras involucra a una gran cantidad de enzimas asociadas a la síntesis del almidón. Entre ellas encontramos las almidón sintasas (SS, EC 2.4.1.21) tanto solubles como unidas a gránulo, las enzimas ramificantes (BE, EC 2.4.1.18) involucradas en la generación de los enlaces α-1,6, y las enzimas deramificantes (DBE, EC 3.2.1.68) responsable de la escisión de ramificaciones ubicadas en posiciones no compatibles con la estructura altamente ordenada del gránulo. Si bien los mecanismos exactos de inicio de síntesis del gránulo no fueron dilucidados hasta el momento, se ",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W3034864891",
+            "primaryField": "Nursing"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1496935885",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1496935885",
+            "doi": null,
+            "title": "Diseño y caracterización de proteínas quiméricas para el estudio del reconocimiento molecular entre ligandos peptídicos y dominios SH3",
+            "publicationDate": "2011-04-13",
+            "workType": "dissertation",
+            "authors": [
+              "Adela María Candel Ramón"
+            ],
+            "source": "Institutional Repository of the University of Granada (University of Granada)",
+            "abstract": "De forma general, el trabajo presentado en esta Tesis tenia como objetivo fundamental el diseno de proteinas quimericas que integraran en una unica cadena polipeptidica la secuencia de un dominio SH3 y la de un ligando peptidico y que reprodujeran en su estructura terciaria las interacciones tipicas entre los dominios SH3 y sus ligandos ricos en prolina. Este objetivo se consiguio mediante la fusion del permutante circular S19P20s y el decapeptido p41 a traves de una secuencia de conexion de tres residuos, obteniendose una proteina quimerica denominada SPCp41. Se caracterizo su estructura a alta resolucion, su estabilidad termica, la termodinamica de las interacciones intramoleculares SH3: ligando en su seno, asi como su mecanismo de plegamiento, utilizando un conjunto de tecnicas como la resonancia magnetica nuclear (RMN), la calorimetria diferencial de barrido (CDB), el dicroismo circular (DC) y la espectroscopia de fluorescencia y tecnicas cineticas de flujo detenido. De forma mas detallada el trabajo se resume en: i) Se clonaron y purificaron un conjunto de proteinas quimericas mediante la fusion entre el permutante circular S19P20s del dominio Spc-SH3 y la secuencia peptidica ",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W1496935885",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "crossref:10.4067/s0718-07642010000500012",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4067/s0718-07642010000500012",
+            "title": "Parámetros de Transferencia de Materia en el Secado de Frutas, sin Necesidad de Datos de Disminución de Volumen",
+            "publicationDate": "2010",
+            "workType": "journal-article",
+            "authors": [
+              "Sebastião R Ferreira",
+              "Antônio R. S Costa"
+            ],
+            "source": "Información tecnológica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4067/s0718-07642010000500012",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.1031",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.1031",
+            "title": "Estudio comparativo de métodos híbridos de control errores en la transmisión de datos",
+            "publicationDate": "2022-10-10",
+            "workType": "dissertation",
+            "authors": [
+              "José María Hernando Rábanos"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.1031",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.56219/lneaimaginaria.v3i24.5822",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.56219/lneaimaginaria.v3i24.5822",
+            "title": "EL ROL DEL PADRE DE FAMILIA EN CONTEXTOS EDUCATIVOS RURALES FRENTE AL COSTO DE VIDA ELEVADO Y LA NECESIDAD DE ASEGURAR EL MÍNIMO VITAL",
+            "publicationDate": "2026-07-10",
+            "workType": "journal-article",
+            "authors": [
+              "Angie Liceth Salinas"
+            ],
+            "source": "LÍNEA IMAGINARIA",
+            "abstract": "Este estudio examina el papel del padre de familia en contextos rurales, especialmente en relación con el costo de vida elevado y la necesidad de garantizar el mínimo vital para sus familias. Utilizando un enfoque cualitativo, se exploran las estrategias adoptadas por los padres rurales para gestionar los recursos limitados y afrontar las dificultades económicas diarias. El estudio revela que, en un entorno marcado por la escasez de empleo formal, el alto costo de bienes y servicios esenciales, y la falta de infraestructura adecuada, los padres se ven obligados a implementar soluciones creativas y adaptativas. Sin embargo, las barreras estructurales, como el acceso limitado a servicios básicos, continúan siendo un obstáculo significativo. A través de un análisis exhaustivo de las dinámicas familiares, este trabajo destaca cómo los padres equilibran las expectativas sociales sobre su rol de proveedor con las tensiones emocionales generadas por las dificultades económicas. En cuanto a las conclusiones, se subraya la necesidad urgente de políticas públicas que promuevan el acceso a recursos esenciales y fortalezcan las redes de apoyo en las zonas rurales. Además, se proponen recomenda",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.56219/lneaimaginaria.v3i24.5822",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26640/cecoldo.dataset_00447",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26640/cecoldo.dataset_00447",
+            "title": "Conjunto de datos oceanográficos recopilados durante el levantamiento de línea base biológica portuaria en la Bahía de Cartagena, Colombia. 2009 - 2010",
+            "publicationDate": "2023-10-10",
+            "workType": "database",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26640/cecoldo.dataset_00447",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.12795/magazin.2017.i05",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.12795/magazin.2017.i05",
+            "title": "EL USO DE LA REALIDAD AUMENTADA EN ANL (ASIGNATURAS NO LINGÜÍSTICAS): ¿CÓMO DIDACTIZAR EL SISTEMA SOLAR EN ALEMÁN SIN CONOCIMIENTOS PREVIOS?.",
+            "publicationDate": "2017",
+            "workType": "journal-article",
+            "authors": [
+              "Jesús Martín Cardoso"
+            ],
+            "source": "mAGAzin Revista intercultural e interdisciplinar",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.12795/magazin.2017.i05",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El marco establece un límite de error asintótico condicional para la cascada completa.",
+        "searchedAt": "2026-12-08T18:02:35.074Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1523654976",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1523654976",
+            "doi": null,
+            "title": "Estructura multifractal y aplicaciones de las fluctuaciones en cascadas atmosféricas producidas por rayos cósmicos",
+            "publicationDate": "2011-10-20",
+            "workType": "dissertation",
+            "authors": [
+              "Eduardo Faleiro Usanos"
+            ],
+            "source": "Library Open Repository (Universidad Complutense Madrid)",
+            "abstract": "En este trabajo se realiza un análisis de las fluctuaciones en la distribución de partículas secundarias producidas por radiación cósmica en su interacción con la atmósfera terrestre. Se muestra que las fluctuaciones se componen de un ruido de tipo 1/f, que posee propiedades multifractales, superpuesto a un ruido sin correlación o blanco. La eliminación de la componente no correlacionada de las fluctuaciones, sirve de base para el diseño de un método para distinguir entre los distintos tipos de rayos cósmicos que interaccionan con la atmósfera",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W1523654976",
+            "primaryField": "Physics and Astronomy"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2777136005",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2777136005",
+            "doi": null,
+            "title": "La crónica del periodista especializado en ciclismo: el caso de Carlos Arribas para El País en el Tour de Francia",
+            "publicationDate": "2017-10-16",
+            "workType": "dissertation",
+            "authors": [
+              "Mario Becedas Baeza"
+            ],
+            "source": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+            "abstract": "Esta tesis doctoral gira en torno al género periodístico de la crónica y su adecuación al uso concreto que se hace de ella en un ámbito profesional real, como el del periodista especializado en ciclismo. Ante esa tesitura, nunca abordada en exclusiva en un trabajo académico, se han elegido como objeto de estudio las crónicas del periodista Carlos Arribas, publicadas en un medio escrito generalista como el diario El País. Para proceder al estudio de todas las claves teóricas de la crónica deportiva a través de este caso particular, se ha decidido ir a la muestra más representativa, que era el Tour de Francia. Esta carrera, la más importante del calendario ciclista internacional, era un evento mediático de una magnitud suficiente como para servir de ejemplo en este proceso. Elegido este ámbito, se optó por escoger como muestra el último Tour disponible en el momento central de la investigación. Por tanto, el corpus a analizar lo formarán las veintiuna crónicas de la edición de 2016. Acotado este perímetro de trabajo, lo fundamental era identificar en él todos aquellos parámetros teóricos que tanto los diferentes autores académicos sobre periodismo español como el libro de estilo del ",
+            "citedByCount": 3,
+            "url": "https://openalex.org/W2777136005",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W168706315",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W168706315",
+            "doi": null,
+            "title": "Integración de técnicas de análisis y clasificación de datos mediante un sistema basado en el conocimiento para el diagnóstico de patologías cerebrales y dislexias",
+            "publicationDate": "2001-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "José Francisco Sigut Saavedra"
+            ],
+            "source": "RIULL (Universidad de La Laguna)",
+            "abstract": "Se desarrollan una serie de herramientas de análisis y clasificación de datos que automatizan el proceso de diagnóstico. Estas herramientas se han integrado conjutamente, mediante un Sistema Basado en el conocimiento, diseñado siguiendo la metodología CommonKADS e implementado a través de una serie de librerías en lenguaje CLIPS. El proceso de diagnóstico se ha contemplado como un proceso de diseño de clasificadores, que dependiendo de los datos disponibles y del conocimiento experto introducido en el sistema, propone el clasificador o clasificadores más adecuados, atendiendo a unos criterios preestablecidos. Especial atención se ha dedicado al estudio de la normalidad de un conjunto de datos. Se han propuesto dos enfoques alternativos al clásico, basado encontrastes de significación con una sola hipótesis. El primero de los enfoques consistió en utilizar una red neuronal para combinar diferentes estadísticos, usados habitualmente en la determinación de la normalida. En la segunda aproximación al problema, se utilizó Teoría de las Grandes Desviaciones para seleccionar un conjunto reducido de distribuciones alternativas a la normalidad que permitieron diseñar un test informativo y e",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W168706315",
+            "primaryField": "Health Professions"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7131110462",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7131110462",
+            "doi": "https://doi.org/10.5281/zenodo.18740917",
+            "title": "Precisión Relativista vs. Riesgo Existencial: Análisis de Prioridades en la Inversión Científica para la Supervivencia Planetaria",
+            "publicationDate": "2026-02-23",
+            "workType": "article",
+            "authors": [
+              "Alejandro Diaz Aldana",
+              "Raquel Esther Diaz Luna",
+              "David Felipe Diaz Luna"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "Este trabajo presenta un análisis comparativo exhaustivo entre teorías científicas y propuestas tecnológicas que contribuyen genuinamente a la supervivencia humana, frente a aquellas que ofrecen un valor mínimo para mitigar el riesgo de extinción. Mediante el examen sistemático de la colonización fuera de la Tierra — particularmente los programas de Marte y la Luna — se demuestran barreras físicas, logísticas, psicológicas y económicas fundamentales que los hacen inadecuados como estrategias de seguro civilizatorio. Se contrasta con el Proyecto A.D.A. (Arquitectura de Supervivencia), un sistema integral de infraestructura protegida en la Tierra capaz de proporcionar inmunidad frente a más de 280 amenazas de extinción catalogadas. El análisis incluye comparaciones costo-beneficio que muestran una ventaja económica de 138 a 750 veces a favor de la protección terrestre, y proyecciones que demuestran que el 30–40% de la humanidad podría estar protegida en 100 años. Este no es un documento confrontacional — es una invitación para que la humanidad se una en torno a una estrategia de supervivencia práctica, lógica y alcanzable para las generaciones actuales y futuras. Es muy importante en",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.18740917",
+            "primaryField": "Physics and Astronomy"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7225983931",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7225983931",
+            "doi": "https://doi.org/10.5281/zenodo.24182095",
+            "title": "Atom (SUSE) Sistema Universal — Volumen 6 P vs NP El Atractor de la Complejidad Computacional",
+            "publicationDate": "2026-11-12",
+            "workType": "book-chapter",
+            "authors": [
+              "ERICK OMAR SANTOS HERNANDEZ"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "Sistema Universal — Volumen 6: P vs NP. El Atractor de la Complejidad Computacional representa un cambio de rumbo fundamental en la serie matemática unificada Sistema Universal. Tras aplicar con éxito el marco sistémico a la Hipótesis de Riemann (Volúmenes 1 al 5), esta entrega traslada los seis elementos estructurales —$\\Delta$ (Tensión/Gradiente), $C$ (Coherencia), $\\varphi$ (Fase/Flujo), $R$ (Ruptura), $A$ (Atractor) y $S$ (Estructura/Simetría)— al escenario de la teoría de la complejidad computacional. El volumen aborda uno de los grandes Problemas del Milenio del Instituto Clay: la pregunta sobre la igualdad de las clases de complejidad P y NP. Mientras que en los volúmenes anteriores las rupturas (ceros de la función zeta) se concentraban sobre el atractor (la línea crítica), en el problema P vs NP la lógica se invierte: los problemas NP-completos actúan como rupturas que residen fuera del atractor (la clase P). A lo largo de diez capítulos, la obra analiza la historia del problema (desde la carta de Gödel a von Neumann hasta los teoremas de Cook-Levin y Karp), formaliza el Funcional de Energía Computacional basado en la complejidad de circuitos booleanos $E(L,n) = C(f_n) / \\",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.24182095",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "crossref:10.64239/pi-es-vl11205",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64239/pi-es-vl11205",
+            "title": "Farmacoterapia del trastorno límite de la personalidad: un marco para un uso focalizado y de duración limitada",
+            "publicationDate": "2026-09-29",
+            "workType": "report",
+            "authors": [
+              "Paul S. Links"
+            ],
+            "source": null,
+            "abstract": "Los estabilizadores del ánimo típicos son ineficaces para la desregulación emocional en el TLP. Considérelos para dirigirse específicamente a la ira y la impulsividad. Las benzodiazepinas están relativamente contraindicadas en el TLP: generan dependencia, provocan desinhibición, y los datos observacionales las asocian con tasas más altas de muerte por suicidio. Al trabajar con un paciente con TLP, establezca un contrato colaborativo de deprescripción de 6 a 12 meses. Las revisiones periódicas en las que el paciente ejerce autonomía reducen la polifarmacia.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64239/pi-es-vl11205",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv1fxg1f.6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv1fxg1f.6",
+            "title": "MARCO ANALÍTICO PARA EL CONOCIMIENTO DE LA POBREZA DESDE UN ENFOQUE DE GÉNERO",
+            "publicationDate": "2018-06-02",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Conocimiento de la pobreza desde un enfoque de género propuesta de un marco analítico",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv1fxg1f.6",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.11144/javeriana.10554.48146",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.11144/javeriana.10554.48146",
+            "title": "Propuesta para el desarrollo de un proyecto geotérmico en cascada en el municipio de Villamaría, Caldas",
+            "publicationDate": "2022-07-26",
+            "workType": "dissertation",
+            "authors": [
+              "Lucrecia Acosta Ospina"
+            ],
+            "source": null,
+            "abstract": "Los proyectos geotérmicos en cascada se utilizan ampliamente en todo el mundo. Usando el calor geotérmico residual del proceso de generación eléctrica se pueden llevar a cabo proyectos secundarios que, en condiciones normales, emplearían fuentes de energías no renovables y contaminantes para su ejecución. Una de las principales ventajas de los proyectos en cascada es que aumenta la eficiencia de las plantas geotérmicas; además, de que permite una participación más activa de las comunidades, mejorando la calidad de vida, al mismo tiempo de que se promueve y hace uso de fuentes de energía renovable con menores impactos ambientales. En este trabajo se definen de forma proyectiva, los elementos básicos para la ejecución de un proyecto en cascada en el municipio de Villamaría, Caldas que es donde se localiza el proyecto geotérmico más avanzado del país, aun cuando todavía no existe una planta de generación eléctrica. A partir de los datos bibliográficos y antecedentes de la región se proponen proyectos de uso directo como invernaderos, acuicultura y pasteurización de leche. Adicionalmente, se identifican las demás regiones del país que podrían reproducir la iniciativa de un proyecto en ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.11144/javeriana.10554.48146",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24108/preprints-3114972",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24108/preprints-3114972",
+            "title": "La hipótesis de oscilación causal (HFCO): un desarrollo lógico para reconceptualizar la superposición cuántica mediante el límite κcrit.",
+            "publicationDate": "2026-04-16",
+            "workType": "posted-content",
+            "authors": [
+              "Miguel Percudani"
+            ],
+            "source": null,
+            "abstract": "La interpretación estándar de la *Superposición Cuántica* como existencia simultánea entra en conflicto directo con el *Determinismo Causal* y la *Homeostasis Termodinámica* establecida por el Principio Causal Unificado (PCU). Este documento propone que la superposición no es una realidad física, sino una *ilusión de medición* generada por la insuficiente resolución temporal (∆tdetector) de los detectores bariónicos, que no pueden resolver la *Oscilación Causal de Alta Frecuencia (OCAF)* de la partícula. Esta frecuencia de oscilación está fijada por la constante fundamental del PCU, κcrit ≈ 10⁻⁷⁸. Demostramos formalmente que la verdadera simultaneidad conduciría a un colapso unificado y catastrófico del Campo de Esfuerzo Causal (CEC). Además , se propone un **Experimento de Medición Diferencial** como método viable para corroborar la hipótesis de la OCAF. **Fundamentalmente, una simulación de este experimento diferencial, que compara un detector lento (resolución de 1000 ns ) con un detector cercano al límite causal (analógico de 1,1 ns), demostró con éxito una diferencia medible del 100 % (∆traza = 100 %) en la tasa de superposición percibida, lo que corrobora en gran medida la pr",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24108/preprints-3114972",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26439/ulima.tesis/10016",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26439/ulima.tesis/10016",
+            "title": "La necesidad de un marco legal para el crowdfunding en el mercado peruano",
+            "publicationDate": "2020-01-13",
+            "workType": "dissertation",
+            "authors": [
+              "Mary Laura Rodríguez Garzón"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26439/ulima.tesis/10016",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "JASCO logra tasas de error inferiores al 5% con una cobertura de entre el 83.5% y el 94.2% en los benchmarks evaluados.",
+        "searchedAt": "2026-12-08T18:02:57.117Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.59590/upsjb/fcs.med.hum/tesis/5605",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.59590/upsjb/fcs.med.hum/tesis/5605",
+            "title": "Evolución de las tasas de mortalidad por enfermedad cerebrovascular en los países de América Latina y el Caribe entre los años 1997 al 2019.",
+            "publicationDate": "2025-11-20",
+            "workType": "dissertation",
+            "authors": [
+              "Alexandra Hilary Benavente Casas"
+            ],
+            "source": null,
+            "abstract": "Objetivo: Determinar la evolución de las tasas de mortalidad por Enfermedad Cerebrovascular en los países América Latina y el Caribe, entre los años 1997 al 2019. Materiales y métodos: Se realizó un estudio observacional de tipo ecológico de series de tiempos múltiples. Se utilizó toda la población disponible en la base de datos de mortalidad de la Organización Mundial de la Salud. No se realizó cálculo de tamaño muestral. Se incluyeron estos ficheros en el programa Joinpoint versión 4.9. Resultados: Diez países presentaron reducciones significativas en las tasas de mortalidad por ECV para hombres de América Latina y el Caribe entre 1997 y 2019 siendo los principales Chile (-4,2%), El Salvador (- 4,2 %), y Puerto Rico (-4,0%). Asimismo, las mujeres presentaron una reducción de su mortalidad siendo los principales países: Puerto Rico (-4,3%), Chile (-3,7%), y Panamá (-3,4%). Sin embargo, países como Perú y Surinam tuvieron un aumento de su mortalidad en un período de tiempo. Conclusiones: Nuestros hallazgos finales muestran una reducción en las tendencias de mortalidad por ECV en países latinoamericanos entre los años 1997 al 2019, esto debido al crear conciencia pública sobre facto",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.59590/upsjb/fcs.med.hum/tesis/5605",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvm204q4.10",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvm204q4.10",
+            "title": "El problema de la efectivización de los derechos",
+            "publicationDate": "2011-08-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El proceso con derechos humanos. Método de debate y garantía frente al poder",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctvm204q4.10",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.55720/respirar.16.1.3",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.55720/respirar.16.1.3",
+            "title": "Identificación de las características de los ganglios evaluados en el procedimiento EBUS y su relación con el diagnóstico de malignidad en instituto de alta complejidad en cáncer.",
+            "publicationDate": "2023-03-01",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Respirar",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.55720/respirar.16.1.3",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26439/ulima.tesis/5295",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26439/ulima.tesis/5295",
+            "title": "Impacto de los derivados forwards con fines de cobertura en los inversionistas institucionales peruanos en el periodo 2009- 2014",
+            "publicationDate": "2018-01-20",
+            "workType": "dissertation",
+            "authors": [
+              "Diego Alonso Nieto Urquizo"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26439/ulima.tesis/5295",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv253f5h2.6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv253f5h2.6",
+            "title": "CONSECUENCIAS PARA EL CARIBE DEL RESTABLECIMIENTO DE LAS RELACIONES ENTRE CUBA Y ESTADOS UNIDOS",
+            "publicationDate": "2017-01-01",
+            "workType": "book-chapter",
+            "authors": [
+              "Marlén Sánchez Gutiérrez"
+            ],
+            "source": "Cuba en sus relaciones con el resto del Caribe",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv253f5h2.6",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "bad628424a3e23a21405",
+    "slug": "analisis-del-marco-jasco-para-el-control-de-errores-en-el-juicio-de-mode",
+    "title": "Análisis del marco JASCO para el control de errores en el juicio de modelos de lenguaje",
+    "excerpt": "Un nuevo enfoque de bucle cerrado busca mitigar la falta de datos de calibración en entornos en línea mediante cascadas adaptativas y retroalimentación humana.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-09T20:24:35.375Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Problemática del juicio mediante LLM en entornos dinámicos",
+        "paragraphs": [
+          "El uso de modelos de lenguaje grandes (LLMs) como jueces presenta desafíos significativos en cuanto al control de sus tasas de error en entornos operativos en línea. Los métodos actuales de juicio selectivo suelen requerir datos de calibración previos al despliegue para ofrecer garantías estadísticas, un requisito que no siempre es posible cumplir en escenarios reales. Por otro lado, aunque el uso de cascadas basadas en JEV aprovecha las puntuaciones de confianza nativas para reducir la dependencia de dichos datos, carece de un mecanismo explícito para el control de errores."
+        ]
+      },
+      {
+        "heading": "Arquitectura y funcionamiento del sistema JASCO",
+        "paragraphs": [
+          "Para resolver esta brecha técnica, se propone JASCO, un marco de trabajo de bucle cerrado que integra tres componentes fundamentales: la calibración de confianza en línea, el cascado adaptativo bajo un presupuesto de error compartido y la incorporación de retroalimentación humana selectiva. Este diseño permite el control de errores en línea sin la necesidad de datos de calibración previos. El trabajo establece teóricamente un límite de error asintótico condicional para la cascada completa, buscando una gestión más rigurosa de la fiabilidad del modelo."
+        ]
+      },
+      {
+        "heading": "Evaluación empírica y métricas de desempeño",
+        "paragraphs": [
+          "Las pruebas realizadas en los conjuntos de datos PPE, RM-Bench y RewardBench 2 indican que JASCO logra mantener las tasas de error por debajo del objetivo del 5%, alcanzando una cobertura de entre el 83.5% y el 94.2%. Según los resultados presentados, este enfoque produce tasas de error inferiores en comparación con el método de cascada de umbral fijo. Asimismo, el estudio sugiere que el sistema ofrece compromisos competitivos entre error y cobertura cuando se compara con métodos que dependen de una calibración realizada fuera de línea."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "JASCO propone una alternativa para el control de errores en LLMs mediante un sistema de cascada adaptativa que prescinde de la calibración previa. Aunque los resultados en entornos controlados muestran una cobertura y precisión superiores al método de umbral fijo, la eficacia del sistema reside en su capacidad de integrar retroalimentación humana y calibración en tiempo real para operar bajo un presupuesto de error definido."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+        "url": "https://arxiv.org/abs/2612.06384"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

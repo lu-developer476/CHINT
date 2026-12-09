@@ -1,0 +1,528 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "5c6c5cfd79058fa197ca",
+  "createdAt": "2026-12-09T20:24:32.177Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.06385",
+    "publishedAt": "2026-12-07T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio presenta HARNESS-SHIFT, un procedimiento diseñado para la automodificación de agentes basados en LLM cuando ocurre un cambio en la distribución del flujo de trabajo. El método aborda el problema de que las ediciones en el andamiaje (scaffolding) de un agente pueden pasar pruebas de regresión pero producir decisiones distintas bajo cambios de distribución. HARNESS-SHIFT identifica resultados donde las ediciones admisibles discrepan y utiliza un consenso con la política original como respaldo. En experimentos, un árbol de decisión simbólico y un modelo de lenguaje local demostraron capacidad para recuperar objetivos de revisión. En una prueba de reembolsos internacionales, la revisión activa corrigió diez falsos negativos sin alterar las predicciones domésticas.",
+    "research_questions": [
+      "¿Cómo pueden los agentes de LLM modificar su andamiaje de decisión de forma segura ante cambios en la distribución del flujo de trabajo?",
+      "¿Qué capacidad tienen los árboles de decisión simbólicos frente a los modelos de lenguaje locales para recuperar objetivos de revisión en agentes autoevolutivos?",
+      "¿Es posible corregir errores específicos en tareas internacionales sin comprometer la precisión en tareas domésticas mediante revisiones activas?"
+    ],
+    "claims_to_verify": [
+      "El procedimiento HARNESS-SHIFT permite revisar reglas de decisión en agentes LLM ante cambios de distribución.",
+      "Un árbol de decisión simbólico recuperó el objetivo en todos los episodios identificables utilizando 54 etiquetas.",
+      "La política revisada mediante seis etiquetas dirigidas corrigió diez falsos negativos en una prueba de reembolsos internacionales.",
+      "La revisión activa preservó la totalidad de las 9,576 predicciones de la prueba doméstica.",
+      "Un modelo de lenguaje local tuvo éxito en 13 episodios utilizando 59 etiquetas."
+    ],
+    "limitations": [
+      "La evidencia se basa en 24 episodios simulados para la recuperación de objetivos.",
+      "El estudio menciona tareas adicionales (como préstamos) pero el extracto se corta antes de detallar sus resultados.",
+      "La eficacia de la recuperación depende de la identificabilidad de los objetivos mediante consultas diagnósticas."
+    ],
+    "suggested_angle": "Evaluación de la eficacia de HARNESS-SHIFT para la adaptación de agentes LLM ante cambios de distribución sin degradar el rendimiento en tareas estables.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-09T03:35:18.918Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "El procedimiento HARNESS-SHIFT permite revisar reglas de decisión en agentes LLM ante cambios de distribución.",
+        "searchedAt": "2026-12-09T03:34:39.377Z",
+        "resultCount": 6,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 1
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7220649130",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7220649130",
+            "doi": "https://doi.org/10.31207/uhediciones23",
+            "title": "Perspectivas filosófico-políticas contemporáneas: reflexiones y debates para el siglo XXI",
+            "publicationDate": "2026-01-01",
+            "workType": "book",
+            "authors": [
+              "Santiago Andrés Ullauri Betancourt",
+              "Diego Ortiz-Jaramillo",
+              "Nicolás Matías Fuentes Valdebenito",
+              "Felipe Álvarez"
+            ],
+            "source": null,
+            "abstract": "Perspectivas Filosófico‑Políticas Contemporáneas: Reflexiones y Debates para el Siglo XXI es una obra que explora los grandes dilemas que atraviesan nuestras sociedades en un tiempo marcado por transformaciones aceleradas, tensiones democráticas y desafíos éticos inéditos. El libro reúne perspectivas críticas que dialogan con la filosofía política, la comunicación, la cultura y las ciencias sociales, ofreciendo al lector un mapa conceptual para comprender los fenómenos que definen nuestra vida pública. A través de ensayos rigurosos y accesibles, el texto analiza temas como la crisis de representación, la construcción de ciudadanía, el impacto de la tecnología en la esfera pública, la emergencia de nuevos movimientos sociales y las disputas por el sentido en un mundo hiperconectado. Cada capítulo invita a pensar de manera reflexiva y situada, articulando teoría y realidad con un enfoque plural y deliberativo. La obra se convierte así en una guía para interpretar el presente y proyectar futuros posibles, fomentando el debate informado y la participación crítica. Es un aporte imprescindible para académicos, estudiantes, comunicadores y lectores interesados en comprender los retos filo",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31207/uhediciones23",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.62659/se2500201",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.62659/se2500201",
+            "title": "Conclusiones del Seminario Sobre el Procedimiento ante el Jurado y, en Particular, el Objeto del Veredicto. Madrid, del 11 al 13 de junio de 2025",
+            "publicationDate": "2025",
+            "workType": "book-part",
+            "authors": [],
+            "source": "Sobre el procedimiento ante el jurado y, en particular, el objeto del veredicto",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.62659/se2500201",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.2321955.15",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.2321955.15",
+            "title": "LA JUSTICIA EN EL PROCEDIMIENTO",
+            "publicationDate": "2012-05-02",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Proceso y decisión",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.2321955.15",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.37784032.12",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.37784032.12",
+            "title": "DERECHO DE PETICIÓN ANTE AUTORIDADES.",
+            "publicationDate": "2025-09-22",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Código de procedimiento administrativo y de lo contencioso administrativo (Ley 1437 de 2011)",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.37784032.12",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.37784032.11",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.37784032.11",
+            "title": "DERECHO DE PETICIÓN ANTE AUTORIDADES.",
+            "publicationDate": "2025-09-22",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Código de procedimiento administrativo y de lo contencioso administrativo (Ley 1437 de 2011)",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.37784032.11",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctt1zxsm3m.5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctt1zxsm3m.5",
+            "title": "Procedimiento en el sistema interamericano de derechos humanos:",
+            "publicationDate": "2018-01-26",
+            "workType": "book-chapter",
+            "authors": [
+              "Antonio Varón-Mejía"
+            ],
+            "source": "Procedimiento, litigio y representación ante tribunales internacionales",
+            "abstract": "",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.2307/j.ctt1zxsm3m.5",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Un árbol de decisión simbólico recuperó el objetivo en todos los episodios identificables utilizando 54 etiquetas.",
+        "searchedAt": "2026-12-09T03:34:57.936Z",
+        "resultCount": 9,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 4
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4294560063",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4294560063",
+            "doi": "https://doi.org/10.24275/uama.7165.8764",
+            "title": "Joe Sacco en Bosnia, dibujando el conflicto en un territorio en fuga",
+            "publicationDate": "2021-11-01",
+            "workType": "dissertation",
+            "authors": [
+              "Mario Gutiérrez Díaz"
+            ],
+            "source": "Repositorio Institucional Zaloamati (Universidad Autónoma Metropolitana)",
+            "abstract": "Con este proyecto busco aproximarme al grupo de obras de Joe Sacco sobre Yugoslavia desde la historiografía crítica. Puedo definir esta investigación como: un estudio sobre la representación de la experiencia yugoslava y la crisis catastrófica de su desarticulación. Establezco a la experiencia yugoslava como la construcción narrativa visual realizada por Joe Sacco para dotar de sentido el trauma histórico del cual fue testigo ocular en el momento mismo que se gestaba durante su estancia en Bosnia durante el colapso de Yugoslavia. Sacco en Bosnia, es un narrador que articula, mediante la narrativa histórica, esta crisis de sentido que ocurre al finalizar la guerra a partir de la memoria de los sobrevivientes, casi siempre conflictiva, del pasado reciente en Yugoslavia. Estructuro mi investigación a través de tres capítulos. El primero, llamado “Crónica periodística e historización del conflicto”, el cual, tiene como principal objetivo presentar un perfil completo de una figura compleja y liminal como la de Joe Sacco y de su medio de enunciación: el cómic periodístico. El segundo interés de este primer capítulo es problematizar la relación entre la crónica periodística y el sentido h",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uama.7165.8764",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3140489122",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3140489122",
+            "doi": null,
+            "title": "\"Nosotros y los otros\" : adscripciones identitarias juveniles, ritos y participación social en dos localidades del centro de México",
+            "publicationDate": "2017-12-14",
+            "workType": "dissertation",
+            "authors": [
+              "Flores Moreno",
+              "Carmen Leticia"
+            ],
+            "source": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+            "abstract": "Departament responsable de la tesi: Departament d'Antropologia Social i Cultural.",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W3140489122",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4244965439",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4244965439",
+            "doi": "https://doi.org/10.24275/uami.t148fh232",
+            "title": "Las paradojas del romanticismo. [Poesía romántica mexicana (1820-1875): imágenes y motivos]",
+            "publicationDate": "2001-10-25",
+            "workType": "dissertation",
+            "authors": [
+              "Efrén Ortiz Domínguez"
+            ],
+            "source": null,
+            "abstract": "PREFACIO: LAS PARADOJAS DEL ROMANTICISMOUna larga tradición en la historia y en la crítica literaria de México coloca al Romanticismo en mitad de un conjunto de paradojas.1 Declarado como movimiento que inaugura la literatura mexicana, en sentido estricto, constituye por ende el punto de partida obligado de los cursos de literatura en los diferentes niveles educativos; no obstante, es desestimado al considerarlo subsidiario del canon europeo, lo que le confiere escasa relevancia en cualquier otro terreno que no sea el estrictamente histórico. Minusvaluado, concebido por algunos críticos como un lapso oscuro 2 entre el \"Siglo de oro\" barroco y las dos décadas finales del siglo XIX, en que florece el Modernismo, movimiento al que se asigna el rango de primer movimiento \"moderno\" de nuestra literatura; para otros, comporta los empeños más firmes de construcción de una literatura nacional o nacionalista, si queremos ser exactos.3 Entendido como un periodo corto y escasamente productivo de asimilación del 1 Paradoja.\" Figura de pensamiento que altera la lógica de la expresión pues aproxima dos ideas opuestas y en apariencia irreconciliables, que manifestarían un absurdo si se tomaran ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.t148fh232",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3207049808",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3207049808",
+            "doi": null,
+            "title": "A&P Continuidad Nº 8 - Arquitectura y Maestros: Revisitando a Le Corbusier",
+            "publicationDate": "2018-07-01",
+            "workType": "article",
+            "authors": [
+              "Daniela Alejandra Cattaneo",
+              "María Claudina Blanc",
+              "Pedro Aravena",
+              "María Florencia Antequera",
+              "Sebastián Bechis",
+              "Cecilia Inés Galimberti",
+              "Gustavo Sapiña"
+            ],
+            "source": "Repositorio Hipermedial UNR (Universidad Nacional de Rosario)",
+            "abstract": "La figura de Le Corbusier es una cantera siempre inagotable para reflexionar sobre temas de arquitectura. En este sentido, la convocatoria se propuso contribuir a una línea de trabajos que en los últimos años “aceptan asumir el desafío que supone suspender el mecanismo mítico y tratar de relacionarse con la figura, con sus ideas y/o con su obra, precisamente para desmontar (y volver a armar) aunque sea transitoriamente el aparato de seducción que todo mito encarna” (Liernur, 2009). La convocatoria tuvo una excepcional respuesta de docentes e investigadores de países diversos. En conjunto invitan a recorrer nuevos o renovados abordajes de Le Corbusier en distintos momentos de su extensa trayectoria y en su vinculación con otros profesionales, actores, obras y eventos, en clave histórica y también desde el presente.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W3207049808",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "crossref:10.17488/rmib.39.2.1",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.17488/rmib.39.2.1",
+            "title": "Aplicación de un árbol de decisión difusa con clasificación de ambigüedad para determinar el exceso de peso en escolares",
+            "publicationDate": "2018-05-03",
+            "workType": "dissertation",
+            "authors": [
+              "J. Sulla-Torres"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.17488/rmib.39.2.1",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.55277/researchhub.sxdkq0wh.1",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.55277/researchhub.sxdkq0wh.1",
+            "title": "Hermanas Un Amor Compartido VER ONLINE Todos los episodios",
+            "publicationDate": "2026-04-13",
+            "workType": "report",
+            "authors": [
+              "dada wes"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.55277/researchhub.sxdkq0wh.1",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.48168/innosoft.s15.a156",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.48168/innosoft.s15.a156",
+            "title": "Concientización sobre la obesidad en Latinoamérica en los centros de salud utilizando un árbol de decisión",
+            "publicationDate": "2024-03-30",
+            "workType": "journal-article",
+            "authors": [
+              "Diego Moises Chuctaya Ruiz",
+              "Luis Pablo Condori Villalba",
+              "Gilbert Wil Ramos Ticona",
+              "Esteba Cruz Santos Adilson"
+            ],
+            "source": "Innovación y Software",
+            "abstract": "El presente documento busca concientizar acerca de la obesidad localizada en Latinoamérica y sus centros de salud, incitando a reducir la obesidad en la población, tomando como herramienta un software que a partir de los datos tomados en la investigación pueda determinar los niveles de obesidad en un paciente utilizando técnicas relacionadas a la Inteligencia Artificial donde el modelo aplicado a los datos se puede observar cuales son las personas con un mayor grado de obesidad y analizar sus respectivas causas.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.48168/innosoft.s15.a156",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.17579/abstractbookdualdisorders-p-035",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.17579/abstractbookdualdisorders-p-035",
+            "title": "EL SUICIDIO EN LOS PRIMEROS EPISODIOS. A PROPÓSITO DE UN CASO.",
+            "publicationDate": "2024",
+            "workType": "proceedings-article",
+            "authors": [],
+            "source": "Dual Disorders Abstracts Book",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.17579/abstractbookdualdisorders-p-035",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.55277/researchhub.q7plikou.1",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.55277/researchhub.q7plikou.1",
+            "title": "Sueños De Libertad VER ONLINE Todos los episodios",
+            "publicationDate": "2026-04-13",
+            "workType": "report",
+            "authors": [
+              "dada wes"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.55277/researchhub.q7plikou.1",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La política revisada mediante seis etiquetas dirigidas corrigió diez falsos negativos en una prueba de reembolsos internacionales.",
+        "searchedAt": "2026-12-09T03:35:14.936Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.1055/s-0035-1566034",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1055/s-0035-1566034",
+            "title": "FALSOS NEGATIVOS DEL CRIBADO DE CÁNCER COLORRECTAL MEDIANTE TEST DE SANGRE OCULTA EN HECES Y COLONOSCOPIA COMO PRUEBA DIAGNÓSTICA",
+            "publicationDate": "2015-10-30",
+            "workType": "journal-article",
+            "authors": [
+              "G Ibáñez-Sanz",
+              "M Garcia",
+              "F Rodríguez-Moranta",
+              "J Gómez-Matas",
+              "G Binefa",
+              "I Padrol",
+              "L Benito",
+              "N Milà"
+            ],
+            "source": "Endoscopy",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1055/s-0035-1566034",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15332/dt.inv.2021.02284",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15332/dt.inv.2021.02284",
+            "title": "Implementación y análisis de desempeño de la solución de tecnología Riverbed con dispositivos Steelhead en una red WAN mediante una prueba de concepto",
+            "publicationDate": "2015",
+            "workType": "book",
+            "authors": [
+              "Diana Carolina Suárez Galindo"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15332/dt.inv.2021.02284",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4000/books.uec.159",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4000/books.uec.159",
+            "title": "Capítulo cuarto. El desprecio de la prueba obtenida mediante incursión indebida en la intimidad",
+            "publicationDate": "2011",
+            "workType": "book-chapter",
+            "authors": [
+              "Miguel Enrique Rojas Gómez"
+            ],
+            "source": "Eficacia de la prueba obtenida mediante irrupción en la intimidad",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4000/books.uec.159",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.22518/book/9789585511545/ch09",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22518/book/9789585511545/ch09",
+            "title": "Seguridad en las relaciones internacionales contemporáneas: una mirada para los estudiantes de la disciplina",
+            "publicationDate": "2019-10-07",
+            "workType": "book-chapter",
+            "authors": [
+              "Cesar Niño"
+            ],
+            "source": "Estudios y tendencias de la política y las relaciones internacionales",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.22518/book/9789585511545/ch09",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4067/s0718-33992021000100358",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4067/s0718-33992021000100358",
+            "title": "¿Complicidad en crímenes internacionales mediante suministros (legales) de armas? Una contribución a los problemas de imputación en el marco de las cadenas de suministro",
+            "publicationDate": "2021-07",
+            "workType": "journal-article",
+            "authors": [
+              "Kai Ambos"
+            ],
+            "source": "Política criminal",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.4067/s0718-33992021000100358",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "5c6c5cfd79058fa197ca",
+    "slug": "analisis-de-harness-shift-procedimiento-para-la-automodificacion-de-agen",
+    "title": "Análisis de HARNESS-SHIFT: Procedimiento para la automodificación de agentes LLM ante cambios de distribución",
+    "excerpt": "Un nuevo estudio propone un método para revisar las reglas de decisión en agentes de lenguaje extenso, abordando la discrepancia entre pruebas de regresión y el desempeño bajo cambios en el flujo de trabajo.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-09T20:24:35.380Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "El problema de la distribución en agentes autoevolutivos",
+        "paragraphs": [
+          "La investigación identifica un desafío crítico en los agentes autoevolutivos: las modificaciones realizadas en el andamiaje que rodea al LLM pueden superar las pruebas de regresión estándar, pero generar decisiones divergentes cuando ocurre un cambio en la distribución del flujo de trabajo. Para mitigar esto, el método HARNESS-SHIFT propone adquirir resultados donde las ediciones admisibles presentan discrepancias, utilizando el consenso con la política original como un mecanismo de respaldo o fallback para asegurar la estabilidad del sistema."
+        ]
+      },
+      {
+        "heading": "Metodología de identificación y recuperación de objetivos",
+        "paragraphs": [
+          "El estudio caracteriza qué consultas diagnósticas pueden identificar cambios en la precisión, limitando estos cambios a la fracción de entradas donde una edición admisible altera la decisión. En experimentos con 24 episodios simulados, 19 presentaron un objetivo identificable de forma única. Los resultados muestran que un árbol de decisión simbólico logró recuperar el objetivo en todos los episodios identificables empleando 54 etiquetas, mientras que un modelo de lenguaje local tuvo éxito en 13 episodios utilizando 59 etiquetas."
+        ]
+      },
+      {
+        "heading": "Evaluación en escenarios de reembolsos internacionales",
+        "paragraphs": [
+          "En una prueba de reproducción de reembolsos offline con 4,324 prefijos de prueba internacionales, la política revisada mediante seis etiquetas dirigidas logró corregir diez falsos negativos en la actividad de 'Solicitar Pago'. Se observó que una regla de prefijo más corto basada únicamente en la fuente coincidió con las predicciones activas en el conjunto de prueba internacional. Cabe destacar que la revisión activa logró preservar la totalidad de las 9,576 predicciones de las pruebas domésticas realizadas."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "HARNESS-SHIFT ofrece un método para ajustar reglas de decisión en agentes LLM mediante la identificación de discrepancias bajo cambios de distribución. Si bien los resultados en simulaciones y pruebas de reembolsos muestran capacidad de corrección de errores sin afectar la estabilidad doméstica, la eficacia del método depende de la capacidad de las consultas diagnósticas para identificar objetivos y de la naturaleza de la distribución del flujo de trabajo."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+        "url": "https://arxiv.org/abs/2612.06385"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
