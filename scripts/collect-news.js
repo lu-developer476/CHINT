@@ -7,8 +7,8 @@ const ROOT = path.resolve(__dirname, '..');
 const parser = new Parser({ timeout: 20000 });
 const MAX_INBOX_ITEMS = 1200;
 const LOOKBACK_DAYS = 7;
-const OPENALEX_FIELDS_PER_RUN = 4;
-const OPENALEX_RESULTS_PER_FIELD = 25;
+const OPENALEX_FIELDS_PER_RUN = Math.max(4, Math.min(8, Number(process.env.CHINT_OPENALEX_FIELDS_PER_RUN || 8)));
+const OPENALEX_RESULTS_PER_FIELD = Math.max(25, Math.min(100, Number(process.env.CHINT_OPENALEX_RESULTS_PER_FIELD || 50)));
 const USER_AGENT = 'CHINT-ResearchCollector/0.2 (+https://github.com/lu-developer476/CHINT)';
 
 function hash(value) {
@@ -44,17 +44,26 @@ function parseDate(value) {
   return date && !Number.isNaN(date.getTime()) ? date.toISOString() : null;
 }
 
-function inferCategory(text, fallbackTopics = []) {
-  const value = String(text || '').toLowerCase();
+function inferCategory(text, fallbackTopics = [], academicContext = '') {
+  const normalize = value => String(value || '').normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase();
+  const value = normalize([text, academicContext].filter(Boolean).join(' '));
+  const context = normalize(academicContext);
   const rules = [
-    ['inteligencia-artificial', /\bai\b|artificial intelligence|machine learning|deep learning|neural network|generative ai|large language model|inteligencia artificial|aprendizaje autom[aá]tico/],
-    ['biotecnologia', /biotechnolog|genom|gene editing|gene-editing|crispr|biomechan|prosthe|neuroscien|biolog|biomedical|biotecnolog[ií]a|neurociencia|medicine|medical|clinical|health/],
-    ['futuro', /space|astronom|planet|mars|moon|climate|quantum|espacio|astronom[ií]a|cu[aá]ntic/],
-    ['tecnologia', /software|hardware|semiconductor|robot|chip|cyber|comput|technology|tecnolog[ií]a/],
-    ['humanidad', /societ|human|ethic|education|psycholog|sociedad|humanidad|[eé]tica|educaci[oó]n/]
+    ['inteligencia-artificial', /\\bai\\b|artificial intelligence|machine learning|deep learning|neural network|generative ai|large language model|inteligencia artificial|aprendizaje automatico|computer vision|natural language processing/],
+    ['naturaleza', /biodivers|ecolog|ecosystem|conservation|wildlife|species diversity|habitat|botan|zoolog|ornitholog|marine biology|oceanograph|forestry|environmental science|climate change|ecologia|ecosistema|conservacion|vida silvestre|biodiversidad|habitat|oceanografia|ciencias ambientales|cambio climatico|agricultur|soil science|plant science|animal science/],
+    ['biotecnologia', /biotechnolog|genom|gene editing|crispr|biomechan|prosthe|neuroscien|biomedic|genetic|molecular biology|cell biology|medicine|medical|clinical|health|pharmacolog|biotecnologia|neurociencia|genetica|biologia molecular|biologia celular|medicina|clinica|salud|farmacolog/],
+    ['humanidad', /social science|sociolog|anthropolog|psycholog|education|ethic|humanit|history|linguistic|political science|societ|human|etica|educacion|sociedad|antropologia|psicologia|historia|linguistica/],
+    ['futuro', /space|astronom|planetary science|astrophysic|aerospace|quantum|espacio|astronomia|ciencia planetaria|astrofisica|aeroespacial|cuantica/],
+    ['tecnologia', /software|hardware|semiconductor|robot|chip|cyber|comput|information systems|telecommunication|engineering|technology|tecnologia|telecomunicacion|ingenieria/]
   ];
   for (const [category, pattern] of rules) if (pattern.test(value)) return category;
-  return fallbackTopics[0] || 'ciencia';
+  if (/ecolog|environment|earth and related|agricultural|forestry|fisheries|veterinary|plant|animal|biological sciences/.test(context)) return 'naturaleza';
+  if (/medical|health|biomedical|life sciences|neuroscience|pharmacology/.test(context)) return 'biotecnologia';
+  if (/social sciences|arts and humanities|psychology|education|law/.test(context)) return 'humanidad';
+  if (/computer science|engineering|materials science/.test(context)) return 'tecnologia';
+  if (/physical sciences|mathematics|chemistry|physics/.test(context)) return 'ciencia';
+  const fallback = (fallbackTopics || []).find(topic => ['inteligencia-artificial','naturaleza','biotecnologia','humanidad','futuro','tecnologia','ciencia'].includes(topic));
+  return fallback || 'ciencia';
 }
 
 function candidateFromRss(item, source, now = new Date()) {
@@ -150,7 +159,7 @@ function candidateFromOpenAlex(item, field, now = new Date()) {
   const primary = item.primary_topic || {};
   const topicField = primary.field?.display_name || field.display_name;
   const suggestedTopics = [...new Set([topicField, ...topics])];
-  const category = inferCategory(title + ' ' + abstract + ' ' + suggestedTopics.join(' '));
+  const academicContext = [primary.field?.display_name, primary.subfield?.display_name, primary.domain?.display_name, field.display_name].filter(Boolean).join(' ');\n  const category = inferCategory(title + ' ' + abstract + ' ' + suggestedTopics.join(' '), [], academicContext);
   const institutions = [...new Set((item.authorships || []).flatMap(a => (a.institutions || []).map(i => i.display_name).filter(Boolean)))].slice(0, 20);
   const source = item.primary_location?.source || item.best_oa_location?.source || {};
   return {
