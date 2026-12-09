@@ -42,6 +42,8 @@ Los comandos externos de recopilación, investigación y publicación se ejecuta
 
 ## Documentación
 
+- La categoría Naturaleza cubre biodiversidad, ecología, conservación, ecosistemas y ciencias ambientales.
+- La selección de investigación y borradores equilibra las categorías según publicaciones y propuestas pendientes, sin rebajar los filtros de evidencia.
 - [Arquitectura editorial](docs/EDITORIAL-ARCHITECTURE.md)
 - [Protocolo de revisión de evidencia](docs/EVIDENCE-REVIEW.md)
 - [Configuración de Cloudflare Workers AI](docs/CLOUDFLARE-WORKERS-AI.md)
