@@ -1,0 +1,474 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "fed86164d217406c9960",
+  "createdAt": "2026-12-09T23:03:02.732Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.06984",
+    "publishedAt": "2026-12-07T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio presenta MoDE, un marco de trabajo multimodal e interpretable diseñado para el diagnóstico de la Tiroiditis de Hashimoto (HT). A diferencia de los modelos actuales que utilizan imputación de datos discreta, MoDE emplea un 'Emulador Dinámico' basado en un decodificador de ecuaciones diferenciales ordinarias (ODE) para reconstruir la dinámica continua de la enfermedad a partir de historiales longitudinales irregulares. En un conjunto de datos interno de HT, el modelo alcanzó un AUC de 0.947 en clasificación y un MAE de 0.202 en reconstrucción, superando a los modelos de referencia. Además, demostró capacidad de generalización en conjuntos de datos externos (ADNI) para múltiples enfermedades.",
+    "research_questions": [
+      "¿Puede un emulador dinámico basado en ODE mejorar la precisión del diagnóstico de la Tiroiditis de Hashimoto frente a modelos de imputación tradicionales?",
+      "¿Es posible capturar la dinámica continua de una enfermedad a partir de visitas clínicas irregulares y datos dispersos?",
+      "¿Qué tan generalizable es el modelo MoDE a otras patologías utilizando conjuntos de datos externos como ADNI?"
+    ],
+    "claims_to_verify": [
+      "MoDE alcanzó un AUC de 0.947 en la clasificación de la enfermedad en el conjunto de datos interno de HT.",
+      "El modelo obtuvo un MAE de 0.202 en la tarea de reconstrucción.",
+      "El uso de un decodificador ODE permite derivar curvas de riesgo y atribuciones de características clínicamente interpretables.",
+      "MoDE supera a los modelos de estado del arte (state-of-the-art) en las métricas evaluadas.",
+      "El modelo demuestra robustez y capacidad de generalización en el dataset externo ADNI."
+    ],
+    "limitations": [
+      "La evidencia se limita a un conjunto de datos interno de HT y validación externa en ADNI.",
+      "No se detallan las características específicas de la heterogeneidad de la Tiroiditis de Hashimoto tratadas por el modelo.",
+      "El estudio se presenta como un 'Announce Type' en arXiv, lo que sugiere que podría no haber pasado por revisión por pares completa al momento del registro."
+    ],
+    "suggested_angle": "La transición de predicciones discretas a la reconstrucción de curvas de riesgo continuas mediante modelos de ecuaciones diferenciales para el manejo de datos clínicos irregulares.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-09T22:55:58.813Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "MoDE alcanzó un AUC de 0.947 en la clasificación de la enfermedad en el conjunto de datos interno de HT.",
+        "searchedAt": "2026-12-09T22:55:34.827Z",
+        "resultCount": 6,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 1
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.26640/cecoldo.dataset_00531",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26640/cecoldo.dataset_00531",
+            "title": "Conjunto de datos de hidrocarburos obtenidos en proyecto de vigilancia de la contaminación por petróleo en el Caribe colombiano. 1987",
+            "publicationDate": "2023-10-10",
+            "workType": "database",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26640/cecoldo.dataset_00531",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26640/cecoldo.dataset_00530",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26640/cecoldo.dataset_00530",
+            "title": "Conjunto de datos de hidrocarburos obtenidos en proyecto de vigilancia de la contaminación por petróleo en el Caribe colombiano. 1985 - 1986",
+            "publicationDate": "2023-10-10",
+            "workType": "database",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26640/cecoldo.dataset_00530",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26640/cecoldo.dataset_00783",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26640/cecoldo.dataset_00783",
+            "title": "Conjunto de datos de corrientes superficiales obtenido en muestreo realizado en el costado occidental de la Isla de San Andrés, Colombia. 2025",
+            "publicationDate": "2025-09-29",
+            "workType": "database",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26640/cecoldo.dataset_00783",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26640/cecoldo.dataset_00849",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26640/cecoldo.dataset_00849",
+            "title": "Conjunto de datos oceanográficos obtenidos en el proyecto “Fortalecimiento de la capacidad de servicios climáticos y meteorológicos en Colombia”. Cartagena, 2025",
+            "publicationDate": "2026-08-25",
+            "workType": "database",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26640/cecoldo.dataset_00849",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26640/cecoldo.dataset_00758",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26640/cecoldo.dataset_00758",
+            "title": "Conjunto de datos oceanográficos obtenidos en monitoreo de floraciones algales nocivas en la bahía de Cartagena y El Laguito, Colombia. 2022",
+            "publicationDate": "2024-12-18",
+            "workType": "database",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26640/cecoldo.dataset_00758",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:PMC6187869",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LX Congreso Nacional de la Sociedad Española de Hematología y Hemoterapia Granada, España, 11-13 de octubre, 2018",
+            "publicationDate": "2018-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC6187869",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      },
+      {
+        "claim": "El modelo obtuvo un MAE de 0.202 en la tarea de reconstrucción.",
+        "searchedAt": "2026-12-09T22:55:46.871Z",
+        "resultCount": 7,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 2
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W3201031091",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3201031091",
+            "doi": null,
+            "title": "Protocolos para la evaluación biomecánico-técnica y la prevención de lesiones musculo-esqueléticas, en deportistas de raqueta",
+            "publicationDate": "2021-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Gabriel Delgado‐García"
+            ],
+            "source": "Institutional Repository of the University of Granada (University of Granada)",
+            "abstract": "A pesar de que existen numerosos trabajos científicos que muestran un protocolo de pruebas de condición física, de técnica o de salud para jugadores de tenis y otros deportes de raqueta generalmente estos protocolos presentan una serie de inconvenientes como por ejemplo: I) las pruebas incluidas en ellos muchas veces no son específicas (no simulan las acciones reales de juego); II) se centran solo en evaluar la condición física, dejando de lado el estudio biomecánico/técnico y el análisis del riesgo de lesión musculoesquelética; III) se basan en instrumentos caros y de difícil manejo, no asequibles para los entrenadores y deportistas o para clínicas de salud que disponen de un bajo presupuesto o que no disponen de tiempo para aprender a utilizarlos. El objetivo de la presente tesis es desarrollar y evaluar una serie de test y herramientas de diagnóstico orientados a los deportes de raqueta que midan diferentes variables relacionadas con el rendimiento, la técnica deportiva, y la prevención de lesiones músculo-esqueléticas. Por otro lado, se generarán bases de datos de test que se han utilizado de manera recurrente en la literatura, que sirvan de referencia para futuros estudios. Al",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W3201031091",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1588308685",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1588308685",
+            "doi": "https://doi.org/10.20868/upm.thesis.1106",
+            "title": "Integración de imágenes biomédicas : técnicas basadas en teoría de la información",
+            "publicationDate": "2006-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Javier Pascau González-Garzón"
+            ],
+            "source": null,
+            "abstract": "The main topic of this PhD Thesis is multimodality (anatomical and functional) image registration of small animal studies, using information theory based techniques. The influence of algorithm parameters in the result and a systematic validation of these methods are also addressed. A set of reference studies are presented in order to evaluate the behavior of information theory based registration algorithms. These studies are registered using external references. The accuracy of the registration calculated from these markers is obtained, and allows validating their design and configuration. Since the methods described in this PhD Thesis have the initial misalignment they are able to solve as principal limitation, a method to pre-align the studies is proposed. This method is based in the principal axes transformation. By using this previous step, the results form automatic algorithms are improved, reaching a percentage of successful registrations near to 100%. Finally, algorithms developed and used in this PhD Thesis are part of a specific user interface named MMWKS. This software is designed to acquire, reconstruct, visualize and analyze small animal studies. By using the software d",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.20868/upm.thesis.1106",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv513dbs.10",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv513dbs.10",
+            "title": "LA JUSTICIA DE PAZ:",
+            "publicationDate": "2018-09-02",
+            "workType": "book-chapter",
+            "authors": [
+              "María de Jesús Illera Santos"
+            ],
+            "source": "Conflicto armado y transcición hacia el posconflicto.",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv513dbs.10",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.55420/2693.9193.v2.n1.92",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.55420/2693.9193.v2.n1.92",
+            "title": "Estrategias de andamiaje cognitivo en un ambiente de aprendizaje colaborativo en línea y la solución de problemas en una tarea auténtica: Prueba de un modelo",
+            "publicationDate": "2011-10-15",
+            "workType": "journal-article",
+            "authors": [
+              "Rosa Ojeda Ayala"
+            ],
+            "source": "HETS Online Journal",
+            "abstract": "&#x0D; &#x0D; &#x0D; Los procesos de solución de problemas, especialmente los problemas que presentan poca o ninguna estructura (mal estructurados), es una de las áreas más desatendidas por las investigaciones relacionadas al diseño de la instrucción (Jonassen, 2004). Estas destrezas son de particular interés en el desarrollo del aprendizaje adulto y la enseñanza en el nivel graduado. Algunos teóricos han propuesto el uso de estrategias (andamios cognitivos) basados en tecnologías que sirvan para apoyar estos procesos.&#x0D; El presente estudio pretendió poner a prueba las estrategias sugeridas por Lin, Hmelo, Kinzer y Secules (1999), usando cuatro tipos de andamiaje (procesos, apuntes, modelaje y foro social) para facilitar los procesos de solución de problemas mal estructurados. El estudio se desarrolló como un estudio de caso múltiple, siguiendo el enfoque formativo (Reigeluth y Frick, 1999), enmarcado en el paradigma cualitativo, pero adoptando una metodología mixta. Su intención era auscultar la efectividad de los andamios en apoyar los procesos de solución de problemas auténticos del carácter mal estructurados mientras se desarrollaba el proyecto del curso en la modalidad en ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.55420/2693.9193.v2.n1.92",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.36576/summa.180601",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36576/summa.180601",
+            "title": "Propuesta de un Modelo de Gobernanza Ética de la Inteligencia Artificial en Salud para la Provincia de Mendoza, Argentina, basado en el Modelo de la Quíntuple Hélice",
+            "publicationDate": "2026-10-06",
+            "workType": "dissertation",
+            "authors": [
+              "María Florencia Ojeda García"
+            ],
+            "source": null,
+            "abstract": "El presente trabajo de fin de máster propone un modelo de gobernanza ética para la implementación de la inteligencia artificial en el sistema de salud de la Provincia de Mendoza, Argentina, basado en el modelo de la Quíntuple Hélice. Mediante una metodología cualitativa, descriptiva, analítica, comparada y propositiva, se analiza el marco jurídico argentino y provincial, los principales estándares internacionales y la literatura científica especializada. Los resultados evidencian que, si bien existen avances en materia de transformación digital, historia clínica electrónica y protección de datos, persisten brechas regulatorias e institucionales para garantizar una gobernanza ética integral. Como respuesta, se propone un modelo que articula la acción coordinada del Estado, la academia, la industria, las organizaciones de la sociedad civil y la ciudadanía, incorporando mecanismos de coordinación, evaluación de impacto algorítmico, supervisión humana, auditoría y participación. Se concluye que la gobernanza ética y la colaboración entre los actores de la Quíntuple Hélice constituyen condiciones indispensables para una implementación responsable, transparente y centrada en las personas",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.36576/summa.180601",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv282jh8b.15",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv282jh8b.15",
+            "title": "EL RENACER DE LO ESENCIAL:",
+            "publicationDate": "2021-10-18",
+            "workType": "book-chapter",
+            "authors": [
+              "Juan Luis Fuentes",
+              "Tania García-Bermejo"
+            ],
+            "source": "Cultivar el carácter en la familia: una tarea ineludible.",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv282jh8b.15",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.5076254.35",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.5076254.35",
+            "title": "LA CONSCIENCIA CREARE PRINCIPIOS DE UNA PROPUESTA DE MODELO DE PROCESO CREADOR EN EL TEATRO",
+            "publicationDate": "2023-04-05",
+            "workType": "book-chapter",
+            "authors": [
+              "GREGORIO MAGDALENO"
+            ],
+            "source": "Reflexiones desde la incertidumbre . Una obligada reconstrucción social",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.5076254.35",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El uso de un decodificador ODE permite derivar curvas de riesgo y atribuciones de características clínicamente interpretables.",
+        "searchedAt": "2026-12-09T22:55:47.902Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.11606/d.3.1992.tde-16012025-154342",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.11606/d.3.1992.tde-16012025-154342",
+            "title": "A representação analítica das curvas características das máquinas hidráulicas para uso em rotinas de simulações computacionais.",
+            "publicationDate": "2025-01-16",
+            "workType": "dissertation",
+            "authors": [
+              "Edevar Luvizotto Junior"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.11606/d.3.1992.tde-16012025-154342",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4000/books.ifea.5118",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4000/books.ifea.5118",
+            "title": "3. El uso de la noción de “elemento esencial” en los análisis de riesgo urbano: un enfoque reciente",
+            "publicationDate": "2006",
+            "workType": "book-chapter",
+            "authors": [
+              "Florent Demoraes"
+            ],
+            "source": "Movilidad, elementos esenciales y riesgos en el distrito metropolitano de Quito",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4000/books.ifea.5118",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18235/0007558",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18235/0007558",
+            "title": "El Uso de Indicadores para la Gestión de Riesgo en Ciudades",
+            "publicationDate": "2007-04-24",
+            "workType": "report",
+            "authors": [
+              "Laura Acquaviva"
+            ],
+            "source": null,
+            "abstract": "Esta presentación fue comisionada por la Red de Desastres Naturales del Diálogo Regional de Política para la VII Reunión Hemisférica celebrada los días 23 y 24 de abril de 2007.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18235/0007558",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.11606/003195091",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.11606/003195091",
+            "title": "Avaliação de curvas características de sistemas eletrônicos de aquisição de imagens em mamografia digital",
+            "publicationDate": "2025-11-24",
+            "workType": "dissertation",
+            "authors": [
+              "Carolina Paiva Santos"
+            ],
+            "source": null,
+            "abstract": "Entre os principais fatores que interferem na detecção e classificação das lesões mamárias em uma imagem mamográfica, destaca-se o contraste que, dependendo de características da aquisição da imagem durante a exposição, pode afetar a visualização e interpretação de estruturas. Como o processo de aquisição da imagem mamográfica digital tem influência decisiva, então, na precisão do diagnóstico, obter informações relevantes de qualidade sobre esse processo é fundamental. Logo, o conhecimento de como se comporta a curva característica do sistema de registro - gráfico que proporciona obter a relação da resposta desse sistema em função da intensidade de radiação incidente - é fator relevante para análise do contraste da imagem digital. O objetivo deste trabalho foi, em sua etapa inicial, desenvolver técnicas destinadas ao reconhecimento da curva característica nos sistemas atuais de registro eletrônico de imagens mamográficas em equipamentos do tipo DR. Uma vez que as etapas de processamento se baseiam na imagem raw, a variedade de equipamentos, tecnologias, software de aquisição e características do processo contribui para gerar diferentes resultados na imagem pós-processada. Assim, es",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.11606/003195091",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.1v53jx18g",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.1v53jx18g",
+            "title": "Diseño de un codificador decodificador de voz y audio bajo un esquema unificado",
+            "publicationDate": "2021-10-12",
+            "workType": "dissertation",
+            "authors": [
+              "Daniel Edgar Sauceda Peña"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.1v53jx18g",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "fed86164d217406c9960",
+    "slug": "analisis-del-modelo-mode-para-el-diagnostico-dinamico-de-la-tiroiditis-d",
+    "title": "Análisis del modelo MoDE para el diagnóstico dinámico de la Tiroiditis de Hashimoto",
+    "excerpt": "Un nuevo marco de trabajo multimodal utiliza decodificadores de ecuaciones diferenciales para abordar la irregularidad de los datos clínicos en trastornos autoinmunes.",
+    "category": "biotecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-09T23:03:38.797Z",
+    "tags": [
+      "biotecnologia",
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Limitaciones de los modelos de diagnóstico actuales",
+        "paragraphs": [
+          "La Tiroiditis de Hashimoto (HT) se caracteriza por ser un trastorno autoinmune heterogéneo que presenta desafíos clínicos debido a la alta dispersión de los datos y la irregularidad en las visitas médicas. El documento señala que los modelos existentes dependen mayoritariamente de procesos de imputación que omiten la incertidumbre inherente al llenado de datos. Además, estas herramientas suelen limitarse a predicciones discretas punto a punto, lo que impide capturar la evolución continua e interpretable de la dinámica de la enfermedad en los pacientes."
+        ]
+      },
+      {
+        "heading": "Arquitectura y funcionamiento de MoDE",
+        "paragraphs": [
+          "Para mitigar estas deficiencias, se propone MoDE, un marco de trabajo multimodal que unifica el diagnóstico con la reconstrucción dinámica continua. El núcleo de esta propuesta es el 'Emulador Dinámico', el cual utiliza un decodificador de ecuaciones diferenciales ordinarias (ODE). Este componente permite derivar curvas de riesgo clínicamente interpretables y atribuciones de características por modalidad, permitiendo predecir el estado actual de la enfermedad a partir de historiales longitudinales que presentan irregularidades temporales."
+        ]
+      },
+      {
+        "heading": "Resultados experimentales y capacidad de generalización",
+        "paragraphs": [
+          "En pruebas realizadas con un conjunto de datos interno de HT, el modelo MoDE alcanzó un AUC de 0.947 en la clasificación de la enfermedad y un MAE de 0.202 en la reconstrucción, superando a los modelos de referencia actuales. El estudio también incluye una validación mediante el uso de conjuntos de datos externos ADNI, lo que sugiere una capacidad de generalización robusta para múltiples enfermedades. No obstante, el alcance de estos resultados se centra en la capacidad predictiva y la interpretabilidad del modelo propuesto."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "MoDE propone un cambio de paradigma al sustituir la imputación discreta por una reconstrucción dinámica mediante ODE. Aunque los resultados en HT y ADNI muestran un rendimiento superior en clasificación y reconstrucción, la investigación se enfoca en demostrar la viabilidad de un modelo interpretable para el manejo de enfermedades crónicas con datos irregulares."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "MoDE: An Interpretable Multimodal Dynamic Emulator for Hashimoto Thyroiditis Diagnosis",
+        "url": "https://arxiv.org/abs/2612.06984"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

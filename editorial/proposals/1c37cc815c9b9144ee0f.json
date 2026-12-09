@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "1c37cc815c9b9144ee0f",
+  "createdAt": "2026-12-09T23:03:36.450Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.07070",
+    "publishedAt": "2026-12-07T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio presenta HeteroST, un marco de aprendizaje de grafos heterogéneos diseñado para predecir la transcriptómica espacial (ST) a partir de imágenes de hematoxilina y eosina (H&E). Los modelos actuales suelen limitarse a grafos homogéneos que solo capturan la proximidad física local, ignorando interacciones morfológicas a larga distancia y dependencias de coexpresión génica. HeteroST aborda esto integrando la adyacencia espacial con la similitud morfológica para modelar dependencias estructurales y funcionales. Además, el modelo introduce Masked Gene Modeling (MGM) para preservar la regularización de la coexpresión y busca mitigar la susceptibilidad al ruido espacial y la falta de cuantificación de la incertidumbre predictiva.",
+    "research_questions": [
+      "¿Cómo puede un marco de grafos heterogéneos mejorar la predicción de la transcriptómica espacial en comparación con los modelos basados en grafos homogéneos?",
+      "¿De qué manera la integración de la similitud morfológica a larga distancia y la adyacencia espacial mejora la captura del microambiente tisular?",
+      "¿Cómo influye el uso de Masked Gene Modeling (MGM) en la preservación de las dependencias de coexpresión génica?"
+    ],
+    "claims_to_verify": [
+      "HeteroST logra modelar interacciones entre regiones morfológicamente similares pero espacialmente distantes.",
+      "La integración de similitud morfológica y adyacencia espacial mejora la precisión de la predicción de ST.",
+      "El uso de Masked Gene Modeling (MGM) ayuda a preservar las dependencias de coexpresión de genes.",
+      "El modelo aborda la susceptibilidad al ruido espacial mediante regularización explícita.",
+      "El marco permite una cuantificación de la incertidumbre predictiva para aumentar la fiabilidad clínica."
+    ],
+    "limitations": [
+      "El extracto no proporciona resultados cuantitativos ni métricas de rendimiento comparativas.",
+      "No se detalla la arquitectura específica de la cuantificación de la incertidumbre mencionada.",
+      "Falta información sobre el conjunto de datos utilizado para la validación del modelo.",
+      "No se especifica el impacto real de MGM en la reducción del error de predicción."
+    ],
+    "suggested_angle": "Evaluación de la eficacia de los grafos heterogéneos y la similitud morfológica para superar las limitaciones de proximidad local en la predicción de transcriptómica espacial.",
+    "confidence": "medium"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-09T23:01:25.602Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "HeteroST logra modelar interacciones entre regiones morfológicamente similares pero espacialmente distantes.",
+        "searchedAt": "2026-12-09T23:01:08.139Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.24275/uami.qb98mg47b",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.qb98mg47b",
+            "title": "Análisis de interacciones no covalentes entre regiones funcionales de neuroreceptores aminérgicos y moléculas con actividad neuropsiquiátrica",
+            "publicationDate": "2026-11-30",
+            "workType": "dissertation",
+            "authors": [
+              "Gerardo Padilla Bernal"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.qb98mg47b",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31819/9783964564795-002",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31819/9783964564795-002",
+            "title": "Regiones europeas y regiones americanas en la primera mitad del siglo XIX. Estructuras, relaciones y actores como bases de interacciones cognitivas en la expansión europea",
+            "publicationDate": "1999-12-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Regiones europeas y Latinoamérica (siglos XVIII-XIX)",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31819/9783964564795-002",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.4wq5ej544",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.4wq5ej544",
+            "title": "Dos puertos pueden ser muy similares pero no por ello igual de eficientes",
+            "publicationDate": "2026-11-05",
+            "workType": "posted-content",
+            "authors": [
+              "Aythami Padrón",
+              "Javier Ledesma"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.4wq5ej544",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.11606/d.2.2009.tde-07052010-084701",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.11606/d.2.2009.tde-07052010-084701",
+            "title": "Tão próximos, tão distantes: a justiça restaurativa entre comunidade e sociedade",
+            "publicationDate": "2015-11-06",
+            "workType": "dissertation",
+            "authors": [
+              "Juliana Cardoso Benedetti"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.11606/d.2.2009.tde-07052010-084701",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.3726/978-3-0351-0204-8/22",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3726/978-3-0351-0204-8/22",
+            "title": "Presencias e interacciones en los orígenes de las literaturas ibéricas: milagros, magias y maravillas entre latines y romances 305",
+            "publicationDate": "2016-07-11",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Interacciones entre las literaturas ibéricas",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3726/978-3-0351-0204-8/22",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La integración de similitud morfológica y adyacencia espacial mejora la precisión de la predicción de ST.",
+        "searchedAt": "2026-12-09T23:01:15.834Z",
+        "resultCount": 9,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 4
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W301968393",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W301968393",
+            "doi": "https://doi.org/10.35537/10915/43085",
+            "title": "Estudios funcionales comparados de la evolución de la segmentación en insectos",
+            "publicationDate": "2014-07-07",
+            "workType": "dissertation",
+            "authors": [
+              "Natalia Esponda-Behrens"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "La presente tesis comprende una revisión del desarrollo de Rhodnius prolixus (Stähl, 1859); anotación de genes del desarrollo temprano y estudios de expresión y funcionales de dos de esos genes. El objetivo general ha sido aportar datos que contribuyan a establecer redes génicas como blanco de la evolución de la forma en los insectos. Los objetivos específicos fueron: Identificar y anotar en el genoma de R.prolixus genes ortólogos a los genes HOX de Drosophila melanogaster (Meigen, 1830); caracterizar el cluster HOX y determinar la función de genes HOX mediante genómica funcional. Se identificaron 70 genes, la mayoría de ellos correspondientes al grupo de TF con homeobox. Se analizaron, curaron y anotaron 26 secuencias; incluyendo a los ocho HOX canónicos. Se logró demostrar que los genes HOX de R.prolixus están agrupados en un cluster y se plantean cinco agrupamientos probables. Los ensayos funcionales se realizaron usando un gen HOX ‒scr‒ y un activador HOX ‒caudal‒ involucrado en el establecimiento del eje anteroposterior. Para ello, se pusieron a punto las técnicas de hibridación in situ de embriones completos ‒WMISH‒ y de ARNi parental. La expresión de scr mostró un patrón aco",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.35537/10915/43085",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7221225920",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7221225920",
+            "doi": null,
+            "title": "Avances en el diagnóstico de cáncer de mama con tomosíntesis",
+            "publicationDate": "2026-07-08",
+            "workType": "dissertation",
+            "authors": [
+              "Pilar Sánchez Crivicich"
+            ],
+            "source": "Deposito de Investigacion Universidad de Sevilla (University of Seville)",
+            "abstract": "INTRODUCCIÓN: El cáncer de mama ha experimentado cambios vertiginosos en su diagnóstico y tratamiento. Los avances en los sistemas de diagnóstico han propiciado la implantación de la tomosíntesis digital de mama (DBT, del inglés Digital Breast Tomosynthesis) en programas diagnósticos y de cribado poblacional. La DBT es una técnica radiológica basada en la adquisición de proyecciones tomográficas cuyo principal beneficio es la reducción de la superposición del tejido mamario. Inicialmente se empleó en combinación con la mamografía digital (MD) para mejorar el rendimiento diagnóstico aunque con un incremento potencial de la dosis de radiación. La imagen sintetizada (IS) es una reconstrucción bidimensional obtenida a partir de la DBT que permite sustituir a la MD reduciendo la dosis de radiación y manteniendo, o incluso mejorando, la calidad diagnóstica. OBJETIVO: Evaluar la utilidad de la tomosíntesis digital de mama asociada a la imagen sintetizada en el diagnóstico del cáncer de mama y su impacto en los descriptores y la categorización del sistema BI-RADS®. MATERIAL Y MÉTODOS: Estudio observacional, retrospectivo y unicéntrico realizado en participantes de cribado oportunista con b",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7221225920",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4414428409",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4414428409",
+            "doi": "https://doi.org/10.4995/thesis/10251/224810",
+            "title": "Detección del Deterioro Cognitivo Leve mediante señales de Electroencefalografía e imágenes de Resonancia Magnética Nuclear",
+            "publicationDate": "2025-07-18",
+            "workType": "dissertation",
+            "authors": [
+              "Isabel Cristina Echeverri Ocampo"
+            ],
+            "source": "RiuNet (Universitat Politècnica de València)",
+            "abstract": "[ES] El Deterioro Cognitivo Leve (DCL) es una condición caracterizada por alteraciones cognitivas sutiles, más marcadas que las asociadas con el envejecimiento normal, pero sin alcanzar la severidad necesaria para el diagnóstico de demencia. Se considera un período intermedio entre el envejecimiento cognitivo normal y las primeras etapas de trastornos neurodegenerativos, como la enfermedad de Alzheimer. Por ello, resulta fundamental desarrollar estudios en fases tempranas del DCL que permitan identificar los procesos de degeneración cerebral. La electroencefalografía (EEG) y la resonancia magnética nuclear (RMN) se presentan como técnicas prometedoras para la detección temprana en este contexto. El EEG es una prueba neurofisiológica no invasiva que registra la actividad eléctrica cerebral mediante electrodos situados en la superficie craneal. En el ámbito del DCL, ha demostrado ser una herramienta valiosa para explorar la conectividad funcional, entendida como las interacciones dinámicas entre distintas regiones cerebrales, que reflejan la integridad de las redes neuronales subyacentes. Por su parte, la RMN es una técnica de imagen diagnóstica que utiliza campos magnéticos y ondas ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4995/thesis/10251/224810",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7237328359",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7237328359",
+            "doi": null,
+            "title": "Integrating formal concept analysis and natural language processing for the study of social dynamics on Reddit",
+            "publicationDate": "2026-06-01",
+            "workType": "dissertation",
+            "authors": [
+              "Marta Muñoz Aguilar"
+            ],
+            "source": "Repositorio Institucional de la Universidad de Málaga (University of Málaga)",
+            "abstract": "Este Trabajo de Fin de Grado desarrolla un marco analítico de ciencia de datos diseñado para analizar las dinámicas sociales en plataformas de interacción masiva, tomando como caso de estudio la red social Reddit. Actualmente, los foros se han convertido en repositorios inmensos de información pública, pero su exploración suele llevarse a cabo de manera parcial o independiente. El objetivo principal de este proyecto es superar el simple análisis descriptivo mediante la integración de la topología de la red (quién interactúa y qué posición ocupa) con el contenido semántico del discurso (qué dice y qué emociones expresa). Para lograrlo, se ha desarrollado un flujo de trabajo que combina técnicas de análisis de redes sociales con procesamiento de lenguaje natural. Una de las aportaciones más destacadas de este estudio es la comparativa empírica realizada entre algoritmos de procesamiento de lenguaje natural clásicos y modelos de inteligencia artificial generativa de última generación. Los resultados demuestran que las técnicas tradicionales basadas en el recuento de palabras fracasan al intentar procesar la ironía, el sarcasmo y la jerga especializada de la comunidad. Por otro lado, l",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7237328359",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "crossref:10.5821/dissertation-2117-96127",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5821/dissertation-2117-96127",
+            "title": "Estudio de la precisión del método de los componentes para la predicción del comportamiento rotacional de una basa de pilar : propuestas de mejora para el caso de estudio",
+            "publicationDate": "2023-10-10",
+            "workType": "dissertation",
+            "authors": [
+              "Jaume Alentorn Puigcerver"
+            ],
+            "source": null,
+            "abstract": "Connections between different structural elements, despite the fact that very often have been despised as structural components and have been considered as simple constructive details ,are key elements to guarantee a corree! force distribution and also to ensure a complete fitting between the model used in the design phase and the final built reality. Traditionally they have been design according only to the resistance criterion but, since the introduction of new standards as Eurocode, nowadays their calculation and design can be complemented with stiffness considerations and,still in an early development stage, with their rotation capacity or their ductility. This paper focuses on a particular type of connection: column bases. Besides to summarize all the theoretical approach of the componen! method,the Eurocode predictive method, it has been practically implemented to a specific column base example untilits predictive M-0 behaviour graphs have been obtained. The predicted behaviour of this worked example has been compared with the real ones, extracted from a finite element model appropriately tes ted and calibrated, with the main goal of determining the prediction precision of th",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5821/dissertation-2117-96127",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.29110",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.29110",
+            "title": "Contribución a integración de sistemas fotovoltaicos conectados a la red: recurso solar y predicción de la generación",
+            "publicationDate": "2022-10-10",
+            "workType": "dissertation",
+            "authors": [
+              "Daniel Masa Bote"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.29110",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/s0210-5691(04)70090-x",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/s0210-5691(04)70090-x",
+            "title": "Revisión sistemática de la precisión y la exactitud de la exploración clínica en la predicción de la recuperación neurológica de los pacientes en coma tras una parada cardíaca",
+            "publicationDate": "2004-01",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Medicina Intensiva",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/s0210-5691(04)70090-x",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4995/thesis/10251/203125",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/thesis/10251/203125",
+            "title": "Metodología de análisis para la mejora de la predicción de las curvas características de bombas trabajando como turbina operando a velocidad variable",
+            "publicationDate": "2024-03-26",
+            "workType": "dissertation",
+            "authors": [
+              "Frank Alex Plua Aguirre"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4995/thesis/10251/203125",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.37980/im.journal.ggcl.es.20262779",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.37980/im.journal.ggcl.es.20262779",
+            "title": "De la complejidad diagnóstica a la medicina de precisión: integración de la citogenética, la biología molecular y las terapias dirigidas",
+            "publicationDate": "2026-08-31",
+            "workType": "journal-article",
+            "authors": [
+              "Jorge D. Mendez-Rios"
+            ],
+            "source": "Genética y Genómica Clínica",
+            "abstract": "&lt;p&gt;La evolución continua de la medicina molecular está transformando no solo la manera en que se diagnostican las enfermedades, sino también la forma en que se comprenden sus mecanismos y se trata a los pacientes. Cada vez con mayor frecuencia, las presentaciones clínicas complejas requieren un enfoque integrado en el que la evaluación clínica tradicional, la patología, la citogenética, el diagnóstico molecular, la biología computacional y las terapias dirigidas se complementen entre sí. Los artículos presentados en este número ilustran esta transición a través de un espectro notablemente diverso de enfermedades genéticas, neoplásicas, cardiovasculares e infecciosas.&lt;/p&gt; &lt;p&gt;El primer artículo, &lt;em&gt;Triple mosaicismo cromosómico en un varón con síndrome de Turner, deleción 8p21.1pter y deleción Yq: primer reporte de caso&lt;/em&gt;, demuestra la complejidad que puede subyacer a las alteraciones cromosómicas y la importancia de combinar metodologías diagnósticas complementarias. La identificación de tres líneas celulares con anomalías cromosómicas, incluidas alteraciones numéricas y estructurales que involucran los cromosomas X, Y y 8, pone de manifiesto tanto ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.37980/im.journal.ggcl.es.20262779",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El uso de Masked Gene Modeling (MGM) ayuda a preservar las dependencias de coexpresión de genes.",
+        "searchedAt": "2026-12-09T23:01:22.809Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.24275/uami.zp38wd50x",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.zp38wd50x",
+            "title": "La creatividad política de las mujeres frente a la explotación laboral. El caso de las trabajadoras de limpieza en dependencias del gobierno de la Ciudad de México",
+            "publicationDate": "2026-11-24",
+            "workType": "dissertation",
+            "authors": [
+              "Angélica Jocelyn Soto Espinosa"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.zp38wd50x",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4995/thesis/10251/131705",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/thesis/10251/131705",
+            "title": "Uso de la Semántica Diferencial para el Análisis Perceptivo: Estudio de su Fiabilidad como Herramienta de Ayuda para el Diseño Conceptual de Productos Industriales",
+            "publicationDate": "2019-11-25",
+            "workType": "dissertation",
+            "authors": [
+              "Miguel Ángel Artacho Ramírez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4995/thesis/10251/131705",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.35139461.6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.35139461.6",
+            "title": "MARCO JURÍDICO DE LA FUERZA ARMADA POLICIAL:",
+            "publicationDate": "2025-03-22",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El uso no letal y el no uso de las armas por los agentes de policía",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.35139461.6",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.22490",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.22490",
+            "title": "Desarrollo y análisis bioinformático de mapas ómicos de interacción de proteínas y de coexpresión de genes: redes funcionales derivadas",
+            "publicationDate": "2019-07-24",
+            "workType": "dissertation",
+            "authors": [
+              "Carlos Prieto Sánchez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.22490",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35537/10915/46797",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/46797",
+            "title": "¿Preservar o producir? Tensiones en el uso agropecuario de los recursos naturales y el ambiente",
+            "publicationDate": "2019-09-02",
+            "workType": "dissertation",
+            "authors": [
+              "Luciana Muscio"
+            ],
+            "source": null,
+            "abstract": "La instalación desde fines del Siglo XX de un modelo de producción agropecuaria altamente intensivo establece una tensión creciente con la capacidad de sostenimiento de los territorios. La presente investigación se propone indagar en la tensión latente entre, el cuidado de los recursos naturales y el ambiente, y la puesta en producción de la tierra, por parte de productores de perfil familiar del Partido de Lobería (Pcia. Buenos Aires), en el contexto de aumento de la lógica extractiva. Focalizándonos en la tensión entre acción y sistema, esta investigación analiza las decisiones productivas de los agentes, en relación al uso de los recursos naturales que controlan y el ambiente con el que se vinculan. Buscamos, por un lado, comprender qué factores estructurales –tecnológicos, económicos y simbólicos- inciden, según el tipo de productor, en sus prácticas y elecciones productivas. Al mismo tiempo, analizamos cómo estos factores tensionan saberes y prácticas nuevas y tradicionales, en torno a las formas sustentables de producción. Por otro lado, dentro del margen de acción que los agentes tienen en la estructura, indagamos en las prácticas, rescatando sus posiciones en torno al cuida",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.35537/10915/46797",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "1c37cc815c9b9144ee0f",
+    "slug": "analisis-del-marco-heterost-para-la-prediccion-de-transcriptomica-espaci",
+    "title": "Análisis del marco HeteroST para la predicción de transcriptómica espacial",
+    "excerpt": "Un estudio propone un nuevo enfoque de grafos heterogéneos para superar las limitaciones de los modelos actuales en la interpretación de imágenes histológicas.",
+    "category": "biotecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-09T23:03:38.798Z",
+    "tags": [
+      "biotecnologia",
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Limitaciones de los modelos de grafos homogéneos",
+        "paragraphs": [
+          "El estudio identifica que los modelos actuales para la predicción de ST mediante imágenes H&E presentan cuellos de botella críticos. Estos sistemas dependen predominantemente de grafos homogéneos que solo capturan la proximidad física local. Esta limitación impide modelar interacciones multifacéticas dentro del microambiente tisular, como ocurre con regiones que son morfológicamente similares pero que se encuentran espacialmente distantes entre sí, lo que restringe la precisión del análisis."
+        ]
+      },
+      {
+        "heading": "Propuesta del marco HeteroST",
+        "paragraphs": [
+          "Para abordar estas deficiencias, se propone HeteroST, un marco de aprendizaje de grafos heterogéneos unificado. Este modelo construye un grafo que integra la adyacencia espacial con la similitud morfológica de largo alcance, permitiendo modelar dependencias estructurales y funcionales en todo el tejido. Además, el trabajo introduce el Masked Gene Modeling (MGM) como un mecanismo para intentar preservar la regularización de las dependencias de coexpresión génica."
+        ]
+      },
+      {
+        "heading": "Desafíos en la fiabilidad clínica y el ruido",
+        "paragraphs": [
+          "El autor señala que la ausencia de regularización explícita para la coexpresión de genes hace que las predicciones sean susceptibles al ruido espacial. Asimismo, se destaca que la falta de una cuantificación de la incertidumbre predictiva constituye un obstáculo para la fiabilidad de estas herramientas en contextos de uso clínico. El enfoque de HeteroST busca mitigar estos riesgos mediante la integración de la incertidumbre en su arquitectura de aprendizaje."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El trabajo propone HeteroST como una solución técnica para integrar similitud morfológica y adyacencia espacial en la predicción de ST. No obstante, el éxito de su implementación clínica dependerá de su capacidad para gestionar eficazmente el ruido espacial y proporcionar una cuantificación de incertidumbre robusta, aspectos que el documento identifica como limitaciones de los métodos previos."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Uncertainty-Aware Heterogeneous Graph Learning for Spatial Transcriptomics Prediction from Histology",
+        "url": "https://arxiv.org/abs/2612.07070"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

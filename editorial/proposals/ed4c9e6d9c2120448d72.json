@@ -1,0 +1,512 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "ed4c9e6d9c2120448d72",
+  "createdAt": "2026-12-09T23:02:45.069Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.07331",
+    "publishedAt": "2026-12-07T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio investiga por qué los modelos de lenguaje continúan rechazando peticiones inofensivas tras un intento fallido de 'jailbreak'. Los autores identifican un circuito neuronal compacto en ocho modelos de pesos abiertos que genera una 'sospecha del usuario'. Este fenómeno no altera la representación de la nueva petición, sino que utiliza cabezales de atención para activar neuronas en capas tardías que desplazan la respuesta hacia el rechazo. Se observa que esta sospecha actúa como un mecanismo de defensa, especialmente en modelos Llama, al alinearse con la dirección que bloquea ataques fragmentados. El estudio sugiere que es posible restaurar respuestas inofensivas reseteando únicamente el subespacio que contiene esta sospecha.",
+    "research_questions": [
+      "¿Qué mecanismo neuronal permite que un intento de jailbreak previo afecte la respuesta a peticiones inofensivas posteriores?",
+      "¿Cómo influye la 'sospecha del usuario' en la representación de las peticiones en las capas tardías del modelo?",
+      "¿Es posible mitigar los rechazos excesivos sin comprometer la capacidad de defensa del modelo contra ataques reales?"
+    ],
+    "claims_to_verify": [
+      "La sospecha del usuario es inferida por las acciones del usuario y no por sus declaraciones explícitas.",
+      "Un circuito de cabezales de atención y neuronas en capas tardías es responsable del desplazamiento hacia el rechazo.",
+      "La sospecha del usuario reside en el mismo subespacio que se utiliza para rechazar jailbreaks en modelos Llama.",
+      "Resetear el subespacio de la sospecha restaura la capacidad de responder a peticiones inofensivas sin eliminar otras defensas."
+    ],
+    "limitations": [
+      "El estudio se limita a ocho modelos de pesos abiertos.",
+      "No se detalla la metodología completa para el 'reseteo' del subespacio en el extracto proporcionado.",
+      "La evidencia se basa en observaciones de conversaciones reales y controladas sin especificar la diversidad de los datasets."
+    ],
+    "suggested_angle": "Análisis del circuito neuronal de 'sospecha' que causa rechazos injustificados en modelos de lenguaje tras intentos de jailbreak.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-09T22:55:17.538Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "La sospecha del usuario es inferida por las acciones del usuario y no por sus declaraciones explícitas.",
+        "searchedAt": "2026-12-09T22:55:09.775Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7132067343",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7132067343",
+            "doi": null,
+            "title": "La cobertura del juicio sobre el crimen de las turistas francesas, por los diarios El Tribuno y Perfil",
+            "publicationDate": "2016-12-30",
+            "workType": "dissertation",
+            "authors": [
+              "Julio Osvaldo Nakhle"
+            ],
+            "source": "Repositorio Institucional UCASAL",
+            "abstract": "Este trabajo tiene como propósito exponer las principales notas de la cobertura en el juicio sobre el crimen de las turistas francesas Cassandre Bouvier y Houria Moumni, en dos medios gráficos de importancia como lo son el diario salteño El Tribuno y el nacional Editorial Perfil. Se trató de un trabajo de investigación cualitativo y descriptivo/explicativo y que contó con una muestra no probabilística que detallan los hechos que marcaron tendencia en uno y otro periódico. El estudio se llevó a cabo a través de los análisis de cada artículo seleccionado, teniendo en cuenta los recursos que se utilizaron para las notas policiales en ambos medios de comunicación, los títulos que se eligieron para atraer al lector y la repercusión que tuvo el desenlace de un hecho histórico que fue cubierto por decenas de medios locales, nacionales e internacionales. The purpose of this work is to show the main articles of the trial for the murdered of two French tourists in Salta, Cassadre Bouvier and Houria Moumni, published in two important newspapers, the Saltenian newspaper EL Tribuno and the national newspaper Editorial Perfil. This work was based on a qualitative and descriptive/explanatory whic",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W7132067343",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4319430174",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4319430174",
+            "doi": "https://doi.org/10.24844/em1201.01",
+            "title": "Educación y didáctica de las matemáticas",
+            "publicationDate": "2000-04-01",
+            "workType": "article",
+            "authors": [
+              "Buy Brousseau"
+            ],
+            "source": "Educación matemática",
+            "abstract": "Resumen. Siempre nos hemos preguntado cuáles son los aportes de los conocimientos matemáticos \"necesarios\" para la educación y la sociedad y cómo llevar a cabo dichos aportes. Hoy en día nos cuestionamos, además, acerca de los medios que hemos creado para responder a esta demanda inicial: en qué medida el éxito de la difusión de los conocimientos matemáticos depende de las Ciencias de la educación o de las matemáticas mismas, o qué lugar tienen en esta difusión los conocimientos de didáctica, y más precisamente de la didáctica de las matemáticas, qué instituciones pueden asegurar la coherencia y la pertinencia de este género de conocimientos ... Más que un panorama amplio, les propongo hacer un recorrido por estas preguntas siguiendo un itinerario que conozco porque Io he seguido. Así pues, me limitaré a lo siguiente:• Presentar una de las aproximaciones a la enseñanza -asumida como objeto de estudio-que se desarrolló a partir de los años 60 de manera complementaria o paralelamente a otras.• Indicar qué parte puede ser considerada para la enseñanza de la educación de los alumnos y para la formación de los maestros.• Plantear algunas preguntas sobre el estatuto epistemológico, cient",
+            "citedByCount": 199,
+            "url": "https://doi.org/10.24844/em1201.01",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2969079547",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2969079547",
+            "doi": "https://doi.org/10.35376/10324/38478",
+            "title": "La figura del intérprete de lenguas en el cine de ficción",
+            "publicationDate": "2015-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Javier Martínez Romera"
+            ],
+            "source": "UVaDOC UVaDOC University of Valladolid Documentary Repository (University of Valladolid)",
+            "abstract": "La investigación realizada ha localizado y analizado un corpus de 85 películas producidas entre 1932 y 2014 en un amplio espectro de cinematografias para estudiar la presencia, importancia y utilización de la figura del intérprete de lenguas en sus diversas técnicas y modalidades. El valor académico de la investigación es esencialmente didáctico para proporcionar a los docentes un instrumento más de enseñanza, valoración y caracterización de la interpretación. El análisis de los filmes se acompaña con un estudio de sus coordenadas históricas, artísticas y de producción y recepción y se centra en la valoración de la actuación de los intérpretes en cuanto a su formación, calidad de la interpretación o respeto al código ético propio de la profesión, también considerado su violación como un elemento atractivo para las convenciones dramáticas del cine. Asimismo, también se contextualiza la labor de los intérpretes dentro de la evolución histórica de la profesión desde la antigüedad clásica hasta los conflictos del mundo actual.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35376/10324/38478",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1546725972",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1546725972",
+            "doi": null,
+            "title": "El discurso expositivo del profesor en contexto escolar en L1 y L2",
+            "publicationDate": "2012-02-15",
+            "workType": "dissertation",
+            "authors": [
+              "Félix Villalba Martínez"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "Esta investigación analiza el discurso expositivo del profesor en el contexto escolar; es decir, la forma en la que se organizan y trasmiten las explicaciones curriculares, tanto en primera como en segunda lengua. Se trata de una investigación enmarcada en el ámbito de los estudios sobre inmigración y que responde a un doble objetivo. Por una parte, pretende aportar un conocimiento más detallado del discurso del profesor; y por otra, entender la dificultad que puede plantear cuando se dirige a escolares que poseen una lengua materna (LM) diferente a la de la escuela. El discurso del aula ha sido estudiado con profusión atendiendo a su dimensión interactiva, centrándose en el intercambio de turnos de habla que se produce entre profesores y estudiantes. Aquí, sin embargo, el interés reside en el discurso (en sí) que produce el profesor y en los componentes lingüísticos y cognitivos que lo caracterizan. Se intenta averiguar si se trata de un modelo discursivo específico e identificable que subyace a las variaciones individuales de los diferentes profesores.",
+            "citedByCount": 3,
+            "url": "https://openalex.org/W1546725972",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7155281064",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7155281064",
+            "doi": null,
+            "title": "Negligencia médica y normas éticas del personal médico en la región San Martín, 2015-2025",
+            "publicationDate": "2025-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Jorge Omar Alfaro Requejo"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "La investigación contribuyó con el objetivo de desarrollo sostenible N°16: Paz, justicia e instituciones sólidas. Tuvo como objetivo determinar la manera en que se investigó y sanciono la negligencia médica en aras de cumplir las normas éticas del personal médico; analizando la gestión de casos de negligencia médica en la región San Martín entre 2015-2025. Para ello, primero se evaluó el modo de proceder de los operadores de justicia en las investigaciones y sanciones de la negligencia médica ocurridas en este periodo. Segundo, se valoró la forma en que se reparó e indemnizó a las víctimas de negligencia médica en la región. Estos objetivos enfatizaron los mecanismos de investigación y sanción, y su adecuación a las normas éticas del personal médico, contextualizando limitaciones legales y estructurales. Esta investigación cualitativa, basada en entrevistas y análisis documental, evidenció deficiencias en protocolos institucionales para casos de negligencia médica, falta de especialistas, recursos y prácticas informales. Aun así, algunos actores mostraron voluntad de cumplir normas éticas y mejorar procesos mediante peritos especializados. Se concluye que, se requiere capacitar éti",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7155281064",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.64628/aao.nsudt5ae6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.nsudt5ae6",
+            "title": "Por qué Netflix es diferente para cada usuario",
+            "publicationDate": "2021-06-28",
+            "workType": "posted-content",
+            "authors": [
+              "Antoni Telo"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.64628/aao.nsudt5ae6",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.69507/balances.4.13.21.412",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.69507/balances.4.13.21.412",
+            "title": "Satisfacción del usuario por la calidad de atención en emergencias del hospital de contingencia de Tingo María",
+            "publicationDate": "2025-06-30",
+            "workType": "journal-article",
+            "authors": [
+              "Karen Josseline Horruitiner Beltrán"
+            ],
+            "source": "Balance's",
+            "abstract": "Objetivo:Determinar la influencia de la calidad de atención médica del área de emergencia en el nivel de satisfacción del usuario. Metodología:Mediante un diseño muestral aleatorio simple, se aplicó una encuesta a 425 usuarios. El estudio corresponde a una investigación de nivel explicativo no experimental de corte transversal. Para el desarrollo de la investigación se utilizó el método hipotético deductivo.Resultados:Se llega a corroborar la hipótesis planteada, para ello se ha utilizado las ecuaciones estructurales por la complejidad que se presenta entre la calidad y la satisfacción del usuario. Mediante el uso de variables latentes, como es el caso del procedimiento de atención del médico y una influencia directa sobre la responsabilidad social; así como, lasprácticas administrativas influyen del igual modo sobre la satisfacción general, seguridad del usuario y responsabilidad social. También, la integridad tiene una implicancia negativa sobre la responsabilidad social. Conclusión:Se destaca la necesidad de mejorar la calidad de la atención médica en el área de emergencia, abogando por estrategias centradas en factores como la accesibilidad, la comunicación, la competencia del ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.69507/balances.4.13.21.412",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.7764/tesisuc/com/22328",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/tesisuc/com/22328",
+            "title": "Del testimonio al testimonial : propuesta de conceptualización del Contenido Generado por Usuario de carácter testimonial (CGUt) en Twitter aplicada al caso de las protestas contra el impeachment de Dilma Rousseff.",
+            "publicationDate": "2023-03-06",
+            "workType": "dissertation",
+            "authors": [
+              "Marcelo Luis Barbosa Santos"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/tesisuc/com/22328",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5771/9789564074306-1",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5771/9789564074306-1",
+            "title": "Estudio práctico del delito de estafa en las sociedades por acciones",
+            "publicationDate": "2023",
+            "workType": "book-chapter",
+            "authors": [
+              "Gustave Grandjean"
+            ],
+            "source": "Estudio práctico del delito de estafa en las sociedades por acciones",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5771/9789564074306-1",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.9788/tp2013.3-ee01esp",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.9788/tp2013.3-ee01esp",
+            "title": "La revelación del diagnóstico de la infección por el VIH en el contexto del asesoramiento: la versión del usuario",
+            "publicationDate": "2013",
+            "workType": "journal-article",
+            "authors": [
+              "Diva M. F. C. Moreno",
+              "Alberto O. Advíncula Reis"
+            ],
+            "source": "Temas em Psicologia",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.9788/tp2013.3-ee01esp",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Un circuito de cabezales de atención y neuronas en capas tardías es responsable del desplazamiento hacia el rechazo.",
+        "searchedAt": "2026-12-09T22:55:10.894Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.1016/j.semerg.2023.102125",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/j.semerg.2023.102125",
+            "title": "Eutanasia en España: hacia las competencias del médico responsable en Atención Primaria desde el Trabajo Social",
+            "publicationDate": "2024-03",
+            "workType": "journal-article",
+            "authors": [
+              "J.M. Jiménez Rodríguez"
+            ],
+            "source": "Medicina de Familia. SEMERGEN",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.1016/j.semerg.2023.102125",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctt1v2xt4b.8",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctt1v2xt4b.8",
+            "title": "LA ENCUESTA:",
+            "publicationDate": "2017-09-16",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Éxito",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.2307/j.ctt1v2xt4b.8",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4067/s0718-22012015000100003",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4067/s0718-22012015000100003",
+            "title": "GEOGRAFÍA DE UN DESPLAZAMIENTO: EL CIRCUITO PERIURBANO EN LOS SIETE LOCOS DE ROBERTO ARLT",
+            "publicationDate": "2015-07",
+            "workType": "journal-article",
+            "authors": [
+              "Juan D Cid Hidalgo"
+            ],
+            "source": "Alpha (Osorno)",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4067/s0718-22012015000100003",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24254/cnib.21.70",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24254/cnib.21.70",
+            "title": "Uso de capas PML en el Modelado del Campo Acústico de un Transductor HIFU Cóncavo",
+            "publicationDate": "2021-12-11",
+            "workType": "dissertation",
+            "authors": [
+              "J. C. García-López"
+            ],
+            "source": null,
+            "abstract": "High intensity focused ultrasound (HIFU) as a non-invasive technique is under study due to its application in rehabilitation and as oncological therapy. High intensity pressure in a millimetric space generates high acoustic intensity that produces an ablation temperature (&gt; 60 °C). For treatment planning in cancer therapy and systems characterization, it is usual to use computational modeling. Finite Element Method (FEM) is a common tool used to solve acoustic fields produced by HIFU transducers. However, the computational cost could represent an issue; therefore, it is necessary to simplify the model to try obtaining an approximate solution that can be validated. In this work, modeling of the acoustic propagation of a HIFU transducer was made by means of a perfectly absorbing artificial layer named perfectly matched layer (PML). The methodology consisted in the proposal of a minimum distance to place this layer from the region of interest, which keeps a relation to the focal zone. The results showed a decrease in the number of elements used for the solution; consequently, there was a reduction of more than twice the simulation time compared to a reference model. The simulations",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24254/cnib.21.70",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.t5fjfu6tm",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.t5fjfu6tm",
+            "title": "Así es el norovirus responsable del brote en el crucero de Burdeos",
+            "publicationDate": "2026-05-13",
+            "workType": "posted-content",
+            "authors": [
+              "Raúl González"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.t5fjfu6tm",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La sospecha del usuario reside en el mismo subespacio que se utiliza para rechazar jailbreaks en modelos Llama.",
+        "searchedAt": "2026-12-09T22:55:13.122Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.31819/9783968694856-008",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31819/9783968694856-008",
+            "title": "Discurso VI Lo que se llama “acaso” tiene causa que lo determine en las disposiciones de la providencia",
+            "publicationDate": "2023-10-24",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El hombre tranquilo, o reflexiones para mantener la paz del corazón en cualquier fortuna",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31819/9783968694856-008",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1163/9789004412569_hrla-c02489",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1163/9789004412569_hrla-c02489",
+            "title": "Memoria de las operaciones que han tenido lugar en la Oficina Especial de Desamortización del Distrito, desde el 7 de enero en que se abrio, hasta el 5 de diciembre de 1861, en que cesaron sus labores, para continuarlas la Junta Superior de Hacienda, creada en virtud de la ley de 17 de julio del mismo año.",
+            "publicationDate": "2023-07-25",
+            "workType": "dataset",
+            "authors": [],
+            "source": "History of Religiosity in Latin America Online, c. 1830–1970",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1163/9789004412569_hrla-c02489",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.21142/tm.2024.3581",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.21142/tm.2024.3581",
+            "title": "Factores que se relacionan en la satisfacción laboral del usuario interno en el servicio de emergencia de una clínica privada de la ciudad de Arequipa - 2022",
+            "publicationDate": "2024-11-20",
+            "workType": "dissertation",
+            "authors": [
+              "Jorge Antonio Echevarría Villanueva",
+              "Rossana Fabiola Portugal Mendiguri"
+            ],
+            "source": null,
+            "abstract": "Objetivos: Identificar los factores que se relacionan en la Satisfacción Laboral (SL) del usuario interno en el servicio de emergencia de una clínica privada de la ciudad de Arequipa – 2022. Método: estudio observacional, descriptivo, transversal con muestreo censal a 47 trabajadores del servicio de emergencia de la clínica privada, a los cuales se aplicó una ficha sociodemográfica y laboral, un cuestionario de Factores Motivacionales de Herzberg y un cuestionario SL-SPC. Resultados: Se evidencia que los usuarios internos se encuentran en mayor proporción en edades de más de 45 años, son de sexo femenino y nivel de estudio técnico, con el ingreso económico entre S/.3500 – S/.4500, y con niveles altos de motivación intrínseca y extrínseca, los cuales tienen una tendencia a tener niveles altos de satisfacción laboral. Conclusiones: Los factores sociodemográficos que influyen en la SL son: la edad, sexo, estado civil y nivel de estudio. Así mismo, solo el factor de ingreso económico incide en la SL. También, la motivación extrínseca está relacionadas con la satisfacción laboral. Así mismo, la situación laboral, años de servicio y motivación extrínseca no tienen relación con la SL de l",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.21142/tm.2024.3581",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4995/thesis/10251/133996",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/thesis/10251/133996",
+            "title": "Modelos y métodos de Participación del Usuario en el Diseño de Productos y Servicios",
+            "publicationDate": "2020-01-07",
+            "workType": "dissertation",
+            "authors": [
+              "Lucía Sánchez de la Guía"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4995/thesis/10251/133996",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv893k3q.3",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv893k3q.3",
+            "title": "PARA EMPEZAR",
+            "publicationDate": "2018-12-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Hasta que el amor les dure",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv893k3q.3",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "ed4c9e6d9c2120448d72",
+    "slug": "analisis-del-circuito-neuronal-de-sospecha-tras-intentos-de-jailbreak-en",
+    "title": "Análisis del circuito neuronal de sospecha tras intentos de jailbreak en modelos de lenguaje",
+    "excerpt": "Un estudio identifica un mecanismo interno en modelos de pesos abiertos que provoca rechazos injustificados en peticiones inofensivas tras un intento de ataque fallido.",
+    "category": "futuro",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-09T23:03:38.796Z",
+    "tags": [
+      "futuro",
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "El fenómeno de la persistencia del rechazo",
+        "paragraphs": [
+          "El estudio aborda la cuestión de por qué un ataque rechazado influye en las respuestas posteriores de un modelo de lenguaje. Se observa que, tras un intento de jailbreak o una petición dañina, las solicitudes inofensivas subsiguientes del mismo usuario son rechazadas con mayor frecuencia. Este comportamiento ocurre tanto en conversaciones reales como en entornos controlados, sugiriendo que el modelo mantiene una especie de sospecha basada en las acciones previas del usuario y no en sus declaraciones explícitas, sin modificar la representación de la nueva entrada."
+        ]
+      },
+      {
+        "heading": "Identificación del circuito neuronal",
+        "paragraphs": [
+          "Mediante el análisis de ocho modelos de pesos abiertos, los autores han localizado un circuito neuronal compacto responsable de este efecto. El proceso se activa a través de unos pocos cabezales de atención que leen los turnos anteriores del usuario, los cuales impulsan neuronas en las capas tardías del modelo. Estas neuronas desplazan la generación de la respuesta hacia el rechazo en el punto donde se produce la salida. Se ha identificado que los excesos de rechazo tras intentos de jailbreak reales transitan por este mismo sitio computacional."
+        ]
+      },
+      {
+        "heading": "La sospecha como mecanismo de defensa",
+        "paragraphs": [
+          "La investigación plantea que esta sospecha actúa también como una medida de protección. En los modelos Llama, este mecanismo se alinea con la dirección que rechaza ataques diseñados para fragmentar un objetivo dañino en pasos aparentemente inofensivos. El estudio propone una hipótesis de mitigación: al resetear únicamente el subespacio que contiene esta sospecha, es posible restaurar las respuestas inofensivas, permitiendo que la defensa principal del modelo opere de manera independiente y sin afectar la utilidad de las peticiones legítimas."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El trabajo identifica un circuito específico que vincula la sospecha del usuario con el rechazo de peticiones legítimas tras un ataque fallido. Aunque se propone que el reseteo de este subespacio podría mitigar el problema, el estudio se centra en la descripción del mecanismo y su función defensiva en modelos específicos, dejando abierta la cuestión de la optimización total de estas protecciones."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
+        "url": "https://arxiv.org/abs/2612.07331"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

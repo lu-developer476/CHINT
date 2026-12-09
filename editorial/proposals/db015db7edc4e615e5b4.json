@@ -1,0 +1,538 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "db015db7edc4e615e5b4",
+  "createdAt": "2026-12-09T23:02:27.659Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.06865",
+    "publishedAt": "2026-12-07T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio investiga la portabilidad de parámetros en la transferencia de modelos heterogéneos, proponiendo el concepto de transferibilidad heterogénea condicionada al portador. Los autores formalizan la ambigüedad entre la recuperación de parámetros de la fuente y la información de la ruta (activaciones, comportamiento del profesor, optimización del receptor). Mediante un modelo de ciclo oculto Gaussiano y análisis de correspondencia, distinguen entre la recuperación de la fuente y la información de la ruta. Los resultados preliminares muestran que el aumento del replay del objetivo (de 0 a 300 ejemplos) incrementa significativamente el F1 del constructor sin fuente en NYT (70.89 puntos), mientras que las sondas estáticas de parámetros por sí solas resultan débiles.",
+    "research_questions": [
+      "¿Cómo se distingue la recuperación de parámetros de la fuente de la recuperación de la información de la ruta en la transferencia heterogénea?",
+      "¿En qué medida el replay del objetivo influye en la capacidad de un constructor sin fuente para reconstruir la tarea?",
+      "¿Qué papel juegan las activaciones y el comportamiento del profesor frente a los parámetros estáticos en la transferencia de modelos?"
+    ],
+    "claims_to_verify": [
+      "La transferencia heterogénea puede mejorar al receptor incluso si los parámetros de la fuente no son portables.",
+      "Aumentar el target replay de 0 a 300 ejemplos eleva el F1 del constructor sin fuente en 70.89 puntos en NYT.",
+      "Las sondas estáticas de solo parámetros son débiles en comparación con las activaciones y el comportamiento del profesor.",
+      "Un modelo de ciclo oculto Gaussiano permite derivar un umbral de coincidencia de señal débil."
+    ],
+    "limitations": [
+      "El extracto de la evidencia está incompleto (el texto se corta al final).",
+      "No se detallan las especificaciones completas de los seis sistemas auditados.",
+      "Los resultados de F1 se mencionan para un dataset específico (NYT) sin mayor contexto de generalización."
+    ],
+    "suggested_angle": "Explorar la transición de la dependencia de parámetros hacia la importancia de la información de ruta y el replay en la transferencia de modelos heterogéneos.",
+    "confidence": "medium"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-09T22:54:49.959Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "La transferencia heterogénea puede mejorar al receptor incluso si los parámetros de la fuente no son portables.",
+        "searchedAt": "2026-12-09T22:54:40.699Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2730748444",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2730748444",
+            "doi": null,
+            "title": "Los orígenes de la izquierda ecuatoriana",
+            "publicationDate": "2001-01-01",
+            "workType": "article",
+            "authors": [
+              "Alexei Páez Cordero"
+            ],
+            "source": "UNM’s Digital Repository (University of New Mexico)",
+            "abstract": "Based on the author's thesis (postgrado)--Facultad Latinoamericana de Ciencias Sociales, Sede Ecuador, 1989. 1.- El Contexto: Ecuador 1895-1930 2.- El socialismo, América Latina y el Mundo 3.- Cultura popular y protosocialismo 4.- El partido socialista ecuatoriano. 1926-1931",
+            "citedByCount": 29,
+            "url": "https://openalex.org/W2730748444",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2499790535",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2499790535",
+            "doi": null,
+            "title": "Neuromarketing y nuevas estrategias de la mercadotecnia: análisis de la eficiencia publicitaria en la diferenciación de género y la influencia del marketing sensorial y experiencial en la decisión de compra",
+            "publicationDate": "2016-02-03",
+            "workType": "dissertation",
+            "authors": [
+              "Alexia de la Morena Gómez"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "La aplicación de las neurociencias en el conocimiento del ser humano ha demostrado cómo el empleo de estímulos sensoriales y experienciales influyen en la atención, el agrado, las emociones, el compromiso –engagement- y la memoria -recuerdo y reconocimiento- de las marcas en entornos publicitarios relacionados con la decisión de compra. El objeto a través del empleo del Neuromarketing es determinar las áreas y funciones de las activaciones cerebrales que modulan la conducta del consumidor relacionadas con la mercadotecnia y el proceso de compra en entornos comerciales. Asimismo identifica el efecto que la publicidad genera en hombres y mujeres al encontrar diferencias de género de cómo les impacta la publicidad como la utilización de personajes célebres a cada uno de ellos, con los que adecuar los mensajes a los segmentos de mercado que tiendan a la excelencia de la eficiencia publicitaria con los que ayudar a los protagonistas clave del sector de la marketing y la publicidad. A través de un estudio propio de Neuromarketing se analiza el comportamiento de hombres y mujeres durante la visualización de los anuncios publicitarios como recurso estratégico para mejorar la eficiencia pub",
+            "citedByCount": 43,
+            "url": "https://openalex.org/W2499790535",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2973529280",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2973529280",
+            "doi": null,
+            "title": "Efecto de la proporción de los componentes de la dieta en distintos aspectos del metabolismo de la rata en un contexto de obesidad",
+            "publicationDate": "2019-06-27",
+            "workType": "dissertation",
+            "authors": [
+              "Laia Oliva Lorenzo"
+            ],
+            "source": "Dipòsit Digital de la Universitat de Barcelona (Universitat de Barcelona)",
+            "abstract": "El sobrepeso y la obesidad son condiciones patológicas, con una prevalencia elevada, que están consideradas como una de las principales causas de mortalidad. Los factores genéticos, y especialmente, los factores ambientales y los estilos de vida son determinantes para su desarrollo. Existen varias patologías asociadas a la obesidad como la resistencia a la acción de la insulina, la hipertensión, la hiperlipidemia y las enfermedades cardiovasculares, que son las principales comorbilidades del síndrome metabólico. A lo largo de las décadas se han desarrollado infinidad de estudios enfocados en la prevención y el tratamiento de la obesidad y sus complicaciones, la mayoría de ellos relacionados con el control del peso a través de la intervención nutricional, que se basa principalmente en la modificación de la proporción de los macronutrientes de la dieta. Sin embargo, dichas modificaciones conllevan adaptaciones metabólicas que, con la tentativa de mantener la homeostasis en el organismo, pueden comprometer algunas funciones biológicas. En la presente Tesis, se han estudiado algunas de las adaptaciones metabólicas que se producen tras aplicar una intervención nutricional con cuatro die",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2973529280",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2182808410",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2182808410",
+            "doi": "https://doi.org/10.35537/10915/49965",
+            "title": "Evaluación geohidrológica en la región costera oriental de la provincia de Buenos Aires: Caso de estudio: Pinamar",
+            "publicationDate": "2015-11-25",
+            "workType": "dissertation",
+            "authors": [
+              "Leandro Rodrigues Capítulo"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "La explotación intensiva, la falta de estudios de evaluación que apoyen la planificación y gestión de los recursos, la falta de redes de monitoreo son rasgos comunes en distintos acuíferos costeros a nivel mundial. Además el agua subterránea en las regiones litorales presenta características particulares en relación a la génesis y a su comportamiento hidrológico. Esta situación general es aplicable a la costa oriental de la Provincia de Buenos Aires, donde se desarrolla un cordón costero que almacena la única fuente disponible de agua dulce para satisfacer la demanda hídrica de la población. El objetivo de este trabajo fue precisamente evaluar dicha fuente en el Partido de Pinamar, incluyendo a sus condiciones naturales y a las modificaciones antrópicas. Con esta finalidad se ha generado información básica para alcanzar aportes que permitan avanzar en el conocimiento geohidrológico de la región. Se destaca que entre septiembre de 2011 y marzo de 2015, las tareas realizadas incluyeron, entre otras, la ejecución de 47 perforaciones de estudio mediante técnicas manuales y rotativas, tanto someras (hasta 15 m) como profundas (hasta 50 m); se instaló una red monitora de aguas subterráne",
+            "citedByCount": 23,
+            "url": "https://doi.org/10.35537/10915/49965",
+            "primaryField": "Environmental Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3126843190",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3126843190",
+            "doi": null,
+            "title": "De la radio tradicional a la radio on line: estudio de caso mediante las radiodifusoras de la provincia de Cotopaxi",
+            "publicationDate": "2018-08-01",
+            "workType": "dissertation",
+            "authors": [
+              "C Claudia María Maldonado",
+              "Juan Carlos"
+            ],
+            "source": "Digital Repository Technical University of Cotopaxi (Universidad Técnica de Cotopaxi)",
+            "abstract": "The emergence of new technologies continue to innovate people's daily lives. Therefore, the current era is digital and the world demands a change before the new technologies and the media cannot be left behind. Consequently, this project shows the impact of the web on conventional radio. In addition, the general objective of the research was to know the challenges of traditional radio before Web 2.0 and the emergence of online radio. In addition, the methodology used was a non-experimental, cross-sectional, descriptive design, from a qualitative approach. Well, we investigated reasons, consequences and challenges that traditional radio has gone through to coexist with new inventions (internet). The analysis units were the seven conventional radio stations of Latacunga city. Likewise, we worked with the research technique called \"case study\" and the research instrument used to access the discourses was the individual interview with their respective questionnaire. The research concludes stating that with the emergence of social networks, the emergence of new generations and the migration of Ecuadorians, most people began to consume open signal. It is there, where the radio began to g",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W3126843190",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.64628/aao.p3hce3hyd",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.p3hce3hyd",
+            "title": "La bacteria de la tuberculosis “roba” la vitamina B12 a los humanos, y saberlo puede mejorar los tratamientos",
+            "publicationDate": "2024-04-09",
+            "workType": "posted-content",
+            "authors": [
+              "Laura Morte"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.p3hce3hyd",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.rs3dc56sn",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.rs3dc56sn",
+            "title": "Analizar la voz puede mejorar el pronóstico de los pacientes de ELA",
+            "publicationDate": "2021-08-03",
+            "workType": "posted-content",
+            "authors": [
+              "Francesc Tehas"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.rs3dc56sn",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.22514/j.androl.2026.020",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22514/j.androl.2026.020",
+            "title": "Minocycline can improve the sperm parameters and regulates hormonal receptor expression in a varicocele-induced rat modelLa minociclina puede mejorar los parámetros espermáticos y regular la expresión de receptores hormonales en un modelo de rata inducido por varicocele",
+            "publicationDate": "2026",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Revista Internacional de Andrología",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22514/j.androl.2026.020",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.dxpckuc9c",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.dxpckuc9c",
+            "title": "¿Puede el turismo gastronómico mejorar la competitividad de los destinos emergentes?",
+            "publicationDate": "2025-04-29",
+            "workType": "posted-content",
+            "authors": [
+              "Cristina Neira",
+              "Juan Fernández"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.dxpckuc9c",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.6d56zw69h",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.6d56zw69h",
+            "title": "¿Son los parámetros electrocinéticos, constantes con la composición química? Influencia de la especiación química en los parámetros electrocinéticos del sistema Fe(III)/Fe(II) en H2SO4",
+            "publicationDate": "2020-09-03",
+            "workType": "dissertation",
+            "authors": [
+              "Adrián Francisco Gil Méndez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.6d56zw69h",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Aumentar el target replay de 0 a 300 ejemplos eleva el F1 del constructor sin fuente en 70.89 puntos en NYT.",
+        "searchedAt": "2026-12-09T22:54:42.339Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.62659/cf2103806",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.62659/cf2103806",
+            "title": "Principio de igualdad y tutela judicial efectiva sin indefensión en el proceso social, en especial en el acto del juicio: puntos críticos y propuestas de reforma",
+            "publicationDate": "2021",
+            "workType": "book-part",
+            "authors": [
+              "María del Carmen López Hormeño"
+            ],
+            "source": "Propuestas de reforma de la Ley Reguladora de la Jurisdicción Social",
+            "abstract": "En el proceso laboral no rige el principio de igualdad material, sino el de igualdad formal, en el sentido de mantener un equilibrio procesal entre las partes. Para ello, los principios del proceso laboral y su normativa tratan de equilibrar la originaria desigualdad económica y social entre empresa y trabajador, mediante mecanismos que tratan de proteger al trabajador y garantizar un verdadero derecho a la tutela judicial efectiva. En este trabajo, se tratará de analizar todos estos mecanismos procesales que, desde la admisión de la demanda hasta la ejecución de la sentencia, suponen garantías del denominado equilibrio entre las partes en el proceso laboral, examinando además los puntos críticos y ofreciendo propuestas de reforma para alcanzar un mayor equilibrio procesal.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.62659/cf2103806",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/725717223835",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/725717223835",
+            "title": "Gráfica 0.3. Coste a corto plazo de la crisis sobre el producto (Cambio en el crecimiento previsto del PIB en puntos porcentuales)",
+            "publicationDate": "2009-10-14",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/725717223835",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.37774/9789275325605",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.37774/9789275325605",
+            "title": "Orientación para aumentar el suministro de productos medicinales derivados del plasma en los países de ingresos medianos y bajos mediante fraccionamiento del plasma obtenido en el propio país",
+            "publicationDate": "2022",
+            "workType": "book",
+            "authors": [],
+            "source": null,
+            "abstract": "Los productos medicinales derivados del plasma tienen un papel muy importante en el tratamiento de la hemofilia, las enfermedades inmunitarias, las infecciones virales y otras alteraciones graves de la salud. Su importancia es tal que varios de estos productos están incluidos en la Lista Modelo de la Organización Mundial de la Salud (OMS) de Medicamentos Esenciales. Por tanto, es fundamental facilitar el acceso a estos productos en todos los países, sobre todo en los de ingresos medianos y bajos, donde el acceso es muy desigual. Esta orientación contiene recomendaciones para aumentar el suministro de los productos medicinales derivados del plasma mediante el fraccionamiento del plasma obtenido en el propio país. Su finalidad es proporcionar un marco estratégico para ayudar a los países a lograr el acceso universal a productos sanguíneos que sean seguros, eficaces y de calidad en el período 2020-2023.",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.37774/9789275325605",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.59760/836488.11",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.59760/836488.11",
+            "title": "REPRESENTACIÓN PROPORCIONAL: SU INMINENTE REDUCCIÓN",
+            "publicationDate": "2019-05-28",
+            "workType": "book-chapter",
+            "authors": [
+              "Silvia Lechuga-Fuente"
+            ],
+            "source": "Dos décadas sin mayoría. El impacto del pluralismo en el Congreso",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.59760/836488.11",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.12795/ambitos.2001.i05.03",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.12795/ambitos.2001.i05.03",
+            "title": "Dos ejemplos de la política informativa de El Mundo en el proceso de pacificación del País Vasco",
+            "publicationDate": "2001",
+            "workType": "journal-article",
+            "authors": [
+              "Dr.  José María Caminos Marcet",
+              "Dra. Flora Marín Murillo"
+            ],
+            "source": "Ámbitos. Revista Internacional de Comunicación",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.12795/ambitos.2001.i05.03",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Las sondas estáticas de solo parámetros son débiles en comparación con las activaciones y el comportamiento del profesor.",
+        "searchedAt": "2026-12-09T22:54:43.682Z",
+        "resultCount": 6,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 1
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2103836490",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2103836490",
+            "doi": null,
+            "title": "Congreso de Comunicación, Valores y Desarrollo Social. retos para la universidad del siglo XXI",
+            "publicationDate": "2015-09-01",
+            "workType": "book",
+            "authors": [
+              "Katiusca Flores Peralta",
+              "Susan Escobar",
+              "Cássia Evangelista Delgado"
+            ],
+            "source": "Universidad Politécnica Salesiana Repositorio Digital (Universidad Politécnica Salesiana)",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2103836490",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.12795/ie.2017.i91.03",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.12795/ie.2017.i91.03",
+            "title": "Las emociones en las metáforas personales de futuros profesores de Secundaria en relación con el rol del profesor y del alumnado",
+            "publicationDate": "2017",
+            "workType": "journal-article",
+            "authors": [
+              "Lucía Mellado",
+              "Juan Luis de la Montaña",
+              "María Rosa Luengo",
+              "María Luisa Bermejo"
+            ],
+            "source": "Revista Investigación en la Escuela",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.12795/ie.2017.i91.03",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.12795/ie.2017.i92.03",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.12795/ie.2017.i92.03",
+            "title": "Las emociones en las metáforas personales de futuros profesores de Secundaria en relación con el rol del profesor y del alumnado",
+            "publicationDate": "2017",
+            "workType": "journal-article",
+            "authors": [
+              "Lucía Mellado",
+              "Juan Luis de la Montaña",
+              "María Rosa Luengo",
+              "María Luisa Bermejo"
+            ],
+            "source": "Revista Investigación en la Escuela",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.12795/ie.2017.i92.03",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.c6d6dj4ey",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.c6d6dj4ey",
+            "title": "Por qué los virus (y el coronavirus) son tan difíciles de tratar en comparación con las bacterias",
+            "publicationDate": "2020-03-17",
+            "workType": "posted-content",
+            "authors": [
+              "Sergi Prieto"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.c6d6dj4ey",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.21142/tl.2019.604",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.21142/tl.2019.604",
+            "title": "Utilidad del electrocorticograma en comparación con el estéreo electroencefalograma en las decisiones quirúrgicas de adultos jóvenes con síndrome convulsivo refractario al tratamiento",
+            "publicationDate": "2025-10-12",
+            "workType": "dissertation",
+            "authors": [
+              "Sonia Judith Alcántara Zapata"
+            ],
+            "source": null,
+            "abstract": "Objetivos: Determinar la utilidad del electrocorticograma en comparación con el estéreo electroencefalograma en las decisiones quirúrgicas de adultos jóvenes con síndrome convulsivo refractario al tratamiento. Materiales y métodos: Se realizó una Revisión Sistemática, donde se consideraron diferentes diseños de estudios como: guías de práctica clínica, ensayos clínicos, meta – análisis, estudios observacionales. Además, se excluyeron reporte de casos, revisiones sistemáticas y artículos de revisión. Resultados: En un estudio realizado a 15 pacientes con ambas técnicas e evidenció que el riesgo de infección neurológica fue mayor en los pacientes con ECoG en comparación con el SEEG (2.3% vs 0.8%) y el riesgo de hemorragia fue de 4% en ECoG comparado con el 1% del SEEG. Además, mostró que el mapeo del lenguaje con SEEG fue más seguro y un poco mejor tolerado que con el ECoG. Otro estudio realizado en 22 pacientes con SEEG reportó un solo caso de hemorragia post operatoria clínicamente asintomática y no hubo infecciones postoperatorias. Además, en otro estudio realizado en 28 pacientes ya operados se les realizó la reintervención quirúrgica y fueronexaminados a través de SEEG con epile",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.21142/tl.2019.604",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4060/ca9270es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4060/ca9270es",
+            "title": "COVID-19: Crecimiento de las exportaciones de frutas y verduras en comparación con el crecimiento total de las exportaciones",
+            "publicationDate": "2020",
+            "workType": "edited-book",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.4060/ca9270es",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "db015db7edc4e615e5b4",
+    "slug": "analisis-de-la-transferibilidad-heterogenea-condicionada-al-portador-en",
+    "title": "Análisis de la transferibilidad heterogénea condicionada al portador en modelos de IA",
+    "excerpt": "Un estudio propone un nuevo marco teórico para entender cómo la transferencia de tareas puede ocurrir incluso cuando los parámetros de la fuente no son directamente portables.",
+    "category": "futuro",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-09T23:03:38.795Z",
+    "tags": [
+      "futuro",
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Formalización de la transferibilidad heterogénea",
+        "paragraphs": [
+          "La investigación aborda el fenómeno donde la transferencia heterogénea mejora al receptor a pesar de la falta de portabilidad de los parámetros de la fuente. Los autores introducen el concepto de transferibilidad heterogénea condicionada al portador para formalizar esta ambigüedad. El modelo distingue entre los parámetros de la fuente (S), la información de la ruta (Zr) y el comportamiento requerido del receptor (Bt). Mediante una especialización lineal, el estudio busca cuantificar el valor real de la fuente más allá de la simple información de la ruta proporcionada durante el proceso."
+        ]
+      },
+      {
+        "heading": "Metodología y modelos de recuperación",
+        "paragraphs": [
+          "Para analizar la recuperación de información, el estudio emplea un análisis de correspondencia de recuento fijo en rutas basadas en activaciones, lo que permite establecer garantías de recuperación de subespacios y funciones locales. Asimismo, se utiliza un modelo de ciclo oculto Gaussiano para derivar un umbral de coincidencia de señal débil. El enfoque utiliza intervenciones de fuentes correctas versus incorrectas para conectar estas distinciones teóricas con seis sistemas distintos, intentando separar la utilidad de los parámetros de la utilidad de otros mecanismos de reconstrucción de la tarea."
+        ]
+      },
+      {
+        "heading": "Resultados de la auditoría y limitaciones",
+        "paragraphs": [
+          "Los resultados de la auditoría primaria muestran que la diferencia de rendimiento entre una fuente correcta y una fuente incorrecta entrenada cerca de la tarea es de apenas 0.19 macro F1. Se observa que las sondas estáticas basadas únicamente en parámetros presentan una capacidad débil. En contraste, el aumento del replay del objetivo de 0 a 300 ejemplos incrementó el F1 del constructor sin fuente en 70.89 puntos en el conjunto NYT. Esto sugiere que factores como el comportamiento del docente o el replay pueden ser más determinantes que la portabilidad de los parámetros mismos."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio concluye que la transferencia de conocimiento en modelos heterogéneos no depende exclusivamente de la portabilidad de los parámetros, sino que está fuertemente influenciada por la información de la ruta y el replay del objetivo. Aunque el marco teórico distingue con precisión entre la fuente y la ruta, la debilidad de las sondas de parámetros estáticos subraya la complejidad de aislar estos componentes en sistemas reales."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Rethinking Parameter Portability in Heterogeneous Model Transfer",
+        "url": "https://arxiv.org/abs/2612.06865"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
