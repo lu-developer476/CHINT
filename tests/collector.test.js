@@ -15,6 +15,9 @@ test('assigns categories from multiple subject areas', () => {
   assert.equal(inferCategory('Clinical medicine outcomes'), 'biotecnologia');
   assert.equal(inferCategory('Sociology and ethics in education'), 'humanidad');
   assert.equal(inferCategory('Mathematical proof of a new theorem'), 'ciencia');
+  assert.equal(inferCategory('Biodiversity loss and ecosystem conservation'), 'naturaleza');
+  assert.equal(inferCategory('Ecological modelling in environmental science', [], 'Environmental Sciences'), 'naturaleza');
+  assert.equal(inferCategory('Neural interfaces in rehabilitation', [], 'Medical and Health Sciences'), 'biotecnologia');
 });
 test('converts a recent RSS item into a normalized candidate', () => {
   const candidate = candidateFromRss({title:'New AI research',link:'https://example.org/story?utm_source=rss',pubDate:'Fri, 04 Dec 2026 10:00:00 GMT',contentSnippet:'A research summary.'},{id:'test',name:'Test feed',type:'scientific',topics:['ciencia']},new Date('2026-12-04T12:00:00Z'));
