@@ -172,3 +172,11 @@ test('counts pending editorial drafts without counting rejected attempts', () =>
   assert.equal(counts.biotecnologia, 1);
   assert.equal(counts.humanidad, 0);
 });
+
+
+test('keeps the source classification instead of allowing the drafting model to relabel the topic', () => {
+  const { enforceCandidateCategory } = require('../scripts/draft-article');
+  const draft = { title: 'AI for forest biodiversity', category: 'inteligencia-artificial' };
+  assert.equal(enforceCandidateCategory(draft, 'naturaleza').category, 'naturaleza');
+  assert.equal(enforceCandidateCategory(draft, 'categoria-invalida').category, 'inteligencia-artificial');
+});
