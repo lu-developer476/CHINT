@@ -113,7 +113,7 @@ async function main() {
         criticalFailure: false,
         automatedScreening: {
           sourceEnabled: true,
-          recentWithinSevenDays: true,
+          recentWithinThirtyDays: true,
           noFuturePublicationDate: true,
           sourceMode: primarySourceOnly ? 'primary_source_explainer' : 'multi_source_analysis',
           primarySourceOnly,
@@ -151,7 +151,7 @@ async function main() {
       '## Criterios automáticos comprobados',
       '',
       '- Fuente principal habilitada en el catálogo de CHINT.',
-      '- Publicación dentro de los últimos siete días; se excluyen fechas futuras.',
+      '- Publicación dentro de los últimos treinta días; se excluyen fechas futuras.',
       primarySourceOnly
         ? '- Modalidad: análisis explicativo de una única fuente primaria; no afirma corroboración bibliográfica independiente.'
         : '- Modalidad: análisis contextual con al menos dos referencias externas pertinentes de proveedores distintos.',
