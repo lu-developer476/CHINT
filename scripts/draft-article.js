@@ -245,7 +245,7 @@ function approvedEvidence(candidate) {
 function eligibleEvidence(candidate, now = new Date()) {
   const discovery = candidate?.evidenceDiscovery;
   const publishedAt = candidate?.publishedAt ? new Date(candidate.publishedAt) : null;
-  const maxAge = 7 * 24 * 60 * 60 * 1000;
+  const maxAge = 30 * 24 * 60 * 60 * 1000;
   if (!publishedAt || Number.isNaN(publishedAt.getTime()) ||
       publishedAt.getTime() > now.getTime() ||
       now.getTime() - publishedAt.getTime() > maxAge) return [];
