@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T18:03:38.462Z",
+  "updatedAt": "2026-12-09T03:36:44.818Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -1217,6 +1217,106 @@
       ],
       "proposalPath": "editorial/proposals/7dbd5e93e67656f7b9e0.json",
       "proposalCommittedAt": "2026-12-08T18:03:38.462Z"
+    },
+    {
+      "id": "b7c11d96b79e7e1881c9",
+      "candidateTitle": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+      "generatedAt": "2026-12-09T03:36:31.047Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de Nomi-Mem: Un modelo de autoorganización de memoria inspirado en la neurobiología para agentes de LLM",
+        "dek": "El estudio propone un marco de memoria dispersa-densa que emula la interacción entre el hipocampo y la neocorteza para mejorar la recuperación de información en modelos de lenguaje.",
+        "summary": "El documento presenta Nomi-Mem, un sistema diseñado para abordar la dificultad de los agentes de LLM al acceder de forma asociativa a información relevante en interacciones prolongadas. Mediante un mecanismo bidireccional de activación y calibración, el modelo busca integrar la indexación temática con la consolidación de detalles finos.",
+        "category": "tecnologia",
+        "sections": [
+          {
+            "heading": "Arquitectura de memoria inspirada en el cerebro",
+            "paragraph": "El trabajo identifica una limitación en los métodos actuales de memoria para agentes de LLM, donde la organización asociativa y la recuperación de evidencia detallada suelen estar desacopladas. Para mitigar esto, Nomi-Mem propone una estructura de autoorganización basada en la interacción hipocampo-neocórtex. El sistema utiliza un Sparse Attractor (SA) para realizar una indexación asociativa sobre cuencos temáticos, mientras que una Dense Representation (DR) se encarga de la consolidación de fragmentos de memoria con mayor granularidad.",
+            "source_ids": [
+              "primary:b7c11d96b79e7e1881c9"
+            ]
+          },
+          {
+            "heading": "Mecanismo de interacción bidireccional",
+            "paragraph": "La propuesta técnica se fundamenta en un ciclo de interacción cerrado que busca emular procesos biológicos. Este proceso incluye una activación de disperso a denso (sparse-to-dense) y una calibración de denso a disperso (dense-to-sparse). Según el autor, este bucle permite que la organización de la memoria sea dinámica, permitiendo que la información pase de una indexación temática general a una representación detallada y viceversa, optimizando así la estructura del banco de memoria del agente.",
+            "source_ids": [
+              "primary:b7c11d96b79e7e1881c9"
+            ]
+          },
+          {
+            "heading": "Evaluación de rendimiento y métricas",
+            "paragraph": "El desempeño de Nomi-Mem fue evaluado mediante experimentos en los conjuntos de datos LongMemEval, 2WikiMultiHopQA y MuSiQue. Los resultados reportados indican que el modelo alcanza el mejor valor de R@5 en estos tres benchmarks. Asimismo, se menciona que el sistema logra el mejor rendimiento promedio en tareas de respuesta a preguntas (QA) al utilizar GPT-4.1-mini. El estudio incluye análisis de ablación para determinar la contribución individual de los módulos SA, DR y de la interacción entre ambos.",
+            "source_ids": [
+              "primary:b7c11d96b79e7e1881c9"
+            ]
+          }
+        ],
+        "conclusion": "Nomi-Mem presenta un enfoque novedoso al intentar cerrar la brecha entre la organización temática y la recuperación detallada mediante un modelo inspirado en la neurociencia. Si bien los resultados en benchmarks específicos muestran una mejora en la precisión de recuperación y en tareas de QA, el estudio se centra en la eficacia de su arquitectura de interacción bidireccional como solución al problema del acceso asociativo en interacciones extendidas."
+      },
+      "references": [
+        {
+          "recordId": "primary:b7c11d96b79e7e1881c9",
+          "provider": "Fuente primaria",
+          "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+          "abstract": "arXiv:2612.06375v1 Announce Type: new Abstract: Memory is essential for LLM agents to retain and reuse information, but reliable associative access remains challenging over extended interactions. Relevant evidence may span temporally distant interactions, yet existing methods often decouple associative memory organization from fine-grained evidence retrieval and therefore miss related information. Inspired by hippocampus-neocortex interactions in human memory, we propose Nomi-Mem, a sparse-dense memory self-organization framework for LLM agents. Within the resulting memory bank, Sparse Attractor (SA) performs associative indexing over topic basins, while Dense Representation (DR) supports fine-grained memory consolidation over candidate chunks. Sparse-to-dense activation and dense-to-sparse calibration close the bidirectional interaction loop, forming a brain-inspired mechanism for memory organization. Experiments on LongMemEval, 2WikiMultiHopQA, and MuSiQue show that Nomi-Mem achieves the best R@5 on all three benchmarks and the best average QA performance with GPT-4.1-mini. Ablations with different retrievers show that SA, DR, and the sparse-dense interaction modules each contrib",
+          "publicationDate": "2026-12-07T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.06375",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "7da526aeedea492ff336",
+      "candidateTitle": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+      "generatedAt": "2026-12-09T03:36:44.818Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis del marco de cuatro niveles para la interpretabilidad en modelos de aprendizaje automático",
+        "dek": "Una propuesta teórica que estructura la inteligencia en niveles composicionales: Reconocimiento, Comportamiento, Decisión y Predicción.",
+        "summary": "El documento presenta un nuevo marco relacional diseñado para abordar la interpretabilidad de los modelos de inteligencia artificial mediante cuatro niveles jerárquicos. El estudio propone que la comprensión de un agente requiere transitar desde la identificación de objetos hasta la capacidad de predecir escenarios contrafactuales, señalando las limitaciones de las herramientas actuales que se centran mayoritariamente en niveles superficiales.",
+        "category": "inteligencia-artificial",
+        "sections": [
+          {
+            "heading": "Estructura de los niveles composicionales",
+            "paragraph": "El trabajo propone un esquema de cuatro niveles para interpretar la inteligencia de los modelos de aprendizaje automático. El primer nivel, Reconocimiento, se limita a identificar qué es un objeto. El segundo, Comportamiento, especifica las funciones de dicho objeto y las acciones posibles de un agente con él. El tercer nivel, Decisión, implica la selección de una trayectoria entre diversas posibilidades para alcanzar un objetivo determinado. Este enfoque busca establecer un vocabulario explicativo donde cada nivel sirve de base para el siguiente, permitiendo una interpretación más profunda de los procesos internos del modelo.",
+            "source_ids": [
+              "primary:7da526aeedea492ff336"
+            ]
+          },
+          {
+            "heading": "El nivel de predicción y la complejidad contrafactual",
+            "paragraph": "El cuarto nivel, denominado Predicción, se distingue de la extrapolación probabilística pasiva al plantear interrogantes sobre cómo evolucionarían los eventos si el agente hubiera tomado una decisión distinta. El autor diferencia este nivel de la predicción de próximo token, la cual puede operar de forma transversal en cualquier nivel del marco. El estudio aborda la objeción teórica de que la predicción es el componente primario, defendiendo en su lugar la naturaleza relacional y jerárquica de este nuevo modelo de interpretación para entender la causalidad y el razonamiento.",
+            "source_ids": [
+              "primary:7da526aeedea492ff336"
+            ]
+          },
+          {
+            "heading": "Limitaciones técnicas y alcance del estudio",
+            "paragraph": "La investigación identifica una brecha significativa en las herramientas de interpretabilidad actuales, las cuales se concentran predominantemente en el Reconocimiento y la recuperación de hechos superficiales. El documento señala que, en los niveles de Decisión y Predicción, existe una dificultad técnica para especificar con precisión qué constituye una elección o un pronóstico óptimo. Para validar este marco, se realizaron cuatro estudios controlados utilizando arquitecturas de pesos abiertos, incluyendo modelos de mezcla de expertos (MoE) y de atención lineal híbrida, buscando observar la convergencia entre sistemas.",
+            "source_ids": [
+              "primary:7da526aeedea492ff336"
+            ]
+          }
+        ],
+        "conclusion": "El marco propuesto ofrece una estructura jerárquica para la interpretabilidad, moviéndose desde la identificación básica hacia la simulación de escenarios contrafactuales. Sin embargo, el trabajo reconoce que la transición hacia niveles superiores de decisión y predicción enfrenta desafíos metodológicos para definir criterios de optimización, lo que limita la eficacia de las herramientas de interpretación actuales frente a modelos de mayor complejidad."
+      },
+      "references": [
+        {
+          "recordId": "primary:7da526aeedea492ff336",
+          "provider": "Fuente primaria",
+          "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+          "abstract": "arXiv:2612.06379v1 Announce Type: new Abstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction. Recognizing an object identifies what it is, and knowing its behavior specifies what it does and what an agent can do with it. A decision selects a path through those possibilities toward a goal. Next-token prediction and passive probabilistic extrapolation can operate at any level. Level 4 Prediction asks a different question: how would events unfold over time if the agent made a different decision, and why? Each level supplies the explanatory vocabulary for the next, even when a running model loops across all four in parallel. Current interpretability tools focus on Recognition and shallow factual recall. At Decision and Prediction, it is harder to fully specify what counts as a good choice or forecast. We advance this relational framework, answer the objection that prediction comes first, and predict graded cross-system convergence across levels. Four controlled studies cover four open-weight frontier architectures: a sparse mixture of experts (MoE), hybrid linear attention, ",
+          "publicationDate": "2026-12-07T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.06379",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }

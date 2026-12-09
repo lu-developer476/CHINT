@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T03:34:02.859Z",
+  "updatedAt": "2026-12-09T03:36:16.484Z",
   "candidates": [
     {
       "id": "dff7648d0c6aa951b9d9",
@@ -4471,7 +4471,464 @@
         "ciencia"
       ],
       "status": "new",
-      "priorityScore": 77
+      "priorityScore": 77,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-09T03:34:19.662Z",
+        "research": {
+          "summary": "El estudio presenta HARNESS-SHIFT, un procedimiento diseñado para la automodificación de agentes basados en LLM cuando ocurre un cambio en la distribución del flujo de trabajo. El método aborda el problema de que las ediciones en el andamiaje (scaffolding) de un agente pueden pasar pruebas de regresión pero producir decisiones distintas bajo cambios de distribución. HARNESS-SHIFT identifica resultados donde las ediciones admisibles discrepan y utiliza un consenso con la política original como respaldo. En experimentos, un árbol de decisión simbólico y un modelo de lenguaje local demostraron capacidad para recuperar objetivos de revisión. En una prueba de reembolsos internacionales, la revisión activa corrigió diez falsos negativos sin alterar las predicciones domésticas.",
+          "research_questions": [
+            "¿Cómo pueden los agentes de LLM modificar su andamiaje de decisión de forma segura ante cambios en la distribución del flujo de trabajo?",
+            "¿Qué capacidad tienen los árboles de decisión simbólicos frente a los modelos de lenguaje locales para recuperar objetivos de revisión en agentes autoevolutivos?",
+            "¿Es posible corregir errores específicos en tareas internacionales sin comprometer la precisión en tareas domésticas mediante revisiones activas?"
+          ],
+          "claims_to_verify": [
+            "El procedimiento HARNESS-SHIFT permite revisar reglas de decisión en agentes LLM ante cambios de distribución.",
+            "Un árbol de decisión simbólico recuperó el objetivo en todos los episodios identificables utilizando 54 etiquetas.",
+            "La política revisada mediante seis etiquetas dirigidas corrigió diez falsos negativos en una prueba de reembolsos internacionales.",
+            "La revisión activa preservó la totalidad de las 9,576 predicciones de la prueba doméstica.",
+            "Un modelo de lenguaje local tuvo éxito en 13 episodios utilizando 59 etiquetas."
+          ],
+          "limitations": [
+            "La evidencia se basa en 24 episodios simulados para la recuperación de objetivos.",
+            "El estudio menciona tareas adicionales (como préstamos) pero el extracto se corta antes de detallar sus resultados.",
+            "La eficacia de la recuperación depende de la identificabilidad de los objetivos mediante consultas diagnósticas."
+          ],
+          "suggested_angle": "Evaluación de la eficacia de HARNESS-SHIFT para la adaptación de agentes LLM ante cambios de distribución sin degradar el rendimiento en tareas estables.",
+          "confidence": "high"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-09T03:35:18.918Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "El procedimiento HARNESS-SHIFT permite revisar reglas de decisión en agentes LLM ante cambios de distribución.",
+            "searchedAt": "2026-12-09T03:34:39.377Z",
+            "resultCount": 6,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 1
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W7220649130",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7220649130",
+                "doi": "https://doi.org/10.31207/uhediciones23",
+                "title": "Perspectivas filosófico-políticas contemporáneas: reflexiones y debates para el siglo XXI",
+                "publicationDate": "2026-01-01",
+                "workType": "book",
+                "authors": [
+                  "Santiago Andrés Ullauri Betancourt",
+                  "Diego Ortiz-Jaramillo",
+                  "Nicolás Matías Fuentes Valdebenito",
+                  "Felipe Álvarez"
+                ],
+                "source": null,
+                "abstract": "Perspectivas Filosófico‑Políticas Contemporáneas: Reflexiones y Debates para el Siglo XXI es una obra que explora los grandes dilemas que atraviesan nuestras sociedades en un tiempo marcado por transformaciones aceleradas, tensiones democráticas y desafíos éticos inéditos. El libro reúne perspectivas críticas que dialogan con la filosofía política, la comunicación, la cultura y las ciencias sociales, ofreciendo al lector un mapa conceptual para comprender los fenómenos que definen nuestra vida pública. A través de ensayos rigurosos y accesibles, el texto analiza temas como la crisis de representación, la construcción de ciudadanía, el impacto de la tecnología en la esfera pública, la emergencia de nuevos movimientos sociales y las disputas por el sentido en un mundo hiperconectado. Cada capítulo invita a pensar de manera reflexiva y situada, articulando teoría y realidad con un enfoque plural y deliberativo. La obra se convierte así en una guía para interpretar el presente y proyectar futuros posibles, fomentando el debate informado y la participación crítica. Es un aporte imprescindible para académicos, estudiantes, comunicadores y lectores interesados en comprender los retos filo",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.31207/uhediciones23",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "crossref:10.62659/se2500201",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.62659/se2500201",
+                "title": "Conclusiones del Seminario Sobre el Procedimiento ante el Jurado y, en Particular, el Objeto del Veredicto. Madrid, del 11 al 13 de junio de 2025",
+                "publicationDate": "2025",
+                "workType": "book-part",
+                "authors": [],
+                "source": "Sobre el procedimiento ante el jurado y, en particular, el objeto del veredicto",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.62659/se2500201",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/jj.2321955.15",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/jj.2321955.15",
+                "title": "LA JUSTICIA EN EL PROCEDIMIENTO",
+                "publicationDate": "2012-05-02",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Proceso y decisión",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/jj.2321955.15",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/jj.37784032.12",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/jj.37784032.12",
+                "title": "DERECHO DE PETICIÓN ANTE AUTORIDADES.",
+                "publicationDate": "2025-09-22",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Código de procedimiento administrativo y de lo contencioso administrativo (Ley 1437 de 2011)",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/jj.37784032.12",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/jj.37784032.11",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/jj.37784032.11",
+                "title": "DERECHO DE PETICIÓN ANTE AUTORIDADES.",
+                "publicationDate": "2025-09-22",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Código de procedimiento administrativo y de lo contencioso administrativo (Ley 1437 de 2011)",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/jj.37784032.11",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctt1zxsm3m.5",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctt1zxsm3m.5",
+                "title": "Procedimiento en el sistema interamericano de derechos humanos:",
+                "publicationDate": "2018-01-26",
+                "workType": "book-chapter",
+                "authors": [
+                  "Antonio Varón-Mejía"
+                ],
+                "source": "Procedimiento, litigio y representación ante tribunales internacionales",
+                "abstract": "",
+                "citedByCount": 3,
+                "url": "https://doi.org/10.2307/j.ctt1zxsm3m.5",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "Un árbol de decisión simbólico recuperó el objetivo en todos los episodios identificables utilizando 54 etiquetas.",
+            "searchedAt": "2026-12-09T03:34:57.936Z",
+            "resultCount": 9,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 4
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W4294560063",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W4294560063",
+                "doi": "https://doi.org/10.24275/uama.7165.8764",
+                "title": "Joe Sacco en Bosnia, dibujando el conflicto en un territorio en fuga",
+                "publicationDate": "2021-11-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Mario Gutiérrez Díaz"
+                ],
+                "source": "Repositorio Institucional Zaloamati (Universidad Autónoma Metropolitana)",
+                "abstract": "Con este proyecto busco aproximarme al grupo de obras de Joe Sacco sobre Yugoslavia desde la historiografía crítica. Puedo definir esta investigación como: un estudio sobre la representación de la experiencia yugoslava y la crisis catastrófica de su desarticulación. Establezco a la experiencia yugoslava como la construcción narrativa visual realizada por Joe Sacco para dotar de sentido el trauma histórico del cual fue testigo ocular en el momento mismo que se gestaba durante su estancia en Bosnia durante el colapso de Yugoslavia. Sacco en Bosnia, es un narrador que articula, mediante la narrativa histórica, esta crisis de sentido que ocurre al finalizar la guerra a partir de la memoria de los sobrevivientes, casi siempre conflictiva, del pasado reciente en Yugoslavia. Estructuro mi investigación a través de tres capítulos. El primero, llamado “Crónica periodística e historización del conflicto”, el cual, tiene como principal objetivo presentar un perfil completo de una figura compleja y liminal como la de Joe Sacco y de su medio de enunciación: el cómic periodístico. El segundo interés de este primer capítulo es problematizar la relación entre la crónica periodística y el sentido h",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24275/uama.7165.8764",
+                "primaryField": "Arts and Humanities"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W3140489122",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W3140489122",
+                "doi": null,
+                "title": "\"Nosotros y los otros\" : adscripciones identitarias juveniles, ritos y participación social en dos localidades del centro de México",
+                "publicationDate": "2017-12-14",
+                "workType": "dissertation",
+                "authors": [
+                  "Flores Moreno",
+                  "Carmen Leticia"
+                ],
+                "source": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+                "abstract": "Departament responsable de la tesi: Departament d'Antropologia Social i Cultural.",
+                "citedByCount": 1,
+                "url": "https://openalex.org/W3140489122",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W4244965439",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W4244965439",
+                "doi": "https://doi.org/10.24275/uami.t148fh232",
+                "title": "Las paradojas del romanticismo. [Poesía romántica mexicana (1820-1875): imágenes y motivos]",
+                "publicationDate": "2001-10-25",
+                "workType": "dissertation",
+                "authors": [
+                  "Efrén Ortiz Domínguez"
+                ],
+                "source": null,
+                "abstract": "PREFACIO: LAS PARADOJAS DEL ROMANTICISMOUna larga tradición en la historia y en la crítica literaria de México coloca al Romanticismo en mitad de un conjunto de paradojas.1 Declarado como movimiento que inaugura la literatura mexicana, en sentido estricto, constituye por ende el punto de partida obligado de los cursos de literatura en los diferentes niveles educativos; no obstante, es desestimado al considerarlo subsidiario del canon europeo, lo que le confiere escasa relevancia en cualquier otro terreno que no sea el estrictamente histórico. Minusvaluado, concebido por algunos críticos como un lapso oscuro 2 entre el \"Siglo de oro\" barroco y las dos décadas finales del siglo XIX, en que florece el Modernismo, movimiento al que se asigna el rango de primer movimiento \"moderno\" de nuestra literatura; para otros, comporta los empeños más firmes de construcción de una literatura nacional o nacionalista, si queremos ser exactos.3 Entendido como un periodo corto y escasamente productivo de asimilación del 1 Paradoja.\" Figura de pensamiento que altera la lógica de la expresión pues aproxima dos ideas opuestas y en apariencia irreconciliables, que manifestarían un absurdo si se tomaran ",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24275/uami.t148fh232",
+                "primaryField": "Arts and Humanities"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W3207049808",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W3207049808",
+                "doi": null,
+                "title": "A&P Continuidad Nº 8 - Arquitectura y Maestros: Revisitando a Le Corbusier",
+                "publicationDate": "2018-07-01",
+                "workType": "article",
+                "authors": [
+                  "Daniela Alejandra Cattaneo",
+                  "María Claudina Blanc",
+                  "Pedro Aravena",
+                  "María Florencia Antequera",
+                  "Sebastián Bechis",
+                  "Cecilia Inés Galimberti",
+                  "Gustavo Sapiña"
+                ],
+                "source": "Repositorio Hipermedial UNR (Universidad Nacional de Rosario)",
+                "abstract": "La figura de Le Corbusier es una cantera siempre inagotable para reflexionar sobre temas de arquitectura. En este sentido, la convocatoria se propuso contribuir a una línea de trabajos que en los últimos años “aceptan asumir el desafío que supone suspender el mecanismo mítico y tratar de relacionarse con la figura, con sus ideas y/o con su obra, precisamente para desmontar (y volver a armar) aunque sea transitoriamente el aparato de seducción que todo mito encarna” (Liernur, 2009). La convocatoria tuvo una excepcional respuesta de docentes e investigadores de países diversos. En conjunto invitan a recorrer nuevos o renovados abordajes de Le Corbusier en distintos momentos de su extensa trayectoria y en su vinculación con otros profesionales, actores, obras y eventos, en clave histórica y también desde el presente.",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W3207049808",
+                "primaryField": "Engineering"
+              },
+              {
+                "recordId": "crossref:10.17488/rmib.39.2.1",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.17488/rmib.39.2.1",
+                "title": "Aplicación de un árbol de decisión difusa con clasificación de ambigüedad para determinar el exceso de peso en escolares",
+                "publicationDate": "2018-05-03",
+                "workType": "dissertation",
+                "authors": [
+                  "J. Sulla-Torres"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.17488/rmib.39.2.1",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.55277/researchhub.sxdkq0wh.1",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.55277/researchhub.sxdkq0wh.1",
+                "title": "Hermanas Un Amor Compartido VER ONLINE Todos los episodios",
+                "publicationDate": "2026-04-13",
+                "workType": "report",
+                "authors": [
+                  "dada wes"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.55277/researchhub.sxdkq0wh.1",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.48168/innosoft.s15.a156",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.48168/innosoft.s15.a156",
+                "title": "Concientización sobre la obesidad en Latinoamérica en los centros de salud utilizando un árbol de decisión",
+                "publicationDate": "2024-03-30",
+                "workType": "journal-article",
+                "authors": [
+                  "Diego Moises Chuctaya Ruiz",
+                  "Luis Pablo Condori Villalba",
+                  "Gilbert Wil Ramos Ticona",
+                  "Esteba Cruz Santos Adilson"
+                ],
+                "source": "Innovación y Software",
+                "abstract": "El presente documento busca concientizar acerca de la obesidad localizada en Latinoamérica y sus centros de salud, incitando a reducir la obesidad en la población, tomando como herramienta un software que a partir de los datos tomados en la investigación pueda determinar los niveles de obesidad en un paciente utilizando técnicas relacionadas a la Inteligencia Artificial donde el modelo aplicado a los datos se puede observar cuales son las personas con un mayor grado de obesidad y analizar sus respectivas causas.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.48168/innosoft.s15.a156",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.17579/abstractbookdualdisorders-p-035",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.17579/abstractbookdualdisorders-p-035",
+                "title": "EL SUICIDIO EN LOS PRIMEROS EPISODIOS. A PROPÓSITO DE UN CASO.",
+                "publicationDate": "2024",
+                "workType": "proceedings-article",
+                "authors": [],
+                "source": "Dual Disorders Abstracts Book",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.17579/abstractbookdualdisorders-p-035",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.55277/researchhub.q7plikou.1",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.55277/researchhub.q7plikou.1",
+                "title": "Sueños De Libertad VER ONLINE Todos los episodios",
+                "publicationDate": "2026-04-13",
+                "workType": "report",
+                "authors": [
+                  "dada wes"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.55277/researchhub.q7plikou.1",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "La política revisada mediante seis etiquetas dirigidas corrigió diez falsos negativos en una prueba de reembolsos internacionales.",
+            "searchedAt": "2026-12-09T03:35:14.936Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 0
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.1055/s-0035-1566034",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1055/s-0035-1566034",
+                "title": "FALSOS NEGATIVOS DEL CRIBADO DE CÁNCER COLORRECTAL MEDIANTE TEST DE SANGRE OCULTA EN HECES Y COLONOSCOPIA COMO PRUEBA DIAGNÓSTICA",
+                "publicationDate": "2015-10-30",
+                "workType": "journal-article",
+                "authors": [
+                  "G Ibáñez-Sanz",
+                  "M Garcia",
+                  "F Rodríguez-Moranta",
+                  "J Gómez-Matas",
+                  "G Binefa",
+                  "I Padrol",
+                  "L Benito",
+                  "N Milà"
+                ],
+                "source": "Endoscopy",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.1055/s-0035-1566034",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.15332/dt.inv.2021.02284",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.15332/dt.inv.2021.02284",
+                "title": "Implementación y análisis de desempeño de la solución de tecnología Riverbed con dispositivos Steelhead en una red WAN mediante una prueba de concepto",
+                "publicationDate": "2015",
+                "workType": "book",
+                "authors": [
+                  "Diana Carolina Suárez Galindo"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.15332/dt.inv.2021.02284",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.4000/books.uec.159",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.4000/books.uec.159",
+                "title": "Capítulo cuarto. El desprecio de la prueba obtenida mediante incursión indebida en la intimidad",
+                "publicationDate": "2011",
+                "workType": "book-chapter",
+                "authors": [
+                  "Miguel Enrique Rojas Gómez"
+                ],
+                "source": "Eficacia de la prueba obtenida mediante irrupción en la intimidad",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.4000/books.uec.159",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.22518/book/9789585511545/ch09",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.22518/book/9789585511545/ch09",
+                "title": "Seguridad en las relaciones internacionales contemporáneas: una mirada para los estudiantes de la disciplina",
+                "publicationDate": "2019-10-07",
+                "workType": "book-chapter",
+                "authors": [
+                  "Cesar Niño"
+                ],
+                "source": "Estudios y tendencias de la política y las relaciones internacionales",
+                "abstract": "",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.22518/book/9789585511545/ch09",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.4067/s0718-33992021000100358",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.4067/s0718-33992021000100358",
+                "title": "¿Complicidad en crímenes internacionales mediante suministros (legales) de armas? Una contribución a los problemas de imputación en el marco de las cadenas de suministro",
+                "publicationDate": "2021-07",
+                "workType": "journal-article",
+                "authors": [
+                  "Kai Ambos"
+                ],
+                "source": "Política criminal",
+                "abstract": "",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.4067/s0718-33992021000100358",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "244299f7afc145d07158",
@@ -4490,7 +4947,562 @@
         "ciencia"
       ],
       "status": "new",
-      "priorityScore": 77
+      "priorityScore": 77,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-09T03:34:29.110Z",
+        "research": {
+          "summary": "El estudio presenta 'Unlabeled Prompt Optimization' (UPO), un método de meta-prompting diseñado para mejorar la alineación y el rendimiento de los modelos de lenguaje de gran tamaño (LLMs) sin depender de etiquetas de muestras individuales. Actualmente, la optimización de prompts depende de la supervisión humana manual, lo cual es poco escalable para tareas complejas o datos extensos. UPO aborda esta limitación mediante el agrupamiento de trayectorias de ejecución mediante múltiples agentes, permitiendo optimizar las instrucciones del agente o las habilidades sin necesidad de etiquetas de muestra, mitigando así el riesgo de desalineación en sistemas críticos donde la supervisión humana es impracticable.",
+          "research_questions": [
+            "¿Cómo puede el método UPO optimizar prompts sin el uso de etiquetas de muestra individuales?",
+            "¿De qué manera el agrupamiento de trayectorias de ejecución mediante múltiples agentes mejora la alineación de los agentes LLM?",
+            "¿En qué medida el método UPO resuelve los problemas de escalabilidad de la supervisión humana en tareas complejas?"
+          ],
+          "claims_to_verify": [
+            "El método UPO no requiere etiquetas a nivel de muestra para la optimización de prompts.",
+            "El uso de múltiples agentes para el agrupamiento de trayectorias de ejecución permite la optimización de instrucciones.",
+            "La falta de etiquetas en métodos tradicionales crea brechas de alineación en segmentos de datos no supervisados.",
+            "UPO permite escalar la optimización de prompts en dominios donde la supervisión manual es impracticable."
+          ],
+          "limitations": [
+            "El extracto del resumen está incompleto (se corta en 'Instead, a re').",
+            "No se proporcionan resultados cuantitativos ni comparativas de rendimiento en el texto suministrado.",
+            "No se detalla la arquitectura específica del mecanismo de agrupamiento de trayectorias.",
+            "No se especifica el impacto exacto en la reducción de la desalineación en sistemas críticos."
+          ],
+          "suggested_angle": "Explorar cómo la optimización de prompts sin etiquetas mediante múltiples agentes puede democratizar la alineación de agentes autónomos en tareas de alta complejidad.",
+          "confidence": "medium"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-09T03:35:41.421Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "El método UPO no requiere etiquetas a nivel de muestra para la optimización de prompts.",
+            "searchedAt": "2026-12-09T03:35:18.918Z",
+            "resultCount": 6,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 1
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W7220943518",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7220943518",
+                "doi": "https://doi.org/10.46661/rio.2026107_1",
+                "title": "IA Generativa para Docentes Universitarios: Copilotos Virtuales para Tutorías y Evaluaciones Personalizadas",
+                "publicationDate": "2026-10-01",
+                "workType": "book",
+                "authors": [
+                  "Gualberto Asencio Cortés",
+                  "Ángela R. Troncoso García",
+                  "R. Pérez-Chacón",
+                  "José Francisco Torres Maldonado"
+                ],
+                "source": "Universidad Pablo de Olavide eBooks",
+                "abstract": "Esta obra aborda la integración de la inteligencia artificial generativa en la docencia universitaria, con especial atención a la personalización de las tutorías, la evaluación formativa y el acompañamiento académico del estudiantado. A través de un enfoque teórico-práctico, se presentan metodologías, herramientas y casos de uso que permiten al profesorado diseñar sistemas de retroalimentación personalizada, automatizar actividades evaluativas, realizar un seguimiento del progreso académico y desarrollar asistentes virtuales educativos. El libro explora las posibilidades de herramientas como ChatGPT, Gemini, Poe y NotebookLM, incluyendo la creación de copilotos docentes, chatbots académicos y recursos didácticos multimedia. Asimismo, analiza los principales desafíos éticos, pedagógicos y tecnológicos asociados a su utilización, destacando la importancia de la supervisión humana, la protección de datos y el pensamiento crítico. La obra constituye una guía práctica para incorporar la inteligencia artificial generativa a la enseñanza superior de forma responsable, favoreciendo una educación más personalizada, accesible y eficiente.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.46661/rio.2026107_1",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "crossref:10.20868/upm.thesis.1050",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.20868/upm.thesis.1050",
+                "title": "Método para la verificación de sistemas híbridos basado en la propagación de etiquetas",
+                "publicationDate": "2022-10-10",
+                "workType": "dissertation",
+                "authors": [
+                  "Jaime Ramírez Rodríguez"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.20868/upm.thesis.1050",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.26461/17.02",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.26461/17.02",
+                "title": "Implementación de un método para el análisis de glifosato en miel por LC-MS/MS, utilizando QuPPe para la preparación de muestra",
+                "publicationDate": "2018-12-12",
+                "workType": "journal-article",
+                "authors": [],
+                "source": "INNOTEC",
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.26461/17.02",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.22370/sst.2025.12.5336",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.22370/sst.2025.12.5336",
+                "title": "Método de optimización para la asignación y combinación de tamaños de lote",
+                "publicationDate": "2025-09-30",
+                "workType": "journal-article",
+                "authors": [
+                  "Morales Sanchez Pablo Gabriel",
+                  "Franco Adrian Marino",
+                  "Margarita Miguelina Mieras",
+                  "Fabricio Orlando Sánchez Varretti"
+                ],
+                "source": "Serie Selección de Textos",
+                "abstract": "En el actual contexto empresarial, la eficiencia, rentabilidad y sostenibilidad son objetivos fundamentales para las empresas. La optimización de las actividades logísticas, especialmente la gestión de inventarios se ha convertido en una estrategia esencial para reducir costos mediante la administración eficiente de materias primas y su distribución. Un aspecto crucial es el análisis de los tamaños de lote en los pedidos, dado que impacta directamente en la capacidad de satisfacer las necesidades de producción. La investigación de esta dinámica resulta relevante para abordar los desafíos actuales y alcanzar una mayor eficacia operativa. La gestión adecuada de inventarios presenta un desafío constante para ingenieros y analistas, ya que el equilibrio entre excesos y faltantes tiene un efecto significativo en las operaciones y en la satisfacción del cliente. En este trabajo, se presenta un modelo teórico que permite reducir la complejidad de los datos relacionados con el dimensionamiento de lotes. Además, el modelo ofrece la posibilidad de explorar combinaciones alternativas de tamaños de lote que, aunque no sean las óptimas en términos de costos, cumplen con diversas restricciones o",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.22370/sst.2025.12.5336",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.24275/uamxoc-dcsh/reencuentro/202488-08",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24275/uamxoc-dcsh/reencuentro/202488-08",
+                "title": "Los prompts en el aprendizaje de la economía a nivel universitario",
+                "publicationDate": "2024-07-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Paola Eunice Rivera Salas"
+                ],
+                "source": "Reencuentro. Análisis de problemas universitarios",
+                "abstract": "Introduction. The use of prompts has become established as part of the range of possibilities that can be implemented in the training process. Objective. To characterize the prompts that students construct for learning economics at the university level. Methodology. Descriptive, cross-sectional, and non-experimental with quantitative techniques. A non-representative sample (n = 93) with no prior training in chatbot use was included. Results. Students design prompts that mainly include context, clear instructions, tone, additional details, and structure (average 75 %). It was also determined that the higher the mastery declared by the participants, the higher the set of instructions used (R2 = 0.96) and the broader (8 prompts). Conclusion. The inclusion of prompts in higher education constitutes a way of empowering future professionals.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24275/uamxoc-dcsh/reencuentro/202488-08",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.20868/upm.thesis.69171",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.20868/upm.thesis.69171",
+                "title": "Método alternativo para registrar el nivel de excitación en ensayos de impacto humano",
+                "publicationDate": "2022-01-24",
+                "workType": "dissertation",
+                "authors": [
+                  "José Antonio Parra Hidalgo"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.20868/upm.thesis.69171",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "El uso de múltiples agentes para el agrupamiento de trayectorias de ejecución permite la optimización de instrucciones.",
+            "searchedAt": "2026-12-09T03:35:24.514Z",
+            "resultCount": 10,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W2737142229",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2737142229",
+                "doi": "https://doi.org/10.31428/10317/6364",
+                "title": "Optimización de procesos de gestión del conocimiento en el entorno de la seguridad y la defensa para el control de fauna aeroportuaria en instalaciones civiles y militares",
+                "publicationDate": "2016-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "José Luis Roca González"
+                ],
+                "source": "Digital Repository (Polytechnic University of Cartagena)",
+                "abstract": "[ENG] The bird strike damage on aircrafts is a widely studied matter with a high economic impact on stakeholders finances. Some authors estimate it in about USD1.2 Billion for nowadays commercial worldwide activity, and more than USD937 million in direct and other monetary losses per year just for the United States, as an example of civil aviation industry. The airport falconry is one of the most common technique to face this problem thanks to the raptors abilities to create a free wild-life area in the most sensitive airport locations through the fear on the wildlife of being seized. The way the falconers force the raptor to fly high enough is by the breeding process, in where a \"Right Hunger\" is modulated to aim the raptor to prey on the wildlife. But the main disadvantage up to nowadays in regard with this technique is that the right hunger concept does not belong to the ontological dominion of knowledge because it is more likely the know-how that any falconer needs to protect from a competitive environment. The main purpose of this research is to analyze a military/civil airport as a case of study to characterize it, in order to provide further advantages when the ontological k",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.31428/10317/6364",
+                "primaryField": "Decision Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W3161685657",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W3161685657",
+                "doi": null,
+                "title": "Optimización de Recursos en Pruebas de Sistema",
+                "publicationDate": "2020-07-23",
+                "workType": "dissertation",
+                "authors": [
+                  "Cristian Augusto Alonso"
+                ],
+                "source": "Repositorio de la Universidad de Oviedo (RUO)",
+                "abstract": "La ejecución de grandes conjuntos de casos de pruebas en productos software complejos es algo costoso que puede llegar a requerir prohibitivas cantidades de recursos como pudiera ser tiempo, dinero o infraestructuras lógicas/físicas [1]. Para resolver este tipo de problemáticas, en otros campos científico-técnicos suelen abordar estas referidas como uso eficiente u optimización de recursos. La problemática más recurrente suele ir relacionada con dados unos recursos finitos, optimizar su uso para maximizar los beneficios o resultados (realizar un estudio de la calidad del código con una efectividad similar). En el campo de las pruebas, el rápido crecimiento que ha experimentado el sector del desarrollo durante los últimos años ha dado de sí varias problemáticas en las que hay un amplio margen de mejora en cuanto a la optimización de recursos. Las últimas tendencias, acorde con el crecimiento y la popularidad de los entornos de desarrollo continuos y las infraestructuras en el Cloud [2], son el uso de los recursos contenerizados/ virtualizados con objeto de aprovechar los potenciales recursos flexibles e “ilimitados” bajo demanda que nos ofrece el Cloud. A pesar de que la virtualizac",
+                "citedByCount": 1,
+                "url": "https://openalex.org/W3161685657",
+                "primaryField": "Computer Science"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W2506660984",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2506660984",
+                "doi": null,
+                "title": "La dimensión social en el proceso de aprendizaje colaborativo virtual: el caso de la UOC",
+                "publicationDate": "2010-07-13",
+                "workType": "dissertation",
+                "authors": [
+                  "María Pérez-Mateo Subirà"
+                ],
+                "source": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+                "abstract": "Este trabajo de tesis doctoral realiza una aportación a las áreas de aprendizaje en línea, los procesos de colaboración en entornos virtuales y la dimensión social. Como sugiere la literatura del ámbito, la colaboración y la dimensión social devienen elementos clave en los entornos virtuales de aprendizaje. En concreto, el estudio analiza cómo se manifiesta la dimensión social en el proceso de aprendizaje en grupo con el objetivo de proporcionar estrategias tanto a estudiantes como a docentes. Su finalidad última es mejorar los procesos educativos que tienen lugar en el entorno virtual a través de la transferencia de la experiencia desarrollada en la institución que deviene el escenario general de análisis: la Universitat Oberta de Catalunya. Para llevar a cabo este propósito se adopta una perspectiva cualitativa y el estudio de casos como método de investigación. En consecuencia, su propósito no es obtener conclusiones objetivas y generalizables, sino un análisis situado, concreto y detallado del objeto de estudio para responder a la pregunta general que guía la investigación, deviniendo un punto de referencia para otras realidades educativas. De acuerdo con esta finalidad los con",
+                "citedByCount": 30,
+                "url": "https://openalex.org/W2506660984",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7204081547",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7204081547",
+                "doi": "https://doi.org/10.22490/25394088.10632",
+                "title": "Formación educativa en el uso de modelos de inteligencia artificial aplicada a la robótica creativa",
+                "publicationDate": "2026-02-23",
+                "workType": "article",
+                "authors": [
+                  "Héctor Abrahan Romero Guzmán"
+                ],
+                "source": "Publicaciones e Investigación",
+                "abstract": "Este artículo expone la brecha crítica entre la teoría de la inteligencia artificial y la aplicación práctica de sus modelos en la robótica creativa, en especial en los sistemas con recursos computacionales limitados. Esta carencia imposibilita la innovación cuando los proyectos quedan solo en la simulación, lo que impide el desarrollo de agentes verdaderamente autónomos. En estos contextos, la problemática se agrava en la República Bolivariana de Venezuela debido a la escasez de capital humano especializado y la necesidad de modernización curricular. Su objetivo consiste en diseñar e implementar un programa de formación educativa que capacite a educadores y estudiantes en los principios de la inteligencia artificiales (IA), el aprendizaje basado en proyectos (ABP) y la optimización de modelos (TinyML) para el despliegue en plataformas robóticas. La investigación se centra en el empleo de la metodología de investigación-acción participativa, enfocada en la gestión de la innovación curricular. Se concluye que esta solución formativa es indispensable para corregir la escasez de profesionales, modernizar los currículos STEAM y democratizar el aprendizaje de la inteligencia artificial,",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.22490/25394088.10632",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W2565149737",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2565149737",
+                "doi": null,
+                "title": "El desarrollo de la orientación educativa en el aprendizaje-servicio. Un estudio de caso en un instituto de educación secundaria de la Comunidad de Madrid",
+                "publicationDate": "2016-09-19",
+                "workType": "dissertation",
+                "authors": [
+                  "García López",
+                  "María de Lourdes"
+                ],
+                "source": "Biblos-e Archivo (Universidad Autónoma de Madrid)",
+                "abstract": "Tesis doctoral inédita leída en la Universidad Autónoma de Madrid, Facultad de Formación de Profesorado y Educación, Departamento de Didáctica y Teoría de la Educación. Fecha de lectura: 19-09-2016",
+                "citedByCount": 21,
+                "url": "https://openalex.org/W2565149737",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "crossref:10.4995/thesis/10251/59449",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.4995/thesis/10251/59449",
+                "title": "OPTIMIZACIÓN DE LA SÍNTESIS DE NANOPIGMENTOS DE ORIGEN NATURAL PARA BIOPOLÍMEROS MEDIANTE EL USO DE DISEÑO DE EXPERIMENTOS.",
+                "publicationDate": "2016-01-07",
+                "workType": "dissertation",
+                "authors": [
+                  "Bárbara Micó Vicent"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.4995/thesis/10251/59449",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.18356/9789210058162c004",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.18356/9789210058162c004",
+                "title": "El marco legal internacional para el uso de la fuerza por agentes del orden público",
+                "publicationDate": "2024-12-30",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Série de manuels sur la justice pénale",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.18356/9789210058162c004",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.20868/upm.thesis.39449",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.20868/upm.thesis.39449",
+                "title": "El Problema de Lambert en el Contexto de Optimización de Trayectorias Espaciales",
+                "publicationDate": "2017-03-30",
+                "workType": "dissertation",
+                "authors": [
+                  "Pedro Fuentes García"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.20868/upm.thesis.39449",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.7764/tesisuc/ing/52726",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.7764/tesisuc/ing/52726",
+                "title": "Compilación en programación de conjuntos de respuestas para el problema de búsqueda de caminos con múltiples agentes",
+                "publicationDate": "2023-03-13",
+                "workType": "dissertation",
+                "authors": [
+                  "Rodrigo Nicolás Teófilo Gómez Araya"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.7764/tesisuc/ing/52726",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.4995/thesis/10251/230036",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.4995/thesis/10251/230036",
+                "title": "Mecanismos de optimización para el uso de redes LPWAN en industria",
+                "publicationDate": "2025-11-10",
+                "workType": "dissertation",
+                "authors": [
+                  "David Todoli Ferrandis"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.4995/thesis/10251/230036",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "La falta de etiquetas en métodos tradicionales crea brechas de alineación en segmentos de datos no supervisados.",
+            "searchedAt": "2026-12-09T03:35:30.821Z",
+            "resultCount": 10,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W7128406991",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7128406991",
+                "doi": "https://doi.org/10.48713/10336_47415",
+                "title": "Implementación de un Modelo Analítico para la Medición y Seguimiento de la Productividad En Comercio Exterior: Caso de Estudio en la Empresa A",
+                "publicationDate": "2026-02-09",
+                "workType": "dissertation",
+                "authors": [
+                  "Harol  Mauricio Torres Quiroga",
+                  "Juan Carlos Medina Hernandez"
+                ],
+                "source": "Repositorio Institucional E-DocUR (Universidad Del Rosario)",
+                "abstract": "El presente proyecto de grado aborda la optimización de la gestión operativa en el área de Comercio Exterior (COMEX) de una empresa del sector real, identificando la carencia de un sistema objetivo y cuantitativo para medir la productividad de sus colaboradores. El objetivo principal fue desarrollar una solución de Inteligencia de Negocios capaz de calcular un score de productividad individual, fundamentado en la predicción del cumplimiento de los tiempos de entrega (lead time) de las órdenes de compra. Para garantizar el rigor técnico y la alineación con el negocio, se aplicó la metodología estándar CRISP-DM. El estudio procesó un histórico transaccional de 7,661 órdenes de compra, ejecutando fases de limpieza de datos, ingeniería de características y la construcción de una variable objetivo dinámica ajustada por tipo de material. Se implementó y optimizó un modelo de aprendizaje automático supervisado utilizando el algoritmo LightGBM, el cual demostró una capacidad robusta para clasificar las órdenes según su probabilidad de éxito. Los resultados del análisis revelaron que las variables intrínsecas de la orden (cantidad, valor y días de tránsito) tienen un peso predictivo superio",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.48713/10336_47415",
+                "primaryField": "Business, Management and Accounting"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7170122130",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7170122130",
+                "doi": null,
+                "title": "Contribuciones al uso de modelos de lenguaje para tareas centradas en bases de datos ocupacionales",
+                "publicationDate": "2026-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Lino Gonzalez-Garcia"
+                ],
+                "source": "e_Buah",
+                "abstract": "Las bases de datos ocupacionales son recursos que describen ocupaciones, competencias y relaciones laborales mediante vocabularios controlados y estructuras jerárquicas. Automatizar tareas de recursos humanos como la codificación ocupacional, el emparejamiento oferta-candidato o la orientación profesional exige combinar el lenguaje natural de los documentos laborales con el vocabulario normalizado de estas taxonomías. Esta tesis propone y evalúa esa combinación desde la premisa de que las bases de datos ocupacionales constituyen corpora de texto curado con estructura, y que un análisis riguroso de esa estructura permite aprovechar el potencial de los modelos de lenguaje sin necesidad de construir nuevos recursos de etiquetado ad hoc. Se persiguen tres objetivos específicos. El primero (O1) caracteriza las dos bases de datos ocupacionales más relevantes a escala internacional —ESCO y O*NET— como recursos textuales y como grafos. El segundo (O2) evalúa la recuperación de ocupaciones relacionadas mediante similitud semántica sobre representaciones vectoriales construidas a partir de los campos textuales de O*NET. El tercero (O3) evalúa el ajuste fino de modelos de lenguaje sobre un co",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7170122130",
+                "primaryField": "Computer Science"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W4416515994",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W4416515994",
+                "doi": "https://doi.org/10.29388/978-65-6070-117-5",
+                "title": "INTELIGENCIA PREDICTIVA: ESTRATEGIA, ÉTICA Y LIDERAZGO EN LA ERA DE LOS DATOS",
+                "publicationDate": "2025-11-21",
+                "workType": "book",
+                "authors": [
+                  "José Luiz de Andrade Rezende Pereira",
+                  "I. D. M. Lázaro",
+                  "T. A. P. Camaño"
+                ],
+                "source": "Navegando Publicações eBooks",
+                "abstract": "Sus líneas de investigación se centran en la analítica y ciencia de datos, investigación de operaciones y optimización de cadenas de suministro, es miembro activo del Grupo de Investigación en Aplicación de Teoría de Restricciones (GITOC). Su motivación para escribir este libro surge de la necesidad de cerrar la brecha entre el análisis técnico y la toma de decisiones gerencial, haciendo la inteligencia predictiva accesible a líderes y estudiantes.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.29388/978-65-6070-117-5",
+                "primaryField": "Business, Management and Accounting"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7245727217",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7245727217",
+                "doi": null,
+                "title": "Análisis de herramientas de Inteligencia Artificial para la automatización de la toma de decisiones en los procesos de inteligencia de negocios.",
+                "publicationDate": "2026-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Esteban David Garnica Guerra"
+                ],
+                "source": "Repositorio Digital de la Universidad Central del Ecuador",
+                "abstract": "La toma de decisiones en inteligencia de negocios enfrenta desafíos complejos debido al volumen exponencial de datos, su variabilidad y la necesidad de rapidez, lo que supera la capacidad humana de procesamiento. Esta investigación analiza la aplicabilidad de herramientas de inteligencia artificial para automatizar decisiones en este ámbito que evalúan su eficacia, desafíos éticos y su integración con sistemas de inteligencia de negocios. El propósito del estudio fue establecer la relación entre ambas tecnologías, mientras los objetivos específicos buscaron identificar su idoneidad y adaptabilidad en entornos empresariales dinámicos. Metodológicamente, se adoptó un enfoque cuantitativo descriptivo, aplicando encuestas a 21 personas, entre gerentes, propietarios y colaboradores empresariales con experiencia en IA y BI. Los datos, recolectados mediante dos cuestionarios, se analizaron con estadística y análisis de contenido. Se evaluaron dimensiones como exactitud, eficiencia, usabilidad, ética y adaptabilidad. Los resultados revelaron percepciones positivas en exactitud y eficiencia. Sin embargo, se identificaron debilidades en flexibilidad, usabilidad y ética. Además, la prueba de ",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7245727217",
+                "primaryField": "Business, Management and Accounting"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7116075854",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7116075854",
+                "doi": "https://doi.org/10.35537/10915/189159",
+                "title": "Modelo combinado de co-training y aprendizaje por transferencia para clasificación de documentos, a partir de un análisis comparativo de modelos de aprendizaje semi-supervisados",
+                "publicationDate": "2025-11-12",
+                "workType": "dissertation",
+                "authors": [
+                  "Cevallos Culqui, Alex Santiago"
+                ],
+                "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+                "abstract": "La escasez de documentos etiquetados en la mayoría de los conjuntos de datos en distintos dominios dificulta la correcta clasificación de documentos y la generación de aprendizaje, además de implicar altos costos en términos de recursos para su proceso de etiquetado. En este contexto, los modelos de aprendizaje semi-supervisados (Semi-Supervised Learning, SSL) surgen como una alternativa para mitigar esta limitación, sin embargo, la falta de un análisis comparativo que evidencie las fortalezas y debilidades de los distintos tipos de modelos dificulta su selección. Así, se plantea una Revisión de Literatura Sistemática (Systematic Literature Review, SLR) que identifica que las principales limitaciones de los modelos están relacionadas con los límites de decisión y la adaptación de dominio, factores que afectan sus niveles de rendimiento medidos en precisión. Es por esta razón que en la presente tesis se propone diseñar un modelo combinado de clasificación SSL que optimiza el proceso de etiquetado y la clasificación de documentos, mejorando su eficacia y niveles de precisión. Para ello, se desarrolla un marco comparativo que evalúa los distintos tipos de modelos y se implementa una e",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.35537/10915/189159",
+                "primaryField": "Computer Science"
+              },
+              {
+                "recordId": "crossref:10.20868/upm.thesis.1031",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.20868/upm.thesis.1031",
+                "title": "Estudio comparativo de métodos híbridos de control errores en la transmisión de datos",
+                "publicationDate": "2022-10-10",
+                "workType": "dissertation",
+                "authors": [
+                  "José María Hernando Rábanos"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.20868/upm.thesis.1031",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.4995/thesis/10251/72865",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.4995/thesis/10251/72865",
+                "title": "MÉTODOS Y MODELOS PARA LA PLANIFICACIÓN DE OPERACIONES EN CADENAS DE SUMINISTRO CARACTERIZADAS POR LA FALTA DE HOMOGENEIDAD EN EL PRODUCTO. APLICACIÓN AL SECTOR CERÁMICO",
+                "publicationDate": "2016-10-28",
+                "workType": "dissertation",
+                "authors": [
+                  "MARÍA ISABEL MUNDI SANCHO"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.4995/thesis/10251/72865",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.20868/upm.thesis.925",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.20868/upm.thesis.925",
+                "title": "Métodos no lineales en comunicación de datos de alta velocidad",
+                "publicationDate": "2022-10-10",
+                "workType": "dissertation",
+                "authors": [
+                  "Ramón Sánchez Pérez"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.20868/upm.thesis.925",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.30827/digibug.31237",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.30827/digibug.31237",
+                "title": "Modelado de la respuesta dinámica del suelo en Granada con datos de métodos pasivos SPAC y HVSR",
+                "publicationDate": "2020-12-03",
+                "workType": "dissertation",
+                "authors": [
+                  "Gerardo Velasco Ugalde"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.30827/digibug.31237",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.24310/redit.2009.v0i3.1923",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24310/redit.2009.v0i3.1923",
+                "title": "Análisis de corpus en la formación de traductores: métodos tradicionales y nuevas tecnologías",
+                "publicationDate": "2009-12-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Guadalupe Ruiz Yepes"
+                ],
+                "source": "Revista Electrónica de Didáctica de la Traducción e Interpretación",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24310/redit.2009.v0i3.1923",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "7938aec44f9a62e7243f",
@@ -4509,7 +5521,387 @@
         "ciencia"
       ],
       "status": "new",
-      "priorityScore": 77
+      "priorityScore": 77,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-09T03:34:39.208Z",
+        "research": {
+          "summary": "El estudio presenta ExpertScaler, una política de tiempo de ejecución diseñada para optimizar la inferencia en modelos Mixture-of-Experts (MoE). El problema identificado es el desequilibrio en la carga de los expertos, donde ciertos expertos populares generan cuellos de botella en las GPUs y aumentan el tráfico de interconexión. ExpertScaler utiliza un promedio móvil ponderado exponencialmente para rastrear la carga por capa y replica los expertos más utilizados dentro de un presupuesto de memoria predefinido. Sin alterar el modelo ni las decisiones de enrutamiento, la técnica reduce significativamente las transferencias entre nodos en modelos como DeepSeek-V3 y mejora la velocidad de procesamiento en capas de expertos enrutados.",
+          "research_questions": [
+            "¿Cómo afecta la replicación de expertos populares al rendimiento de la inferencia en modelos MoE bajo paralelismo de expertos?",
+            "¿En qué medida puede una política de replicación basada en el uso en tiempo de ejecución reducir las transferencias de datos entre nodos?",
+            "¿Cuál es el compromiso entre el uso de memoria para la replicación de expertos y la reducción de la latencia de comunicación?"
+          ],
+          "claims_to_verify": [
+            "ExpertScaler reduce entre un 48% y un 72% las transferencias entre nodos de DeepSeek-V3 en configuraciones de dos nodos 8xH100.",
+            "La política de ExpertScaler no requiere cambios en el modelo original ni en sus decisiones de enrutamiento.",
+            "La replicación de expertos calientes puede acelerar una pila de 10 capas de expertos enrutados hasta en un factor de 1.",
+            "En un solo nodo NVSwitch, la política reduce hasta un 4.9% los despachos entre GPUs para Mixtral-8x7B."
+          ],
+          "limitations": [
+            "El estudio se limita a dos regímenes de evaluación (un nodo NVSwitch y dos nodos 8xH100).",
+            "La eficacia de la replicación depende de un presupuesto de memoria predefinido.",
+            "Los resultados de velocidad reportados para la pila de 10 capas se expresan como un factor de hasta 1 (no se especifica incremento porcentual claro en ese punto específico)."
+          ],
+          "suggested_angle": "Optimización de la inferencia MoE mediante la replicación dinámica de expertos para mitigar cuellos de botella de comunicación y desequilibrio de carga.",
+          "confidence": "high"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-09T03:36:16.484Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "ExpertScaler reduce entre un 48% y un 72% las transferencias entre nodos de DeepSeek-V3 en configuraciones de dos nodos 8xH100.",
+            "searchedAt": "2026-12-09T03:35:41.421Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 0
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.24275/uami.h415p961m",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24275/uami.h415p961m",
+                "title": "Un análisis de correlaciones espaciales entre nodos en una red con dinámica local",
+                "publicationDate": "2021-08-19",
+                "workType": "dissertation",
+                "authors": [
+                  "Israel Badillo Martínez"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24275/uami.h415p961m",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.17227/nyn.vol8.num53-14621",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.17227/nyn.vol8.num53-14621",
+                "title": "Entre caminos y veredas emergen las voces de las maestras en formación",
+                "publicationDate": "2022-07-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Rosa María Galindo Galindo"
+                ],
+                "source": "Nodos y Nudos",
+                "abstract": "Este artículo recoge las aproximaciones gestadas con las maestras en formación en la práctica educativa de la Licenciatura de Educación Infantil (LEI) de la Universidad Pedagógica Nacional en el municipio de La Calera, Cundinamarca, Colombia. Esta presentación se dio a partir de dos momentos: el primero, desde la práctica de fundamentación desarrollada en el Gimnasio Campestre los Arrayanes, cuyas reflexiones nos permitieron presentar la ponencia: “La práctica pedagógica desde las voces de las maestras en formación de Educación infantil”; y el segundo, desde la práctica de profundización que se desarrolla actualmente en medio de la pandemia en el Centro de Desarrollo Infantil (CDI) y la escuela rural San Cayetano, donde se ha construido la propuesta pedagógica Un Navegador Pedagógico para la infancia en La Calera, en cuyo marco se han realizado algunos talleres con las familias en tres veredas de este municipio: El Triunfo, El Hato y La Aurora.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.17227/nyn.vol8.num53-14621",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.17227/01224328.5251",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.17227/01224328.5251",
+                "title": "La formación en las universidades pedagógicas. Un punto de encuentro",
+                "publicationDate": "2016-03-11",
+                "workType": "journal-article",
+                "authors": [
+                  "Alberto Martinez Boom"
+                ],
+                "source": "Nodos y Nudos",
+                "abstract": "El siguiente artículo presenta un recorrido histórico alrededor de la formación de maestros en América Latina y la reforma educativa que actualmente se está implementando en México. Parte de las múltiples consideraciones políticas que han afectado de manera directa a las instituciones formadoras de maestros, ya que en las diferentes reflexiones que se gestan acerca de la calidad en la educación, se reconoce al maestro como la base de la misma. Es determinante, entonces, la participación de estos agentes transformadores en laconstrucción y legitimación de las políticas para lograr el éxito en la lucha por mejorar la educación.",
+                "citedByCount": 3,
+                "url": "https://doi.org/10.17227/01224328.5251",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.17227/01203916.5251",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.17227/01203916.5251",
+                "title": "La formación en las universidades pedagógicas. Un punto de encuentro",
+                "publicationDate": "2017-04-11",
+                "workType": "journal-article",
+                "authors": [
+                  "Alberto Martinez Boom"
+                ],
+                "source": "Nodos y Nudos",
+                "abstract": "El siguiente artículo presenta un recorrido histórico alrededor de la formación de maestros en América Latina y la reforma educativa que actualmente se está implementando en México. Parte de las múltiples consideraciones políticas que han afectado de manera directa a las instituciones formadoras de maestros, ya que en las diferentes reflexiones que se gestan acerca de la calidad en la educación, se reconoce al maestro como la base de la misma. Es determinante, entonces, la participación de estos agentes transformadores en laconstrucción y legitimación de las políticas para lograr el éxito en la lucha por mejorar la educación.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.17227/01203916.5251",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.17227/01224328.4316",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.17227/01224328.4316",
+                "title": "El saber pedagógico: entre las maestrías de profundización y las maestrías de investigación",
+                "publicationDate": "2016-03-24",
+                "workType": "journal-article",
+                "authors": [
+                  "José Dario Herrera"
+                ],
+                "source": "Nodos y Nudos",
+                "abstract": "Este artículo presenta reflexiones en torno al saber pedagógico y su configuración desde los discursos,la teoría, la investigación y la práctica. Así mismo, se expone el papel de los maestros y maestras en la construcción de dicho saber. Adicionalmente, establece la diferencia entre maestría de investigación y maestría de profundización en Colombia en cuanto al propósito, su relación con el conocimiento, el tipo de trabajo de grado esperado y la discusión frente a la pertinencia de su realización.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.17227/01224328.4316",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "La política de ExpertScaler no requiere cambios en el modelo original ni en sus decisiones de enrutamiento.",
+            "searchedAt": "2026-12-09T03:35:54.236Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 0
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.24275/uami.x059c7507",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24275/uami.x059c7507",
+                "title": "Cambios en la organización del trabajo y sus efectos en el control: el caso de un centro de trabajo en la industria de telecomunicaciones",
+                "publicationDate": "2022-04-20",
+                "workType": "dissertation",
+                "authors": [
+                  "Amparo Muñoz Colín"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24275/uami.x059c7507",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.61728/ae20258900",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.61728/ae20258900",
+                "title": "Influencia del modelo de aula invertida en la percepción del aprendizaje de protocolos de enrutamiento en estudiantes universitarios",
+                "publicationDate": "2025-12-23",
+                "workType": "book-chapter",
+                "authors": [
+                  "Omar Vicente García Sánchez",
+                  "Aníbal Zaldívar Colado"
+                ],
+                "source": "La tecnología educativa en el presente",
+                "abstract": "El modelo aula invertida se presenta como una estrategia efectiva para potenciar el aprendizaje en asignaturas técnicas, al integrar comprensión teórica y aplicación práctica. Esta investigación tuvo como objetivo evaluar la percepción de estudiantes de la Facultad de Informática Mazatlán de la Universidad Autónoma de Sinaloa, sobre su proceso de aprendizaje de los protocolos de enrutamiento (RIP, OSPF y EIGRP) mediante la implementación del aula invertida. Se adoptó un enfoque cualitativo-descriptivo con diseño transversal, aplicando un cuestionario a 60 estudiantes, organizado en tres dimensiones: adquisición de conocimientos en Moodle, dinámica en clase e impacto en la autonomía del aprendizaje. Los resultados evidenciaron una valoración positiva hacia los materiales digitales, la utilidad de las sesiones presenciales para aplicar conceptos y la percepción de mayor autonomía y comprensión crítica. Se concluye que el modelo favorece significativamente el proceso didáctico en contextos técnicos, reforzando la necesidad de integrar metodologías que promuevan la participación, la reflexión y el aprendizaje significativo.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.61728/ae20258900",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.5354/0719-3769.1993.15366",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.5354/0719-3769.1993.15366",
+                "title": "La política exterior de Venezuela y sus opciones en el marco de los cambios globales y regionales",
+                "publicationDate": "2011-08-03",
+                "workType": "journal-article",
+                "authors": [
+                  "Andrés Serbin"
+                ],
+                "source": "Estudios Internacionales",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5354/0719-3769.1993.15366",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.18235/0009657",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.18235/0009657",
+                "title": "Cambios en el contexto internacional y sus efectos en la tributación de América Latina y el Caribe",
+                "publicationDate": "2001-01-31",
+                "workType": "report",
+                "authors": [
+                  "Alberto Daniel Barreix"
+                ],
+                "source": null,
+                "abstract": "En los últimos quince años se ha producido una uniformización de la estructura de los sistemas tributarios sin precedentes, que no ha sido acompañada por la equiparación de capacidades de gestión de sus administraciones. A los influjos, primero debido a liberalizaciones comerciales y financieras a mediados de los setentas, y luego por la necesidad de una mayor disciplina fiscal impuesta por los ajustes estructurales posteriores a la primera crisis de la deuda se remodeló el mapa tributario de nuestra región. Este trabajo tiene por objetivo presentar algunas de las características esa nueva configuración tributaria de la región luego de casi dos decenios de vigencia.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.18235/0009657",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.4995/thesis/10251/183152",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.4995/thesis/10251/183152",
+                "title": "Metodología analítica para el análisis de alternativas en la evaluación ambiental estratégica y sus incertidumbres en la toma de decisiones",
+                "publicationDate": "2022-06-09",
+                "workType": "dissertation",
+                "authors": [
+                  "Ramona Lidibert González González"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.4995/thesis/10251/183152",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "La replicación de expertos calientes puede acelerar una pila de 10 capas de expertos enrutados hasta en un factor de 1.",
+            "searchedAt": "2026-12-09T03:36:04.549Z",
+            "resultCount": 6,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 1
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W2240362729",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2240362729",
+                "doi": null,
+                "title": "Estudio y diseño de un Centro de Asistencia Remota para una Empresa de soporte de equipos oftalmológicos utilizando voz e imágenes fijas y móviles sobre IP",
+                "publicationDate": "2013-03-14",
+                "workType": "dissertation",
+                "authors": [
+                  "Garay Olivo",
+                  "Delcia Vanessa"
+                ],
+                "source": "Repositorio Digital (Escuela Politécnica Nacional)",
+                "abstract": "Este proyecto contempla el estudio y diseño de un Centro de Asistencia remota (CAR) para la operación y supervisión de equipos oftalmológicos utilizando voz e imágenes fijas y móviles sobre IP. El primer capítulo se presenta las características y la evolución de los centros de asistencia, las posibles tecnologías a utilizar en su desarrollo, así como por qué se prefirió VoIP y las diferentes alternativas para migrar hacia esta. Posteriormente en el segundo capítulo se realiza el diseño del CAR IP, para lo cual se considera la proyección a 5 años de las instituciones a las que se les brindará el servicio de asistencia, en base a esto se procede al cálculo estimado del tráfico y de los agentes requeridos, así como el respectivo dimensionamiento de los enlaces de acuerdo a los servicios que utilice y brinde el CAR IP, además se proponen diferentes soluciones de VoIP y se plantean alternativas del equipamiento activo a utilizar para su implementación. En el capítulo tres se realiza un presupuesto de la inversión que se requerirá para la implementación del CAR IP en base a costos referenciales de los equipos seleccionados de acuerdo al diseño.",
+                "citedByCount": 1,
+                "url": "https://openalex.org/W2240362729",
+                "primaryField": "Medicine"
+              },
+              {
+                "recordId": "crossref:10.7764/tesisuc/psi/64261",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.7764/tesisuc/psi/64261",
+                "title": "Efectos de la jornada laboral en el desempeño de operadores expertos en sistemas con altas exigencias de seguridad : una aproximación neuroergonómica",
+                "publicationDate": "2023-03-07",
+                "workType": "dissertation",
+                "authors": [
+                  "Joel Esteban Álvarez Ruf"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.7764/tesisuc/psi/64261",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.35537/10915/59052",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.35537/10915/59052",
+                "title": "Sociabilidades, redes y expertos: la emergencia de un espacio de ciencia y clínica psi en la ciudad de Rosario (1920-1943)",
+                "publicationDate": "2019-09-02",
+                "workType": "dissertation",
+                "authors": [
+                  "José Ignacio Allevi"
+                ],
+                "source": null,
+                "abstract": "Esta tesis se interesa por la construcción de un espacio de ciencia legítimo para la Psiquiatría en Rosario, en el marco del afianzamiento de un campo psi en la entreguerras, tanto en Argentina como a nivel internacional. Como parte de un proyecto de mayor alcance, este trabajo delimita tres registros desde los cuales se indaga este proceso. En primer lugar, la construcción del dispositivo asistencial psiquiátrico en la ciudad de Rosario, a partir del cual fue posible pergeñar un campo, enfatizando sobre las redes de sociabilidad que facilitaron y cimentaron su constitución. El punto de partida es la fundación de la Facultad de Ciencias Médicas en el marco de la creación de la Universidad Nacional del Litoral. Centraremos nuestra atención sobre las tres cátedras psi que se instituyen, el Hospital de Alienados y el Instituto de Psiquiatría, creados entre 1922 y 1929. En segundo término, observaremos las actividades que desplegaron algunos miembros del Instituto para legitimar y consolidar su disciplina científica tanto al interior del campo médico rosarino como del campo psi en conformación a nivel nacional/regional e internacional, rastreando para ello su participación en eventos c",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.35537/10915/59052",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.24275/uami.v118rd525",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24275/uami.v118rd525",
+                "title": "Sistema de clasificación paralelo basado en un ensamble de tipo mezcla de expertos",
+                "publicationDate": "2018-09-06",
+                "workType": "dissertation",
+                "authors": [
+                  "Benjamin Moreno Montiel"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24275/uami.v118rd525",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.62659/cf1902702",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.62659/cf1902702",
+                "title": "El registro de expertos en compliance",
+                "publicationDate": "2020",
+                "workType": "book-part",
+                "authors": [
+                  "Vicente Magro Servet"
+                ],
+                "source": "Responsabilidad penal de las personas jurídicas. Una materia en constante evolución. La necesidad de reformas procesales",
+                "abstract": "Este texto presenta un análisis de la necesidad de creación de un registro de expertos en compliance para facilitar la selección de profesionales que hayan acreditado una debida formación y cualificación en esta materia, para incorporarla de forma válida y adecuada en la empresa, mediante la aprobación de un real decreto que fije los criterios para la inclusión en el citado registro público.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.62659/cf1902702",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.35537/10915/66062",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.35537/10915/66062",
+                "title": "La construcción de un espacio de ciencia y clínica psiquiátrica: instituciones, redes y expertos en Rosario, Argentina (1920-1944)",
+                "publicationDate": "2019-07-19",
+                "workType": "dissertation",
+                "authors": [
+                  "José Ignacio Allevi"
+                ],
+                "source": null,
+                "abstract": "La tesis se interesa por la construcción de un espacio de ciencia legítimo para la Psiquiatría en Rosario, en el marco del afianzamiento de un campo psiquiátrico en la entreguerras, tanto en Argentina como a nivel internacional. Este trabajo delimita cuatro registros desde los cuales se indaga este proceso. En primer lugar, la construcción del dispositivo asistencial psiquiátrico en la ciudad de Rosario, a partir del cual fue posible pergeñar un campo, enfatizando sobre las redes de sociabilidad que facilitaron y cimentaron su constitución. El punto de partida es la fundación de la Facultad de Ciencias Médicas con la creación de la Universidad Nacional del Litoral. Centraremos nuestra atención sobre las tres cátedras psi que se instituyen, el Hospital de Alienados y el Instituto de Psiquiatría, creados entre 1922 y 1929, que implicó la imposición de esta discipina sobre la Neurologia. En segundo término, observaremos las actividades que desplegaron algunos miembros del Instituto para legitimar y consolidar su disciplina científica tanto al interior del campo médico rosarino como del campo psiquiátrico en conformación a nivel nacional/regional e internacional. Con ese propósito rast",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.35537/10915/66062",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "5d34b4681a5831896088",
