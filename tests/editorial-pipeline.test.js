@@ -142,3 +142,33 @@ test('single-source draft mode still requires a real citation in every section',
   assert.deepEqual(validateDraft(draft, allowed, providers, { allowSingleSource: true }), []);
   assert.ok(validateDraft(draft, allowed, providers).some(error => error.includes('dos fuentes bibliográficas')));
 });
+
+
+test('balances candidate selection toward underrepresented editorial categories', () => {
+  const { selectBalancedCandidates, categoryCountsFromContent } = require('../scripts/editorial-diversity');
+  const counts = categoryCountsFromContent([
+    { status: 'published', category: 'inteligencia-artificial' },
+    { status: 'published', category: 'inteligencia-artificial' },
+    { status: 'published', category: 'tecnologia' }
+  ], []);
+  const candidates = [
+    { id: 'ai-1', category: 'inteligencia-artificial', priorityScore: 100 },
+    { id: 'science-1', category: 'ciencia', priorityScore: 50 },
+    { id: 'nature-1', category: 'naturaleza', priorityScore: 40 },
+    { id: 'humanity-1', category: 'humanidad', priorityScore: 30 }
+  ];
+  const selected = selectBalancedCandidates(candidates, counts, 3);
+  assert.deepEqual(selected.map(item => item.id), ['science-1', 'nature-1', 'humanity-1']);
+});
+
+test('counts pending editorial drafts without counting rejected attempts', () => {
+  const { categoryCountsFromContent } = require('../scripts/editorial-diversity');
+  const counts = categoryCountsFromContent([], [
+    { status: 'draft_pending_editorial_review', category: 'naturaleza' },
+    { status: 'proposal_committed_for_review', draft: { category: 'biotecnologia' } },
+    { status: 'rejected_insufficient_relevant_evidence', category: 'humanidad' }
+  ]);
+  assert.equal(counts.naturaleza, 1);
+  assert.equal(counts.biotecnologia, 1);
+  assert.equal(counts.humanidad, 0);
+});
