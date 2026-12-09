@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T20:18:56.449Z",
+  "updatedAt": "2026-12-09T20:23:59.846Z",
   "candidates": [
     {
       "id": "dff7648d0c6aa951b9d9",
@@ -5920,7 +5920,459 @@
         "ciencia"
       ],
       "status": "new",
-      "priorityScore": 77
+      "priorityScore": 77,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-09T20:19:24.841Z",
+        "research": {
+          "summary": "El estudio presenta un proceso asistido por modelos de lenguaje (LLM) para convertir guías clínicas en texto libre en conocimiento estructurado: conocimiento declarativo de Abstracción Temporal (TAK) y conocimiento procedimental (planes Asbru). El método utiliza LLMs para generar descripciones intermedias que luego un software determinista convierte en definiciones XML vinculadas. Se evaluaron tres estrategias de organización de solicitudes (directa, ontológica independiente y ontológica secuencial) utilizando GPT-5.4 mini y Gemini 3.7 Flash en protocolos de fibrilación auricular y preeclampsia/eclampsia. Los resultados de completitud media de TAK fueron: 73.9% para la extracción directa, 85.5% para la independiente y 82.0% para la secuencial.",
+          "research_questions": [
+            "¿Cómo afecta la organización de las solicitudes de extracción (directa vs. ontológica) a la completitud del conocimiento TAK?",
+            "¿Es posible convertir guías clínicas en texto libre en planes de terapia estructurados (Asbru) mediante el uso de LLMs y software determinista?",
+            "¿Qué nivel de precisión clínica y estructural alcanzan modelos como GPT-5.4 mini y Gemini 3.7 Flash en la extracción de conocimiento médico?"
+          ],
+          "claims_to_verify": [
+            "La organización de solicitudes de tipo ontológico independiente produce una mayor completitud de TAK (85.5%) que la extracción directa (73.9%).",
+            "El proceso permite la adquisición de conocimiento procedimental representado como planes Asbru.",
+            "El uso de descripciones intermedias generadas por LLM permite la validación mediante software determinista en formato XML.",
+            "Los modelos evaluados (GPT-5.4 mini y Gemini 3.7 Flash) pueden alcanzar niveles competitivos de completitud y corrección clínica frente a referencias de ingeniería de conocimiento."
+          ],
+          "limitations": [
+            "El estudio es una extensión exploratoria en lo que respecta al conocimiento procedimental (planes Asbru).",
+            "La evaluación se limitó a dos protocolos específicos (fibrilación auricular y preeclampsia/eclampsia).",
+            "No se detallan los resultados específicos de corrección estructural y clínica, solo la completitud de TAK.",
+            "Los modelos mencionados (GPT-5.4 mini y Gemini 3.7 Flash) sugieren un contexto de datos futuros o hipotéticos según la fecha de publicación."
+          ],
+          "suggested_angle": "Evaluación de la eficacia de diferentes estrategias de prompting y organización ontológica en LLMs para la estructuración de guías clínicas médicas.",
+          "confidence": "medium"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-09T20:22:22.724Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "La organización de solicitudes de tipo ontológico independiente produce una mayor completitud de TAK (85.5%) que la extracción directa (73.9%).",
+            "searchedAt": "2026-12-09T20:19:46.093Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 0
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.22235/d.v0i17.353",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.22235/d.v0i17.353",
+                "title": "“La calidad de los aprendizajes dentro de una organización tiene relación directa con el tipo de comunicación que se puede establecer allí”. Entrevista a Ernesto Gore",
+                "publicationDate": "2012-09-18",
+                "workType": "journal-article",
+                "authors": [
+                  "Redacción Dixit"
+                ],
+                "source": "Dixit",
+                "abstract": "Conocer, analizar y mejorar los procesos de capacitación y aprendizaje organizacional constituyen pilares dentro de su obra. Ernesto Gore, Doctor por la Universidad de Buenos Aires (Argentina) y Master of Science por la Universidad de Oregon (Estados Unidos), ha logrado combinar a lo largo de su carrera la investigación y la docencia, con el ejercicio profesional en las organizaciones. Sus numerosas publicaciones académicas y de divulgación son lectura de referencia dentro de su país y en la región. Actualmente es profesor de tiempo completo en la Universidad de San Andrés (Argentina), donde cofundó junto con el profesor Guillermo Dabos, la Maestría en Estudios Organizacionales que ambos dirigen, y es profesor visitante en el Centro de Posgrados de la Universidad Católica del Uruguay. En esta entrevista, el profesor Gore focaliza en la importancia de la comunicación para los procesos de aprendizaje en las organizaciones y comparte algunas ideas que desarrolla en su libro El próximo management, recientemente publicado.To know, analyze and improve the training and organizational learning processes are the foundations of is work. Ernesto Gore, Ph.D. by Universidad de Buenos Aires (Arg",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.22235/d.v0i17.353",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/jj.17381528.7",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/jj.17381528.7",
+                "title": "Que la mujer es de mayor excelencia que el hombre",
+                "publicationDate": "2024-04-01",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "La querella de las mujeres en las paradojas",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/jj.17381528.7",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.7764/tesisuc/ing/64972",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.7764/tesisuc/ing/64972",
+                "title": "Influencia de la variabilidad de la irradiancia normal directa en la producción y en el costo del ciclo de vida de una planta de generación CSP de tipo receptor central",
+                "publicationDate": "2023-03-14",
+                "workType": "dissertation",
+                "authors": [
+                  "Ismael Agustín Pérez Viveros"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.7764/tesisuc/ing/64972",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.24275/uami.ng451h69x",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24275/uami.ng451h69x",
+                "title": "Organización del teatro independiente de México: de la red de cooperación al conflicto",
+                "publicationDate": "2022-10-03",
+                "workType": "dissertation",
+                "authors": [
+                  "Irene Sánchez Guevara"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24275/uami.ng451h69x",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.24275/uami.wm117n96b",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24275/uami.wm117n96b",
+                "title": "La comunicación organizacional en una organización de la sociedad civil que atiende a niños en situación de calle",
+                "publicationDate": "2018-07-25",
+                "workType": "dissertation",
+                "authors": [
+                  "Paola García Escorza"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24275/uami.wm117n96b",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "El proceso permite la adquisición de conocimiento procedimental representado como planes Asbru.",
+            "searchedAt": "2026-12-09T20:20:18.180Z",
+            "resultCount": 6,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 1
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W2533148338",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2533148338",
+                "doi": null,
+                "title": "Herramienta de adquisición de guías clínicas y transformación en workflow",
+                "publicationDate": "2011-06-23",
+                "workType": "dissertation",
+                "authors": [
+                  "Beatriz García González"
+                ],
+                "source": "Digitum: Institutional Repository of the University of Murcia (University of Murcia)",
+                "abstract": "RESUMENUna Guía de Práctica Clínica (GPC) es conjunto de recomendaciones desarrolladas de forma sistemática para ayudar a las profesionales en la toma de decisiones sobre la atención sanitaria que se proporciona a los pacientes bajo circunstancias específicas. La idea de que una GPC pueda ser interpretada por un ordenador de manera que se facilite la aplicación y ejecución de los procedimientos de esta es un tema de investigación actualmente. Para que una GPC pueda ser interpretada por un ordenador se debe conseguir una representación formal de esta mediante la formalización de los procedimientos médicos que aparecen en ella. En los últimos años han surgido diferentes lenguajes y motores de deducción capaces de procesar las GPC y facilitar así su aplicación. En este proyecto se presenta una herramienta que permite pasar mediante un procedimiento estructurado en pasos desde una GPC textual en formato HTML a una representación formal, obteniendo representaciones intermedias en cada uno de los pasos. Como modelo de representación formal se ha elegido un lenguaje de workflow o flujo de trabajo. Un workflow es una representación de flujos de tareas que permite el guiado automático para ",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W2533148338",
+                "primaryField": "Medicine"
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv1dv0v2k.14",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv1dv0v2k.14",
+                "title": "EL MODELO ITALIANO DE LA CONSULENZA TECNICA D’UFFICIO.",
+                "publicationDate": "2020-08-12",
+                "workType": "book-chapter",
+                "authors": [
+                  "Vincenzo Ansanelli"
+                ],
+                "source": "La prueba pericial a examen",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctv1dv0v2k.14",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.4272/978-84-9745-481-0.ch2",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.4272/978-84-9745-481-0.ch2",
+                "title": "El proceso de la gestión del conocimiento y sus subprocesos; La gestión del conocimiento como base para la innovacion; La funcion del capital intelectual en las empresas",
+                "publicationDate": "2011-01-19",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Gestion del conocimiento",
+                "abstract": "",
+                "citedByCount": 9,
+                "url": "https://doi.org/10.4272/978-84-9745-481-0.ch2",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.4272/978-84-9745-481-0.ch3",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.4272/978-84-9745-481-0.ch3",
+                "title": "El proceso de la gestión del conocimiento y sus subprocesos; La gestión del conocimiento como base para la innovacion; La funcion del capital intelectual en las empresas",
+                "publicationDate": "2011-01-19",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Gestion del conocimiento",
+                "abstract": "",
+                "citedByCount": 8,
+                "url": "https://doi.org/10.4272/978-84-9745-481-0.ch3",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.22201/cepe.14059134e.2005.7.7.122",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.22201/cepe.14059134e.2005.7.7.122",
+                "title": "El desarrollo de la capacidad para leer y escribir como estrategia de enseñanza en el proceso de adquisición del español como segunda lengua",
+                "publicationDate": "2005-06-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Rosa Esther Delgadillo"
+                ],
+                "source": "Decires",
+                "abstract": "A la luz de las investigaciones sobre la enseñanza-apren-dizaje de la lecto-escritura en el salón de clases, nos per-mitimos proponer una serie de estrategias y técnicas de enseñanza basadas en el enfoque procesal, que pueden favorecer la adquisición del español como segunda lengua. En este enfoque se considera la lectura y la escritura como pro-cesos complementarios. Para llevar a cabo esta tarea, se sugie-re emplear textos descriptivos, narrativos y argumentativos, con una doble finalidad, por un lado, promover la participa-ción activa de nuestros alumnos en la comprensión, inter-pretación y re-escritura de los textos propuestos y, por el otro, despertar su interés en el encuentro y la búsqueda de nuevas experiencias de lectura y escritura.&#x0D; Leer y escribir son procesos que requieren de habilida-des cognitivas de recepción y producción de mensajes. Ambos procesos demandan del reconocimiento de cada una de las etapas: logográfica, alfabética, ortográfica, hasta llegar al reconocimiento visual de las palabras, fra-ses y oraciones que conforman el discurso escrito. En cada una de estas etapas se involucran, además, proce-sos como los de la percepción, la identificación y la com",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.22201/cepe.14059134e.2005.7.7.122",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.31876/rcs.v30i.42837",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.31876/rcs.v30i.42837",
+                "title": "Barreras en el proceso de adquisición del idioma español como segunda lengua",
+                "publicationDate": "2024",
+                "workType": "journal-article",
+                "authors": [],
+                "source": "Revista de Ciencias Sociales",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.31876/rcs.v30i.42837",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "El uso de descripciones intermedias generadas por LLM permite la validación mediante software determinista en formato XML.",
+            "searchedAt": "2026-12-09T20:21:01.839Z",
+            "resultCount": 10,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "error",
+                "message": "The operation was aborted due to timeout"
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W7160982228",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7160982228",
+                "doi": "https://doi.org/10.5281/zenodo.20159788",
+                "title": "ARQUITECTURA DE UN AGENTE AUTÓNOMO BASADO EN LLM PARA LA FACTURACIÓN ELECTRÓNICA EN ERP",
+                "publicationDate": "2026-03-18",
+                "workType": "dissertation",
+                "authors": [
+                  "Araceli Velázquez Gutiérrez"
+                ],
+                "source": "Zenodo (CERN European Organization for Nuclear Research)",
+                "abstract": "Resumen La emisión de comprobantes fiscales digitales (CFDI 4.0) representa un desafío normativo de alto rigor para las microempresas mexicanas, donde la correcta clasificación de productos según los catálogos del SAT es crítica. No obstante, la captura manual genera errores sistemáticos y omisiones que comprometen la integridad fiscal. Esta investigación emplea la metodología de Investigación en Ciencias del Diseño (DSR) para diseñar, implementar y evaluar un agente inteligente autónomo, SCIVBott, integrado a un sistema ERP local en el estado de Michoacán. El artefacto se fundamenta en una arquitectura de Generación Aumentada por Recuperación (RAG) que utiliza el modelo de embeddings mxbai-embed-large-v1 ejecutadolocalmente mediante Ollama, con almacenamiento vectorial en PostgreSQL (pgvector) y orquestación en la plataforma n8n. Los resultados demuestran que esta arquitectura local elimina las alucinaciones críticas observadas en modelos generativos de propósito general. La evaluación experimental reveló que la curación y reducción del espacio vectorial, pasando de 52,517 a menos de 800 registros específicos por giro, permitió identificar que el 42.6% de las clasificaciones manua",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5281/zenodo.20159788",
+                "primaryField": "Business, Management and Accounting"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7167390227",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7167390227",
+                "doi": null,
+                "title": "Prototipo de software de extracción de contexto de referencias nombradas en documentos científicos",
+                "publicationDate": "2025-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Daniel Otero"
+                ],
+                "source": "Univalle Digital Repository (University of Valle)",
+                "abstract": "Este trabajo presenta el diseño e implementación de un prototipo de software para el análisis automático del contexto semántico de referencias en textos científicos. El enfoque híbrido propuesto integra técnicas de procesamiento de lenguaje natural, sistemas de recuperación aumentada por generación (RAG) y agentes inteligentes basados en modelos de lenguaje grandes (LLMs). La metodología desarrollada implementa un pipeline de cinco etapas: extracción estructurada de contenido PDF, chunking y vectorización semántica, construcción de bases vectoriales duales, sistema multi-agente especializado, y evaluación comparativa. El sistema integra cinco LLMs (GPT-4o Mini, Gemini- 2.0 Flash, Deepseek R1 Distill Qwen 32B, Ministral 8B 2410, y Llama-3.3 70B Instruct) para analizar el contexto de citas bibliográficas. Los resultados experimentales demuestran la efectividad del enfoque multiagente, con consistencia temporal robusta (diferencia máxima de latencia de 0.22 segundos entre modelos) y especialización por tipo de consulta. Ciertos modelos mostraron mayor eficiencia en tareas específicas como localización de referencias y ana´lisis de herramientas, versus análisis metodológico y comparati",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7167390227",
+                "primaryField": "Computer Science"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7160800507",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7160800507",
+                "doi": null,
+                "title": "Orquestación multi-agente para la gestión de proyectos software",
+                "publicationDate": "2026-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Andrea Martínez Jurío"
+                ],
+                "source": "UVaDOC UVaDOC University of Valladolid Documentary Repository (University of Valladolid)",
+                "abstract": "El creciente interés por la aplicación de modelos de lenguaje y sistemas multiagente en entornos de ingeniería del software ha abierto nuevas posibilidades para la automatización de tareas complejas de análisis, planificación y generación de documentación. En este contexto, uno de los principales retos consiste en diseñar arquitecturas que permitan coordinar múltiples agentes especializados, garantizando la reutilización de conocimiento, la escalabilidad del sistema y una integración flexible con servicios externos. En este Trabajo de Fin de Grado se presenta el análisis, diseño e implementación de un sistema basado en la coordinación de multiples agentes de inteligencia artificial orientados a la generación asistida de planificación de proyectos. El sistema se compone de una aplicación de varios agentes coordinados mediante un agente supervisor y un servidor MCP (Model Context Protocol) encargado de exponer herramientas especializadas accesibles por los agentes. La arquitectura propuesta permite la comunicación estructurada entre agentes, el acceso controlado a herramientas externas y la ejecución asíncrona de flujos de trabajo complejos, facilitando la separación de responsabilid",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7160800507",
+                "primaryField": "Computer Science"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7212459606",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7212459606",
+                "doi": null,
+                "title": "Prueba de concepto escalable de generación sintética multi-sensor en conducción autónoma",
+                "publicationDate": "2026-06-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Arantxa García Benítez"
+                ],
+                "source": "Archivo Digital UPM (Universidad Politécnica de Madrid)",
+                "abstract": "La conducción autónoma requiere grandes volúmenes de datos etiquetados para entrenar y validar algoritmos de percepción y planificación, pero los escenarios más relevantes para la seguridad son precisamente los más difíciles de obtener en el mundo real. Este trabajo presenta una herramienta automatizada que genera escenarios de conducción a partir de descripciones en lenguaje natural, los ejecuta en el simulador CARLA y registra los flujos de sensores resultantes en formato Rosbag junto con el ground truth de posición y velocidad de todos los actores. La arquitectura desacopla la interpretación semántica de la ejecución determinista mediante una cadena de seis pasos de inferencia sobre un modelo de lenguaje de gran tamaño ejecutado localmente. El modelo produce una representación intermedia en JSON que un módulo determinista traduce a código Scenic ejecutable, evitándolos errores de formato y las alucinaciones geométricas que afectan a los enfoques degeneración directa. El sistema incorpora un mecanismo de validación en tres capas, retroalimentación estructurada de errores, recuperación aumentada por contexto y generación de variantes adversariales. La evaluación sobre 100 escenari",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7212459606",
+                "primaryField": "Engineering"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7212331980",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7212331980",
+                "doi": null,
+                "title": "Diseño de una plataforma web para el monitoreo de vulnerabilidades en redes de área local junto con su análisis y sus recomendaciones de seguridad con el apoyo de la inteligencia artificial generativa",
+                "publicationDate": "2026-09-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Jonathan Fabian Tarco Iza"
+                ],
+                "source": "Universidad Politécnica Salesiana Repositorio Digital (Universidad Politécnica Salesiana)",
+                "abstract": "Las pequeñas organizaciones y usuarios domésticos suelen desconocer las vulnerabilidades presentes en sus redes LAN debido a la falta de herramientas accesibles que permitan identificar, analizar e interpretar riesgos de seguridad. Aunque existen soluciones técnicas especializadas, muchas requieren conocimientos avanzados, dificultando la toma de decisiones para mitigar amenazas y proteger los activos informáticos. El objetivo general del presente proyecto técnico es diseñar una plataforma web para el monitoreo de vulnerabilidades en redes de área local junto con su análisis y sus recomendaciones de seguridad con el apoyo de la inteligencia artificial generativa. Para ello, la investigación adoptó un enfoque mixto que combina métodos cuantitativos y cualitativos para evaluar la efectividad de la plataforma propuesta. Se identificaron las vulnerabilidades de seguridad que se detectan en un reconocimiento de red de área local (LAN), se analizaron las propuestas de solución a las vulnerabilidades comunes en entornos LAN, se desarrolló un software prototipo denominado JFTScanLan que integra técnicas de escaneo de red e inteligencia artificial generativa, y se evaluaron los resultados d",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7212331980",
+                "primaryField": "Computer Science"
+              },
+              {
+                "recordId": "crossref:10.5944/bicim2022.242",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.5944/bicim2022.242",
+                "title": "Desarrollo de modelos avanzados para la caracterización predictiva de tensiones y deformaciones en el tratamiento superficial de aleaciones metálicas mediante ondas de choque generadas por láser",
+                "publicationDate": "2022",
+                "workType": "proceedings-article",
+                "authors": [],
+                "source": "Congreso Iberoamericano de Ingeniería Mecánica-CIBIM 2022",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5944/bicim2022.242",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.1787/888934096236",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1787/888934096236",
+                "title": "Gráfico 10.8. Medición de eficiencias generadas por el uso de sistemas de contratación electrónica, 2018",
+                "publicationDate": "2020-03-17",
+                "workType": "component",
+                "authors": [],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.1787/888934096236",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.20868/upm.thesis.39682",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.20868/upm.thesis.39682",
+                "title": "Desarrollo de métodos para la evaluación integrada de propiedades mecánicas y superficiales inducidas en materiales metálicos mediante tratamiento superficial por ondas de choque generadas por láser",
+                "publicationDate": "2022-10-10",
+                "workType": "dissertation",
+                "authors": [
+                  "Leonardo Ruiz de Lara de Luis"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.20868/upm.thesis.39682",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.15581/10171/65229",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.15581/10171/65229",
+                "title": "Validación de un sistema sostenible de cribado de cáncer de cuello uterino monitorizado internacionalmente mediante el uso de teléfono inteligente para la inspección visual cervical en la República Democrática del Congo",
+                "publicationDate": "2023-01-31",
+                "workType": "dissertation",
+                "authors": [
+                  "Cèline Tendobi Mbamba"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.15581/10171/65229",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.20868/upm.thesis.32924",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.20868/upm.thesis.32924",
+                "title": "Desarrollo de métodos para la caracterización predictiva acoplada de tensiones y deformaciones en procesos de tratamiento superficial mediante ondas de choque generadas por láser",
+                "publicationDate": "2022-10-10",
+                "workType": "dissertation",
+                "authors": [
+                  "Carlos Correa Guinea"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.20868/upm.thesis.32924",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "28cb7c7d959513e2be0e",
@@ -5939,7 +6391,633 @@
         "ciencia"
       ],
       "status": "new",
-      "priorityScore": 77
+      "priorityScore": 77,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-09T20:19:34.798Z",
+        "research": {
+          "summary": "Este estudio analiza cómo las puntuaciones de evaluación de modelos de lenguaje (LLM) pueden ser engañosas bajo el marco de la Ley de IA de la UE. Mediante el uso del cuestionario de Afinidad Política (59 ítems) aplicado a siete despliegues de API en varios idiomas, la investigación revela que un único puntaje puede ocultar comportamientos problemáticos. Se identificó una tendencia de los modelos a responder con el punto medio en múltiples ítems, lo cual varía según la condición de administración. Además, se observó que los sistemas de puntuación pueden transformar respuestas degeneradas en rankings de partidos políticos y que las medias pueden enmascarar distribuciones de respuestas heterogéneas.",
+          "research_questions": [
+            "¿De qué manera una única puntuación de evaluación puede ocultar comportamientos específicos de los modelos de lenguaje?",
+            "¿Cómo influyen las condiciones de administración (secuencial vs. por lotes) en la tendencia de los modelos a responder con el punto medio?",
+            "¿Cómo afectan las respuestas degeneradas a la precisión de los rankings de partidos políticos generados por los sistemas de puntuación?"
+          ],
+          "claims_to_verify": [
+            "La tendencia a responder con el punto medio varía entre modelos como GPT-6 y GPT-5.6 según la condición de administración.",
+            "Los sistemas de puntuación pueden convertir respuestas de punto medio constante en rankings de partidos políticos específicos.",
+            "El uso de medias puede ocultar una mezcla de respuestas diversas en las dimensiones evaluadas.",
+            "La posibilidad de omitir ítems sugiere que algunos perfiles de 'punto medio' podrían ser en realidad abstenciones restringidas."
+          ],
+          "limitations": [
+            "El estudio se limita a un único cuestionario (Afinidad Política) y un conjunto específico de siete despliegues de API.",
+            "Los resultados se basan en un entorno de evaluación controlado que podría no representar todos los usos de los LLM.",
+            "La investigación se centra en idiomas específicos (español, catalán, vasco y gallego)."
+          ],
+          "suggested_angle": "La insuficiencia de las métricas de puntuación única para garantizar la transparencia y la auditabilidad exigida por la Ley de IA de la UE.",
+          "confidence": "high"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-09T20:23:52.533Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "La tendencia a responder con el punto medio varía entre modelos como GPT-6 y GPT-5.6 según la condición de administración.",
+            "searchedAt": "2026-12-09T20:22:22.725Z",
+            "resultCount": 10,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "error",
+                "message": "Europe PMC respondió HTTP 503"
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W3087358751",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W3087358751",
+                "doi": null,
+                "title": "Efecto de la inversión pública en la infraestructura vial sobre el crecimiento de la economía peruana entre los años 2000 y 2016",
+                "publicationDate": "2017-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Palacios Tovar",
+                  "Carlos Arturo"
+                ],
+                "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+                "abstract": "La presente investigación está sustentada en la descripción del crecimiento económico con el fin de responder una de las preguntas más complejas sobre si el gasto público productivo, que se encuentra reflejado en lo que conocemos como inversión pública; y la inversión privada son complementarios, suplentes, o como se establecen en otros modelos macroeconómicos en cuanto al crecimiento, independientes uno del otro, los cuales han intentado dar luces sobre el tema. Siendo el objetivo principal la determinación del resultado de la inversión del Estado en la infraestructura de carreteras dentro del progreso de la economía peruana. Por cuanto al principal impacto que tiene el gasto público productivo a largo plazo en el desarrollo económico y que convive con la idea del gasto público productivo, al manifestarse en inversión pública; siendo fundamental en la determinación sobre la inversión, ya sea pública o privada como productores de riqueza, y el ahorro, como habitualmente es asumido. De manera concluyente se ha podido comprobar estadísticamente que la inversión pública en el contexto de infraestructura vial ha favorecido de manera real y positivamente sobre la evolución económica per",
+                "citedByCount": 8,
+                "url": "https://openalex.org/W3087358751",
+                "primaryField": "Economics, Econometrics and Finance"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7162611918",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7162611918",
+                "doi": null,
+                "title": "La mejora de la innovación regional mediante el Benchmarking. Aplicación a la comunidad autónoma del País Vasco",
+                "publicationDate": "2026-01-09",
+                "workType": "dissertation",
+                "authors": [
+                  "Manuel Olariaga-Santa-Cruz"
+                ],
+                "source": "Communities in ADDI (University of the Basque Country)",
+                "abstract": "El desarrollo económico de un territorio está directamente vinculado a su competitividad, y ésta a su capacidad innovadora. Los Sistemas Regionales de Innovación (RIS según su denominación en inglés), conjunto de agentes generadores de conocimiento y explotadores del mismo (innovación), dotados de mecanismos específicos para su gobernanza y promovidos en colaboración público privada, en el marco de las políticas públicas, son entidades clave para el éxito y logro de dicho desarrollo. La realización de actividades de comparación(benchmarking) entre RIS diferentes, pero siempre manteniendo dos criterios, hacerlo con mejores en términos de competitividad e innovación, pero, además, próximos en su ¿base de recursos¿, puede aportar ideas para la mejora de un determinado RIS objeto de estudio. Esta tesis desarrolla una metodología cuantitativa de selección de regiones para la comparación de sus RIS con el se una región objeto de estudio, ofreciendo, además, soluciones o avances en su definición en ámbitos como la economía, competitividad e innovación regionales. Adicionalmente adecúa el concepto de ¿base de recursos¿ a la dimensión regional, profundiza en la definición del concepto RIS,¿",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7162611918",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7225510203",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7225510203",
+                "doi": null,
+                "title": "Hablar con confianza: limitaciones y estrategias de mejora en la oratoria infantil femenina en la secundaria",
+                "publicationDate": "2014-03-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Fabiola Muñoz Carmona"
+                ],
+                "source": "Repositorio del Tecnológico de Monterrey (Tecnológico de Monterrey)",
+                "abstract": "El presente proyecto tuvo como objetivo mejorar la capacidad de expresión oral en las niñas de una comunidad de aprendizaje privada en México a través de la implementación de un taller basado en estrategias de expresión oral. Se implementó con 10 niñas de edades entre 12-15 años, donde se realizaron actividades dirigidas en fortalecer la seguridad al hablar en público, mejorar la estructura de sus discursos y crear un ambiente de apoyo para incentivar la participación de las niñas. Para esto, se utilizó una combinación de instrumentos como, videos, listas de cotejo, encuestas y focus groups, con el fin de obtener una visión integral del progreso de las participantes. etc. Tras la implementación del proyecto, se observaron mejoras importantes en las participantes, en distintos aspectos como la fluidez, el volumen de la voz, la estructura del discurso, entre otros. En conclusión, este taller no solo contribuyó al desarrollo de habilidades comunicativas esenciales, sino que también promueve el empoderamiento de las niñas, brindándoles herramientas para expresarse con confianza en distintos contextos. Esto refuerza la importancia de seguir implementando estrategias educativas que fomen",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7225510203",
+                "primaryField": "Psychology"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7237378199",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7237378199",
+                "doi": null,
+                "title": "Herramientas de Comunicación Política que suplantan la Comunicación Institucional en los Estados de América Latina. El caso de LA Semanal (República Dominicana)",
+                "publicationDate": "2026-01-01",
+                "workType": "article",
+                "authors": [
+                  "Yanibel Luna Durán"
+                ],
+                "source": "Deposito de Investigacion Universidad de Sevilla (University of Seville)",
+                "abstract": "Este Trabajo de Fin de Máster analiza el funcionamiento comunicativo de “LA Semanal con la Prensa”, programa de comunicación presidencial de República Dominicana, con el propósito de determinar en qué medida este espacio desplaza o recentraliza las funciones de la comunicación institucional durante el periodo 2023- 2025. La investigación se realizó a partir de un enfoque mixto que combina el análisis cuantitativo y cualitativo de contenido con un monitoreo complementario de medios de comunicación; se examinan 29 emisiones seleccionadas mediante muestreo sistemático temporal de un universo de 107 episodios. El estudio analiza la construcción de la agenda temática, la interacción con la prensa, el framing, la personalización del liderazgo, las estrategias discursivas y la circulación mediática de los contenidos abordados en el programa. Asimismo, se incorpora una referencia comparativa con otros formatos de comunicación presidencial directa desarrollados en América Latina para contextualizar el caso dominicano dentro de esta tendencia regional. Los resultados muestran la centralidad del Presidente en la estructura del programa y un predominio del Issue Frame, orientado a la explicaci",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7237378199",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7225440076",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7225440076",
+                "doi": null,
+                "title": "Inteligencia artificial y prospectiva en la gestión pública de América Latina y el Caribe",
+                "publicationDate": "2026-10-28",
+                "workType": "book",
+                "authors": [
+                  "Javier Enrique Medina Vásquez",
+                  "Sandoval Carlos",
+                  "Carlos Andrés  Ocampo Arango"
+                ],
+                "source": "DIGITAL REPOSITORY Economic Commission for Latin America and the Caribbean (United Nations)",
+                "abstract": "América Latina y el Caribe están incorporando la inteligencia artificial a una función prospectiva cuya institucionalización sigue incompleta. La región tiene herramientas a su alcance y no le falta voluntad para usarlas. Sin embargo, persisten déficits de capacidades metodológicas, mandato institucional, protocolos, trazabilidad, gobernanza de datos y continuidad organizacional. El desafío estratégico no consiste solamente en reducir la distancia respecto de los referentes internacionales, sino en corregir el desajuste entre la velocidad de adopción tecnológica y la madurez del ecosistema prospectivo en que esta se desarrolla. El informe se basa en los resultados de la Consulta Regional sobre Prospectiva e Inteligencia Artificial en la Gestión Pública, aplicada por la CEPAL, por conducto del ILPES, en junio de 2026. En dicha consulta se recogieron 2.100 respuestas de personas vinculadas con la gestión pública, lo que proporciona una amplia base descriptiva para analizar perfiles, instituciones y territorios. Cabe precisar, no obstante, que dado su carácter intencional y no probabilístico, sus resultados no constituyen una representación estadística del conjunto de la región. El an",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7225440076",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "crossref:10.31391/nvgm7366.11",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.31391/nvgm7366.11",
+                "title": "El lenguaje como una condición y medio para la comprensión y la escritura",
+                "publicationDate": "2024-10-11",
+                "workType": "book-chapter",
+                "authors": [
+                  "Juan Carlos Bustos Gómez"
+                ],
+                "source": "Centros y programas de escritura: Estrategias y modelos",
+                "abstract": "En este capítulo se presenta una experiencia didáctica orientada a mejorar la competencia escritural de estudiantes que se forman como maestros de ciencias naturales, realizada en el marco del proyecto editorial Pre–Impresos Estudiantes de la Facultad de Ciencia y Tecnología de la Universidad Pedagógica Nacional de Colombia. Esta labor se abordó desde la perspectiva teórica de la hermenéutica, que destaca la dimensión dialógica y epistémica del lenguaje y establece un propósito comunicativo para la escritura, que nos lleva a preguntarnos para qué y para quién escribimos. En esta medida, se explora el vínculo entre oralidad y escritura y se plantea el uso de herramientas metacognitivas para cartografiar el conocimiento y la información con un enfoque particular en relación forma–contenido, a fin de definir el orden y la estructura del discurso. Los resultados indican que en el proceso de composición del texto —tanto a nivel del sentido global como de su forma— se promueve la comprensión, transformando las prácticas escriturales de los participantes y empoderándolos en su proceso de aprendizaje. Para concluir, se resalta la importancia de reconocer a la escritura como un proceso de n",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.31391/nvgm7366.11",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.22201/dgtic.30618096e.2025.3.2.111",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.22201/dgtic.30618096e.2025.3.2.111",
+                "title": "Desarrollo de aplicaciones a la medida con apoyo de modelos GPT",
+                "publicationDate": "2025-05-16",
+                "workType": "journal-article",
+                "authors": [
+                  "Luz María Ramírez Romero"
+                ],
+                "source": "Cuadernos Técnicos Universitarios de la DGTIC",
+                "abstract": "Con base en la necesidad de mejorar la productividad en el desarrollo de aplicaciones a la medida, en la Dirección General de Cómputo y Tecnologías de Información y Comunicación se exploraron diferentes metodologías, técnicas y herramientas. Se revisó que los modelos GPT inciden en la mejora del aprendizaje de los frameworks y lenguajes de programación de los desarrolladores de aplicaciones a la medida, en aras de reducir el tiempo de desarrollo de las diferentes piezas de software que conforman dichas aplicaciones. En este reporte, se explican los elementos que se pueden integrar en el diseño del prompt o solicitud y cómo se puede refinar el prompt para que los modelos GPT brinden mejores respuestas, más fáciles de integrar a la aplicación en desarrollo y menos complejas en su lógica. Se tomó en cuenta la complejidad de los componentes con la herramienta laravel sail insights. Se concluyó que al aplicar los modelos GPT de Inteligencia Artificial generativa se reduce el tiempo de construcción de funciones, componentes y piezas de software, así como el número de incidencias por resolver; además, las incidencias detectadas por el equipo de aseguramiento de la calidad del software se ",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.22201/dgtic.30618096e.2025.3.2.111",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.48209/978-65-5417-308-7",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.48209/978-65-5417-308-7",
+                "title": "LOS MODELOS DE ADMINISTRACIÓN COMO TENDENCIA INNOVADORA PARA LA MEJORA DE LA EXPERIENCIA TURÍSTICA",
+                "publicationDate": "2024",
+                "workType": "edited-book",
+                "authors": [
+                  "Gloria Paulina Cardoso Moscoso",
+                  "Karla Felicia Florez Cardoso",
+                  "Paul Florez Cardoso",
+                  "Henry Florez Cardoso"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.48209/978-65-5417-308-7",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.64628/aao.r6cwdcugn",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.64628/aao.r6cwdcugn",
+                "title": "La atención mediática a la guerra de Ucrania varía según el país",
+                "publicationDate": "2022-05-01",
+                "workType": "posted-content",
+                "authors": [
+                  "Francesc Pujol"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.64628/aao.r6cwdcugn",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.22458/rna.v1i1.286",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.22458/rna.v1i1.286",
+                "title": "EL MODELO DE LA TRIPLE HÉLICE COMO UN MEDIO PARA LA VINCULACIÓN ENTRE LA UNIVERSIDAD Y EMPRESA",
+                "publicationDate": "1969-12-31",
+                "workType": "journal-article",
+                "authors": [
+                  "Helene Guiselle Chang Castillo"
+                ],
+                "source": "Revista Nacional de Administración",
+                "abstract": "El artículo se desarrolla sobre la base teórica del modelo de la Triple Hélice que considera las relaciones existentes de cooperación entre la Universidad-Empresa-Gobierno. Se pretende hacer un acercamiento sobre la importancia para las empresas, el gobierno y la universidad de esta vinculación para la creación de nuevos conocimientos, y de actividades de innovación para el desarrollo de un país. El análisis de la teoría consultada, deja manifiesto que existe una amplia gama de estudios que contemplan la Triple Hélice como un modelo que se está desarrollando tanto en América Latina, Asia y Europa. El cambio tecnológico, la necesidad de cooperación y de establecer alianzas, entre las empresas, es necesario para que exista una mayor participación en el mercado y se desarrolle más a fondo la vinculación existente entre la Universidad y la Empresa. Del estudio realizado, se mencionan factores facilitadores y obstáculos que se encontraron al analizar la temática planteada, sobre la vinculación universidad-empresa. Estos aspectos son considerados relevantes a la hora de realizar estudios bajo esta perspectiva",
+                "citedByCount": 40,
+                "url": "https://doi.org/10.22458/rna.v1i1.286",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "Los sistemas de puntuación pueden convertir respuestas de punto medio constante en rankings de partidos políticos específicos.",
+            "searchedAt": "2026-12-09T20:23:18.438Z",
+            "resultCount": 10,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W2766171602",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2766171602",
+                "doi": null,
+                "title": "Territorio, sociedad y política 2.0: usos de Internet en el ámbito local y estrategias digitales de comunicación y participación de los partidos políticos en Andalucía.",
+                "publicationDate": "2017-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Ana Rivero Rodríguez"
+                ],
+                "source": "RIO (Universidad Pablo de Olavide)",
+                "abstract": "Programa de Doctorado en Desarrollo y Ciudadanía: Derechos Humanos, Igualdad, Educación e Intervención Social",
+                "citedByCount": 1,
+                "url": "https://openalex.org/W2766171602",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W2241668139",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2241668139",
+                "doi": null,
+                "title": "El desarrollo de la documentación en los medios de comunicación del País Vasco",
+                "publicationDate": "2009-01-01",
+                "workType": "article",
+                "authors": [
+                  "Teresa Agirreazaldegi Berriozábal",
+                  "Marı́a M. López",
+                  "Idoia Camacho Markina"
+                ],
+                "source": "Hispana",
+                "abstract": "More and more the media has equipped itself with documentation services that enable it to easily access its retrospective information and consult quality information sources. The purpose of this research is to find out the actual level of implementation of these documentation services in the media in the Basque Country. A total of 15 different types of documentation services were researched (press, radio, television, multimedia agencies and groups) using a questionnaire in order to collect data. Then, their characteristics, structure, tasks, funds, digitalization processes and projects were analyzed and compared. And finally, the main conclusions are presented.",
+                "citedByCount": 2,
+                "url": "https://openalex.org/W2241668139",
+                "primaryField": "Arts and Humanities"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7135272254",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7135272254",
+                "doi": null,
+                "title": "España a través de autonomías y nacionalismos: La provincia de Cataluña en los medios de información españoles",
+                "publicationDate": "2022-01-04",
+                "workType": "dissertation",
+                "authors": [
+                  "Wisem Mahi"
+                ],
+                "source": "Dépôt Institutionnel de lUniversité de Tlemcen",
+                "abstract": "el presente estudio pretende ser una aproximación a la situación política que padece España en su relación con sus autonomías, en particular la región de Cataluña y su modelo financiero. Se trata de hacer un tratamiento analítico del tema del impacto de la crisis económica en la sociedad catalana y su repercusión en las páginas de la prensa nacional y catalana, a partir de la legislatura de José Montilla (2006-2010) hasta el primer gobierno de Artur Mas (2010-2012). Por tanto, en las páginas que siguen, nos empeñamos en recopilar unas muestras a lo largo de las dos legislaturas, analizarlas cuantitativa y cualitativamente, abarcando los artículos de información basándose en la teoría de dos pioneros en análisis crítico del discurso Teun Van Dijk y Ruth Wodak. Con ello, nos conformamos con poner de relieve la importancia primordial de la prensa considerada como cuarto poder del estado y su capacidad de remodelar la opinión pública.",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7135272254",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W2736884407",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2736884407",
+                "doi": null,
+                "title": "Percepción global de los espectadores durante un partido de futbol. Caso Estadio Santiago Bernabeu",
+                "publicationDate": "2015-11-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Galván Mata",
+                  "José Francisco"
+                ],
+                "source": "El Repositorio Academico Digital de la UANL (Universidad Autónoma de Nuevo León)",
+                "abstract": "La práctica de la actividad física y el deporte han estado presentes a lo largo de la historia, siendo usadas de manera habitual para las diferentes actividades diarias así como también realizándose como un medio de diversión y recreación, utilizándose como espectáculo. Podemos remontarnos a la antigua Grecia, lugar donde se llevaron a cabo los primeros Juegos Olímpicos, los cuales hasta el día de hoy siguen siendo el evento deportivo más importante a nivel mundial. Hoy en día, el deporte está teniendo una gran demanda, motivo por el cual está siendo analizado desde diferentes puntos de vista, tales como el ámbito cultural así como el científico. Siendo estudiado por la sociología, la filosofía, la biomecánica, la educación, la historia, esto por decir algunas áreas. El deporte abarca las distintas manifestaciones en diversos órdenes de nuestra sociedad, de manera que en los últimos años se habla de la industria deportiva como un grupo diferenciado que ofrece actividades de distracción, entretenimiento, espectáculo, educación, pasatiempo y, en general de bienes y servicios relacionados con el ocio y la actividad física competitiva y recreativa (García, 1990). El deporte tanto indiv",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W2736884407",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W4392886991",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W4392886991",
+                "doi": "https://doi.org/10.31391/kydt9006.9",
+                "title": "El lado visible de los procesos de cambio en el periodismo contemporáneo: los despidos múltiples en las organizaciones informativas de Guadalajara",
+                "publicationDate": "2022-02-01",
+                "workType": "book-chapter",
+                "authors": [
+                  "Frida Viridiana Rodelo"
+                ],
+                "source": null,
+                "abstract": "El despido múltiple de periodistas es un fenómeno que ha afectado a un número significativo de redacciones y que se da en el marco de procesos mundiales de “crisis” o “declive” de las organizaciones de medios informativos, así como de transformaciones profundas en el mundo del trabajo. Sin embargo, los procesos mencionados no se desarrollan de manera homogénea, sino que se configuran de acuerdo con las particularidades de cada contexto específico: estos pueden entrelazarse con condiciones que de antemano provocan inestabilidad, precariedad o violencia, como lo son, en el caso mexicano, la fragilidad institucional del periodismo y del propio Estado.",
+                "citedByCount": 4,
+                "url": "https://doi.org/10.31391/kydt9006.9",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "crossref:10.5477/cis/elec.11.207-222",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.5477/cis/elec.11.207-222",
+                "title": "Efectos de los sistemas electorales autonómicos en los partidos políticos",
+                "publicationDate": "2020-07-30",
+                "workType": "book-chapter",
+                "authors": [
+                  "Sergio Pérez Castaños",
+                  "Fátima Recuero-López"
+                ],
+                "source": "Sistemas electorales en España: caracterización, efectos, rendimientos y propuestas de reforma.",
+                "abstract": "Este capítulo cuenta con, además de esta breve introducción, cinco partes más. La próxima desgranará, de forma breve, el sistema electoral empleado en las comunidades autónomas (CC. AA., en adelante) durante el período analizado para, posteriormente, establecer de forma somera el problema de la traslación de votos a escaños, centrándose el foco de atención en el tipo de análisis que aquí se realiza¬rá. En un tercer momento, se analizarán las primas y penalizaciones a los diferen¬tes partidos tanto de ámbito estatal (PAE a partir de ahora) como no estatal (PANE) con base en la circunscripción de los diferentes sistemas autonómicos. En cuarto lugar, se repetirá este análisis, pero agregando los datos tanto por CC. AA. como en términos estatales. Finalmente, se aportan una serie de conclusiones generales y tentativas, además de las futuras líneas de investigación que se pueden desprender de este análisis inicial.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5477/cis/elec.11.207-222",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv2zp4xng.6",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv2zp4xng.6",
+                "title": "LOS PARTIDOS Y LOS SISTEMAS DE PARTIDOS",
+                "publicationDate": "2021-09-01",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Los partidos políticos y la democracia",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctv2zp4xng.6",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/jj.4908188.4",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/jj.4908188.4",
+                "title": "LAS FUNCIONES DE LOS PARTIDOS EN LOS SISTEMAS POLÍTICOS, UNA APROXIMACIÓN DESDE LA CIENCIA POLÍTICA",
+                "publicationDate": "2023-02-01",
+                "workType": "book-chapter",
+                "authors": [
+                  "Lourdes López Nieto"
+                ],
+                "source": "Estudios sobre la función y el estatuto constitucional de los partidos políticos",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/jj.4908188.4",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctvddzgxt.11",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctvddzgxt.11",
+                "title": "La pérdida de brújula.",
+                "publicationDate": "2014-08-26",
+                "workType": "book-chapter",
+                "authors": [
+                  "JORGE ROCHA QUINTERO"
+                ],
+                "source": "Problemas candentes, respuestas a medias",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctvddzgxt.11",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.5354/0719-0417.2021.64411",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.5354/0719-0417.2021.64411",
+                "title": "Ley de partidos políticos en Chile: percepción de los actores políticos y sociales sobre sus efectos en la equidad de género.",
+                "publicationDate": "2021-07-24",
+                "workType": "journal-article",
+                "authors": [
+                  "Sofía Del Río Aroca"
+                ],
+                "source": "Revista Punto Género",
+                "abstract": "Este artículo corresponde a una sistematización de los resultados de investigación1 de las percepciones de actores políticos y sociales sobre los efectos en la equidad de género de la primera aplicación de las cuotas electorales en Chile. Se presenta un balance de la aplicación en otros países de América Latina para identificar sus impactos. Los resultados demostraron que, para alcanzar una democracia paritaria, se necesita de mujeres y hombres comprometidos en superar los desequilibrios de género en la sociedad.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5354/0719-0417.2021.64411",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "El uso de medias puede ocultar una mezcla de respuestas diversas en las dimensiones evaluadas.",
+            "searchedAt": "2026-12-09T20:23:27.735Z",
+            "resultCount": 10,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W7243919004",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7243919004",
+                "doi": "https://doi.org/10.5281/zenodo.24874344",
+                "title": "Evaluación situada de usos de modelos de lenguaje en América Latina. El Modelo de Intervención Situada: evidencia, trazabilidad y límites en el uso de modelos de lenguaje",
+                "publicationDate": "2026-12-05",
+                "workType": "book",
+                "authors": [
+                  "Alfredo Dominguez Diaz"
+                ],
+                "source": "Zenodo (CERN European Organization for Nuclear Research)",
+                "abstract": "Los modelos de lenguaje ya participan en tareas donde una explicación tiene consecuencias: delimitar un problema, interpretar un hallazgo o redactar una orientación. Este libro propone evaluar su sesgo en las explicaciones que producen, es decir, en las causas que seleccionan, en la responsabilidad que atribuyen y en las condiciones que omiten, y hacerlo en relación con un uso concreto. Un estudio piloto comparó las respuestas de cinco modelos a 30 preguntas sobre género, raza/etnia y clase social en América Latina, codificadas por un panel de tres jueces automatizados. Los modelos no respondieron de manera homogénea: tres se ubicaron en el tramo de reconocimiento estructural de la desigualdad y dos en un tramo más alto, con una separación que depende en parte del análisis. A partir de ese diagnóstico, el libro presenta el Modelo de Intervención Situada (MIS), un procedimiento que conserva la respuesta inicial, aporta contexto y fuentes, compara el cambio y deja a una persona la decisión de uso. En un ejercicio de contraste se observó una mejora parcial con el insumo aplicado en su conjunto. Los anexos ofrecen fichas, matrices y protocolos para aplicar el procedimiento, y los datos",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5281/zenodo.24874344",
+                "primaryField": "Computer Science"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7225534223",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7225534223",
+                "doi": null,
+                "title": "Las penas en el delito de narcotráfico en el Ecuador",
+                "publicationDate": "2014-06-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Miriam Alexandra Quijia Alvaro"
+                ],
+                "source": "Repositorio Digital de la Universidad Central del Ecuador",
+                "abstract": "Uno de los problemas más serios de nuestro mundo actual, al que ningún país ha sido ajeno, incluso ni con el uso de sofisticadas formas de control y fuertes cantidades de dinero asignados para librarse de él, que sin duda es el Tráfico Ilícito de Drogas. (Delincuencia Organizada) Se trata de una actividad ilícita en la que sus miembros, haciendo gala de su poder corruptor, influencias y vastos recursos económicos, impiden que sus organizaciones sean descubiertas y sus integrantes identificados. Por lo que el Estado tiene la obligación constitucional de sancionar el Tráfico Ilícito de Drogas (Narcotráfico) criminalizando este delito con penas severas, proporcionales a los bienes constitucionalmente protegidos; evidentemente, que para llegar a dicho cometido, se impone la necesidad de adoptar procedimientos de investigación eficaces, es decir, que objetivamente demuestren resultados cada vez más eficientes. Y es que no debe olvidarse que el carácter pluriofensivo del delito de Tráfico Ilícito de Drogas, pone en estado de conmoción social y peligro a las bases sociales y amenaza la propia existencia y estabilidad del Estado son organizaciones criminales tanto de alcance nacional como ",
+                "citedByCount": 4,
+                "url": "https://openalex.org/W7225534223",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7247350858",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7247350858",
+                "doi": null,
+                "title": "El contenido de las llamadas \"técnicas subliminales\" y las vulnerabilidades de grupo específico de personas en el Reglamento de inteligencia artificial",
+                "publicationDate": "2024-10-01",
+                "workType": "book-chapter",
+                "authors": [
+                  "Luis Miguel González de la Garza"
+                ],
+                "source": "UNED repository",
+                "abstract": "I. Introducción En el capítulo que vamos a estudiar analizaremos los apartados a) y b) del artículo cinco del Reglamento Europeo de Inteligencia artificial cuyas notas quizás más destacadas son los conceptos de \"técnicas subliminales\" y \"vulnerabilidades de grupo\". Antes no obstante conviene señalar dónde se ubica sistemáticamente este artículo en el marco de la norma. El uso de la IA, con sus características específicas tales como: opacidad, complejidad, dependencia de datos, comportamiento autónomo, puede afectar negativa y gravemente a una serie de derechos fundamentales y a la seguridad de los usuarios. Para abordar esas preocupaciones, el reglamento sobre IA sigue un sensato enfoque basado en el riesgo mediante el cual la intervención legal se adapta al nivel concreto de riesgo. Con ese fin, el reglamento de IA distingue entre sistemas de IA que presentan (i) un riesgo inaceptable, (ii) un riesgo alto, (iii) un riesgo limitado y (iv) un riesgo bajo o mínimo. Las aplicaciones de IA se regularían solo en la medida estrictamente necesaria para abordar niveles específicos de riesgo. El Título II (Artículo 5) de la ley de IA prohíbe explícitamente las prácticas dañinas de IA que se",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7247350858",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W2730716014",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2730716014",
+                "doi": null,
+                "title": "El éxito : una cuestión de narices. Aplicación del marketing olfativo en las tiendas de moda joven femeninas",
+                "publicationDate": "2014-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "P. Olmos"
+                ],
+                "source": "Comillas Repository (Comillas Pontifical University)",
+                "abstract": "La constante búsqueda de diferenciación por parte de las tiendas de moda ha llevado a la implantación de estrategias de marketing sensorial y, en especial, de marketing olfativo. Dada su importancia, el presente trabajo tiene por objetivo estudiar si las personas son capaces de identificar el olor de una tienda, así como los efectos que estas estrategias tienen en el comportamiento del consumidor. La metodología se sustenta en el empleo de una dinámica de grupo sobre potenciales consumidores, que han permitido obtener información sobre la consciencia de los consumidores acerca de las estrategias de marketing olfativo y de su aceptación y rechazo. Para complementar la información se han observado las tiendas mencionadas durante la dinámica y se ha hecho uso de una metodología exploratoria cualitativa basada en el estudio de menciones en webs, blogs y redes sociales. Las conclusiones del trabajo ponen de manifiesto que el olfato tiene una gran capacidad para asociarse a los valores y estilos de vida, pudiendo generar un mayor vínculo y empatía con la marca de los consumidores potenciales. No obstante, se encuentra abundante evidencia de que el olor puede actuar también como freno par",
+                "citedByCount": 1,
+                "url": "https://openalex.org/W2730716014",
+                "primaryField": "Business, Management and Accounting"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W7172076403",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7172076403",
+                "doi": null,
+                "title": "Uso, propósitos y percepciones de la IA en estudiantes y docentes de básica y media de una institución educativa del sector público",
+                "publicationDate": "2026-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Diego Alexis García Grisales"
+                ],
+                "source": "Repositorio Institucional-Universidad Catolica de Manizales",
+                "abstract": "El interés se da por la rápida incorporación y utilización de herramientas de inteligencia artificial en un contexto escolar caracterizado por brechas estructurales (sociales, económicas, históricas) y una ausencia de orientaciones pedagógicas y éticas contextualizadas frente a su uso. El objetivo general es establecer los usos académicos y no académicos que docentes y estudiantes hacen de estas herramientas, así como el nivel de conocimiento autopercibido que reportan en las dimensiones técnica, pedagógica, disciplinar y ética del marco Intelligent-TPACK (Alé et al., 2025). Metodológicamente el estudio se enmarca en un enfoque cuantitativo, con alcance descriptivo-correlacional y diseño no experimental, transversal. La población está conformada por 338 integrantes de la institución (321 estudiantes de 6° a 11° y 17 docentes), y la recolección de información se realizó mediante cuestionarios de autorreporte aplicados en formato digital. Se espera que los hallazgos permitan caracterizar patrones de uso, identificar brechas que puedan surgir en la apropiación y aportar insumos para la actualización del proyecto Educativo Institucional (P.E.I), ajustes del Sistema de Evaluación Escola",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7172076403",
+                "primaryField": "Social Sciences"
+              },
+              {
+                "recordId": "crossref:10.22201/fq.18708404e.2008.1.25729",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.22201/fq.18708404e.2008.1.25729",
+                "title": "Uso de las células troncales embrionarias en el tratamiento de diversas enfermedades en el humano",
+                "publicationDate": "2011-06-21",
+                "workType": "journal-article",
+                "authors": [
+                  "Fabián Díaz",
+                  "Iván Velasco",
+                  "Ignacio Camacho-Arroyo"
+                ],
+                "source": "Educación Química",
+                "abstract": "Pluripotent embryonic stem (ES) cells are derived from the inner cell mass of pre-implantation embryos called blastocysts, and can differentiate into all intraembryonic cell types. Mouse and human ES cells can be grown undifferentiated in culture for extended periods of time with genetic stability. Human ES cells could become a useful source for tissue aimed for cell replacement therapies in people, because they can produce terminally differentiated progeny. Thus, ES cells have recently gained a lot of interest in Medicine and Biology. In this paper, we summarize the advancements in the differentiation protocols to induce ES cells to become dopamine neurons, cardiomyocytes and insulin-producing cells. We also review the use of ES cells in animal models of Parkinson’s disease, heart failure and type I diabetes. Our conclusion is that there are significant achievements in both the induction of differentiation, and in the application of ES cells derivates in animals models of human disease, which might allow clinical translation in the long term.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.22201/fq.18708404e.2008.1.25729",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/40183298",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/40183298",
+                "title": "Una propuesta de uso conjunto de las técnicas cuantitativas y cualitativas en la investigación social. El isomorfismo de las dimensiones topológicas de ambas técnicas",
+                "publicationDate": "1987",
+                "workType": "journal-article",
+                "authors": [
+                  "Fernando Conde"
+                ],
+                "source": "Reis",
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.2307/40183298",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.18294/pm.2020.3170",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.18294/pm.2020.3170",
+                "title": "El método de análisis de contenido: Una herramienta para des-ocultar las desigualdades de género en las imágenes de los libros de inglés producidos en Argentina",
+                "publicationDate": "2020-10-14",
+                "workType": "journal-article",
+                "authors": [
+                  "Martín Cieri"
+                ],
+                "source": "Perspectivas Metodológicas",
+                "abstract": "El método de análisis de contenido es una herramienta esencial para identificar las diversas posiciones ideológicas de las editoriales con respecto de los contenidos manifiestos y latentes en sus libros de texto. En este trabajo se describe y se utiliza este método con el fin de indagar cuáles son las vinculaciones entre el currículum oculto como dispositivo de generización (Da Silva, 1995, 2001a, 2001b) y la reproducción y/o posibles transformaciones, totales o parciales, de los roles asignados históricamente a los géneros en función del sexo “biológico” en las imágenes de los libros de inglés del nivel primario producidos en Argentina. Los resultados evidencian que, a pesar del avance legal en materia de género y sexualidades efectuado entre los años 2006 y 2012, las ocupaciones de las mujeres presentadas en las imágenes no tienden a multiplicarse y diversificarse, ni tampoco acompañan la profesionalización de la mujer. Continúan predominando las figuras que muestran a mujeres en roles tradicionales, reflejando así una realidad social que persistiría casi inmutable. Sin embargo, ciertas categorías analizadas reflejan mayor igualdad entre varones y mujeres; otras muestran una igua",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.18294/pm.2020.3170",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.5821/dissertation-2117-94736",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.5821/dissertation-2117-94736",
+                "title": "Estudio de la viabilidad del uso de una mezcla fenol/agua en el ensayo de solubildad diferencial del poliéster",
+                "publicationDate": "2023-09-19",
+                "workType": "dissertation",
+                "authors": [
+                  "Milagros Amrein Tranche"
+                ],
+                "source": null,
+                "abstract": "In the manufacture of polyester fiber, first takes place the synthesis of the polymer, and subsequently the spinning and stretching of the fibre. The conditions to which these processes occur, such as temperature, drawing speed or time, have great influence on the fine structure of the resulting fiber (crystallinity and orientation). If variations of these conditions occur, voluntary or not, it may produce differences in the properties of the fiber. This is because the fine structure of the resulting fiber can present irregularities, ie differences in crystallinity and / or orientation. It is important to detect these irregularities in the structure as soon as possible, because the properties affected may be different: since an irregular deformation of the material until an irregular dyeing. To achieve the final textile product, it is necessary to carry out different processes. In each of these processes (warping, weaving, bleaching, dyeing, finishing, ...), energy, water and chemicals consumption, occur, whith the corresponding cost. The earlier the detection of irregularities involuntary, the lower the economic losses of the company. Differential solubility is a physicochemical t",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5821/dissertation-2117-94736",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.5477/cis/reis.39.213",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.5477/cis/reis.39.213",
+                "title": "Una propuesta de uso conjunto de las técnicas cuantitativas y cualitativas en la investigación social. El isomorfismo de las dimensiones topológicas de ambas técnicas",
+                "publicationDate": "2024-03-11",
+                "workType": "journal-article",
+                "authors": [
+                  "Fernando Conde"
+                ],
+                "source": "Revista Española de Investigaciones Sociológicas",
+                "abstract": "Se plantea una posible línea de trabajo para el uso común del análisis cualitativo y cuantitativo en estudios estadísticos. El análisis cualitativo define el objeto de la investigación, se utiliza para construir una hipótesis, y selecciona y aísla los artículos teóricamente más pertinentes para el estudio. Permite una desarticulación del objeto, que puede ser reconstituido en el análisis cuantitativo de los datos a través de una técnica multivariable. Una aproximación geométrica, o topológica, a la metodología del análisis cuantitativo es mejor para esta reconstrucción que un acercamiento algebraico. El análisis cualitativo se puede formalizar por medio de las correspondencias entre el espacio topológico y el del análisis cuantitativo; por ejemplo, con el trazado de los grupos y de las fracciones con distintas estructuras discursivas.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5477/cis/reis.39.213",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "27435c1723d03802f42b",
@@ -5958,7 +7036,364 @@
         "ciencia"
       ],
       "status": "new",
-      "priorityScore": 77
+      "priorityScore": 77,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-09T20:19:45.896Z",
+        "research": {
+          "summary": "El estudio investiga la fiabilidad del razonamiento en modelos de lenguaje (LLMs) mediante el uso del ajedrez como sistema de modelo. Los autores proponen el 'tandem training', una técnica de post-entrenamiento donde el modelo genera rollouts junto a una versión congelada de sí mismo previa al aprendizaje por refuerzo (RLVR). Los resultados indican que este método mejora la facticidad de las afirmaciones de razonamiento en 7.25 puntos porcentuales y reduce el log-likelihood negativo de la notación de movimientos correctos en un 40.8%, manteniendo la precisión en los movimientos de ajedrez. Además, el modelo entrenado con tandem training muestra una mayor precisión al trabajar con su versión anterior en comparación con el baseline de RLVR estándar.",
+          "research_questions": [
+            "¿Puede el tandem training mejorar la fiabilidad del razonamiento en LLMs sin sacrificar la precisión en la tarea?",
+            "¿Cómo afecta el tandem training a la facticidad de las afirmaciones de razonamiento en comparación con el RLVR estándar?",
+            "¿Qué impacto tiene el tandem training en la compatibilidad y precisión del modelo cuando se trabaja con una versión previa de sí mismo?"
+          ],
+          "claims_to_verify": [
+            "El tandem training mejora la facticidad de las afirmaciones de razonamiento en 7.25 puntos porcentuales.",
+            "El método reduce el negative log-likelihood de la notación de movimientos correctos en un 40.8%.",
+            "El tandem training preserva la precisión de los movimientos de ajedrez mientras mejora la fiabilidad.",
+            "El modelo entrenado con tandem training logra una precisión 2.72 puntos porcentuales mayor que el baseline de RLVR al emparejarse con su versión anterior."
+          ],
+          "limitations": [
+            "El estudio utiliza el ajedrez como sistema de modelo, lo que podría limitar la generalización a otros dominios de razonamiento.",
+            "La evidencia se centra en la comparación entre RLVR estándar y tandem training sin explorar otras técnicas de post-entrenamiento.",
+            "No se detalla la arquitectura específica de los LLMs utilizados."
+          ],
+          "suggested_angle": "Evaluación de la eficacia del tandem training para mitigar la inconsistencia entre el razonamiento y las respuestas finales en modelos de lenguaje.",
+          "confidence": "high"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-09T20:23:59.846Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "El tandem training mejora la facticidad de las afirmaciones de razonamiento en 7.25 puntos porcentuales.",
+            "searchedAt": "2026-12-09T20:23:52.533Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 0
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.1787/725717223835",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1787/725717223835",
+                "title": "Gráfica 0.3. Coste a corto plazo de la crisis sobre el producto (Cambio en el crecimiento previsto del PIB en puntos porcentuales)",
+                "publicationDate": "2009-10-14",
+                "workType": "component",
+                "authors": [],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.1787/725717223835",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.1787/888934308257",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1787/888934308257",
+                "title": "Cuadro 1.1. Variaciones de los ingresos tributarios de las principales categorías de impuestos en ALC (en puntos porcentuales y como porcentaje)",
+                "publicationDate": "2022-03-25",
+                "workType": "component",
+                "authors": [],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.1787/888934308257",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.55414/z4ccb964",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.55414/z4ccb964",
+                "title": "El papel de las afirmaciones y las negaciones en el proceso equilibrador de las estructuras cognitivas",
+                "publicationDate": "1984-03-26",
+                "workType": "journal-article",
+                "authors": [
+                  "José M. Serrano González-Tejero",
+                  "José Antonio Carranza Carnicero",
+                  "Alfredo Gustavo Brito de la Nuez"
+                ],
+                "source": "Apuntes de Psicología",
+                "abstract": "Se estudia el papel de las afirmaciones y las negaciones en las posibles formas de equilibración cognitiva, destacando la primacía de las primeras sobre las segundas. Tras caracterizar el equilibrio cognitivo por las conservaciones recíprocas que se pueden encontrar en los tres niveles de todo proceso adaptativo, se justifica la necesidad que experimenta el sujeto de establecer una correspondencia exacta entre las afirmaciones y las negaciones a fin de establecer una estabilidad coherente en su pensamiento. A continuación se caracterizan estas afirmaciones y negaciones en el seno de los tres niveles de equilibración cognitiva. Finalmente se demuestra como las afirmaciones juegan un papel preponderante sobre las negaciones tanto en el plano de la acción sensoriomotriz, como en el de los inicios de la conceptualización, llegando en los niveles operatorios a hacerse sistemáticas las segundas y ocupando, por tanto, idéntico nivel jerárquico que las primeras.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.55414/z4ccb964",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.12795/9788447232529.48",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.12795/9788447232529.48",
+                "title": "De la medicina memorística al razonamiento clínico: un ciclo de mejora docente en Ginecología y Obstetricia",
+                "publicationDate": "2026",
+                "workType": "book-chapter",
+                "authors": [
+                  "José Antonio García Mejido"
+                ],
+                "source": "Ciclos de mejora en el aula. Curso 2025-26",
+                "abstract": "Este capítulo presenta un Ciclo de Mejora en el Aula (CIMA) implementado en la asignatura de Ginecología y Obstetricia del Grado en Medicina de la Universidad de Sevilla. El objetivo principal fue transformar el aprendizaje memorístico tradicional en un modelo basado en el razonamiento clínico y la toma de decisiones. El diseño se estructuró a partir de un mapa de contenidos problematizado y el uso de «escaleras de aprendizaje» para monitorizar la progresión del alumnado. La metodología siguió la secuencia de Ideas Iniciales, Actividades de Contraste y Cierre, aplicándose sobre tres problemas clínicos clave: patología mamaria, masas abdominales y cáncer de vulva. Los resultados evidencian un desplazamiento significativo de los estudiantes desde modelos mentales basados en la «medicina defensiva» y el determinismo estadístico hacia niveles de integración clínica y humanística superiores. La experiencia confirma la eficacia de la problematización del contenido para fomentar un aprendizaje profundo y crítico en el ámbito de las ciencias de la salud.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.12795/9788447232529.48",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.12795/9788447231898.037",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.12795/9788447231898.037",
+                "title": "Potenciando el Aprendizaje y la Participación del estudiante en las Imperfecciones Cristalinas mediante un ciclo de mejora en el aula",
+                "publicationDate": "2025",
+                "workType": "book-chapter",
+                "authors": [
+                  "Víctor Manuel Candelario Leal"
+                ],
+                "source": "Ciclos de mejora en el aula. Curso 2024-25. Experiencias de innovación docente de la Universidad de Sevilla",
+                "abstract": "Presenta los resultados de la aplicación de un CIMA en la asignatura Ingeniería de Materiales. El objetivo fue mejorar la comprensión de las imperfecciones cristalinas y procesos de difusión atómica, incentivando la participación activa y avivando la curiosidad de los alumnos.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.12795/9788447231898.037",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "El método reduce el negative log-likelihood de la notación de movimientos correctos en un 40.8%.",
+            "searchedAt": "2026-12-09T20:23:55.045Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 0
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.24275/uami.5x21tf448",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24275/uami.5x21tf448",
+                "title": "Estudio de la convección de Bénard en un cubo mediante el método de Galerkin",
+                "publicationDate": "2020-09-03",
+                "workType": "dissertation",
+                "authors": [
+                  "Javier Pérez López"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24275/uami.5x21tf448",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.24275/uami.3197xm48m",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24275/uami.3197xm48m",
+                "title": "Modelación numérica de la infiltración de agua en el suelo provista por un infiltrómetro de tensión usando el método de elemento finito",
+                "publicationDate": "2023-12-15",
+                "workType": "dissertation",
+                "authors": [
+                  "Vanesa Carrillo Ayala"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24275/uami.3197xm48m",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.5944/bicim2022.076",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.5944/bicim2022.076",
+                "title": "Un método inteligente basado en el aprendizaje automático para la estimación del desgaste de la herramienta en el proceso de Brochado vertical",
+                "publicationDate": "2022",
+                "workType": "proceedings-article",
+                "authors": [],
+                "source": "Congreso Iberoamericano de Ingeniería Mecánica-CIBIM 2022",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5944/bicim2022.076",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/jj.21099733.4",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/jj.21099733.4",
+                "title": "Introducción.",
+                "publicationDate": "2024-08-01",
+                "workType": "book-chapter",
+                "authors": [
+                  "Marcelo Expósito"
+                ],
+                "source": "Interrupciones y movimientos",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/jj.21099733.4",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.15366/ria2013.7.008",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.15366/ria2013.7.008",
+                "title": "La simulación como elemento innovador en el método científico. Un ejemplo en Astrodinámica",
+                "publicationDate": "2025-12-14",
+                "workType": "journal-article",
+                "authors": [
+                  "Rosa María Herrera"
+                ],
+                "source": "Revista Iberoamericana de Argumentación",
+                "abstract": "In some scientific processes, the simulation was incorporated as valuable procedure to test models in order to validate, correct or discard, and in last term to strengthen or refute theories (partial or completely) and to study some types of problems, empirically unmanageable. This practice gained prominence and visibility, on the one hand, with the advent of big computers (as tools) to analyze certain situations which are difficult to reproduce on a laboratory scale; for example, in works of Astrodynamics and, moreover, as an external control element, in process under study. Thus, computer simulation became in a relatively short time a sensitive and powerful scientific method, by itself and also a pillar on which sustain scientific investigation. Therefore, this useful tool continuously increases its presence in basic science, applied science and technology.Keywords: Simulation, Scientific Method, Computer",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.15366/ria2013.7.008",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "El tandem training preserva la precisión de los movimientos de ajedrez mientras mejora la fiabilidad.",
+            "searchedAt": "2026-12-09T20:23:57.588Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 0
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.4995/thesis/10251/118794",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.4995/thesis/10251/118794",
+                "title": "Aportaciones al modelado de la indisponibilidad de componentes y la fiabilidad humana para la mejora de la seguridad de las centrales nucleares informada en el riesgo",
+                "publicationDate": "2019-04-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Pablo Martorell Aigües"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.4995/thesis/10251/118794",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.5821/dissertation-2117-96127",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.5821/dissertation-2117-96127",
+                "title": "Estudio de la precisión del método de los componentes para la predicción del comportamiento rotacional de una basa de pilar : propuestas de mejora para el caso de estudio",
+                "publicationDate": "2023-10-10",
+                "workType": "dissertation",
+                "authors": [
+                  "Jaume Alentorn Puigcerver"
+                ],
+                "source": null,
+                "abstract": "Connections between different structural elements, despite the fact that very often have been despised as structural components and have been considered as simple constructive details ,are key elements to guarantee a corree! force distribution and also to ensure a complete fitting between the model used in the design phase and the final built reality. Traditionally they have been design according only to the resistance criterion but, since the introduction of new standards as Eurocode, nowadays their calculation and design can be complemented with stiffness considerations and,still in an early development stage, with their rotation capacity or their ductility. This paper focuses on a particular type of connection: column bases. Besides to summarize all the theoretical approach of the componen! method,the Eurocode predictive method, it has been practically implemented to a specific column base example untilits predictive M-0 behaviour graphs have been obtained. The predicted behaviour of this worked example has been compared with the real ones, extracted from a finite element model appropriately tes ted and calibrated, with the main goal of determining the prediction precision of th",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5821/dissertation-2117-96127",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.5477/cis/mon.333.341",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.5477/cis/mon.333.341",
+                "title": "Interrelaciones y difusión de la protesta entre movimientos sociales. La influencia de los movimientos sociales previos en el 15M",
+                "publicationDate": "2024-11-22",
+                "workType": "monograph",
+                "authors": [
+                  "Betancor Nuez Gomer"
+                ],
+                "source": null,
+                "abstract": "&lt;p&gt;&iquest;Qu&eacute; papel tienen las redes sumergidas en nuevos ciclos de acci&oacute;n colectiva? &iquest;C&oacute;mo se produce la influencia y los efectos de contagio entre movimientos sociales a trav&eacute;s del tiempo? En esta obra se analizan los patrones de difusi&oacute;n de la protesta y las interrelaciones dentro de la comunidad de movimientos sociales alternativos, destacando los procesos de aprendizaje colectivos que desencadenaron el 15M como un fen&oacute;meno de desborde pol&iacute;tico en Espa&ntilde;a.&lt;/p&gt; &lt;p&gt;La obra aborda la pregunta central sobre los procesos detr&aacute;s de la difusi&oacute;n, influencia e interrelaci&oacute;n entre movimientos que llevaron al surgimiento del Movimiento 15M. Explora c&oacute;mo los movimientos sociales en Madrid transfieren innovaciones, legados y aprendizajes a trav&eacute;s de diferentes procesos de difusi&oacute;n, interrelaciones y cambios. El an&aacute;lisis se estructura en torno a tres ciclos previos al 15M: el ciclo 2000-2004, marcado por la emergencia del Movimiento por una Justicia Global; el ciclo 2005-2008, con un cambio de contexto y la relevancia de redes sumergidas y juveniles; y el ciclo 20",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5477/cis/mon.333.341",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.15665/rp.v11i2.40",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.15665/rp.v11i2.40",
+                "title": "El análisis de fiabilidad humana en la mejora de procesos",
+                "publicationDate": "2014-07-22",
+                "workType": "journal-article",
+                "authors": [
+                  "Ramón Ángel Pons Murguía"
+                ],
+                "source": "Prospectiva",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.15665/rp.v11i2.40",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.5585/rdb.v1i1.69",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.5585/rdb.v1i1.69",
+                "title": "Movimientos Migratorios y Derechos Humanos de los Extranjeros: Entre el Impulso de la Supervivencia y la Dignidad de la Persona",
+                "publicationDate": "2013-10-01",
+                "workType": "journal-article",
+                "authors": [
+                  "María Mendez Rocasolano"
+                ],
+                "source": "Revista de Direito Brasileira",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5585/rdb.v1i1.69",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "1099f92d233c5fe1635c",

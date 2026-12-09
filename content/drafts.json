@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T03:36:47.038Z",
+  "updatedAt": "2026-12-09T20:24:32.177Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -1321,6 +1321,106 @@
       ],
       "proposalPath": "editorial/proposals/7da526aeedea492ff336.json",
       "proposalCommittedAt": "2026-12-09T03:36:47.038Z"
+    },
+    {
+      "id": "bad628424a3e23a21405",
+      "candidateTitle": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+      "generatedAt": "2026-12-09T20:24:16.642Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis del marco JASCO para el control de errores en el juicio de modelos de lenguaje",
+        "dek": "Un nuevo enfoque de bucle cerrado busca mitigar la falta de datos de calibración en entornos en línea mediante cascadas adaptativas y retroalimentación humana.",
+        "summary": "El documento presenta JASCO (Judging with Adaptive Selective Cascades Online), un marco diseñado para gestionar la fiabilidad de los LLM cuando actúan como jueces. El sistema aborda la dificultad de controlar tasas de error en escenarios en línea donde no se dispone de datos de calibración previos al despliegue, proponiendo un mecanismo de cascada adaptativa y calibración de confianza integrada.",
+        "category": "inteligencia-artificial",
+        "sections": [
+          {
+            "heading": "Problemática del juicio mediante LLM en entornos dinámicos",
+            "paragraph": "El uso de modelos de lenguaje grandes (LLMs) como jueces presenta desafíos significativos en cuanto al control de sus tasas de error en entornos operativos en línea. Los métodos actuales de juicio selectivo suelen requerir datos de calibración previos al despliegue para ofrecer garantías estadísticas, un requisito que no siempre es posible cumplir en escenarios reales. Por otro lado, aunque el uso de cascadas basadas en JEV aprovecha las puntuaciones de confianza nativas para reducir la dependencia de dichos datos, carece de un mecanismo explícito para el control de errores.",
+            "source_ids": [
+              "primary:bad628424a3e23a21405"
+            ]
+          },
+          {
+            "heading": "Arquitectura y funcionamiento del sistema JASCO",
+            "paragraph": "Para resolver esta brecha técnica, se propone JASCO, un marco de trabajo de bucle cerrado que integra tres componentes fundamentales: la calibración de confianza en línea, el cascado adaptativo bajo un presupuesto de error compartido y la incorporación de retroalimentación humana selectiva. Este diseño permite el control de errores en línea sin la necesidad de datos de calibración previos. El trabajo establece teóricamente un límite de error asintótico condicional para la cascada completa, buscando una gestión más rigurosa de la fiabilidad del modelo.",
+            "source_ids": [
+              "primary:bad628424a3e23a21405"
+            ]
+          },
+          {
+            "heading": "Evaluación empírica y métricas de desempeño",
+            "paragraph": "Las pruebas realizadas en los conjuntos de datos PPE, RM-Bench y RewardBench 2 indican que JASCO logra mantener las tasas de error por debajo del objetivo del 5%, alcanzando una cobertura de entre el 83.5% y el 94.2%. Según los resultados presentados, este enfoque produce tasas de error inferiores en comparación con el método de cascada de umbral fijo. Asimismo, el estudio sugiere que el sistema ofrece compromisos competitivos entre error y cobertura cuando se compara con métodos que dependen de una calibración realizada fuera de línea.",
+            "source_ids": [
+              "primary:bad628424a3e23a21405"
+            ]
+          }
+        ],
+        "conclusion": "JASCO propone una alternativa para el control de errores en LLMs mediante un sistema de cascada adaptativa que prescinde de la calibración previa. Aunque los resultados en entornos controlados muestran una cobertura y precisión superiores al método de umbral fijo, la eficacia del sistema reside en su capacidad de integrar retroalimentación humana y calibración en tiempo real para operar bajo un presupuesto de error definido."
+      },
+      "references": [
+        {
+          "recordId": "primary:bad628424a3e23a21405",
+          "provider": "Fuente primaria",
+          "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+          "abstract": "arXiv:2612.06384v1 Announce Type: new Abstract: Large language models (LLMs) are widely used as judges, yet controlling their error rates in online settings remains challenging. Existing selective judging methods offer statistical error guarantees but typically require pre-deployment calibration data, which may be unavailable in online scenarios, whereas JEV-based cascading leverages informative native confidence scores to reduce reliance on such data but lacks explicit error control. To address this gap, we propose JASCO (Judging with Adaptive Selective Cascades Online), a closed-loop framework that integrates online confidence calibration, adaptive cascading under a shared error budget, and selective human feedback. Together, these components enable online error control without requiring pre-deployment calibration data. Theoretically, we establish a conditional asymptotic error bound for the overall cascade. Empirically, across PPE, RM-Bench, and RewardBench 2, JASCO achieves error rates below the 5% target with 83.5%--94.2% coverage, yielding lower error rates than fixed-threshold cascading while offering competitive error--coverage trade-offs compared with offline-calibrated ba",
+          "publicationDate": "2026-12-07T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.06384",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "5c6c5cfd79058fa197ca",
+      "candidateTitle": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+      "generatedAt": "2026-12-09T20:24:32.177Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de HARNESS-SHIFT: Procedimiento para la automodificación de agentes LLM ante cambios de distribución",
+        "dek": "Un nuevo estudio propone un método para revisar las reglas de decisión en agentes de lenguaje extenso, abordando la discrepancia entre pruebas de regresión y el desempeño bajo cambios en el flujo de trabajo.",
+        "summary": "El documento presenta HARNESS-SHIFT, un procedimiento diseñado para la revisión de reglas de decisión en agentes basados en modelos de lenguaje extenso (LLM). El enfoque se centra en la capacidad de los agentes para automodificar su andamiaje (scaffolding) cuando enfrentan cambios en la distribución de los datos, un fenómeno donde las ediciones pueden superar pruebas de regresión pero fallar en entornos nuevos.",
+        "category": "inteligencia-artificial",
+        "sections": [
+          {
+            "heading": "El problema de la distribución en agentes autoevolutivos",
+            "paragraph": "La investigación identifica un desafío crítico en los agentes autoevolutivos: las modificaciones realizadas en el andamiaje que rodea al LLM pueden superar las pruebas de regresión estándar, pero generar decisiones divergentes cuando ocurre un cambio en la distribución del flujo de trabajo. Para mitigar esto, el método HARNESS-SHIFT propone adquirir resultados donde las ediciones admisibles presentan discrepancias, utilizando el consenso con la política original como un mecanismo de respaldo o fallback para asegurar la estabilidad del sistema.",
+            "source_ids": [
+              "primary:5c6c5cfd79058fa197ca"
+            ]
+          },
+          {
+            "heading": "Metodología de identificación y recuperación de objetivos",
+            "paragraph": "El estudio caracteriza qué consultas diagnósticas pueden identificar cambios en la precisión, limitando estos cambios a la fracción de entradas donde una edición admisible altera la decisión. En experimentos con 24 episodios simulados, 19 presentaron un objetivo identificable de forma única. Los resultados muestran que un árbol de decisión simbólico logró recuperar el objetivo en todos los episodios identificables empleando 54 etiquetas, mientras que un modelo de lenguaje local tuvo éxito en 13 episodios utilizando 59 etiquetas.",
+            "source_ids": [
+              "primary:5c6c5cfd79058fa197ca"
+            ]
+          },
+          {
+            "heading": "Evaluación en escenarios de reembolsos internacionales",
+            "paragraph": "En una prueba de reproducción de reembolsos offline con 4,324 prefijos de prueba internacionales, la política revisada mediante seis etiquetas dirigidas logró corregir diez falsos negativos en la actividad de 'Solicitar Pago'. Se observó que una regla de prefijo más corto basada únicamente en la fuente coincidió con las predicciones activas en el conjunto de prueba internacional. Cabe destacar que la revisión activa logró preservar la totalidad de las 9,576 predicciones de las pruebas domésticas realizadas.",
+            "source_ids": [
+              "primary:5c6c5cfd79058fa197ca"
+            ]
+          }
+        ],
+        "conclusion": "HARNESS-SHIFT ofrece un método para ajustar reglas de decisión en agentes LLM mediante la identificación de discrepancias bajo cambios de distribución. Si bien los resultados en simulaciones y pruebas de reembolsos muestran capacidad de corrección de errores sin afectar la estabilidad doméstica, la eficacia del método depende de la capacidad de las consultas diagnósticas para identificar objetivos y de la naturaleza de la distribución del flujo de trabajo."
+      },
+      "references": [
+        {
+          "recordId": "primary:5c6c5cfd79058fa197ca",
+          "provider": "Fuente primaria",
+          "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+          "abstract": "arXiv:2612.06385v1 Announce Type: new Abstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HARNESS-SHIFT, a procedure for revising decision rules in LLM agents. It acquires outcomes where admissible edits disagree and saves their consensus with the original policy as a fallback. We characterize what diagnostic queries can identify and bound accuracy changes by the fraction of inputs on which an admissible edit can change a decision. Of 24 simulated episodes, 19 had a uniquely identifiable target. A symbolic decision tree recovered the target in all identifiable episodes using 54 labels in total. A local language model succeeded in 13 episodes using 59 labels. In an offline reimbursement replay on 4,324 international test prefixes, the policy revised using six targeted labels corrected ten false negatives for Request Payment as the next activity. A source-only shortest-prefix rule matched the active predictions on the international test set. Active revision preserved all 9,576 domestic test predictions. Across six further tasks from loan ",
+          "publicationDate": "2026-12-07T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.06385",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
