@@ -43,6 +43,8 @@ Los comandos externos de recopilación, investigación y publicación se ejecuta
 ## Documentación
 
 - La categoría Naturaleza cubre biodiversidad, ecología, conservación, ecosistemas y ciencias ambientales.
+- El catálogo incorpora fuentes especializadas para física, química, comportamiento humano, neurociencia, genética, geociencias y biología computacional, además de los feeds multidisciplinarios existentes.
+- La categoría primaria de una fuente especializada prevalece sobre palabras incidentales del título o resumen, evitando que un artículo de física que mencione IA termine clasificado automáticamente como IA.
 - La clasificación prioriza el campo académico y la fuente especializada sobre palabras incidentales del resumen; los candidatos existentes se reclasifican al recopilar.
 - La bandeja limita a 300 candidatos por categoría y libera el desbordamiento reciente para que los feeds puedan recuperarlo en ciclos siguientes.
 - La recopilación usa una ventana móvil de 30 días, con hasta 100 resultados por campo OpenAlex y campos prioritarios de ciencia, biotecnología, humanidad y naturaleza.
