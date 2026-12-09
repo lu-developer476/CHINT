@@ -1,6 +1,7 @@
 const fs = require('node:fs/promises');
 const path = require('node:path');
-const ROOT = path.resolve(__dirname, '..');\nconst { selectBalancedCandidates, categoryCountsFromContent } = require('./editorial-diversity');
+const ROOT = path.resolve(__dirname, '..');
+const { selectBalancedCandidates, categoryCountsFromContent } = require('./editorial-diversity');
 const MODEL = process.env.CLOUDFLARE_AI_MODEL || '@cf/google/gemma-4-26b-a4b-it';
 const MAX_TOKENS = Math.max(1200, Math.min(4000, Number(process.env.CHINT_DRAFT_MAX_TOKENS || 3000)));
 const MAX_DRAFTS = Math.max(1, Math.min(4, Number(process.env.CHINT_DRAFT_MAX_ITEMS || 3)));
