@@ -4,7 +4,7 @@ const ROOT = path.resolve(__dirname, '..');\nconst { selectBalancedCandidates, c
 const MODEL = process.env.CLOUDFLARE_AI_MODEL || '@cf/google/gemma-4-26b-a4b-it';
 const MAX_TOKENS = Math.max(1200, Math.min(4000, Number(process.env.CHINT_DRAFT_MAX_TOKENS || 3000)));
 const MAX_DRAFTS = Math.max(1, Math.min(4, Number(process.env.CHINT_DRAFT_MAX_ITEMS || 3)));
-const CATEGORIES = ['inteligencia-artificial', 'ciencia', 'tecnologia', 'biotecnologia', 'humanidad', 'futuro'];
+const CATEGORIES = ['inteligencia-artificial', 'ciencia', 'tecnologia', 'biotecnologia', 'humanidad', 'naturaleza', 'futuro'];
 const REQUIRED_PROVIDERS = ['OpenAlex', 'Crossref', 'Europe PMC'];
 
 function extractResponse(payload) {
