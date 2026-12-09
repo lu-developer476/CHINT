@@ -1,9 +1,9 @@
 const fs = require('node:fs/promises');
 const path = require('node:path');
 
-const ROOT = path.resolve(__dirname, '..');
+const ROOT = path.resolve(__dirname, '..');\nconst { selectBalancedCandidates, categoryCountsFromContent } = require('./editorial-diversity');
 const MODEL = process.env.CLOUDFLARE_AI_MODEL || '@cf/google/gemma-4-26b-a4b-it';
-const MAX_ITEMS = Math.max(1, Math.min(3, Number(process.env.CHINT_AI_MAX_ITEMS || 1)));
+const MAX_ITEMS = Math.max(1, Math.min(8, Number(process.env.CHINT_AI_MAX_ITEMS || 6)));
 const MAX_TOKENS = Math.max(256, Math.min(1200, Number(process.env.CHINT_AI_MAX_TOKENS || 900)));
 
 async function readJson(file) {
@@ -102,11 +102,17 @@ async function main() {
     console.log('[CHINT AI] Integración preparada; faltan los secretos Cloudflare. Se omite IA sin bloquear la recopilación.');
     return;
   }
-  const inbox = await readJson('content/inbox.json');
-  const candidates = (inbox.candidates || [])
-    .filter(item => item.status === 'new' && !item.aiResearch)
-    .sort((a, b) => (b.priorityScore || 0) - (a.priorityScore || 0))
-    .slice(0, MAX_ITEMS);
+  const [inbox, articlesStore, draftsStore] = await Promise.all([
+    readJson('content/inbox.json'),
+    readJson('content/articles.json').catch(() => ({ articles: [] })),
+    readJson('content/drafts.json').catch(() => ({ drafts: [] }))
+  ]);
+  const categoryCounts = categoryCountsFromContent(articlesStore.articles || [], draftsStore.drafts || []);
+  const candidates = selectBalancedCandidates(
+    (inbox.candidates || []).filter(item => item.status === 'new' && !item.aiResearch),
+    categoryCounts,
+    MAX_ITEMS
+  );
   if (!candidates.length) {
     console.log('[CHINT AI] No hay candidatos nuevos para analizar.');
     return;
