@@ -57,6 +57,10 @@ jobs:
           CHINT_SMOKE_QUERY: "machine learning healthcare systematic review"
         run: npm run smoke:providers
       - name: Recopilar novedades académicas y editoriales
+        env:
+          CHINT_LOOKBACK_DAYS: "30"
+          CHINT_OPENALEX_FIELDS_PER_RUN: "8"
+          CHINT_OPENALEX_RESULTS_PER_FIELD: "100"
         run: npm run collect
       - name: Persistir inmediatamente los candidatos recopilados
         if: always()
