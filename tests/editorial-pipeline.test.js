@@ -33,7 +33,8 @@ test('eligibleEvidence accepts recent discovery with two independent providers',
 test('eligibleEvidence rejects future-dated and stale candidates', () => {
   assert.equal(eligibleEvidence(candidate({ publishedAt: new Date(Date.now() + 60 * 60 * 1000).toISOString() })).length, 0);
   assert.equal(eligibleEvidence(candidate({ publishedAt: new Date(Date.now() + 2 * 86400000).toISOString() })).length, 0);
-  assert.equal(eligibleEvidence(candidate({ publishedAt: new Date(Date.now() - 9 * 86400000).toISOString() })).length, 0);
+  assert.equal(eligibleEvidence(candidate({ publishedAt: new Date(Date.now() - 31 * 86400000).toISOString() })).length, 0);
+  assert.equal(eligibleEvidence(candidate({ publishedAt: new Date(Date.now() - 9 * 86400000).toISOString() })).length, 2);
 });
 
 test('eligibleEvidence tolerates one failed provider but rejects fewer than two independent providers', () => {
