@@ -1,6 +1,6 @@
 # Análisis del marco HeatCast para la predicción subestacional de anomalías térmicas
 
-> Propuesta editorial pendiente de aprobación humana. No está publicada.
+> Artículo publicado tras aprobación editorial manual.
 
 Un nuevo modelo de alineación de modalidad cruzada busca mejorar la precisión en la detección de olas de calor en entornos urbanos densos mediante la integración de codificadores numéricos y textuales.
 
