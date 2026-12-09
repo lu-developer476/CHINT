@@ -1871,7 +1871,77 @@
         "editorialScore": 85,
         "approvalMethod": "manual_workflow_dispatch"
       }
+    },
+    {
+      "id": "d2eda1d10157aa71ab22",
+      "slug": "optimizacion-de-msas-mediante-llm-para-la-prediccion-de-conformaciones-p",
+      "title": "Optimización de MSAs mediante LLM para la predicción de conformaciones proteicas",
+      "excerpt": "El marco MSA-Evolver propone un cambio de paradigma al tratar la predicción de estructuras proteicas como un problema de búsqueda combinatoria en el espacio de alineamientos evolutivos.",
+      "category": "futuro",
+      "status": "published",
+      "editorialScore": 85,
+      "publishedAt": "2026-12-09T23:19:15.829Z",
+      "tags": [
+        "futuro",
+        "inteligencia-artificial",
+        "ciencia"
+      ],
+      "readingMinutes": 2,
+      "sections": [
+        {
+          "heading": "Reformulación del problema de predicción",
+          "paragraphs": [
+            "La identificación precisa de conformaciones proteicas alternativas constituye un desafío fundamental en la biología estructural, debido a que los estados funcionalmente relevantes suelen estar codificados por señales evolutivas escasas dentro de los grandes alineamientos de secuencias (MSAs). El trabajo propone reformular esta tarea, desplazando el enfoque desde la divergencia estructural hacia el descubrimiento de información evolutiva mediante un problema de búsqueda combinatoria en el espacio de los MSAs."
+          ]
+        },
+        {
+          "heading": "Arquitectura del marco MSA-Evolver",
+          "paragraphs": [
+            "El sistema introducido, denominado MSA-Evolver, permite que un modelo de lenguaje de gran tamaño (LLM) realice una manipulación directa y una exploración iterativa de los MSAs. Para lograrlo, el marco implementa un espacio de acción unificado diseñado para la edición de alineamientos y una estrategia de razonamiento de múltiples pasos guiada por retroalimentación. Este proceso permite al modelo evaluar y refinar candidatos basándose en las trayectorias de búsqueda históricas."
+          ]
+        },
+        {
+          "heading": "Alcance y aplicaciones en estados proteicos",
+          "paragraphs": [
+            "El marco busca identificar sub-MSAs informativos bajo presupuestos limitados de plegamiento, con el fin de mejorar la precisión en la predicción de diversas conformaciones. Entre las aplicaciones mencionadas se encuentran la detección de estados de proteínas de cambio de plegado (fold-switching), proteínas intrínsecamente desordenadas y transiciones específicas como los estados apo-holo, inward-outward o de configuración abierto-cerrado."
+          ]
+        },
+        {
+          "heading": "Conclusión",
+          "paragraphs": [
+            "El estudio plantea que el uso de LLMs para la edición de MSAs puede mejorar la detección de estados proteicos complejos. Sin embargo, el éxito del método depende de la capacidad del modelo para navegar eficazmente el espacio de búsqueda combinatoria y de la eficacia de la estrategia de razonamiento ante señales evolutivas dispersas."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Search, Edit, and Fold: LLM-Guided MSA Optimization for Protein Conformation Prediction",
+          "url": "https://arxiv.org/abs/2612.06780"
+        }
+      ],
+      "editorialChecks": {
+        "criticalFailure": false,
+        "automatedScreening": {
+          "sourceEnabled": true,
+          "recentWithinSevenDays": true,
+          "noFuturePublicationDate": true,
+          "sourceMode": "primary_source_explainer",
+          "primarySourceOnly": true,
+          "bibliographicProviders": [
+            "OpenAlex",
+            "Crossref",
+            "Europe PMC"
+          ],
+          "independentEvidenceProviders": []
+        }
+      },
+      "editorialApproval": {
+        "approvedBy": "lu-developer476",
+        "approvedAt": "2026-12-09T23:19:15.829Z",
+        "editorialScore": 85,
+        "approvalMethod": "manual_workflow_dispatch"
+      }
     }
   ],
-  "updatedAt": "2026-12-09T23:18:56.279Z"
+  "updatedAt": "2026-12-09T23:19:15.829Z"
 }
