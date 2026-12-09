@@ -1801,7 +1801,77 @@
         "editorialScore": 85,
         "approvalMethod": "manual_workflow_dispatch"
       }
+    },
+    {
+      "id": "f4c55d00de52f1383a59",
+      "slug": "analisis-de-eventgate-optimizacion-de-la-actualizacion-de-probabilidades",
+      "title": "Análisis de EventGate: Optimización de la actualización de probabilidades en superposiciones de esports",
+      "excerpt": "Un estudio propone un programador de actualización basado en eventos para mejorar la precisión y eficiencia computacional en la visualización de datos en vivo de Counter-Strike.",
+      "category": "tecnologia",
+      "status": "published",
+      "editorialScore": 85,
+      "publishedAt": "2026-12-09T23:18:56.279Z",
+      "tags": [
+        "biotecnologia",
+        "inteligencia-artificial",
+        "ciencia"
+      ],
+      "readingMinutes": 2,
+      "sections": [
+        {
+          "heading": "Problemática del muestreo de periodo fijo",
+          "paragraphs": [
+            "El trabajo identifica una ineficiencia en los sistemas actuales de superposición de esports, que utilizan la regla de última observación llevada hacia adelante (LOCF) entre llamadas al modelo. El uso de un muestreo de periodo fijo (polling) presenta un dilema: puede desperdiciar recursos computacionales mediante actualizaciones en momentos de juego inactivos o, por el contrario, mostrar probabilidades obsoletas tras eventos críticos como bajas o la colocación de una bomba. Esta falta de sincronía afecta la relevancia de la información presentada al espectador."
+          ]
+        },
+        {
+          "heading": "Arquitectura y mecanismos de EventGate",
+          "paragraphs": [
+            "Para resolver esto, se propone EventGate, un programador de actualización causal que mantiene el predictor fijo y activa actualizaciones solo ante cambios observados en el marcador. El enfoque combina el filtrado por eventos con un tiempo de espera de periodo de calma uniforme y un disparador basado en la salud acumulada del equipo. El estudio analiza un presupuesto de latencia donde este método supera al muestreo tradicional y propone técnicas de coalescencia para gestionar ráfagas de múltiples bajas, evitando así el sesgo de selección en el reloj de LOCF."
+          ]
+        },
+        {
+          "heading": "Evaluación empírica y rendimiento",
+          "paragraphs": [
+            "A través del análisis de más de 2.3 millones de estados de juego en Counter-Strike 2 y CS:GO, los autores reportan que EventGate reduce las llamadas al modelo en un 43.4% en comparación con un muestreo de 10 segundos. Asimismo, se observa una mejora en el log loss mostrado de 0.00893 nats y una reducción de hasta el 80.5% en el error de obsolescencia del temporizador. Estos resultados sugieren que el sistema alcanza la frontera de Pareto entre coste y precisión sin necesidad de implementar un modelo de cascada secundario."
+          ]
+        },
+        {
+          "heading": "Conclusión",
+          "paragraphs": [
+            "EventGate demuestra ser una alternativa eficiente al muestreo periódico en entornos de esports, logrando reducir significativamente el uso de cómputo y la obsolescencia de los datos. No obstante, su eficacia está supeditada al cumplimiento de presupuestos de latencia específicos y a la correcta detección de eventos en el marcador."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "EventGate: Event-Triggered Refresh Scheduling for Live Counter-Strike Round-Win Probability Displays",
+          "url": "https://arxiv.org/abs/2612.07298"
+        }
+      ],
+      "editorialChecks": {
+        "criticalFailure": false,
+        "automatedScreening": {
+          "sourceEnabled": true,
+          "recentWithinSevenDays": true,
+          "noFuturePublicationDate": true,
+          "sourceMode": "primary_source_explainer",
+          "primarySourceOnly": true,
+          "bibliographicProviders": [
+            "OpenAlex",
+            "Crossref",
+            "Europe PMC"
+          ],
+          "independentEvidenceProviders": []
+        }
+      },
+      "editorialApproval": {
+        "approvedBy": "lu-developer476",
+        "approvedAt": "2026-12-09T23:18:56.279Z",
+        "editorialScore": 85,
+        "approvalMethod": "manual_workflow_dispatch"
+      }
     }
   ],
-  "updatedAt": "2026-12-09T22:41:48.785Z"
+  "updatedAt": "2026-12-09T23:18:56.279Z"
 }
