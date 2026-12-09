@@ -159,7 +159,8 @@ function candidateFromOpenAlex(item, field, now = new Date()) {
   const primary = item.primary_topic || {};
   const topicField = primary.field?.display_name || field.display_name;
   const suggestedTopics = [...new Set([topicField, ...topics])];
-  const academicContext = [primary.field?.display_name, primary.subfield?.display_name, primary.domain?.display_name, field.display_name].filter(Boolean).join(' ');\n  const category = inferCategory(title + ' ' + abstract + ' ' + suggestedTopics.join(' '), [], academicContext);
+  const academicContext = [primary.field?.display_name, primary.subfield?.display_name, primary.domain?.display_name, field.display_name].filter(Boolean).join(' ');
+  const category = inferCategory(title + ' ' + abstract + ' ' + suggestedTopics.join(' '), [], academicContext);
   const institutions = [...new Set((item.authorships || []).flatMap(a => (a.institutions || []).map(i => i.display_name).filter(Boolean)))].slice(0, 20);
   const source = item.primary_location?.source || item.best_oa_location?.source || {};
   return {
