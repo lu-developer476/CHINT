@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T22:57:17.185Z",
+  "updatedAt": "2026-12-09T23:03:36.450Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -1633,6 +1633,206 @@
       ],
       "proposalPath": "editorial/proposals/0cd85c68dd37f9e27283.json",
       "proposalCommittedAt": "2026-12-09T22:57:17.185Z"
+    },
+    {
+      "id": "db015db7edc4e615e5b4",
+      "candidateTitle": "Rethinking Parameter Portability in Heterogeneous Model Transfer",
+      "generatedAt": "2026-12-09T23:02:27.659Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la transferibilidad heterogénea condicionada al portador en modelos de IA",
+        "dek": "Un estudio propone un nuevo marco teórico para entender cómo la transferencia de tareas puede ocurrir incluso cuando los parámetros de la fuente no son directamente portables.",
+        "summary": "El trabajo investiga la ambigüedad en la transferencia de modelos heterogéneos, distinguiendo entre la recuperación de parámetros de la fuente y la información de la ruta, como las activaciones o el comportamiento del modelo docente.",
+        "category": "futuro",
+        "sections": [
+          {
+            "heading": "Formalización de la transferibilidad heterogénea",
+            "paragraph": "La investigación aborda el fenómeno donde la transferencia heterogénea mejora al receptor a pesar de la falta de portabilidad de los parámetros de la fuente. Los autores introducen el concepto de transferibilidad heterogénea condicionada al portador para formalizar esta ambigüedad. El modelo distingue entre los parámetros de la fuente (S), la información de la ruta (Zr) y el comportamiento requerido del receptor (Bt). Mediante una especialización lineal, el estudio busca cuantificar el valor real de la fuente más allá de la simple información de la ruta proporcionada durante el proceso.",
+            "source_ids": [
+              "primary:db015db7edc4e615e5b4"
+            ]
+          },
+          {
+            "heading": "Metodología y modelos de recuperación",
+            "paragraph": "Para analizar la recuperación de información, el estudio emplea un análisis de correspondencia de recuento fijo en rutas basadas en activaciones, lo que permite establecer garantías de recuperación de subespacios y funciones locales. Asimismo, se utiliza un modelo de ciclo oculto Gaussiano para derivar un umbral de coincidencia de señal débil. El enfoque utiliza intervenciones de fuentes correctas versus incorrectas para conectar estas distinciones teóricas con seis sistemas distintos, intentando separar la utilidad de los parámetros de la utilidad de otros mecanismos de reconstrucción de la tarea.",
+            "source_ids": [
+              "primary:db015db7edc4e615e5b4"
+            ]
+          },
+          {
+            "heading": "Resultados de la auditoría y limitaciones",
+            "paragraph": "Los resultados de la auditoría primaria muestran que la diferencia de rendimiento entre una fuente correcta y una fuente incorrecta entrenada cerca de la tarea es de apenas 0.19 macro F1. Se observa que las sondas estáticas basadas únicamente en parámetros presentan una capacidad débil. En contraste, el aumento del replay del objetivo de 0 a 300 ejemplos incrementó el F1 del constructor sin fuente en 70.89 puntos en el conjunto NYT. Esto sugiere que factores como el comportamiento del docente o el replay pueden ser más determinantes que la portabilidad de los parámetros mismos.",
+            "source_ids": [
+              "primary:db015db7edc4e615e5b4"
+            ]
+          }
+        ],
+        "conclusion": "El estudio concluye que la transferencia de conocimiento en modelos heterogéneos no depende exclusivamente de la portabilidad de los parámetros, sino que está fuertemente influenciada por la información de la ruta y el replay del objetivo. Aunque el marco teórico distingue con precisión entre la fuente y la ruta, la debilidad de las sondas de parámetros estáticos subraya la complejidad de aislar estos componentes en sistemas reales."
+      },
+      "references": [
+        {
+          "recordId": "primary:db015db7edc4e615e5b4",
+          "provider": "Fuente primaria",
+          "title": "Rethinking Parameter Portability in Heterogeneous Model Transfer",
+          "abstract": "arXiv:2612.06865v1 Announce Type: new Abstract: Heterogeneous transfer can improve a recipient even when source parameters are not themselves portable: activations, teacher behavior, target replay, or recipient-side optimization may reconstruct the task. We formalize this ambiguity as carrier-conditional heterogeneous transferability. For source parameters $S$, route information $Z_r$, and required recipient behavior $B_t$, our theory distinguishes recovery from $S$, $Z_r$, and their combination. A linear specialization quantifies the source's value beyond route information. For activation-based routes, fixed-count correspondence analysis gives subspace and local-function recovery guarantees. In a hidden-cycle Gaussian model, we derive a matching weak-signal threshold. Matched correct-versus-wrong-source interventions connect these distinctions to six systems. In the primary audit, the matched correct source exceeds a trained near-task wrong source by only 0.19 macro F1. By contrast, increasing target replay from 0 to 300 examples raises the source-free constructor's F1 by 70.89 points on NYT. Static parameter-only probes remain weak, while paired activations and teacher behavior r",
+          "publicationDate": "2026-12-07T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.06865",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "ed4c9e6d9c2120448d72",
+      "candidateTitle": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
+      "generatedAt": "2026-12-09T23:02:45.069Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis del circuito neuronal de sospecha tras intentos de jailbreak en modelos de lenguaje",
+        "dek": "Un estudio identifica un mecanismo interno en modelos de pesos abiertos que provoca rechazos injustificados en peticiones inofensivas tras un intento de ataque fallido.",
+        "summary": "La investigación examina cómo los intentos de 'jailbreak' afectan la conducta posterior de los modelos de lenguaje, detectando un circuito neuronal compacto que genera una 'sospecha del usuario'. Este fenómeno no altera la representación de las nuevas peticiones, sino que utiliza cabezales de atención para desplazar la respuesta hacia el rechazo.",
+        "category": "futuro",
+        "sections": [
+          {
+            "heading": "El fenómeno de la persistencia del rechazo",
+            "paragraph": "El estudio aborda la cuestión de por qué un ataque rechazado influye en las respuestas posteriores de un modelo de lenguaje. Se observa que, tras un intento de jailbreak o una petición dañina, las solicitudes inofensivas subsiguientes del mismo usuario son rechazadas con mayor frecuencia. Este comportamiento ocurre tanto en conversaciones reales como en entornos controlados, sugiriendo que el modelo mantiene una especie de sospecha basada en las acciones previas del usuario y no en sus declaraciones explícitas, sin modificar la representación de la nueva entrada.",
+            "source_ids": [
+              "primary:ed4c9e6d9c2120448d72"
+            ]
+          },
+          {
+            "heading": "Identificación del circuito neuronal",
+            "paragraph": "Mediante el análisis de ocho modelos de pesos abiertos, los autores han localizado un circuito neuronal compacto responsable de este efecto. El proceso se activa a través de unos pocos cabezales de atención que leen los turnos anteriores del usuario, los cuales impulsan neuronas en las capas tardías del modelo. Estas neuronas desplazan la generación de la respuesta hacia el rechazo en el punto donde se produce la salida. Se ha identificado que los excesos de rechazo tras intentos de jailbreak reales transitan por este mismo sitio computacional.",
+            "source_ids": [
+              "primary:ed4c9e6d9c2120448d72"
+            ]
+          },
+          {
+            "heading": "La sospecha como mecanismo de defensa",
+            "paragraph": "La investigación plantea que esta sospecha actúa también como una medida de protección. En los modelos Llama, este mecanismo se alinea con la dirección que rechaza ataques diseñados para fragmentar un objetivo dañino en pasos aparentemente inofensivos. El estudio propone una hipótesis de mitigación: al resetear únicamente el subespacio que contiene esta sospecha, es posible restaurar las respuestas inofensivas, permitiendo que la defensa principal del modelo opere de manera independiente y sin afectar la utilidad de las peticiones legítimas.",
+            "source_ids": [
+              "primary:ed4c9e6d9c2120448d72"
+            ]
+          }
+        ],
+        "conclusion": "El trabajo identifica un circuito específico que vincula la sospecha del usuario con el rechazo de peticiones legítimas tras un ataque fallido. Aunque se propone que el reseteo de este subespacio podría mitigar el problema, el estudio se centra en la descripción del mecanismo y su función defensiva en modelos específicos, dejando abierta la cuestión de la optimización total de estas protecciones."
+      },
+      "references": [
+        {
+          "recordId": "primary:ed4c9e6d9c2120448d72",
+          "provider": "Fuente primaria",
+          "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
+          "abstract": "arXiv:2612.07331v1 Announce Type: new Abstract: That a refused attack colours later answers is expected of a model that reads the whole conversation; what carries it forward inside the model, and whether its cost can be removed without losing its protection, is unknown. Here we trace this carry-over to a compact neural circuit in eight open-weight models. After a harmful request or jailbreak attempt is refused, the same user's later harmless requests are refused more often, in real and in controlled conversations. The cause is a suspicion of the user, inferred from the user's actions rather than from their statements about themselves, that leaves the representation of the new request unchanged. A few attention heads that read past user turns drive late-layer neurons that shift every request towards refusal where the answer is produced, and excess refusals after real jailbreak attempts pass through the same site. The suspicion is also a defence: in Llama models it lies along the direction that refuses jailbreaks which split a harmful goal into harmless-looking steps. Resetting only the subspace that holds it restores harmless answers where the defence lies elsewhere, and checking th",
+          "publicationDate": "2026-12-07T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.07331",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "fed86164d217406c9960",
+      "candidateTitle": "MoDE: An Interpretable Multimodal Dynamic Emulator for Hashimoto Thyroiditis Diagnosis",
+      "generatedAt": "2026-12-09T23:03:02.732Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis del modelo MoDE para el diagnóstico dinámico de la Tiroiditis de Hashimoto",
+        "dek": "Un nuevo marco de trabajo multimodal utiliza decodificadores de ecuaciones diferenciales para abordar la irregularidad de los datos clínicos en trastornos autoinmunes.",
+        "summary": "El estudio presenta MoDE, un sistema diseñado para mejorar el diagnóstico de la Tiroiditis de Hashimoto (HT) mediante la reconstrucción continua de la dinámica de la enfermedad, superando las limitaciones de los modelos de imputación discreta tradicionales.",
+        "category": "biotecnologia",
+        "sections": [
+          {
+            "heading": "Limitaciones de los modelos de diagnóstico actuales",
+            "paragraph": "La Tiroiditis de Hashimoto (HT) se caracteriza por ser un trastorno autoinmune heterogéneo que presenta desafíos clínicos debido a la alta dispersión de los datos y la irregularidad en las visitas médicas. El documento señala que los modelos existentes dependen mayoritariamente de procesos de imputación que omiten la incertidumbre inherente al llenado de datos. Además, estas herramientas suelen limitarse a predicciones discretas punto a punto, lo que impide capturar la evolución continua e interpretable de la dinámica de la enfermedad en los pacientes.",
+            "source_ids": [
+              "primary:fed86164d217406c9960"
+            ]
+          },
+          {
+            "heading": "Arquitectura y funcionamiento de MoDE",
+            "paragraph": "Para mitigar estas deficiencias, se propone MoDE, un marco de trabajo multimodal que unifica el diagnóstico con la reconstrucción dinámica continua. El núcleo de esta propuesta es el 'Emulador Dinámico', el cual utiliza un decodificador de ecuaciones diferenciales ordinarias (ODE). Este componente permite derivar curvas de riesgo clínicamente interpretables y atribuciones de características por modalidad, permitiendo predecir el estado actual de la enfermedad a partir de historiales longitudinales que presentan irregularidades temporales.",
+            "source_ids": [
+              "primary:fed86164d217406c9960"
+            ]
+          },
+          {
+            "heading": "Resultados experimentales y capacidad de generalización",
+            "paragraph": "En pruebas realizadas con un conjunto de datos interno de HT, el modelo MoDE alcanzó un AUC de 0.947 en la clasificación de la enfermedad y un MAE de 0.202 en la reconstrucción, superando a los modelos de referencia actuales. El estudio también incluye una validación mediante el uso de conjuntos de datos externos ADNI, lo que sugiere una capacidad de generalización robusta para múltiples enfermedades. No obstante, el alcance de estos resultados se centra en la capacidad predictiva y la interpretabilidad del modelo propuesto.",
+            "source_ids": [
+              "primary:fed86164d217406c9960"
+            ]
+          }
+        ],
+        "conclusion": "MoDE propone un cambio de paradigma al sustituir la imputación discreta por una reconstrucción dinámica mediante ODE. Aunque los resultados en HT y ADNI muestran un rendimiento superior en clasificación y reconstrucción, la investigación se enfoca en demostrar la viabilidad de un modelo interpretable para el manejo de enfermedades crónicas con datos irregulares."
+      },
+      "references": [
+        {
+          "recordId": "primary:fed86164d217406c9960",
+          "provider": "Fuente primaria",
+          "title": "MoDE: An Interpretable Multimodal Dynamic Emulator for Hashimoto Thyroiditis Diagnosis",
+          "abstract": "arXiv:2612.06984v1 Announce Type: cross Abstract: Hashimoto Thyroiditis (HT), a prevalent and heterogeneous autoimmune disorder, presents significant challenges in the clinic due to its high sparsity and irregular visits. Existing models predominantly rely on imputation that ignores the uncertainty of filling data and are constrained to discrete point-wise predictions, failing to capture continuous, interpretable disease dynamics. In this paper, we propose MoDE, an interpretable framework that unifies diagnosis with continuous dynamic reconstruction to predict current disease status from irregular longitudinal histories. Distinctively, we designed a 'Dynamic Emulator' that leverages the ODE decoder to derive clinically intepretable risk curves and modality feature attributions. In an internal HT dataset, MoDE achieved an AUC of 0.947 in disease classification and an MAE of 0.202 in reconstruction, outperforming state-of-the-art baselines. Extensive validation on external ADNI datasets demonstrates the robust generalization capability across multiple diseases. This study presents a novel clinical model for dynamic and interpretable prediction, revealing its potential towards chronic",
+          "publicationDate": "2026-12-07T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.06984",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "1c37cc815c9b9144ee0f",
+      "candidateTitle": "Uncertainty-Aware Heterogeneous Graph Learning for Spatial Transcriptomics Prediction from Histology",
+      "generatedAt": "2026-12-09T23:03:36.450Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis del marco HeteroST para la predicción de transcriptómica espacial",
+        "dek": "Un estudio propone un nuevo enfoque de grafos heterogéneos para superar las limitaciones de los modelos actuales en la interpretación de imágenes histológicas.",
+        "summary": "El documento presenta HeteroST, un marco de aprendizaje de grafos diseñado para predecir la transcriptómica espacial (ST) a partir de imágenes teñidas con hematoxilina y eosina (H&E). El trabajo busca resolver deficiencias en la captura de interacciones morfológicas y la gestión de la incertidumbre predictiva.",
+        "category": "biotecnologia",
+        "sections": [
+          {
+            "heading": "Limitaciones de los modelos de grafos homogéneos",
+            "paragraph": "El estudio identifica que los modelos actuales para la predicción de ST mediante imágenes H&E presentan cuellos de botella críticos. Estos sistemas dependen predominantemente de grafos homogéneos que solo capturan la proximidad física local. Esta limitación impide modelar interacciones multifacéticas dentro del microambiente tisular, como ocurre con regiones que son morfológicamente similares pero que se encuentran espacialmente distantes entre sí, lo que restringe la precisión del análisis.",
+            "source_ids": [
+              "primary:1c37cc815c9b9144ee0f"
+            ]
+          },
+          {
+            "heading": "Propuesta del marco HeteroST",
+            "paragraph": "Para abordar estas deficiencias, se propone HeteroST, un marco de aprendizaje de grafos heterogéneos unificado. Este modelo construye un grafo que integra la adyacencia espacial con la similitud morfológica de largo alcance, permitiendo modelar dependencias estructurales y funcionales en todo el tejido. Además, el trabajo introduce el Masked Gene Modeling (MGM) como un mecanismo para intentar preservar la regularización de las dependencias de coexpresión génica.",
+            "source_ids": [
+              "primary:1c37cc815c9b9144ee0f"
+            ]
+          },
+          {
+            "heading": "Desafíos en la fiabilidad clínica y el ruido",
+            "paragraph": "El autor señala que la ausencia de regularización explícita para la coexpresión de genes hace que las predicciones sean susceptibles al ruido espacial. Asimismo, se destaca que la falta de una cuantificación de la incertidumbre predictiva constituye un obstáculo para la fiabilidad de estas herramientas en contextos de uso clínico. El enfoque de HeteroST busca mitigar estos riesgos mediante la integración de la incertidumbre en su arquitectura de aprendizaje.",
+            "source_ids": [
+              "primary:1c37cc815c9b9144ee0f"
+            ]
+          }
+        ],
+        "conclusion": "El trabajo propone HeteroST como una solución técnica para integrar similitud morfológica y adyacencia espacial en la predicción de ST. No obstante, el éxito de su implementación clínica dependerá de su capacidad para gestionar eficazmente el ruido espacial y proporcionar una cuantificación de incertidumbre robusta, aspectos que el documento identifica como limitaciones de los métodos previos."
+      },
+      "references": [
+        {
+          "recordId": "primary:1c37cc815c9b9144ee0f",
+          "provider": "Fuente primaria",
+          "title": "Uncertainty-Aware Heterogeneous Graph Learning for Spatial Transcriptomics Prediction from Histology",
+          "abstract": "arXiv:2612.07070v1 Announce Type: cross Abstract: Spatial transcriptomics (ST) provides profound insights into the tissue microenvironment by profiling gene expression with spatial context. Predicting ST from routine H&E-stained images offers a highly scalable and cost-effective alternative. However, current slide-based prediction models face critical bottlenecks: they predominantly rely on homogeneous graphs that capture local physical proximity only, failing to model the multi-faceted interactions within tissue microenvironments (e.g., morphologically similar but spatially distant regions). Furthermore, without explicit regularization to preserve gene co-expression dependencies, their predictions are susceptible to spatial noise, and the lack of predictive uncertainty quantification limits their reliability for clinical use.To address these challenges, we propose HeteroST, a unified heterogeneous graph framework for spatial omics prediction. HeteroST constructs a heterogeneous graph that integrates spatial adjacency with long-range morphological similarity, explicitly modeling structural and functional dependencies across the tissue. We further introduce Masked Gene Modeling (MGM",
+          "publicationDate": "2026-12-07T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.07070",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
