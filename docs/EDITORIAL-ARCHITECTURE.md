@@ -27,7 +27,7 @@ OpenAlex es el índice académico central. Para descubrir evidencia de cada afir
 - Conteo de citas y referencias bibliográficas enlazadas.
 - Indicadores y URL de acceso abierto.
 
-La rotación es una estrategia de cobertura, no una garantía de que cada disciplina publique novedades en cada ciclo. La ampliación del corpus incrementa el volumen de resultados y debe observarse durante las pruebas para ajustar el límite de resultados por campo. OpenAlex aporta metadatos y enlaces; no garantiza el texto completo de cada publicación. Se conservan RSS adicionales para medios, tecnología y fuentes oficiales, áreas que no equivalen a literatura académica.
+La rotación consulta hasta ocho campos por ejecución y obtiene hasta 50 trabajos por campo. Con 26 campos, cubre el catálogo completo en cuatro ejecuciones (12 horas). La clasificación utiliza título, resumen y metadatos del campo, subcampo y dominio para asignar las categorías editoriales, incluida Naturaleza. La rotación es una estrategia de cobertura, no una garantía de que cada disciplina publique novedades en cada ciclo. La ampliación del corpus incrementa el volumen de resultados y debe observarse durante las pruebas para ajustar el límite de resultados por campo. OpenAlex aporta metadatos y enlaces; no garantiza el texto completo de cada publicación. Se conservan RSS adicionales para medios, tecnología y fuentes oficiales, áreas que no equivalen a literatura académica.
 
 ## Flujo
 
@@ -35,27 +35,27 @@ La rotación es una estrategia de cobertura, no una garantía de que cada discip
 2. Normalización: fechas, DOI, autores, instituciones, temas y enlaces.
 3. Deduplicación: identificador OpenAlex, DOI o URL normalizada.
 4. Priorización: heurística de triage; no representa verificación factual.
-5. Investigación IA: Cloudflare Workers AI prepara briefs estructurados, identifica preguntas, afirmaciones a contrastar y limitaciones. El workflow procesa hasta tres candidatos por ciclo.
-6. Descubrimiento de evidencia: consulta hasta tres afirmaciones por brief en OpenAlex, Crossref y Europe PMC. Registra proveedor, DOI, autores, revista/fuente, fecha, resumen disponible y enlace. Una coincidencia bibliográfica no verifica ni refuta una afirmación.
+5. Investigación IA: Cloudflare Workers AI prepara briefs estructurados, identifica preguntas, afirmaciones a contrastar y limitaciones. El workflow procesa hasta ocho candidatos por ciclo y selecciona primero las categorías con menor representación editorial.
+6. Descubrimiento de evidencia: procesa hasta ocho briefs por ciclo y consulta hasta tres afirmaciones por brief en OpenAlex, Crossref y Europe PMC. Registra proveedor, DOI, autores, revista/fuente, fecha, resumen disponible y enlace. Una coincidencia bibliográfica no verifica ni refuta una afirmación.
 7. Filtro de elegibilidad: exige una fuente habilitada, fecha de publicación dentro de los últimos siete días y no futura, respuesta exitosa de los tres proveedores y al menos dos proveedores independientes con registros rastreables.
-8. Redacción y propuesta: genera hasta dos borradores en español en dos modalidades explícitas. `multi_source_analysis` requiere al menos dos referencias externas pertinentes de proveedores distintos. `primary_source_explainer` resume y contextualiza un único trabajo original cuando los índices externos no aportan referencias pertinentes; solo cita la fuente primaria y no afirma corroboración independiente. Las propuestas se guardan directamente en `main`, dentro de `editorial/proposals/`, y quedan pendientes de revisión humana.
+8. Redacción y propuesta: genera hasta cuatro borradores en español en dos modalidades explícitas. `multi_source_analysis` requiere al menos dos referencias externas pertinentes de proveedores distintos. `primary_source_explainer` resume y contextualiza un único trabajo original cuando los índices externos no aportan referencias pertinentes; solo cita la fuente primaria y no afirma corroboración independiente. Las propuestas se guardan directamente en `main`, dentro de `editorial/proposals/`, y quedan pendientes de revisión humana.
 9. Revisión y publicación: una persona revisa la propuesta, abre las fuentes originales, comprueba afirmaciones, citas y limitaciones, y decide si merece publicarse. La publicación se solicita ejecutando manualmente `CHINT — Publicar propuestas aprobadas`, indicando `proposal_id` y una puntuación editorial entera entre 85 y 100. El workflow registra el usuario de GitHub y la fecha, valida pruebas y contenido, y solo entonces incorpora el artículo a `content/articles.json` con `status: published`; `js/blog.js` muestra únicamente artículos publicados.
 
-## Cloudflare Workers AI
+## Equilibrio multidisciplinario\n\nEl catálogo editorial incluye Inteligencia artificial, Ciencia, Tecnología, Biotecnología, Humanidad, Naturaleza y Futuro. La categoría Naturaleza agrupa biodiversidad, ecología, conservación, ecosistemas, zoología, botánica y ciencias ambientales. Tanto la selección de briefs para investigación como la selección de candidatos para redacción consideran el número de artículos publicados y de borradores/propuestas pendientes por categoría. La selección favorece las áreas menos representadas; no fuerza publicaciones ni relaja los controles de calidad, pertinencia bibliográfica o revisión humana. La interfaz del blog carga las categorías desde `content/categories.json` y ofrece accesos directos para las siete áreas.\n\n## Cloudflare Workers AI
 
 El workflow espera dos secretos de GitHub Actions: `CLOUDFLARE_ACCOUNT_ID` y `CLOUDFLARE_API_TOKEN`. El token debe tener permisos mínimos de Workers AI. El modelo utilizado por las ejecuciones actuales es `@cf/google/gemma-4-26b-a4b-it`, configurable mediante `CLOUDFLARE_AI_MODEL`.
 
-El consumo real de Neurons depende del modelo y del tamaño de entrada/salida. El workflow limita la investigación a tres candidatos y la redacción a dos borradores por ciclo. Esto no garantiza que la cuota diaria nunca se agote; si Cloudflare devuelve un error de cuota, se registra y se detiene el análisis de esa ejecución. No se activa facturación de APIs comerciales.
+El consumo real de Neurons depende del modelo y del tamaño de entrada/salida. El workflow limita la investigación a ocho candidatos, la verificación bibliográfica a ocho briefs y la redacción a cuatro borradores por ciclo. Esto no garantiza que la cuota diaria nunca se agote; si Cloudflare devuelve un error de cuota, se registra y se detiene el análisis de esa ejecución. No se activa facturación de APIs comerciales.
 
 ## Próximas etapas
 
-- Probar la recopilación real y revisar errores/duplicados.
+- Probar la recopilación real, validar disponibilidad de cada feed RSS y revisar errores/duplicados.\n- Medir la distribución de candidatos, briefs, borradores y propuestas por categoría para comprobar que la selección equilibrada funciona con datos reales.
 - Ejecutar la nueva etapa de descubrimiento de evidencia y revisar relevancia de resultados, DOI y trazabilidad.
 - Configurar los secretos Cloudflare por parte del propietario.
 - Mantener revisión humana de los documentos originales, incorporar fuentes primarias oficiales y contrastar resultados contradictorios; la búsqueda bibliográfica automática sigue siendo solo descubrimiento.
 - Añadir un presupuesto/contador preventivo basado en consumo real de Neurons.
 - Revisar manualmente los borradores generados antes de cualquier publicación.
-- Ejecutar simulaciones antes de habilitar publicación automática.
+- Mantener la publicación exclusivamente bajo aprobación humana manual; no existe publicación automática.
 
 
 ## Limpieza de registros futuros
