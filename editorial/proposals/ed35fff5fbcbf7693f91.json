@@ -1,0 +1,426 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "ed35fff5fbcbf7693f91",
+  "createdAt": "2026-12-09T23:17:29.306Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "plos-climate",
+    "name": "PLOS Climate",
+    "url": "https://journals.plos.org/climate/article?id=10.1371%2Fjournal.pclm.0001125",
+    "publishedAt": "2026-12-04T14:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio presenta HeatCast, un marco de alineación de modalidad cruzada diseñado para la predicción subestacional de anomalías de temperatura y olas de calor en Dhaka, Bangladesh. El modelo utiliza dos ramas: un codificador de patrones climáticos numéricos y un codificador GPT-2 congelado que procesa secuencias como prompts textuales. Mediante un módulo de alineación por similitud de canales, HeatCast integra variables termodinámicas, de superficie terrestre, oceánicas y atmosféricas. Evaluado entre 2015 y 2024 frente al promedio del conjunto S2S de ECMWF, el modelo demostró un RMSE menor en todos los plazos de 1 a 6 semanas. En el plazo de una semana (Lead-1), mostró una capacidad casi perfecta para discriminar semanas de olas de calor (AUC 0.98).",
+    "research_questions": [
+      "¿Puede un marco de alineación de modalidad cruzada mejorar la precisión de la predicción subestacional de anomalías de temperatura en entornos urbanos densamente poblados?",
+      "¿Cómo influye la integración de un codificador de lenguaje (GPT-2) con un codificador climático numérico en la capacidad de predicción de olas de calor?",
+      "¿Qué rendimiento ofrece HeatCast en comparación con los modelos de conjunto S2S de ECMWF en plazos de 1 a 6 semanas?"
+    ],
+    "claims_to_verify": [
+      "HeatCast logra un RMSE inferior al modelo ECMWF S2S en todos los plazos de predicción evaluados (1-6 semanas).",
+      "El modelo alcanzó un AUC de 0.98 y un EDI de 0.87 en la discriminación de semanas de olas de calor en el Lead-1.",
+      "La arquitectura de alineación de modalidad cruzada permite integrar eficazmente predictores termodinámicos, oceánicos y atmosféricos.",
+      "El uso de un codificador GPT-2 congelado aporta valor predictivo al procesar secuencias climáticas como prompts textuales."
+    ],
+    "limitations": [
+      "El estudio se centra exclusivamente en la ciudad de Dhaka, Bangladesh.",
+      "La evaluación se limita al periodo 2015–2024.",
+      "No se detalla la naturaleza específica de las 'secuencias como prompts textuales' utilizadas para el codificador GPT-2."
+    ],
+    "suggested_angle": "La integración de modelos de lenguaje de gran escala (LLM) en la arquitectura de predicción climática para mejorar la precisión de las alertas de olas de calor urbanas.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-09T23:10:29.391Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "HeatCast logra un RMSE inferior al modelo ECMWF S2S en todos los plazos de predicción evaluados (1-6 semanas).",
+        "searchedAt": "2026-12-09T23:10:22.139Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.18356/9789263313812c007",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18356/9789263313812c007",
+            "title": "Aumento de las capacidades de predicción de todos los peligros hidrometeorológicos prioritarios",
+            "publicationDate": "2025-10-20",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Alertas Tempranas para Todos en el foco de atención: monitoreo y predicción de los peligros",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18356/9789263313812c007",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18356/9789263313812c008",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18356/9789263313812c008",
+            "title": "Alertas y predicciones que tienen en cuenta los impactos de todos los peligros prioritarios",
+            "publicationDate": "2025-10-20",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Alertas Tempranas para Todos en el foco de atención: monitoreo y predicción de los peligros",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18356/9789263313812c008",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31978/639-19-010-0.371",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31978/639-19-010-0.371",
+            "title": "Predicción de nieve en los modelos Harmonie-Arome y ECMWF",
+            "publicationDate": "2019",
+            "workType": "book-chapter",
+            "authors": [
+              "Samuel Arístides Viana Jiménez",
+              "Javier Calvo Sánchez"
+            ],
+            "source": "Sexto Simposio Nacional de Predicción \"Memorial Antonio Mestre\"",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31978/639-19-010-0.371",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.55767/2451.6007.v26.n1.9511",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.55767/2451.6007.v26.n1.9511",
+            "title": "Evolución de los modelos atómicos hasta arribar al modelo de Bohr: Un análisis de su poder de predicción",
+            "publicationDate": "2014-12-05",
+            "workType": "journal-article",
+            "authors": [
+              "Emiliano Muñoz"
+            ],
+            "source": "Revista de Enseñanza de la Física",
+            "abstract": "El presente trabajo es un ensayo acerca de como evolucionaron los distintos modelos atómicos creados por la comunidad científica hasta desembocar en el modelo de Bohr. Se hace una introducción histórica acerca de los avances que precedieron a dicho modelo. Se presentan dos maneras alternativas de establecer el postulado de cuantificación de Bohr, una de ellas es el postulado creado por el autor y la otra es vía los postulados de dualidad onda partícula de De Broglie y los de cuantificación de Wilson y Sommerfeld. Se analiza el poder de predicción del modelo de Bohr aplicado a átomos monoelectrónicos comparando las longitudes de onda calculadas con este modelo con las reportadas en la literatura para los iones He1+, Li2+, Be3+ y B4+ (isoelectrónicos con el átomo de hidrógeno). Y por último, se definen las series de líneas emitidas de átomos monoelectrónicos y se estiman los rangos de emisión para los iones citados anteriormente.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.55767/2451.6007.v26.n1.9511",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15381/pc.v19i1.11017",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15381/pc.v19i1.11017",
+            "title": "Un modelo de predicción de crisis financieras en los mercados emergentes: 1970 – 2009",
+            "publicationDate": "2015-02-18",
+            "workType": "journal-article",
+            "authors": [
+              "Alfonso Leonel Ayala Loro"
+            ],
+            "source": "Pensamiento Crítico",
+            "abstract": "En el presente documento se describe uno de los modelos de predicción de crisis financieras más importantes para mercados emergentes: el modelo de señales, asimismo se muestran los resultados de la aplicación de este modelo, usando datos mensuales desde 1970 hasta el primer trimestre del 2009. El modelo propuesto está basado en el enfoque de Kaminsky, Lizondo y Reinhart (1998). Se obtiene una identificación de los principales factores determinantes de crisis financieras (en el sentido empírico que se utiliza en el presente trabajo), entendida como una aproximación a la probabilidad de crisis en el corto plazo.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15381/pc.v19i1.11017",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El modelo alcanzó un AUC de 0.98 y un EDI de 0.87 en la discriminación de semanas de olas de calor en el Lead-1.",
+        "searchedAt": "2026-12-09T23:10:23.123Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.11144/javeriana.10554.1463",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.11144/javeriana.10554.1463",
+            "title": "Aplicación de un modelo de transporte de solutos en el análisis de la hidrodinámica y el transporte de las concentraciones contaminantes en un hidrosistema urbano en Bogotá",
+            "publicationDate": "2022-07-26",
+            "workType": "dissertation",
+            "authors": [
+              "Diego Alejandro Alvarado Fernández"
+            ],
+            "source": null,
+            "abstract": "Con el propósito de profundizar en el estudio de los captores en continuo y la estimación de parámetros de calidad del agua en cauces urbanos, se propone en este trabajo la posibilidad de emplear modelos de transporte de solutos en el tránsito de parámetros de calidad del agua en una zona de un canal. Para la realización del estudio se seleccionó un tramo del canal arzobispo del cual se obtuvieron sus características geométricas y se realizaron en éste una serie de ensayos de trazadores de solutos. A partir de la información obtenida con los ensayos realizados, se calibraron las variables hidráulicas del cauce y los parámetros de transporte del modelo ADZ (Aggregated Death Zone). Simultáneamente se realizó la calibración de las mediciones de Turbiedad con Sólidos Suspendidos Totales y Demanda Química de Oxígeno por medio del análisis de 30 muestras puntuales tomadas de la zona de estudio. A partir de la medición en continuo durante 3 días de la turbiedad en 2 puntos del canal, se evaluó la posibilidad de utilizar el modelo de transporte de solutos para la predicción del transporte de las concentraciones de contaminantes. Se hallaron unas correlaciones entre los parámetros de la cal",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.11144/javeriana.10554.1463",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.05741r73v",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.05741r73v",
+            "title": "Descripción de la hidrodinámica en un reactor de lecho empacado mediante un modelo aproximado y su efecto en la transferencia de calor en ausencia y en presencia de reacción",
+            "publicationDate": "2020-06-17",
+            "workType": "dissertation",
+            "authors": [
+              "Gustavo Aparicio Mauricio"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.05741r73v",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.137272",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.137272",
+            "title": "Desarrollo de un modelo numérico y experimental para el análisis térmico y económico de un sistema de climatizacion basado en una bomba de calor geotérmica y suelo radiante",
+            "publicationDate": "2023-06-13",
+            "workType": "dissertation",
+            "authors": [
+              "José Ignacio Villarino"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.137272",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.23857/dom.cien.pocaip.2017.3.4.oct.264-283",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.23857/dom.cien.pocaip.2017.3.4.oct.264-283",
+            "title": "Implantación de un sistema de gestión de seguridad y Salud en el trabajo basado en el modelo Ecuador",
+            "publicationDate": "2017-11-06",
+            "workType": "database",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 8,
+            "url": "https://doi.org/10.23857/dom.cien.pocaip.2017.3.4.oct.264-283",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.157716",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.157716",
+            "title": "El rol del liderazgo en la transición de la pyme hacia un ecosistema de aprendizaje: un modelo de intervención",
+            "publicationDate": "2024-05-09",
+            "workType": "dissertation",
+            "authors": [
+              "Ángel Losada Vázquez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.157716",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La arquitectura de alineación de modalidad cruzada permite integrar eficazmente predictores termodinámicos, oceánicos y atmosféricos.",
+        "searchedAt": "2026-12-09T23:10:25.047Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.2307/j.ctv3dnq41.8",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv3dnq41.8",
+            "title": "EL PALACIO DEL TRIBUNAL DE LA INQUISICIÓN DE MÉXICO, UNA MODALIDAD DE LA ARQUITECTURA BARROCA NOVOHISPANA",
+            "publicationDate": "2000-01-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Señorío, dinero y arquitectura",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv3dnq41.8",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uam/lerma/repinst/ciai2018/000153/silva",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uam/lerma/repinst/ciai2018/000153/silva",
+            "title": "Aplicación de la Arquitectura Institucional como recursos para la alineación estratégica",
+            "publicationDate": "2018",
+            "workType": "proceedings-article",
+            "authors": [
+              "Rafaela Blanca Silva López"
+            ],
+            "source": "Productos del vínculo Investigación-Docencia",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uam/lerma/repinst/ciai2018/000153/silva",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14718/revarq.2022.24.3465",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14718/revarq.2022.24.3465",
+            "title": "Análisis de la distribución del arbolado urbano de alineación en La Plata, Argentina",
+            "publicationDate": "2022-03-19",
+            "workType": "journal-article",
+            "authors": [
+              "Mariana Birche"
+            ],
+            "source": "Revista de Arquitectura",
+            "abstract": "Se analiza la distribución espacial del arbolado público de alineación en La Plata, entendiéndolo como uno de los factores fundamentales para construir espacios públicos de calidad y como factor de agrado en la percepción de estos espacios por parte de los habitantes, en cuanto el valor cultural y ambiental asociado a estos espacios, gracias a su alta valoración en calidad paisajística tal cual se muestra en los diversos estudios sobre la calidad del paisaje los cuales proponen a la vegetación como uno de los elementos más valiosos. Por eso, se buscó identificar las áreas donde existen las mayores carencias en materia de arbolado urbano, a través de un inventario georreferenciado y, paralelamente, comparar estos datos cuantitativos con los obtenidos en una encuesta a la población. Los resultados permitieron constatar una importante disparidad numérica de ejemplares entre el casco fundacional y la periferia de la ciudad. Pero, además, pudieron inferirse otros aspectos, como la relación entre la ocupación de la parcela y la existencia de arbolado urbano, lo cual evidencia el rol de la sociedad civil como promotora y desarrolladora del arbolado público.",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.14718/revarq.2022.24.3465",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5821/jida.2021.10566",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5821/jida.2021.10566",
+            "title": "Cómo integrar la creación de una biblioteca de materiales en la docencia",
+            "publicationDate": "2021-10",
+            "workType": "proceedings-article",
+            "authors": [
+              "Leire Azcona-Uribe"
+            ],
+            "source": "IX Jornadas sobre Innovación Docente en Arquitectura (JIDA'21), Escuela Técnica Superior de Arquitectura de Valladolid, 11 y 12 de Noviembre de 2021: libro de actas",
+            "abstract": "In a time determined by the rise of virtual models, it seems appropriate to recall the sensory nature of architecture. In this sense, the materials library is presented as a basic tool to enjoy the physical experience with the materials that make up the architecture. The communication describes how to integrate the creation of a new collection in the teaching of the Degree in Architecture. For this purpose, a literature review of recent research has been conducted. A theoretical framework of minimum requirements has also been established, highlighting the strengths, but also the difficulties associated with the operation of these type of resources. Finally, a proposal to implement the project by using active learning methods to involve the students from the beginning is described. En un tiempo caracterizado por el auge de los modelos virtuales, parece oportuno recordar la condición sensorial de la arquitectura. En este sentido, la biblioteca de materiales se presenta como una herramienta básica para disfrutar la experiencia física con los materiales que habrán de constituir la arquitectura. La comunicación describe cómo integrar la creación de una nueva colección en la docencia del",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.5821/jida.2021.10566",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.34326",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.34326",
+            "title": "Entornos termodinámicos. Una cartografía crítica en torno a la energía y la arquitectura",
+            "publicationDate": "2022-05-11",
+            "workType": "dissertation",
+            "authors": [
+              "Javier García-Germán Trujeda"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.34326",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "ed35fff5fbcbf7693f91",
+    "slug": "analisis-del-marco-heatcast-para-la-prediccion-subestacional-de-anomalia",
+    "title": "Análisis del marco HeatCast para la predicción subestacional de anomalías térmicas",
+    "excerpt": "Un nuevo modelo de alineación de modalidad cruzada busca mejorar la precisión en la detección de olas de calor en entornos urbanos densos mediante la integración de codificadores numéricos y textuales.",
+    "category": "naturaleza",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-09T23:17:31.383Z",
+    "tags": [
+      "naturaleza",
+      "ciencia",
+      "futuro"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Arquitectura y metodología de HeatCast",
+        "paragraphs": [
+          "El modelo HeatCast propone un enfoque de alineación de modalidad cruzada para abordar la dificultad de la predicción térmica en plazos subestacionales. Su estructura emplea dos ramas principales: un codificador de patrones climáticos numéricos y un codificador GPT-2 preentrenado y congelado que interpreta las secuencias como prompts de texto. Esta configuración permite integrar predictores multivariados que abarcan factores termodinámicos locales, de la superficie terrestre, oceánicos y de la atmósfera a gran escala, utilizando un módulo de alineación por similitud de canales para unificar ambas representaciones."
+        ]
+      },
+      {
+        "heading": "Evaluación del rendimiento predictivo",
+        "paragraphs": [
+          "La eficacia del modelo fue evaluada utilizando datos del periodo 2015–2024, tomando como referencia el promedio del conjunto subestacional a estacional (S2S) en tiempo real del ECMWF. Los resultados indican que HeatCast alcanzó un error cuadrático medio (RMSE) inferior en todos los plazos de previsión analizados, que comprenden de una a seis semanas de antelación. El sistema funciona entrenando un modelo independiente para cada plazo de tiempo, permitiendo pronosticar ventanas de anomalías térmicas de siete días y, a partir de estas, identificar las semanas de olas de calor."
+        ]
+      },
+      {
+        "heading": "Capacidad de discriminación en plazos cortos",
+        "paragraphs": [
+          "En el análisis de la capacidad de discriminación para el primer plazo de previsión (Lead-1), el estudio reporta un desempeño notable en la identificación de semanas de olas de calor. HeatCast registró valores de AUC de 0.98 y un EDI de 0.87, cifras que superan el 0.74 obtenido por el método de comparación. No obstante, el trabajo se centra específicamente en el contexto de Dhaka, Bangladesh, y su metodología de alineación de modalidades, lo que delimita el alcance de las conclusiones presentadas en este marco de predicción determinista."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "HeatCast demuestra una mejora en el RMSE y una alta capacidad de discriminación en el plazo de una semana frente al promedio S2S de ECMWF. Sin embargo, su aplicación está delimitada a la predicción de anomalías térmicas y olas de calor en Dhaka mediante una arquitectura específica de alineación de modalidades que combina datos numéricos y textuales."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "HeatCast: Cross-modality alignment for subseasonal prediction of temperature anomalies and heatwaves",
+        "url": "https://journals.plos.org/climate/article?id=10.1371%2Fjournal.pclm.0001125"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
