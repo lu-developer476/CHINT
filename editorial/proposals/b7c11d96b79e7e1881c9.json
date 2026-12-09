@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "b7c11d96b79e7e1881c9",
+  "createdAt": "2026-12-09T03:36:31.047Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.06375",
+    "publishedAt": "2026-12-07T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El artículo presenta Nomi-Mem, un marco de autoorganización de memoria dispersa-densa para agentes de LLM inspirado en la interacción hipocampo-neocórtex humana. El sistema utiliza Sparse Attractor (SA) para la indexación asociativa sobre cuencos temáticos y Dense Representation (DR) para la consolidación de memoria detallada. Un mecanismo de interacción bidireccional (activación de disperso a denso y calibración de denso a disperso) cierra el ciclo de organización. Los experimentos en LongMemEval, 2WikiMultiHopQA y MuSiQue demuestran que Nomi-Mem alcanza el mejor R@5 y el mejor rendimiento promedio en QA utilizando GPT-4.1-mini, superando los métodos existentes en la retención y recuperación de información relevante en interacciones extendidas.",
+    "research_questions": [
+      "¿Cómo puede la arquitectura de interacción hipocampo-neocórtex mejorar la recuperación asociativa en agentes de LLM?",
+      "¿De qué manera el mecanismo de interacción bidireccional entre Sparse Attractor y Dense Representation optimiza la organización de la memoria?",
+      "¿Qué impacto tiene la integración de memoria dispersa y densa en el rendimiento de tareas de QA en benchmarks de memoria a largo plazo?"
+    ],
+    "claims_to_verify": [
+      "Nomi-Mem logra el mejor R@5 en los benchmarks LongMemEval, 2WikiMultiHopQA y MuSiQue.",
+      "El uso de GPT-4.1-mini con Nomi-Mem produce el mejor rendimiento promedio en tareas de QA.",
+      "Los módulos SA, DR y la interacción sparse-dense contribuyen individualmente al rendimiento del sistema.",
+      "El marco de autoorganización permite cerrar un bucle de interacción bidireccional para la consolidación de memoria."
+    ],
+    "limitations": [
+      "El extracto de la evidencia está incompleto (el texto se corta en la sección de ablaciones).",
+      "No se detallan los resultados específicos de las pruebas de ablación para cada módulo.",
+      "No se especifica la arquitectura base de los LLM utilizados más allá de GPT-4.1-mini para la evaluación de QA."
+    ],
+    "suggested_angle": "Explorar cómo la emulación de procesos biológicos de memoria puede resolver la fragmentación de la información en agentes de inteligencia artificial.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-08T18:00:05.029Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "Nomi-Mem logra el mejor R@5 en los benchmarks LongMemEval, 2WikiMultiHopQA y MuSiQue.",
+        "searchedAt": "2026-12-08T17:56:57.596Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "error",
+            "message": "The operation was aborted due to timeout"
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.5347/44.2016.63",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5347/44.2016.63",
+            "title": "¿ES EL COMMON LAW EL MEJOR SISTEMA JURÍDICO EN EL MEJOR DE LOS MUNDOS GLOBALIZADOS POSIBLES?",
+            "publicationDate": "2016-04-30",
+            "workType": "journal-article",
+            "authors": [
+              "Robert Jacob"
+            ],
+            "source": "Isonomía - Revista de teoría y filosofía del derecho",
+            "abstract": "Desde una perspectiva histórica se intenta aportar elementos que clarifiquen la problemática sobre la mundialización y la confrontación de las culturas jurídicas. Así, por una parte, se ofrece una interrogación acerca de la manera en que se practica la teoría del derecho en el mundo anglosajón y en el continental europeo, lo cual conduce a poner en cuestión su pretensión de universalidad. Por otra parte se analiza y discute el estatus y la pertinencia de ciertas teorías del derecho, como la del legal origins theory, que afirman la superioridad del common law sobre el resto de las culturas jurídicas. Se destaca además la necesidad de introducir la dimensión sociológica para la comprensión del fenómeno jurídico.",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.5347/44.2016.63",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5325/caliope.22.1.0141",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5325/caliope.22.1.0141",
+            "title": "“El mejor de los poetas” para “el mejor de los príncipes”: La Ulixea de Homero, traducida de griego en lengua castellana por el secretario Gonzalo Pérez , un tratado cortesano de educación principesca“El mejor de los poetas” for “el mejor de los príncipes”: La Ulixea de Homero, traducida de griego en lengua castellana por el secretario Gonzalo Pére",
+            "publicationDate": "2017-04-01",
+            "workType": "journal-article",
+            "authors": [
+              "Juan Ramón",
+              "Muñoz Sánchez"
+            ],
+            "source": "Calíope",
+            "abstract": "Abstract In the following study we review some of the highlights of the translation in two stages (1550 and 1556), of Homer's Odyssey by Gonzalo Pérez, Secretary of State for Philip II of Spain and father of the famous Antonio Perez. We analyze the historical context that gave birth to the project, the Greek editions of the epic used in this translation, technical issues like the choice of meter, as well as the various editorial stages the text passed through before attaining it's final version in 1562. Special attention is given to the design of the Odyssey as a mirror for princes or specula principum.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5325/caliope.22.1.0141",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.21678/978-9972-57-312-5-10",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.21678/978-9972-57-312-5-10",
+            "title": "¿Logra el modelo de Heston captar la dinámica de la volatilidad en los mercados de opciones sobre divisas mejor que el modelo de Garman y Kohlhagen? Un análisis para opciones sobre USD/EUR y PEN/USD",
+            "publicationDate": "2014-12",
+            "workType": "book-chapter",
+            "authors": [
+              "Marina Yolanda de Lourdes Pando Estela",
+              "Melissa Villanueva Agüero"
+            ],
+            "source": "Economía aplicada. Ensayos de investigación económica 2013",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.21678/978-9972-57-312-5-10",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.pha5tkkpc",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.pha5tkkpc",
+            "title": "Los casos de diabetes tipo 1 aumentan en todo el mundo, pero cada vez los gestionamos mejor",
+            "publicationDate": "2024-10-27",
+            "workType": "posted-content",
+            "authors": [
+              "Arantxa Bujanda"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.64628/aao.pha5tkkpc",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.u4acfhnga",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.u4acfhnga",
+            "title": "¿Qué limpia mejor, el jabón, los desinfectantes o los sanitizantes?",
+            "publicationDate": "2021-10-14",
+            "workType": "posted-content",
+            "authors": [
+              "Raúl González"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.u4acfhnga",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El uso de GPT-4.1-mini con Nomi-Mem produce el mejor rendimiento promedio en tareas de QA.",
+        "searchedAt": "2026-12-08T17:58:18.641Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "error",
+            "message": "The operation was aborted due to timeout"
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.1787/888934202788",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888934202788",
+            "title": "Gráfico 4.11. Índice de e-Participación de la ONU de países seleccionados en relación con el promedio de ALC y el promedio de la OCDE, 2018",
+            "publicationDate": "2020-11-20",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/888934202788",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/888933091695",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888933091695",
+            "title": "3.15. Compensación promedio annual de los puestos de secretaría en el gobierno central en relación con el PIB per cápita",
+            "publicationDate": "2014-08-13",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/888933091695",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.33064/51crscsh4338",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.33064/51crscsh4338",
+            "title": "Relación entre la procrastinación y el uso de dispositivos de compromiso con el rendimiento en tareas escolares en estudiantes de educación superior",
+            "publicationDate": "2024-07-01",
+            "workType": "journal-article",
+            "authors": [
+              "Francisco Fabián Mora Moreno",
+              "Francisco Augusto Laca Arocena",
+              "Fredi Everardo Correa Romero",
+              "Rodrigo Carranza Jasso",
+              "Zayra Elizabeth Saldaña Hernández"
+            ],
+            "source": "Caleidoscopio - Revista Semestral de Ciencias Sociales y Humanidades",
+            "abstract": "El objetivo de este estudio fue predecir el rendimiento en tareas escolares en estudiantes de educación superior a través del nivel de procrastinación y la adopción de dispositivos de compromiso. Se empleó un método de corte cuantitativo, alcance predictivo, diseño cuasiexperimental de tipo factorial de 2x3 y PxE. La muestra por estratificación quedó conformada por 113 personas (76 mujeres, 33 hombres) de edades entre los 17 y 25 años; se dividió en seis grupos: dos niveles de procrastinación (Cuestionario Melbourne de Toma de Decisiones) por tres condiciones de dispositivos de compromiso (internos, externos y ausentes). Los datos fueron tomados del rendimiento en tareas escolares. Se cubrieron las consideraciones éticas para el tratamiento de la información. Se realizaron análisis de la varianza para un único factor y post hoc. En los resultados fue relevante la relación entre rendimiento en las tareas y el uso de dispositivos de compromiso. No se encontró significancia en el factor de procrastinación, por lo que no se pudo establecer una predicción del fracaso escolar. Los resultados sugieren investigar la relación entre las variables rendimiento en las tareas escolares y uso de ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.33064/51crscsh4338",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/888934234556",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888934234556",
+            "title": "Gráfico 1.17. Estructuras tributarias en los países de ALC mediante el aumento del nivel de disparidad con el promedio ALC, 2019",
+            "publicationDate": "2021-03-31",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/888934234556",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.37811/cl_w761",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.37811/cl_w761",
+            "title": "Incidencia Del Uso De Herramientas Virtuales En El Nivel De Cumplimiento De Tareas Científicas En El Bachillerato",
+            "publicationDate": "2021-07-01",
+            "workType": "book",
+            "authors": [
+              "Mariela Palma Valverde"
+            ],
+            "source": null,
+            "abstract": "Esta tesis de investigación detalla todo el trabajo referente a la incidencia del uso de herramientas virtuales en el nivel de cumplimiento de tareas científicas en el bachillerato. Esta indagación duro 5 meses y se llevó a cabo con la ayuda de toda la comunidad educativa de la institución que fue objeto de estudio; entre ellos están los docentes y estudiantes del Bachillerato General Unificado de Unidad Educativa Dr. Luis Célleri Avilés del cantón La Libertad en la provincia de Santa Elena, que corresponde a 1008 estudiantes y a 45 docentes. El problema que estuvo en discusión era el bajo nivel de cumplimiento de las tareas científicas en el bachillerato. Este inconveniente se esperaba solucionar a través de la interacción entre docente – estudiante mediante una plataforma virtual que tiene ventajas de promover a realizar los trabajos autónomos con la ayuda de recursos didácticos. Se obtuvo información mediante una indagación bibliográfica de los tipos de métodos y estrategias pedagógicas que se necesitaba para que los estudiantes cumplan con las tareas extra clase con la ayuda de la tecnología, y de esa manera mejorar su rendimiento académico, con toda esta información fue posibl",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.37811/cl_w761",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Los módulos SA, DR y la interacción sparse-dense contribuyen individualmente al rendimiento del sistema.",
+        "searchedAt": "2026-12-08T17:59:39.724Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.18800/psico.199601.002",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18800/psico.199601.002",
+            "title": "Características familiares de los hogares pobres que contribuyen al bajo rendimiento o al fracaso escolar de los niños",
+            "publicationDate": "1969-12-31",
+            "workType": "journal-article",
+            "authors": [
+              "Gladys Jadue"
+            ],
+            "source": "Revista de Psicología",
+            "abstract": "El artículo trata sobre las características más evidentes en hogares de nivel socioeconómico bajo, que afectan tanto el desarrollo cognitivo y psicosocial de los niños, como su desempeño escolar. Se sugiere que para mejorar las oportunidades de lograr un mejor desempeño escolar, las madres deberán ser entrenadas en estrategias y prácticas que apoyen el proceso de enseñanza/aprendizaje de sus niños.",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.18800/psico.199601.002",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.17707",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.17707",
+            "title": "Análisis de los proteomas y glicoproteomas del tegumento y de los productos de excreción-secreción de \"Schistosoma bovis\". Estudio de la interacción del parásito con el sistema fibrinolítico del hospedador",
+            "publicationDate": "2019-07-24",
+            "workType": "dissertation",
+            "authors": [
+              "Alicia Ramajo Hernández"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.17707",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv1k03m23.8",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv1k03m23.8",
+            "title": "LA FATIGA Y LA RECUPERACIÓN EN EL SISTEMA DE PREPARACIÓN DE LOS DEPORTISTAS",
+            "publicationDate": "2015-09-11",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Preparación de los deportistas de alto rendimiento - Teoría y metodología - Libro 2. BASES GENERALES DEL SISTEMA DE PREPARACIÓN DE LOS DEPORTISTAS.",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv1k03m23.8",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35869/11093/686",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35869/11093/686",
+            "title": "Efectos diferenciales del ambiente y de la interacción en el aula en rendimiento escolar",
+            "publicationDate": "2026-04-30",
+            "workType": "dissertation",
+            "authors": [
+              "Maria Clara Araújo Alves"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35869/11093/686",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.17533/udea.iatreia.3628",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.17533/udea.iatreia.3628",
+            "title": "Conceptos básicos sobre la interacción del sistema inmune y los hongos causales de micosis sistémicas",
+            "publicationDate": "1997-04-25",
+            "workType": "journal-article",
+            "authors": [
+              "Mary I. Gil Bustamante"
+            ],
+            "source": "Iatreia",
+            "abstract": "El curso de las infecciones micóticas lo determina principalmente la interacción del agente con los diferentes mecanismos de defensa naturales y específicos del hospedero. Las defensas naturales pueden ser físicas, químicas y celulares. Los factores que predisponen a la invasión micótica se reconocen tanto en los hongos como en el hospedero y les corresponde enfrentar la primera línea de defensa; de ello resulta que se establezca o no el proceso infeccioso; en algunas ocasiones esta primera respuesta es suficiente para limitar la infección pero existen hongos cuyo poder patógeno activa la producción de sustancias que dañan los tejidos o de componentes que inhiben las funciones de la fagocitosis, por lo cual el sistema inmune cuenta con una segunda línea de defensa: La inmunidad mediada por células. En la actualidad los estudios experimentales de la respuesta inmune a la infección micótica utilizan las citoquinas como herramienta para el diagnóstico y control de algunas micosis por considerarlas como las principales sustancias reguladoras del proceso inmune.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.17533/udea.iatreia.3628",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "b7c11d96b79e7e1881c9",
+    "slug": "analisis-de-nomi-mem-un-modelo-de-autoorganizacion-de-memoria-inspirado",
+    "title": "Análisis de Nomi-Mem: Un modelo de autoorganización de memoria inspirado en la neurobiología para agentes de LLM",
+    "excerpt": "El estudio propone un marco de memoria dispersa-densa que emula la interacción entre el hipocampo y la neocorteza para mejorar la recuperación de información en modelos de lenguaje.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-09T03:36:46.891Z",
+    "tags": [
+      "humanidad",
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Arquitectura de memoria inspirada en el cerebro",
+        "paragraphs": [
+          "El trabajo identifica una limitación en los métodos actuales de memoria para agentes de LLM, donde la organización asociativa y la recuperación de evidencia detallada suelen estar desacopladas. Para mitigar esto, Nomi-Mem propone una estructura de autoorganización basada en la interacción hipocampo-neocórtex. El sistema utiliza un Sparse Attractor (SA) para realizar una indexación asociativa sobre cuencos temáticos, mientras que una Dense Representation (DR) se encarga de la consolidación de fragmentos de memoria con mayor granularidad."
+        ]
+      },
+      {
+        "heading": "Mecanismo de interacción bidireccional",
+        "paragraphs": [
+          "La propuesta técnica se fundamenta en un ciclo de interacción cerrado que busca emular procesos biológicos. Este proceso incluye una activación de disperso a denso (sparse-to-dense) y una calibración de denso a disperso (dense-to-sparse). Según el autor, este bucle permite que la organización de la memoria sea dinámica, permitiendo que la información pase de una indexación temática general a una representación detallada y viceversa, optimizando así la estructura del banco de memoria del agente."
+        ]
+      },
+      {
+        "heading": "Evaluación de rendimiento y métricas",
+        "paragraphs": [
+          "El desempeño de Nomi-Mem fue evaluado mediante experimentos en los conjuntos de datos LongMemEval, 2WikiMultiHopQA y MuSiQue. Los resultados reportados indican que el modelo alcanza el mejor valor de R@5 en estos tres benchmarks. Asimismo, se menciona que el sistema logra el mejor rendimiento promedio en tareas de respuesta a preguntas (QA) al utilizar GPT-4.1-mini. El estudio incluye análisis de ablación para determinar la contribución individual de los módulos SA, DR y de la interacción entre ambos."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "Nomi-Mem presenta un enfoque novedoso al intentar cerrar la brecha entre la organización temática y la recuperación detallada mediante un modelo inspirado en la neurociencia. Si bien los resultados en benchmarks específicos muestran una mejora en la precisión de recuperación y en tareas de QA, el estudio se centra en la eficacia de su arquitectura de interacción bidireccional como solución al problema del acceso asociativo en interacciones extendidas."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+        "url": "https://arxiv.org/abs/2612.06375"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

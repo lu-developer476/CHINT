@@ -1,0 +1,657 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "7da526aeedea492ff336",
+  "createdAt": "2026-12-09T03:36:44.818Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.06379",
+    "publishedAt": "2026-12-07T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Los autores proponen un marco de cuatro niveles composicionales para la interpretabilidad de modelos de aprendizaje automático: Reconocimiento, Comportamiento, Decisión y Predicción. El modelo establece que cada nivel proporciona el vocabulario explicativo para el siguiente. Mientras que las herramientas actuales se centran en el Reconocimiento y la recuperación de hechos, los niveles de Decisión y Predicción presentan mayores desafíos para especificar elecciones o pronósticos óptimos. El estudio utiliza cuatro arquitecturas de pesos abiertos (incluyendo MoE y atención lineal híbrida) para validar este marco relacional y abordar la objeción de que la predicción es la base de todo el proceso.",
+    "research_questions": [
+      "¿Cómo pueden los cuatro niveles de inteligencia (Reconocimiento, Comportamiento, Decisión y Predicción) servir como un marco composicional para la interpretabilidad?",
+      "¿De qué manera cada nivel proporciona el vocabulario explicativo necesario para el nivel subsiguiente?",
+      "¿Cómo se comportan las arquitecturas de frontera (MoE y atención lineal híbrida) bajo este marco de cuatro niveles?"
+    ],
+    "claims_to_verify": [
+      "La interpretabilidad actual se limita principalmente a los niveles de Reconocimiento y recuperación factual.",
+      "El nivel de Predicción permite entender cómo evolucionarían los eventos si el agente tomara una decisión diferente.",
+      "Existe una convergencia gradual entre sistemas a través de los cuatro niveles propuestos.",
+      "La predicción de siguiente token y la extrapolación probabilística pueden operar en cualquiera de los cuatro niveles."
+    ],
+    "limitations": [
+      "El extracto no detalla los resultados específicos de los cuatro estudios controlados mencionados.",
+      "No se especifica la metodología exacta para evaluar los niveles de Decisión y Predicción.",
+      "La evidencia sobre la 'convergencia gradual entre sistemas' no está desarrollada en el resumen."
+    ],
+    "suggested_angle": "Evaluación de un nuevo marco jerárquico para superar las limitaciones de la interpretabilidad actual centrada en el reconocimiento.",
+    "confidence": "medium"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-08T18:01:36.617Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "La interpretabilidad actual se limita principalmente a los niveles de Reconocimiento y recuperación factual.",
+        "searchedAt": "2026-12-08T18:00:05.029Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7168275154",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7168275154",
+            "doi": "https://doi.org/10.35537/10915/196878",
+            "title": "Interpretabilidad y explicabilidad en el procesamiento de lenguaje natural aplicado a salud mental",
+            "publicationDate": "2026-06-23",
+            "workType": "dissertation",
+            "authors": [
+              "Lautaro Borrovinsky"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "Los avances recientes en el Procesamiento de Lenguaje Natural (PLN) han permitido desarrollar modelos altamente efectivos para el análisis de textos en dominios sensibles, como la salud mental. Sin embargo, estos modelos suelen presentar altos niveles de opacidad, lo que dificulta comprender y justificar sus decisiones. En este contexto, la interpretabilidad y la explicabilidad se vuelven aspectos centrales para garantizar confianza, transparencia y un uso responsable de estas tecnologías. A pesar de la creciente literatura en el área, hasta donde alcanza nuestro conocimiento, no se ha identificado un análisis sistemático que organice los enfoques de interpretabilidad según los distintos paradigmas del PLN. El objetivo de esta tesis es analizar y comparar técnicas de interpretabilidad y explicabilidad en modelos de Aprendizaje Automático (AA) aplicados a la salud mental, organizándolas según tres paradigmas fundamenta- les del PLN —ingeniería de características, ingeniería de arquitecturas e ingeniería de objetivos—, y evaluar el equilibrio entre efectividad predictiva y transparencia en una tarea concreta de detección de estrés. Esta sistematización constituye un marco conceptual ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/196878",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7135823759",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7135823759",
+            "doi": null,
+            "title": "El impacto de los agentes de inteligencia artificial en las organizaciones industriales: transformación de procesos, toma de decisiones y desafíos emergentes",
+            "publicationDate": "2026-01-29",
+            "workType": "dissertation",
+            "authors": [
+              "Joel Rodríguez Díaz"
+            ],
+            "source": "UPCommons institutional repository (Universitat Politècnica de Catalunya)",
+            "abstract": "Este Trabajo de Fin de Grado analiza el uso de la inteligencia artificial generativa, y en particular de la IA agéntica (agentic AI), para mejorar el acceso y la transmisión del conocimiento técnico en un contexto organizativo. Con ese propósito, se diseña y evalúa un prototipo de copiloto orientado a apoyar a perfiles junior y nuevas incorporaciones en la consulta y aplicación de procedimientos, guías operativas, troubleshooting y criterios de escalado. La metodología combina una revisión del estado del arte sobre copilotos, agentes y recuperación aumentada por generación (RAG), con el desarrollo de un caso práctico implementado en Microsoft Copilot Studio e integrado en Teams. La base de conocimiento se organiza en SharePoint mediante una estructura documental gobernada (taxonomía por tipologías, metadatos DocType/Owner/ReviewDate y un archivo histórico 99_Archive), complementada con políticas de comportamiento del agente (prioridad de evidencia interna, regla de idioma, trazabilidad mediante “Source note” y mecanismos de prudencia ante ausencia de información). El prototipo se valida mediante escenarios representativos y pruebas controladas, valorando la accionabilidad de las re",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7135823759",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7132313999",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7132313999",
+            "doi": null,
+            "title": "Aplicación de Grandes Modelos de Lenguaje en el Análisis de Redes Sociales para el Sector Empresarial: Implicaciones en el Proceso de la Compra y la Moderación de Contenidos Conflictivos",
+            "publicationDate": "2025-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Álvaro Carrasco-Aguilar"
+            ],
+            "source": "RIUCAM",
+            "abstract": "La tesis se sitúa en el contexto del creciente volumen e influencia de los contenidos generados por usuarios en redes sociales y plataformas digitales, un fenómeno que presenta tanto oportunidades como desafíos para el sector empresarial. Reconoce la necesidad de herramientas avanzadas para procesar y comprender esta ingente cantidad de datos textuales, no solo para entender las dinámicas del mercado y las percepciones de los consumidores, sino también para gestionar eficazmente la reputación online y moderar contenidos potencialmente dañinos. Si bien la Ciencia Social Computacional ha ofrecido métodos para este fin, la emergencia de los Grandes Modelos de Lenguaje (GML) representa un salto cualitativo, ofreciendo capacidades sin precedentes para analizar el lenguaje natural a gran escala. Sin embargo, su aplicación práctica y ética en escenarios empresariales específicos requiere una investigación detallada. El objetivo global de esta investigación fue analizar el potencial real de los GML en el procesamiento y comprensión de estos contenidos sociales generados en el contexto empresarial. Para ello, se propuso desarrollar modelos específicos orientados a dos áreas críticas: primer",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7132313999",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7223067333",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7223067333",
+            "doi": "https://doi.org/10.63535/07957549",
+            "title": "PENSAMIENTO CRÍTICO ANTE LA DESINFORMACIÓN Y LOS CONTENIDOS GENERADOS POR IA",
+            "publicationDate": "2026-10-21",
+            "workType": "book",
+            "authors": [
+              "Diana Irene Pineda Macas",
+              "Anabelsis Moreno",
+              "Nelson Patrick Antonio López Mesia",
+              "Iris Josefina González Gómez",
+              "Damaris Carolina Morales Luna",
+              "Jeannette Solayda Torres Guerrón",
+              "Janeth Rosario Merizalde Campoverde",
+              "Nanci Patricia Pérez Rosero"
+            ],
+            "source": null,
+            "abstract": "Esta obra analiza cómo la inteligencia artificial generativa y la mediación algorítmica han transformado la desinformación, pasando de la distorsión de los hechos a la simulación sintética de la realidad. Examina los mecanismos psicológicos y neurocognitivos que explican la credulidad, como los sesgos de confirmación, el secuestro emocional en redes sociales y el efecto de la verdad ilusoria. Presenta herramientas prácticas de pensamiento crítico: evaluación de fuentes, lectura lateral, detección de falacias en discursos generados por IA y auditoría de las respuestas algorítmicas. Aborda también la ética, la gobernanza de la IA, la educación del futuro y la defensa del diálogo democrático. Propone una alfabetización mediática entendida como resistencia cognitiva y ciudadanía activa, sin caer en el rechazo de la tecnología.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.63535/07957549",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7159747627",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7159747627",
+            "doi": null,
+            "title": "Implementación de un chatbot inteligente basado en técnicas de generación aumentada por recuperación (RAG) para personal de enfermería en el ámbito hospitalario",
+            "publicationDate": "2025-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Silvia Serón Casabona",
+              "Eduardo Lleida Solano",
+              "Marta Charlos Bernardos"
+            ],
+            "source": "Zaguan (University of Zaragoza Repository)",
+            "abstract": "Este proyecto se ha realizado en colaboración con el departamento de Formación Continuada Sector III del Hospital Clínico Universitario Lozano Blesa. Este proyecto busca mejorar la atención al paciente sanitario a través de la transformación del flujo de acceso a la información para los profesionales sanitarios. Se persigue optimizar y simplificar la consulta de información, a la vez que la satisfacción de los profesionales aumenta al obtener respuestas precisas y relevantes. En esa precisión radica el desafío de este proyecto, dado que la respuesta siempre debe generarse únicamente con la información oficial proporcionada del Hospital Clínico. Para abordar el reto se plantea la implementación de un Chatbot basado en arquitectura RAG y Modelos de Lenguaje Grande (LLM) locales, asegurando de esta manera la confidencialidad de los datos tratados. La implementación de este sistema gira en torno a cuatro líneas principales: Preparación de Base de Conocimiento, Sistema de Búsqueda y Recuperación, Aumento y Generación. El personal sanitario del Hospital Clínico proporcionará tanto la información con la que constituir la base de conocimiento como la batería de preguntas con la que se eval",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7159747627",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "crossref:10.1016/s0899-9007(96)90698-x",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/s0899-9007(96)90698-x",
+            "title": "Disminución de los niveles de ceruloplasmina durante la recuperación de grandes quemadu",
+            "publicationDate": "1996-02",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Nutrition",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/s0899-9007(96)90698-x",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.51987/evidencia.v2i3.4866",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.51987/evidencia.v2i3.4866",
+            "title": "Los niveles elevados de estrógenos y testosterona se asociaron a mayor riesgo de cáncer de mama.",
+            "publicationDate": "1999-07-01",
+            "workType": "journal-article",
+            "authors": [
+              "Roberto Bitton"
+            ],
+            "source": "Evidencia, actualizacion en la práctica ambulatoria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.51987/evidencia.v2i3.4866",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24310/contrastescontrastes.v0i0.1380",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24310/contrastescontrastes.v0i0.1380",
+            "title": "Bashô y la estética del caminar: Por la recuperación del espacio, el reconocimiento de los lugares y el seguimiento de los caminos del universo",
+            "publicationDate": "1970-01-01",
+            "workType": "journal-article",
+            "authors": [
+              "Thomás Heyd"
+            ],
+            "source": "Contrastes. Revista Internacional de Filosofía",
+            "abstract": ".",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24310/contrastescontrastes.v0i0.1380",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.17227/ppdq.2019.num59.11325",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.17227/ppdq.2019.num59.11325",
+            "title": "Representaciones científicas en la enseñanza de la química: un reconocimiento de los niveles representacionales de la materia",
+            "publicationDate": "2020-02-02",
+            "workType": "journal-article",
+            "authors": [
+              "Yolima Ivonne Gómez Mora",
+              "Milba Dayaliz Ballesteros Vásquez",
+              "Quira Alejandra Sanabria Rojas"
+            ],
+            "source": "P.P.D.Q. Boletín",
+            "abstract": "El presente trabajo se centra en la caracterización de niveles de representación científica de los estudiantes de séptimo, octavo y décimo del Instituto Pedagógico Nacional. Dichos niveles se rastrearon por medio de la implementación de una secuencia de actividades propuestas en la clase de Biología y Química respectivamente, asociados a conceptos sobre las sustancias, sus propiedades y las reacciones químicas. Los resultados se examinan a través del empleo de tres categorías de análisis referidos a los niveles de representación macroscópico, microscópico y simbólico. Esta evaluación se hizo en función de la comprensión y uso discursivo de términos sobre la discontinuidad de la materia, representaciones gráficas, matemáticas y verbales, entre otros. Se destaca que los grupos analizados hacen un uso del discurso con una función principal: comunicar sus ideas, aunque en la medida que deje de ser un análisis consciente, difícilmente el estudiante comprende por qué en química el cambio de las sustancias requiere de más de un tipo de representación. Por lo tanto, en consonancia con el objetivo general del proyecto, es válido afirmar que los estudiantes en las clases de ciencias usan y r",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.17227/ppdq.2019.num59.11325",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv10rr92x.16",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv10rr92x.16",
+            "title": "LAS DESIGUALDADES ENTRE HISTORIA E HISTORIOGRAFÍA Y LA RECUPERACIÓN DE LOS TERRITORIOS DEL HISTORIADOR",
+            "publicationDate": "2016-01-01",
+            "workType": "book-chapter",
+            "authors": [
+              "Eduardo Cavieres Figueroa"
+            ],
+            "source": "El reconocimiento de las diferencias",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv10rr92x.16",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El nivel de Predicción permite entender cómo evolucionarían los eventos si el agente tomara una decisión diferente.",
+        "searchedAt": "2026-12-08T18:00:15.848Z",
+        "resultCount": 8,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 3
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7128295861",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7128295861",
+            "doi": "https://doi.org/10.14201/gredos.169578",
+            "title": "Dinámicas culturales y adaptación tecnológica: Implicaciones de la IA en la educación de las comunidades de los Altos Chiapas",
+            "publicationDate": "2025-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Victor del Carmen Avendaño Porras"
+            ],
+            "source": "Gredos (University of Salamanca)",
+            "abstract": "[EN] The integration of Artificial Intelligence (AI) in education presents global transformations, but its implications in specific sociocultural contexts, such as the indigenous communities of the Highlands of Chiapas, are complex and understudied; there is a tension between AI’s potential to improve education and the risks of exacerbating inequalities and eroding local culture. This research aimed to understand, from an anthropological perspective, the cultural dynamics and technological adaptation resulting from the integration of AI in the Colegios de Bachilleres (COBACH) of the Highlands of Chiapas, analyzing its sociocultural implications in upper sec-ondary education and the factors that influence the perceptions and attitudes of educational stakeholders. A mixed methodological design with a qualitative predominance was employed, based on a constructivist-interpretive and ethnographic paradigm; the study covered 17 COBACH campuses in the Tsotsil-Tseltal Highlands region, with an in-depth study in 6 of them selected randomly; 85 educational stakeholders participated — administrators, teachers, students, and parents —; surveys, semi-structured interviews, focus groups, and par",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.169578",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2788233923",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2788233923",
+            "doi": "https://doi.org/10.35376/10324/28661",
+            "title": "Características clínico-epidemiológicas de la uropatía obstructiva en un hospital terciario: factores de riesgo asociados a la sepsis grave",
+            "publicationDate": "2017-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "María Bedate Núñez"
+            ],
+            "source": "UVaDOC UVaDOC University of Valladolid Documentary Repository (University of Valladolid)",
+            "abstract": "Actualmente los estudios sobre la sepsis están focalizados en la búsqueda de biomarcadores diagnósticos y pronósticos, cuya medición permita una identificación precoz para implantar un tratamiento más efectivo y mejorar así el pronóstico vital. Sin embargo, hoy en día no existe ningún biomarcador que haya demostrado ni la especificidad ni la sensibilidad suficiente para pronosticar la probabilidad de sufrir una sepsis ni la mortalidad de la misma. Es lógico por tanto pensar, en la necesidad de identificar aquellos pacientes con UO que presentan un mayor riesgo de desarrollar sepsis grave, para realizar un tratamiento rápido y efectivo que mejore los resultados y disminuya los costes. Por ello, tiene especial interés el conocimiento de los mecanismos bioquímicos y fisiológicos, así como la monitorización del paciente con UO para diagnosticar de manera anticipada aquellos pacientes que no evolucionan de manera favorable, con la finalidad de realizar un diagnóstico precoz que permita la instauración de medidas terapeúticas de forma rápida y eficaz para conseguir una resolución lo más efectiva y eficiente, disminuyendo así la morbimortalidad tanto a corto como a largo plazo, y disminui",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.35376/10324/28661",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W241406373",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W241406373",
+            "doi": null,
+            "title": "IWA (Ideal Workspace Agent)",
+            "publicationDate": "2006-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Paula Fernández",
+              "Valeria Amendola"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "Como resultado del estudio del comportamiento de los grupos de trabajo, surgió la idea de construir una herramienta colaborativa que permita a un grupo de personas que desarrollan las mismas tareas, configurar conjunta y evolutivamente sus entornos de trabajo. A esta herramienta la llamamos Ideal Workspace Agent (IWA). La idea es, por medio de la asociación de recursos a roles e identidades, obtener de manera colaborativa un ambiente de trabajo “ideal”, adaptable y configurado de acuerdo a las actividades que desempeña cada usuario dentro de un grupo; utilizando como medio principal la discusión o negociación. Detallando un poco mas la propuesta, lo que planteamos es que cada una de las personas tenga asociada la configuración del entorno de trabajo correspondiente a su identidad y a la del o los roles que esté desempeñando. A medida que estas progresan en sus tareas, les podría surgir la necesidad de utilizar nuevas y distintas herramientas. Ante estas situaciones, los usuarios que estén desempeñando un mismo rol, debatirían sobre la incorporación o no de la o las herramientas a la configuración de trabajo en cuestión. De esta forma, las configuraciones de trabajo evolucionarían d",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W241406373",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "crossref:10.63207/tefros.v23n2.a4",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.63207/tefros.v23n2.a4",
+            "title": "Desarchivos indígenas. De cómo el recorrido centenario de una carta nos permite indagar las relaciones de poder mapuche-estado pos-genocidio",
+            "publicationDate": "2025-12-06",
+            "workType": "journal-article",
+            "authors": [
+              "Pilar Pérez"
+            ],
+            "source": "Revista TEFROS",
+            "abstract": "Este artículo recupera el recorrido burocrático de una carta centenaria desde el momento de su producción, pasando por su archivamiento y, finalmente, su desarchivo con el fin de formar parte de la recopilación documental de la comunidad de Aldea Epulef, en Chubut. La carta fue escrita por Mariano Epulef (h), referente mapuche de comienzos del siglo XX, bajo la urgencia apremiante de la violencia policial. A partir de la trayectoria de la carta, este texto indaga en problemas teóricos, ligados a las relaciones de poder que se establecen en la creación de archivos y a la producción de silencios relacionados a estas. En segundo lugar, define un recorrido metodológico de trabajo en archivos con y sobre indígenas indicando niveles de atención para dimensionar la agencia en el contexto de relaciones asimétricas. Finalmente, explora las múltiples posibilidades que el desarchivo trae para la comunidad que conoce esta carta cien años después, así como para repensar el lugar de los archivos en procesos políticos. Video breve de la autora: https://youtu.be/6qjU_LLIuUM",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.63207/tefros.v23n2.a4",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.30827/revpaz.v14i1.18452",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.30827/revpaz.v14i1.18452",
+            "title": "Una forma diferente de entender el siglo XX europeo",
+            "publicationDate": "2021-08-16",
+            "workType": "journal-article",
+            "authors": [
+              "José Carvajal Martínez"
+            ],
+            "source": "Revista de Paz y Conflictos",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.30827/revpaz.v14i1.18452",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.6ahjnndvp",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.6ahjnndvp",
+            "title": "Cómo sacar el máximo partido de los eventos virtuales",
+            "publicationDate": "2020-12-28",
+            "workType": "posted-content",
+            "authors": [
+              "Elena Boira",
+              "Eglée Fernández"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.6ahjnndvp",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31819/9783865279064-016",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31819/9783865279064-016",
+            "title": "15. PARA ENTENDER EL PORTUGUÉS: UNA PERSPECTIVA PENINSULAR DIFERENTE",
+            "publicationDate": "2009-12-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La lengua común en la España plurilingüe",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31819/9783865279064-016",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24215/18524907e083",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24215/18524907e083",
+            "title": "¿Cómo se hacen adultos los jóvenes en Uruguay?",
+            "publicationDate": "2024-06-12",
+            "workType": "journal-article",
+            "authors": [
+              "Diego Amarilla"
+            ],
+            "source": "Revista Argentina de Estudios de Juventud",
+            "abstract": "A partir de un análisis cuantitativo de la Encuesta Nacional de Adolescencia y Juventud 2018, de la República Oriental del Uruguay, se analizan la intensidad y el calendario que presentan tres eventos de transición a la vida adulta (primer trabajo estable, primera autonomía residencial y tenencia del/la primer/a hijo/a) de acuerdo con los factores sexo y nivel educativo alcanzado en jóvenes de 24 a 30 años de todo el territorio nacional. Se concluye que la transición a la vida adulta puede retardarse en aquellos/as jóvenes de mayor nivel educativo y presentarse en forma prematura en aquellos/as con menor nivel educativo",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24215/18524907e083",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Existe una convergencia gradual entre sistemas a través de los cuatro niveles propuestos.",
+        "searchedAt": "2026-12-08T18:00:31.034Z",
+        "resultCount": 9,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "error",
+            "message": "Europe PMC respondió HTTP 502"
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7148735492",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7148735492",
+            "doi": "https://doi.org/10.70675/8ff8d8ccz2fa1z4cc3za9d9zb5ac92fd3765",
+            "title": "La transición agroecológica y la reconfiguración del territorio a través de los sistemas de garantía participativos : una comparación entre México y Francia",
+            "publicationDate": "2019-11-15",
+            "workType": "dissertation",
+            "authors": [
+              "Antonieta Carolina Reyes Gómez"
+            ],
+            "source": "theses.fr (ABES)",
+            "abstract": "La transition agroécologique et la reconfiguration du territoire à travers les systèmes de garantie participatifs : une comparaison entre le Mexique et la France Aujourd'hui, la consommation d'aliments sains, produits dans le respect de l'environnement, est en augmentation. Les produits bio ont un label émis par des organismes de certification, pour les différencier des produits fabriqués de manière conventionnelle. Parallèlement à cette certification bio, il existe des mécanismes de vérification appelés Systèmes de Garantie Participatifs (SGP). Ces systèmes de vérification s'adressent aux producteurs qui produisent pour l'autoconsommation et pour les marchés locaux, impliquant une collaboration étroite et un engagement entre producteurs et consommateurs. Pour aborder les SGP, nous avons travaillé dans une perspective agroécologique, qui fournit un cadre pour évaluer les systèmes agricoles au travers de critères sociaux, environnementaux et économiques. L’objectif de ce travail est de comprendre en quoi la dynamique de commercialisation local de produits agroécologiques participe à une reconfiguration du territoire dans lequel elle se matérialise. Pour y parvenir, nous avons travai",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.70675/8ff8d8ccz2fa1z4cc3za9d9zb5ac92fd3765",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2590749883",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2590749883",
+            "doi": null,
+            "title": "Redes de política y gobernanza de los sistemas nacionales de innovación: una comparación entre Chile y Colombia",
+            "publicationDate": "2016-01-01",
+            "workType": "book-chapter",
+            "authors": [
+              "Luis Antonio Orozco",
+              "Ronald Cancino",
+              "Mauricio Carvajal García",
+              "Gabriel Moreno",
+              "Jorge Petit-Breuilh",
+              "J. Landa Goñi",
+              "Patrício Padilla",
+              "Andrés Alberto García León"
+            ],
+            "source": "University of Twente Research Information",
+            "abstract": "",
+            "citedByCount": 6,
+            "url": "https://openalex.org/W2590749883",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W133127641",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W133127641",
+            "doi": null,
+            "title": "Integración y convergencia de los tipos de interés",
+            "publicationDate": "1999-12-31",
+            "workType": "article",
+            "authors": [
+              "Arielle Beyaert",
+              "María Martínez",
+              "José García Solanes"
+            ],
+            "source": "ICE Revista de Economía",
+            "abstract": "IntroducciónEn los últimos años se ha producido un avance espectacular en la apertura e integración de los mercados financieros de los países occidentales. El presente trabajo se propone analizar el grado de integración financiera al que se ha llegado en las dos áreas económicas que constituyen Francia, Italia, España y Alemania, por un lado, y el conjunto de estos países y Estados Unidos, por otro. Nuestra metodología consiste en estudiar la convergencia de los tipos de interés nominales a tres meses de los mercados interbancarios de estos países. Consideramos que ese escenario es ideal para contrastar esta clase de interrelaciones, por tratarse de mercados ágiles, transparentes y profundos, en los que, además, los agentes manejan una información actualizada y se comportan de manera muy racional 1 .Nos proponemos averiguar si los tipos nacionales se acercan, caso por caso, al tipo de interés del país que tomamos como",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W133127641",
+            "primaryField": "Economics, Econometrics and Finance"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2996474480",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2996474480",
+            "doi": null,
+            "title": "posibilidades y limites para una convergencia entre micro y macrocontabilidad",
+            "publicationDate": "2013-01-01",
+            "workType": "article",
+            "authors": [
+              "Sergio Miguel Hauque",
+              "Leila Di Russo"
+            ],
+            "source": "CAPIC REVIEW",
+            "abstract": "The paper analyzes a possible future scenario which achieves a reasonable convergence between existing Micro and Macro accounting. It argues in its favour, specially on the basis of the social and environmental challenges faced nowadays by Accountancy. The authors make a general outline of various pending issues on that way, suggesting a roadmap of the necessary work for their solution. They argue that differences between economists and statisticians working in their “Macroaccounting” world; and accounting researchers constrained in their “Microaccounting” are tending to gradually disappear. This initial findings are obtained from a literature and recent doctrinal work review of micro and macroaccounting sources, while trying to discover the items of our new agenda from a “robinsonian” simulation. They also consider the accounting discipline as a true “mapping” of economic facts: the maps of cartographers seeking to provide useful information to travellers and sailors, just as accounting reports should provide useful information to decision makers at all levels. In this possible future we may have a “Google Maps” of flows and stocks of economic value, from general to particular sco",
+            "citedByCount": 3,
+            "url": "https://openalex.org/W2996474480",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1484823554",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1484823554",
+            "doi": null,
+            "title": "Eficacia de cuatro sistemas de capacitación sobre el Desempeño Laboral de empleados de una empresa de servicios telefónicos",
+            "publicationDate": "2012-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Montes Gallo",
+              "Luís Guillermo"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "--- The present research was oriented to demonstrate if the different learning systems, presential as well as non-presential (virtual, video-conference, and audio-conference), determine differences related to the performance of a group of customer service employees in the Telephone Company. According to this matter, a study of “descriptive comparison” with a statistics design of “average comparison” was established. The sample size was of 200 persons (20% of the total universe). The type of sample chosen was the simple random sampling. The learning strategies – presential learning as well as non-presential learning - were applied through units by the Human Resources Department. The performance evaluation system was also developed and applied by the Human Resources Department. Parametric Statistics were used to support the hypothesis, because the measurements (permutations) were scaled in established intervals (numerical permutations). That includes the use of analysis of the variance (ANOVA), since four groups were considered for the present study. A field study was performed and demonstrated that the four teaching systems offer highly different outcomes. The “presential” system wa",
+            "citedByCount": 14,
+            "url": "https://openalex.org/W1484823554",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "crossref:10.35537/10915/187211",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/187211",
+            "title": "Relación entre los niveles de hormona paratiroidea y el síndrome metabólico en personas adultas con moderado riesgo cardiovascular de cuatro ciudades de América Latina",
+            "publicationDate": "2025-11-12",
+            "workType": "dissertation",
+            "authors": [
+              "Natalia Matamoros"
+            ],
+            "source": null,
+            "abstract": "Introducción: Las complicaciones metabólicas y cardiovasculares derivadas de las alteraciones en la homeostasis de la Parathormona (PTH), podrían compartir mecanismos patogénicos comunes con las características y componentes del Síndrome Metabólico (SM). Este síndrome se asocia a un mayor riesgo de desarrollar enfermedades cardiovasculares (ECV) y diabetes mellitus tipo 2 (DM2), las cuales se encuentran entre las principales causas de muerte y discapacidad en el mundo. Objetivo: Estudiar la relación entre los niveles de PTH y el SM en personas adultas con moderado riesgo cardiovascular de cuatro ciudades de América Latina. Materiales y métodos: Estudio observacional analítico de corte transversal, retrospectivo. Se incluyeron datos (línea de base) de individuos participantes del estudio Centro de Excelencia en Salud Cardiovascular para América del Sur (CESCAS) con moderado riesgo de ECV. Se consideraron las variables nivel sérico de PTH y la presencia de SM y sus componentes (obesidad central (OC), hipertensión arterial (HTA) intolerancia a la glucosa, Hipertrigliceridemia y bajo C- HDL). Se consideró SM, según el criterio propuesto por el Panel de Tratamiento de Adultos III del Pr",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/187211",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15665/esc.v11i2.119",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15665/esc.v11i2.119",
+            "title": "Una Reflexión Metacognitiva de los Tipos de Pensamientos a Través de una Investigación Matemática. Convergencia Vs Divergencia",
+            "publicationDate": "2014-08-04",
+            "workType": "journal-article",
+            "authors": [
+              "Mauro Misael García Pupo"
+            ],
+            "source": "Escenarios",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15665/esc.v11i2.119",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35376/10324/59742",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35376/10324/59742",
+            "title": "Niveles de lengua en Bizancio: una aproximación a las metáfrasis y paráfrasis bizantinas de la Ilíada a través de los diccionarios medievales",
+            "publicationDate": "2023-06-07",
+            "workType": "dissertation",
+            "authors": [
+              "David Pérez Moro"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35376/10324/59742",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24844/em1301.05",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24844/em1301.05",
+            "title": "La noción de convergencia de una serie desde la óptica de los niveles de Van Hiele",
+            "publicationDate": "2001-04-01",
+            "workType": "journal-article",
+            "authors": [
+              "Carlos Mario Jaramillo",
+              "Pedro Pérez Carrera"
+            ],
+            "source": "Educación matemática",
+            "abstract": "",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.24844/em1301.05",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "7da526aeedea492ff336",
+    "slug": "analisis-del-marco-de-cuatro-niveles-para-la-interpretabilidad-en-modelo",
+    "title": "Análisis del marco de cuatro niveles para la interpretabilidad en modelos de aprendizaje automático",
+    "excerpt": "Una propuesta teórica que estructura la inteligencia en niveles composicionales: Reconocimiento, Comportamiento, Decisión y Predicción.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-09T03:36:46.895Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Estructura de los niveles composicionales",
+        "paragraphs": [
+          "El trabajo propone un esquema de cuatro niveles para interpretar la inteligencia de los modelos de aprendizaje automático. El primer nivel, Reconocimiento, se limita a identificar qué es un objeto. El segundo, Comportamiento, especifica las funciones de dicho objeto y las acciones posibles de un agente con él. El tercer nivel, Decisión, implica la selección de una trayectoria entre diversas posibilidades para alcanzar un objetivo determinado. Este enfoque busca establecer un vocabulario explicativo donde cada nivel sirve de base para el siguiente, permitiendo una interpretación más profunda de los procesos internos del modelo."
+        ]
+      },
+      {
+        "heading": "El nivel de predicción y la complejidad contrafactual",
+        "paragraphs": [
+          "El cuarto nivel, denominado Predicción, se distingue de la extrapolación probabilística pasiva al plantear interrogantes sobre cómo evolucionarían los eventos si el agente hubiera tomado una decisión distinta. El autor diferencia este nivel de la predicción de próximo token, la cual puede operar de forma transversal en cualquier nivel del marco. El estudio aborda la objeción teórica de que la predicción es el componente primario, defendiendo en su lugar la naturaleza relacional y jerárquica de este nuevo modelo de interpretación para entender la causalidad y el razonamiento."
+        ]
+      },
+      {
+        "heading": "Limitaciones técnicas y alcance del estudio",
+        "paragraphs": [
+          "La investigación identifica una brecha significativa en las herramientas de interpretabilidad actuales, las cuales se concentran predominantemente en el Reconocimiento y la recuperación de hechos superficiales. El documento señala que, en los niveles de Decisión y Predicción, existe una dificultad técnica para especificar con precisión qué constituye una elección o un pronóstico óptimo. Para validar este marco, se realizaron cuatro estudios controlados utilizando arquitecturas de pesos abiertos, incluyendo modelos de mezcla de expertos (MoE) y de atención lineal híbrida, buscando observar la convergencia entre sistemas."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El marco propuesto ofrece una estructura jerárquica para la interpretabilidad, moviéndose desde la identificación básica hacia la simulación de escenarios contrafactuales. Sin embargo, el trabajo reconoce que la transición hacia niveles superiores de decisión y predicción enfrenta desafíos metodológicos para definir criterios de optimización, lo que limita la eficacia de las herramientas de interpretación actuales frente a modelos de mayor complejidad."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+        "url": "https://arxiv.org/abs/2612.06379"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinSevenDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
