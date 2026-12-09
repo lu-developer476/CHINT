@@ -43,7 +43,10 @@ Los comandos externos de recopilación, investigación y publicación se ejecuta
 ## Documentación
 
 - La categoría Naturaleza cubre biodiversidad, ecología, conservación, ecosistemas y ciencias ambientales.
-- La selección de investigación y borradores equilibra las categorías según publicaciones y propuestas pendientes, sin rebajar los filtros de evidencia.
+- La clasificación prioriza el campo académico y la fuente especializada sobre palabras incidentales del resumen; los candidatos existentes se reclasifican al recopilar.
+- La bandeja limita a 300 candidatos por categoría y libera el desbordamiento reciente para que los feeds puedan recuperarlo en ciclos siguientes.
+- La recopilación usa una ventana móvil de 30 días, con hasta 100 resultados por campo OpenAlex y campos prioritarios de ciencia, biotecnología, humanidad y naturaleza.
+- La selección de investigación, descubrimiento bibliográfico y borradores equilibra las categorías según publicaciones y propuestas pendientes, sin rebajar los filtros de evidencia.
 - [Arquitectura editorial](docs/EDITORIAL-ARCHITECTURE.md)
 - [Protocolo de revisión de evidencia](docs/EVIDENCE-REVIEW.md)
 - [Configuración de Cloudflare Workers AI](docs/CLOUDFLARE-WORKERS-AI.md)
