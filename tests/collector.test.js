@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { normalizeUrl, cleanText, inferCategory, candidateFromRss, candidateFromOpenAlex, reconstructAbstract, scoreCandidate, selectFieldBatch, selectFieldsWithRetries, pruneUnretainedProcessed, pruneFutureCandidates } = require('../scripts/collect-news');
+const { normalizeUrl, cleanText, inferCategory, candidateFromRss, candidateFromOpenAlex, reconstructAbstract, scoreCandidate, selectFieldBatch, selectFieldsWithRetries, pruneUnretainedProcessed, pruneFutureCandidates, includePriorityEditorialFields } = require('../scripts/collect-news');
 
 test('normalizes tracking parameters and URL fragments', () => {
   assert.equal(normalizeUrl('https://Example.org/article?utm_source=newsletter&id=42#section'), 'https://example.org/article?id=42');
@@ -18,6 +18,11 @@ test('assigns categories from multiple subject areas', () => {
   assert.equal(inferCategory('Biodiversity loss and ecosystem conservation'), 'naturaleza');
   assert.equal(inferCategory('Ecological modelling in environmental science', [], 'Environmental Sciences'), 'naturaleza');
   assert.equal(inferCategory('Neural interfaces in rehabilitation', [], 'Medical and Health Sciences'), 'biotecnologia');
+  assert.equal(inferCategory('AI-assisted biodiversity monitoring', [], 'Environmental Science'), 'naturaleza');
+  assert.equal(inferCategory('Machine learning for cancer diagnosis', [], 'Medicine'), 'biotecnologia');
+  assert.equal(inferCategory('AI methods for social policy', [], 'Social Sciences'), 'humanidad');
+  assert.equal(inferCategory('AI for protein structure prediction', [], 'Biochemistry, Genetics and Molecular Biology'), 'biotecnologia');
+  assert.equal(inferCategory('Neural network optimization', [], 'Engineering and Technology'), 'tecnologia');
 });
 test('converts a recent RSS item into a normalized candidate', () => {
   const candidate = candidateFromRss({title:'New AI research',link:'https://example.org/story?utm_source=rss',pubDate:'Fri, 04 Dec 2026 10:00:00 GMT',contentSnippet:'A research summary.'},{id:'test',name:'Test feed',type:'scientific',topics:['ciencia']},new Date('2026-12-04T12:00:00Z'));
@@ -165,4 +170,18 @@ test('uses Agricultural and Biological Sciences when Environmental Science is ab
     { id: 'F2', display_name: 'Agricultural and Biological Sciences' }
   ];
   assert.deepEqual(includePriorityNatureField(fields, [fields[0]]).map(field => field.id), ['F1', 'F2']);
+});
+
+
+test('prioritizes multiple underrepresented OpenAlex fields without duplicates', () => {
+  const fields = [
+    { id: 'F1', display_name: 'Environmental Science' },
+    { id: 'F2', display_name: 'Agricultural and Biological Sciences' },
+    { id: 'F3', display_name: 'Social Sciences' },
+    { id: 'F4', display_name: 'Physical Sciences' },
+    { id: 'F5', display_name: 'Computer Science' }
+  ];
+  const selected = includePriorityEditorialFields(fields, [fields[4]]);
+  assert.deepEqual(selected.map(field => field.id), ['F5', 'F1', 'F2', 'F3', 'F4']);
+  assert.deepEqual(includePriorityEditorialFields(fields, selected).map(field => field.id), selected.map(field => field.id));
 });
