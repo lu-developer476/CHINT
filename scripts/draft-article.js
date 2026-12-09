@@ -245,7 +245,7 @@ function approvedEvidence(candidate) {
 function eligibleEvidence(candidate, now = new Date()) {
   const discovery = candidate?.evidenceDiscovery;
   const publishedAt = candidate?.publishedAt ? new Date(candidate.publishedAt) : null;
-  const maxAge = 7 * 24 * 60 * 60 * 1000;
+  const maxAge = 30 * 24 * 60 * 60 * 1000;
   if (!publishedAt || Number.isNaN(publishedAt.getTime()) ||
       publishedAt.getTime() > now.getTime() ||
       now.getTime() - publishedAt.getTime() > maxAge) return [];
@@ -272,6 +272,11 @@ function eligibleEvidence(candidate, now = new Date()) {
   const primary = primarySourceEvidence(candidate);
   return primary ? [primary] : [];
 }
+function enforceCandidateCategory(draft, candidateCategory) {
+  if (!draft || typeof draft !== 'object' || Array.isArray(draft)) return draft;
+  return CATEGORIES.includes(candidateCategory) ? { ...draft, category: candidateCategory } : draft;
+}
+
 function validateDraft(draft, allowedSourceIds, sourceProviders = new Map(), options = {}) {
   const errors = [];
   if (!draft || typeof draft !== 'object' || Array.isArray(draft)) return ['La respuesta debe ser un objeto JSON.'];
@@ -407,7 +412,7 @@ async function generateDraft(candidate, evidence) {
     const diagnostics = responseDiagnostics(payload, raw);
     console.log('[CHINT draft] Diagnóstico de respuesta Workers AI (sin contenido): ' + JSON.stringify(diagnostics));
     try {
-      draft = parseJsonObject(raw);
+      draft = enforceCandidateCategory(parseJsonObject(raw), candidate.category);
       break;
     } catch (error) {
       parseError = new Error(error.message + ' Diagnóstico: finish_reason=' +
@@ -481,4 +486,4 @@ if (require.main === module) main().catch(error => {
   console.error('[CHINT draft] Error fatal:', error);
   process.exitCode = 1;
 });
-module.exports = { approvedEvidence, eligibleEvidence, validateDraft, extractResponse, responseDiagnostics, parseJsonObject, evidenceId, evidenceProvider, primarySourceEvidence, selectEvidenceForPrompt, applyCitationRepair, hasOnlyCitationErrors, candidateTopicText, isRelevantEvidenceRecord, upsertDraftById };
+module.exports = { approvedEvidence, eligibleEvidence, validateDraft, enforceCandidateCategory, extractResponse, responseDiagnostics, parseJsonObject, evidenceId, evidenceProvider, primarySourceEvidence, selectEvidenceForPrompt, applyCitationRepair, hasOnlyCitationErrors, candidateTopicText, isRelevantEvidenceRecord, upsertDraftById };

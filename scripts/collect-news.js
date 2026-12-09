@@ -6,9 +6,10 @@ const Parser = require('rss-parser');
 const ROOT = path.resolve(__dirname, '..');
 const parser = new Parser({ timeout: 20000 });
 const MAX_INBOX_ITEMS = 1200;
-const LOOKBACK_DAYS = 7;
+const MAX_CANDIDATES_PER_CATEGORY = 300;
+const LOOKBACK_DAYS = Math.max(7, Math.min(30, Number(process.env.CHINT_LOOKBACK_DAYS || 30)));
 const OPENALEX_FIELDS_PER_RUN = Math.max(4, Math.min(8, Number(process.env.CHINT_OPENALEX_FIELDS_PER_RUN || 8)));
-const OPENALEX_RESULTS_PER_FIELD = Math.max(25, Math.min(100, Number(process.env.CHINT_OPENALEX_RESULTS_PER_FIELD || 50)));
+const OPENALEX_RESULTS_PER_FIELD = Math.max(25, Math.min(100, Number(process.env.CHINT_OPENALEX_RESULTS_PER_FIELD || 100)));
 const USER_AGENT = 'CHINT-ResearchCollector/0.2 (+https://github.com/lu-developer476/CHINT)';
 
 function hash(value) {
@@ -48,7 +49,25 @@ function inferCategory(text, fallbackTopics = [], academicContext = '') {
   const normalize = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const value = normalize([text, academicContext].filter(Boolean).join(' '));
   const context = normalize(academicContext);
-  const rules = [
+
+  // A field or a specialist feed is stronger evidence than incidental terms
+  // in an abstract (for example, an ecology paper that mentions an AI model).
+  const categorySlugs = ['inteligencia-artificial', 'ciencia', 'tecnologia', 'biotecnologia', 'humanidad', 'naturaleza', 'futuro'];
+  const explicitCategory = categorySlugs.find(category => context.includes(normalize(category)));
+  if (explicitCategory) return explicitCategory;
+
+  const fieldRules = [
+    ['naturaleza', /environmental science|agricultural and biological sciences|earth and planetary sciences|ecology|forestry|fisheries|plant science|animal science|environmental studies|ecologia|ciencias ambientales/],
+    ['biotecnologia', /biochemistry|genetics|molecular biology|medicine|health sciences|immunology|microbiology|pharmacology|neuroscience|nursing|dentistry|biomedical|veterinary|biochemistry|genetica|medicina|salud|neurociencia/],
+    ['humanidad', /social sciences|arts and humanities|psychology|economics|business|management|law|education|humanities|ciencias sociales|psicologia|economia/],
+    ['inteligencia-artificial', /computer science|artificial intelligence|computational linguistics|ciencias de la computacion/],
+    ['tecnologia', /engineering and technology|materials science|chemical engineering|engineering|energy|telecommunications|ingenieria|ciencia de materiales/],
+    ['futuro', /astronomy|space sciences|planetary science|astrophysics|aerospace|astronomia|ciencia planetaria|astrofisica|aeroespacial/],
+    ['ciencia', /physical sciences|mathematics|chemistry|physics|decision sciences|ciencias fisicas|matematicas|quimica|fisica/]
+  ];
+  for (const [category, pattern] of fieldRules) if (pattern.test(context)) return category;
+
+  const textRules = [
     ['inteligencia-artificial', /\bai\b|artificial intelligence|machine learning|deep learning|neural network|generative ai|large language model|inteligencia artificial|aprendizaje automatico|computer vision|natural language processing/],
     ['naturaleza', /biodivers|ecolog|ecosystem|conservation|wildlife|species diversity|habitat|botan|zoolog|ornitholog|marine biology|oceanograph|forestry|environmental science|climate change|ecologia|ecosistema|conservacion|vida silvestre|biodiversidad|habitat|oceanografia|ciencias ambientales|cambio climatico|agricultur|soil science|plant science|animal science/],
     ['biotecnologia', /biotechnolog|genom|gene editing|crispr|biomechan|prosthe|neuroscien|biomedic|genetic|molecular biology|cell biology|medicine|medical|clinical|health|pharmacolog|biotecnologia|neurociencia|genetica|biologia molecular|biologia celular|medicina|clinica|salud|farmacolog/],
@@ -56,13 +75,9 @@ function inferCategory(text, fallbackTopics = [], academicContext = '') {
     ['futuro', /space|astronom|planetary science|astrophysic|aerospace|quantum|espacio|astronomia|ciencia planetaria|astrofisica|aeroespacial|cuantica/],
     ['tecnologia', /software|hardware|semiconductor|robot|chip|cyber|comput|information systems|telecommunication|engineering|technology|tecnologia|telecomunicacion|ingenieria/]
   ];
-  for (const [category, pattern] of rules) if (pattern.test(value)) return category;
-  if (/ecolog|environment|earth and related|agricultural|forestry|fisheries|veterinary|plant|animal|biological sciences/.test(context)) return 'naturaleza';
-  if (/medical|health|biomedical|life sciences|neuroscience|pharmacology/.test(context)) return 'biotecnologia';
-  if (/social sciences|arts and humanities|psychology|education|law/.test(context)) return 'humanidad';
-  if (/computer science|engineering|materials science/.test(context)) return 'tecnologia';
-  if (/physical sciences|mathematics|chemistry|physics/.test(context)) return 'ciencia';
-  const fallback = (fallbackTopics || []).find(topic => ['inteligencia-artificial','naturaleza','biotecnologia','humanidad','futuro','tecnologia','ciencia'].includes(topic));
+  for (const [category, pattern] of textRules) if (pattern.test(value)) return category;
+
+  const fallback = (fallbackTopics || []).find(topic => categorySlugs.includes(topic));
   return fallback || 'ciencia';
 }
 
@@ -76,7 +91,7 @@ function candidateFromRss(item, source, now = new Date()) {
   return {
     id: hash(url).slice(0, 20), sourceId: source.id, sourceName: source.name, sourceType: source.type,
     title, url, excerpt, authors: cleanText(item.creator || item.author || '', 300), publishedAt,
-    collectedAt: now.toISOString(), category: inferCategory(title + ' ' + excerpt, source.topics),
+    collectedAt: now.toISOString(), category: inferCategory(title + ' ' + excerpt, source.topics, source.primaryCategory || ''),
     suggestedTopics: source.topics || [], status: 'new'
   };
 }
@@ -135,6 +150,49 @@ function pruneUnretainedProcessed(processed, newlyProcessedIds, retainedIds) {
   return processed;
 }
 
+function selectDiverseCandidates(candidates = [], limit = MAX_INBOX_ITEMS, perCategoryLimit = MAX_CANDIDATES_PER_CATEGORY) {
+  const groups = new Map();
+  for (const candidate of candidates || []) {
+    const category = ['inteligencia-artificial', 'ciencia', 'tecnologia', 'biotecnologia', 'humanidad', 'naturaleza', 'futuro'].includes(candidate?.category)
+      ? candidate.category
+      : 'ciencia';
+    if (!groups.has(category)) groups.set(category, []);
+    groups.get(category).push(candidate);
+  }
+  const compare = (a, b) =>
+    (Number(b?.priorityScore) || 0) - (Number(a?.priorityScore) || 0) ||
+    new Date(b?.publishedAt || b?.collectedAt || 0) - new Date(a?.publishedAt || a?.collectedAt || 0);
+  for (const group of groups.values()) group.sort(compare);
+  const categories = ['inteligencia-artificial', 'ciencia', 'tecnologia', 'biotecnologia', 'humanidad', 'naturaleza', 'futuro'];
+  const selected = [];
+  const cap = Math.max(1, perCategoryLimit);
+  const max = Math.max(0, limit);
+  for (let round = 0; selected.length < max && round < cap; round++) {
+    let added = false;
+    for (const category of categories) {
+      const candidate = groups.get(category)?.[round];
+      if (!candidate) continue;
+      selected.push(candidate);
+      added = true;
+      if (selected.length >= max) break;
+    }
+    if (!added) break;
+  }
+  return selected;
+}
+
+function releaseRecentOverflow(processed, retainedIds, now = new Date(), maxAgeDays = LOOKBACK_DAYS) {
+  const cutoff = now.getTime() - maxAgeDays * 86400000;
+  for (const [id, record] of Object.entries(processed || {})) {
+    if (retainedIds.has(id)) continue;
+    const firstSeen = record?.firstSeenAt ? new Date(record.firstSeenAt).getTime() : NaN;
+    // Recent overflow can be re-collected from rolling RSS feeds on the next run.
+    // Older IDs stay processed to avoid repeatedly fetching expired feed entries.
+    if (Number.isFinite(firstSeen) && firstSeen >= cutoff) delete processed[id];
+  }
+  return processed;
+}
+
 function reconstructAbstract(invertedIndex) {
   if (!invertedIndex || typeof invertedIndex !== 'object') return '';
   const words = [];
@@ -185,12 +243,29 @@ function candidateFromOpenAlex(item, field, now = new Date()) {
   };
 }
 
-function includePriorityNatureField(fields, selected) {
-  const priority = (fields || []).find(field => /environmental science/i.test(String(field.display_name || ''))) ||
-    (fields || []).find(field => /agricultural and biological sciences/i.test(String(field.display_name || '')));
-  if (!priority || (selected || []).some(field => field.id === priority.id)) return [...(selected || [])];
-  return [...(selected || []), priority];
+function includePriorityEditorialFields(fields, selected) {
+  const patterns = [
+    /environmental science/i,
+    /agricultural and biological sciences/i,
+    /biochemistry, genetics and molecular biology/i,
+    /social sciences/i,
+    /arts and humanities/i,
+    /physical sciences/i
+  ];
+  const result = [...(selected || [])];
+  const selectedIds = new Set(result.map(field => field.id));
+  for (const pattern of patterns) {
+    const priority = (fields || []).find(field => pattern.test(String(field.display_name || '')));
+    if (priority && !selectedIds.has(priority.id)) {
+      result.push(priority);
+      selectedIds.add(priority.id);
+    }
+  }
+  return result;
 }
+
+// Backwards-compatible name retained for existing tests and callers.
+const includePriorityNatureField = includePriorityEditorialFields;
 
 async function fetchWithRetry(url, options = {}, { attempts = 3, timeoutMs = 30000 } = {}) {
   let lastError;
@@ -261,7 +336,7 @@ async function collectOpenAlex(now = new Date()) {
     OPENALEX_FIELDS_PER_RUN,
     state.openAlex?.pendingRetryFieldIds || []
   );
-  const selected = includePriorityNatureField(fields, rotation.selected);
+  const selected = includePriorityEditorialFields(fields, rotation.selected);
   const results = [];
   const failures = [];
   let fieldsSucceeded = 0;
@@ -316,6 +391,20 @@ async function main() {
   if (cleanedInbox.removedIds.length) {
     console.log('[CHINT collector] Se descartaron ' + cleanedInbox.removedIds.length + ' candidatos con fecha futura o inválida ya guardados en la bandeja.');
   }
+  const sourceById = new Map((config.sources || []).map(source => [source.id, source]));
+  // Reclassify persisted candidates with the corrected field-first taxonomy.
+  // This repairs the existing inbox without deleting candidates or changing approvals.
+  for (const candidate of inbox.candidates) {
+    const source = sourceById.get(candidate.sourceId);
+    const academicContext = candidate.metadata
+      ? [candidate.metadata.domain, candidate.metadata.field, candidate.metadata.subfield].filter(Boolean).join(' ')
+      : (source?.primaryCategory || '');
+    candidate.category = inferCategory(
+      [candidate.title, candidate.excerpt, ...(candidate.metadata?.topics || [])].filter(Boolean).join(' '),
+      source?.topics || candidate.suggestedTopics || [],
+      academicContext
+    );
+  }
   const existing = new Map(inbox.candidates.map(item => [item.id, item]));
   const failures = [];
   let collectedCount = 0;
@@ -358,11 +447,10 @@ async function main() {
     console.error('[CHINT OpenAlex] Error: ' + error.message);
   }
 
-  const candidates = [...existing.values()]
-    .sort((a, b) => (b.priorityScore || 0) - (a.priorityScore || 0) || new Date(b.publishedAt || b.collectedAt) - new Date(a.publishedAt || a.collectedAt))
-    .slice(0, MAX_INBOX_ITEMS);
+  const candidates = selectDiverseCandidates([...existing.values()], MAX_INBOX_ITEMS, MAX_CANDIDATES_PER_CATEGORY);
   const retainedIds = new Set(candidates.map(candidate => candidate.id));
   pruneUnretainedProcessed(state.processed, newlyProcessedIds, retainedIds);
+  releaseRecentOverflow(state.processed, retainedIds, now, LOOKBACK_DAYS);
   state.lastRunAt = now.toISOString();
   state.openAlex = {
     fieldsChecked: openAlexSummary?.fieldsChecked || [],
@@ -392,6 +480,6 @@ if (require.main === module) main().catch(error => {
 });
 
 module.exports = {
-  normalizeUrl, cleanText, inferCategory, candidateFromRss, candidateFromOpenAlex, includePriorityNatureField,
-  reconstructAbstract, scoreCandidate, selectFieldBatch, selectFieldsWithRetries, pruneUnretainedProcessed, pruneFutureCandidates, collectOpenAlex
+  normalizeUrl, cleanText, inferCategory, candidateFromRss, candidateFromOpenAlex, includePriorityNatureField, includePriorityEditorialFields,
+  reconstructAbstract, scoreCandidate, selectFieldBatch, selectFieldsWithRetries, pruneUnretainedProcessed, pruneFutureCandidates, selectDiverseCandidates, releaseRecentOverflow, collectOpenAlex
 };

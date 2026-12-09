@@ -33,7 +33,8 @@ test('eligibleEvidence accepts recent discovery with two independent providers',
 test('eligibleEvidence rejects future-dated and stale candidates', () => {
   assert.equal(eligibleEvidence(candidate({ publishedAt: new Date(Date.now() + 60 * 60 * 1000).toISOString() })).length, 0);
   assert.equal(eligibleEvidence(candidate({ publishedAt: new Date(Date.now() + 2 * 86400000).toISOString() })).length, 0);
-  assert.equal(eligibleEvidence(candidate({ publishedAt: new Date(Date.now() - 9 * 86400000).toISOString() })).length, 0);
+  assert.equal(eligibleEvidence(candidate({ publishedAt: new Date(Date.now() - 31 * 86400000).toISOString() })).length, 0);
+  assert.equal(eligibleEvidence(candidate({ publishedAt: new Date(Date.now() - 9 * 86400000).toISOString() })).length, 2);
 });
 
 test('eligibleEvidence tolerates one failed provider but rejects fewer than two independent providers', () => {
@@ -171,4 +172,12 @@ test('counts pending editorial drafts without counting rejected attempts', () =>
   assert.equal(counts.naturaleza, 1);
   assert.equal(counts.biotecnologia, 1);
   assert.equal(counts.humanidad, 0);
+});
+
+
+test('keeps the source classification instead of allowing the drafting model to relabel the topic', () => {
+  const { enforceCandidateCategory } = require('../scripts/draft-article');
+  const draft = { title: 'AI for forest biodiversity', category: 'inteligencia-artificial' };
+  assert.equal(enforceCandidateCategory(draft, 'naturaleza').category, 'naturaleza');
+  assert.equal(enforceCandidateCategory(draft, 'categoria-invalida').category, 'inteligencia-artificial');
 });

@@ -36,3 +36,21 @@ test('records discovery without claiming a claim is verified', () => {
   assert.equal(result.assessment, 'pending');
   assert.match(result.interpretation, /no demuestra ni refuta/);
 });
+
+
+test('balances evidence discovery across underrepresented categories', () => {
+  const { selectCandidatesForEvidence } = require('../scripts/verify-claims');
+  const candidates = [
+    { id: 'ai-1', category: 'inteligencia-artificial', priorityScore: 100, aiResearch: { research: { claims_to_verify: ['claim'] } } },
+    { id: 'science-1', category: 'ciencia', priorityScore: 50, aiResearch: { research: { claims_to_verify: ['claim'] } } },
+    { id: 'nature-1', category: 'naturaleza', priorityScore: 40, aiResearch: { research: { claims_to_verify: ['claim'] } } },
+    { id: 'humanity-1', category: 'humanidad', priorityScore: 30, aiResearch: { research: { claims_to_verify: ['claim'] } } }
+  ];
+  const articles = [
+    { status: 'published', category: 'inteligencia-artificial' },
+    { status: 'published', category: 'inteligencia-artificial' },
+    { status: 'published', category: 'tecnologia' }
+  ];
+  const selected = selectCandidatesForEvidence(candidates, articles, [], 3);
+  assert.deepEqual(selected.map(item => item.id), ['science-1', 'nature-1', 'humanity-1']);
+});
