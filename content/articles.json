@@ -1732,7 +1732,76 @@
         "editorialScore": 85,
         "approvalMethod": "manual_workflow_dispatch"
       }
+    },
+    {
+      "id": "bad628424a3e23a21405",
+      "slug": "analisis-del-marco-jasco-para-el-control-de-errores-en-el-juicio-de-mode",
+      "title": "Análisis del marco JASCO para el control de errores en el juicio de modelos de lenguaje",
+      "excerpt": "Un nuevo enfoque de bucle cerrado busca mitigar la falta de datos de calibración en entornos en línea mediante cascadas adaptativas y retroalimentación humana.",
+      "category": "inteligencia-artificial",
+      "status": "published",
+      "editorialScore": 85,
+      "publishedAt": "2026-12-09T22:41:48.785Z",
+      "tags": [
+        "inteligencia-artificial",
+        "ciencia"
+      ],
+      "readingMinutes": 2,
+      "sections": [
+        {
+          "heading": "Problemática del juicio mediante LLM en entornos dinámicos",
+          "paragraphs": [
+            "El uso de modelos de lenguaje grandes (LLMs) como jueces presenta desafíos significativos en cuanto al control de sus tasas de error en entornos operativos en línea. Los métodos actuales de juicio selectivo suelen requerir datos de calibración previos al despliegue para ofrecer garantías estadísticas, un requisito que no siempre es posible cumplir en escenarios reales. Por otro lado, aunque el uso de cascadas basadas en JEV aprovecha las puntuaciones de confianza nativas para reducir la dependencia de dichos datos, carece de un mecanismo explícito para el control de errores."
+          ]
+        },
+        {
+          "heading": "Arquitectura y funcionamiento del sistema JASCO",
+          "paragraphs": [
+            "Para resolver esta brecha técnica, se propone JASCO, un marco de trabajo de bucle cerrado que integra tres componentes fundamentales: la calibración de confianza en línea, el cascado adaptativo bajo un presupuesto de error compartido y la incorporación de retroalimentación humana selectiva. Este diseño permite el control de errores en línea sin la necesidad de datos de calibración previos. El trabajo establece teóricamente un límite de error asintótico condicional para la cascada completa, buscando una gestión más rigurosa de la fiabilidad del modelo."
+          ]
+        },
+        {
+          "heading": "Evaluación empírica y métricas de desempeño",
+          "paragraphs": [
+            "Las pruebas realizadas en los conjuntos de datos PPE, RM-Bench y RewardBench 2 indican que JASCO logra mantener las tasas de error por debajo del objetivo del 5%, alcanzando una cobertura de entre el 83.5% y el 94.2%. Según los resultados presentados, este enfoque produce tasas de error inferiores en comparación con el método de cascada de umbral fijo. Asimismo, el estudio sugiere que el sistema ofrece compromisos competitivos entre error y cobertura cuando se compara con métodos que dependen de una calibración realizada fuera de línea."
+          ]
+        },
+        {
+          "heading": "Conclusión",
+          "paragraphs": [
+            "JASCO propone una alternativa para el control de errores en LLMs mediante un sistema de cascada adaptativa que prescinde de la calibración previa. Aunque los resultados en entornos controlados muestran una cobertura y precisión superiores al método de umbral fijo, la eficacia del sistema reside en su capacidad de integrar retroalimentación humana y calibración en tiempo real para operar bajo un presupuesto de error definido."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+          "url": "https://arxiv.org/abs/2612.06384"
+        }
+      ],
+      "editorialChecks": {
+        "criticalFailure": false,
+        "automatedScreening": {
+          "sourceEnabled": true,
+          "recentWithinSevenDays": true,
+          "noFuturePublicationDate": true,
+          "sourceMode": "primary_source_explainer",
+          "primarySourceOnly": true,
+          "bibliographicProviders": [
+            "OpenAlex",
+            "Crossref",
+            "Europe PMC"
+          ],
+          "independentEvidenceProviders": []
+        }
+      },
+      "editorialApproval": {
+        "approvedBy": "lu-developer476",
+        "approvedAt": "2026-12-09T22:41:48.785Z",
+        "editorialScore": 85,
+        "approvalMethod": "manual_workflow_dispatch"
+      }
     }
   ],
-  "updatedAt": "2026-12-09T22:41:24.945Z"
+  "updatedAt": "2026-12-09T22:41:48.785Z"
 }
