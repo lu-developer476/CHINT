@@ -185,6 +185,13 @@ function candidateFromOpenAlex(item, field, now = new Date()) {
   };
 }
 
+function includePriorityNatureField(fields, selected) {
+  const priority = (fields || []).find(field => /environmental science/i.test(String(field.display_name || ''))) ||
+    (fields || []).find(field => /agricultural and biological sciences/i.test(String(field.display_name || '')));
+  if (!priority || (selected || []).some(field => field.id === priority.id)) return [...(selected || [])];
+  return [...(selected || []), priority];
+}
+
 async function fetchWithRetry(url, options = {}, { attempts = 3, timeoutMs = 30000 } = {}) {
   let lastError;
   for (let attempt = 0; attempt < attempts; attempt++) {
@@ -254,7 +261,7 @@ async function collectOpenAlex(now = new Date()) {
     OPENALEX_FIELDS_PER_RUN,
     state.openAlex?.pendingRetryFieldIds || []
   );
-  const selected = rotation.selected;
+  const selected = includePriorityNatureField(fields, rotation.selected);
   const results = [];
   const failures = [];
   let fieldsSucceeded = 0;
@@ -385,6 +392,6 @@ if (require.main === module) main().catch(error => {
 });
 
 module.exports = {
-  normalizeUrl, cleanText, inferCategory, candidateFromRss, candidateFromOpenAlex,
+  normalizeUrl, cleanText, inferCategory, candidateFromRss, candidateFromOpenAlex, includePriorityNatureField,
   reconstructAbstract, scoreCandidate, selectFieldBatch, selectFieldsWithRetries, pruneUnretainedProcessed, pruneFutureCandidates, collectOpenAlex
 };
