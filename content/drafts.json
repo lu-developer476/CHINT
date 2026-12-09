@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T20:24:35.558Z",
+  "updatedAt": "2026-12-09T22:57:14.364Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -1425,6 +1425,206 @@
       ],
       "proposalPath": "editorial/proposals/5c6c5cfd79058fa197ca.json",
       "proposalCommittedAt": "2026-12-09T20:24:35.558Z"
+    },
+    {
+      "id": "d2eda1d10157aa71ab22",
+      "candidateTitle": "Search, Edit, and Fold: LLM-Guided MSA Optimization for Protein Conformation Prediction",
+      "generatedAt": "2026-12-09T22:56:33.085Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Optimización de MSAs mediante LLM para la predicción de conformaciones proteicas",
+        "dek": "El marco MSA-Evolver propone un cambio de paradigma al tratar la predicción de estructuras proteicas como un problema de búsqueda combinatoria en el espacio de alineamientos evolutivos.",
+        "summary": "El estudio presenta MSA-Evolver, un sistema de optimización que utiliza modelos de lenguaje de gran tamaño (LLM) para manipular y refinar Alineamientos Múltiples de Secuencias (MSAs). El objetivo es identificar señales evolutivas dispersas que permitan predecir estados conformacionales alternativos en proteínas, optimizando el uso de recursos de plegamiento.",
+        "category": "futuro",
+        "sections": [
+          {
+            "heading": "Reformulación del problema de predicción",
+            "paragraph": "La identificación precisa de conformaciones proteicas alternativas constituye un desafío fundamental en la biología estructural, debido a que los estados funcionalmente relevantes suelen estar codificados por señales evolutivas escasas dentro de los grandes alineamientos de secuencias (MSAs). El trabajo propone reformular esta tarea, desplazando el enfoque desde la divergencia estructural hacia el descubrimiento de información evolutiva mediante un problema de búsqueda combinatoria en el espacio de los MSAs.",
+            "source_ids": [
+              "primary:d2eda1d10157aa71ab22"
+            ]
+          },
+          {
+            "heading": "Arquitectura del marco MSA-Evolver",
+            "paragraph": "El sistema introducido, denominado MSA-Evolver, permite que un modelo de lenguaje de gran tamaño (LLM) realice una manipulación directa y una exploración iterativa de los MSAs. Para lograrlo, el marco implementa un espacio de acción unificado diseñado para la edición de alineamientos y una estrategia de razonamiento de múltiples pasos guiada por retroalimentación. Este proceso permite al modelo evaluar y refinar candidatos basándose en las trayectorias de búsqueda históricas.",
+            "source_ids": [
+              "primary:d2eda1d10157aa71ab22"
+            ]
+          },
+          {
+            "heading": "Alcance y aplicaciones en estados proteicos",
+            "paragraph": "El marco busca identificar sub-MSAs informativos bajo presupuestos limitados de plegamiento, con el fin de mejorar la precisión en la predicción de diversas conformaciones. Entre las aplicaciones mencionadas se encuentran la detección de estados de proteínas de cambio de plegado (fold-switching), proteínas intrínsecamente desordenadas y transiciones específicas como los estados apo-holo, inward-outward o de configuración abierto-cerrado.",
+            "source_ids": [
+              "primary:d2eda1d10157aa71ab22"
+            ]
+          }
+        ],
+        "conclusion": "El estudio plantea que el uso de LLMs para la edición de MSAs puede mejorar la detección de estados proteicos complejos. Sin embargo, el éxito del método depende de la capacidad del modelo para navegar eficazmente el espacio de búsqueda combinatoria y de la eficacia de la estrategia de razonamiento ante señales evolutivas dispersas."
+      },
+      "references": [
+        {
+          "recordId": "primary:d2eda1d10157aa71ab22",
+          "provider": "Fuente primaria",
+          "title": "Search, Edit, and Fold: LLM-Guided MSA Optimization for Protein Conformation Prediction",
+          "abstract": "arXiv:2612.06780v1 Announce Type: new Abstract: Accurately identifying alternative protein conformations remains a fundamental challenge, particularly when functionally relevant states are encoded by sparse evolutionary signals within large multiple sequence alignments (MSAs). In this work, we reformulate protein conformation prediction as a combinatorial search problem in MSA space, shifting the focus from structure divergence to evolutionaryinformation discovery. We introduce MSA-Evolver, an optimization framework that enables LLM with direct manipulation and iterative exploration of MSAs. Specifically, MSA-Evolver introduces a unified action space for MSA editing together with a feedback-guided multi-step reasoning strategy that allows the language model to progressively explore, evaluate, and refine candidate MSAs based on historical search trajectories. Our framework efficiently identifies informative sub-MSAs under limited folding budgets and substantially improves the prediction accuracy of alternative conformations, including open-closed, inward-outward, apo-holo, fold-switching, and intrinsically disordered proteins.",
+          "publicationDate": "2026-12-07T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.06780",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "3e4b78dfc2f8a69f258d",
+      "candidateTitle": "Predictive SaTE: Predicting Link Survival for Traffic Engineering in Dynamic LEO Satellite Networks",
+      "generatedAt": "2026-12-09T22:56:48.087Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de Predictive SaTE: Filtrado de supervivencia de enlaces en redes LEO",
+        "dek": "Un nuevo enfoque de filtrado predictivo busca mitigar la obsolescencia de la información topológica en constelaciones de satélites de órbita baja mediante la estimación de la disponibilidad de enlaces intersatelitales.",
+        "summary": "El estudio presenta Predictive SaTE, un mecanismo diseñado para mejorar la ingeniería de tráfico en redes de satélites LEO. El sistema actúa como un filtro que predice si los enlaces intersatelitales actuales permanecerán activos en el siguiente intervalo temporal, permitiendo la eliminación de conexiones de baja salud antes de la generación de rutas.",
+        "category": "tecnologia",
+        "sections": [
+          {
+            "heading": "El problema de la topología obsoleta en redes LEO",
+            "paragraph": "La ingeniería de tráfico en redes de satélites de órbita baja (LEO) enfrenta el desafío de operar con información topológica que puede quedar desactualizada antes de que se aplique una decisión de enrutamiento. El trabajo propone Predictive SaTE como una solución para este desfase temporal. Este método funciona mediante un filtro de supervivencia de enlaces que estima la disponibilidad de cada conexión intersatelital en un instante $G_t$ respecto al siguiente estado $G_{t+1}$, eliminando los bordes de baja salud antes de la fase de generación de rutas candidatas.",
+            "source_ids": [
+              "primary:3e4b78dfc2f8a69f258d"
+            ]
+          },
+          {
+            "heading": "Metodología de evaluación y aislamiento de variables",
+            "paragraph": "Para evaluar el diseño, los autores utilizaron una simulación de una constelación tipo Starlink Shell-1 generada mediante propagación SGP4, compuesta por 100 instantáneas con intervalos de 120 segundos. Un aspecto metodológico relevante es que el resolvedor de ingeniería de tráfico se mantuvo sin cambios, lo que permite aislar el efecto de la capacidad predictiva del algoritmo de asignación. La simulación incluyó asignaciones de gateway variables en el tiempo, demandas de pares de ciudades con distribución de Pareto y cinco semillas de tráfico distintas.",
+            "source_ids": [
+              "primary:3e4b78dfc2f8a69f258d"
+            ]
+          },
+          {
+            "heading": "Resultados de la simulación y métricas de desempeño",
+            "paragraph": "En el entorno simulado, el filtrado predictivo incrementó la tasa media de satisfacción en 0.3001 en comparación con el baseline de snapshot, capturando el 82.1% de la brecha existente entre dicho baseline y un modelo oráculo. El clasificador de supervivencia de enlaces reportó una precisión de 0.895, un recall de 0.851 y un F1 de 0.872 para la identificación de enlaces que dejan de funcionar. Estos datos sugieren que la predicción de la topología a corto plazo puede mejorar la validez de las rutas bajo condiciones de rotación orbital simulada.",
+            "source_ids": [
+              "primary:3e4b78dfc2f8a69f258d"
+            ]
+          }
+        ],
+        "conclusion": "Predictive SaTE demuestra capacidad para mejorar la satisfacción de tráfico en redes LEO mediante la predicción de la disponibilidad de enlaces. No obstante, los resultados se basan en un entorno de simulación con etiquetas derivadas de la geometría y un umbral de salud fijo, lo que delimita el alcance de las conclusiones actuales."
+      },
+      "references": [
+        {
+          "recordId": "primary:3e4b78dfc2f8a69f258d",
+          "provider": "Fuente primaria",
+          "title": "Predictive SaTE: Predicting Link Survival for Traffic Engineering in Dynamic LEO Satellite Networks",
+          "abstract": "arXiv:2612.06844v1 Announce Type: new Abstract: Low Earth orbit (LEO) traffic engineering operates on topology information that can become stale before a routing decision is applied. We present Predictive SaTE, a link-survival filter that estimates whether each inter-satellite link in snapshot $G_t$ will remain available in $G_{t+1}$ and removes low-health edges before candidate-path generation. The traffic-engineering solver remains unchanged, which isolates the effect of prediction from the allocation algorithm. We evaluate the design on a Starlink Shell-1-style constellation generated with SGP4 propagation, 100 snapshots separated by 120 seconds, time-varying gateway assignments, Pareto-distributed city-pair demands, and five traffic seeds. In this simulation, predictive filtering increases the mean satisfaction ratio by 0.3001 over the snapshot baseline and captures 82.1\\% of the baseline-to-oracle gap. The link-survival classifier attains 0.895 precision, 0.851 recall, and 0.872 F1 for dying links. These results show that near-term topology prediction can improve path validity under simulated orbital churn, while the geometry-derived labels, fixed health threshold, and simplif",
+          "publicationDate": "2026-12-07T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.06844",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "f4c55d00de52f1383a59",
+      "candidateTitle": "EventGate: Event-Triggered Refresh Scheduling for Live Counter-Strike Round-Win Probability Displays",
+      "generatedAt": "2026-12-09T22:57:03.986Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de EventGate: Optimización de la actualización de probabilidades en superposiciones de esports",
+        "dek": "Un estudio propone un programador de actualización basado en eventos para mejorar la precisión y eficiencia computacional en la visualización de datos en vivo de Counter-Strike.",
+        "summary": "El documento presenta EventGate, un sistema de programación de actualizaciones diseñado para mitigar los problemas de obsolescencia de datos y el gasto computacional innecesario en las superposiciones de esports. Mediante el uso de disparadores basados en cambios del marcador y salud de equipo, el método busca optimizar el equilibrio entre coste y precisión.",
+        "category": "tecnologia",
+        "sections": [
+          {
+            "heading": "Problemática del muestreo de periodo fijo",
+            "paragraph": "El trabajo identifica una ineficiencia en los sistemas actuales de superposición de esports, que utilizan la regla de última observación llevada hacia adelante (LOCF) entre llamadas al modelo. El uso de un muestreo de periodo fijo (polling) presenta un dilema: puede desperdiciar recursos computacionales mediante actualizaciones en momentos de juego inactivos o, por el contrario, mostrar probabilidades obsoletas tras eventos críticos como bajas o la colocación de una bomba. Esta falta de sincronía afecta la relevancia de la información presentada al espectador.",
+            "source_ids": [
+              "primary:f4c55d00de52f1383a59"
+            ]
+          },
+          {
+            "heading": "Arquitectura y mecanismos de EventGate",
+            "paragraph": "Para resolver esto, se propone EventGate, un programador de actualización causal que mantiene el predictor fijo y activa actualizaciones solo ante cambios observados en el marcador. El enfoque combina el filtrado por eventos con un tiempo de espera de periodo de calma uniforme y un disparador basado en la salud acumulada del equipo. El estudio analiza un presupuesto de latencia donde este método supera al muestreo tradicional y propone técnicas de coalescencia para gestionar ráfagas de múltiples bajas, evitando así el sesgo de selección en el reloj de LOCF.",
+            "source_ids": [
+              "primary:f4c55d00de52f1383a59"
+            ]
+          },
+          {
+            "heading": "Evaluación empírica y rendimiento",
+            "paragraph": "A través del análisis de más de 2.3 millones de estados de juego en Counter-Strike 2 y CS:GO, los autores reportan que EventGate reduce las llamadas al modelo en un 43.4% en comparación con un muestreo de 10 segundos. Asimismo, se observa una mejora en el log loss mostrado de 0.00893 nats y una reducción de hasta el 80.5% en el error de obsolescencia del temporizador. Estos resultados sugieren que el sistema alcanza la frontera de Pareto entre coste y precisión sin necesidad de implementar un modelo de cascada secundario.",
+            "source_ids": [
+              "primary:f4c55d00de52f1383a59"
+            ]
+          }
+        ],
+        "conclusion": "EventGate demuestra ser una alternativa eficiente al muestreo periódico en entornos de esports, logrando reducir significativamente el uso de cómputo y la obsolescencia de los datos. No obstante, su eficacia está supeditada al cumplimiento de presupuestos de latencia específicos y a la correcta detección de eventos en el marcador."
+      },
+      "references": [
+        {
+          "recordId": "primary:f4c55d00de52f1383a59",
+          "provider": "Fuente primaria",
+          "title": "EventGate: Event-Triggered Refresh Scheduling for Live Counter-Strike Round-Win Probability Displays",
+          "abstract": "arXiv:2612.07298v1 Announce Type: new Abstract: Live esports overlays hold round-win probabilities under a last-observation-carried-forward (LOCF) rule between model calls. Fixed-period polling either wastes compute with noisy quiet-play updates or leaves stale odds after kills and bomb plants. We present EventGate, a causal refresh scheduler for live Counter-Strike overlays that keeps the predictor fixed and triggers updates when a scoreboard change is observed. Pairing event gating with a uniform quiet-period timeout and a cumulative team-health trigger reaches the empirical cost-accuracy Pareto frontier without a secondary cascade model. We derive the latency budget ($\\Delta \\lesssim T/2$) where event gating beats period-$T$ polling, show that coalescing and fixed trailing deferral beat cooldowns during multi-kill bursts, and score policies continuously on the LOCF clock to avoid refresh-tick selection bias. Across over 2.3 million live Counter-Strike 2 and CS:GO states, EventGate cuts model calls by 43.4% versus 10-second polling and improves displayed log loss by 0.00893 nats (nearly $5\\times$ the architecture-upgrade gain; up to 80.5% less timer staleness error with timeout a",
+          "publicationDate": "2026-12-07T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.07298",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "0cd85c68dd37f9e27283",
+      "candidateTitle": "Intracellular niche specialisation drives evolutionary entrapment of endosymbiotic algae in Paramecium bursaria",
+      "generatedAt": "2026-12-09T22:57:14.364Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Especialización de nicho y atrapamiento evolutivo en la endosimbiosis de Chlorellaceae",
+        "dek": "Un análisis del estudio publicado en PLOS Biology examina cómo la divergencia fenotípica y la pérdida de rutas metabólicas podrían estabilizar la relación entre Paramecium bursaria y sus algas endosimbióticas.",
+        "summary": "El trabajo investiga la hipótesis de que la especialización en el nicho intracelular genera un compromiso de aptitud (fitness trade-off) que impide a las algas Chlorellaceae retornar a un estilo de vida libre, consolidando así la endosimbiosis.",
+        "category": "naturaleza",
+        "sections": [
+          {
+            "heading": "Hipótesis de la especialización de nicho",
+            "paragraph": "La investigación aborda una interrogante fundamental en la biología evolutiva: los mecanismos que garantizan la estabilidad de la endosimbiosis. El estudio propone que la adaptación de un organismo a un entorno intracelular puede conllevar una reducción en su aptitud para sobrevivir en entornos extracelulares. Esta hipótesis sugiere que la especialización de nicho actúa como un motor de atrapamiento evolutivo, donde el endosimbionte se vuelve dependiente de su hospedador debido a las compensaciones biológicas necesarias para su supervivencia interna.",
+            "source_ids": [
+              "primary:0cd85c68dd37f9e27283"
+            ]
+          },
+          {
+            "heading": "Divergencia fenotípica y metabólica",
+            "paragraph": "Para evaluar esta premisa, los autores compararon poblaciones de Chlorellaceae que viven de forma facultativa dentro de Paramecium bursaria con poblaciones de vida libre. Los resultados indican una divergencia significativa en múltiples rasgos fenotípicos entre ambos grupos. Un hallazgo destacado es la pérdida convergente de diversas vías relacionadas con el metabolismo del nitrógeno en las poblaciones endosimbióticas, lo que sugiere una reconfiguración metabólica adaptativa orientada específicamente a las condiciones del nicho intracelular.",
+            "source_ids": [
+              "primary:0cd85c68dd37f9e27283"
+            ]
+          },
+          {
+            "heading": "Alcance y limitaciones del análisis",
+            "paragraph": "El estudio se centra en cuantificar la divergencia de rasgos en ejes predichos para contrastar los estilos de vida intracelular y extracelular. Si bien los datos observados son consistentes con la especialización del endosimbionte, el análisis se limita a la observación de la divergencia fenotípica y metabólica en Chlorellaceae. La investigación busca establecer una correlación entre la especialización y la estabilidad de la simbiosis, aunque la complejidad de los mecanismos de origen de la endosimbiosis sigue siendo un área de estudio abierta.",
+            "source_ids": [
+              "primary:0cd85c68dd37f9e27283"
+            ]
+          }
+        ],
+        "conclusion": "El estudio identifica una fuerte divergencia fenotípica y la pérdida de rutas de metabolismo del nitrógeno en las algas endosimbióticas, lo que apoya la hipótesis de que la especialización de nicho puede reforzar la estabilidad de la endosimbiosis mediante compromisos de aptitud evolutiva."
+      },
+      "references": [
+        {
+          "recordId": "primary:0cd85c68dd37f9e27283",
+          "provider": "Fuente primaria",
+          "title": "Intracellular niche specialisation drives evolutionary entrapment of endosymbiotic algae in Paramecium bursaria",
+          "abstract": "by Irma Vitonytė, Erika M. Hansson, Daniel Malumphy-Montesdeoca, Guy Leonard, Fiona R. Savory, Luke T. Dunning, Thomas A. Richards, Andrew P. Beckerman, Duncan D. Cameron, Michael A. Brockhurst Endosymbiosis underpins the evolution of complex life and the function of diverse ecosystems, but the mechanisms driving the origin and stability of endosymbiosis remain unclear. Fitness trade-offs between intracellular and extracellular niches could drive the emergence of stable endosymbiosis if adaptation to the intracellular niche reduces fitness in the extracellular niche, reinforcing endosymbiosis through niche specialisation by the endosymbiont. We tested this hypothesis by quantifying phenotypic divergence between endosymbiotic and free-living populations of Chlorellaceae, the facultative algal endosymbiont of Paramecium bursaria, along trait axes predicted to contrast between its intracellular and extracellular lifestyles. Consistent with endosymbiont specialisation, we observed strong divergence involving multiple traits between endosymbiotic and free-living populations. Specifically, endosymbionts showed convergent losses of multiple nitrogen metabolism pathways, increased export o",
+          "publicationDate": "2026-12-09T14:00:00.000Z",
+          "source": "PLOS Biology",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371%2Fjournal.pbio.3004147",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
