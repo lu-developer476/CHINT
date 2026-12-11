@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "a95fbf2b1656b8f8ca83",
+  "createdAt": "2026-12-11T05:37:37.046Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "openalex-field-https://openalex.org/fields/34",
+    "name": "OpenAlex — Veterinary",
+    "url": "https://doi.org/10.5281/zenodo.24963480",
+    "publishedAt": "2026-12-08T00:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este ensayo analiza las deficiencias en los procesos de evaluación de la sintiencia, utilizando como caso de estudio la revisión de la sintiencia de los pulpos en el Reino Unido entre 2021 y 2026. El autor argumenta que la reevaluación no se basó en nuevos datos, sino en una reconsideración de lo que los experimentos existentes pueden establecer. El texto distingue entre brechas experimentales y de traducción, advirtiendo que codificar criterios no resueltos como cero puede convertir los totales y los grados de confianza en artefactos de puntuación erróneos. Se propone un modelo de registro más detallado que separe el apoyo, el fallo probado y los criterios sin resolución evidencial.",
+    "research_questions": [
+      "¿Cómo afecta la distinción entre brechas experimentales y de traducción a la validez de las evaluaciones de sintiencia?",
+      "¿De qué manera la codificación de criterios no resueltos como cero distorsiona los resultados de confianza en los registros oficiales?",
+      "¿Qué diferencias existen entre el modelo de registro de sintiencia animal del Reino Unido y la ausencia de un modelo equivalente para la evaluación del bienestar de la IA?"
+    ],
+    "claims_to_verify": [
+      "La reducción de criterios de sintiencia en pulpos de siete a seis entre 2021 y 2026 se debió a una reinterpretación de los datos existentes y no a nuevas observaciones.",
+      "Los totales y grados de confianza pueden convertirse en artefactos de puntuación cuando los criterios no resueltos se registran como cero.",
+      "Existe una diferencia estructural entre el registro estatutario de sintiencia animal en el Reino Unido y la evaluación del bienestar de la IA en cuanto al deber de respuesta ministerial."
+    ],
+    "limitations": [
+      "El ensayo no realiza un hallazgo sobre si un sistema de IA es sintiente.",
+      "El estudio se basa en un caso de estudio específico (pulpos) para proponer un marco general.",
+      "El texto es un preprint."
+    ],
+    "suggested_angle": "Análisis de la integridad metodológica en la evaluación de la sintiencia y el riesgo de sesgos estadísticos por la gestión de criterios no resueltos.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-11T05:34:24.755Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "La reducción de criterios de sintiencia en pulpos de siete a seis entre 2021 y 2026 se debió a una reinterpretación de los datos existentes y no a nuevas observaciones.",
+        "searchedAt": "2026-12-11T05:34:01.159Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "error",
+            "message": "Europe PMC respondió HTTP 503"
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.20868/upm.thesis.66953",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.66953",
+            "title": "Criterios para la modificación de los coeficientes parciales empleados en la evaluación de estructuras existentes",
+            "publicationDate": "2021-05-05",
+            "workType": "dissertation",
+            "authors": [
+              "Carlos Paul Lara Sarache"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.66953",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.7764/tesisuc/med/64352",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/tesisuc/med/64352",
+            "title": "Comparación entre los criterios clásicos y los criterios de la Iniciativa de Liderazgo Global en Desnutrición en la evaluación de pacientes adultos hospitalizados",
+            "publicationDate": "2023-03-09",
+            "workType": "dissertation",
+            "authors": [
+              "Giovanna Carolina Fuentes Ibáñez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/tesisuc/med/64352",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.30827/digibug.80560",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.30827/digibug.80560",
+            "title": "Análisis de los criterios de inclusión en la base de datos de Dialnet Métricas a través de la regresión logística binaria",
+            "publicationDate": "2023-03-14",
+            "workType": "dissertation",
+            "authors": [
+              "María Teresa Bargalló Escrivà"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.30827/digibug.80560",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.sj1392168",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.sj1392168",
+            "title": "Reciclaje de datos, basado en interpolación numérica, para una reducción eficiente del orden de modelos dinámicos",
+            "publicationDate": "2022-04-20",
+            "workType": "dissertation",
+            "authors": [
+              "Aarón Delfino De la Concha Gómez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.sj1392168",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.62659/cf2201101",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.62659/cf2201101",
+            "title": "La protección de datos en el derecho a la información de la representación unitaria y sindical de los trabajadores, a tenor de los criterios interpretativos de la Agencia Española de Protección de Datos y de la doctrina constitucional y jurisprudencial",
+            "publicationDate": "2022",
+            "workType": "book-part",
+            "authors": [
+              "Jordi Agustí Juliá"
+            ],
+            "source": "Protección de datos y relaciones laborales",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.62659/cf2201101",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Los totales y grados de confianza pueden convertirse en artefactos de puntuación cuando los criterios no resueltos se registran como cero.",
+        "searchedAt": "2026-12-11T05:34:09.895Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "error",
+            "message": "Europe PMC respondió HTTP 503"
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W123382626",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W123382626",
+            "doi": null,
+            "title": "Propuesta de un sistema de control de calidad cero defectos en la Empresa Gráficas Hernández CIA. LTDA.",
+            "publicationDate": "2014-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Gárate Encalada",
+              "Sandra Maribel"
+            ],
+            "source": "Repositorio Institucional (Universidad de Cuenca)",
+            "abstract": "La calidad en una empresa es un tema de vital interés debido a que permite elaborar productos que cumplan con las expectativas del cliente y superar los mismos, sin embargo, la calidad no involucra únicamente a los productos sino también la calidad del recurso humano. En de la industria se han considerado varias fases del concepto y filosofías de calidad, desde principios muy básicos hasta procesos innovadores y filosofías completas. Una filosofía muy destacada desde años atrás y en la actualidad es la desarrollada por Phiilip Crosby denominada Cero Defectos, una metodología para elaborar productos de calidad a la primera vez. En este trabajo es necesario considerar la descripción de la empresa y el levantamiento de procesos para la elaboración de un manual de calidad que está compuesto por ocho apartados que establece como necesarios la norma ISO 9001:2008 en los cuales se contemplan ciertos procedimientos para la implementación de un Sistema de Gestión de Calidad. En el capítulo I se desarrollan los conceptos específicos sobre Calidad. En el capítulo II se realiza la descripción de la empresa y la situación actual en la que se encuentra, juzgando los aspectos más relevantes que p",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W123382626",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4300793046",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4300793046",
+            "doi": "https://doi.org/10.17230/9789587207743ch3",
+            "title": "Los objetivos y las metas en el diseño de políticas públicas",
+            "publicationDate": "2022-08-01",
+            "workType": "book-chapter",
+            "authors": [
+              "Andrés Olaya",
+              "Andrea Echavarría Areiza"
+            ],
+            "source": "Editorial EAFIT eBooks",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.17230/9789587207743ch3",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4292056863",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4292056863",
+            "doi": "https://doi.org/10.17230/9789587207743ch4",
+            "title": "El diseño de las alternativas de solución y de los instrumentos de intervención pública",
+            "publicationDate": "2022-08-01",
+            "workType": "book-chapter",
+            "authors": [
+              "Daniela Roldán-Restrepo",
+              "Luis Fernando Agudelo",
+              "Natalia Garay"
+            ],
+            "source": "Editorial EAFIT eBooks",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.17230/9789587207743ch4",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3210428203",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3210428203",
+            "doi": "https://doi.org/10.26754/uz.978-84-18321-15-3",
+            "title": "Educación comprometida con los Objetivos de Desarrollo Sostenible: Calidad, equidad educativa y metodología aprendizaje servicio",
+            "publicationDate": "2021-01-01",
+            "workType": "book",
+            "authors": [
+              "Marta Liesa Orús"
+            ],
+            "source": "Facultad de Ciencias Humanas y de la Educación. Universidad de Zaragoza eBooks",
+            "abstract": "Es motivo de satisfacción la publicación de esta obra, que supone una nueva cosecha de ideas en torno a la metodología del Aprendizaje-Servicio (ApS). Desde hace un par de décadas, profesores/as de la Facultad de Ciencias Humanas y de la Educación de Huesca en la Universidad de Zaragoza hemos sido pioneros en poner en marcha proyectos que se apoyaban en esta metodología y que eran implementados en el entorno próximo por estudiantes de Magisterio. Entre muchas otras cuestiones, estos proyectos permitían a nuestros estudiantes desarrollar competencias propias de su título universitario y, a la vez, realizar un servicio en su comunidad próxima. Este año la temática de este evento se ha ampliado, aunque nunca ha perdido la esencia de su núcleo central: la metodología de Aprendizaje-Servicio. Sin duda, la pandemia de la COVID-19 ha condicionado nuestra manera de enseñar y aprender y hemos querido recoger en este libro las buenas prácticas educativas que se han llevado a cabo en este período y que, además, han sido respetuosas con los objetivos de desarrollo sostenible de la agenda 2030, apoyándose en las metodologías de Aprendizaje-Servicio y potenciando la calidad y la equidad educativ",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.26754/uz.978-84-18321-15-3",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1563962416",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1563962416",
+            "doi": "https://doi.org/10.35537/10915/4211",
+            "title": "Elicitación y trazabilidad de requerimientos utilizando patrones de seguridad",
+            "publicationDate": "2012-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Miguel Solinas"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "En este trabajo se describe un método para incorporar Patrones de Seguridad en el dominio específico de una aplicación con requerimientos de seguridad. Se utiliza la relación entre un glosario de términos específicos (LEL) y los Escenarios, asociados a casos de uso, para abstraer el conocimiento de ambos dominios: el propio de la aplicación y el de la seguridad. Luego con una nueva versión de la herramienta Baseline Mentor Workbench (BMW), se puede deducir el conjunto de CRC de análisis: clases candidatas. La terna: LEL, Escenario y CRC, son los componentes del modelo que nos permiten representar un Patrón de Seguridad mediante un sub-escenario con su terminología, semántica y comportamiento específicos. La información documentada en el “template” del Patrón de Seguridad, concretamente su comportamiento estático y dinámico, colaboran para conducir y validar el análisis del dominio de la aplicación con requerimientos de seguridad. De este modo el Patrón de Seguridad no sólo se incorpora al modelo de la aplicación de forma natural y controlada, sino que conduce las decisiones a tomar sobre el diseño de la aplicación. Como toda la información sobre el modelo estático y dinámico del Pa",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.35537/10915/4211",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "crossref:10.64628/aao.egmu57ncw",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.egmu57ncw",
+            "title": "Los caballos pueden reconocerse cuando se miran en el espejo",
+            "publicationDate": "2021-04-09",
+            "workType": "posted-content",
+            "authors": [
+              "Ali Boyle"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.egmu57ncw",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.7705/biomedica.v34i0.2205",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7705/biomedica.v34i0.2205",
+            "title": "Los laboratorios de microbiología del mundo pueden convertirse en una red de detección microbiana",
+            "publicationDate": "2013-11-22",
+            "workType": "journal-article",
+            "authors": [
+              "Thomas F. O’Brien",
+              "John Stelling"
+            ],
+            "source": "Biomédica",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.7705/biomedica.v34i0.2205",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18356/bfa84a45-es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18356/bfa84a45-es",
+            "title": "¿Pueden convertirse en valores bursátiles los activos de propiedad intelectual?",
+            "publicationDate": "2004-03-08",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La Clave De La Propiedad Intelectual",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18356/bfa84a45-es",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvcszz4t.5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvcszz4t.5",
+            "title": "USOS DE LOS SIGNOS DE PUNTUACIÓN",
+            "publicationDate": "2018-12-15",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Puntuación en acción",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctvcszz4t.5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24965/reala.vi211.8234",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24965/reala.vi211.8234",
+            "title": "LOS ALCALDES PUEDEN DEJAR EN SUSPENSO LOS EFECTOS DE LAS LICENDIAS DE OBRAS OTORGADAS POR LAS COMISIONES PROVINCIALES DE URBANISMO CUANDO SE INFRINJA LA ORDENACION URBANISTICA DE MANERA MANIFIESTA Y GRAVE.",
+            "publicationDate": "1981-09-30",
+            "workType": "journal-article",
+            "authors": [
+              "Nemesio Rodríguez Moro"
+            ],
+            "source": "Revista de Estudios de la Administración Local y Autonómica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24965/reala.vi211.8234",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Existe una diferencia estructural entre el registro estatutario de sintiencia animal en el Reino Unido y la evaluación del bienestar de la IA en cuanto al deber de respuesta ministerial.",
+        "searchedAt": "2026-12-11T05:34:17.105Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "error",
+            "message": "Europe PMC respondió HTTP 503"
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.2307/j.ctv2gz3tsn.6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv2gz3tsn.6",
+            "title": "EFECTOS DEL ACUERDO DE COMERCIO Y COOPERACIÓN ENTRE LA UNIÓN EUROPEA Y EL REINO UNIDO EN EL MERCADO ÚNICO DE LA ENERGÍA Y EN EL COMERCIO DE LA ELECTRICIDAD",
+            "publicationDate": "2022-03-11",
+            "workType": "book-chapter",
+            "authors": [
+              "Lidia Moreno Blesa"
+            ],
+            "source": "El acuerdo de comercio y cooperación entre la Unión Europea y el Reino Unido.",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.2307/j.ctv2gz3tsn.6",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.59350/pgxxa-sfd14",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.59350/pgxxa-sfd14",
+            "title": "Un día en cuarentena: cómic en respuesta al COVID-19 muestra un día en la vida de una familia con un niño con discapacidad en el Reino Unido",
+            "publicationDate": "2021-05-05",
+            "workType": "posted-content",
+            "authors": [
+              "Ernesto Priego"
+            ],
+            "source": null,
+            "abstract": "\"Un verosímil y comovedor retrato de la vida en cuarentena\" – cómic en respuesta al COVID-19 muestra un día en la vida de una familia con un niño con discapacidad en el Reino Unido &lt;strong&gt; &lt;/strong&gt; &lt;strong&gt; Descarga el cómic en español en PDF de https://openaccess.city.ac.uk/id/eprint/26068 &lt;/strong&gt; &lt;strong&gt; Download the comic in English as a PDF from https://openaccess.city.ac.uk/id/eprint/26067 &lt;/strong&gt; &lt;strong&gt; Téléchargez la bande dessinée au &lt;/strong&gt;",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.59350/pgxxa-sfd14",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.59350/76j93-sd268",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.59350/76j93-sd268",
+            "title": "Un día en cuarentena: cómic en respuesta al COVID-19 muestra un día en la vida de una familia con un niño con discapacidad en el Reino Unido",
+            "publicationDate": "2021-05-05",
+            "workType": "posted-content",
+            "authors": [
+              "Ernesto Priego"
+            ],
+            "source": null,
+            "abstract": "\"Un verosímil y comovedor retrato de la vida en cuarentena\" – cómic en respuesta al COVID-19 muestra un día en la vida de una familia con un niño con discapacidad en el Reino Unido &lt;strong&gt; &lt;/strong&gt; &lt;strong&gt; Descarga el cómic en español en PDF de https://openaccess.city.ac.uk/id/eprint/26068 &lt;/strong&gt; &lt;strong&gt; Download the comic in English as a PDF from https://openaccess.city.ac.uk/id/eprint/26067 &lt;/strong&gt; &lt;strong&gt; Téléchargez la bande dessinée au &lt;/strong&gt;",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.59350/76j93-sd268",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctt1zgb3gv.11",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctt1zgb3gv.11",
+            "title": "UTILIDAD DEL ANÁLISIS JURÍDICO COMPARADO DESDE UNA PERSPECTIVA HISTÓRICO-SOCIAL COMO APROXIMACIÓN AL DERECHO COMPARADO:",
+            "publicationDate": "2018-01-24",
+            "workType": "book-chapter",
+            "authors": [
+              "ELENA RUIZ CORTÉS"
+            ],
+            "source": "El derecho comparado en la docencia y la investigación",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.2307/j.ctt1zgb3gv.11",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.55104/rjl_00542",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.55104/rjl_00542",
+            "title": "¿El personal estatutario interino ha de acceder al sistema de carrera profesional en las mismas condiciones que el personal estatutario fijo? Sobre la diferencia de trato entre personal estatutario sanitario fijo e interino al computar el tiempo de prestación de servicios.",
+            "publicationDate": "2024-06-16",
+            "workType": "journal-article",
+            "authors": [
+              "María Areta Martinez"
+            ],
+            "source": "Revista de Jurisprudencia Laboral",
+            "abstract": "La STS-CONT núm. 663/2024, de 18 de abril, reitera que el acceso del personal estatutario sanitario interino al sistema de carrera profesional ha de realizarse en igualdad de condiciones que el personal estatutario sanitario fijo. La Ley cántabra 9/2010 computa de distinto modo el periodo de cinco años de prestación de servicios exigido para acceder al grado I del sistema de carrera profesional según que el personal estatutario sea interino o fijo. Concretamente, la disposición adicional undécima de la Ley cántabra establece que los servicios del personal estatutario interino computarán cuando se hayan prestado en una serie de condiciones no exigibles al personal estatutario fijo, que son las siguientes: 1) con vínculo de derecho administrativo, 2) en las instituciones sanitarias del Servicio Cántabro de Salud, y 3) en la misma plaza o en otra de contenido funcional equivalente. El TS declara que la disposición adicional undécima de la Ley cántabra 9/2010: 1) dispensa al personal estatutario interino una diferencia de trato no justificada respecto al personal estatutario fijo en materia de carrera profesional; y 2) incurre en discriminación contraria a la Cláusula 4 del Acuerdo Mar",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.55104/rjl_00542",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "a95fbf2b1656b8f8ca83",
+    "slug": "analisis-de-las-deficiencias-en-los-modelos-de-evaluacion-de-la-sintienc",
+    "title": "Análisis de las deficiencias en los modelos de evaluación de la sintiencia",
+    "excerpt": "Un estudio sobre la reevaluación de la sintiencia en pulpos revela cómo la interpretación de los datos y las brechas de traducción pueden distorsionar los resultados de los registros oficiales.",
+    "category": "humanidad",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-11T05:38:09.397Z",
+    "tags": [
+      "humanidad",
+      "social-sciences",
+      "animal-law-and-welfare",
+      "animal-testing-and-alternatives",
+      "philosophy-and-theoretical-science"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Reevaluación metodológica y el caso de los pulpos",
+        "paragraphs": [
+          "El trabajo analiza un cambio significativo en la evaluación de la sintiencia de los pulpos en el Reino Unido. Mientras que una revisión de 2021 determinó con alta confianza que cumplían siete de ocho criterios, una reevaluación en 2026 redujo esta cifra a seis. Es fundamental señalar que este cambio no derivó de nuevas observaciones biológicas, sino de una reconsideración sobre lo que los experimentos existentes pueden establecer realmente. El autor utiliza este fenómeno para cuestionar la validez de los resultados cuando la interpretación de la evidencia cambia sin que cambie el objeto de estudio."
+        ]
+      },
+      {
+        "heading": "Brechas de traducción frente a brechas experimentales",
+        "paragraphs": [
+          "El autor introduce una distinción crítica entre las brechas experimentales y las brechas de traducción. El problema central no reside únicamente en la falta de datos, sino en la dificultad de transferir pruebas de un contexto a otro cuando no existe un equivalente validado. El texto advierte que, cuando los criterios no pueden resolverse debido a estas limitaciones de traducción, codificarlos como un valor cero puede convertir los totales y los grados de confianza en meros artefactos de puntuación, distorsionando la percepción real de la evidencia disponible en el registro público."
+        ]
+      },
+      {
+        "heading": "Propuesta de un modelo de registro detallado",
+        "paragraphs": [
+          "Para mitigar estas deficiencias, el ensayo propone un modelo de registro de información más exhaustivo y transparente. En lugar de una puntuación binaria o simplificada, sugiere separar los hallazgos en categorías específicas: apoyo evidencial, fallos probados, criterios aplicables pero sin resolución evidencial, traducciones propuestas no validadas y ausencia de traducción identificada. Este enfoque busca que cada estatus incluya su nivel de confianza y la razón técnica subyacente, permitiendo una comprensión más precisa de lo que un proceso de evaluación puede o no establecer de forma concluyente."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El análisis concluye que los procesos de evaluación de la sintiencia enfrentan riesgos de distorsión cuando se ignoran las brechas de traducción. El estudio subraya que la falta de evidencia no debe confundirse con la ausencia de la propiedad evaluada, y que la transparencia en el registro de los criterios no resueltos es esencial para evitar conclusiones erróneas basadas en artefactos estadísticos."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sentience Without Criteria",
+        "url": "https://doi.org/10.5281/zenodo.24963480"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

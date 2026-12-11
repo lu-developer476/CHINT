@@ -1,0 +1,802 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "e0bb0b238496365d855f",
+  "createdAt": "2026-12-11T05:37:16.862Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "openalex-field-https://openalex.org/fields/34",
+    "name": "OpenAlex — Veterinary",
+    "url": "https://doi.org/10.1371/journal.pbio.3004109",
+    "publishedAt": "2026-12-08T00:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Un estudio sistemático analizó 1,592 estudios en animales sobre 36 fármacos aprobados por la FDA entre 2011 y 2014. Los resultados revelan que el 84% de estos estudios se publicaron después de la aprobación regulatoria, con un 67% ocurriendo al menos tres años después. La mayoría de las investigaciones post-aprobación provienen de entornos no industriales (65%). Los objetivos principales incluyen pruebas de eficacia (56%), comparaciones con otros fármacos (54%) e investigación de mecanismos (20%). El estudio concluye que, aunque estas investigaciones pueden ser apropiadas para preguntas exploratorias o mecánicas, existe una necesidad de clarificar el valor añadido de realizar pruebas animales una vez establecida la eficacia clínica en humanos.",
+    "research_questions": [
+      "¿Con qué frecuencia se publican estudios en animales sobre fármacos que ya han recibido aprobación regulatoria?",
+      "¿Cuáles son los objetivos principales de la investigación animal realizada tras la aprobación de un fármaco?",
+      "¿Qué porcentaje de los estudios post-aprobación se limitan a objetivos típicos de la fase de descubrimiento (eficacia, farmacocinética)?"
+    ],
+    "claims_to_verify": [
+      "El 84% de los estudios animales analizados se publicaron después de la aprobación del fármaco.",
+      "El 65% de los estudios post-aprobación se originan en entornos no industriales.",
+      "El 22% de los estudios post-aprobación tienen objetivos limitados a eficacia, farmacocinética o descubrimiento de fármacos.",
+      "La mayoría de los estudios post-aprobación se centran en pruebas de eficacia y comparaciones con otros fármacos."
+    ],
+    "limitations": [
+      "El estudio se limita a fármacos aprobados por la FDA entre 2011 y 2014.",
+      "Los estudios analizados se restringieron únicamente a modelos animales de la enfermedad para la cual el fármaco fue aprobado originalmente.",
+      "No se especifica la diversidad de las áreas terapéuticas más allá de la mención general."
+    ],
+    "suggested_angle": "La persistencia de la experimentación animal tras la aprobación regulatoria: ¿qué valor aporta la investigación post-aprobación?",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-10T09:25:16.617Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "El 84% de los estudios animales analizados se publicaron después de la aprobación del fármaco.",
+        "searchedAt": "2026-12-10T09:22:34.584Z",
+        "resultCount": 13,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 3
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2163912157",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2163912157",
+            "doi": null,
+            "title": "Aportaciones al estudio de la actividad antimicrobiana de los antisépticos y desinfectantes",
+            "publicationDate": "2006-06-28",
+            "workType": "dissertation",
+            "authors": [
+              "Àgueda Hernández-Rodríguez"
+            ],
+            "source": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+            "abstract": "Las infecciones nosocomiales (IN) provocan una elevada morbilidad y mortalidad, una gran carga de trabajo para el personal y un elevado coste económico. El uso eficaz de los biocidas, antisépticos y desinfectantes, junto con la desinfección de los dispositivos médicos y de superficies, el lavado de manos y las técnicas de barrera, constituyen las medidas de prevención de dichas IN. El desarrollo de estudios sobre la actividad antimicrobina, que permitan la selección de productos biocidas eficaces puede suponer una importante mejora en la lucha contra las IN. Se estudió in vitro la actividad antimicrobiana del ácido peracético al 0.26% (Perasafe®) en comparación con el glutaraldehído alcalino al 2% (Cidex®), frente a Mycobacterium avium- Mycobacterium intracelulare (MAI), Mycobacterium tuberculosis H37Rv, Mycobacterium fortuitum y Mycobacterium chelonae. Perasafe® fue micobactericida y tuberculocida (factor de reducción ? 5 log10) en 20 min. de contacto; mientras que Cidex® lo fue en 30 min. de exposición. MAI fue la micobacteria más resistente. También demostramos la eficacia de Perasafe® en comparación con Cidex® para la desinfección de broncoscopios contaminados experimentalmente",
+            "citedByCount": 14,
+            "url": "https://openalex.org/W2163912157",
+            "primaryField": "Immunology and Microbiology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1574474074",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1574474074",
+            "doi": null,
+            "title": "El efecto osteoinductor de la matriz de los aloinjertos: Estudio experimental en cultivos de osteoblastos humanos",
+            "publicationDate": "2012-02-14",
+            "workType": "dissertation",
+            "authors": [
+              "Carlos Vicario Espinosa"
+            ],
+            "source": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+            "abstract": "Se ha realizado un estudio del efecto que produce el aloinjerto óseo sobre los osteoblastos humanos en cultivo. Para ello se han realizado cultivos de osteoblastos humanos y se les ha añadido un fragmento de aloinjerto sometido a esterilización por autoclave y conservación mediante congelación. Como medidas del efecto del aloinjerto sobre los osteoblastos se han tomado la curva de proliferación, la determinación de propéptido aminoterminal de procolágeno I, como marcador de la formación de matriz ósea y la determinación de interleucina6 como marcador de activación osteoclástica. Como resultados más importantes, se ha encontrado que durante la primera semana del experimento predominan los fenómenos de reabsorción ósea caracterizados por una disminución del número de osteoblastos y de los niveles de propéptido aminoterminal de procolágeno I y un aumento de los niveles de interleucina6. Por el contrario, la segunda semana del experimento esta tendencia se invierte y predominan los fenómenos de formación ósea",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W1574474074",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2336852379",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2336852379",
+            "doi": null,
+            "title": "Utilidad de la sonografía transcraneal en el parkinsonismo farmacológico: ¿puede predecir la respuesta a la retirada del fármaco parkinsonizante?",
+            "publicationDate": "2015-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Araceli Alonso Cánovas"
+            ],
+            "source": "e_Buah",
+            "abstract": "Introducción y objetivos: La hiperecogenicidad de la sustancia negra (SN) detectada por sonografía transcraneal (STC) es un biomarcador fiable para el diagnóstico de Enfermedad de Parkinson (EP), fácil de obtener de forma económica y no invasiva por neurosonólogos expertos. El parkinsonismo inducido por fármacos (PIF) es la segunda causa más frecuente de parkinsonismo: su diagnóstico es complejo porque el 15% de los casos de posible PIF son una EP desenmascarada. El SPECT-DaTSCAN es capaz de distinguirlas, pero conlleva mayor coste, invasividad y contaminación. Analizamos la utilidad de la STC en el contexto del PIF, valorando su capacidad para predecir la respuesta clínica a la retirada del fármaco potencialmente parkinsonizante (FPP). Material y Métodos: Estudio observacional prospectivo (20 meses) de pacientes con posible PIF atendidos en nuestro hospital universitario, con recogida y análisis de variables clínicas, sonográficas y pronósticas (Fase 1). El diagnóstico final (PIF/EP) se estableció por la evolución tras la retirada del FPP o por SPECT-DaTSCAN en caso de mantenerse el FPP. Se diseñaron dos estudios complementarios (Fase 0 y Fase V) en población control y pacientes c",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2336852379",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3010291860",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3010291860",
+            "doi": "https://doi.org/10.14422/rib.i12.y2020.011",
+            "title": "Utilización de animales en la investigación biomédica y médica: Un estudio preliminar",
+            "publicationDate": "2020-02-27",
+            "workType": "article",
+            "authors": [
+              "Kenia Raquel Moctezuma Viera"
+            ],
+            "source": "Revista Iberoamericana de Bioética",
+            "abstract": "El uso de animales en la investigación biomédica es reconocido globalmente por su relevancia en la comprensión de diversas afectaciones en la biología y funcionalidad de especies animales, particularmente del ser humano. Los animales han facilitado la obtención de conocimiento para prevención, diagnóstico y tratamiento de patologías diversas que involucran la fisiología y homeostasis de sistemas como el endocrino, nervioso e inmune, por mencionar parte de la compleja biología del ser humano. Así, en la intervención de especies animales, a través de la investigación con fines de mejora en la salud humana, se han generado comités de índole nacional e internacional que regulan la manipulación de los organismos vivos, para establecer medidas adecuadas de selección, manejo e intervención que eviten dañar a los individuos desde los procesos de investigación. Sin embargo, la intervención de animales no humanos no siempre se da en las mejores condiciones para los individuos intervenidos con fines clínicos y biomédicos, por lo que se hace necesario obtener información acerca de la investigación con animales no humanos, considerando la intervención y las condiciones de desarrollo de las espe",
+            "citedByCount": 12,
+            "url": "https://doi.org/10.14422/rib.i12.y2020.011",
+            "primaryField": "Veterinary"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7163304604",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7163304604",
+            "doi": null,
+            "title": "Estudio de la relevancia del Consejo General de Colegios Oficiales de Farmacéuticos De España en el avance y progreso de la profesión farmacéutica",
+            "publicationDate": "2026-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Carmen de Fátima Recio Jaraba"
+            ],
+            "source": "e_Buah",
+            "abstract": "La presente tesis doctoral analiza el papel desempeñado por el Consejo General de Colegios Oficiales de Farmacéuticos de España (CGCOF) en la evolución y consolidación de la profesión farmacéutica y del modelo español de Farmacia a lo largo de los siglos XX y XXI. Partiendo de una perspectiva histórico-documental, el estudio examina el contexto institucional, normativo y profesional en el que se ha desarrollado la actividad del CGCOF desde su creación en 1938 hasta la actualidad, destacando su relevancia como interlocutor clave entre la profesión farmacéutica y las administraciones públicas. Se pone de manifiesto que la organización colegial farmacéutica tiene sus raíces en los gremios y cofradías medievales, evolucionando posteriormente hacia los Colegios Oficiales de Farmacéuticos provinciales y, finalmente, hacia una estructura nacional de coordinación. En este proceso, la Unión Farmacéutica Nacional y la Junta Nacional de Farmacia constituyeron antecedentes fundamentales del actual CGCOF. La investigación realizada en el periodo descrito se estructura en tres ejes: la evolución de la organización interna del propio Consejo, su labor en la consolidación del modelo español de far",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7163304604",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "crossref:10.1787/888934295793",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888934295793",
+            "title": "Graphique 4.1. La confianza en el Gobierno nacional ha disminuido en los últimos años y se recuperó en 2020, aunque la aprobación de la gestión de los gobiernos de la crisis del COVID-19 se mantuvo altamente volátil",
+            "publicationDate": "2021-12-20",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/888934295793",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.12795/anduli.2024.i26.02",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.12795/anduli.2024.i26.02",
+            "title": "Bienestar Animal: políticas y sociedad.",
+            "publicationDate": "2024",
+            "workType": "journal-article",
+            "authors": [
+              "Francisco Sánchez-Herrera"
+            ],
+            "source": "Anduli",
+            "abstract": "Los países europeos están reconociendo gradualmente los derechos de los animales e implementando políticas sociales específicas. Particularmente en España, el debate se intensifica con la aprobación de la ley 17/2021 sobre bienestar animal. Esta investigación busca analizar los principales argumentos sobre los animales como sujetos de derecho en nuestras sociedades. La metodología consiste en una revisión sistemática de la literatura especializada. Los resultados revelan cuatro ejes argumentativos. El primero se enfoca en políticas europeas y nacionales que desde la década de 1980 consideran a los animales como seres sintientes, vinculando su buen trato con las ayudas de la PAC. El segundo destaca los beneficios físicos y psicológicos de la relación humano-animal. Un tercer eje aborda la inclusión social de los animales por parte de partidos políticos socialdemócratas. Finalmente, un cuarto eje surge con la ampliación del concepto de ciudadanía a los animales, liderado por “Zoopolis” en 2011. Como principales conclusiones, el bienestar animal se vislumbra como un concepto revisable, que se aproxima hacia el de ciudadanía, en conexión y sinergia con el de bienestar social.",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.12795/anduli.2024.i26.02",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv2zjz6t1.11",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv2zjz6t1.11",
+            "title": "Esencia neoliberal de las políticas de protección social de los Gobiernos del país que se han sucedido después de la aprobación de la Constitución Política de 1991",
+            "publicationDate": "2022-07-31",
+            "workType": "book-chapter",
+            "authors": [
+              "Luz Mery Mejía-Ortega",
+              "Álvaro Cardona"
+            ],
+            "source": "El derecho fundamental a la salud y la seguridad social a 30 años de la Constitución Política de 1991",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv2zjz6t1.11",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26640/cecoldo.articulo_00080",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26640/cecoldo.articulo_00080",
+            "title": "El camino para la aprobación del Convenio Internacional para el control y la gestión del agua de lastre y los sedimentos de buques en Colombia",
+            "publicationDate": "2024-12-18",
+            "workType": "database",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26640/cecoldo.articulo_00080",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv75d9t4.9",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv75d9t4.9",
+            "title": "Estadía en hogar:",
+            "publicationDate": "1993-01-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Japón y el mundo en la década de los noventa",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv75d9t4.9",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:PMC6187869",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LX Congreso Nacional de la Sociedad Española de Hematología y Hemoterapia Granada, España, 11-13 de octubre, 2018",
+            "publicationDate": "2018-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC6187869",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC6592539",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LIX Congreso Nacional de la Sociedad Española de Hematología y Hemoterapia : Málaga, España, 26–28 de octubre, 2017",
+            "publicationDate": "2017-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC6592539",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:24721268",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/s0325-7541(14)70041-0",
+            "title": "[Knowledge of zoonoses transmission routes and of the species concerned among rural workers].",
+            "publicationDate": "2014-01-01",
+            "workType": null,
+            "authors": [
+              "Molineri AI",
+              "Signorini ML",
+              "Tarabla HD"
+            ],
+            "source": "Revista Argentina de microbiologia",
+            "abstract": "The aim of this study was to evaluate the level of awareness of zoonoses among rural workers and their potential associations with socio-demographic factors. A cross-sectional study was performed by holding personal interviews (N=110, n=94) using a structured questionnaire. The statistical analysis included the χ(2) test, the Student's t test and Pearson and Spearman correlations. The highest level of awareness was found for trichinosis, rabies and scabies. Species transmitting brucellosis, tuberculosis and anthrax were well known, but not their modes of transmission. The least known diseases were toxocariasis and hydatidosis, followed by leptospirosis and toxoplasmosis. Significant associations were found (p<0.001) between the knowledge of transmitting species and the modes of transmission. Senior male owners, married, and living in urban areas showed the highest overall knowledge of zoonoses. Awareness of zoonoses among rural workers is inadequate. Veterinarians in conjunction with risk insurers may play a key role in providing information to people at risk.",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.1016/s0325-7541(14)70041-0",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      },
+      {
+        "claim": "El 65% de los estudios post-aprobación se originan en entornos no industriales.",
+        "searchedAt": "2026-12-10T09:23:11.708Z",
+        "resultCount": 11,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 1
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2737834566",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2737834566",
+            "doi": null,
+            "title": "Estudio de pre-factibilidad de una planta de galvanizado en caliente para el sector industrial metal mecánica",
+            "publicationDate": "2016-12-01",
+            "workType": "dissertation",
+            "authors": [
+              "César Eduardo Delgado Enríquez",
+              "Manuel Angel Bravo Palacios"
+            ],
+            "source": "renati",
+            "abstract": "Propone un valor sólido para instalar una planta de galvanizado que capte un mercado en crecimiento en busca de una solución definitiva a los excesivos costos de mantenimiento generados por la corrosión. El panorama del acero galvanizado en nuestro país es provisorio y su mercado está en expansión a una tasa de crecimiento anual que varía entre 5% y 13% en los últimos años. Por otro lado, queda comprobado que año a año el segmento empresarial manufacturero a nivel nacional incurre en costos directos relacionados a la corrosión con un valor actualizado al 2013 de S/. 3 607 mil millones. De esta forma, se crea una necesidad a satisfacer y un escenario atractivo para invertir en este proyecto. La metodología utilizada fue un estudio cualitativo y cuantitativo de todas las variables que rigen sobre la oferta y demanda del acero galvanizado. Se realizó un análisis para determinar la futura demanda insatisfecha proyectada a 10 años, validando que en todos los años sería superior a la demanda del proyecto. Por su parte, se utilizaron herramientas de ingeniería para definir la ubicación, capacidad instalada (ton/año), distribución de espacios de la planta de galvanizado y tecnología apropi",
+            "citedByCount": 5,
+            "url": "https://openalex.org/W2737834566",
+            "primaryField": "Economics, Econometrics and Finance"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2594564145",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2594564145",
+            "doi": null,
+            "title": "Los laboratorios ciudadanos. Un estudio de caso: El Medialab-Prado y su impacto en el ámbito local",
+            "publicationDate": "2016-07-01",
+            "workType": "dissertation",
+            "authors": [
+              "Criado Valladares",
+              "María Esther"
+            ],
+            "source": "O2 - Repositori Institucional (Universitat Oberta de Catalunya)",
+            "abstract": "La naturaleza de los laboratorios ciudadanos es muy diversa y comprende prácticas muy heterogéneas; este estudio realizará un análisis de caso del Medialab-Prado (en adelante \"MLP\") y su impacto en el contexto local, concretamente del barrio de Lavapiés. Un diagnóstico inicial del equipamiento permite identificar un cierto carácter paradójico en su relación con el entorno: si bien los contenidos del mismo estimulan la producción de identidad local, también forma parte del proyecto de regeneración urbana del centro, destinada a la revalorización simbólica de los barrios degradados del distrito y por tanto a su gentrificación. El estudio realiza una exploracióm del rol del MLP en relación al desarrollo urbano local a través de un planteamiento metodológico cualitativo que aborda los diversos ámbitos implicados en el objeto de estudio: el concepto de laboratorio ciudadano, la cultura como motor de desarrollo, las políticas urbanísticas y culturales locales y los procesos \"bottom-up\" del barrio. Esta primera aproximación a los laboratorios en relación a su entorno pretende identificar sus sinergias en un contexto transcultural y de esta manera poder visibilizar el alcance de la cultura",
+            "citedByCount": 9,
+            "url": "https://openalex.org/W2594564145",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2132741268",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2132741268",
+            "doi": null,
+            "title": "Estudio de la gestión de la convivencia escolar en centros de Educación Secundaria de Andalucía : una propuesta de evaluación basada en el Modelo EFQM",
+            "publicationDate": "2013-03-20",
+            "workType": "dissertation",
+            "authors": [
+              "Sara Conde Vélez"
+            ],
+            "source": "Repositorio Institucional de la Universidad de Huelva (Universidad de Huelva)",
+            "abstract": "Este trabajo de tesis doctoral se articula en tomo a seis capítulos, los tres primeros destinados a la realización del marco teórico. En el cuarto capítulo, se presenta el diseño y desarrollo seguido en la investigación, se plantea la hipótesis, los objetivos y se hace una descripción del método, junto a los instrumentos de recogida de datos y los diferentes análisis efectuados para el tratamiento de los mismos. El objetivo principal de este trabajo es crear y validar un instrumento que sirva de referencia para la evaluación y gestión de la convivencia escolar. Partiendo de esta idea se ha realizado una adaptación del Modelo EFQM al ámbito de la convivencia escolar, aplicando el instrumento a una muestra de 46 centros de Educación Secundaria de Andalucía. En el capítulo quinto se presenta los resultados obtenidos y en el último capítulo se plantean las conclusiones, limitaciones y sugerencias del estudio",
+            "citedByCount": 61,
+            "url": "https://openalex.org/W2132741268",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7225520954",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7225520954",
+            "doi": null,
+            "title": "Saberes ancestrales. Estudio de caso: la comunidad de Los Chachis en Santo Domingo de los Tshachilas",
+            "publicationDate": "2016-06-01",
+            "workType": "dissertation",
+            "authors": [
+              "Ruth Elizabeth Ruiz Tacuri"
+            ],
+            "source": "Repositorio Digital de la Universidad Central del Ecuador",
+            "abstract": "En el presente estudio de investigación se tratará sobre la cultura de los Chachi desde un punto de vista crítico, desde el cual se demuestra cómo las tradiciones, costumbres y prácticas ancestrales se transforman a partir de los procesos de migración que han sido causa de la falta de trabajo y, primordialmente, al hecho de que la industria cultural de masas se ha encargado de crear imaginarios a manera de utopías que deben ser perseguidas por los ciudadanos, en este caso de la comunidad en mención, lo que ha llevado a la alienación de sus propios saberes, que ya no trascienden, y trae como resultado un cambio de identidad en la comunidad Chachi. Los diseños ancestrales han sido parte de las prácticas tradicionales de la comunidad, sin embargo se han visto relegadas por la postura de nuevas visiones, las que alienan la cosmovisión andina y la reemplazan por nuevas formas de ser; estas son impuestas por un sistema social y económico que limita la producción de artesanías por el hecho de que quienes las producen se ven obligados a vender su fuerza de trabajo para la subsistencia de la comunidad. Con la irrupción de nuevos procesos culturales y económicos la comunidad de los Chachi ha",
+            "citedByCount": 11,
+            "url": "https://openalex.org/W7225520954",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1489683007",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1489683007",
+            "doi": null,
+            "title": "Estudio descriptivo de los programas de garantía social de iniciación profesional en los centros de Granada",
+            "publicationDate": "2011-04-13",
+            "workType": "dissertation",
+            "authors": [
+              "C.Guillermo Alberto Perez Fernandez",
+              "María Esther"
+            ],
+            "source": "Institutional Repository of the University of Granada (University of Granada)",
+            "abstract": "Tesis Univ. Granada. Departamento de Didáctica y Organización Escolar. Leída el 6 de noviembre de de 2007",
+            "citedByCount": 4,
+            "url": "https://openalex.org/W1489683007",
+            "primaryField": "Economics, Econometrics and Finance"
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv1k03njt.14",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv1k03njt.14",
+            "title": "LA ALTERACIÓN DE LA CALIDAD AMBIENTAL EN SECTORES INDUSTRIALES Y LA IMPORTANCIA DEL ANÁLISIS DEL PERFIL SOCIODEMOGRÁFICO Y EPIDEMIOLÓGICO DE LAS POBLACIONES ESTABLECIDAS EN LOS ENTORNOS INMEDIATOS",
+            "publicationDate": "2020-09-30",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Ecología industrial",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.2307/j.ctv1k03njt.14",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/888934295793",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888934295793",
+            "title": "Graphique 4.1. La confianza en el Gobierno nacional ha disminuido en los últimos años y se recuperó en 2020, aunque la aprobación de la gestión de los gobiernos de la crisis del COVID-19 se mantuvo altamente volátil",
+            "publicationDate": "2021-12-20",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/888934295793",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.36677/qret.v27i1.23210",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36677/qret.v27i1.23210",
+            "title": "Contrastes socio-territoriales de los entornos periurbanos en el proceso de una integración urbana metropolitana. El caso Tesistán, Zapopan",
+            "publicationDate": "2025-01-01",
+            "workType": "journal-article",
+            "authors": [
+              "Jesús Mora Mora"
+            ],
+            "source": "Quivera Revista de Estudios Territoriales",
+            "abstract": "Este artículo examina la expansión de una metrópoli y cómo surge la incorporación de los pueblos rurales, con base en diferenciaciones territoriales. La investigación se centra en enriquecer la comprensión de las evoluciones urbanas, con enfoque en la dispersión de la ciudad y la fragmentación comunitaria territorial; y las claras desigualdades sociales como resultado. Los desafíos metodológicos se centraron en analizar la complejidad de las propuestas de uso de suelo contrastante, en un contexto urbano en específico, así como toda la problemática que esto conlleva. Se realizó una revisión bibliográfica para desarrollar un enfoque teórico sobre dos perspectivas: lo espacial-social y la fragmentación territorial, con el fin de comprender la dicotomía rural urbana. Asimismo, se efectuó un estudio exploratorio y descriptivo para vislumbrar la dinámica metropolitana y en el entorno geográfico de Tesistán, Zapopan, con la utilización de elementos multimedia. Como resultado, permitirá conocer un patrón de crecimiento que ha experimentado una región del área metropolitana durante las últimas décadas. Es pertinente revisar a fondo las circunstancias actuales que influyen en la actividad ur",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.36677/qret.v27i1.23210",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv1k03njt.8",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv1k03njt.8",
+            "title": "EL SANEAMIENTO EN EL ENTORNO Y EN EL INTERIOR DE LOS CENTROS INDUSTRIALES",
+            "publicationDate": "2020-09-30",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Ecología industrial",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv1k03njt.8",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv1k03njt.9",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv1k03njt.9",
+            "title": "LOS CENTROS INDUSTRIALES Y LOS IMPACTOS AMBIENTALES",
+            "publicationDate": "2020-09-30",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Ecología industrial",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv1k03njt.9",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:PPR607489",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2139/ssrn.4302390",
+            "title": "Adaptación y expectativas del sector empresarial en Boyacá (Business Sector Adaptation and Expectations in Boyacá, Colombia)",
+            "publicationDate": "2022-12-27",
+            "workType": null,
+            "authors": [
+              "Preciado MP",
+              "Sierra EYV",
+              "Parra MAR",
+              "Bustamante WS",
+              "Caro MLH",
+              "Ochoa C",
+              "Suárez L",
+              "Suárez H"
+            ],
+            "source": null,
+            "abstract": "Spanish Abstract: El choque generado por la pandemia del COVID-19 propició barreras y retrocesos tanto en los ámbitos de la salud como en lo económico y social, esta afectación a la cotidianidad en la cual se movían tanto las empresas como los individuos, implicó una amplia pérdida en el nivel de empleo tanto a nivel departamental como nacional y en general a nivel mundial una contracción de los sectores económicos. En este sentido y dada la relevancia de los resultados del estudio \"Efectos y expectativas de recuperación económica frente a la pandemia COVID-19 en el departamento de Boyacá\" surgió el interés de retomar el análisis allí realizado y complementarlo mediante la integración de la revisión de las capacidades que aportaron a los procesos de adaptación empresarial y aquellas que no reflejaron buenos resultados, buscando los posibles puntos de quiebre en los cuales las medidas de fortalecimiento empresarial puedan ser de utilidad y contribuyan al logro de las condiciones para continuar en las sendas de crecimiento que aporten a la restauración de los puestos de trabajo perdidos con ocasión de la crisis. English Abstract: The shock generated by the COVID-19 pandemic caused ba",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2139/ssrn.4302390",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      },
+      {
+        "claim": "El 22% de los estudios post-aprobación tienen objetivos limitados a eficacia, farmacocinética o descubrimiento de fármacos.",
+        "searchedAt": "2026-12-10T09:24:18.654Z",
+        "resultCount": 13,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 3
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2150311543",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2150311543",
+            "doi": null,
+            "title": "Paradigmas actuales en las etapas tempranas del proceso de descubrimiento y desarrollo de nuevos fármacos",
+            "publicationDate": "2011-01-01",
+            "workType": "article",
+            "authors": [
+              "Fernando Peláez"
+            ],
+            "source": "Anales de química",
+            "abstract": "Resumen: El proceso de descubrimiento y desarrollo de nuevos fármacos ha sufrido cambios profundos desde los años 90 hasta la actualidad. El moderno paradigma está basado en el concepto de diana terapéutica como punto de partida, identificándose moléculas que puedan interferir en su función usualmente a través de un proceso de búsqueda masiva (screening) a partir de colecciones de compuestos químicos. A partir de los compuestos identificados con mejores propiedades (leads) se generan derivados con propiedades optimizadas, hasta que se llega a un candidato a fármaco que pasará a las últimas etapas de desarrollo preclínico y ensayos clínicos antes de su comercialización. Palabras clave: Fármacos, dianas, cribado, ADME.Abstract: The process of discovery and development of new drugs has undergone profound changes from the 90s to date. The modern paradigm is based on the concept of therapeutic target as starting point, and molecules able to interfere with its function are usually identified through a massive screening of compound libraries. The compounds identified with the best properties (leads) are used to generate derivatives with improved properties, finally reaching a drug candida",
+            "citedByCount": 9,
+            "url": "https://openalex.org/W2150311543",
+            "primaryField": "Pharmacology, Toxicology and Pharmaceutics"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1683343450",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1683343450",
+            "doi": null,
+            "title": "Primeras administraciones de un nuevo antileucotrieno en humanos: seguridad y farmacocinética. Papel del modelado poblacional en el desarrollo clínico de nuevos compuestos",
+            "publicationDate": "2007-05-04",
+            "workType": "dissertation",
+            "authors": [
+              "Ilonka Zsolt Fradera"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "Esta tesis investiga el inicio del desarrollo clínico de un nuevo inhibidor de la lipooxigeanasa, el AM-24, que había superado la fase preclínica. Para ello se planteó un programa inicial de desarrollo de fase I con objeto de investigar la tolerabilidad y primeras características farmacocinéticas y farmacodinámicas tras las primeras administraciones en humanos. Dentro de dicho programa, se diseñaron i) un primer estudio, cuyo objetivo principal era la determinación de la dosis máxima tolerada tras dosis única y que permitiría obtener adicionalmente los primeros datos farmacocinéticos y farmacodinámicos en voluntarios sanos y ii) un segundo estudio que permitiría evaluar las características farmacocinética y tolerabilidad del compuesto tras ser administrado a dosis repetidas. Tanto para el diseño del estudio a dosis repetidas como para la evaluación farmacocinética de los resultados del mismo, adicionalmente a los estudios \"in vivo\" realizados, se han utilizado técnicas de modelado farmacocinético/farmacodinámico muy innovadoras, como la simulación o la aplicación de la aproximación poblacional. A pesar de que el compuesto presenta unas características farmacocinéticas de no lineali",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W1683343450",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2613907511",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2613907511",
+            "doi": null,
+            "title": "Estudio multicéntrico sobre la evaluación de los usos fuera de ficha técnica y usos compasivos de medicamentos",
+            "publicationDate": "2016-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Muñoz García",
+              "Azucena del Rocío"
+            ],
+            "source": "Repositorio Institucional de la Universidad de Málaga (University of Málaga)",
+            "abstract": "Se trata de un estudio transversal, multicéntrico, sobre las solicitudes de usos fuera de ficha técnica y usos compasivos de medicamentos, realizadas durante el año 2010 en 7 centros hospitalarios de la Comunidad Autónoma Andaluza. Objetivos: Analizar el nivel de evidencia científica en el que sustentan las indicaciones de usos off-label. Describir la magnitud y perfil de las solicitudes de uso compasivo. Valorar la actividad investigadora a través de los ensayos clínicos en marcha para cada una de las indicaciones off-label. Analizar el nivel de evidencia para cada indicación off-label después de 5 años y valorar los cambios. Conocer los grupos farmacológicos, áreas clínicas y procesos patológicos que con mayor frecuencia se asocian a estos usos. Resultados: Se analizaron un total de 1043 solicitudes de usos fuera de ficha técnica, que implicaron a 101 medicamentos distintos para 256 indicaciones diferentes. Alguno de estos medicamentos son de uso extendido y común entre los centros, como es el caso de adalimumab, bevacizumab, micofenolato y rituximab. El mayor número de indicaciones distintas fueron solicitadas desde los servicios de Onco-Hematología. Los servicios que mayor volu",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2613907511",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1574102765",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1574102765",
+            "doi": "https://doi.org/10.35537/10915/43315",
+            "title": "Búsqueda racional de nuevos fármacos antichagásicos inhibidores de la cruzipaína",
+            "publicationDate": "2014-10-30",
+            "workType": "dissertation",
+            "authors": [
+              "Carolina L. Bellera"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "En el presente trabajo de tesis se propone descubrir nuevos agentes terapéuticos aplicables en la farmacoterapia de la Enfermedad de Chagas, mediante Cribado Virtual (CV) (también conocido como screening o tamizado virtual) de grandes bases de datos de compuestos químicos. La diversidad química de las bases de datos utilizadas permitirá encontrar prototipos activos novedosos (nuevos líderes). Se han desarrollado, desde el ligando, modelos computacionales capaces de establecer qué características estructurales fundamentales debe reunir un compuesto químico para poseer actividad inhibitoria sobre la cruzipaína (Cz). La Cz es la principal cisteín proteasa del Trypanosoma cruzi (T. cruzi), involucrada en diversas etapas relacionadas con el ciclo de vida del parásito lo cual la convierte en un interesante blanco terapéutico para el desarrollo de nuevos fármacos antichagásico. Aplicamos el conocimiento teórico generado en la búsqueda racional, mediante CV, de nuevos agentes terapéuticos contra la enfermedad de Chagas, contrastando cada estructura química de la base de datos con los modelos generados, para determinar qué compuestos de la base de datos cumplen con los requisitos estructura",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.35537/10915/43315",
+            "primaryField": "Pharmacology, Toxicology and Pharmaceutics"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1581844844",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1581844844",
+            "doi": null,
+            "title": "Miotoxicidad por estatinas en pacientes trasplantados cardiacos y utilidad de estudios genéticos para mejorar la seguridad de dichos fármacos",
+            "publicationDate": "2013-09-18",
+            "workType": "dissertation",
+            "authors": [
+              "Raquel Marzoa Rivas"
+            ],
+            "source": "RUC (Universidade Da Coruña)",
+            "abstract": "[Resumen] INTRODUCCIÓN: Ensayos clínicos randomizados sugieren que la toxicidad muscular por estatinas en pacientes trasplantados cardiacos (TC) es baja y comparable a la observada en la población general. El tratamiento hipolipemiante intensivo, la polimedicación y la comorbilidad asociada convierte a los pacientes TC en un subgrupo con un riesgo potencial de miotoxicidad secundaria al uso de estatinas superior a la población general. Datos obtenidos de estudios observacionales sugieren que dicha toxicidad en la práctica clínica es mayor a la descrita. OBJETIVOS: El objetivo primario del estudio fue determinar la incidencia de miotoxicidad asociada al uso de estatinas en una cohorte de 515 pacientes trasplantados cardiacos en la práctica clínica habitual. Se consideraron objetivos secundarios del estudio la evaluación de aquellos los factores genéticos y no genéticos asociados a un incremento de riesgo de toxicidad. MÉTODOS: Estudio anidado en una cohorte histórica de 515 TC entre Abril-1991 y Enero-2011. El grado de toxicidad muscular se definió como: a) Mialgias: dolor muscular sin elevación de CPK; b) Elevación de CPK leve: CPK = 10 veces límite máximo de la normalidad (LMN) co",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W1581844844",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "crossref:10.48190/9789942530684",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.48190/9789942530684",
+            "title": "El Viaje de los Fármacos: Farmacocinética, Farmacodinamia e Interacciones Farmacológicas",
+            "publicationDate": "2025-11-01",
+            "workType": "edited-book",
+            "authors": [
+              "Viviana García Mir",
+              "Geovanny Efrén Ramón Japón",
+              "Raquel Estefanía Sánchez Prado"
+            ],
+            "source": null,
+            "abstract": "El conocimiento profundo del recorrido que siguen los medicamentos en el organismo, su interacción con las estructuras biológicas y los efectos que producen constituye un pilar esencial en la formación de los profesionales de la salud. Este libro nace como respuesta a la necesidad de contar con un material actualizado, didáctico y contextualizado sobre los fundamentos de la farmacocinética, la farmacodinamia y las interacciones farmacológicas.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.48190/9789942530684",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18567/sebbmdiv_anc.2011.03.1",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18567/sebbmdiv_anc.2011.03.1",
+            "title": "El impacto de las nuevas tecnologías de cribado farmacológico en el proceso de descubrimiento de fármacos",
+            "publicationDate": "2011-03-01",
+            "workType": "report",
+            "authors": [
+              "Emilio Díez Monedero"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18567/sebbmdiv_anc.2011.03.1",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1157/13120774",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1157/13120774",
+            "title": "Sobre el descubrimiento de los fármacos hipolipemiantes",
+            "publicationDate": "2008-05",
+            "workType": "journal-article",
+            "authors": [
+              "José María Mostaza Prieto"
+            ],
+            "source": "Medicina Clínica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1157/13120774",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.17561/ree.n2.2022.6442",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.17561/ree.n2.2022.6442",
+            "title": "Investigación de los efectos del aprendizaje y de la orientación a los objetivos de rendimiento sobre la eficacia creativa del equipo y el rendimiento del desarrollo de nuevos servicios en la organización",
+            "publicationDate": "2022-07-25",
+            "workType": "journal-article",
+            "authors": [
+              "Zafer Adiguzel",
+              "Fatma Sonmez Cakir"
+            ],
+            "source": "Revista de Estudios Empresariales. Segunda Época",
+            "abstract": "El propósito de este estudio era analizar las relaciones entre las variables de orientación alos objetivos de aprendizaje, orientación a los objetivos de rendimiento, apoyo ejecutivo,eficacia creativa del equipo y rendimiento del desarrollo de nuevos servicios. En el marcodel propósito de la investigación, se realizó un estudio con 592 empleados que trabajabanen organizaciones que operaban en el sector de la producción. Se utilizaron los programas IBM SPSS 25 e IBM SPSS AMOS de forma incremental, y se evaluaron y analizaron losdatos adquiridos. Como resultado del análisis, se destaca que las organizaciones deben darimportancia al aprendizaje y al rendimiento especialmente por sus efectos positivos. Dadoque la investigación se realiza sobre los empleados del sector de la producción, abarca unsector específico en un ámbito concreto. Los resultados de la investigación son aplicables alapoyo ejecutivo y al rendimiento de las empresas del sector de la producción para que seanmás eficaces. La investigación es original en cuanto a la evaluación de la orientación a losobjetivos de aprendizaje y la orientación a los objetivos de rendimiento en las empresas delsector de la producción.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.17561/ree.n2.2022.6442",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26754/desarrollo.cieds.3",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26754/desarrollo.cieds.3",
+            "title": "¿Qué desarrollo Queremos? la agenda Post 2015 y los objetivos de desarrollo : III Congreso Internacional de Estudios del Desarrollo sostenible",
+            "publicationDate": "2017-01-01",
+            "workType": "edited-book",
+            "authors": [
+              "Beatriz Rodriguez-Soria"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 5,
+            "url": "https://doi.org/10.26754/desarrollo.cieds.3",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:PMC6592539",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LIX Congreso Nacional de la Sociedad Española de Hematología y Hemoterapia : Málaga, España, 26–28 de octubre, 2017",
+            "publicationDate": "2017-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC6592539",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC5080843",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LVIII Congreso Nacional de la Sociedad Española de Hematología y Hemoterapia, Santiago de Compostela, Spain, 20–22 de octubre, 2016",
+            "publicationDate": "2016-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC5080843",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC4622474",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LVII CONGRESO NACIONAL DE LA SOCIEDAD ESPAÑOLA DE HEMATOLOGÍA Y HEMOTERAPIA, VALENCIA, SPAIN, 22–24 DE OCTUBRE, 2015",
+            "publicationDate": "2015-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC4622474",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "e0bb0b238496365d855f",
+    "slug": "analisis-de-la-persistencia-de-ensayos-con-animales-tras-la-aprobacion-r",
+    "title": "Análisis de la persistencia de ensayos con animales tras la aprobación regulatoria de fármacos",
+    "excerpt": "Un estudio sistemático revela que la mayoría de las investigaciones animales sobre fármacos aprobados por la FDA se realizan años después de su comercialización, planteando interrogantes sobre su valor añadido.",
+    "category": "biotecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-11T05:38:09.395Z",
+    "tags": [
+      "biotecnologia",
+      "veterinary",
+      "animal-testing-and-alternatives",
+      "biomedical-ethics-and-regulation",
+      "pharmaceutical-industry-and-healthcare"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Frecuencia y temporalidad de la investigación post-aprobación",
+        "paragraphs": [
+          "La investigación analizada examina la tendencia de realizar experimentos con animales en modelos de enfermedades para los cuales el fármaco ya cuenta con aprobación regulatoria. Según el estudio, el 84% de los 1,592 casos revisados se publicaron después de que el medicamento recibiera su aprobación oficial. De este grupo, un 67% de las investigaciones se llevó a cabo al menos tres años después de dicho proceso regulatorio, lo que indica una actividad científica prolongada en el tiempo tras la validación clínica inicial de los compuestos."
+        ]
+      },
+      {
+        "heading": "Origen y objetivos de los estudios analizados",
+        "paragraphs": [
+          "El estudio identifica que la mayoría de las investigaciones realizadas tras la aprobación provienen de entornos no industriales, representando el 65% del total. En cuanto a sus propósitos, se observa un solapamiento entre categorías: el 56% se centró en pruebas de eficacia, el 54% en comparaciones con otros fármacos y el 20% en la investigación de mecanismos de acción. No obstante, el 22% de estos estudios reportó objetivos limitados a la eficacia, farmacocinética o descubrimiento de fármacos, áreas usualmente asociadas a fases previas al uso humano."
+        ]
+      },
+      {
+        "heading": "Limitaciones y necesidad de clarificación científica",
+        "paragraphs": [
+          "Aunque el trabajo sugiere que los estudios post-aprobación pueden ser pertinentes para responder preguntas de carácter exploratorio o mecánico, subraya una falta de claridad conceptual. El análisis plantea la necesidad de definir qué conocimiento adicional aportan realmente estos ensayos animales una vez que la eficacia clínica para la indicación específica ya ha sido establecida en humanos. El estudio no establece una conclusión definitiva sobre la utilidad de estos ensayos, sino que señala la importancia de justificar su valor científico."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio demuestra una alta prevalencia de ensayos animales realizados años después de la aprobación de fármacos, principalmente en entornos académicos o no industriales. Si bien estos estudios pueden aportar datos sobre mecanismos de acción, existe una incertidumbre sobre la utilidad de repetir pruebas de eficacia o farmacocinética cuando la eficacia clínica ya está probada, lo que requiere una mayor delimitación de sus objetivos científicos."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Efficacy testing in animals continues long after drugs have received regulatory approval across therapeutic areas",
+        "url": "https://doi.org/10.1371/journal.pbio.3004109"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
