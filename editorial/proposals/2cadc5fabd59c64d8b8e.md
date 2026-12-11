@@ -1,6 +1,6 @@
 # Perspectiva histórica sobre la insomnio y la búsqueda del sueño ideal
 
-> Propuesta editorial pendiente de aprobación humana. No está publicada.
+> Artículo publicado tras aprobación editorial manual.
 
 Un análisis de tres milenios de historia del descanso revela que la lucha contra el insomnio es una constante humana, cuestionando la presión contemporánea por alcanzar la perfección en el sueño.
 
