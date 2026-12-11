@@ -1,6 +1,6 @@
 # CHINT
 
-**Ciencia, IA, Humanidad, Naturaleza y Tecnología**
+**Ciencia, Humanidad, IA, Naturaleza y Tecnología**
 
 CHINT es un sitio editorial estático con un blog dinámico y un pipeline de investigación asistido por IA. El proyecto conserva sus páginas HTML y usa archivos JSON versionados como fuente de contenido.
 
