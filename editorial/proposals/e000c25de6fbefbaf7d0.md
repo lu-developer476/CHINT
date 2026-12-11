@@ -1,6 +1,6 @@
 # Evaluación integrada de electrofisiología y contractilidad en tejidos cardíacos de ingeniería
 
-> Propuesta editorial pendiente de aprobación humana. No está publicada.
+> Artículo publicado tras aprobación editorial manual.
 
 Desarrollo de una plataforma para la monitorización simultánea de voltaje y fuerza en tejidos derivados de hiPSC, optimizando la detección de riesgos de cardiotoxicidad.
 
