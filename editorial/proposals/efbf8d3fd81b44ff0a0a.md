@@ -1,6 +1,6 @@
 # Análisis del contrato de apoyo en ingeniería para el transporte de la base lunar de la NASA
 
-> Propuesta editorial pendiente de aprobación humana. No está publicada.
+> Artículo publicado tras aprobación editorial manual.
 
 La agencia espacial estadounidense adjudica un contrato a a.i. solutions Inc. para fortalecer la logística y las operaciones de misión en el Centro Espacial Kennedy.
 
