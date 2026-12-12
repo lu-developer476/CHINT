@@ -1,0 +1,648 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "8c164f859190d5a47e44",
+  "createdAt": "2026-12-12T14:24:46.560Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "openalex-field-https://openalex.org/fields/34",
+    "name": "OpenAlex — Veterinary",
+    "url": "https://doi.org/10.5281/zenodo.25108439",
+    "publishedAt": "2026-12-12T00:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este repositorio contiene los conjuntos de datos, códigos analíticos y materiales suplementarios del estudio 'Hoof Shape Variation Associated with Equine Navicular Syndrome: A Geometric Morphometric Approach'. La investigación utiliza morfometría geométrica bidimensional, planimetría y morfometría convencional para comparar la morfología de la cápsula del casco en 22 caballos adultos, divididos en grupos con síndrome navicular (NS, n=11) y no afectados (NA, n=11). El estudio integra coordenadas de landmarks, análisis de componentes principales y análisis de clusters para caracterizar dimensiones anatómicas, áreas proporcionales y modularidad morfológica. Los autores presentan los resultados como una prueba de concepto exploratoria debido a las restricciones del diseño del estudio.",
+    "research_questions": [
+      "¿Existen variaciones en la morfología externa de la cápsula del casco asociadas con el síndrome navicular en caballos?",
+      "¿Cómo se distribuye la varianza de la forma del casco mediante el uso de morfometría geométrica y análisis de componentes principales?",
+      "¿Es posible identificar patrones de modularidad morfológica o relaciones alométricas que diferencien a los grupos NA y NS?"
+    ],
+    "claims_to_verify": [
+      "La morfometría geométrica puede caracterizar diferencias en la forma del casco entre caballos con y sin síndrome navicular.",
+      "Existen diferencias en la distribución de áreas proporcionales y dimensiones anatómicas localizadas entre los grupos estudiados.",
+      "El análisis de clusters puede identificar asociaciones entre la morfología del casco y la clasificación clínica del grupo."
+    ],
+    "limitations": [
+      "Tamaño de muestra limitado (n=22).",
+      "Diseño de estudio transversal post-mortem.",
+      "Clasificación diagnóstica operativa.",
+      "Los hallazgos son una prueba de concepto exploratoria y no patrones morfológicos validados para diagnóstico clínico."
+    ],
+    "suggested_angle": "Exploración de la morfometría geométrica como herramienta para identificar variaciones en la forma del casco asociadas al síndrome navicular.",
+    "confidence": "medium"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-12T14:17:47.017Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "La morfometría geométrica puede caracterizar diferencias en la forma del casco entre caballos con y sin síndrome navicular.",
+        "searchedAt": "2026-12-12T14:16:50.950Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.17579/libro_comunicacionessepd2023.o-028",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.17579/libro_comunicacionessepd2023.o-028",
+            "title": "DIFERENCIAS EN LA PRESENTACIÓN CLÍNICA DE PRIMER EPISODIO PSICÓTICO ENTRE PACIENTES CON Y SIN CONSUMO DE SUSTANCIAS",
+            "publicationDate": "2023",
+            "workType": "proceedings-article",
+            "authors": [],
+            "source": "Libro_Comunicaciones",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.17579/libro_comunicacionessepd2023.o-028",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4067/s0717-95022014000300041",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4067/s0717-95022014000300041",
+            "title": "Modelando la Varianza de la Forma: Morfometría Geométrica Aplicaciones en Biología Evolutiva",
+            "publicationDate": "2014-09",
+            "workType": "journal-article",
+            "authors": [
+              "Hugo A Benítez",
+              "Thomas A Püschel"
+            ],
+            "source": "International Journal of Morphology",
+            "abstract": "",
+            "citedByCount": 39,
+            "url": "https://doi.org/10.4067/s0717-95022014000300041",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4067/s0717-95022014000100056",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4067/s0717-95022014000100056",
+            "title": "Morfometría, Planimetría y Estereología en el Hueso Sesamoídeo Distal en Manos de Equinos con y sin Síndrome Navicular",
+            "publicationDate": "2014-03",
+            "workType": "journal-article",
+            "authors": [
+              "Paulo Salinas",
+              "Saúl Figueroa",
+              "Carlos Carrasco",
+              "Rodrigo Bañados"
+            ],
+            "source": "International Journal of Morphology",
+            "abstract": "",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.4067/s0717-95022014000100056",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4067/s0717-95022025000401179",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4067/s0717-95022025000401179",
+            "title": "Dimorfismo Sexual en la Forma del Cefalotórax de Ucides occidentalis (Ortmann, 1897): Un Análisis de Morfometría Geométrica",
+            "publicationDate": "2025-08",
+            "workType": "journal-article",
+            "authors": [
+              "René Rodríguez-Grimón",
+              "Melissa Jarama",
+              "Fedra Solano"
+            ],
+            "source": "International Journal of Morphology",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4067/s0717-95022025000401179",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.22550/2174-0909.2487",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22550/2174-0909.2487",
+            "title": "¿Puede explicar la teoría del flujo las diferencias de rendimiento escolar entre los niños con y sin TDAH?",
+            "publicationDate": "2011-01-01",
+            "workType": "journal-article",
+            "authors": [
+              "Manuel López Sánchez",
+              "Manuel Gabriel Jiménez-Torres",
+              "Daniel Guerrero Ramos",
+              "Manuel Enrique Lorenzo Martín"
+            ],
+            "source": "Revista Española de Pedagogía",
+            "abstract": "En este estudio se comprueba la relación del rendimiento escolar con el tiempo dedicado al estudio, las metas propuestas y las habilidades percibidas. La muestra ha estado compuesta por 121 alumnos con TDAH y 124 sin ningún tipo de trastorno. Se ha utilizado un diseño transversal comparando los resultados de ambos grupos. Los resultados obtenidos muestran que el grupo con TDAH dedica menos horas de estudio, se propone menos metas y sus habilidades percibidas son menores.En el grupo con TDAH el rendimiento está asociado a las metas y a las habilidades percibidas, pero no al tiempo. En cambio, en el grupo sin TDAH el rendimiento está relacionado con tiempo, metas y habilidades percibidas. El rendimiento escolar del grupo con TDAH ha sido explicado tanto por las metas como por las habilidades percibidas y en el grupo sin TDAH sólo ha estado explicado por las habilidades percibidas. Se discuten estos resultados y se proponen futuras líneas de investigación.Descriptores: autoeficacia",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22550/2174-0909.2487",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Existen diferencias en la distribución de áreas proporcionales y dimensiones anatómicas localizadas entre los grupos estudiados.",
+        "searchedAt": "2026-12-12T14:17:07.058Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1505295721",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1505295721",
+            "doi": null,
+            "title": "Tendencias y supervivencia de los casos de cáncer pediátrico atendidos en la Unidad de Oncología Infantil de Málaga entre 1980 y 2006",
+            "publicationDate": "2013-02-12",
+            "workType": "dissertation",
+            "authors": [
+              "Escobosa Sánchez",
+              "Olga María"
+            ],
+            "source": "Repositorio Institucional de la Universidad de Málaga (University of Málaga)",
+            "abstract": "Estudio retrospectivo del grupo de niños afectos de tumores sólidos atendidos en la Unidad de Oncología Infantil del Hospital Materno-Infantil de Málaga entre 1980 y 2006. Se describen la tendencia del número de casos atendidos en la Unidad para el global de tumores y por subgrupos, las características de los tumores, aspectos sociodemográficos, los síntomas al diagnóstico, el tiempo medio desde el comienzo de los síntomas hasta el diagnóstico, la supervivencia global y libre de eventos para el total de tumores y por subgrupos, así como los factores asociados a la supervivencia.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W1505295721",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2943947207",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2943947207",
+            "doi": "https://doi.org/10.17081/bonga.2300.c3",
+            "title": "La discapacidad: en la perspectiva de los determinantes sociales de la salud",
+            "publicationDate": "2017-03-10",
+            "workType": "book-chapter",
+            "authors": [
+              "Consuelo Vélez Álvarez",
+              "José Armando Vidarte Claros"
+            ],
+            "source": "Universidad Simón Bolívar eBooks",
+            "abstract": "Simón BolívarLa salud y su abordaje ha sido un asunto relevante en las agendas de trabajo de los principales organismos internacionales que velan por la infancia, la adultez y la vejez. Más aun cuando muchos de los hallazgos que hay tienen que ver con aspectos que la deterioran y que se constituyen en factores de riesgo que determinan socialmente la vida de personas con discapacidad. De allí que se haga necesario vincular los determinantes sociales de la salud con el fenómeno discapacidad. Para Álvarez (1) hablar de determinantes sociales de la salud y de la discapacidad, es hacer un abordaje de una estrategia que busca aplicar el conocimiento científico acumulado en relación a las causas últimas o estructuras de los problemas de salud y de recuperar estrategias de salud para todos. El mismo autor manifiesta, retomando algunos presupuestos de la comisión de determinantes sociales de la salud de 2006, que lo que se busca es establecer aquellos elementos de la estructura social que condicionan la posición que las personas alcanzan en la sociedad y que tienen un efecto directo en la distribución de los problemas o de los factores protectores de la salud. El presente capítulo se aborda",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.17081/bonga.2300.c3",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2486809804",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2486809804",
+            "doi": null,
+            "title": "Caracterización de células madre de la membrana timpánica : estudio de su localización anatómica en modelo animal",
+            "publicationDate": "2015-12-22",
+            "workType": "dissertation",
+            "authors": [
+              "Javier Moraleda Deleito"
+            ],
+            "source": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+            "abstract": "Objetivos: La membrana timpánica (MT) tiene capacidad de repararse fisiológicamente tras traumatismos, infecciones y otras patologías. Es lógico deducir que existe un nicho de células madre con capacidad regenerativa responsable de la reparación tisular a este nivel, pero existe muy poca información contrastada sobre ello. Nuestro objetivo fue confirmar la existencia y localización de células madre de la MT y realizar su aislamiento y caracterización. Metodología: Se utilizo un modelo murino C57BL/6J de 8-10 semanas, procedente del animalario de la Universidad de Murcia, siguiendo normativa vigente. Para extracción de MT se utilizaron varios protocolos quirúrgicos con inclusión o ausencia de martillo y annulus. Se realizaron técnicas de digestión enzimática y explantes para obtención de cultivo primario. Las células se sembraron a 1,25 x106 en frascos de cultivo de 25cm2 con alfa-MEM suplementado según protocolos estandarizados en estufas a 37ºC y 5% de C02. Se realizaron subcultivos, curvas de crecimiento y cuantificación de la proliferación celular con MTT. Se utilizó citómetro FACSCanto y un panel de 8 Ac monoclonales para la tipificación inmunofenotípica y RT-PCR para expresión",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2486809804",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1561105514",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1561105514",
+            "doi": null,
+            "title": "Función serotoninérgica y dimensiones de la personalidad",
+            "publicationDate": "2012-02-15",
+            "workType": "dissertation",
+            "authors": [
+              "Olga Borrego Hernando"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "Tratamos de demostrar la influencia de la función serotoninergica en determinadas dimensiones de la personalidad en un grupo de sujetos normales. Nuestros resultados sugieren que los sujetos inhibidos, con rasgos de personalidad anancastica, presentan hiperfuncion serotoninergica, que se manifestó en nuestro trabajo por hipersecreción de prolactina y de cortisol ante el bioquelante selectivo de la recaptación: fluoxetina. Los sujetos impulsivos presentan déficit serotoninergico, que se manifestó por hiposecreción hormonal.",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W1561105514",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2907140176",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2907140176",
+            "doi": "https://doi.org/10.14201/gredos.132793",
+            "title": "Estudio de calidad, seguridad y satisfacción en la colonoscopia de cribado del cáncer colorrectal en el Área de Salud de Salamanca",
+            "publicationDate": "2016-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Alberto Álvarez Delgado"
+            ],
+            "source": "Gredos (University of Salamanca)",
+            "abstract": "[ES]La heterogeneidad existente en la realización de la colonoscopia por endoscopistas se intenta solventar con la creación de los indicadores de calidad, variables fiables que valoren la colonoscopia y podamos establecer una serie de requisitos mínimos para la misma. La tasa de detección de adenomas y de adenomas avanzados son los dos indicadores que mejor determinan la calidad de la técnica, así con tasas altas podemos decir que mejora la calidad de la misma. Otro criterio, es la seguridad de la prueba basada en bajas tasas de complicaciones. La satisfacción tras la realización de la prueba es medible mediante la realización de encuesta validadas. Nuestro estudio se baso en la creación de un protocolo de mejora de la calidad de la colonoscopia de cribado de la cáncer colorrectal y la comparación con otro grupo control que no se aplico dicho protocolo. El protocolo es basa en una llamada telefónica para informar de la prueba a los pacientes, cambiar la forma de preparación (dosis fraccionada y tiempo de ayunas menor de 6 horas), monitorizar otros indicadores de calidad, monitorizar la seguridad del protocolo y realización de una encuesta de satisfacción. En el grupo del protocolo ",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.14201/gredos.132793",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "crossref:10.22456/1982-5269.38486",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22456/1982-5269.38486",
+            "title": "De la concentración del poder en los grupos fundadores a la distribución entre grupos emergentes. La democracia interna del Partido Acción Nacional en México (1939-2012)",
+            "publicationDate": "2013-08-23",
+            "workType": "journal-article",
+            "authors": [
+              "Alberto Espejel Espinoza"
+            ],
+            "source": "Revista Debates",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.22456/1982-5269.38486",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15581/10171/69331",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15581/10171/69331",
+            "title": "Análisis de los efectos causados en la ventana redonda y áreas anatómicas adyacentes, por la inserción de una guía de electrodos de implante coclear en Macaca fascicularis",
+            "publicationDate": "2024-04-15",
+            "workType": "dissertation",
+            "authors": [
+              "Sebastian Picciafuoco"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15581/10171/69331",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.35297687.5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.35297687.5",
+            "title": "Diferencias anatómicas esenciales entre la dentición temporal y la permanente",
+            "publicationDate": "2025-08-04",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Manual de anatomía dental",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.35297687.5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35537/10915/3329",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/3329",
+            "title": "Distribución del ingreso en América Latina: caracterización de las diferencias entre países",
+            "publicationDate": "2019-09-02",
+            "workType": "dissertation",
+            "authors": [
+              "Francisco Haimovich"
+            ],
+            "source": null,
+            "abstract": "Este trabajo explora las diferencias entre las distribuciones del ingreso de las áreas urbanas de América Latina a través de ejercicios de microsimulaciones. Los principales insumos de estos ejercicios lo constituyen los microdatos de las encuestas de hogares de 16 países de la región. Los resultados indican que las diferencias entre países en los retornos a la educación formal y a factores inobservables en términos de salarios horarios dan cuenta de gran parte de las diferencias en pobreza y desigualdad entre las economías de la región. Las diferencias en términos de estructura sectorial del empleo, horas trabajadas, empleo, fecundidad, estructura de edades, diferencias salariales por género y edad, y aun de estructura educativa parecen tener, en promedio, un papel algo menor.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/3329",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14422/cir.i18.y2020.005",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14422/cir.i18.y2020.005",
+            "title": "¿Un califato islámico en el Sahel?",
+            "publicationDate": "2020-07-19",
+            "workType": "journal-article",
+            "authors": [
+              "Iván Santo-Tomás López"
+            ],
+            "source": "Comillas Journal of International Relations",
+            "abstract": "Este artículo compara las condiciones políticas, sociales e históricas del Estado de Irak en el momento de la expansión territorial de Daesh con las condiciones políticas, sociales e históricas presentes actualmente en el Estado de Mali. Para el análisis se emplea el modelo de extremismo de John M. Berger, las diversas teorías sociológicas que lo acompañan y otros análisis sobre la presencia de potencias extranjeras en Estados débiles. El análisis a través de este modelo permite constatar cómo se han forjado las identidades grupales tanto en Irak como en Mali, cómo estos grupos han entrado en conflicto en ocasiones patrocinados por potencias extranjeras y cómo las organizaciones yihadistas han aprovechado el conflicto intergrupos para engrosar sus filas, legitimarse, y en el caso de Daesh, expandirse para fundar un Califato en Oriente Medio. Tras establecer similitudes y diferencias entre los casos de Irak y Mali, se determina si una expansión similar a la de Daesh y protagonizada por grupos yihadistas podría tener lugar en el territorio maliense.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14422/cir.i18.y2020.005",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El análisis de clusters puede identificar asociaciones entre la morfología del casco y la clasificación clínica del grupo.",
+        "searchedAt": "2026-12-12T14:17:26.971Z",
+        "resultCount": 12,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 2
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2249439528",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2249439528",
+            "doi": "https://doi.org/10.6092/10446_978-88-89804-24-7_p51",
+            "title": "La neolog�a l�xica en el discurso del turismo: an�lisis de blogs profesionales del corpus Linguaturismo",
+            "publicationDate": "2013-01-01",
+            "workType": "book-chapter",
+            "authors": [
+              "Elena Carpi"
+            ],
+            "source": "CINECA IRIS Institutial research information system (University of Pisa)",
+            "abstract": "",
+            "citedByCount": 5,
+            "url": "https://doi.org/10.6092/10446_978-88-89804-24-7_p51",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2794986776",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2794986776",
+            "doi": null,
+            "title": "Caracterización de los sistemas de explotación equina en la provincia del Azuay",
+            "publicationDate": "2018-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "David Duchimaza Borja",
+              "Ximena Morocho Farez"
+            ],
+            "source": "Repositorio Institucional (Universidad de Cuenca)",
+            "abstract": "El objetivo de esta investigación fue caracterizar los sistemas de explotación equina en la provincia del Azuay, se estudiaron 45 sistemas, los cuales fueron escogidos basados en el último catastro equino 2016 realizado por Agrocalidad, desarrollando encuestas in situ a los propietarios y cuidadores de los animales, donde se resaltaron temas de manejo, alimentación, reproducción, instalaciones, sanidad, comercialización y economía. Se estableció una base de datos en el programa SPSS y se realizaron las siguientes pruebas estadísticas: Frecuencias, Estimador Chí-Cuadrado, Correlaciones de Pearson y Spearman, Análisis de Componentes principales y Análisis de Conglomerados (Clúster). Los estudios revelaron, que el 71% de las explotaciones equinas se encuentran en la ciudad de Cuenca, de las cuales, el 53% son pequeñas (< 5ha), el 84% se dedican al proceso de explotación completa de los caballos, cerca del 80% tienen como finalidad la recreación-paseos y en el ámbito raza, el caballo mestizo es el predominante en el Azuay. Dentro de las manadas, las yeguas representan el 50%, en la reproducción se utiliza la monta natural, la edad al destete ocurre a los 5 y 6 meses y es de tipo abrupt",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W2794986776",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4402774906",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4402774906",
+            "doi": "https://doi.org/10.37230/cytet.2024.221.7",
+            "title": "¿Cómo de complejo es el tejido urbano de la ciudad de Madrid?: un análisis de la mezcla de usos a nivel de parcela catastral",
+            "publicationDate": "2024-09-24",
+            "workType": "article",
+            "authors": [
+              "David García-Álvarez"
+            ],
+            "source": "Ciudad y territorio: Estudios territoriales",
+            "abstract": "La complejidad urbana hace referencia a la mezcla de funciones o usos en la ciudad. Está relacionada con un modelo de ciudad de proximidad o la denominada “ciudad de los 15 minutos”. Este modelo de ciudad está recibiendo creciente atención mediática y ciudadana, por lo que resulta propicio diagnosticar cuál es la situación actual en la ciudad de Madrid. En este estudio, se utilizan los datos catastrales para identificar aquellas zonas de Madrid donde existe un tejido urbano complejo, con mezcla entre usos residenciales y otras funciones, y aquellas zonas en las que predomina un único uso. El análisis se realiza a nivel de parcela catastral, si bien se proporcionan datos de diagnóstico a escala de distrito y sector urbano. Los resultados revelan una clara asociación entre los tejidos urbanos complejos y la ciudad histórica, así como una especialización residencial del norte de Madrid.",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.37230/cytet.2024.221.7",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W173183228",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W173183228",
+            "doi": null,
+            "title": "Propuesta de integración territorial de la zona suburbana de Santagueda y el corregimiento de Arauca a la cabecera del municipio de Palestina Caldas, dimensiones ambiental y físico espacial. 2011",
+            "publicationDate": "2011-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Norbey Castro Gil",
+              "Carlos Andres Lopez Giraldo"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "El desarrollo de estrategias y mecanismos para la integración territorial es de gran importancia para el municipio de Palestina y extrapolable a otros municipios que como Palestina han sido objeto de la implantación de macroproyectos de importancia regional, sin la planeación adecuada y una articulación al contexto y a las cacterísticas municipales. La re significación y recuperación del rol protagónico del componente territorial como espacio de especificidad e identificación, obliga a repensar las ciudades como actores dentro de una región y mirar más allá de sus límites; de este modo es indispensable concebir e implementar una nueva generación de políticas regionales,como consecuencia de los efectos funcionales y espaciales de la globalización y estrategias endógenas de desarrollo para adaptarse a sus cambios. Estos desafíos de las ciudades implican organizar el proceso de desarrollo y crear la institucionalidad apropiada para su desarrollo e integración territorial como resultado de la concertación estratégica entre estado, mercado y sociedad civil local. El desarrollo local sostenible y la democracia participativa son las condiciones insustituibles de los nuevos modelos de desa",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W173183228",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7248518243",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7248518243",
+            "doi": null,
+            "title": "Evolución del control lechero en la última década en tres regiones de Portugal",
+            "publicationDate": "2023-01-01",
+            "workType": "book-chapter",
+            "authors": [
+              "J.L Joaquim Cerqueira",
+              "A. Ferreira",
+              "S. Pinto",
+              "I. Blanco-Penedo",
+              "J. Cantalapiedra",
+              "Alicja Kowalczyk",
+              "J.P. Araújo"
+            ],
+            "source": "Wrocław University of Environmental and Life Sciences Knowledge Base",
+            "abstract": "V -PRÓLOGO Como cada año impar, este año 2023 tienen lugar las XX Jornadas sobre Producción Animal en el Campus de Aula Dei, en Zaragoza. Me alegra que esta reunión vuelva a ser presencial, una vez superada la pandemia de COVID-19 que obligó a que las anteriores fueran online. Estas Jornadas, que constituyen uno de los principales fines de la Asociación Interprofesional para el Desarrollo Agrario (AIDA), se han consolidado como una de las citas más importantes para los investigadores en ciencia animal en España. Prueba de ello son los más de 300 inscritos que presentarán 277 comunicaciones, a los que agradecemos su contribución al éxito de las Jornadas año tras año y también a su consolidación como referente en la investigación y transferencia en Producción animal. En el sector de la producción animal, la principal amenaza para el sector se deriva de la gran incertidumbre de su entorno. Aspectos como el cambio climático, la competencia por el uso de recursos naturales, así como la competencia entre alimentación humana y animal afectan al sector ganadero. De igual manera, los cambios socioculturales en la población y la creciente preocupación por la salud y por las cuestiones éticas",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7248518243",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "crossref:10.35537/10915/180283",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/180283",
+            "title": "Morfología del espacio urbano. Enfoque desde la tridimensión para lineamientos morfológicos",
+            "publicationDate": "2025-06-10",
+            "workType": "dissertation",
+            "authors": [
+              "Andrea Marta Ulacia"
+            ],
+            "source": null,
+            "abstract": "Se plantea el abordaje del estudio de la morfología urbana, considerado uno de los desafíos del urbanismo actual. Frente a la consolidación del paradigma de densificación de los centros urbanos para albergar la población que deja de ser rural para ser urbana, se plantea que debe atenderse la problemática de la potenciación y mejora de la calidad morfológica de las ciudades. Las dinámicas del siglo pasado, que promueven entender y aplicar conceptos de la urbanística que no se han actualizado a la ciudad y su sociedad actual, nos interpelan acerca de la conformación morfológica actual, sus desafíos, problemáticas y potencialidades. Se identifican como indicadores básicos de medición de la calidad morfológica, el estado de situación de los espacios públicos y su afectación a la vida urbana. Asimismo, estos indicadores son condicionados por la definición de los parámetros que inciden en su manifestación tridimensional, tales como la subdivisión de la tierra, el volumen edificado, las normativas de uso y ocupación del suelo en contraste con los usos reales del suelo. En este contexto, desde la Tesis se estudia la evolución morfológica de un caso particular donde dos cuestiones superpues",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/180283",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv282jj79.8",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv282jj79.8",
+            "title": "IDENTIFICACIÓN DEL OBJETO DEL REGISTRO DE ASOCIACIONES A PARTIR DE LA TEORÍA DE LA PERSONA JURÍDICA Y LA CARACTERIZACIÓN DEL REGISTRO DE ASOCIACIONES EN EL CONTEXTO DE LOS REGISTROS PÚBLICOS DE PERSONAS",
+            "publicationDate": "2021-10-13",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El registro de asociaciones en la España constitucional.",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv282jj79.8",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18356/187829c9-es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18356/187829c9-es",
+            "title": "¿Puede el sector informal afectar a la relación entre desempleo y producción? Un análisis del caso de México",
+            "publicationDate": "2019-02-05",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Revista de la CEPAL",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.18356/187829c9-es",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.12795/ph.1992.v07.i01.01",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.12795/ph.1992.v07.i01.01",
+            "title": "Análisis computacional de la morfología del español",
+            "publicationDate": "1992",
+            "workType": "journal-article",
+            "authors": [
+              "M. Ángel de Pineda Pérez",
+              "Mª del Carmen Piña Duarte",
+              "Pedro José Vázquez López"
+            ],
+            "source": "Philologia Hispalensis",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.12795/ph.1992.v07.i01.01",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18272/rea.i9.3505",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18272/rea.i9.3505",
+            "title": "La arbitrabilidad del incumplimiento del Estado a la cláusula de estabilidad jurídica en el contrato de gestión delegada: Análisis del alcance del artículo 20.2 de la Ley Orgánica de Incentivos para Asociaciones Público-Privadas y la Inversión Extranjera",
+            "publicationDate": "2018-11-15",
+            "workType": "journal-article",
+            "authors": [
+              "María Bernarda Carpio Frixone"
+            ],
+            "source": "Revista Ecuatoriana de Arbitraje",
+            "abstract": "La inversión extranjera se presenta como una alternativa idónea para potenciar la economía del país. En diciembre de 2015 se promulgó la Ley Orgánica de Incentivos para Asociaciones Público-Privadas y la Inversión Extranjera (en adelante, Ley APP). Dentro de los incentivos reconocidos en esta ley se encuentran la posibilidad de incluir en los contratos de gestión delegada (i) una cláusula de estabilidad y (ii) una cláusula arbitral. A través de la primera se asegura al inversionista certeza sobre el marco jurídico que regulará su inversión; por su parte, la segunda garantiza la posibilidad de acudir a una sede imparcial a fin de resolver cualquier eventual disputa entre el Estado y el inversionista. El artículo 20.2 de la Ley APP excluye la posibilidad de someter a arbitraje los actos que deriven directamente de la potestad legislativa o regulatoria del Estado. Ante esto surge la siguiente interrogante ¿es arbitrable el incumplimiento del Estado a la cláusula de estabilidad? El propósito de este artículo es analizar el alcance del referido artículo a fin de concluir que el incumplimiento del Estado a la cláusula de estabilidad es arbitrable.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18272/rea.i9.3505",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:PMC6187869",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LX Congreso Nacional de la Sociedad Española de Hematología y Hemoterapia Granada, España, 11-13 de octubre, 2018",
+            "publicationDate": "2018-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC6187869",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC4622474",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LVII CONGRESO NACIONAL DE LA SOCIEDAD ESPAÑOLA DE HEMATOLOGÍA Y HEMOTERAPIA, VALENCIA, SPAIN, 22–24 DE OCTUBRE, 2015",
+            "publicationDate": "2015-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC4622474",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "8c164f859190d5a47e44",
+    "slug": "analisis-de-la-variabilidad-morfologica-del-casco-en-relacion-con-el-sin",
+    "title": "Análisis de la variabilidad morfológica del casco en relación con el síndrome navicular equino",
+    "excerpt": "Un estudio exploratorio mediante morfometría geométrica analiza la relación entre la forma de la cápsula del casco y el síndrome navicular en caballos adultos.",
+    "category": "biotecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-12T14:25:21.055Z",
+    "tags": [
+      "biotecnologia",
+      "veterinary",
+      "veterinary-equine-medical-research",
+      "morphological-variations-and-asymmetry",
+      "comparative-animal-anatomy-studies"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Metodología y enfoque morfométrico",
+        "paragraphs": [
+          "La investigación se centra en la caracterización de la morfología de la cápsula del casco mediante la integración de morfometría convencional, planimetría y morfometría geométrica bidimensional. El estudio utiliza una muestra de 22 caballos adultos de raza mixta, distribuidos equitativamente en dos grupos: individuos no afectados (NA, n=11) y sujetos con síndrome navicular (NS, n=11). La clasificación de estos grupos se basó en hallazgos clínicos, radiográficos y macroscópicos post-mortem, buscando establecer relaciones alométricas y la distribución de áreas proporcionales en la estructura del casco."
+        ]
+      },
+      {
+        "heading": "Componentes del repositorio y análisis de datos",
+        "paragraphs": [
+          "El repositorio técnico proporciona una infraestructura de datos que incluye coordenadas de landmarks y semilandmarks en formato TPS, junto con registros fotográficos de los especímenes. El análisis incluye coordenadas alineadas por Procrustes, matrices de covarianza de coordenadas y puntuaciones de componentes principales. Además, se integran scripts analíticos en lenguajes R y Python, análisis de clusters exploratorios y análisis de sensibilidad de Welch. Estos elementos permiten examinar la varianza de la forma y la modularidad morfológica mediante métodos estadísticos avanzados y pruebas de asociación."
+        ]
+      },
+      {
+        "heading": "Alcance y limitaciones del estudio",
+        "paragraphs": [
+          "Es fundamental señalar que los autores definen este trabajo como una prueba de concepto morfológica de carácter exploratorio. El diseño del estudio presenta restricciones significativas, tales como un tamaño de muestra limitado, el uso de una clasificación diagnóstica operativa y un diseño transversal post-mortem. Por consiguiente, los datos no deben interpretarse como evidencia de patrones morfológicos específicos de la enfermedad ni como una herramienta validada para el diagnóstico clínico, debido a las limitaciones inherentes en la disponibilidad de datos convencionales y la naturaleza del muestreo realizado."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio ofrece un marco metodológico robusto mediante el uso de morfometría geométrica para explorar la morfología del casco equino. Sin embargo, debido al tamaño reducido de la muestra y al diseño transversal, los hallazgos permanecen en el ámbito de la hipótesis exploratoria y no constituyen una validación clínica del síndrome navicular."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hoof Shape Variation Associated with Equine Navicular Syndrome: Morphometric Data, Analytical Code and Supplementary Materials",
+        "url": "https://doi.org/10.5281/zenodo.25108439"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
