@@ -1,6 +1,6 @@
 # Análisis de los factores determinantes de la ansiedad por el cambio climático
 
-> Propuesta editorial pendiente de aprobación humana. No está publicada.
+> Artículo publicado tras aprobación editorial manual.
 
 Un estudio internacional examina la interacción entre la vulnerabilidad psicológica, la exposición ambiental y el compromiso conductual en la manifestación de la ansiedad climática.
 
