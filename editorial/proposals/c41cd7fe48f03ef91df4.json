@@ -1,0 +1,1030 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "c41cd7fe48f03ef91df4",
+  "createdAt": "2026-12-13T05:58:39.507Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "openalex-field-https://openalex.org/fields/34",
+    "name": "OpenAlex — Veterinary",
+    "url": "https://doi.org/10.3389/ftox.2026.1993906",
+    "publishedAt": "2026-12-11T00:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "This review examines the application of New Approach Methodologies (NAMs) for assessing skin sensitization in medical devices (MDs). While NAMs offer promise, transferring methods developed for pure chemicals to MDs is complex due to the presence of multiple materials, additives, and degradation products. The text discusses the Adverse Outcome Pathway (AOP) framework, OECD-validated methods, and emerging human-relevant models like microphysiological systems and reconstructed skin. It also highlights computational tools (AI, machine learning, QSAR) as complementary for evidence integration. The authors propose a phased roadmap focusing on device characterization, exposure assessment, and the development of MD-specific testing strategies within Integrated Approaches to Testing and Assessment (IATA) frameworks.",
+    "research_questions": [
+      "What are the primary challenges in applying chemical-based NAMs to the complex material compositions of medical devices?",
+      "How can emerging human-relevant models and computational tools be integrated into a weight-of-evidence framework for medical device safety?",
+      "What specific steps are required in a phased roadmap to advance the regulatory implementation of NAMs for skin sensitization in MDs?"
+    ],
+    "claims_to_verify": [
+      "Existing NAMs developed for chemicals can be directly transferred to medical device biological evaluation without significant modification.",
+      "Increasing biological complexity in skin models inherently provides more value for regulatory decisions.",
+      "Computational approaches like machine learning and AI are currently sufficient as standalone tools for MD skin sensitization assessment.",
+      "The complexity of MDs (additives, coatings, degradation products) creates unique exposure scenarios compared to chemically defined substances."
+    ],
+    "limitations": [
+      "The review discusses challenges but does not provide specific comparative data results for the mentioned emerging models.",
+      "The text mentions the need for well-characterized reference materials but does not list existing ones.",
+      "The roadmap is proposed as a conceptual framework rather than a detailed technical protocol."
+    ],
+    "suggested_angle": "Exploring the transition from chemical-centric skin sensitization testing to integrated, device-specific methodologies using NAMs and computational tools.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-12T14:23:32.642Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "Existing NAMs developed for chemicals can be directly transferred to medical device biological evaluation without significant modification.",
+        "searchedAt": "2026-12-12T14:22:59.324Z",
+        "resultCount": 14,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 5
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4407792377",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4407792377",
+            "doi": "https://doi.org/10.1016/j.bioactmat.2025.02.017",
+            "title": "Advances in medical devices using nanomaterials and nanotechnology: Innovation and regulatory science",
+            "publicationDate": "2025-02-20",
+            "workType": "review",
+            "authors": [
+              "Chubing Lin",
+              "Xin Lei Huang",
+              "Yueguang Xue",
+              "Shasha Jiang",
+              "Chunying Chen",
+              "Ying Liu",
+              "Kuan Chen"
+            ],
+            "source": "Bioactive Materials",
+            "abstract": "Nanomaterials and nanotechnology are emerging as promising strategies for medical devices due to their advantageous properties, including the ability to effectively interact with biomolecules and tissues, as well as enhance therapeutic efficacy and biocompatibility. This has resulted in approved and candidate devices in fields, such as orthopedics, dentistry, wound care, and neurology. However, the overall progress in translating medical devices using nanomaterials has been relatively slow, highlighting the urgent need to advance regulatory science. Regulatory authorities and organizations, such as the National Medical Products Administration in China and the European Union, have issued essential guidance documents for these devices' safety and efficiency evaluation. These documents include special requirements and considerations for physicochemical characterization, biological evaluation, and other aspects. Although some evaluation paths have been defined, ongoing advancements in technologies and methods are expected to enhance safety evaluation practices, reduce burdens on the medical device industry, and accelerate the clinical translation of medical devices using nanomaterials.",
+            "citedByCount": 95,
+            "url": "https://doi.org/10.1016/j.bioactmat.2025.02.017",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4200567725",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4200567725",
+            "doi": "https://doi.org/10.1002/adma.202107902",
+            "title": "Flexible Electronics and Devices as Human–Machine Interfaces for Medical Robotics",
+            "publicationDate": "2022-02-25",
+            "workType": "review",
+            "authors": [
+              "Wenzheng Heng",
+              "Samuel A. Solomon",
+              "Wei Feng Gao"
+            ],
+            "source": "Advanced Materials",
+            "abstract": "Medical robots are invaluable players in non-pharmaceutical treatment of disabilities. Particularly, using prosthetic and rehabilitation devices with human-machine interfaces can greatly improve the quality of life for impaired patients. In recent years, flexible electronic interfaces and soft robotics have attracted tremendous attention in this field due to their high biocompatibility, functionality, conformability, and low-cost. Flexible human-machine interfaces on soft robotics will make a promising alternative to conventional rigid devices, which can potentially revolutionize the paradigm and future direction of medical robotics in terms of rehabilitation feedback and user experience. In this review, the fundamental components of the materials, structures, and mechanisms in flexible human-machine interfaces are summarized by recent and renowned applications in five primary areas: physical and chemical sensing, physiological recording, information processing and communication, soft robotic actuation, and feedback stimulation. This review further concludes by discussing the outlook and current challenges of these technologies as a human-machine interface in medical robotics.",
+            "citedByCount": 663,
+            "url": "https://doi.org/10.1002/adma.202107902",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1814006636",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1814006636",
+            "doi": "https://doi.org/10.1039/c5tb01370d",
+            "title": "Fabrication of polymeric biomaterials: a strategy for tissue engineering and medical devices",
+            "publicationDate": "2015-11-14",
+            "workType": "article",
+            "authors": [
+              "Ferdous Khan",
+              "Masaru Tanaka",
+              "Sheikh Rafi Ahmad"
+            ],
+            "source": "Journal of Materials Chemistry B",
+            "abstract": "Polymeric biomaterials have a significant impact in today's health care technology. Polymer hydrogels were the first experimentally designed biomaterials for human use. In this article the design, synthesis and properties of hydrogels, derived from synthetic and natural polymers, and their use as biomaterials in tissue engineering are reviewed. The stimuli-responsive hydrogels with controlled degradability and examples of suitable methods for designing such biomaterials, using multidisciplinary approaches from traditional polymer chemistry, materials engineering to molecular biology, have been discussed. Examples of the fabrication of polymer-based biomaterials, utilized for various cell type manipulations for tissue re-generation are also elaborated. Since a highly porous three-dimensional scaffold is crucially important in the cellular process, for tissue engineering, recent advances in the effective methods of scaffold fabrication are described. Additionally, the incorporation of factor molecules for the enhancement of tissue formation and their controlled release is also elucidated in this article. Finally, the future challenges in the efficient fabrication of effective polymer",
+            "citedByCount": 238,
+            "url": "https://doi.org/10.1039/c5tb01370d",
+            "primaryField": "Materials Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2128065861",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2128065861",
+            "doi": "https://doi.org/10.1002/mame.201200143",
+            "title": "Biological, Chemical, and Electronic Applications of Nanofibers",
+            "publicationDate": "2012-09-24",
+            "workType": "article",
+            "authors": [
+              "Luong T. H. Nguyen",
+              "Shilin Chen",
+              "Naveen Kumar Elumalai",
+              "Molamma P. Prabhakaran",
+              "Yun Zong",
+              "Vijila Chellappan",
+              "Suleyman I. Allakhverdiev",
+              "Seeram Ramakrishna"
+            ],
+            "source": "Macromolecular Materials and Engineering",
+            "abstract": "With their high‐surface‐to‐volume ratio, nanofibers have been postulated to increase interactions between nanofibrous materials and targeted substrates, which are helpful to overcome many obstacles and enhance the efficiency in a diverse number of applications. Over the past decade, many studies have been published on the fabrication of nanofibers and their applications in various fields. In this review, novel biological, chemical, and electrical characteristics of nanofibers as well as their recent status and achievements in medicine, chemistry, and electronics are analyzed. It is found that nanofibers can induce fast regeneration of many tissues/organs in medical applications and improve the efficiency of many chemical and electronics applications. magnified image",
+            "citedByCount": 88,
+            "url": "https://doi.org/10.1002/mame.201200143",
+            "primaryField": "Materials Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2946281629",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2946281629",
+            "doi": "https://doi.org/10.3390/microorganisms7050130",
+            "title": "Advances in Chemical and Biological Methods to Identify Microorganisms—From Past to Present",
+            "publicationDate": "2019-05-13",
+            "workType": "review",
+            "authors": [
+              "Ricardo Franco‐Duarte",
+              "Lucia Černáková",
+              "Snehal Kadam",
+              "Karishma Surendra Kaushik",
+              "Bahare Salehi",
+              "Antonio Bevilacqua",
+              "Maria Rosaria Corbo",
+              "Hubert Antolak"
+            ],
+            "source": "Microorganisms",
+            "abstract": "Fast detection and identification of microorganisms is a challenging and significant feature from industry to medicine. Standard approaches are known to be very time-consuming and labor-intensive (e.g., culture media and biochemical tests). Conversely, screening techniques demand a quick and low-cost grouping of bacterial/fungal isolates and current analysis call for broad reports of microorganisms, involving the application of molecular techniques (e.g., 16S ribosomal RNA gene sequencing based on polymerase chain reaction). The goal of this review is to present the past and the present methods of detection and identification of microorganisms, and to discuss their advantages and their limitations.",
+            "citedByCount": 744,
+            "url": "https://doi.org/10.3390/microorganisms7050130",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "crossref:10.1787/888933889419",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888933889419",
+            "title": "Figure 6. and 5.6. Despite significant progress, a large share of existing chemicals remain unassessed",
+            "publicationDate": "2018-12-10",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/888933889419",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/888933889875",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888933889875",
+            "title": "Figure 5.7. Despite significant progress achieved with IMAP, a large share of existing chemicals remain unassessed",
+            "publicationDate": "2018-12-10",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/888933889875",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1021/acs.jpcb.6b08684.s001",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1021/acs.jpcb.6b08684.s001",
+            "title": "Can the Excited State Energy of a Pyrenyl Unit Be Directly Transferred to a Perylene Bisimide Moiety?",
+            "publicationDate": "2020-04-07",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1021/acs.jpcb.6b08684.s001",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.3403/02799717u",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3403/02799717u",
+            "title": "Biological evaluation of medical devices",
+            "publicationDate": "2015-06-10",
+            "workType": "standard",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3403/02799717u",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:43010157",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1002/advs.78521",
+            "title": "Next Generation Antimicrobial Coatings for High Touch Surfaces: Application, Benefits, Risks, Environmental Impacts and Sustainability Aspects.",
+            "publicationDate": "2026-11-10",
+            "workType": null,
+            "authors": [
+              "Mutlu N",
+              "Askew P",
+              "Cunliffe AJ",
+              "Drobne D",
+              "Fischer S",
+              "Iredale G",
+              "Kock P",
+              "Kononenko V"
+            ],
+            "source": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+            "abstract": "Antimicrobial coatings for high-touch surfaces are a promising strategy to reduce the burden of infectious pathogens, limit human exposure, and mitigate transmission in public, healthcare, and other shared environments. This review outlines current antimicrobial coating strategies and their modes of action with attention to their rational applications on high touch surfaces. Because standard laboratory efficacy tests often fail to capture end-use conditions, the review points to the need for application relevant testing approaches that account for factors such as humidity, temperature, contamination level, inoculum volume, and repeated touching. Beyond efficacy, safe use also depends on how active components are released and on the resulting exposure to humans and the environment, both during their use and at end-of-life. Human safety endpoints, such as cytotoxicity, immunotoxicological effects, skin sensitization, and skin irritation, are examined under short- and long-term exposure, in relation to current testing standards and regulatory expectations. In parallel, the review addresses environmental concerns, including potential persistence, bioaccumulation and the transport of re",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1002/advs.78521",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:40705669",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1093/toxsci/kfaf091",
+            "title": "Chemosensory tobacco product toxicology part 2: toxicological testing, assays, and state of the science.",
+            "publicationDate": "2025-10-01",
+            "workType": null,
+            "authors": [
+              "Lin W",
+              "Hill T 3rd",
+              "Stroup AM",
+              "Sarles SE",
+              "Ogura T",
+              "Augustine F",
+              "O'Sullivan S",
+              "Rahman I"
+            ],
+            "source": "Toxicological sciences : an official journal of the Society of Toxicology",
+            "abstract": "The toxicologic impacts on the normative function of the chemosensory system and the loss of its contribution to organism protection and homeostasis remain an underrepresented area of interest in the published literature. The impact of chemical constituents in electronic nicotine delivery system e-liquids or aerosols on the chemosensory system is even less known, as are the effects on product selection and use behavior-and this may be an overlooked impact on the public health. This review is a snapshot of the current state of the science and opportunities for improving and increasing the volume of publications in chemosensory toxicology on the potential impacts of tobacco products. The proposed solutions rely on the determination of the scientific community to take advantage of an unexplored field of opportunity. Active research engagement and use of an integrative, risk-driven planning framework to address harmonization and data gaps in neurosensory research programs would support harmonization, improve scientific visibility in the published literature, and recruit additional investigators to this research community.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1093/toxsci/kfaf091",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC13641234",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "Abstracts of Scientific Presentations: 2026 AALAS National Meeting Houston, Texas",
+            "publicationDate": "2026-09-01",
+            "workType": null,
+            "authors": [],
+            "source": "Journal of the American Association for Laboratory Animal Science : JAALAS",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC13641234",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:41377670",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/j.isci.2025.113992",
+            "title": "A review of organ-on-chip fabrication methods: From early developments to overcoming inert barriers.",
+            "publicationDate": "2025-11-12",
+            "workType": null,
+            "authors": [
+              "Olaizola-Rodrigo C",
+              "Bayona C",
+              "Oliván S",
+              "Monge R"
+            ],
+            "source": "iScience",
+            "abstract": "Organ-on-chip (OOC) systems represent a significant advance in the effort to replicate human physiology in vitro , providing versatile models that extend beyond the limitations of static culture and animal experimentation. The fabrication methods and materials underlying these platforms play a decisive role in determining their structural accuracy, biological relevance, and potential for large-scale adoption. This review surveys the historical progression of OOC manufacturing, beginning with established microfabrication techniques such as photolithography, soft lithography, hot embossing, microinjection molding, and xurography and extending to recent innovations in additive manufacturing. Particular attention is given to emerging barrier-free strategies, including laminar flow patterning, hydrogel photopatterning, phaseguide design, and surface treatment patterning that permit direct tissue-tissue communication. These methods aim to enhance biomimicry by reducing artificial interfaces, thereby improving the simulation of intercellular gradients, multicellular crosstalk, and pathophysiological dynamics. Alongside their benefits, the review discusses the practical challenges these ap",
+            "citedByCount": 24,
+            "url": "https://doi.org/10.1016/j.isci.2025.113992",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:42175618",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1177/1877718x261451755",
+            "title": "Abstracts of the 7th World Parkinson Congress.",
+            "publicationDate": "2026-05-22",
+            "workType": null,
+            "authors": [],
+            "source": "Journal of Parkinson's disease",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1177/1877718x261451755",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      },
+      {
+        "claim": "Increasing biological complexity in skin models inherently provides more value for regulatory decisions.",
+        "searchedAt": "2026-12-12T14:23:27.735Z",
+        "resultCount": 15,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 5
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2763297954",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2763297954",
+            "doi": null,
+            "title": "Regulatory complexity in gene expression",
+            "publicationDate": "2017-07-08",
+            "workType": "dissertation",
+            "authors": [
+              "Sarah Rennie"
+            ],
+            "source": "ERA",
+            "abstract": "The regulation of gene expression is the driver of cellular differentiation in multicellular organisms; the result is a diverse range of cell types each with their own unique profile of expression. Within these cell types the transcriptional product of a gene is up or down regulated in response to intrinsic and extrinsic stimuli according to its own regulatory programme encoded within the cell. The complexity of this regulatory programme depends on the requirements of the gene to change expression states in different cell lineages or temporally in response to a range of conditions. In the case of many housekeeping genes integral to the survival of the cell, this programme is simple - switch on the gene and leave it on, whereas often the required level and precision of regulatory control is much more involved and lends to subtle changes in expression. This raises many questions of precisely where and how that regulatory information is encoded and whether different biological systems encode it in the same way. This project attempts to answer these questions through the development of novel approaches in quantifying the output of this regulatory programme according to the state change",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2763297954",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1967190218",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1967190218",
+            "doi": "https://doi.org/10.1093/jel/eqq012",
+            "title": "Understanding Environmental Models in Their Legal and Regulatory Context",
+            "publicationDate": "2010-01-01",
+            "workType": "article",
+            "authors": [
+              "Elizabeth C. Fisher",
+              "Pasky Pascual",
+              "Wendy E Wagner"
+            ],
+            "source": "Journal of Environmental Law",
+            "abstract": "Environmental models are playing an increasingly important role in most jurisdictions and giving rise to disputes. Despite this fact, lawyers and policy-makers have overlooked models and not engaged critically with them. This is a problematic state of affairs. Modelling is a semi-autonomous, interdisciplinary activity concerned with developing representations of systems and is used to evaluate regulatory behaviour to ensure it is legitimate. Models are thus relevant to lawyers and policy-makers but need to be engaged with critically due to technical, institutional, interdisciplinary and evaluative complexities in their operation. Lawyers and policy-makers must thus think more carefully about models and in doing so reflect on the nature of their own disciplines and fields.",
+            "citedByCount": 65,
+            "url": "https://doi.org/10.1093/jel/eqq012",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4413128184",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4413128184",
+            "doi": "https://doi.org/10.3390/cosmetics12040173",
+            "title": "In Vitro Skin Models for Skin Sensitisation: Challenges and Future Directions",
+            "publicationDate": "2025-08-12",
+            "workType": "review",
+            "authors": [
+              "Ignacio Losada-Fernández",
+              "Ane San Martín",
+              "Sergio Moreno-Nombela",
+              "Leticia Suárez‐Cabrera",
+              "Leticia Valencia",
+              "Paloma Pérez‐Aciego",
+              "Diego Velasco"
+            ],
+            "source": "Cosmetics",
+            "abstract": "Allergic contact dermatitis is one of the most common adverse events associated with cosmetic use. Accordingly, assessment of skin sensitisation hazard is required for safety evaluation of cosmetic ingredients. The transition to the use of alternative methods for testing has made skin sensitisation an intense field in the past decades. The first alternative methods have been in place for almost a decade, but none as stand-alone replacement for the reference murine Local Lymph Node Assay (LLNA). While strategies to combine data from several methods are being evaluated and refined, individual methods face technical limitations. These include issues related to their applicability to highly lipophilic substances and the lack of reliable potency estimation, which remain important obstacles to their widespread adoption as replacement for animal methods. The unique characteristics of in vitro skin models represented an attractive alternative, potentially overcoming these limitations and offering a more physiologically relevant environment for the assessment of the response in keratinocytes and dendritic cells. In this review, we recapitulate how reconstructed human skin models have been u",
+            "citedByCount": 14,
+            "url": "https://doi.org/10.3390/cosmetics12040173",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7213742539",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7213742539",
+            "doi": "https://doi.org/10.1002/cpt.70483",
+            "title": "From Prediction to Decision Making: PBPK and QSP as Regulatory‐Grade NAMs",
+            "publicationDate": "2026-09-20",
+            "workType": "review",
+            "authors": [
+              "Karen Rowland Yeo",
+              "Piet Hein van der Graaf"
+            ],
+            "source": "Clinical Pharmacology & Therapeutics",
+            "abstract": "New approach methodologies (NAMs) encompass a diverse and rapidly evolving set of experimental and computational tools designed to generate human-relevant mechanistic data for use in drug development and regulatory decision making. Experimental NAMs provide insights into drug disposition, pharmacological activity, and disease biology that are difficult or impossible to obtain from traditional animal-based models. Physiologically based pharmacokinetic (PBPK) and quantitative systems pharmacology (QSP) models represent a complementary class of computational NAMs. Together, experimental and computational NAMs form an integrated translational framework that converts mechanistic biological data into quantitative predictions of human exposure, efficacy, and safety across the drug development continuum. In this state-of-the-art review, we present our perspective on the current and emerging role of PBPK and QSP as computational NAMs, supported by case studies spanning a range of regulatory and clinical applications. Across all case studies, the integration of human-relevant experimental data into mechanistic models is shown to be the critical determinant of translational success. We also d",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.1002/cpt.70483",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3160762332",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3160762332",
+            "doi": "https://doi.org/10.1111/cts.13066",
+            "title": "3D cell culture models: Drug pharmacokinetics, safety assessment, and regulatory consideration",
+            "publicationDate": "2021-06-16",
+            "workType": "review",
+            "authors": [
+              "Hongbing Wang",
+              "Paul C. Brown",
+              "Edwin C.Y. Chow",
+              "Lorna C. Ewart",
+              "Stephen Ferguson",
+              "Suzanne Fitzpatrick",
+              "Benjamin Freedman",
+              "Grace Liejun Guo"
+            ],
+            "source": "Clinical and Translational Science",
+            "abstract": "Nonclinical testing has served as a foundation for evaluating potential risks and effectiveness of investigational new drugs in humans. However, the current two-dimensional (2D) in vitro cell culture systems cannot accurately depict and simulate the rich environment and complex processes observed in vivo, whereas animal studies present significant drawbacks with inherited species-specific differences and low throughput for increased demands. To improve the nonclinical prediction of drug safety and efficacy, researchers continue to develop novel models to evaluate and promote the use of improved cell- and organ-based assays for more accurate representation of human susceptibility to drug response. Among others, the three-dimensional (3D) cell culture models present physiologically relevant cellular microenvironment and offer great promise for assessing drug disposition and pharmacokinetics (PKs) that influence drug safety and efficacy from an early stage of drug development. Currently, there are numerous different types of 3D culture systems, from simple spheroids to more complicated organoids and organs-on-chips, and from single-cell type static 3D models to cell co-culture 3D mode",
+            "citedByCount": 255,
+            "url": "https://doi.org/10.1111/cts.13066",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "crossref:10.4324/9781003678021-6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4324/9781003678021-6",
+            "title": "Technology, coaching and increasing complexity",
+            "publicationDate": "2026-11-25",
+            "workType": "book-chapter",
+            "authors": [
+              "Sam Isaacson"
+            ],
+            "source": "Beyond Team Coaching",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4324/9781003678021-6",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2139/ssrn.3020068",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2139/ssrn.3020068",
+            "title": "Antitrust Provides a More Reasonable Regulatory Framework than Net Neutrality",
+            "publicationDate": "2017",
+            "workType": "posted-content",
+            "authors": [
+              "Joshua D. Wright"
+            ],
+            "source": null,
+            "abstract": "In 2015, the FCC reclassified the framework for regulation of the Internet from Title I of the Telecommunications Act to Title II. This reclassification treats the Internet as a common carrier and bans any vertical agreements between Internet service providers and content providers. Economic analysis shows the 2015 Order harmed consumers and depressed investment. In April 2017, the FCC initiated a proceeding to end the Title II regulatory approach. Such a shift will also replace the categorical ban on vertical arrangements to a regulatory regime grounded by antitrust law and its “rule of reason.” Critics argue the antitrust approach cannot reach each of the harms envisioned by proponents of net neutrality or is otherwise insufficient. We explain that the criticism that antitrust cannot reach harm to innovation caused by anticompetitive conduct is wrong as a matter of both antitrust as a matter of theory and practice. We conclude that antitrust is superior to proposed alternatives that would condemn vertical arrangements in broadband markets either on a categorical basis or the plaintiff bearing the prima facie burden of showing proof of harm to competition.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2139/ssrn.3020068",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1089/gen.44.06.15",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1089/gen.44.06.15",
+            "title": "MULTIOMICS OPENS THE DOOR: More Data, More Insight into Biology's Complexity",
+            "publicationDate": "2024-06-01",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Genetic Engineering & Biotechnology News",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1089/gen.44.06.15",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4324/9781003678021-2",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4324/9781003678021-2",
+            "title": "Complexity in coaching",
+            "publicationDate": "2026-11-25",
+            "workType": "book-chapter",
+            "authors": [
+              "David Clutterbuck"
+            ],
+            "source": "Beyond Team Coaching",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4324/9781003678021-2",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5040/9781978733367.ch-4",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5040/9781978733367.ch-4",
+            "title": "The Complexity of Value",
+            "publicationDate": "2022",
+            "workType": "other",
+            "authors": [],
+            "source": "Theory of Value Structure",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5040/9781978733367.ch-4",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:43135578",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1021/acsomega.6c08196",
+            "title": "Evidence-Based Workflows and New Approach Methods for the Safe and Sustainable Design of Innovative Products.",
+            "publicationDate": "2026-11-13",
+            "workType": null,
+            "authors": [
+              "Hardy B",
+              "Sobral LJS",
+              "Spillner J",
+              "Thomas P",
+              "Andrade CH"
+            ],
+            "source": "ACS omega",
+            "abstract": "The transition toward Safe and Sustainable by Design (SSbD) chemicals and materials necessitates a fundamental shift from reactive hazard assessment to predictive, mechanism-based innovation governance. Traditional animal-based toxicology and late-stage risk assessment approaches are increasingly inadequate to address the pace, complexity, and sustainability expectations of modern product development. This article examines how New Approach Methodologies (NAMs), including in silico modeling, in vitro systems, and quantitative in vitro to in vivo extrapolation (QIVIVE), can serve as an integrated knowledge engine supporting the SSbD framework. We discuss how these methodologies provide a pathway to integrate human-relevant mechanistic evidence into Next Generation Risk Assessment (NGRA), supporting SSbD decisions through tiered, hypothesis-driven workflows. Emphasis is placed on mechanistic anchoring via Adverse Outcome Pathways (AOPs) and digital workflow integration aligned with FAIR data principles. By aligning mechanistic toxicology with exposure science and digital decision-support systems, integrated NAM workflows provide a scientifically robust strategy for advancing transpare",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1021/acsomega.6c08196",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:43048038",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1002/mco2.71102",
+            "title": "Advances in 3D-Printed Scaffolds for Regenerative Therapy.",
+            "publicationDate": "2026-11-17",
+            "workType": null,
+            "authors": [
+              "Song S",
+              "Guo N",
+              "Wang S",
+              "Liu W",
+              "Wang H",
+              "Yan X"
+            ],
+            "source": "MedComm",
+            "abstract": "Three-dimensional (3D) printing enables precise control over scaffold geometry, porosity, material distribution, and spatial delivery of cells and bioactive cues. However, features intended to improve biological fidelity often increase manufacturing complexity, quality-control demands, and regulatory burden. This review evaluates 3D-printed scaffolds for regenerative therapy using a design-to-translation framework. We compare acellular printing, cell-laden bioprinting, and hybrid fabrication, and examine how material composition, architecture, mechanics, degradation, gradients, vascularization, innervation, and immune integration determine performance. Evidence is synthesized across cartilage and osteochondral repair, bone, skin, neural, and spinal cord repair, skeletal muscle and soft tissues, and cardiac and vascular regeneration. Current evidence places acellular or minimally bioactive patient-specific scaffolds closest to clinical adoption, particularly when anatomical conformity and structural support are the dominant requirements. By contrast, living bioprinted constructs remain limited by reproducibility, tissue maturation, safety, storage, release testing, and scalable manu",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1002/mco2.71102",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:42930847",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3390/jfb17100512",
+            "title": "Beyond Material Selection: Function-Driven Design of Polymer-Based Microneedles for Transdermal Drug Delivery.",
+            "publicationDate": "2026-10-11",
+            "workType": null,
+            "authors": [
+              "Popova T",
+              "Ganchev I",
+              "Voycheva C"
+            ],
+            "source": "Journal of functional biomaterials",
+            "abstract": "Polymeric microneedles have emerged as promising platforms for minimally invasive drug delivery, yet their clinical translation remains limited despite extensive proof-of-concept research. This review critically examines polymeric microneedles from a function-driven design perspective, linking classification, fabrication, and material selection to the principal determinants of performance and translational success. Particular attention is given to the interplay among microneedle geometry, polymer properties, skin biomechanics, and application conditions, which collectively define the mechanical window required for reliable insertion. Drug release is considered a programmable design function that should be aligned with dose and pharmacological objectives, while polymer dissolution, degradation, persistence, and potential accumulation are evaluated in relation to safety and regulatory acceptance. Stimuli-responsive and hybrid systems are also assessed by weighing their functional benefits against the additional complexity they introduce. Recurring mechanical, pharmacokinetic, manufacturing, and clinical design-performance mismatches are identified as major contributors to the gap bet",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3390/jfb17100512",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:43041276",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3389/fbioe.2026.1945770",
+            "title": "Bioengineering platforms for precision respiratory rehabilitation: biomaterials, lung-mimetic models, and wearable biointerfaces.",
+            "publicationDate": "2026-11-02",
+            "workType": null,
+            "authors": [
+              "Cheng M",
+              "Yan H",
+              "Liu Y",
+              "Wu X",
+              "Zuo S",
+              "Zhao D",
+              "Su Y",
+              "He L"
+            ],
+            "source": "Frontiers in bioengineering and biotechnology",
+            "abstract": "Pulmonary rehabilitation is an established intervention for chronic respiratory diseases, but heterogeneous responses, limited mechanistic resolution, and incomplete real-world monitoring restrict precision delivery. Bioengineering platforms may address these gaps by linking clinically actionable respiratory traits to biomaterials, lung-mimetic models, and wearable biointerfaces. This critical narrative Review examines how bioengineering platforms may address three complementary translational needs in precision respiratory rehabilitation: modulation of recovery-relevant pulmonary microenvironments, mechanistic and safety testing in human-relevant lung models, and continuous measurement of rehabilitation exposure and response. We organize these functions within a Trait-Material-Interface-Endpoint framework that links engineering-actionable traits to appropriate platforms, validation requirements, and patient-centred outcomes. The evidence base is uneven. Clinical benefits of pulmonary rehabilitation are well established, whereas direct evidence that biomaterials enhance rehabilitation outcomes remains limited, and many organ-on-chip and wearable applications are still at preclinical",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3389/fbioe.2026.1945770",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:43122011",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3389/fbioe.2026.1925414",
+            "title": "Trustworthy multimodal biosensing in cardiovascular health: integrating uncertainty, causality, and signal integrity for clinical reliability.",
+            "publicationDate": "2026-11-17",
+            "workType": null,
+            "authors": [
+              "Akram A",
+              "Khan WU",
+              "Khan Q",
+              "Boateng D",
+              "Lei L",
+              "Zhong C",
+              "Khan MS"
+            ],
+            "source": "Frontiers in bioengineering and biotechnology",
+            "abstract": "Cardiovascular disease (CVD) monitoring increasingly relies on multimodal biosensors, including electrocardiography (ECG), photoplethysmography (PPG), and advanced imaging systems. While deep learning has enhanced the analytical capacity of these biosensors, the translation of multimodal sensing data into clinical practice is hindered by a trustworthiness gap. Current biosensing architectures often lack robustness to sensor noise, produce poorly calibrated confidence estimates, ignore physiological causality, and fail to align with clinician workflows. Employing a systematic narrative review methodology across PubMed, IEEE Xplore, Scopus, and arXiv (2018-2026), this paper synthesizes the literature around six interconnected challenge areas in biosensor data integration: uncertainty quantification and conflict resolution; handling missing and misaligned modalities; knowledge-guided representation and fusion; causal and evidential reasoning; robust clinical evaluation; and human-centered integration. We propose a taxonomy of fusion strategies based on their trustworthiness properties and identify critical limitations in current methodologies, such as the tendency of black-box transfo",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3389/fbioe.2026.1925414",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      },
+      {
+        "claim": "Computational approaches like machine learning and AI are currently sufficient as standalone tools for MD skin sensitization assessment.",
+        "searchedAt": "2026-12-12T14:23:30.334Z",
+        "resultCount": 14,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 5
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2902359104",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2902359104",
+            "doi": "https://doi.org/10.1080/10408444.2018.1528207",
+            "title": "Computational approaches for skin sensitization prediction",
+            "publicationDate": "2018-10-21",
+            "workType": "review",
+            "authors": [
+              "Anke Wilm",
+              "Jochen Kühnl",
+              "Johannes Kirchmair"
+            ],
+            "source": "Critical Reviews in Toxicology",
+            "abstract": "Drugs, cosmetics, preservatives, fragrances, pesticides, metals, and other chemicals can cause skin sensitization. The ability to predict the skin sensitization potential and potency of substances is therefore of enormous importance to a host of different industries, to customers' and workers' safety. Animal experiments have been the preferred testing method for most risk assessment and regulatory purposes but considerable efforts to replace them with non-animal models and in silico models are ongoing. This review provides a comprehensive overview of the computational approaches and models that have been developed for skin sensitization prediction over the last 10 years. The scope and limitations of rule-based approaches, read-across, linear and nonlinear (quantitative) structure-activity relationship ((Q)SAR) modeling, hybrid or combined approaches, and models integrating computational methods with experimental results are discussed followed by examples of relevant models. Emphasis is placed on models that are accessible to the scientific community, and on model validation. A dedicated section reports on comparative performance assessments of various approaches and models. The rev",
+            "citedByCount": 74,
+            "url": "https://doi.org/10.1080/10408444.2018.1528207",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7250225278",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7250225278",
+            "doi": "https://doi.org/10.3389/ftox.2026.1993906",
+            "title": "Advancing skin sensitization assessment for medical devices: the promise and challenges of new approach methodologies",
+            "publicationDate": "2026-12-11",
+            "workType": "article",
+            "authors": [
+              "Ambre Alleon",
+              "Vincent Flacher",
+              "Christian Pellevoisin",
+              "Claire Poiron",
+              "Marina Simon",
+              "Edith Filaire"
+            ],
+            "source": "Frontiers in Toxicology",
+            "abstract": "Skin sensitization is a critical endpoint in the biological evaluation of medical devices (MDs). Although major advances in mechanistic toxicology have led to the development and regulatory recognition of New Approach Methodologies (NAMs), their application to MDs remains challenging. Unlike chemically defined substances, MDs may contain multiple materials, additives, residual substances, coatings and degradation products, resulting in complex and variable exposure scenarios. This review examined the current regulatory framework for skin sensitization assessment of MDs and discusses the challenges associated with applying existing NAMs to medical device-derived test samples. Particular attention was given to the Adverse Outcome Pathway framework, OECD-validated methods addressing key events of skin sensitization, and the challenges of transferring approaches developed for chemicals to MD biological evaluation. Emerging human-relevant approaches, including reconstructed human skin models, immunocompetent skin models and microphysiological systems, are critically reviewed in terms of their biological relevance, potential added value and current limitations. Computational approaches, ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3389/ftox.2026.1993906",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7140412035",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7140412035",
+            "doi": "https://doi.org/10.1186/s13321-026-01184-8",
+            "title": "Perspective on applicability of data-driven machine learning computational new approach methodologies for hazard identification in chemicals risk assessment",
+            "publicationDate": "2026-03-26",
+            "workType": "review",
+            "authors": [
+              "Geven Piir",
+              "Sulev Sild",
+              "Olga Tcheremenskaia",
+              "Emma Di Consiglio",
+              "Jörgen Henriksson",
+              "Agnieszka Gajewicz",
+              "Enrico Mombelli",
+              "Alessandra Roncaglioni"
+            ],
+            "source": "Journal of Cheminformatics",
+            "abstract": "Machine Learning (ML) and Artificial Intelligence (AI) approaches have potential to make better-informed decisions in chemical hazard identification while reducing animal testing. Their application in the context of New Approach Methodologies (NAMs) for Hazard Identification in Chemicals Risk Assessment (CRA) is challenging due to the limited knowledge, lack of experience, and uncertainty related to the use of these approaches. Therefore, to facilitate ML and AI approaches' potential acceptance for regulatory use, better standardization, guidelines for transparent reporting, validation, and frameworks are needed to understand their accessibility, verifiability, and usefulness criteria for predictions. An extensive literature review on the availability of ML and AI based NAMs for chemical hazard identification was conducted, focusing primarily on human health endpoints: specific target organ toxicity (STOT), genotoxicity and carcinogenicity, endocrine disruption, skin sensitization, developmental and reproductive toxicity (DART), and repeated dose or chronic toxicity. Nearly 2300 scientific articles were reviewed, and 274 publications with ML-QSAR models revealed that 60.9% of the m",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.1186/s13321-026-01184-8",
+            "primaryField": "Pharmacology, Toxicology and Pharmaceutics"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7123335669",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7123335669",
+            "doi": "https://doi.org/10.1007/s11356-025-37354-8",
+            "title": "AI/ML-based computational models for toxicity prediction",
+            "publicationDate": "2026-01-12",
+            "workType": "review",
+            "authors": [
+              "Sushmita Barua",
+              "Badhrinarayanan Balaji",
+              "S. Balaji"
+            ],
+            "source": "Environmental Science and Pollution Research",
+            "abstract": "The increasing demand for accurate toxicity assessment and to minimise or eliminate the use of animal testing has accelerated the development of numerous computational models, AI/ML models, and online resources that support research in computational toxicology. This review addresses toxicity prediction and chemical safety evaluation, focusing on computational models and data coverage, Molecular Descriptors, QSAR models, AI/ML-based approaches, Explainable AI, predictive methodologies, regulatory relevance, and accessibility. This collectively enables the identification, prediction, and analysis of chemical toxicity across various biological endpoints. In addition, the review highlights AI/ML tools for predicting toxicity endpoints, such as neurotoxicity, hepatotoxicity, cardiotoxicity, genotoxicity, and environmental toxicity. Regulatory limitations vary significantly among countries and jurisdictions, exhibiting a marked absence of convergence. Current debates regarding regulatory norms focus on achieving global conformity. Regulatory adaptability is the key as AI evolves rapidly. The promotion of AI/ML tool integration and interoperable frameworks could substantially enhance the ",
+            "citedByCount": 20,
+            "url": "https://doi.org/10.1007/s11356-025-37354-8",
+            "primaryField": "Pharmacology, Toxicology and Pharmaceutics"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7165806883",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7165806883",
+            "doi": "https://doi.org/10.3389/fphar.2026.1866562",
+            "title": "Computer-aided drug discovery: historical foundations, practical AI tools, and emerging ethical considerations",
+            "publicationDate": "2026-06-24",
+            "workType": "review",
+            "authors": [
+              "Rebekah Clarke",
+              "Giuseppe Palazzo",
+              "Jiri Ruzicka",
+              "Salvatore Ferla",
+              "Marcella Bassetto"
+            ],
+            "source": "Frontiers in Pharmacology",
+            "abstract": "Computer-aided drug discovery (CADD) has become an integral component of modern drug development, supporting hit identification, lead optimisation, and candidate refinement across both academia and industry. Over 4 decades of methodological progress have contributed to the discovery or optimisation of several approved therapeutics, establishing CADD as a crucial element of drug research. In parallel, recent advances in artificial intelligence (AI) and machine learning (ML) have introduced a new generation of practical tools that offer improved predictive performance, accessible software implementations, and increasing integration into everyday drug discovery and pharmacology workflows. This review provides a concise historical overview of CADD, with an updated account of approved drugs and clinical-stage candidates whose discovery or optimisation has involved computational methods and highlights a curated set of contemporary AI and ML tools that are readily usable by non-specialists. In addition, we compile and analyse two comprehensive, practice-oriented resources: a collection of cloud-based virtual-screening platforms, and an extensive suite of freely accessible ADMET prediction",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.3389/fphar.2026.1866562",
+            "primaryField": "Pharmacology, Toxicology and Pharmaceutics"
+          },
+          {
+            "recordId": "crossref:10.1016/b978-0-323-91172-6.00011-x",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/b978-0-323-91172-6.00011-x",
+            "title": "Machine Learning and Deep Learning based AI Tools for Development of Diagnostic Tools",
+            "publicationDate": "2022",
+            "workType": "book-chapter",
+            "authors": [
+              "Vijayalakshmi A. Lepakshi"
+            ],
+            "source": "Computational Approaches for Novel Therapeutic and Diagnostic Designing to Mitigate SARS-CoV-2 Infection",
+            "abstract": "",
+            "citedByCount": 39,
+            "url": "https://doi.org/10.1016/b978-0-323-91172-6.00011-x",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1302/3114-230389",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1302/3114-230389",
+            "title": "Use of AI/Machine Learning Tools to Predict Outcome",
+            "publicationDate": "2023-09-05",
+            "workType": "dataset",
+            "authors": [],
+            "source": "OrthoMedia",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.1302/3114-230389",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.62441/nano-ntp.v20is14.209",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.62441/nano-ntp.v20is14.209",
+            "title": "AI-Powered Environmental Monitoring: Machine Learning Approaches For Air And Water Quality Assessment",
+            "publicationDate": "2024-11-04",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Nanotechnology Perceptions",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.62441/nano-ntp.v20is14.209",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2174/97816810895531220101",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2174/97816810895531220101",
+            "title": "Computational Intelligence and Machine Learning Approaches in Biomedical Engineering and Health Care Systems",
+            "publicationDate": "2022-10-03",
+            "workType": "edited-book",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2174/97816810895531220101",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.22399/ijcesen.3612",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22399/ijcesen.3612",
+            "title": "AI-Driven Predictive Modelling of US Economic Growth Using Big Data and Explainable Machine Learning",
+            "publicationDate": "2024-12-29",
+            "workType": "journal-article",
+            "authors": [
+              "Md. Kamruzzaman",
+              "Rabi Sankar Mondal",
+              "Md Kamrul Islam",
+              "Md Arifur Rahaman",
+              "Sujoy Saha"
+            ],
+            "source": "International Journal of Computational and Experimental Science and Engineering",
+            "abstract": "Forecasting the level of gross domestic product (GDP) growth accurately and interpretably is important in fiscal planning and economic policy. Linear econometric models build on nonlinear dependencies and hidden structures that are likely to be missed by traditional econometric models when applied to high-dimensional macroeconomic data. This paper explains the machine learning model to predict the quarterly U.S. GDP growth based on 41 macroeconomic indicators, founded on the available Kaggle dataset, U.S. Macroeconomic Factors and Growth. Four supervised models were trained and tested (Linear Regression, Random Forest, XGBoost, and LightGBM). Compared with the more complex ensemble models, the best-performing algorithm was Linear Regression (RMSE = 0.2005, R square = 0.9959, MAPE = 4.72%). SHapley Additive exPlanations (SHAP) were included in the assessment to guarantee the pursuit of transparency in model behaviour. The findings named federal surplus/ deficit, bond yields, and per capita GDP growth as major predictors that are macroeconomic drivers. SHAP summary and dependence plots were used to determine how these indicators affected predictions during the various economic cycles",
+            "citedByCount": 5,
+            "url": "https://doi.org/10.22399/ijcesen.3612",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:43105020",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1007/s44164-026-00164-4",
+            "title": "Engineering human biology &lt;i&gt;In vitro&lt;/i&gt;: a comparative assessment of biodesign, manufacturing and validation strategies for next-generation non-animal models and new approach methodologies.",
+            "publicationDate": "2026-11-26",
+            "workType": null,
+            "authors": [
+              "Ganapathisankarakrishnan A",
+              "Murali SK",
+              "Shaji D",
+              "Sethuraman S",
+              "Oliveira JM",
+              "Sundaramurthi D",
+              "Kalaskar DM"
+            ],
+            "source": "In vitro models",
+            "abstract": "Animal models have long underpinned pre-clinical biomedical research, but ethical concerns, cost, species differences and frequent discordance between animal and clinical outcomes have driven the search for human-relevant alternatives. Non-animal models, which overlap with but are not synonymous with New Approach Methodologies (NAMs; a regulatory term whose definition is still evolving), now include 3D spheroids and organoids, organ-on-chip systems, 3D bioprinted tissues, the in ovo chorioallantoic membrane (CAM) model and AI-enabled in silico tools. Rather than describing each technology in isolation, this review compares them on cost, throughput, biological complexity, reproducibility, regulatory qualification status, manufacturing maturity and potential for adoption, and benchmarks them against animal models where concordance data exist. It treats engineering as a central topic, examining biomaterial reproducibility, automation, GMP-adjacent production and quality control as the factors that currently limit clinical and industrial translation. Only a few platforms tested against well-defined endpoints, such as the Liver-Chip for drug-induced liver injury and reconstructed human ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1007/s44164-026-00164-4",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:42652094",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3390/biomedicines14081711",
+            "title": "Gut Microbiome Dysbiosis in Atopic Dermatitis: Pathogenic Mechanisms, Gut-Skin Axis Disruption, and Emerging Microbiota-Targeted Therapies.",
+            "publicationDate": "2026-07-30",
+            "workType": null,
+            "authors": [
+              "Boldeanu L",
+              "Ghenea AE",
+              "Novac MB",
+              "Galatis V",
+              "Pădureanu R",
+              "Assani MZ",
+              "Pădureanu V",
+              "Mitroi GG"
+            ],
+            "source": "Biomedicines",
+            "abstract": "Atopic dermatitis (AD) is a chronic inflammatory skin disease characterized by epidermal barrier dysfunction, immune dysregulation, and marked clinical heterogeneity. Growing evidence implicates the gut microbiome in AD-related pathways through microbial metabolites, intestinal barrier function, and systemic immune signaling. This narrative review synthesizes current evidence on gut microbial alterations in AD, with particular attention to short-chain fatty acids, tryptophan-derived aryl hydrocarbon receptor ligands, intestinal permeability, gut-skin microbiome interactions, and microbiota-targeted interventions. Human studies have reported associations between AD and altered abundance of selected microbial taxa, metabolite profiles, and markers of intestinal barrier dysfunction, whereas animal and in vitro studies provide complementary mechanistic evidence. However, findings remain heterogeneous across age groups, disease phenotypes, geographic populations, analytical platforms, and treatment exposures, and causality is incompletely established. Probiotic and synbiotic interventions have shown strain-specific and context-dependent effects, while postbiotics, fecal microbiota trans",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.3390/biomedicines14081711",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC13846888",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "Machine-learning-guided carbon quantum dots for next-generation sunscreens: from structure–property engineering to safe and sustainable photoprotection",
+            "publicationDate": "2026-12-10",
+            "workType": null,
+            "authors": [
+              "Al Naim A",
+              "Khan K"
+            ],
+            "source": "RSC advances",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC13846888",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:41127258",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3389/ftox.2025.1632941",
+            "title": "Advancing human health risk assessment: the role of new approach methodologies.",
+            "publicationDate": "2025-10-07",
+            "workType": null,
+            "authors": [
+              "Deepika D",
+              "Bharti K",
+              "Sharma S",
+              "Kumar S",
+              "Pathak RK",
+              "Biosca Brull J",
+              "Sabuz O",
+              "García Vilana S"
+            ],
+            "source": "Frontiers in toxicology",
+            "abstract": "New Approach Methodologies (NAMs) hold great potential to fill data gaps for chemicals and modernisation of chemical risk assessment practices. Current toxicity testing is based on conventional approaches with high reliability on in-vivo studies, but with time, regulators are trying to move towards in-vitro and in silico tools enabling efficient risk assessment strategies. Herein, we discuss about different emerging techniques which are or can become a NAM including both in-vitro and in silico models with particular focus on reducing animal studies and improving decision-making for hazard and exposure assessment. We also discussed about the way to strengthen the regulatory and public confidence in different NAMs and automation of these approaches. Some of these NAMs can help in identifying biochemical mechanisms for toxicity, calculate the point of departure (PoD), develop adverse outcome pathways (AOP), translate risk to multiple species and quantify uncertainty from predictions for multiple chemicals. Scientists and regulators can work together to frame robust guidelines for the practical application of these tools and ensure reproducible results.",
+            "citedByCount": 6,
+            "url": "https://doi.org/10.3389/ftox.2025.1632941",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "c41cd7fe48f03ef91df4",
+    "slug": "desafios-en-la-evaluacion-de-la-sensibilizacion-cutanea-para-dispositivo",
+    "title": "Desafíos en la evaluación de la sensibilización cutánea para dispositivos médicos mediante NAMs",
+    "excerpt": "Análisis sobre la transición de métodos de toxicología mecánica hacia la evaluación de dispositivos médicos y las limitaciones de las metodologías actuales.",
+    "category": "biotecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-13T05:58:55.922Z",
+    "tags": [
+      "biotecnologia",
+      "medicine",
+      "contact-dermatitis-and-allergies",
+      "animal-testing-and-alternatives",
+      "healthcare-regulation"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Complejidad de la exposición en dispositivos médicos",
+        "paragraphs": [
+          "La evaluación de la sensibilización cutánea en dispositivos médicos presenta retos significativos debido a la naturaleza heterogénea de estos productos. Mientras que las NAMs han sido validadas para sustancias químicas definidas, los dispositivos médicos pueden integrar múltiples materiales, aditivos, recubrimientos y productos de degradación. Esta composición genera escenarios de exposición variables que dificultan la transferencia directa de métodos diseñados para químicos puros hacia la evaluación biológica de dispositivos médicos, según se plantea en la revisión principal sobre el tema."
+        ]
+      },
+      {
+        "heading": "Modelos biológicos y metodologías emergentes",
+        "paragraphs": [
+          "El desarrollo de modelos de piel reconstruida y sistemas microfisiológicos busca aumentar la relevancia biológica en las pruebas. No obstante, la literatura indica que el aumento de la complejidad biológica no garantiza por sí mismo un mayor valor para las decisiones regulatorias. Existen limitaciones técnicas en los modelos in vitro, especialmente en la estimación de la potencia y la aplicabilidad a sustancias lipofílicas. La integración de modelos inmunocompetentes se presenta como una vía para mejorar la precisión, pero requiere validación rigurosa para su uso regulatorio."
+        ]
+      },
+      {
+        "heading": "Integración de herramientas computacionales y AI",
+        "paragraphs": [
+          "Los enfoques computacionales, incluyendo el aprendizaje automático (ML) y la inteligencia artificial (AI), se consideran herramientas complementarias para la integración de evidencia. Aunque poseen potencial para mejorar la identificación de peligros y reducir el uso de animales, su aplicación enfrenta desafíos de estandarización y transparencia. La literatura sugiere que estas herramientas no deben considerarse suficientes como métodos independientes para la evaluación de dispositivos médicos, sino que deben integrarse en marcos de peso de evidencia (WoE) y estrategias de evaluación integradas (IATA)."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "La transición hacia NAMs en dispositivos médicos requiere superar la brecha entre la toxicología de sustancias químicas y la complejidad de los materiales médicos. Los hallazgos sugieren que la eficacia de los nuevos modelos depende de una caracterización precisa del dispositivo y su exposición. Los límites actuales residen en la falta de guías regulatorias específicas y la necesidad de validar modelos computacionales y biológicos dentro de un contexto de uso definido."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Advancing skin sensitization assessment for medical devices: the promise and challenges of new approach methodologies",
+        "url": "https://doi.org/10.3389/ftox.2026.1993906"
+      },
+      {
+        "title": "In Vitro Skin Models for Skin Sensitisation: Challenges and Future Directions",
+        "url": "https://doi.org/10.3390/cosmetics12040173"
+      },
+      {
+        "title": "Perspective on applicability of data-driven machine learning computational new approach methodologies for hazard identification in chemicals risk assessment",
+        "url": "https://doi.org/10.1186/s13321-026-01184-8"
+      },
+      {
+        "title": "Advancing human health risk assessment: the role of new approach methodologies.",
+        "url": "https://doi.org/10.3389/ftox.2025.1632941"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "multi_source_analysis",
+        "primarySourceOnly": false,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": [
+          "OpenAlex",
+          "Europe PMC"
+        ]
+      }
+    }
+  }
+}

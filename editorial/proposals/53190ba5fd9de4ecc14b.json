@@ -1,0 +1,693 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "53190ba5fd9de4ecc14b",
+  "createdAt": "2026-12-13T05:58:12.179Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "openalex-field-https://openalex.org/fields/34",
+    "name": "OpenAlex — Veterinary",
+    "url": "https://doi.org/10.12688/f1000research.195772.1",
+    "publishedAt": "2026-12-11T00:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio analiza la replicabilidad de los hallazgos preclínicos mediante la síntesis de evidencia directa, indirecta y teórica. Al reanalizar datos de proyectos como el Reproducibility Project: Cancer Biology y la Iniciativa de Reproducibilidad Brasileña con criterios comunes, se observó que solo entre el 11% y el 20% de los hallazgos originales se replican de manera significativa. El análisis estima que aproximadamente el 93% de los hallazgos preclínicos positivos seleccionados al azar no lograrían una replicación significativa. El estudio destaca que casi la mitad de los hallazgos positivos en una muestra de PLOS ONE (2025) reportaron niveles de significancia débiles (p < 0.05), lo que compromete la probabilidad de éxito en replicaciones exactas.",
+    "research_questions": [
+      "¿Qué proporción de los hallazgos preclínicos positivos pueden replicarse de manera significativa bajo criterios estandarizados?",
+      "¿Cómo influye el nivel de significancia estadística (p < 0.05) en la probabilidad de éxito de una replicación exacta?",
+      "¿Cuál es el impacto estimado de la falta de replicabilidad en el desarrollo de candidatos terapéuticos?"
+    ],
+    "claims_to_verify": [
+      "Aproximadamente el 93% de los hallazgos preclínicos positivos no se replican significativamente.",
+      "Solo el 20% de los hallazgos del Reproducibility Project: Cancer Biology se replican bajo criterios comunes.",
+      "El 48% de los hallazgos positivos en una muestra de PLOS ONE de 2025 reportaron un nivel de significancia de p < 0.05.",
+      "Los hallazgos con p < 0.05 tienen una probabilidad de alcanzar significancia en una replicación exacta de solo entre el 50% y 73%."
+    ],
+    "limitations": [
+      "El estudio utiliza criterios de replicación específicos definidos por el autor para estandarizar la comparación.",
+      "La estimación del 93% incluye ajustes basados en escenarios para fábricas de artículos (paper mills) y complejidad experimental.",
+      "La muestra de PLOS ONE de 2025 es un 'snapshot' (instantánea) y no necesariamente representativa de toda la literatura preclínica."
+    ],
+    "suggested_angle": "La crisis de replicabilidad en la investigación preclínica y su potencial impacto en la selección de objetivos moleculares para el desarrollo clínico.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-13T05:54:52.913Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "Aproximadamente el 93% de los hallazgos preclínicos positivos no se replican significativamente.",
+        "searchedAt": "2026-12-13T05:54:28.730Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7111969141",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7111969141",
+            "doi": null,
+            "title": "Aplicación de estructuras aperiódicas en el diseño de nuevas lentes difractivas para la corrección de la presbicia y las cataratas",
+            "publicationDate": "2025-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Anabel Martínez-Espert"
+            ],
+            "source": "Repository of Digital Objects for Teaching Research and Culture (University of Valencia)",
+            "abstract": "En las últimas décadas, las lentes intraoculares multifocales se han consolidado como una opción eficaz para la corrección de la presbicia. La diversidad de perfiles multifocales disponibles en el mercado refleja la constante evolución de estos diseños, orientados a satisfacer las necesidades visuales de la población. En este contexto, esta tesis propone el desarrollo de lentes intraoculares multifocales basadas en estructuras aperiódicas, las cuales proporcionan propiedades de focalización específicas derivadas de cada secuencia matemática en la que se basan y ofrecen gran versatilidad para optimizar parámetros de diseño según las necesidades visuales de los pacientes. En esta tesis se presentan los resultados de diseño y evaluación, tanto numérica como experimental, de dos lentes intraoculares multifocales basadas en estructuras aperiódicas: el diseño trifocal Devil LIOM, basado en el conjunto fractal triádico de Cantor, y el diseño EDoF Silver LIOM, basado en la secuencia Silver Mean. Ambos diseños tienen como objetivo mejorar el rendimiento óptico en distancias intermedias y extender el rango de enfoque sin comprometer la visión lejana. Los objetivos específicos de la tesis inc",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7111969141",
+            "primaryField": "Physics and Astronomy"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3028070138",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3028070138",
+            "doi": null,
+            "title": "Impacto clínico de la distribución de las poblaciones linfocitarias en el inóculo y en sangre periférica post-trasplante alogénico de progenitores hematopoyéticos",
+            "publicationDate": "2020-05-18",
+            "workType": "dissertation",
+            "authors": [
+              "Julia Muñoz Ballester"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "En la fase inicial de la reconstitución inmunológica en el trasplante alogénico de progenitores hematopoyéticos (alo-TPH) se han detectado expansiones persistentes de linfocitos T citotóxicos (eLTC) que en la mayoría de los casos se consideraron una respuesta fisiológica si bien, la descripción de casos de leucemias de linfocitos grandes granulares (LLGG) genera incertidumbre. Por otro lado, el uso de inóculo de sangre periférica (SP) ha sustituido al de médula ósea en el alo-TPH de pacientes con patología neoplásica, si bien se asocia con un aumento de enfermedad injerto contra receptor (EICR). Según Kariminia et al., una mayor proporción de células Natural Killer (NK) CD56bright se relaciona con una menor tasa de EICR crónica. El análisis de las principales poblaciones inmunes SP durante el periodo post trasplante y en el inóculo nos permitía estudiar el impacto clínico de las eLTC y validar la reciente comunicación del valor predictor del compartimento de células NK CD56bright del inóculo. Con el objetivo de discernir el impacto clínico de las eLTC, incluimos 154 pacientes caracterizados por una edad media de 42 años, predominio masculino y proporción similar entre aquellos que ",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W3028070138",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7165832132",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7165832132",
+            "doi": null,
+            "title": "Evolución de la pandemia de la infección SARS-COV2 en Miranda de Ebro",
+            "publicationDate": "2026-02-04",
+            "workType": "dissertation",
+            "authors": [
+              "Carmen María Mengual González"
+            ],
+            "source": "Communities in ADDI (University of the Basque Country)",
+            "abstract": "El SARS-CoV-2 es responsable del brote de la enfermedad respiratoria grave (COVID-19) en la ciudad de Wuhan, China, que ahora se está extendiendo rápidamente por todo el mundo. El pronto estallido de COVID-19 y su rápida propagación sin ninguna medida controlable definen la gravedad de la situación, convirtiéndose en una pandemia mundial. En esta crisis, un conjunto colectivo de conocimientos sobre el avance del diagnóstico clínico y el manejo de COVID-19 es un requisito previo. Teniendo en cuenta estas consideraciones, en este estudio resumimos todas las actualizaciones disponibles sobre los enfoques multidisciplinarios para el avance del diagnóstico y las estrategias terapéuticas propuestas para COVID-19; comparando los diferentes protocolos usados. Para agregar a la escasa información sobre esta enfermedad, se investigarán las características epidemiológicas y clínicas de los pacientes con COVID-19 en Miranda de Ebro, Burgos, desde el primer caso hasta la finalización de la vacunación. Se analizarán retrospectivamente la información demográfica, historial de exposición reciente, síntomas o signos clínicos, comorbilidad, resultados de pruebas de laboratorio, clasificación diagnós",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7165832132",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4415442365",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4415442365",
+            "doi": "https://doi.org/10.35376/10324/78857",
+            "title": "Detección de predictores de mortalidad mediante inteligencia artificial en situaciones de emergencia sanitaria: estudio de caso en pacientes con COVID-19",
+            "publicationDate": "2025-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Mónica Queipo Riera"
+            ],
+            "source": "UVaDOC UVaDOC University of Valladolid Documentary Repository (University of Valladolid)",
+            "abstract": "Desde los primeros casos identificados en diciembre de 2019, la pandemia de la COVID-19 ha supuesto una crisis sanitaria global que ha puesto en jaque a los sistemas sanitarios de todo el mundo. El cuadro clínico de la infección abarca desde casos asintomáticos hasta pacientes muy críticos, pudiendo provocar la muerte. Esta variabilidad se debe a factores que influyen en la capacidad del sistema inmune para responder al proceso inflamatorio y la “tormenta de citoquinas” que se puede producir tras la infección. Su alta transmisibilidad, las nuevas variantes emergentes y las características de cada población han evidenciado la necesidad de implementar protocolos de atención y diagnóstico adaptados y personalizados. La inteligencia artificial y, en concreto, los algoritmos de aprendizaje automático o “machine learning” (ML), han adquirido importancia durante la pandemia como herramienta útil para el análisis estadístico de datos clínicos debido a su capacidad para identificar patrones en grandes conjuntos de datos rápidamente. Este estudio propone estos sistemas para la determinación de predictores de mortalidad en pacientes hospitalizados por COVID-19. Se tomaron como muestra tres co",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35376/10324/78857",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4402124641",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4402124641",
+            "doi": "https://doi.org/10.35537/10915/169429",
+            "title": "Desarrollo de una plataforma de baculovirus recombinantes destinados a la expresión de múltiples genes terapéuticos en células de mamífero",
+            "publicationDate": "2024-07-29",
+            "workType": "dissertation",
+            "authors": [
+              "Leslie C. Amorós Morales"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "El baculovirus AcMNPV (Autographa californica Multiple Nucleopolyhedrovirus) ha sido ampliamente utilizado para la producción de bioinsumos. En ese sentido, el mejoramiento de las tecnologías usadas para la producción de AcMNPV recombinantes (recAcMNPV) resulta de particular interés. El objetivo de este trabajo consistió en el desarrollo de un nuevo sistema llamado PluriBAC, basado en la tecnología de clonado por Golden Gate utilizando enzimas de restricción (ER) tipo IIS para el ensamblado simultáneo de múltiples fragmentos en un mismo vector. PluriBAC consta de tres niveles que permiten la combinación de módulos. Los vectores del nivel 1 poseen las secuencias compatibles con los módulos provenientes del nivel 0. Asimismo, a partir del nivel 1, se obtendrá el plásmido del nivel 2 con el ensamblado final de los múltiples bloques. Mientras que los vectores del nivel 2 contienen secuencias que permiten la recombinación homóloga con el bácmido bApGOZA, plásmidos del nivel 1 se adaptaron para permitir la generación de recAcMNPV a través de trasposición en bacterias (Bac-to-Bac). En este trabajo presentamos un sistema versátil, basado en Golden Gate, para la generación de baculovirus re",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/169429",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "crossref:10.26512/lstr.v18i1.61776",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26512/lstr.v18i1.61776",
+            "title": "La brecha en Inteligencia Artificial entre los países de América Latina: ¿se replican las brechas digitales de Internet?",
+            "publicationDate": "2026-03-16",
+            "workType": "journal-article",
+            "authors": [
+              "María Verónica Alderete"
+            ],
+            "source": "Law, State and Telecommunications Review",
+            "abstract": "[Purpose] The objective is to analyze the differences among Latin American countries in the adoption and implementation of Artificial Intelligence (AI) and to relate this AI gap to the existing digital divide in Internet access. [Methodology/approach/design] A k-means cluster analysis is conducted to classify and differentiate the countries in the region based on several dimensions of the Latin American Artificial Intelligence Index (ILIA), together with international data on connectivity, Information and Communication Technologies, and cybersecurity. [Findings] Three country clusters are identified: AI-Advanced, AI-Emerging, and AI-Lagging. Brazil, Chile, and Uruguay form the advanced group, characterized by high levels of Internet connectivity (narrow Internet digital divides), robust AI infrastructure, strong AI governance, and abundant talent. The emerging countries differ from the advanced ones mainly in AI governance and e-commerce (wider Internet appropriation gap). The largest group consists of AI-lagging countries, which show lower levels across all variables. The clusters also reflect significant differences in innovation and human development, though not in GDP. Countrie",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26512/lstr.v18i1.61776",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5211/9788496780002.ch5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5211/9788496780002.ch5",
+            "title": "Algunas consideraciones sobre el problema de los derechos positivos",
+            "publicationDate": "2011-05-04",
+            "workType": "book-chapter",
+            "authors": [
+              "José Manuel Delgado-Ocando"
+            ],
+            "source": "Los derechos positivos",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5211/9788496780002.ch5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.28210023.10",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.28210023.10",
+            "title": "Los hallazgos de autopsia y sus posibles significados",
+            "publicationDate": "2023-07-28",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Autopsia clínica desde el contexto etnográfico",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.28210023.10",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5211/9788496780002.ch2",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5211/9788496780002.ch2",
+            "title": "De los deberes positivos generales a los derechos positivos",
+            "publicationDate": "2011-05-04",
+            "workType": "book-chapter",
+            "authors": [
+              "Carrión W. Roque"
+            ],
+            "source": "Los derechos positivos",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5211/9788496780002.ch2",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.7705/biomedica.v31i0.542",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7705/biomedica.v31i0.542",
+            "title": "El aporte de los modelos animales a los estudios preclínicos de vacunas y agentes terapéuticos",
+            "publicationDate": "2011-09-30",
+            "workType": "journal-article",
+            "authors": [
+              "Linda Grace Molano Cetina"
+            ],
+            "source": "Biomédica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7705/biomedica.v31i0.542",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Solo el 20% de los hallazgos del Reproducibility Project: Cancer Biology se replican bajo criterios comunes.",
+        "searchedAt": "2026-12-13T05:54:41.391Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2901879648",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2901879648",
+            "doi": null,
+            "title": "Utilidad de la determinación VPH, genotipado y tinción dual p16/Ki67 en la prevención secundaria del cáncer de cuello de útero",
+            "publicationDate": "2018-10-03",
+            "workType": "dissertation",
+            "authors": [
+              "Adriano Rodríguez‐Trujillo"
+            ],
+            "source": "Dipòsit Digital de la Universitat de Barcelona (Universitat de Barcelona)",
+            "abstract": "Los programas de cribado basados en la determinación del virus del papiloma humano (VPH) han demostrado una mejor detección de lesiones premalignas de cáncer de cuello de útero (CCU) que los basados en citologías. Sin embargo, las pruebas VPH presentan menor especificidad condicionando el seguimiento y evaluación de muchas mujeres que no son portadoras de infecciones/lesiones con riesgo de progresión a cáncer, suponiendo un problema de sobrecarga asistencial y coste económico. Por tanto, es necesario: 1) elegir una prueba VPH que demuestre tener el mejor perfil de sensibilidad y especificidad y 2) identificar biomarcadores moleculares útiles en la selección de mujeres VPH-positivas y riesgo de desarrollar lesiones con capacidad de progresión. El genotipado VPH 16/18 y la citología con tinción dual p16/Ki67 se han propuesto en la selección de mujeres con prueba VPH positiva y citología negativa para identificar al subgrupo de mujeres con mayor riesgo de lesión intraepitelial de alto grado o CCU (HSIL/CIN2+) subyacente. Sin embargo, queda menos claro el valor pronóstico de estos biomarcadores en la evaluación mujeres VPH-positivas y sin lesión cervical. En el primer estudio analizamo",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2901879648",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3048255797",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3048255797",
+            "doi": "https://doi.org/10.7764/psykhe.29.2.1498",
+            "title": "Identificación de las Creencias de los Investigadores en Psicología Relacionadas a la Publicación de Replicaciones",
+            "publicationDate": "2020-11-15",
+            "workType": "article",
+            "authors": [
+              "Claudio Bustos",
+              "Natalia Zañartu Canihuante",
+              "Pedro Salcedo",
+              "Alejandro Díaz Mújica"
+            ],
+            "source": "Psykhe (Santiago)",
+            "abstract": "Recommendations for resolving the replicability crisis in psychology have highlighted the role of replications; however, there is no information on the psychosocial factors that determine their publication. Using the Theory of Planned Behavior as a reference point, the objective of the study was to understand the behavioral, normative, and control beliefs of psychology researchers from Hispanic America and Spain and determine how they influence the publication of direct replication studies, conceptual replications, and instrument adaptations. Stratified sampling with proportional affixation to the size of each country was employed. The 74 respondents (response rate = 12.2%) were 43.45 years old on average (SD = 9.78) and 58.1% of them were women. Adopting a survey design, an open-ended online questionnaire (Identification of Beliefs Related to the Publication of Replications) was administered, randomly assigning the type of replication to be answered. Data were analyzed using thematic analysis. The researchers consider the publication of all three types of replications as being positive for science. However, unlike instrument adaptations, conceptual and direct replications are reje",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.7764/psykhe.29.2.1498",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2947038400",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2947038400",
+            "doi": null,
+            "title": "Análisis de pequeños ARNs como biomarcadores en cancer de pulmón",
+            "publicationDate": "2016-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Julia Sanguinetti"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "entre tejido tumoral y peri tumoral.......",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2947038400",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2785814599",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2785814599",
+            "doi": null,
+            "title": "Persistencia del VPD-AR tras tratamiento escisional cervical (conización) y/o tratamiento ablativo cervical y su relación con los distintos cofactores",
+            "publicationDate": "2017-05-28",
+            "workType": "dissertation",
+            "authors": [
+              "Susana Pérez Rodríguez"
+            ],
+            "source": "Repositorio Institucional de la Universidad de Málaga (University of Málaga)",
+            "abstract": "En esta tesis se ha llevado a cabo un estudio retrospectivo de pacientes a las que se les realizó una conización en la Unidad de Gestión Clínica (UGC) de Obstetricia y Ginecología del Hospital Universitario “Virgen de la Victoria” (HUVV) de Málaga, en un periodo ininterrumpido de 5 años y se ha valorado si la persistencia de VPH-AR tras el tratamiento mediante conización, por lesiones de alto grado, se asocia a algunos genotipos concretos de una forma más frecuente así como a ciertos cofactores de progresión que influyan en la evolución del proceso y por tanto poder definir perfiles determinados de pacientes para seguimiento más estricto o bien más prolongado en el tiempo.",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W2785814599",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3107093177",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3107093177",
+            "doi": null,
+            "title": "Las crisis actuales de la Ciencia",
+            "publicationDate": "2020-07-14",
+            "workType": "review",
+            "authors": [
+              "Dennis Denis"
+            ],
+            "source": "Revista Cubana de Ciencias Biológicas",
+            "abstract": "Nunca antes en la historia de la Ciencia y la Tecnología se había dado un esce-nario tan complejo como el que existe en la actualidad. Los avances tecnoló-gicos, la informatización, las presiones económicas, incertidumbres políticasy cambios sociales y ambientales a escalas globales, tienen efectos profundosen la Ciencia y han hecho aflorar un conjunto de problemas que han sido re-conocidos con el nivel de crisis. Estos son la crisis de la competitividad y susefectos, sobre todo los fraudes, conductas científicas inadecuadas y las llama-das Prácticas Cuestionables de Investigación; la crisis de la estadística, la crisisde la credibilidad y la crisis de la reproducibilidad y replicabilidad. Si bien seha sospechado que estos problemas siempre habían existido, en los últimosaños un amplio conjunto de publicaciones han demostrado que su prevalen-cia alcanza niveles extraordinarios y para combatirlos se están comenzando aimplementar cambios fundamentales en la manera en que se hace, reporta yevalúa la propia Ciencia",
+            "citedByCount": 3,
+            "url": "https://openalex.org/W3107093177",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.21500/20115733.7814",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.21500/20115733.7814",
+            "title": "Comunidades étnicas, poder político y Estado",
+            "publicationDate": "2025-06-06",
+            "workType": "journal-article",
+            "authors": [
+              "Yuri Elizabeth Quintero Rodríguez"
+            ],
+            "source": "Criterios",
+            "abstract": "Este artículo examina el papel de los consejos comunitarios afrodescendientes en la configuración del poder político local en el Bajo Atrato chocoano durante el periodo 2012-2017. Desde una perspectiva crítica, se replantean las nociones tradicionales del Estado como una entidad ausente en los territorios periféricos, proponiendo una visión que reconoce las dinámicas fragmentadas y contradictorias que caracterizan su funcionamiento. El análisis se centra en cómo las interacciones locales y los procesos de reconocimiento étnico han moldeado las dinámicas políticas en un contexto de conflicto armado y disputa territorial, destacando las tensiones y posibilidades que emergen en la gestión del territorio y las relaciones de poder en la región.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.21500/20115733.7814",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.38141/10799/dataset07",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.38141/10799/dataset07",
+            "title": "se reporta la estrategia de revisión sistemática a través de los algoritmos con los términos para búsqueda en las bases de datos científicas, los factores ambientales vinculados con la floración del café, la deduplicación de los estudios que se repiten en las diferentes bases, el cribado de los estudios por la información contenida en el título y e",
+            "publicationDate": "2025-08-20",
+            "workType": "dataset",
+            "authors": [
+              "José Raúl Rendón",
+              "Miguel Castiblanco-Carranza",
+              "Juliana Vargas-López"
+            ],
+            "source": "Review of the environmental factors influencing flowering",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.38141/10799/dataset07",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.38141/10799/dataset06",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.38141/10799/dataset06",
+            "title": "Se reporta la estrategia de revisión sistemática a través de los algoritmos con los términos para búsqueda en las bases de datos científicas, los factores endógenos vinculados con la floración del café, la deduplicación de los estudios que se repiten en las diferentes bases, el cribado de los estudios por la información contenida en el título y el ",
+            "publicationDate": "2025-08-20",
+            "workType": "dataset",
+            "authors": [
+              "José Raúl Rendón",
+              "Miguel Castiblanco-Carranza",
+              "Juliana Vargas-López"
+            ],
+            "source": "Review of the endogenous factors influencing flowering",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.38141/10799/dataset06",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.12795/rea.1984.i02.06",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.12795/rea.1984.i02.06",
+            "title": "Criterios para la distribución del habitat en regadíos de realización estatal. El caso del bajo Guadalquivir",
+            "publicationDate": "1984",
+            "workType": "journal-article",
+            "authors": [
+              "Antonio Reguera Rodríguez"
+            ],
+            "source": "Revista de Estudios Andaluces",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.12795/rea.1984.i02.06",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.32399/icsyh.bvbuap.2954-4300.2015.16.23.602",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.32399/icsyh.bvbuap.2954-4300.2015.16.23.602",
+            "title": "DE MAPAS Y BRÚJULAS PARA DESCIFRAR LA OFENSIVA DEL LIBRE COMERCIO CONTRA LAS BASES DE LA SUBSISTENCIA CAMPESINA Y LOS ÁMBITOS COMUNES",
+            "publicationDate": "2015-09-01",
+            "workType": "journal-article",
+            "authors": [
+              "Alejandra Aquino"
+            ],
+            "source": "BAJO EL VOLCÁN. REVISTA DEL POSGRADO DE SOCIOLOGÍA. BUAP",
+            "abstract": "Este libro es a la vez un mapa y una brújula: Un mapa porquecartografía los múltiples agravios sufridos por diferentes comunidades campesinas a lo largo y ancho del país, así como sus resistencias; todo, en un contexto de regulación neoliberal que ha desatado mucha violencia. Una brújula, porque nos ofrece numerosas coordenadas analíticas que nos permiten no perdernos en el intento de comprender cómo funciona esta máquina de agravios y violencias llamada libre comercio, cómo se expresa en nuestras vidas, quiénes son los responsables, pero también, qué están haciendo los pueblos para defenderse de esta",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.32399/icsyh.bvbuap.2954-4300.2015.16.23.602",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El 48% de los hallazgos positivos en una muestra de PLOS ONE de 2025 reportaron un nivel de significancia de p < 0.05.",
+        "searchedAt": "2026-12-13T05:54:44.725Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7155259985",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7155259985",
+            "doi": null,
+            "title": "Gestión de calidad de servicio y satisfacción de la atención a los usuarios en un hospital de Lima, 2025",
+            "publicationDate": "2025-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Iris Lorena Cuba Tirado"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "El presente trabajo contribuye particularmente al Objetivo de Desarrollo Sostenible N.° 16: “Paz, Justicia e Instituciones Sólidas”. En el punto 16.6, sobre crear todos los niveles instituciones eficaces y transparentes que rindan cuentas. Y, al Objetivo de Desarrollo N° 3, Salud y Bienestar. Sobre la metodología, fue de tipo básica, tuvo un enfoque cuantitativo, con diseño experimental de corte transversal y nivel correlacional causal. Se aplicó dos cuestionarios sobre una muestra conformada por 100 usuarios. Asimismo, los cuestionarios fueron validados a partir del juicio de expertos y; la confiabilidad fue verificada con el coeficiente de Alfa de Cronbach (0.874 y 0.824). Los resultados revelaron una relación directa entre la percepción de la calidad del servicio y la satisfacción de los usuarios en un Hospital de Lima. Por tal motivo, se concluyó que la calidad del servicio y la satisfacción del usuario están vinculados; lo que sugiere que fortalecer la calidad del servicio asistencial de salud puede favorecer a mejorar los niveles de satisfacción de los usuarios.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7155259985",
+            "primaryField": "Health Professions"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7155289559",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7155289559",
+            "doi": null,
+            "title": "Uso de dispositivos móviles en el desarrollo socioafectivo en niños de 5 años de una institución educativa de Tumbes, 2025",
+            "publicationDate": "2025-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Magaly Tiburcio Carhuapoma"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "La investigación se enmarca al ODS 4 y meta 4.2 que promueve una educación equitativa y de calidad desde la primera infancia. Su propósito fue determinar en qué medida el uso de dispositivos móviles influye en el desarrollo socioafectivo de niños de cinco años de una institución educativa de Tumbes en el año 2025. El estudio adoptó un enfoque cuantitativo, tipo básico, nivel explicativo y diseño no experimental. La muestra estuvo compuesta por 50 estudiantes seleccionados mediante muestreo intencional no probabilístico. Se aplicaron dos instrumentos: encuesta a padres sobre el uso de dispositivos y guía de observación a docentes para evaluar el desarrollo socioafectivo, ambos validados por expertos y con niveles de confiabilidad aceptables. Los resultados, procesados en SPSS, mostraron que el uso de dispositivos móviles tiene una influencia negativa y significativa en el desarrollo socioafectivo, explicando el 50.4% de la varianza total (B = -0.638; p < .001). La reacción emocional ante el uso, la frecuencia, el tipo de contenido y la supervisión también mostraron relaciones negativas significativas. Se concluye que un mayor uso de dispositivos reduce las habilidades emocionales y ",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7155289559",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7155330997",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7155330997",
+            "doi": null,
+            "title": "Cuidados de enfermería y satisfacción de pacientes en hemodiálisis en un hospital público de Lima, 2025",
+            "publicationDate": "2025-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Erika Elisene Nuñez Garcia"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "El objetivo del estudio fue determinar la relación entre los cuidados de enfermería y la satisfacción de los pacientes en hemodiálisis en un hospital público, 2025. La investigación fue de tipo básica, con enfoque cuantitativo, alcance correlacional y diseño no experimental de corte transversal. Se utilizó la técnica de encuesta y como instrumento un cuestionario estructurado. La población estuvo conformada por 80 pacientes en tratamiento de hemodiálisis, trabajándose con una muestra censal del total. Los resultados evidenciaron una correlación positiva moderada entre los cuidados de enfermería y la satisfacción del paciente, con un coeficiente de τ de Kendall de 0,497 y un nivel de significancia de 0,000. Esto indica que a mayor percepción de calidad en los cuidados, mayor es el nivel de satisfacción reportado por los usuarios. En consecuencia, se concluye que brindar una atención basada en el respeto, la competencia técnica y la sensibilidad humana permite fortalecer la confianza del paciente y consolidar un cuidado más integral y humanizado.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7155330997",
+            "primaryField": "Health Professions"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7155304559",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7155304559",
+            "doi": null,
+            "title": "Gestión administrativa y satisfacción de los pacientes del servicio de odontología en una entidad de salud de Chiclayo, 2025",
+            "publicationDate": "2025-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Dajana Escarlet Ballena Cruz"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "El estudio, contribuyó alcanzar el objetivo de desarrollo sostenible N°03 orientado a salud y bienestar, precisamente a la meta 3.8, que establece como prioridad la ecuanimidad en el alcance a la salud y la reducción de las desigualdades en el ámbito sanitario. Asimismo, la investigación tuvo como objetivo principal determinar la relación entre gestión administrativa y satisfacción de los pacientes del servicio de odontología en una entidad de salud de Chiclayo, 2025. El tipo de investigación fue básica, por cuanto se buscó generar conocimientos orientados a mejorar procesos administrativos en la atención odontológica. La población estuvo conformada por 80 pacientes, de ambos sexos, con una edad mayor a 18 años. Los hallazgos fueron los siguientes: se determinó que existe una relación directa débil entre la gestión administrativa y la satisfacción de los pacientes en el servicio de odontología; además, un 28% de los pacientes perciben la gestión administrativa en el nivel medio, se halló relación significativa entre satisfacción de los pacientes y las dimensiones planificación, organización, dirección y control. Se concluyó que en medida en que los procesos administrativos son perc",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7155304559",
+            "primaryField": "Health Professions"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7222992569",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7222992569",
+            "doi": null,
+            "title": "Efectividad de una intervención educativa de vasectomía para mejorar el nivel de conocimento y actitud en pacientes de primer nivel",
+            "publicationDate": "2026-02-01",
+            "workType": "dissertation",
+            "authors": [
+              "Manuel Alfonso León González"
+            ],
+            "source": "DSpace (Universidad Veracruzana)",
+            "abstract": "Vasectomy is a surgical procedure with an effectiveness rate approaching 100 percent, which allows men to assume responsibility for contraception. There is evidence of a direct relationship between misconceptions regarding the procedure due to a lack of knowledge and its low selection rate. To promote adequate knowledge of vasectomy, an educational intervention was implemented targeting the male beneficiary population. The objective is determine the effectiveness of a group educational intervention versus an individual one to improve knowledge and attitude toward vasectomy at the primary care level.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7222992569",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "crossref:10.36104/amc.2012.597",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36104/amc.2012.597",
+            "title": "Comparación de los hallazgos clínicos y de supervivencia entre pacientes VIH positivos y VIH negativos con criptococosis meníngea en un hospital de tercer nivel",
+            "publicationDate": "2012",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Acta Médica Colombiana",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.36104/amc.2012.597",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18294/rdi.2026.181411",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18294/rdi.2026.181411",
+            "title": "La Construcción de Ciudadanía en el nivel secundario de la educación bonaerense un análisis de la implementación de la materia Construcción de Ciudadanía entre los años 2016 y 2018 en una Escuela Secundaria de la Matanza",
+            "publicationDate": "2025-02-02",
+            "workType": "monograph",
+            "authors": [
+              "Adrian Alberto Ferrando"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18294/rdi.2026.181411",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.21142/tl.2024.3633",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.21142/tl.2024.3633",
+            "title": "Efecto de una intervención educativa sobre el nivel de conocimientos de toxoplasmosis en mujeres en los dos primeros tercios de gestación que asisten a un centro de salud",
+            "publicationDate": "2024-11-25",
+            "workType": "dissertation",
+            "authors": [
+              "Melissa Cristell Hiyo Bellido"
+            ],
+            "source": null,
+            "abstract": "El objetivo del estudio fue determinar el efecto de una intervención educativa sobre el nivel de conocimientos de toxoplasmosis en mujeres en los dos primeros tercios de gestación que asistieron a un centro de salud materno infantil en Lurín, Lima-Perú, durante el periodo de julio – agosto del 2023. Se elaboró un instrumento de evaluación que contenía 20 preguntas de opción múltiple que fue aplicado antes, después y posterior a cuatro meses de haber brindado la intervención educativa virtual en 31 mujeres en primer o segundo trimestre de gestación. La intervención educativa se dividió en tres sesiones y fue brindada mediante una plataforma virtual de manera sincrónica. Para la clasificación del nivel de conocimiento se utilizó la escala vigesimal establecida por el Ministerio de Educación que va de 0 a 20 puntos. Los resultados evidencian que antes de la intervención educativa el 64.5% (20/31) ± 0.168 de las gestantes presentaban un nivel de conocimientos clasificado como “malo”. Sin embargo, posterior a la intervención educativa, el 74.2% (23/31) ± 0.154 de las participantes, alcanzaron un nivel de conocimiento considerado bueno. Mientras que, en la evaluación a largo plazo, el 38",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.21142/tl.2024.3633",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64239/pi-es-qt4904",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64239/pi-es-qt4904",
+            "title": "Patrones de uso de cigarrillos electrónicos, saborizantes y características de los dispositivos asociados con el abandono del tabaquismo en una muestra de adultos estadounidenses que utilizaron cigarrillos electrónicos en un intento de cesación tabáquica",
+            "publicationDate": "2023-03-28",
+            "workType": "report",
+            "authors": [
+              "James Phelps"
+            ],
+            "source": null,
+            "abstract": "• El consumo de cigarrillos sigue siendo la principal causa de muerte prevenible, con más de 8 millones de muertes anuales en todo el mundo. El 50 % de los adultos intenta dejar de fumar cada año, y una revisión Cochrane encontró que los cigarrillos electrónicos producen tasas de cesación superiores a las de las terapias de reemplazo de nicotina. • En ese contexto, ¿qué variables influyen en el éxito cuando los pacientes utilizan cigarrillos electrónicos? Respuesta: Realizar un cambio abrupto; no hacer una transición gradual desde los cigarrillos convencionales. • Para enriquecer el análisis de este artículo, el Dr. Phelps hace una digresión sobre el uso de la corrección de Bonferroni para comparaciones múltiples, señalando que finalmente (en gran medida) ha logrado comprenderla.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64239/pi-es-qt4904",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15332/s1794-3841.2019.0031.01",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15332/s1794-3841.2019.0031.01",
+            "title": "Participación política juvenil en el posacuerdo: una mirada a los casos de los municipios de San Carlos y de San Francisco en el departamento de Antioquia, en Colombia",
+            "publicationDate": "2019-01-01",
+            "workType": "journal-article",
+            "authors": [
+              "Jessica Julieth Cardona Jaramillo"
+            ],
+            "source": "Hallazgos",
+            "abstract": "El presente artículo plantea un análisis comparado entre los planes de desarrollo municipales (PDM) de 2012 y de 2016, con respecto a la participación política juvenil, en territorios que fueron escenarios del conflicto interno colombiano como los casos de los municipios de San Carlos y de San Francisco en el departamento de Antioquia. A partir de este análisis, se vinculan los resultados obtenidos en las entrevistas realizadas a los funcionarios de los planteles educativos de los municipios en estudio. Al respecto, el trabajo analiza que, si bien el acuerdo final de paz ha posibilitado en lo formal la reapertura de los mecanismos legales de participación política, este ejercicio por parte de los jóvenes de estos municipios es percibido como frágil, debido a las pocas garantías que les ofrece. Se concluye que la participación política juvenil que experimentan estos municipios corresponde a formas de ejercicio “no tradicional, la cual es percibida por los jóvenes como el mecanismo más efectivo para hacer valer su voz en medio de la sociedad.",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.15332/s1794-3841.2019.0031.01",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "53190ba5fd9de4ecc14b",
+    "slug": "analisis-de-la-replicabilidad-en-hallazgos-preclinicos-una-sintesis-de-e",
+    "title": "Análisis de la replicabilidad en hallazgos preclínicos: una síntesis de evidencia",
+    "excerpt": "Un estudio revisa la capacidad de confirmación independiente de los resultados preclínicos, estimando que una gran proporción de los hallazgos positivos no alcanzarían una replicación significativa bajo criterios estrictos.",
+    "category": "humanidad",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-13T05:58:55.919Z",
+    "tags": [
+      "humanidad",
+      "social-sciences",
+      "academic-publishing-and-open-access",
+      "meta-analysis-and-systematic-reviews",
+      "animal-testing-and-alternatives"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Metodología de evaluación de la replicabilidad",
+        "paragraphs": [
+          "La investigación examina la evidencia proveniente de programas de replicación sistemática, incluyendo informes de la industria, redes multilaboratorio y proyectos de datos abiertos. El enfoque central consiste en aplicar un criterio común de replicación significativa, definido como un efecto estadísticamente significativo en la dirección original que conserve al menos la mitad de la magnitud del efecto inicial. Este método permite comparar de forma estandarizada resultados de iniciativas como el Reproducibility Project: Cancer Biology y la Iniciativa de Reproducibilidad Brasileña, buscando mitigar las discrepancias causadas por el uso de criterios heterogéneos en estudios previos."
+        ]
+      },
+      {
+        "heading": "Resultados de la síntesis de evidencia directa e indirecta",
+        "paragraphs": [
+          "Al aplicar el criterio unificado, los datos del Reproducibility Project: Cancer Biology mostraron que solo el 20% de los hallazgos se replican significativamente, mientras que en la Iniciativa de Reproducibilidad Brasileña la cifra oscila entre el 11% y el 16%. Asimismo, un análisis de una muestra de artículos de PLOS ONE publicados en 2025 reveló que el 48% de los hallazgos positivos reportaron el nivel de significancia más débil (p < 0.05). El estudio plantea que, incluso si los efectos observados fueran reales, la probabilidad de alcanzar significancia estadística en una replicación exacta sería de apenas un 50-73%."
+        ]
+      },
+      {
+        "heading": "Estimaciones teóricas y limitaciones del modelo",
+        "paragraphs": [
+          "Considerando ajustes basados en escenarios de complejidad experimental y la posible influencia de fábricas de artículos (paper mills), la evidencia sugiere que aproximadamente el 93% de los hallazgos preclínicos positivos seleccionados al azar no lograrían una replicación significativa. Este valor se sitúa en un intervalo de confianza del 86% al 97% tras diversos análisis de sensibilidad. El trabajo subraya que la baja tasa de replicación tiene implicaciones críticas para la selección de dianas moleculares y el avance de candidatos terapéuticos hacia el desarrollo clínico, afectando la toma de decisiones en la comunidad científica."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio concluye que existe una brecha significativa entre los hallazgos preclínicos publicados y su capacidad de ser replicados de manera significativa. Los resultados indican que la mayoría de los efectos reportados no mantienen su magnitud o significancia bajo criterios estrictos, lo que sugiere que la debilidad en los niveles de significancia estadística y la complejidad de los experimentos son factores determinantes en la falta de reproducibilidad observada."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Most published preclinical findings do not replicate: a synthesis of direct, indirect and theoretical evidence",
+        "url": "https://doi.org/10.12688/f1000research.195772.1"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
