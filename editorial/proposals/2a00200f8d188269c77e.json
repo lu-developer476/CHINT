@@ -1,0 +1,570 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "2a00200f8d188269c77e",
+  "createdAt": "2026-12-14T13:31:15.336Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "openalex-field-https://openalex.org/fields/34",
+    "name": "OpenAlex — Veterinary",
+    "url": "https://doi.org/10.5281/zenodo.25166674",
+    "publishedAt": "2026-12-13T00:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este conjunto de datos de 2026 presenta una auditoría de 88 jaulas para mascotas pequeñas comercializadas en el Reino Unido y EE. UU., abarcando seis especies: ratas, hámsteres sirios, hámsteres enanos, ratones, cobayas y conejos. El estudio compara las dimensiones de los productos (altura útil, área de suelo, volumen y espaciado de barras) con los estándares mínimos de bienestar de organizaciones como RSPCA, Blue Cross, PDSA, Woodgreen, RWAF, TVT y HSUS. Los resultados indican que el 71,6% de los recintos analizados (63 de 88) no cumplen con los mínimos publicados, identificando fallos específicos en el espaciado de barras y trampas de altura de soporte.",
+    "research_questions": [
+      "¿Qué porcentaje de las jaulas para mascotas pequeñas vendidas en el Reino Unido y EE. UU. cumplen con los estándares de bienestar de las principales organizaciones de caridad?",
+      "¿Cuáles son los tipos de deficiencias más comunes en los productos comerciales analizados?",
+      "¿Cómo varían los incumplimientos de estándares entre las diferentes especies de mascotas pequeñas estudiadas?"
+    ],
+    "claims_to_verify": [
+      "El 71,6% de las jaulas auditadas fallan en cumplir los estándares de bienestar mínimos.",
+      "Se identificaron 18 fallos específicos relacionados con el espaciado de las barras.",
+      "Se detectaron 3 casos de 'trampas de altura de soporte' (stand-height traps).",
+      "Los estándares de comparación incluyen a RSPCA, Blue Cross, PDSA, Woodgreen, RWAF, TVT y HSUS."
+    ],
+    "limitations": [
+      "El estudio se limita a 88 jaulas comerciales, lo que puede no representar la totalidad del mercado.",
+      "La auditoría se basa en dimensiones publicadas por los fabricantes.",
+      "No se proporciona información sobre la durabilidad o calidad de los materiales, solo dimensiones y estándares."
+    ],
+    "suggested_angle": "Análisis de la brecha entre el marketing de productos para mascotas pequeñas y los estándares de bienestar animal exigidos por organizaciones de caridad.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-14T13:22:22.509Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "El 71,6% de las jaulas auditadas fallan en cumplir los estándares de bienestar mínimos.",
+        "searchedAt": "2026-12-14T13:21:20.484Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.31619/caledu.n22.312",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31619/caledu.n22.312",
+            "title": "Cómo cumplir con los estándares de acreditación: el papel esencial del desarrollo docente",
+            "publicationDate": "2005-05-10",
+            "workType": "journal-article",
+            "authors": [
+              "Ned Strong"
+            ],
+            "source": "Calidad en la Educación",
+            "abstract": "Accreditation systems are established to set standards and to measure quality. One of the most difficult hurdles Latin American and Caribbean institutions will face as they achieve higher and higher standards will be the need to increase the qualifications of the faculty. The current state of the professorate shows a significant gap in two important areas: the extent to which faculty members have achieved graduate degrees and their rate of scientific production. An increase in the number of faculty with advanced degrees can be achieved by creating incentives for study in accredited national Ph.D. programs, sending faculty to other countries for advanced degree programs, recruiting international faculty, and investing in career development through \"in serviceâ€ programs such as executive education Accreditation standards that include measures of faculty achievement will provide needed incentives to bridge the knowledge gap in Latin America and the Caribbean.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31619/caledu.n22.312",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.36366/s.978-1-952376-17-7.t",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36366/s.978-1-952376-17-7.t",
+            "title": "Cumplir con los Estándares de Buenas Práctica para la Educación en el Extranjero: Preguntas para la autoevaluación",
+            "publicationDate": "2022-03-11",
+            "workType": "reference-book",
+            "authors": [],
+            "source": null,
+            "abstract": "Cumplir con los Estándares de buenas prácticas para la educación en el extranjero: Pautas para la autoevaluación, publicado por The Forum on Education Abroad, es el libro de compañía para los Estándares de buenas prácticas para la educación en el extranjero, los únicos estándares establecidos por la Organización de Desarrollo de Estándares (SDO, por sus siglas en inglés) para el campo de la educación en el extranjero que son reconocidos por el Departamento de Justicia de los Estados Unidos y la Comisión Federal de Comercio. Para más información, visite www.forumea.org/standards.This is the Spanish-language translation of \"Meeting the Standards of Good Practice for Education Abroad: Prompts for Self-Assessment\" published by The Forum on Education Abroad in 2020.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.36366/s.978-1-952376-17-7.t",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.37774/9789275327821",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.37774/9789275327821",
+            "title": "Clasificación y estándares mínimos para los equipos médicos de emergencia",
+            "publicationDate": "2023-09",
+            "workType": "edited-book",
+            "authors": [],
+            "source": null,
+            "abstract": "El objetivo de este manual es ofrecer una descripción clara de los principios y normas y normas que deben cumplir los equipos médicos de emergencia (EMT) para prestar una asistencia de calidad a los pacientes. También pretende ser una guía práctica e informativa para los Estados miembros, ministerios de sanidad, técnicos nacionales e internacionales y otras partes interesadas clave que deseen crear dicha capacidad y comprender mejor los requisitos. Además, se basa en los conocimientos, la experiencia y las lecciones aprendidas de particulares y de la red de EMTs, y se complementa con la información y los documentos de orientación técnica disponibles en la red de conocimientos de la iniciativa EMT.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.37774/9789275327821",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.11102981.8",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.11102981.8",
+            "title": "LA REGULACIÓN DE LOS SERVICIOS ESENCIALES EN FRANCIA",
+            "publicationDate": "2023-12-15",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Los servicios mínimos como límite al derecho de huelga en el transporte aéreo.",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.11102981.8",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.6035/14109.2021.579648",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.6035/14109.2021.579648",
+            "title": "Descifrando el laberinto: el rol de los recursos personales en la superación de las barreras para el bienestar psicosocial de las mujeres líderes",
+            "publicationDate": "2021-07-08",
+            "workType": "dissertation",
+            "authors": [
+              "Laritza Margaret Machín Rincón"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.6035/14109.2021.579648",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Se identificaron 18 fallos específicos relacionados con el espaciado de las barras.",
+        "searchedAt": "2026-12-14T13:21:53.697Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1517204698",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1517204698",
+            "doi": "https://doi.org/10.4995/thesis/10251/11227",
+            "title": "Modelo de identificación de las necesidades del promotor en el proceso proyecto-construcción: INPro",
+            "publicationDate": "2010-12-20",
+            "workType": "dissertation",
+            "authors": [
+              "Ali Alshubbak"
+            ],
+            "source": "RiuNet (Universitat Politècnica de València)",
+            "abstract": "El sector de la construcción se caracteriza por tener una serie de rasgos que le convierten en un motor económico principal. El proceso proyecto-construcción (PPC) es una descripición del ciclo de vida de la infraestructura, con especial incidencia en su diseño y su construcción, aplicable tanto al caso de la edificación como de la obra civil. Este proceso consta de las fases de viabilidad, diseño, construcción, explotación y desmantelamiento. En cada una de las fases del promotor juego un papel crucial al ser quien inicia, financia y explota el producto final del proceso; además, el promotor es un agente que tiene una fuerte relación con muchas disciplinas y rasgos del PPC como la gestión de la calidad, el control de la ejecución, el seguimiento de los trabajos y la colaboración con los demás agentes. La figura del promotor en España no está profundamente introducida en la gestión de la construcción, al contrario de otros países como EE.UU., Canadá o Inglaterra. Dentro de este marco general, esta investigación pretende ofrecer a las empresas y a los técnicos que actúan enel subsector de la edificación una herramienta para realizar su trabajo de forma que se contempla, en todo mome",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.4995/thesis/10251/11227",
+            "primaryField": "Decision Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7166276671",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7166276671",
+            "doi": null,
+            "title": "Mejora de la productividad en las líneas de producción de cuadernos en una empresa papelera haciendo uso de las herramientas de Lean Manufacturing",
+            "publicationDate": "2026-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Jefferson Juan Chavez Valverde"
+            ],
+            "source": "Communities in DSpace (Pontifical Catholic University of Peru)",
+            "abstract": "El contexto macroeconómico del sector manufacturero peruano enfrenta desafíos importantes, evidenciados por una contracción del 4.2% en la producción durante enero de 2024 en comparación con el mismo período del año anterior, según el Ministerio de Economía y Finanzas del Perú1. Esta disminución, junto con un aumento del 0.3% en los precios del papel y útiles de oficina, y un incremento del 0.2% en los materiales de dibujo y útiles escolares diversos, reportados por el Instituto Nacional de Estadística e Informática (INEI) del Perú 2, destaca la importancia de proponer mejoras en la eficiencia y la productividad a nivel nacional. Además, el descenso de Perú en el ranking de competitividad mundial, ubicándose en el puesto 55 de 64 países en el año 2024, según el Instituto Management Development (IMD) de Suiza en colaboración con Centrum PUCP3, resalta la urgente necesidad de propuestas de mejora en el sector manufacturero, especialmente en el ámbito de la producción. Esta situación evidencia una tendencia preocupante en el uso de recursos y competencias, sugiriendo que Perú, podría no estar aprovechando completamente sus capacidades para impulsar su desarrollo económico y competitiv",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7166276671",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1681751379",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1681751379",
+            "doi": "https://doi.org/10.5821/dissertation-2117-93560",
+            "title": "Estudio de resistencia y vulnerabilidad sísmicas de viviendas de bajo costo estructuradas con ferrocemento",
+            "publicationDate": "2005-12-19",
+            "workType": "dissertation",
+            "authors": [
+              "Daniel Alejandro Amaya Bedoya"
+            ],
+            "source": "UPCommons institutional repository (Universitat Politècnica de Catalunya)",
+            "abstract": "Uno de los actuales retos sociales, no sólo de Colombia, si no de la comunidad mundial, es el bienestar y mejora de la condiciones de vida de todos los habitantes del planeta. Aunque suene ambicioso, esta tesis quiere contribuir a la mejora de las condiciones de vida de aquellas comunidades que se encuentran en el abandono y la pobreza absoluta. Colombia, país suramericano con una población de 42 millones de habitantes aproximadamente, presenta un alto déficit de vivienda económica en la mayor parte de su territorio. La construcción de casas de autoconstrucción e informales degrada aún más el problema social de la vivienda y no aporta soluciones apropiadas que dignifiquen la vida del ser humano. En la mayoría de las ocasiones, la vivienda informal de bajo costo carece de condiciones de calidad; ésta se suele construir en zonas marginales, sin acceso adecuado a los servicios básicos de agua y energía. Además, y no en pocos casos, su construcción se hace en zonas donde las amenazas naturales son considerables, en particular las que proceden de fenómenos sísmicos y geológicos. Este tipo de viviendas, también, en algunos casos se construyen sin considerar normativas sismo resistentes y",
+            "citedByCount": 22,
+            "url": "https://doi.org/10.5821/dissertation-2117-93560",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7213992011",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7213992011",
+            "doi": null,
+            "title": "Desarrollo de una plataforma virtual para el análisis de las tendencias sobre temas de mayor interés social en usuarios de redes sociales dentro de Ecuador.",
+            "publicationDate": "2026-07-01",
+            "workType": "dissertation",
+            "authors": [
+              "Pablo Sebastián Calle Ortega"
+            ],
+            "source": "Universidad Politécnica Salesiana Repositorio Digital (Universidad Politécnica Salesiana)",
+            "abstract": "Este proyecto desarrolla e implementa una plataforma web para analizar tendencias de opinión en redes sociales con enfoque en Ecuador. El sistema automatiza la recolección de publicaciones y comentarios desde Facebook y TikTok mediante Apify, los almacena en PostgreSQL y aplica limpieza de texto, clasificación temática y análisis de sentimiento con RoBERTuito. Los resultados se presentan en un dashboard interactivo desarrollado con React, que permite búsquedas bajo demanda, consulta histórica y visualización de polaridad emocional por tema y plataforma. La evaluación sobre 300 comentarios etiquetados manualmente reportó 71 % de exactitud, evidenciando viabilidad académica con limitaciones metodológicas reconocidas.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7213992011",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7219424691",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7219424691",
+            "doi": null,
+            "title": "Desarrollo de un simulador de clases personalizadas con IA generativa para el aprendizaje universitario : implementación del sistema de evaluación adaptativa",
+            "publicationDate": "2026-05-19",
+            "workType": "dissertation",
+            "authors": [
+              "Carlos Andres Cordova Acaro"
+            ],
+            "source": "Repositorio Digital (Escuela Politécnica Nacional)",
+            "abstract": "La presente investigación se propuso el diseño, la implementación y la evaluación de un motor adaptativo de evaluación educativa, orientado a la estimación precisa del nivel de conocimiento del estudiante y a la utilización de dicha estimación para personalizar el proceso de aprendizaje. Desarrollar un motor adaptativo operativo que traduzca la evidencia de interacción del estudiante en decisiones pedagógicas fundamentadas, mediante la combinación de modelos psicométricos extensivamente validados IRT (Item Response Theory) y BKT/KT (Bayesian Knowledge Tracing / Knowledge Tracing) para medir con precisión el desempeño del estudiante y construir trayectorias de aprendizaje genuinamente personalizadas. La metodología empleada se sustenta en un diseño de tipo cuantitativo y experimental, mediante la implementación de técnicas de simulación de estudiantes virtuales que permiten la generación de interacciones controladas y reproducibles. La recolección de datos se lleva a cabo de forma automática durante la ejecución del sistema, mediante registros de telemetría estructurada. Para la evaluación del sistema se utilizaron métricas psicométricas y computacionales, destacando el Root Mean Sq",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7219424691",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "crossref:10.20420/rlfe/2024.704",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20420/rlfe/2024.704",
+            "title": "La enseñanza del español con fines específicos en el campo laboral de las ciencias de la salud",
+            "publicationDate": "2024-06-30",
+            "workType": "journal-article",
+            "authors": [
+              "Alejandro Elizondo Romero"
+            ],
+            "source": "Revista de Lenguas para Fines Específicos",
+            "abstract": "En este artículo se describe la importancia de la enseñanza del español con finés específicos enfocado dentro del contexto de las ciencias de la salud y su relevancia laboral en los Estados Unidos. En primera instancia se presentan las características de la enseñanza con fines específicos, el concepto de lenguas de especialidad y sus diferencias con la enseñanza tradicional de lenguas extranjeras. Posteriormente se presenta el lugar que ocupa el español a nivel internacional en varios aspectos de la vida económica y cultural, como son el comercio internacional, la diplomacia y los servicios de salud entre otros así como también el lugar indiscutible como segunda lengua de uso en Estados Unidos. Finalmente se ilustra lo anterior describiendo el funcionamiento del programa Español médico y salud global impartido en la Universidad Anáhuac-Veracruz en México a estudiantes de medicina estadounidenses así como las perspectivas de los egresados del programa a través de una serie de entrevistas.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20420/rlfe/2024.704",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20420/rlfe/2024.705",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20420/rlfe/2024.705",
+            "title": "El Español con Fines Específicos y los métodos cooperativos",
+            "publicationDate": "2024-06-30",
+            "workType": "journal-article",
+            "authors": [
+              "Paula Quiroga Munguía"
+            ],
+            "source": "Revista de Lenguas para Fines Específicos",
+            "abstract": "El Español con fines específicos (EFE) es una materia en auge que ya se incorpora en los planes de estudios universitarios de grado y posgrado. Presenta una serie de características diferenciales con respecto al Español como lengua extranjera (ELE) general. En este trabajo, se resumen brevemente estas características, entre las que destaca la eficacia profesional en situaciones comunicativas especializadas. De ahí que la interacción y la participación en el aula sean muy relevantes. Así, para alcanzar la máxima implicación de los estudiantes en el proceso de aprendizaje de la lengua de especialidad se propone como novedad la aplicación de procedimientos cooperativos. En el último apartado, se muestra una adaptación de las actividades de un manual de EFE a las llamadas técnicas informales de aprendizaje cooperativo.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20420/rlfe/2024.705",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.p2676v57r",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.p2676v57r",
+            "title": "Estudio teórico de las propiedades antioxidantes de dihidroxibencenos sustituidos relacionados con el pardeamiento enzimático",
+            "publicationDate": "2020-06-17",
+            "workType": "dissertation",
+            "authors": [
+              "María Cristina Ortega Moo"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.p2676v57r",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18356/ff364974-es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18356/ff364974-es",
+            "title": "Colección de publicaciones de la UNCTAD sobre temas relacionados con las políticas internacionales de inversión para el desarrollo",
+            "publicationDate": "2016-05-10",
+            "workType": "book-series",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18356/ff364974-es",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35376/10324/18051",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35376/10324/18051",
+            "title": "El cierre de las puertas. Comportamientos rituales relacionados con la muerte en residencias de ancianos",
+            "publicationDate": "2019-06-13",
+            "workType": "dissertation",
+            "authors": [
+              "Luis Manuel Usero Liso"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.35376/10324/18051",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Se detectaron 3 casos de 'trampas de altura de soporte' (stand-height traps).",
+        "searchedAt": "2026-12-14T13:22:00.687Z",
+        "resultCount": 8,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 4
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4200413110",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4200413110",
+            "doi": "https://doi.org/10.35537/10915/129917",
+            "title": "Las comunidades de aves terrestres como indicadores de impacto en bosques de Nothofagus antarctica de Tierra del Fuego",
+            "publicationDate": "2021-12-03",
+            "workType": "dissertation",
+            "authors": [
+              "Julieta Benítez"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "El uso ganadero de los bosques de Nothofagus antarctica de Tierra del Fuego (Argentina) ha sido históricamente extensivo y poco planificado, y usualmente basado en la reducción de cobertura arbórea mediante cortas para aumentar la producción de forraje bajo su dosel. El objetivo de esta tesis fue analizar estructura y rasgos funcionales de las comunidades de aves terrestres, diurnas y residentes estivales (principalmente paseriformes), en diferentes estados del bosque de N. antarctica evaluando el efecto de variables ambientales a escala local y de paisaje, así como el potencial uso de las aves como indicadoras de impactos para mejorar las propuestas de estrategias de manejo foresto-ganadero existentes. Este trabajo se realizó en 4 Estancias (Los Cerros, Rolito, Las Hijas y Cabo San Pablo) ubicadas en el centro y este de la Isla Grande de Tierra del Fuego (Argentina). Se estudiaron 4 tipos de bosque: un tipo con raleos (Abiertos) y tres tipos sin raleos (Muy Cerrados, Cerrados y Muy Abiertos). Las aves se estudiaron en puntos de observación fijos, donde se realizaron conteos durante los meses de enero y febrero del 2017 y 2018 en Los Cerros, 2018 y 2019 en Rolito, y 2019 y 2020 en ",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.35537/10915/129917",
+            "primaryField": "Environmental Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4402950872",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4402950872",
+            "doi": "https://doi.org/10.52501/cc.153",
+            "title": "Resúmenes de la Red de Medio Ambiente, CIMA 2023",
+            "publicationDate": "2024-09-01",
+            "workType": "book",
+            "authors": [
+              "Israel Llamas González",
+              "Ariagna Lara",
+              "Andrés Martín Góngora-Gómez",
+              "Ángel Refugio Terán-Cuevas",
+              "Andrés Felipe Zúñiga-Cabezas",
+              "Blanca Estela Gutiérrez Barba",
+              "Balaji Muthukrishnan",
+              "Claudia Janetl Hernández Camacho"
+            ],
+            "source": "Ediciones Comunicación Científica eBooks",
+            "abstract": "Este libro se compila en el XV aniversario de la Red de Medioambiente del Instituto Politécnico Nacional, como continuación de una serie de conferencias exitosas en México. En esta ocasión, Veracruz fue seleccionado por ser un lugar estratégico para que participaran investigadores nacionales e internacionales. La compilación de los resúmenes la llevaron a cabo investigadores del IPN con trayectoria reconocida. Esta obra aborda temas como: 1) Nuestro medio ambiente, biodiversidad, recursos y biorremediación. 2) Nuestra sociedad, economía circular y desarrollo sostenible. 3) Nuestro clima, alternativas presentes y proyecciones. 4) Nuestro desarrollo en energía y tecnologías inminentes. 5) Nuestro futuro, medio ambiente global y amenazas para la humanidad. CIMA 2023 resalta que es el único foro que provee una perspectiva integrada y holística sobre investigación, tecnología y manejo de temas ambientales en un contexto transdisciplinario. Los científicos necesitan comprender las diferencias, similitudes e interacciones de distintas variables en un ecosistema sistemático, desde un nivel celular hasta la conexión con el contexto social.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.52501/cc.153",
+            "primaryField": "Environmental Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7111448411",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7111448411",
+            "doi": null,
+            "title": "GestHerb: Proyecto para diseñar una herramienta digital para el seguimiento de las emergencias de malas hierbas",
+            "publicationDate": "2024-01-01",
+            "workType": "conference-paper",
+            "authors": [
+              "Izquierdo Figarola, Jordi",
+              "Oller Arcas, Antonio",
+              "Alcober Segura, Jesús Ángel",
+              "López Codina, Daniel",
+              "Prats Soler, Clara"
+            ],
+            "source": "UPCommons institutional repository (Universitat Politècnica de Catalunya)",
+            "abstract": "Desarrollar sistemas de soporte a la decisión que sirvan de ayuda a los agricultores y técnicos para conseguir una mayor eficacia en la gestión de la flora arvense es uno de los pilares de los programas de gestión integrada de malas hierbas. Una mayor eficacia se consigue aplicando una medida de control cuando la mayoría de plantas ya hayan emergido. Tener una herramienta que advierta de cuál es este momento sería de gran ayuda para el técnico o agricultor. En esta comunicación presentamos una aplicación para móvil y escritorio que predice la emergencia en campo de diversas especies de invierno y verano a partir de datos de precipitación y temperatura diarios recogidos de estaciones meteorológicas o introducidos por el propio usuario. En función de estos datos y para la especie seleccionada, el programa calcula el inicio de las emergencias y elabora la curva de emergencias, indicando el porcentaje existente en el campo respecto al total esperable para el año. Cuando se alcanza el 90% o un valor fijado por el usuario el sistema genera un aviso que permite una rápida actuación. Para los cálculos se aplica un modelo hidrotermal que tiene en cuenta la temperatura del aire y el contenid",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7111448411",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7215700700",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7215700700",
+            "doi": null,
+            "title": "Resúmenes VI CONFERENCIA DE LAS AVES RAPACES NEOTROPICALES 2024",
+            "publicationDate": "2025-09-25",
+            "workType": "article",
+            "authors": [],
+            "source": "Ornitología colombiana",
+            "abstract": "La ACO presenta un suplemento dentro de la entrega No. 27 de Ornitología Colombiana referente a resúmenes presentados durante la VI CONFERENCIA DE LAS AVES RAPACES NEOTROPICALES organizado por The Peregrine Fund, realizado en octubre de 2024 en la ciudad de Pereira, Risaralda.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7215700700",
+            "primaryField": "Environmental Science"
+          },
+          {
+            "recordId": "crossref:10.7203/con-cienciasocial.5.24272",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7203/con-cienciasocial.5.24272",
+            "title": "De cómo se gesta un proyecto de enseñanza de las Ciencias Sociales para eludir trampas semánticas",
+            "publicationDate": "2022-04-10",
+            "workType": "journal-article",
+            "authors": [
+              "Irene Laviña"
+            ],
+            "source": "Con-Ciencia Social",
+            "abstract": "Esta reseña presenta un proyecto didáctico innovador destinado a la enseñanza de las Ciencias Sociales a partir de la reflexión sobre conceptos políticos y sociales, cuyos resultados se concretan en tres libros especialmente destinados a docentes de secundaria y bachillerato, con propuestas prácticas para llevar al aula. El proyecto ha sido desarrollado por un equipo de docentes de secundaria y grado que lleva cuatro años trabajando bajo la dirección de Aurora Rivière, Doctora en Historia y profesora en la Facultad de Educación de la Universidad Complutense de Madrid. El texto repasa los principales objetivos y referentes que han guiado el desarrollo de este proyecto entre los que destacan Koselleck y Skinner; reflexiona sobre la pertinencia de la propuesta y constata su proximidad con los postulados de una didáctica crítica; presenta muy brevemente los libros elaborados por el equipo implicado y se cierra con una breve reflexión final.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7203/con-cienciasocial.5.24272",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.17579/abstractbookdualdisorders-p-330",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.17579/abstractbookdualdisorders-p-330",
+            "title": "LA MÚSICA COMO SOPORTE EN LA CONSULTA MÉDICA DE ADICCIONES – UNA SERIE DE 9 CASOS",
+            "publicationDate": "2024",
+            "workType": "proceedings-article",
+            "authors": [],
+            "source": "Dual Disorders Abstracts Book",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.17579/abstractbookdualdisorders-p-330",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.135721",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.135721",
+            "title": "Sistema genérico de razonamiento basado en casos (CBR) multi-clase como soporte al diagnóstico médico mediante técnicas de reconocimiento de patrones",
+            "publicationDate": "2023-06-13",
+            "workType": "dissertation",
+            "authors": [
+              "Xiomara Patricia Blanco Valencia"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.135721",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15304/elg.17.9533",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15304/elg.17.9533",
+            "title": "Apuntamentos sobre verbos soporte específicos: os casos de chantar e espetar",
+            "publicationDate": "2025-07-07",
+            "workType": "journal-article",
+            "authors": [
+              "Alejandro Martínez Vicente"
+            ],
+            "source": "Estudos de Lingüística Galega",
+            "abstract": "O obxectivo deste traballo é analizar e caracterizar dous verbos soporte específicos (VSE) da lingua galega. Estudiarémo-los VSE sinonímicos chantar e espetar a través das colocacións con verbo soporte (CVS) que forman para compara-los seus aparatos colocacionais entre si e respecto do dominio do verbo soporte xeral que os contén, dar. Recollerémo-las súas CVS de varios corpus galegos e de procuras na Rede. A nosa análise céntrase no número de CVS diferentes recollidas, na exclusividade que estas presenten e nos valores semánticos que se lles poden atribuír a este tipo de semifrasemas. Os aparatos colocacionais de ambos verbos soporte específicos deberían ser semellantes, pero as diverxencias que atopamos nestes indican que hai unha fixación asimétrica e que non só se especializan en comparación co verbo xeral dar, senón que o fan entre si ata o punto de poder falarmos dunha desactivación do principio de herdanza léxica, a cal cremos que está relacionada cunha desemantización diferente entre estes dous verbos soporte. Non obstante, consideramos que cómpre revisar e refina-la clasificación dos valores para obter conclusións máis contundentes dos aparatos que forman os verbos soporte",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15304/elg.17.9533",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "2a00200f8d188269c77e",
+    "slug": "analisis-de-la-auditoria-de-bienestar-en-recintos-para-mascotas-pequenas",
+    "title": "Análisis de la auditoría de bienestar en recintos para mascotas pequeñas en mercados de Reino Unido y EE. UU.",
+    "excerpt": "Un estudio basado en datos de fabricantes revela que el 71,6% de las jaulas comercializadas no cumplen con los estándares mínimos de bienestar establecidos por organizaciones de caridad.",
+    "category": "naturaleza",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-14T13:31:46.443Z",
+    "tags": [
+      "naturaleza",
+      "agricultural-and-biological-sciences",
+      "animal-behavior-and-welfare-studies",
+      "animal-law-and-welfare",
+      "animal-testing-and-alternatives"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Metodología y alcance del estudio",
+        "paragraphs": [
+          "La auditoría presentada por Bruxlings consiste en un conjunto de datos bajo licencia CC BY 4.0 que examina 88 jaulas de venta minorista en los mercados de Reino Unido y Estados Unidos. El análisis abarca seis especies distintas: ratas, hámsteres sirios, hámsteres enanos, ratones, cobayas y conejos. Para cada producto, se registran dimensiones publicadas por los fabricantes, tales como el área de suelo, el volumen interior, el espaciado de las barras y la altura útil de vida, diferenciándola de la altura del soporte."
+        ]
+      },
+      {
+        "heading": "Comparativa con estándares de bienestar",
+        "paragraphs": [
+          "El núcleo del trabajo es la evaluación de los recintos frente a los mínimos de bienestar publicados por organizaciones como RSPCA, Blue Cross, PDSA, Woodgreen, RWAF, TVT y HSUS. El estudio utiliza un sistema de veredicto de aprobación o fallo basado en estas métricas. Los datos permiten identificar discrepancias críticas entre lo que los fabricantes ofrecen y lo que las organizaciones de caridad consideran necesario para el bienestar de las especies analizadas en sus respectivos entornos."
+        ]
+      },
+      {
+        "heading": "Hallazgos cuantitativos y deficiencias detectadas",
+        "paragraphs": [
+          "Los resultados de la auditoría indican que 63 de los 88 recintos analizados (un 71,6%) no cumplen con los estándares mínimos establecidos. Entre las fallas específicas identificadas, el informe destaca 18 casos de incumplimiento en el espaciado de las barras y 3 casos clasificados como trampas de altura de soporte. Estos datos se presentan mediante archivos CSV y JSON, complementados con herramientas interactivas para el cálculo de tamaños y planificación de disposiciones de jaulas."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "La auditoría de 2026 evidencia una falta de cumplimiento mayoritaria en los productos comerciales para mascotas pequeñas frente a los estándares de bienestar de organizaciones de caridad. Los hallazgos se limitan a las dimensiones técnicas reportadas por fabricantes en los mercados de Reino Unido y EE. UU., identificando fallos críticos en el espaciado de barras y la altura útil."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "2026 UK and US Retail Small-Pet Cage Welfare Audit (88 Cages vs RSPCA, Blue Cross, PDSA, Woodgreen, RWAF, TVT, and HSUS Standards)",
+        "url": "https://doi.org/10.5281/zenodo.25166674"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
