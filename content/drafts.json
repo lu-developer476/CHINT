@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T12:05:28.780Z",
+  "updatedAt": "2026-12-16T05:55:13.486Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -3955,6 +3955,206 @@
       ],
       "proposalPath": "editorial/proposals/5e4acc60ea58a5d81482.json",
       "proposalCommittedAt": "2026-12-15T12:05:28.780Z"
+    },
+    {
+      "id": "fc72bf1bd0c0fc83415f",
+      "candidateTitle": "A simple origin for diverse scaling laws in neural activity",
+      "generatedAt": "2026-12-16T05:54:32.573Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de los mecanismos subyacentes a las leyes de escala en la actividad neuronal",
+        "dek": "Un estudio investiga si la diversidad de exponentes de escala en el cerebro responde a redes en estado crítico o a la influencia de variables latentes compartidas.",
+        "summary": "El trabajo examina la discrepancia en los exponentes de escala observados en diversas regiones y especies cerebrales, comparando modelos de criticidad con modelos de variables latentes mediante registros en ratones.",
+        "category": "tecnologia",
+        "sections": [
+          {
+            "heading": "El problema de la diversidad en los exponentes de escala",
+            "paragraph": "Se ha observado la presencia de patrones libres de escala en diversas poblaciones neuronales a lo largo del cerebro. Sin embargo, existe una notable variabilidad en los exponentes de escala reportados, los cuales cambian según la región cerebral, la especie y las condiciones experimentales. Actualmente, la causa de estas diferencias no es conocida con certeza. El estudio aborda esta incertidumbre evaluando dos hipótesis principales: la existencia de redes ajustadas a la criticidad con interacciones locales y la presencia de modelos donde las neuronas se acoplan a un número limitado de entradas o variables latentes.",
+            "source_ids": [
+              "primary:fc72bf1bd0c0fc83415f"
+            ]
+          },
+          {
+            "heading": "Comparativa entre redes críticas y variables latentes",
+            "paragraph": "La investigación analiza cómo cada modelo explica las observaciones empíricas. En las redes de interacción local ajustadas a la criticidad, los exponentes medidos dependen del tamaño de la red y del método de muestreo (local o aleatorio). Por el contrario, el modelo de variables latentes utiliza parámetros que, además de producir el escalamiento, generan una heterogeneidad en las tasas de disparo realista. Los resultados indican que el modelo de variables latentes logra reproducir la mayoría de los exponentes reportados en la literatura, una capacidad que el modelo de red crítica no demuestra en las pruebas realizadas.",
+            "source_ids": [
+              "primary:fc72bf1bd0c0fc83415f"
+            ]
+          },
+          {
+            "heading": "Evidencia empírica en la corteza visual e hipocampo",
+            "paragraph": "Mediante registros extensos en la corteza visual y el hipocampo de ratones, el estudio pone a prueba la naturaleza de las interacciones. Se observó que tanto el muestreo local como el aleatorio arrojaron exponentes casi idénticos. Este hallazgo es consistente con la hipótesis de entradas compartidas (inputs) en lugar de interacciones locales. El modelo de variables latentes no solo explica esta similitud en el muestreo, sino que también ofrece una explicación para las diferencias observadas en los exponentes, posicionándose como una alternativa más robusta frente al modelo de criticidad para explicar los datos empíricos.",
+            "source_ids": [
+              "primary:fc72bf1bd0c0fc83415f"
+            ]
+          }
+        ],
+        "conclusion": "El estudio sugiere que el modelo de variables latentes explica mejor la diversidad de leyes de escala y la heterogeneidad de las tasas de disparo que el modelo de redes críticas. No obstante, la investigación se centra en la comparación de estos dos mecanismos específicos y en datos de modelos animales, dejando abierta la necesidad de determinar si otros factores influyen en la complejidad de la actividad neuronal."
+      },
+      "references": [
+        {
+          "recordId": "primary:fc72bf1bd0c0fc83415f",
+          "provider": "Fuente primaria",
+          "title": "A simple origin for diverse scaling laws in neural activity",
+          "abstract": "arXiv:2612.23510v1 Announce Type: new Abstract: Scale-free patterns across neural populations are observed throughout the brain, with a zoology of scaling exponents reported across brain regions, species, and experimental conditions. Why these differences arise is not known. Scaling has been reproduced by networks tuned to criticality and by models in which neurons are coupled to a few latent inputs. We ask how each accounts for differences in exponents and explains empirical observations better. In a locally interacting network tuned to criticality, we show that measured exponents depend on network size and on whether neurons are sampled locally or randomly, even within a field of view much smaller than the network. In large recordings from mouse visual cortex and hippocampus, we show that local and random sampling gave nearly the same exponents, consistent with shared inputs rather than local interactions. In the latent-variable model, the parameters that produce scaling also produce realistic firing-rate heterogeneity. With these parameters, the model reproduces most reported exponents, whereas the critical network does not. The latent-variable model also accounts for difference",
+          "publicationDate": "2026-12-16T05:00:00.000Z",
+          "source": "arXiv — Neuroscience",
+          "url": "https://arxiv.org/abs/2612.23510",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "7f89315bd3b0690b1f8f",
+      "candidateTitle": "Precautionary paralysis: The paradox of climate change adaptation",
+      "generatedAt": "2026-12-16T05:54:46.171Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la paradoja de la precaución en la adaptación climática",
+        "dek": "Un estudio examina cómo las tensiones institucionales y las responsabilidades legales pueden generar una parálisis en la planificación ante riesgos costeros.",
+        "summary": "El ensayo analiza la dificultad de aplicar el principio de precaución en la adaptación al cambio climático, identificando una parálisis institucional derivada de conflictos entre la protección de derechos de propiedad y la gestión de riesgos futuros.",
+        "category": "naturaleza",
+        "sections": [
+          {
+            "heading": "La paradoja del principio de precaución",
+            "paragraph": "El trabajo examina una contradicción fundamental en la adaptación al cambio climático: las condiciones políticas e institucionales que exigen protección ante riesgos futuros pueden, simultáneamente, limitar la capacidad de acción anticipatoria. Los autores plantean que el principio de precaución, esencial para la gestión climática, se ve socavado por estructuras que impiden una respuesta proactiva ante la incertidumbre de los escenarios venideros.",
+            "source_ids": [
+              "primary:7f89315bd3b0690b1f8f"
+            ]
+          },
+          {
+            "heading": "El caso de Aotearoa Nueva Zelanda",
+            "paragraph": "A través del análisis de los peligros costeros y la retirada gestionada en Aotearoa Nueva Zelanda, el estudio identifica una parálisis institucional. Esta situación surge de la interacción entre las protecciones de los derechos de propiedad, las expectativas regulatorias y las presiones políticas locales. El enfoque se centra en cómo los marcos legislativos actuales influyen en la toma de decisiones frente a la amenaza climática.",
+            "source_ids": [
+              "primary:7f89315bd3b0690b1f8f"
+            ]
+          },
+          {
+            "heading": "La trampa de responsabilidad de doble cara",
+            "paragraph": "Se describe un fenómeno denominado 'trampa de responsabilidad de doble cara'. Las autoridades locales enfrentan riesgos de responsabilidad legal si la protección contra peligros conocidos es insuficiente, pero también sufren oposición legal y política si implementan medidas de planificación precautoria. Esta tensión provoca que la anticipación de riesgos climáticos sea subordinada a consideraciones económicas y políticas inmediatas.",
+            "source_ids": [
+              "primary:7f89315bd3b0690b1f8f"
+            ]
+          }
+        ],
+        "conclusion": "El estudio concluye que la gestión de la adaptación climática se ve obstaculizada por un conflicto de intereses entre la seguridad futura y la estabilidad económica y legal presente. La principal limitación identificada es la parálisis institucional causada por la dualidad de responsabilidades legales que enfrentan los gobiernos locales."
+      },
+      "references": [
+        {
+          "recordId": "primary:7f89315bd3b0690b1f8f",
+          "provider": "Fuente primaria",
+          "title": "Precautionary paralysis: The paradox of climate change adaptation",
+          "abstract": "by Angela Halliday, Nicholas A. Cradock-Henry, Anita Wreford, Joanna Fountain The precautionary principle is central to climate change adaptation, yet its application is frequently undermined by a fundamental paradox: the institutional and political conditions that demand protection from future climate risks can simultaneously constrain the anticipatory action needed to address them. In this essay, we examine these tensions through the lens of coastal hazards and managed retreat in Aotearoa New Zealand. Drawing on recent policy and legislative developments, we identify a form of institutional paralysis arising from the interaction of property-rights protections, regulatory expectations and local political pressures. Local authorities face potential liability associated with inadequate protection against known hazards, while precautionary planning measures can generate opposition, legal challenges and political resistance from affected property owners. These competing pressures create what we describe as a “double-sided liability trap”, in which the anticipation of future climate risks is frequently subordinated to immediate economic and political considerations. We argue that antic",
+          "publicationDate": "2026-12-15T14:00:00.000Z",
+          "source": "PLOS Climate",
+          "url": "https://journals.plos.org/climate/article?id=10.1371%2Fjournal.pclm.0001134",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "b432fd8496bcc0cddaaa",
+      "candidateTitle": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
+      "generatedAt": "2026-12-16T05:54:59.285Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la capacidad de observación del Telescopio Espacial Roman de la NASA",
+        "dek": "Evaluación técnica de la nueva imagen de gran escala que revela estructuras galácticas y fenómenos gravitacionales a través de una única captura.",
+        "summary": "El presente borrador analiza la capacidad del Telescopio Espacial Roman para capturar vastas regiones del cosmos, identificando galaxias antiguas, colisiones y distorsiones de luz en una sola toma.",
+        "category": "humanidad",
+        "sections": [
+          {
+            "heading": "Alcance de la captura de datos astronómicos",
+            "paragraph": "La imagen capturada por el Telescopio Espacial Roman de la NASA presenta una escala sin precedentes, mostrando miles de galaxias distribuidas en un rango de miles de millones de años luz. Este registro permite observar una cronología extensa de la historia cósmica en una única instantánea. El enfoque del trabajo se centra en la capacidad técnica del instrumento para identificar estructuras que anteriormente permanecían ocultas en el espacio profundo.",
+            "source_ids": [
+              "primary:b432fd8496bcc0cddaaa"
+            ]
+          },
+          {
+            "heading": "Fenómenos observados y distorsiones gravitacionales",
+            "paragraph": "Dentro de la captura se han identificado procesos dinámicos complejos, tales como colisiones entre galaxias y la presencia de cuerpos celestes de naturaleza antigua. Un aspecto relevante del reporte es la detección de distorsiones de la luz provocadas por efectos de la gravedad. Estos fenómenos sugieren la existencia de estructuras cósmicas que el telescopio está diseñado para investigar, aunque la imagen por sí misma no detalla la composición exacta de dichas distorsiones.",
+            "source_ids": [
+              "primary:b432fd8496bcc0cddaaa"
+            ]
+          },
+          {
+            "heading": "Implicaciones para la investigación del universo",
+            "paragraph": "El uso del Telescopio Roman se plantea como una herramienta para abordar interrogantes fundamentales sobre el universo. La capacidad de obtener una visión tan amplia permite una exploración de los misterios cósmicos mediante la observación de estructuras ocultas. No obstante, el documento se limita a describir la capacidad de observación y la riqueza de la imagen, sin establecer conclusiones definitivas sobre la naturaleza de los misterios que pretende resolver.",
+            "source_ids": [
+              "primary:b432fd8496bcc0cddaaa"
+            ]
+          }
+        ],
+        "conclusion": "El Telescopio Roman demuestra una capacidad técnica excepcional para capturar vastas regiones del universo, revelando colisiones galácticas y efectos gravitacionales. Si bien la imagen proporciona una base de datos visual significativa para la astronomía, su utilidad reside en la capacidad de identificar estructuras para futuras investigaciones, sin que la captura represente una resolución final de los misterios cósmicos mencionados."
+      },
+      "references": [
+        {
+          "recordId": "primary:b432fd8496bcc0cddaaa",
+          "provider": "Fuente primaria",
+          "title": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
+          "abstract": "A stunning new image from NASA’s Roman Space Telescope reveals thousands of galaxies spanning billions of light-years, including cosmic collisions, ancient galaxies, and remarkable distortions of light caused by gravity. The single snapshot showcases Roman’s extraordinary ability to uncover hidden cosmic structures and investigate some of the universe’s greatest mysteries.",
+          "publicationDate": "2026-12-14T12:54:38.000Z",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "58966fcc9d2ee9294396",
+      "candidateTitle": "Pomegranate compound boosts heart function by up to 80% in early tests",
+      "generatedAt": "2026-12-16T05:55:13.486Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis del potencial terapéutico de la urolitina A en la función cardíaca",
+        "dek": "Evaluación de los efectos preliminares de un compuesto derivado de la granada sobre la insuficiencia cardíaca en modelos experimentales.",
+        "summary": "Un estudio preliminar identifica a la urolitina A, un compuesto producido tras el consumo de granada, como un agente con capacidad para mejorar la función cardíaca y reducir la remodelación patológica en modelos de laboratorio.",
+        "category": "humanidad",
+        "sections": [
+          {
+            "heading": "Mecanismo de acción y hallazgos en modelos animales",
+            "paragraph": "La investigación se centra en la urolitina A, un compuesto natural resultante del metabolismo de la granada. Según los datos presentados, este compuesto demostró una capacidad para mejorar las medidas de la función cardíaca hasta en un 80% en modelos animales. El estudio señala que la administración de esta sustancia no solo optimiza el rendimiento del órgano, sino que también actúa reduciendo procesos de cicatrización y la hipertrofia cardíaca perjudicial, factores críticos en el desarrollo de patologías cardiovasculares complejas.",
+            "source_ids": [
+              "primary:58966fcc9d2ee9294396"
+            ]
+          },
+          {
+            "heading": "Observaciones en tejido cardíaco humano de ingeniería",
+            "paragraph": "Más allá de los modelos animales, el trabajo extiende su análisis al uso de tejido cardíaco humano diseñado mediante ingeniería. En este entorno controlado, se observó que la urolitina A favorece la mejora en la relajación del tejido. Este hallazgo es relevante para comprender cómo el compuesto interactúa con células humanas, aunque los resultados obtenidos en tejidos de ingeniería deben interpretarse con cautela al no representar la complejidad sistémica de un organismo vivo completo en condiciones clínicas reales.",
+            "source_ids": [
+              "primary:58966fcc9d2ee9294396"
+            ]
+          },
+          {
+            "heading": "Alcance y limitaciones del estudio",
+            "paragraph": "El enfoque de este trabajo es exploratorio y se limita a pruebas tempranas en modelos animales y tejidos de ingeniería. Si bien los porcentajes de mejora en la función cardíaca son significativos, la investigación se sitúa en una fase inicial de descubrimiento. No se dispone de evidencia sobre la eficacia de este compuesto en ensayos clínicos con seres humanos, por lo que los resultados actuales deben considerarse como una hipótesis de potencial terapéutico para la insuficiencia cardíaca y no como un tratamiento validado.",
+            "source_ids": [
+              "primary:58966fcc9d2ee9294396"
+            ]
+          }
+        ],
+        "conclusion": "La urolitina A muestra una capacidad prometedora para mejorar la función cardíaca y mitigar daños estructurales en modelos experimentales. No obstante, la evidencia es preliminar y se restringe a entornos de laboratorio, requiriendo validación clínica para determinar su viabilidad como tratamiento para la insuficiencia cardíaca en humanos."
+      },
+      "references": [
+        {
+          "recordId": "primary:58966fcc9d2ee9294396",
+          "provider": "Fuente primaria",
+          "title": "Pomegranate compound boosts heart function by up to 80% in early tests",
+          "abstract": "A natural compound produced after eating pomegranates could hold the key to treating a common and notoriously difficult form of heart failure. Researchers discovered that urolithin A improved measures of heart function by up to 80% in animal models while reducing scarring and harmful enlargement of the heart. The compound also improved relaxation in engineered human heart tissue.",
+          "publicationDate": "2026-12-14T09:27:03.000Z",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261212221851.htm",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
