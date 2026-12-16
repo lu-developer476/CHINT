@@ -1,0 +1,621 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "fc72bf1bd0c0fc83415f",
+  "createdAt": "2026-12-16T05:54:32.573Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-neuro",
+    "name": "arXiv — Neuroscience",
+    "url": "https://arxiv.org/abs/2612.23510",
+    "publishedAt": "2026-12-16T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio investiga el origen de las diversas leyes de escala observadas en la actividad neuronal, las cuales varían según la región cerebral, especie y condiciones experimentales. Se comparan dos hipótesis: redes con interacciones locales ajustadas a la criticidad y modelos de variables latentes donde las neuronas se acoplan a unos pocos inputs compartidos. Los resultados indican que, en registros de la corteza visual y el hipocampo de ratones, el muestreo local y aleatorio produce exponentes similares, lo que sugiere que los inputs compartidos explican mejor las observaciones empíricas que las interacciones locales. El modelo de variables latentes logra reproducir la mayoría de los exponentes reportados y la heterogeneidad de las tasas de disparo, superando al modelo de red crítica.",
+    "research_questions": [
+      "¿Por qué existen diferencias en los exponentes de las leyes de escala entre distintas regiones cerebrales y especies?",
+      "¿Qué explica mejor las observaciones empíricas de la actividad neuronal: las redes ajustadas a la criticidad o los modelos de variables latentes?",
+      "¿Cómo influye el método de muestreo (local vs. aleatorio) en la medición de los exponentes de escala?"
+    ],
+    "claims_to_verify": [
+      "El modelo de variables latentes reproduce la mayoría de los exponentes de escala reportados en la literatura.",
+      "Los datos de la corteza visual y el hipocampo de ratones muestran exponentes similares tanto en muestreo local como aleatorio.",
+      "El modelo de variables latentes produce una heterogeneidad de tasas de disparo realista.",
+      "Las redes ajustadas a la criticidad no logran reproducir la mayoría de los exponentes reportados."
+    ],
+    "limitations": [
+      "El estudio se basa en registros de corteza visual y hipocampo de ratones, lo que limita la generalización inmediata a otros sistemas.",
+      "La evidencia presentada se centra en la comparación de dos modelos específicos (criticidad vs. variables latentes)."
+    ],
+    "suggested_angle": "El predominio de los modelos de variables latentes sobre las redes críticas para explicar la diversidad de las leyes de escala en la actividad neuronal.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-16T05:50:25.822Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "El modelo de variables latentes reproduce la mayoría de los exponentes de escala reportados en la literatura.",
+        "searchedAt": "2026-12-16T05:50:18.695Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4288039348",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4288039348",
+            "doi": "https://doi.org/10.11144/javeriana.10554.3811",
+            "title": "Métodos Machine learning aplicados para estimar la concentración de los contaminantes de la DQO y de los SST en hidrosistemas de saneamiento urbano a partir de espectrometría UV-Visible",
+            "publicationDate": "2020-04-16",
+            "workType": "dissertation",
+            "authors": [
+              "David Andrés Zamora Ávila"
+            ],
+            "source": "Repositorio Institucional (Pontificia Universidad Javeriana)",
+            "abstract": "El presente trabajo tuvo como objetivo desarrollar nuevas metodologías basadas en métodos machine learning, para lo cual se implementaron tres técnicas de inteligencia artificial denominadas: Support Vector Machine (SVM), Redes Neuronales Artificiales (RNA) y algoritmos evolutivos. Éste último fue empleado para realizar una optimización multiobjetivo de los parámetros SVM y RNA con el fin de estimar concentraciones equivalentes de determinates en continuo asociadas a las aguas de drenaje urbano mediante datos de espectrometría UV-visible in situ. Adicionalmente, para comprender mejor la relación entre el espectro de absorbancias y presencia-magnitud de los determinantes objeto de estudio (SST y DQO (total o filtrada)), se desarrollaron varias metodologías que abarcan los siguientes puntos importantes para consolidar y evaluar un modelo quimiométrico, orientas a: evaluar la incertidumbre de los datos medidos in situ y de ensayos de laboratorio (Ley de la propagación de la incertidumbre y métodos Monte Carlo), establecer la recurrencia y la relevancia de las longitudes de onda del espectro UV-Visible en su relación con la presencia de un determinante, y por último evaluar la calidad ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.11144/javeriana.10554.3811",
+            "primaryField": "Environmental Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7072203093",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7072203093",
+            "doi": null,
+            "title": "Una contribución a la comprensión de la estrategia de innovación con énfasis en procesos de innovación exaptativa",
+            "publicationDate": "2021-08-11",
+            "workType": "dissertation",
+            "authors": [
+              "Londoño Rua, John Edisson"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "Esta investigación doctoral aborda el problema de la formación de estrategias de innovación desde las decisiones y acciones que guían el proceso de innovación, tomando como referente el fenómeno evolutivo de la exaptación, el cual es importante para la innovación por la posibilidad de encontrar aplicaciones imprevistas a los productos o tecnologías que domina la empresa. Por tanto, su objetivo general se basa en explicar la formación de estrategias de innovación desde el análisis del proceso innovador como un fenómeno exaptativo, para abordar este objetivo, se diseña una triangulación metodológica. Inicialmente, se plantea a partir de la revisión de literatura un modelo conceptual de formación de estrategias de innovación y una revisión sistemática del concepto de exaptación y su relación con la innovación. Posteriormente se propone un modelo teórico de estrategia de innovación exaptativa, como una representación del sistema estratégico. Por último, y buscando enriquecer la comprensión del fenómeno estudiado, se hace un análisis empírico del modelo en un estudio múltiple de casos y se complementa con un estudio comparativo de casos que contrasta la exaptación como estrategia de inn",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7072203093",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3200304580",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3200304580",
+            "doi": null,
+            "title": "Teoría de la innovación: evolución, tendencias y desafíos. Herramientas conceptuales para la enseñanza y el aprendizaje",
+            "publicationDate": "2020-01-01",
+            "workType": "book",
+            "authors": [
+              "Diana Suárez",
+              "Analía Erbes",
+              "Florencia Barletta"
+            ],
+            "source": "Library Open Repository (Universidad Complutense Madrid)",
+            "abstract": "Este libro forma parte de las actividades de la Red Latinoamericana para el estudio de los Sistemas de Aprendizaje, Innovación y Construcción de Competencias (LALICS) y ha sido posible gracias al apoyo institucional y financiero de la Secretaría General Iberoamericana (SEGIB), del Instituto Complutense de Estudios Internacionales (ICEI) de la Universidad Complutense de Madrid y del Instituto de Industria (IdeI) de la Universidad Nacional de General Sarmiento. En esta obra se sintetiza el esfuerzo conjunto realizado por pensadores latinoamericanos que trabajan sobre la construcción de una teoría de la innovación que permita entender la producción de conocimiento e innovaciones en el marco de los países en desarrollo en general y de Iberoamérica en particular. Para ello, se retoman los principales tópicos relacionados con la teoría de la innovación, los cuales son reinterpretados a la luz de la experiencia y de las necesidades de estos países. Este libro no pretende ser un manual; su objetivo fundamental es realizar propuestas y generar nuevas preguntas para comprender la complejidad de los procesos innovativos en contextos en los que la escasez de recursos, la incertidumbre, la raci",
+            "citedByCount": 46,
+            "url": "https://openalex.org/W3200304580",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7202016407",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7202016407",
+            "doi": null,
+            "title": "Desarrollo de un prototipo de Chatbot Educativo para apoyo en la adopción de prácticas ágiles en estudiantes universitarios de Computación",
+            "publicationDate": "2026-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Andy Joel Macas Moreno"
+            ],
+            "source": "Universidad Politécnica Salesiana Repositorio Digital (Universidad Politécnica Salesiana)",
+            "abstract": "Los estudiantes de carreras de Tecnología, y en particular los de Computación, tropiezan al aplicar Scrum y Kanban en sus proyectos académicos. Las dudas aparecen fuera del horario de clases, cuando ya no queda a quién preguntar, y el material disponible mezcla guías oficiales, blogs y foros de rigor desigual. Este trabajo presenta un prototipo de chatbot educativo que responde preguntas sobre prácticas ágiles y fundamenta cada respuesta en fuentes verificadas como la Guía de Scrum, la Guía de Kanban y el Manifiesto Ágil. El prototipo se construyó sobre FastAPI, LangChain y ChromaDB. Su capa de proveedores admite cinco motores intercambiables (OpenAI, Anthropic, Google, DeepSeek y Ollama) mediante el patrón Factory. Cada respuesta atraviesa un flujo de generación aumentada por recuperación que consulta una base vectorial de documentos curados, y ese anclaje mantiene a raya las alucinaciones. La calidad se evaluó contra la norma ISO/IEC 25010 combinando pruebas funcionales con pytest, pruebas de carga con JMeter, análisis estático con flake8, mypy y pylint, la evaluación del pipeline RAG sobre un dataset verificado y una sesión con usuarios reales. La matriz reúne 118 casos automati",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7202016407",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7214747433",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7214747433",
+            "doi": "https://doi.org/10.66927/xcp05h34",
+            "title": "METODOLOGÍA DE LA INVESTIGACIÓN CIENTÍFICA",
+            "publicationDate": "2026-09-24",
+            "workType": "book",
+            "authors": [
+              "Galo Patricio Silva Borja",
+              "Angel Polivio Reyes Izurieta",
+              "Angélica María Jácome Vera",
+              "Lucila Johana Suárez Santillán",
+              "Franklin Orlando Vizuete Vizueta"
+            ],
+            "source": null,
+            "abstract": "La epistemología es una rama de la Gnoseología que se encarga del estudio del conocimiento científico, este estudio tiene como principal objetivo realizar una revisión bibliográfica de las principales fuentes que hablas de los diferentes enfoques epistemológicos del conocimiento científico para que sirvan de consulta a quienes desean logar un posicionamiento filosófico antes de empezar su tarea investigativa ya que es muy importante lograr un marco adecuado para optar por la metodología, el análisis y resultados de cualquier investigación. La obra Metodología de la investigación científica brinda una amplia reflexión sobre las múltiples corrientes que han formado el panorama de la investigación en el transcurso de la historia. En este sentido el libro no es solo una recopilación de teorías y métodos, más bien se convierte en una convocatoria a los investigadores a indagar, debatir y razonar sobre las bases epistemológicas que sustentan su trabajo. Al realizarlo, no solo aportarán al desarrollo del conocimiento científico, sino que promoverán una práctica investigativa más lúcida y responsable. Se espera que esta obra sirva de guía y referencia para todos aquellos investigadores que",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.66927/xcp05h34",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "crossref:10.11144/javeriana.10554.59467",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.11144/javeriana.10554.59467",
+            "title": "Efectos de los metales pesados asociados al proceso de extracción y obtención de oro en la calidad de los cuerpos de agua subterráneos en el Páramo de Santurbán reportados en la literatura",
+            "publicationDate": "2022-07-26",
+            "workType": "dissertation",
+            "authors": [
+              "Laura Catalina Ruiz Duarte"
+            ],
+            "source": null,
+            "abstract": "El complejo Jurisdicciones-Santurbán-Berlín o Páramo de Santurbán es un ecosistema estratégico que se encuentra ubicado entre los departamentos de Santander y Norte de Santander, comprende 142.608 hectáreas entre los 3.000 y 4.290 m.s.n.m, las fuentes hídricas que nacen en este ecosistema brindan el consumo de agua de más de 3 millones de personas incluyendo las áreas metropolitanas de Bucaramanga y Cúcuta. La principal actividad económica que se ha desarrollado a lo largo del tiempo es la extracción de oro de manera artesanal, pequeña y mediana escala; en el año 1995 llegan las primeras multinacionales con mega proyectos mineros, acelerando los impactos negativos en los recursos naturales, la economía, la cultura y la salud de los ciudadanos; dentro de estos impactos se encuentran: alteraciones en la calidad hídrica, en los suelos, en el aire, sumado a los cambios en los ciclos biogeoquímicos, en la salud de los ciudadanos, su economía y la cultura que han desarrollado a lo largo de la historia. Si bien los impactos sobre el medio ambiente se seguirán presentando, es necesario fortalecer la educación ambiental para que los ciudadanos directamente afectados comprendan verídicamente",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.11144/javeriana.10554.59467",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/888934073189",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888934073189",
+            "title": "Graphique 5.4. La alineación de los objetivos de los proyectos es menor en la mayoría de los socios para el desarrollo",
+            "publicationDate": "2019-12-10",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.1787/888934073189",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.10716",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.10716",
+            "title": "El Potencial de las Variables Latentes en Modelos Explicativos del Uso de la Bicicleta",
+            "publicationDate": "2022-09-26",
+            "workType": "dissertation",
+            "authors": [
+              "Álvaro Fernández Heredia"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.10716",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4995/thesis/10251/48555",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/thesis/10251/48555",
+            "title": "ARTICULANDO EL MODELO UNIVERSITARIO ESPAÑOL A PARTIR DE SUS MISIONES: UN ANÁLISIS DE LA CONTRIBUCIÓN AL ENTORNO REGIONAL MEDIANTE VARIABLES LATENTES",
+            "publicationDate": "2015-08-19",
+            "workType": "dissertation",
+            "authors": [
+              "Mabel Sánchez Barrioluengo"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4995/thesis/10251/48555",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24201/fi.v0i0.2285",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24201/fi.v0i0.2285",
+            "title": "Alberto Mayol, El derrumbe del modelo. La crisis de la economía de mercado en el Chile contemporáneo; No al lucro. De la crisis del modelo a la nueva era política; y La nueva mayoría y el fantasma de la concertación.",
+            "publicationDate": "2015-07-01",
+            "workType": "journal-article",
+            "authors": [
+              "Francisco Zapata"
+            ],
+            "source": "Foro Internacional",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.24201/fi.v0i0.2285",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Los datos de la corteza visual y el hipocampo de ratones muestran exponentes similares tanto en muestreo local como aleatorio.",
+        "searchedAt": "2026-12-16T05:50:21.500Z",
+        "resultCount": 6,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 1
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W199186717",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W199186717",
+            "doi": null,
+            "title": "Análisis no lineal de registros magnetoencefalográficos de pacientes con Trastorno Obsesivo Compulsivo mediante la complejidad de Lempel-Ziv",
+            "publicationDate": "2013-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Diego de la Vega Sánchez"
+            ],
+            "source": "e_Buah",
+            "abstract": "El trastorno obsesivo compulsivo (TOC) se caracteriza por la presencia de obsesiones y compulsiones que causan un malestar afectivo y una repercusión en distintas esferas de la vida del paciente clínicamente significativos. El procesado de señales biomédicas es una rama del conocimiento destinada al desarrollo de algoritmos específicos para los distintos tipos de señales y aplicaciones, que posibiliten el establecimiento de diagnósticos más precisos. En el presente trabajo las señales que vamos a analizar se denominan magnetoencefalogramas, que son registros de los campos magnéticos generados por la actividad neuronal del cerebro. La información de las señales biomédicas puede no ser percibida de forma inmediata, siendo necesario extraerla bien mediante procesos muy simples (mediante inspección visual) o muy complejos (mediante herramientas avanzadas de procesado de señal). El objetivo de los parámetros de complejidad es estimar la predictibilidad, electroencefalográfica o magnetoencefalográfica, de las oscilaciones cerebrales y/o el número de osciladores independientes que subyacen tras las señales observadas. La existencia de inconsistencias en los resultados de análisis no linea",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W199186717",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "crossref:10.11144/javeriana.10554.12035",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.11144/javeriana.10554.12035",
+            "title": "Las exuvias púpales como método de muestreo de los quironómidos en la sabana de Bogotá : el caso de la quebrada La Vieja en los cerros orientales",
+            "publicationDate": "2022-07-25",
+            "workType": "dissertation",
+            "authors": [
+              "Gustavo Giraldo Quintero"
+            ],
+            "source": null,
+            "abstract": "La fauna de quironómidos en el neotrópico merece especial atención, debido principalmente a que estos dípteros presentan altas densidades y riquezas específicas en casi todos los cuerpos de agua continentales. Es numeroso el material de quironómidos que se queda en niveles bajos de resolución taxonómica, debido a los escasos listados y claves para este tipo de fauna en nuestro país.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.11144/javeriana.10554.12035",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26640/cecoldo.dataset_00783",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26640/cecoldo.dataset_00783",
+            "title": "Conjunto de datos de corrientes superficiales obtenido en muestreo realizado en el costado occidental de la Isla de San Andrés, Colombia. 2025",
+            "publicationDate": "2025-09-29",
+            "workType": "database",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26640/cecoldo.dataset_00783",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.36095/banxico/di.2009.13",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36095/banxico/di.2009.13",
+            "title": "Un estimador insesgado de la varianza del muestreo aleatorio simple usando un muestreo mixto aleatorio-sistemático",
+            "publicationDate": "2009-11",
+            "workType": "monograph",
+            "authors": [
+              "Alberto Padilla"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.36095/banxico/di.2009.13",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.7d278t04p",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.7d278t04p",
+            "title": "Efectos del sulforafano sobre la velocidad de conducción nerviosa y su relación con el estado redox en la corteza cerebral e hipocampo de ratas viejas",
+            "publicationDate": "2020-06-02",
+            "workType": "dissertation",
+            "authors": [
+              "Roberto Santín Márquez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.24275/uami.7d278t04p",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26640/cecoldo.dataset_00498",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26640/cecoldo.dataset_00498",
+            "title": "Conjunto de datos de salinidad del agua obtenidos en el muestreo de calidad de aguas de la Bahía de Tumaco, Colombia. Septiembre de 2004",
+            "publicationDate": "2023-10-10",
+            "workType": "database",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26640/cecoldo.dataset_00498",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El modelo de variables latentes produce una heterogeneidad de tasas de disparo realista.",
+        "searchedAt": "2026-12-16T05:50:23.699Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1536061715",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1536061715",
+            "doi": "https://doi.org/10.20868/upm.thesis.13532",
+            "title": "El paisaje : diseño de una metodología para su análisis, planificación e inclusión en los procesos de toma de decisiones",
+            "publicationDate": "2012-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Alejandro Gómez Villarino"
+            ],
+            "source": null,
+            "abstract": "Esta tesis se inscribe en el campo de la tecnología, o ciencia aplicada, lo que significa que se elabora con la voluntad de que sus hallazgos puedan ser utilizados para acometer los desafíos con que se enfrenta el paisaje en cuanto recurso, testimonio histórico-cultural y factor ambiental, de importancia creciente para la calidad de vida de los ciudadanos. Se estructura en seis capítulos: El primero describe los objetivos, metodología y los medios utilizados en su elaboración; el segundo se refiere al estado actual de la cuestión que se investiga; el tercero y el cuarto constituyen el centro de la tesis, y presentan el modelo conceptual de paisaje y EL modelo metodológico que se proponen para alcanzar el objetivo de la Tesis; el quinto sintetiza la verificación realizada para dichos modelos; y el sexto contiene las conclusiones. Para definir los objetivos, la tesis considera que el paisaje se comporta como un recurso socioeconómico capaz de generar riqueza y empleo, y que, a pesar de la preocupación legal por su conservación, se encuentra sometido a graves procesos de deterioro; por todo ello ha pasado de ser un tema menor en el territorio, a constituir un elemento de interés primo",
+            "citedByCount": 11,
+            "url": "https://doi.org/10.20868/upm.thesis.13532",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7224149468",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7224149468",
+            "doi": null,
+            "title": "Desarrollo y evaluación de métodos basados en espectrometría de masas MALDI-TOF y modelos de aprendizaje automático para el tipado de Clostridioides difficile",
+            "publicationDate": "2026-07-21",
+            "workType": "dissertation",
+            "authors": [
+              "Mario Blázquez Sánchez"
+            ],
+            "source": "Docta Complutense (Universidad Complutense de Madrid)",
+            "abstract": "La infección por Clostridioides difficile es considerada en la actualidad como una de las principales causas de diarrea asociada a la asistencia sanitaria. Ciertos linajes epidémicos están relacionados con brotes nosocomiales, lo que implica la necesidad de un seguimiento epidemiológico. Los métodos moleculares de referencia utilizados en la actualidad presentan diversas limitaciones, lo que justifica la búsqueda de metodologías complementarias capaces de proporcionar información epidemiológica útil en plazos compatibles con la toma de decisiones hospitalarias. La espectrometría de masas MALDI-TOF se ha consolidado en microbiología clínica como una técnica de identificación rápida, precisa y con un bajo coste por muestra. Además, la integración de MALDI-TOF MS con métodos computacionales como machine learning (ML) ha ampliado su aplicabilidad, al permitir explotar patrones multivariantes del espectro de masas en tareas de mayor complejidad, como el tipado epidemiológico. La hipótesis de partida se basa en que la señal capturada en los espectros de masas contiene patrones discriminantes entre linajes clínicamente relevantes, cuya diferenciación puede optimizarse mediante el uso de m",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7224149468",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7237395733",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7237395733",
+            "doi": null,
+            "title": "Cópulas como alternativa a la fórmula estándar de solvencia II: propuesta de modelo interno parcial para el SCR de contraparte",
+            "publicationDate": "2026-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Pablo Agulló Godoy"
+            ],
+            "source": "Repositorio Institucional de la Universidad de Málaga (University of Málaga)",
+            "abstract": "Counterparty default risk is one of the most complex modules within the Solvenci II framework, as its proper quantification requires modelling both the individual default probability of each reinsurer and the dependence structure among them. The aim of this work is to compare the capital chargue obtained under the standard formula with that derived from a partial internal model based on copulas, apllied to a portfolio of eleven of the largest reinsurers worldwide,. Using CDS curves from the last ten years, five copulas - Independence, Gaussian, Clayton, Gumbel and Frank - are calibrated and ten million scenarios are simulated for nine portfolios of varying size, credit profile and concentration. Results show that the standard formula overestimates capital for small portfolios and underestimates risk in diversified portfolios with lowe tail dependence. The clayton copula systematically exceeds the standard formula by 485% to 753% in terms of Expected Shortfall, while Gumbel and Frank fall below it as their dependence concetrates in regions irrelevant for credit risk. These finding support the development of partial internal models as an alternative to the standard formula",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7237395733",
+            "primaryField": "Economics, Econometrics and Finance"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7204563311",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7204563311",
+            "doi": "https://doi.org/10.5281/zenodo.22150565",
+            "title": "Dinámica topológica de variables acopladas: De la ecuación al descubrimiento",
+            "publicationDate": "2026-08-28",
+            "workType": "book",
+            "authors": [
+              "Ignacio Waldemar Villarroel Alvarado"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "Esta obra presenta la Dinámica Topológica de Variables Acopladas (DTVA), un marco matemático y computacional destinado a estudiar redes complejas cuya dinámica funcional y estructura topológica evolucionan de manera acoplada. El trabajo desarrolla un sistema de ecuaciones diferenciales para modelar la evolución de las capacidades de los enlaces bajo mecanismos de tensión, disipación y saturación, y analiza sus propiedades de regularidad, invariancia, estabilidad y emergencia topológica. La investigación se desarrolla mediante una secuencia de seis manuscritos que abarcan la fundamentación matemática del modelo, el análisis de pérdida de estabilidad y selección modal, la evaluación empírica en redes de transporte aéreo, su aplicación computacional a conectividad cerebral y el estudio de redes sometidas a perturbaciones severas. El programa de investigación incluye tanto resultados positivos como la falsación explícita de hipótesis en regímenes donde el modelo no alcanza el desempeño esperado. Los resultados muestran la emergencia de estructuras topológicas asociadas a mecanismos de saturación y tensión, así como fenómenos de amortiguación del daño y memoria estructural en determinad",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.22150565",
+            "primaryField": "Physics and Astronomy"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7204017594",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7204017594",
+            "doi": null,
+            "title": "Evaluación del impacto de la inteligencia artificial en el proceso de desarrollo de videojuegos, Granaderos",
+            "publicationDate": "2026-08-14",
+            "workType": "dissertation",
+            "authors": [
+              "Yago Gándara"
+            ],
+            "source": "Academic Production",
+            "abstract": "La industria del desarrollo de videojuegos enfrenta una presión creciente por reducir tiempos y costos de producción, en un contexto donde la inteligencia artificial generativa (GenAI) se adopta con rapidez pero sin procedimientos formales que midan su impacto real. El presente proyecto integrador aborda esa brecha de evidencia con un objetivo central: proponer y aplicar un marco de evaluación que mida el impacto de GenAI en el pipeline de desarrollo de videojuegos, considerando productividad, calidad y retrabajo. Se parte de la hipótesis de que GenAI desplaza el límite de lo que un desarrollador individual puede construir -habilitando un modelo de desarrollador como orquestador de herramientas-, aunque su aporte es desigual según el tipo de artefacto y encuentra un techo cualitativo en la dimensión humana de la obra. Como metodología se desarrolló un estudio de caso: la construcción de un Vertical Slice del videojuego histórico Granaderos, ambientado en el Combate de San Lorenzo y realizado en Unreal Engine 5 por un único desarrollador, con registro auditable de las intervenciones de GenAI -estructura de prompts, resultados y decisiones de aceptación e integración- a lo largo de 1",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7204017594",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "crossref:10.4995/thesis/10251/48555",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/thesis/10251/48555",
+            "title": "ARTICULANDO EL MODELO UNIVERSITARIO ESPAÑOL A PARTIR DE SUS MISIONES: UN ANÁLISIS DE LA CONTRIBUCIÓN AL ENTORNO REGIONAL MEDIANTE VARIABLES LATENTES",
+            "publicationDate": "2015-08-19",
+            "workType": "dissertation",
+            "authors": [
+              "Mabel Sánchez Barrioluengo"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4995/thesis/10251/48555",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.7764/tesisuc/ing/1417",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/tesisuc/ing/1417",
+            "title": "Valorización y volatilidad de acciones en mercados de baja liquidez utilizando un modelo en base a variables latentes estimado mediante el filtro de Kalman",
+            "publicationDate": "2023-03-14",
+            "workType": "dissertation",
+            "authors": [
+              "Juan Pablo Araújo Guerra"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/tesisuc/ing/1417",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.17533/udea.unipluri.19.2.05",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.17533/udea.unipluri.19.2.05",
+            "title": "Hacia una formación transformadora de futuros maestros de matemáticas: avances de investigación desde el modelo Realista-Reflexivo",
+            "publicationDate": "2019-12-22",
+            "workType": "journal-article",
+            "authors": [
+              "Angel Alsina"
+            ],
+            "source": "UNIPLURIVERSIDAD",
+            "abstract": "En este artículo se presentan desde una perspectiva analítica, interpretativa y crítica los resultados de diversos estudios que muestran los avances en investigación sobre la formación de futuros maestros de matemáticas desde el modelo realista-reflexivo. En concreto, se presentan cuatro estudios sobre diseño, aplicación y análisis de episodios desde este modelo de formación que incluyen un ciclo formativo; diversos recursos y estrategias didácticas para promover la deconstrucción de los conocimientos cotidianos (en adelante, CC) de los futuros maestros de matemáticas que pueden ser un obstáculo para su desarrollo profesional; la identificación de las marcas de autorregulación que permiten deconstruir CC y co-construir y reconstruir conocimientos profesionales (en adelante, CP); y, como síntesis de los estudios preliminares, la descripción de un modelo transformador de la competencia profesional de los futuros maestros de matemáticas.",
+            "citedByCount": 6,
+            "url": "https://doi.org/10.17533/udea.unipluri.19.2.05",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.46691/06gpgy29",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.46691/06gpgy29",
+            "title": "Comportamento de eleição de marca: uma aplicação de um modelo de classes latentes",
+            "publicationDate": "2024-07-03",
+            "workType": "journal-article",
+            "authors": [
+              "Begoña Peral Peral",
+              "Encarnación Ramos Hidalgo"
+            ],
+            "source": "Egitania Sciencia",
+            "abstract": "O objectivo deste trabalho é averiguar se as familias são consistentes no seu comportamento de escolha de marca independentemente da categoria de produto que adquirem. Para tal, analisamos o efeito que produzem, sobre o comportamento de compra de duas categorias de produto, variáveis como as preferências - intrínsecas pelas marcas, o preço e a dependência do estado inicial. Ao mesmo tempo, enunciamos as diferenças na forma como influenciam distintos segmentos de consumidores. Em concreto, procuramos saber se a sensibilidade ao preço é independente do produto que se adquire. Para alcançar os objectivos deste trabalho, e no âmbito dos modelos de escolha discreta de utilidade aleatória, optamos por um modelo de mistura finita ou de classes latentes.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.46691/06gpgy29",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.36443/10259/7047",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36443/10259/7047",
+            "title": "El autobús autónomo: Análisis de percepción a través de variables latentes",
+            "publicationDate": "2021-07",
+            "workType": "dataset",
+            "authors": [
+              "Andrés Pereira Rodríguez"
+            ],
+            "source": "Datasets",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.36443/10259/7047",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "fc72bf1bd0c0fc83415f",
+    "slug": "analisis-de-los-mecanismos-subyacentes-a-las-leyes-de-escala-en-la-activ",
+    "title": "Análisis de los mecanismos subyacentes a las leyes de escala en la actividad neuronal",
+    "excerpt": "Un estudio investiga si la diversidad de exponentes de escala en el cerebro responde a redes en estado crítico o a la influencia de variables latentes compartidas.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-16T05:55:15.986Z",
+    "tags": [
+      "tecnologia",
+      "biotecnologia",
+      "ciencia",
+      "humanidad"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "El problema de la diversidad en los exponentes de escala",
+        "paragraphs": [
+          "Se ha observado la presencia de patrones libres de escala en diversas poblaciones neuronales a lo largo del cerebro. Sin embargo, existe una notable variabilidad en los exponentes de escala reportados, los cuales cambian según la región cerebral, la especie y las condiciones experimentales. Actualmente, la causa de estas diferencias no es conocida con certeza. El estudio aborda esta incertidumbre evaluando dos hipótesis principales: la existencia de redes ajustadas a la criticidad con interacciones locales y la presencia de modelos donde las neuronas se acoplan a un número limitado de entradas o variables latentes."
+        ]
+      },
+      {
+        "heading": "Comparativa entre redes críticas y variables latentes",
+        "paragraphs": [
+          "La investigación analiza cómo cada modelo explica las observaciones empíricas. En las redes de interacción local ajustadas a la criticidad, los exponentes medidos dependen del tamaño de la red y del método de muestreo (local o aleatorio). Por el contrario, el modelo de variables latentes utiliza parámetros que, además de producir el escalamiento, generan una heterogeneidad en las tasas de disparo realista. Los resultados indican que el modelo de variables latentes logra reproducir la mayoría de los exponentes reportados en la literatura, una capacidad que el modelo de red crítica no demuestra en las pruebas realizadas."
+        ]
+      },
+      {
+        "heading": "Evidencia empírica en la corteza visual e hipocampo",
+        "paragraphs": [
+          "Mediante registros extensos en la corteza visual y el hipocampo de ratones, el estudio pone a prueba la naturaleza de las interacciones. Se observó que tanto el muestreo local como el aleatorio arrojaron exponentes casi idénticos. Este hallazgo es consistente con la hipótesis de entradas compartidas (inputs) en lugar de interacciones locales. El modelo de variables latentes no solo explica esta similitud en el muestreo, sino que también ofrece una explicación para las diferencias observadas en los exponentes, posicionándose como una alternativa más robusta frente al modelo de criticidad para explicar los datos empíricos."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio sugiere que el modelo de variables latentes explica mejor la diversidad de leyes de escala y la heterogeneidad de las tasas de disparo que el modelo de redes críticas. No obstante, la investigación se centra en la comparación de estos dos mecanismos específicos y en datos de modelos animales, dejando abierta la necesidad de determinar si otros factores influyen en la complejidad de la actividad neuronal."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "A simple origin for diverse scaling laws in neural activity",
+        "url": "https://arxiv.org/abs/2612.23510"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
