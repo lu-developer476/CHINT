@@ -1,0 +1,546 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "816d364fb1ac8d275450",
+  "createdAt": "2026-12-17T05:25:23.938Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "openalex-field-https://openalex.org/fields/34",
+    "name": "OpenAlex — Veterinary",
+    "url": "https://doi.org/10.63207/ai.v9i18.202",
+    "publishedAt": "2026-12-15T00:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Reporte de un caso clínico de un perro mestizo de 2 años con síndrome uveodermatológico, una enfermedad inmunomediada poco común que destruye los melanocitos. El paciente presentó uveítis bilateral aguda, ceguera y lesiones ulcerativas graves en uniones mucocutáneas (boca, párpados, ano y escroto). El diagnóstico se confirmó mediante histopatología de una biopsia bucal, mostrando dermatitis linfohistioplasmocitaria con melanófagos. A pesar de un tratamiento inmunosupresor agresivo con prednisolona y dexametasona que logró la remisión de las lesiones dérmicas, la pérdida de visión fue irreversible. El caso subraya la importancia del diagnóstico diferencial en razas no predispuestas y la necesidad de un abordaje precoz.",
+    "research_questions": [
+      "¿Cuál es la eficacia del tratamiento inmunosupresor agresivo para la remisión de lesiones dérmicas frente a la preservación de la visión en el síndrome uveodermatológico?",
+      "¿Qué hallazgos histopatológicos son determinantes para confirmar el diagnóstico de síndrome uveodermatológico en caninos?",
+      "¿Debe considerarse el síndrome uveodermatológico en el diagnóstico diferencial de razas que no presentan predisposición conocida?"
+    ],
+    "claims_to_verify": [
+      "El tratamiento con prednisolona y dexametasona permite la remisión de las lesiones dérmicas.",
+      "La presencia de melanófagos en una dermatitis linfohistioplasmocitaria confirma el diagnóstico histopatológico.",
+      "El síndrome uveodermatológico puede causar desprendimiento de retina y ceguera irreversible.",
+      "El aumento de fibrinógeno fue el único parámetro hematológico/bioquímico alterado en este caso."
+    ],
+    "limitations": [
+      "Reporte de un único caso clínico (n=1), lo que impide generalizar resultados.",
+      "No se especifica la duración total del tratamiento ni el seguimiento a largo plazo.",
+      "Falta de información sobre la respuesta ocular específica al tratamiento con dexametasona."
+    ],
+    "suggested_angle": "La importancia del diagnóstico precoz y la histopatología en el manejo del síndrome uveodermatológico para intentar mitigar la pérdida visual irreversible.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-17T05:21:13.929Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "El tratamiento con prednisolona y dexametasona permite la remisión de las lesiones dérmicas.",
+        "searchedAt": "2026-12-17T05:20:22.669Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "error",
+            "message": "Europe PMC respondió HTTP 503"
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7132932070",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7132932070",
+            "doi": null,
+            "title": "Pénfigo Foliáceo En Gatos Domésticos: Revisión De La Literatura,Manifestaciones Clínicas, Diagnósticos y Tratamientos",
+            "publicationDate": "2024-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Ángel David Llano Alarcón"
+            ],
+            "source": "Repositorio Fundación Universitaria Agraria de Colombia",
+            "abstract": "El contexto de este trabajo se enfocó en describir las manifestaciones clínicas, diagnósticos y tratamientos del pénfigo foliáceo en gatos domésticos por medio de una revisión bibliográfica. El estudio proporcionó un conocimiento más amplio de esta enfermedad autoinmune, incluyendo su prevalencia, fisiopatología, métodos diagnósticos y opcionesterapéuticas.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7132932070",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7218697753",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7218697753",
+            "doi": null,
+            "title": "Consenso sobre el diagnóstico y tratamiento de la alopecia areata en Colombia Grupo Colombiano de Psoriasis e Inmunología (COLPSOR) y Grupo Colombiano de Tricología",
+            "publicationDate": "2026-09-01",
+            "workType": "article",
+            "authors": [
+              "Sara Cano-Franco",
+              "Ángela María Londoño García",
+              "Juan Raúl Castro Ayarza",
+              "G.A. Mancilla",
+              "Claudia Liliana Montoya Maya",
+              "Mónica Paola Novoa Candia",
+              "Paola Jimena Cárdenas Rojas",
+              "Yaisa Valeria Diaz Cuero"
+            ],
+            "source": "Revista de la Asociación Colombiana de Dermatología y Cirugía Dermatológica",
+            "abstract": "Introducción: la alopecia areata es una enfermedad autoinmune del folículo piloso no cicatricial, que genera un compromiso visual importante reflejado en una carga emocional y social significativa para muchos pacientes. En Colombia se han identificado desafíos clínicos como el diagnóstico tardío, la ausencia de evaluaciones estandarizadas y las limitaciones en el acceso a terapias efectivas. El objetivo de este documento es generar recomendaciones basadas en la evidencia para el diagnóstico, la evaluación, el tratamiento y el seguimiento de los pacientes con alopecia areata en el país. Materiales y métodos: un grupo de dermatólogos expertos y un equipo metodológico independiente desarrollaron un consenso con metodología Delphi modificada. Se realizó una búsqueda sistemática de literatura para establecer la evidencia soporte, se extrajo la información relevante en un cuestionario y se efectuaron dos rondas de votación electrónica. Los enunciados finales se construyeron tras debate y definiciones de acuerdo. Resultados: se generaron enunciados para el diagnóstico, evaluación, tratamiento y seguimiento. Los acuerdos clave incluyeron priorizar la evaluación dermatológica con tricoscopi",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7218697753",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4403856498",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4403856498",
+            "doi": "https://doi.org/10.70313/2718.7446.v16.ns2.365",
+            "title": "Penfigoide de las mucosas: revisión de conceptos y consenso terapéutico intersocietario",
+            "publicationDate": "2023-11-06",
+            "workType": "article",
+            "authors": [
+              "Gustavo Galperín",
+              "María Emilia Candiz",
+              "Olga Lucía Forero",
+              "Marcelo Gabriel Label",
+              "Mónica Beatriz Di Milia",
+              "Alejandro J. Aguilar",
+              "Mónica Bolatti",
+              "Ricardo Brunzini"
+            ],
+            "source": "Oftalmología clínica y experimental.",
+            "abstract": "El penfigoide de las membranas mucosas es un grupo heterogéneo de enfermedades ampollares autoinmunes inflamatorias crónicas que comprometen las mucosas y en ocasiones, la piel. En la Guía intersocietaria de manejo de penfigoide de las membranas mucosas publicada en 2023, la Sociedad Argentina de Dermatología y la Sociedad Argentina de Superficie Ocular realizaron una revisión bibliografía sobre los mecanismos fisiopatológicos de la enfermedad, las manifestaciones clínicas en las diferentes mucosas, las opciones de tratamiento sistémico y el manejo de la superficie ocular.",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.70313/2718.7446.v16.ns2.365",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7166999330",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7166999330",
+            "doi": null,
+            "title": "Esclerodermia difusa tras inmunoterapia con atezolizumab en paciente con carcinoma microcítico de pulmón",
+            "publicationDate": "2026-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Alejandro Fortea Valencia",
+              "Mar García García",
+              "Lucía Prieto‐Torres"
+            ],
+            "source": "Zaguan (Universidad de Zaragoza)",
+            "abstract": "El cáncer de pulmón microcítico (CPCP) es una neoplasia altamente agresiva, que se diagnostica frecuentemente en estadios avanzados, lo que condiciona su mal pronóstico. La incorporación de los inhibidores del punto de control inmunológico (ICI) en el tratamiento ha mejorado la supervivencia, aunque su uso se asocia a eventos adversos inmunomediados (irAE). Entre ellos, la esclerodermia constituye una manifestación rara y probablemente infradiagnosticada, cuyos mecanismos fisiopatológicos aún no están completamente definidos. Objetivo: Describir un caso de esclerodermia inducida por ICI en el CPCP y revisar la evidencia disponible sobre su fisiopatología, diagnóstico y tratamiento. Material y métodos: Se realizó una revisión sistemática de la literatura en PubMed, Scopus, Web of Science (WOS) y Google Académico, seleccionando artículos desde 2015 según los criterios PRISMA 2020. Se incluyeron estudios relevantes en inglés y en español. Resultados: Se presenta el caso de una mujer de 64 años con CPCP estadio IVB tratada con carboplatino, etopósido y atezolizumab. Tras completar dos años de tratamiento, desarrolló prurito intenso y esclerosis cutánea progresiva. La biopsia cutánea co",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7166999330",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2277886099",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2277886099",
+            "doi": null,
+            "title": "Genes y polimorfismos en tnf alfa, aire y foxd3 en pacientes con alopecia areata en el noreste de México",
+            "publicationDate": "2015-07-01",
+            "workType": "dissertation",
+            "authors": [
+              "Cristina Susana Cantú Salinas"
+            ],
+            "source": "El Repositorio Academico Digital de la UANL (Universidad Autónoma de Nuevo León)",
+            "abstract": "Genes y polimorfismos en TNF alfa, AIRE y FOXD3 en pacientes con alopecia areata en el Noreste de México Introducción: La Alopecia areata (AA) es un desorden inflamatorio crónico y adquirido caracterizado por la pérdida de cabello por el ataque al fol“culo piloso con etiopatogenia desconocida hasta el momento. Considerando sus caracter“sticas inflamatorias y su asociación con enfermedades de naturaleza autoinmune, es probable que su origen también sea el mismo. La citocina proinflamatoria TNF el gen AIRE as“ como también FOXD· con función reguladora autoinmune presentan polimorfismos descritos como factores de riesgo en diversas patolog“as inflamatorias, en particular aquellos presentes en su región promotora, como es el caso de TNF -308G/A, FOXD3 -639G/T y en la región codificante como es el caso del gen AIRE 961C/G. Ambos polimorfismos se han asociado con un incremento en su producción o con alteraciones en la regularización teniendo como resultado el desarrollo de enfermedades autoinmunes. Objetivo: Evaluar si existe una asociación entre la presencia de los polimorfismos TNF ,AIRE y FOXD3 al desarrollo de AA en parches. Material. Se obtuvo sangre de 59 pacientes con AA en placas",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2277886099",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "crossref:10.59590/upsjb/fcs.med.hum/tesis/4889",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.59590/upsjb/fcs.med.hum/tesis/4889",
+            "title": "Resultados de la terapia tópica con dexametasona al 0,1% con respecto a la terapia escalonada con acetato de prednisolona al 1,0% en el postoperatorio de la conjuntivoplastía con puntos en pacientes atendidos en el Hospital II Juanjuí Luis Izquierdo Vásquez, Tarapoto en el 2022",
+            "publicationDate": "2023-12-31",
+            "workType": "dissertation",
+            "authors": [
+              "Yuber Israel Camino Quezada"
+            ],
+            "source": null,
+            "abstract": "Objetivo: Conocer los resultados de la terapia tópica con dexametasona al 0,1% con respecto a la terapia escalonada con acetato de prednisolona al 1,0% en el postoperatorio de la conjuntivoplastía con puntos en pacientes atendidos en el Hospital II Juanjuí Luis Izquierdo Vásquez, Tarapoto en el 2022. Materiales y métodos: Un estudio transversal descriptivo que incluyó 157 pacientes sometidos a conjuntivoplastía con puntos que recibieron tratamiento tópico con dexametasona al 0,1% (n=79; 50,32%) y recibieron terapia escalonada con acetato de prednisolona al 1,0% (n=78; 49,68%). Los datos fueron registrados en una ficha de recolección de datos tras el análisis documental de las historias clínicas. El análisis estadístico se llevó a cabo en la versión 25 del programa estadístico Statistical Package Of The Social Sciences (SPSS). Resultados: La edad media de los pacientes fue 53,21 ± 7,28 años, donde 77 (49,04%) eran mujeres y 80 (50,96%) varones. Los pacientes que recibieron dexametasona presentaron mayor hiperemia conjuntival (n=53; 67,09%), presión intraocular mayor de 20 mmHg (n=11; 13,92%), dolor (n=76; 96,20%), sensación de cuerpo extraño (n=75; 94,94%) y prurito (n=75; 94,94%). ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.59590/upsjb/fcs.med.hum/tesis/4889",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/s1853-0028(10)70040-9",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/s1853-0028(10)70040-9",
+            "title": "Pulsos de dexametasona en altas dosis frente a prednisolona en el tratamiento de la polirradiculoneuropatía inflamatoria desmielinizante crónica (Estudio PREDICT): ensayo controlado, aleatorizado y doble ciego",
+            "publicationDate": "2010-04",
+            "workType": "journal-article",
+            "authors": [
+              "P. Zuberbuhler"
+            ],
+            "source": "Neurología Argentina",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/s1853-0028(10)70040-9",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18002/10612/17049",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18002/10612/17049",
+            "title": "La artroscopia en el diagnóstico y tratamiento de las lesiones internas de la rodilla canina",
+            "publicationDate": "2023-09-07",
+            "workType": "dissertation",
+            "authors": [
+              "José Antonio Rodríguez-Altonaga Martínez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18002/10612/17049",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.25267/cuad_investig_fondos_arch_uca.2025.i7.11",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.25267/cuad_investig_fondos_arch_uca.2025.i7.11",
+            "title": "El tratamiento de las lesiones cutáneas con vinos medicinales por el Cuerpo de Sanidad de la Armada durante el siglo XIX",
+            "publicationDate": "2025",
+            "workType": "journal-article",
+            "authors": [
+              "Francisco Javier Ramírez Muñoz"
+            ],
+            "source": "Cuadernos de Investigación de Fondos del Archivo UCA",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.25267/cuad_investig_fondos_arch_uca.2025.i7.11",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.115596",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.115596",
+            "title": "Ingenieria tisular para el tratamiento de las lesiones osteocondrales",
+            "publicationDate": "2019-07-24",
+            "workType": "dissertation",
+            "authors": [
+              "David Pescador Hernández"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.115596",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La presencia de melanófagos en una dermatitis linfohistioplasmocitaria confirma el diagnóstico histopatológico.",
+        "searchedAt": "2026-12-17T05:20:31.734Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "error",
+            "message": "Europe PMC respondió HTTP 503"
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.46613/congastro2023-106",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.46613/congastro2023-106",
+            "title": "#106 – ¿PERMITEN LA PRESENCIA DE LOS SÍNTOMAS DIGESTIVO HACER DIAGNÓSTICO DE MALABSORCIÓN E INTOLERANCIA A LA FRUCTOSA? ESTUDIO EN UNA COHORTE CHILENA",
+            "publicationDate": "2023",
+            "workType": "proceedings-article",
+            "authors": [],
+            "source": "Libro de Resúmenes",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.46613/congastro2023-106",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv2zp509q.22",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv2zp509q.22",
+            "title": "UNA EXPLORACIÓN DE LA PRESENCIA DE LA SOCIOLOGÍA EN LA SOCIEDAD ESPAÑOLA",
+            "publicationDate": "2022-03-01",
+            "workType": "book-chapter",
+            "authors": [
+              "Manuel Fernández Esquinas",
+              "Paula Espinosa Soriano"
+            ],
+            "source": "La sociología en España",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv2zp509q.22",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35537/10915/121390",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/121390",
+            "title": "Sobre la presencia en el aula de los conceptos de la física contemporánea en la enseñanza secundaria y una propuesta para su implementación",
+            "publicationDate": "2021-07-08",
+            "workType": "dissertation",
+            "authors": [
+              "Carlos Alfredo Clusella"
+            ],
+            "source": null,
+            "abstract": "Tesis presentada para la Maestria en Fisica Contemporanea, que trata de indagar sobre como se enseñan los conceptos de dicha materia en las aulas de los colegios secundarios. Contiene ademas trabajos de trasposición didáctica de los temas mencionados para ser brindados en las escuelas.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/121390",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.53591/fcm.v6i2.2861",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.53591/fcm.v6i2.2861",
+            "title": "CORRELACIÓN ENTRE EL ESTUDIO CITOLÓGICO E HISTOPATOLÓGICO EN EL DIAGNÓSTICO DE CARCINOMA DIFERENCIADO DE TIROIDES",
+            "publicationDate": "2025-12-12",
+            "workType": "journal-article",
+            "authors": [
+              "Dr. Fernando Moncayo Asnalema"
+            ],
+            "source": "REVISTA DE LA FACULTAD DE CIENCIAS MÉDICAS",
+            "abstract": "De la histología de la glándula surgen dos grupos de cánceres, principalmente: el del epitelio folicular, llamado cáncer diferenciado de tiroides, y el del epitelio parafolicular o células C, llamado cáncer medular. De acuerdo a los informes estadísticos de la World Health Organization International Agency for Research on Cancer de 2012, el CT afecta con mayor frecuencia a mujeres a nivel global, con una relación aproximada 3-4 a 1. Según el Globocan 2020 a nivel mundial el número de casos nuevos en ambos sexos, toda la edad ocupa el 9 lugar de los canceres más frecuentes y el 24 lugar en número de muertes en ambos sexos, todas las edades. En Ecuador (Globocan 2020) ocupa el 5 lugar luego del cáncer de mama, próstata, colorectal, y estomago; en las mujeres en todas las edades es el 3 cáncer más frecuente luego del cáncer de mama y cérvix. El resultado de la muestra patológica postquirúrgica demostró que el carcinoma papilar fue el más frecuente encontrado en un 89.2% (150 pts.), y el carcinoma folicular en un segundo lugar con un 6.5% (11 pcts), ambos dentro de la denominación “CARCINOMA DIFERENCIADOS DE TIROIDES” en un 95.7% es decir 161 pacientes de 168. El estudio citológico, me",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.53591/fcm.v6i2.2861",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv47w4n0.14",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv47w4n0.14",
+            "title": "UNA PRESENCIA INDESEADA:",
+            "publicationDate": "1990-01-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Historia de la educación en la época colonial",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv47w4n0.14",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El síndrome uveodermatológico puede causar desprendimiento de retina y ceguera irreversible.",
+        "searchedAt": "2026-12-17T05:21:04.303Z",
+        "resultCount": 6,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 1
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "error",
+            "message": "Europe PMC respondió HTTP 503"
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2209344288",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2209344288",
+            "doi": null,
+            "title": "Análisis estadístico de la presencia de queratitis superficial crónica en caninos del Distrito Metropolitano de Quito",
+            "publicationDate": "2012-09-01",
+            "workType": "dissertation",
+            "authors": [
+              "Gustavo David Cortez Rivera"
+            ],
+            "source": "Repositorio Digital de la Universidad Central del Ecuador",
+            "abstract": "La Queratitis Superficial Crónica (QSC) es una inflamación bilateral progresiva de la córnea, influenciada por la radiación ultravioleta (UV) y con base inmunológica. En este estudio se examinaron oftalmológicamente 579 perros, con antecedentes de patología ocular en la Clínica Veterinaria “Dogtor’s Cat”, en el periodo marzo 2008 a septiembre 2011. En el estudio se identificaron 61 pacientes con QSC en distinto grado de afectación, distribuidos en 40 machos y 21 hembras, la raza más afectada fue el pastor alemán con 45 casos, y se presentó más frecuentemente entre 2 y 6 años de edad. En relación a la época de mayor presentación fue luego de los equinoccios tanto de marzo (abril 13,11% y mayo 16,39%), como de septiembre (octubre 13,11%, noviembre 11,48%), definiendo como factor etiológico la radiación ultravioleta, debido a que ha sido reportado que la intensidad de rayos UV es muy alta en el Distrito Metropolitano de Quito.....",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2209344288",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "crossref:10.6035/14103.2022.641402",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.6035/14103.2022.641402",
+            "title": "Correlación estructural y funcional de la mácula tras el desprendimiento de retina",
+            "publicationDate": "2022-12-13",
+            "workType": "dissertation",
+            "authors": [
+              "Maria Carmen Guixeres"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.6035/14103.2022.641402",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1001/jama.1933.02740390061047",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1001/jama.1933.02740390061047",
+            "title": "Temas oficiales (rapports) sobre el desprendimiento de la retina. I. Etiologia y patogenia del desprendimiento de la retina.",
+            "publicationDate": "1933-09-30",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "JAMA: The Journal of the American Medical Association",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1001/jama.1933.02740390061047",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.qv7axtxuv",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.qv7axtxuv",
+            "title": "El glaucoma, primera causa de ceguera irreversible en el mundo: ¿podrá curarse algún día?",
+            "publicationDate": "2023-03-09",
+            "workType": "posted-content",
+            "authors": [
+              "Elena Cordero"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.qv7axtxuv",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.7y6ndfc75",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.7y6ndfc75",
+            "title": "Sentarse recto puede causar dolor de espalda",
+            "publicationDate": "2021-05-16",
+            "workType": "posted-content",
+            "authors": [
+              "Martín López"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.7y6ndfc75",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.36015/cambios.v21.n1.2022.709",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36015/cambios.v21.n1.2022.709",
+            "title": "Manejo del Desprendimiento de Retina Regmatogeno",
+            "publicationDate": "2022-08-18",
+            "workType": null,
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.36015/cambios.v21.n1.2022.709",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "816d364fb1ac8d275450",
+    "slug": "analisis-de-un-caso-clinico-de-sindrome-uveodermatologico-en-un-canino-m",
+    "title": "Análisis de un caso clínico de síndrome uveodermatológico en un canino mestizo",
+    "excerpt": "Reporte sobre la manifestación de una enfermedad inmunomediada que afecta melanocitos, con implicaciones en la visión y la integridad cutánea.",
+    "category": "biotecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-17T05:25:26.748Z",
+    "tags": [
+      "biotecnologia",
+      "medicine",
+      "ocular-diseases-and-behcet-s-syndrome",
+      "veterinary-medicine-and-surgery",
+      "melanin-and-skin-pigmentation"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Presentación clínica y sintomatología",
+        "paragraphs": [
+          "El reporte detalla el caso de un canino macho, mestizo de Labrador retriever de 2 años, que manifestó una uveítis bilateral aguda acompañada de ceguera. El cuadro clínico incluyó lesiones ulcerativas severas localizadas en las uniones mucocutáneas, específicamente en la boca, párpados, ano y escroto. Los análisis hematológicos y bioquímicos mostraron valores dentro de la normalidad, con la excepción de un incremento en los niveles de fibrinógeno. Mediante ecografía ocular, se identificó un desprendimiento de retina asociado al proceso patológico."
+        ]
+      },
+      {
+        "heading": "Confirmación diagnóstica mediante histopatología",
+        "paragraphs": [
+          "Para establecer el diagnóstico de síndrome uveodermatológico, se realizó un estudio histopatológico a partir de una biopsia de las lesiones bucales. El análisis reveló una dermatitis de tipo linfohistioplasmocitaria caracterizada por la presencia de melanófagos, lo que confirma la naturaleza inmunomediada de la enfermedad que destruye los melanocitos. Este hallazgo permitió diferenciar la patología de otras afecciones cutáneas o oculares, vinculando directamente la afectación dérmica con la destrucción celular en los tejidos afectados."
+        ]
+      },
+      {
+        "heading": "Intervención terapéutica y evolución del paciente",
+        "paragraphs": [
+          "El protocolo de tratamiento consistió en una terapia inmunosupresora agresiva, empleando prednisolona por vía oral y dexametasona en colirios. Si bien la intervención logró una remisión notable de las lesiones dérmicas, el avance de la enfermedad impidió prevenir la pérdida irreversible de la visión del paciente. El caso sugiere que, aunque la respuesta cutánea puede ser positiva, el daño ocular puede ser definitivo, lo que plantea la necesidad de un abordaje clínico precoz para intentar preservar la función visual en estos pacientes."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio documenta la eficacia parcial del tratamiento inmunosupresor, que logra controlar las lesiones cutáneas pero no revierte el daño ocular. Se concluye que el síndrome uveodermatológico debe considerarse en el diagnóstico diferencial de razas no predispuestas, enfatizando que la detección temprana es crítica para la función visual."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Síndrome uveodermatológico en un perro mestizo: reporte de un caso clí",
+        "url": "https://doi.org/10.63207/ai.v9i18.202"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
