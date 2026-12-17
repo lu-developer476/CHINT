@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "0cc4dabbbae26c4c72a1",
+  "createdAt": "2026-12-17T12:51:18.053Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "openalex-field-https://openalex.org/fields/34",
+    "name": "OpenAlex — Veterinary",
+    "url": "https://doi.org/10.2139/ssrn.4531643",
+    "publishedAt": "2026-12-16T00:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio retrospectivo de cohorte, realizado en un único centro con 82 pacientes, evalúa la eficacia y seguridad de la terapia sistémica (inhibidores de puntos de control inmunitario, terapia dirigida y quimioterapia) en el melanoma conjuntival (CoM). Los resultados indican que el tratamiento sistémico beneficia a los pacientes, especialmente a aquellos con metástasis ganglionares (N1M0), donde la supervivencia post-metástasis nodal fue de 15.9 meses frente a la no alcanzada en el grupo de control (p=0.009). Para pacientes BRAF-wild type, se sugiere el uso de ICI como terapia de primera línea, mientras que para BRAF-mutant, la terapia dirigida mejora la supervivencia. Los eventos adversos de grado 1 o 2 se reportaron en un rango del 37.5% al 51.4% según el tratamiento.",
+    "research_questions": [
+      "¿Cuál es la eficacia de la terapia sistémica en la supervivencia de pacientes con melanoma conjuntival según su estado de metástasis?",
+      "¿Cómo varía la recomendación terapéutica entre pacientes con CoM BRAF-wild type y BRAF-mutant?",
+      "¿Cuál es el perfil de seguridad de los inhibidores de puntos de control, la terapia dirigida y la quimioterapia en este grupo de pacientes?"
+    ],
+    "claims_to_verify": [
+      "La terapia sistémica mejora la supervivencia post-metástasis nodal en pacientes N1M0 (p=0.009).",
+      "Los inhibidores de puntos de control (ICI) son la terapia de primera línea sugerida para CoM BRAF-wild type.",
+      "La terapia dirigida (TT) ofrece mejores tasas de respuesta y supervivencia en CoM BRAF-mutant.",
+      "La supervivencia post-metástasis a distancia en pacientes M1 es mayor con tratamiento sistémico (12.8 meses) que sin él (6 meses), aunque con p=0.066.",
+      "Los eventos adversos de grado 1 o 2 se presentan en más del 37% de los casos según el tipo de tratamiento."
+    ],
+    "limitations": [
+      "Estudio retrospectivo de cohorte realizado en un único centro.",
+      "Tamaño de muestra limitado (n=82 pacientes totales).",
+      "La diferencia en supervivencia para pacientes M1 no alcanzó significancia estadística (p=0.066).",
+      "El diseño es retrospectivo, lo que limita la capacidad de establecer causalidad directa."
+    ],
+    "suggested_angle": "El impacto de la terapia sistémica personalizada según el perfil BRAF en la supervivencia de pacientes con melanoma conjuntival.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-17T12:43:40.078Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "La terapia sistémica mejora la supervivencia post-metástasis nodal en pacientes N1M0 (p=0.009).",
+        "searchedAt": "2026-12-17T12:43:12.518Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.1159/000511060",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1159/000511060",
+            "title": "Cirugía de metástasis pulmonar mejora la supervivencia de los pacientes con condrosarcoma",
+            "publicationDate": "2020",
+            "workType": "journal-article",
+            "authors": [
+              "Khosro Hekmat"
+            ],
+            "source": "Kompass Neumología",
+            "abstract": "&lt;b&gt;&lt;i&gt;Aims:&lt;/i&gt;&lt;/b&gt; The aim of this retrospective study is to evaluate the role of pulmonary metastasectomy (PM) in patients affected by lung metastasis (LM) of grade 2 and 3 chondrosarcoma (CS). &lt;b&gt;&lt;i&gt;Patients and Methods:&lt;/i&gt;&lt;/b&gt; The study included 61 patients affected by LM. Patients unfit for PM were treated with chemotherapy and radiotherapy. &lt;b&gt;&lt;i&gt;Results:&lt;/i&gt;&lt;/b&gt; The patients' mean age was 51 years, ranging from 17 to 84 years; 44 (66.7%) patients had grade 2 CS, while 17 (25.8%) patients had grade 3 CS. Fifty-one patients presented multiple nodules: 44 of those cases were bilateral LM (72.1%). Twenty-nine (47.5%) patients underwent PM, whereas 32 (52.5%) patients underwent chemotherapy and stereotactic radiotherapy alone. At the final follow-up (average of 83 months, range 13-298), 47 (77.0%) patients had died of the disease. A better post-relapse survival rate was observed in patients who underwent PM (55.1 vs. 13.1% at 5-year follow-up, p &lt; 0.001) and in patients with unilateral LM (60.4 vs. 25.6% at 5-year follow-up, p = 0.016). The number of LM also played a prognostic role. &lt;b&gt;&lt;i&gt;Con",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1159/000511060",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24875/ciru.24000432",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24875/ciru.24000432",
+            "title": "La resección quirúrgica del tumor primario mejora la supervivencia en pacientes con tumores neuroendocrinos pancreáticos asociados a metástasis hepáticas: un metaanálisis",
+            "publicationDate": "2026-08-26",
+            "workType": "journal-article",
+            "authors": [
+              "Jiuting Zhu",
+              "Wubin Wang",
+              "Yang Zhang"
+            ],
+            "source": "Cirugía y Cirujanos",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24875/ciru.24000432",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.36443/10259/9311",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36443/10259/9311",
+            "title": "Efectos de la Terapia en Espejo vs. Ejercicio Terapéutico Cognoscitivo en la mejora de las funciones del miembro superior en pacientes con ictus",
+            "publicationDate": "2024-06-21",
+            "workType": "dissertation",
+            "authors": [
+              "Jessica Fernández Solana"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.36443/10259/9311",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.58842/xgwh5239",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.58842/xgwh5239",
+            "title": "Terapia transcatéter de reemplazo valvular aórtico (TAVI) en pacientes coronariopatías mayores: impacto en la función ventricular y en la supervivencia a mediano plazo, presentación de caso clínico",
+            "publicationDate": "2025",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Revista Ocronos",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.58842/xgwh5239",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.22201/fesi.23958979e.2022.11.22.81256",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22201/fesi.23958979e.2022.11.22.81256",
+            "title": "HIPOTERMIA TERAPÉUTICA: PARA LA MEJORA DE LA SUPERVIVENCIA Y ESTADO NEUROLÓGICO EN PACIENTES POS PARO CARDIACO",
+            "publicationDate": "2022-08-26",
+            "workType": "journal-article",
+            "authors": [
+              "Lorenza Antonia Peraza Noh",
+              "Ligia María Rosado Alcocer",
+              "Enif Isaias Montañez Paul"
+            ],
+            "source": "Revista CuidArte",
+            "abstract": "Introducción. El paro cardiaco es una entidad repentina que desencadena la muerte del paciente o en su defecto consecuencias funcionales a nivel neurológico de forma irreversible. La hipotermia terapéutica es una intervención que ha sido estudiada a lo largo de los años como adyuvante del manejo del síndrome posparo para favorecer y preservar el estado neurológico. Objetivo. El presente artículo tiene como objetivo recabar evidencia sobre la intervención hipotermia terapéutica para la mejora de la supervivencia y preservación neurológica en pacientes posparo. Metodología. Revisión sistemática, a través del lenguaje documental del DeCS y MeSH, consultando las bases de datos: PUBMED, Epistemonikos, COCHRANE, ELSEVIER, Google Académico; el estudio está basado en la guía PRISMA. Discusión. El manejo de la temperatura es una práctica sugerida como intervención en el síndrome posparo un reciente ensayo clínico apoya que la hipotermia terapéutica tiene efectos similares a la no aplicación de la misma y enfatiza el manejo de la temperatura normal. Conclusión. De acuerdo a la revisión sistemática de alcance de la literatura no se evidencia una respuesta contundente que demuestre que la hipo",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22201/fesi.23958979e.2022.11.22.81256",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Los inhibidores de puntos de control (ICI) son la terapia de primera línea sugerida para CoM BRAF-wild type.",
+        "searchedAt": "2026-12-17T12:43:16.477Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.1016/j.farma.2026.10.005",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/j.farma.2026.10.005",
+            "title": "[Artículo traducido] Revisión sistemática y comparación indirecta ajustada de inhibidores de puntos de control inmunitario en primera línea del cáncer colorrectal metastásico",
+            "publicationDate": "2026-12",
+            "workType": "journal-article",
+            "authors": [
+              "Yeray Reyes-de-la-Mata",
+              "Silvia Fenix-Caballero",
+              "Francisco Javier Salmeron-Navas"
+            ],
+            "source": "Farmacia Hospitalaria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/j.farma.2026.10.005",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.51987/evidencia.v26i1.7038",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.51987/evidencia.v26i1.7038",
+            "title": "Los inhibidores del cotransportador sodio-glucosa tipo 2 podrían resultar igual de beneficiosos que la metformina para el tratamiento de primera línea de la diabetes tipo 2",
+            "publicationDate": "2022-10-28",
+            "workType": "journal-article",
+            "authors": [
+              "Maria Victoria Salgado"
+            ],
+            "source": "Evidencia, actualizacion en la práctica ambulatoria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.51987/evidencia.v26i1.7038",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.56050/01205498.1593",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.56050/01205498.1593",
+            "title": "La revolución de la inmunoterapia: inhibidores de puntos de control inmune para el cáncer de pulmón de células no pequeñas",
+            "publicationDate": "2021-04-20",
+            "workType": "journal-article",
+            "authors": [
+              "Jordi Remon"
+            ],
+            "source": "Medicina",
+            "abstract": "En los últimos años, el ámbito de la inmunoterapia contra el cáncer ha experimentado un progreso sobresaliente debido a la mejor comprensión sobre la biología de los linfocitos y su rápida traducción a ensayos clínicos. Los inhibidores de puntos de control inmunológico (ICI, por sus siglas en inglés) han demostrado un impacto significativo en el tratamiento de pacientes con cáncer de pulmón de células no pequeñas (CPCNP) surgiendo como una opción eficaz de tratamiento, incluso en el entorno de la primera línea. Los ICI pueden bloquear las vías inhibidoras que restringen la respuesta inmunitaria contra el cáncer, restaurando y manteniendo la inmunidad antitumoral. Actualmente hay 5 agentes disponibles para bloquear PD-1/PD-L1, y los regímenes que incluyen inmunoterapia sola o en combinación con quimioterapia u otro ICI, son ahora la opción preferida. Hay esfuerzos continuos para encontrar biomarcadores predictivos que permitan perfilar el patrón de respuesta a los ICIs. Las expresiones de PD-L1 cuantificada por inmunohistoquímica y la carga mutacional han emergido como los marcadores mejor validados en múltiples ensayos clínicos. Sin embargo, todavía existe la necesidad de mejorar l",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.56050/01205498.1593",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64239/pi-es-qt8604",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64239/pi-es-qt8604",
+            "title": "Depresión leve: ¿son los suplementos y los fitofármacos opciones razonables de primera línea?",
+            "publicationDate": "2026-05-01",
+            "workType": "report",
+            "authors": [
+              "Paul Zarkowski"
+            ],
+            "source": null,
+            "abstract": "El ácido eicosapentaenoico (EPA), un ácido graso omega-3, a dosis de 1 g diario podría beneficiar a los respondedores parciales a SSRI, especialmente aquellos con triglicéridos elevados. Cuatro fitofármacos mostraron una eficacia comparable a los SSRI con mejor tolerabilidad: la augmentación con Rhodiola rosea, la lavanda, el bálsamo de limón y la hierba de San Juan. La estimulación transcutánea eléctrica de acupuntos craneauriculares (TECAS) igualó la tasa de respuesta del escitalopram con menos efectos secundarios. Cuenta con autorización de la FDA pero no con aprobación formal, lo que limita su cobertura por parte de los seguros médicos.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64239/pi-es-qt8604",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.46613/congastro2023-88",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.46613/congastro2023-88",
+            "title": "#88 – EFICACIA Y SEGURIDAD DE LA TERAPIA DUAL CON ALTA DOSIS DE IBP-AMOXICILINA PARA HELICOBACTER PYLORI DE PRIMERA LÍNEA EN CHILE: EXPERIENCIA DE UN ESTUDIO PROSPECTIVO",
+            "publicationDate": "2023",
+            "workType": "proceedings-article",
+            "authors": [],
+            "source": "Libro de Resúmenes",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.46613/congastro2023-88",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La terapia dirigida (TT) ofrece mejores tasas de respuesta y supervivencia en CoM BRAF-mutant.",
+        "searchedAt": "2026-12-17T12:43:28.345Z",
+        "resultCount": 8,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 1
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 2
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4414061959",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4414061959",
+            "doi": "https://doi.org/10.35537/10915/183846",
+            "title": "FAK como blanco terapéutico en cáncer: desarrollo asistido por computadora de potenciales inhibidores y estudio en modelos celulares tumorales 2D",
+            "publicationDate": "2025-07-30",
+            "workType": "dissertation",
+            "authors": [
+              "Quispe Castillo, Patricia Araceli"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "La presente investigación se centra en la quinasa de adhesión focal (FAK, del inglés focal adhesion kinase), una proteína de la superfamilia de quinasas que desempeña un papel crucial en la señalización celular, la migración, la adhesión y la supervivencia celular. Dado que FAK está sobreexpresada en diversos tipos de cáncer y su actividad está vinculada con la progresión tumoral, esta proteína se presenta como un blanco terapéutico atractivo para el diseño de inhibidores selectivos. A lo largo de esta tesis, se combinaron herramientas computacionales para realizar un diseño racional de inhibidores de FAK mediante enfoques de química computacional. En una primera etapa, se identi caron compuestos candidatos a partir de bases de datos comerciales, aplicando un enfoque combinado que incluyó simulaciones de dinámica molecular y cálculos de energía libre mediante el método MM/GBSA. Esta estrategia permitió no solo estimar las energías de unión ligando-blanco molecular, sino también descomponer la energía en sus contribuciones por residuo, identi cando así los principales puntos de contacto entre FAK y los candidatos seleccionados. Posteriormente, estos candidatos fueron evaluados in vi",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/183846",
+            "primaryField": "Pharmacology, Toxicology and Pharmaceutics"
+          },
+          {
+            "recordId": "crossref:10.1016/s1888-9700(24)00035-5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/s1888-9700(24)00035-5",
+            "title": "¿Ofrece la hemodiafiltración en línea beneficios, en términos de supervivencia, sobre la hemodiálisis de alto flujo?",
+            "publicationDate": "2023",
+            "workType": "journal-article",
+            "authors": [
+              "José Jesús Broseta",
+              "Francisco Maduell"
+            ],
+            "source": "NefroPlus",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/s1888-9700(24)00035-5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.137163",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.137163",
+            "title": "Influencia de la terapia antidiabética en la respuesta al tratamiento de la disfunción eréctil",
+            "publicationDate": "2019-07-24",
+            "workType": "dissertation",
+            "authors": [
+              "Lorena Suárez Gutiérrez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.137163",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/s1134-2072(05)74572-2",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/s1134-2072(05)74572-2",
+            "title": "El autocontrol y el manejo de la terapia anticoagulante oral por parte del paciente ofrece mejores resultados clínicos con igual o mejor control del INR",
+            "publicationDate": "2005-07",
+            "workType": "journal-article",
+            "authors": [
+              "Josep Casajuana Brunet"
+            ],
+            "source": "FMC - Formación Médica Continuada en Atención Primaria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/s1134-2072(05)74572-2",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/s1134-2072(08)70789-8",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/s1134-2072(08)70789-8",
+            "title": "La colonoscopia virtual ofrece similares tasas de detección de neoplasias colorrectales que la colonoscopia óptica en la población general",
+            "publicationDate": "2008-03",
+            "workType": "journal-article",
+            "authors": [
+              "Begoña Bellas Beceiro"
+            ],
+            "source": "FMC - Formación Médica Continuada en Atención Primaria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/s1134-2072(08)70789-8",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/j.ad.2022.08.019",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/j.ad.2022.08.019",
+            "title": "Reacciones adversas dermatológicas en pacientes con terapia dirigida contra inhibidores de la respuesta inmune",
+            "publicationDate": "2023-03",
+            "workType": "journal-article",
+            "authors": [
+              "R. Fayos Gregori",
+              "C. Labrandero Hoyos",
+              "R. Peñuelas Leal",
+              "V. Alegre de Miquel"
+            ],
+            "source": "Actas Dermo-Sifiliográficas",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.1016/j.ad.2022.08.019",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:33410315",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3324/haematol.2020.s3",
+            "title": "LXII Congreso Nacional de la SEHH, XXXVI Congreso Nacional de la SETH Virtual, 26-30 de octubre, 2020.",
+            "publicationDate": "2020-10-23",
+            "workType": null,
+            "authors": [
+              "The Authors"
+            ],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3324/haematol.2020.s3",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC6592539",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LIX Congreso Nacional de la Sociedad Española de Hematología y Hemoterapia : Málaga, España, 26–28 de octubre, 2017",
+            "publicationDate": "2017-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC6592539",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "0cc4dabbbae26c4c72a1",
+    "slug": "evaluacion-de-la-eficacia-de-la-terapia-sistemica-en-pacientes-con-melan",
+    "title": "Evaluación de la eficacia de la terapia sistémica en pacientes con melanoma conjuntival",
+    "excerpt": "Un estudio retrospectivo analiza el impacto de los inhibidores de puntos de control, la terapia dirigida y la quimioterapia en la supervivencia de pacientes con melanoma conjuntival.",
+    "category": "biotecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-17T12:51:33.185Z",
+    "tags": [
+      "biotecnologia",
+      "medicine",
+      "ocular-oncology-and-treatments",
+      "cutaneous-melanoma-detection-and-management",
+      "veterinary-oncology-research"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Metodología y diseño del estudio",
+        "paragraphs": [
+          "La investigación se presenta como un estudio retrospectivo de cohorte realizado en un único centro, con una muestra total de 82 pacientes, de los cuales 41 recibieron tratamiento sistémico. Para asegurar la comparabilidad entre los grupos, se empleó la técnica de emparejamiento por puntuación de propensión (propensity score matching). Los regímenes terapéuticos evaluados incluyeron inhibidores de puntos de control inmunitario (ICI), terapia dirigida (TT) y quimioterapia, utilizando el método Kaplan-Meier y el modelo de riesgos proporcionales de Cox para el análisis de supervivencia."
+        ]
+      },
+      {
+        "heading": "Resultados de supervivencia y eficacia",
+        "paragraphs": [
+          "Los datos indican beneficios variables según el estadio de la enfermedad. En pacientes con metástasis ganglionares (N1M0), la supervivencia post-metástasis nodal fue de 15.9 meses en ambos grupos, con una significancia estadística de p=0.009. En pacientes N0M0 sin evidencia de enfermedad postoperatoria, la supervivencia libre de recaídas fue de 37.6 meses frente a 37 meses en el grupo de control (p=0.048). No obstante, en pacientes con metástasis a distancia (M1), aunque la supervivencia fue de 12.8 meses con tratamiento frente a 6 meses sin él, el valor p de 0.066 sugiere que este resultado no alcanza la significancia estadística convencional."
+        ]
+      },
+      {
+        "heading": "Seguridad y perfiles terapéuticos",
+        "paragraphs": [
+          "En cuanto a la seguridad, se reportaron eventos adversos de grado 1 o 2 en una proporción considerable de los sujetos: 51.4% en el grupo de ICI, 40% en el de terapia dirigida y 37.5% en el de quimioterapia. El estudio sugiere que para casos de CoM con tipo BRAF-wild type, los ICI podrían considerarse como terapia de primera línea. Por el contrario, en pacientes con mutación BRAF, la terapia dirigida mostró tasas de respuesta más elevadas y una mejora en los resultados de supervivencia, según las observaciones de la cohorte analizada."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio sugiere que la terapia sistémica ofrece beneficios en la supervivencia de pacientes con melanoma conjuntival, especialmente en casos con metástasis ganglionares. Sin embargo, los resultados en pacientes con metástasis a distancia (M1) no alcanzaron significancia estadística (p=0.066). La elección del tratamiento parece depender del perfil genético BRAF, aunque los hallazgos están limitados por el diseño retrospectivo y el tamaño de la muestra de un único centro."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Systemic therapy benefits conjunctival melanoma patients: results from a retrospective cohort study",
+        "url": "https://doi.org/10.2139/ssrn.4531643"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
