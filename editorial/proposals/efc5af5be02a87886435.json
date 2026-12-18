@@ -1,0 +1,596 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "efc5af5be02a87886435",
+  "createdAt": "2026-12-18T09:24:23.439Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "plos-climate",
+    "name": "PLOS Climate",
+    "url": "https://journals.plos.org/climate/article?id=10.1371%2Fjournal.pclm.0000898",
+    "publishedAt": "2026-12-16T14:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio presenta CRISP (Climate Risk Planning and Managing Tool), una plataforma web diseñada para integrar sistemáticamente los riesgos climáticos en la planificación del desarrollo, especialmente en sistemas agroalimentarios. Ante la falta de herramientas accesibles y la complejidad de los métodos actuales, CRISP utiliza un marco modular de 'Cadenas de Impacto'. Este modelo visualiza la interacción entre peligros climáticos, exposición, vulnerabilidad e impactos en cascada, proponiendo opciones de adaptación. La herramienta no genera nuevos datos, sino que cura y organiza conocimiento existente mediante cadenas validadas por expertos que cubren 23 sistemas agroalimentarios, facilitando la toma de decisiones en las etapas iniciales de diseño de proyectos.",
+    "research_questions": [
+      "¿Cómo puede una herramienta basada en cadenas de impacto facilitar la integración de riesgos climáticos en la planificación del desarrollo?",
+      "¿De qué manera la plataforma CRISP aborda las limitaciones de accesibilidad y complejidad de los métodos de evaluación de riesgos actuales?",
+      "¿Cómo estructura el marco modular de CRISP la relación entre peligros, vulnerabilidad e impactos en los sistemas agroalimentarios?"
+    ],
+    "claims_to_verify": [
+      "CRISP permite la toma de decisiones en las etapas iniciales del diseño de proyectos mediante la estructuración de conocimiento existente.",
+      "El modelo de Cadenas de Impacto de CRISP visualiza la interacción entre peligros climáticos, exposición, vulnerabilidad e impactos.",
+      "La herramienta cubre 23 sistemas agroalimentarios mediante cadenas de impacto validadas por expertos.",
+      "CRISP funciona como una plataforma de curación y organización de datos en lugar de un generador de nuevos datos."
+    ],
+    "limitations": [
+      "La herramienta no genera datos nuevos, sino que depende de la curación de información existente.",
+      "La efectividad de la herramienta está sujeta a la calidad y disponibilidad de los datos de conocimiento climático previos.",
+      "El extracto no detalla la metodología específica de validación de los expertos para las 23 cadenas de impacto."
+    ],
+    "suggested_angle": "La transición de la evaluación de riesgos climáticos complejos hacia herramientas de apoyo a la decisión accesibles y estructuradas para la planificación agroalimentaria.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-16T23:56:38.569Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "CRISP permite la toma de decisiones en las etapas iniciales del diseño de proyectos mediante la estructuración de conocimiento existente.",
+        "searchedAt": "2026-12-16T23:56:18.630Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "error",
+            "message": "Europe PMC respondió HTTP 503"
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2770606385",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2770606385",
+            "doi": null,
+            "title": "Proceso para el descubrimiento de conocimiento en las bases de datos de la Universidad de Cuenca mediante técnicas de Data Mining",
+            "publicationDate": "2017-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Gustavo Eduardo Cordero Páez"
+            ],
+            "source": "Repositorio Institucional (Universidad de Cuenca)",
+            "abstract": "Considerando el gran volumen de datos que la Universidad de Cuenca ha recolectado por varias décadas en sus sistemas de información, el presente trabajo pretende facilitar el aprovechamiento de este valioso recurso a través de la definición de un proceso específico para el desarrollo de proyectos de Minería de Datos dentro de esta institución educativa; el cual basándose en el estándar formal de la industria (CRISP-DM) propone un enfoque de metodología ágil, y propone la utilización del sistema de Data Warehouse de la Universidad como principal fuente de acceso a los datos. Dicho proceso establecido se ha validado con su aplicación a tres problemas específicos: a) identificación de los parámetros que se encuentran más relacionados al éxito académico en alumnos nuevos, b) construcción de una herramienta o modelo que permita predecir la deserción estudiantil en alumnos nuevos y c) análisis de grupos sobre la relación existente entre la calificación estudiantil y la evaluación al docente. Como resultado se evidenció que la aplicación de estas técnicas son un aporte contundente a la toma de decisiones basada en los datos (Data-Driven Decision Making), puesto que los resultados obtenido",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2770606385",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4303969323",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4303969323",
+            "doi": "https://doi.org/10.20868/upm.thesis.1946",
+            "title": "Metodología para la definición de requisitos en proyectos de data mining",
+            "publicationDate": "2009-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "José Alberto Gallardo Arancibia"
+            ],
+            "source": null,
+            "abstract": "In the last few years, the development of a significant amount of Data Mining projects has been done and the forecast is that this quantity will increase in the near future. The causes that stimulate this increase are many; mainly, the great amount of data that is daily generated and stored in the organization’s data bases, the impossibility to process and analyze big data volumes with classical analysis methods and the need in the organizations to discover patterns, relations, rules and useful associations in them, that would provide relevant information or knowledge for the decision making process. When the challenge of beginning a Data Mining Project is taken, the elicitation, analysis and modeling of the user’s requirements (Requirements Engineering process) become outstanding activities for the project success. Nevertheless, these activities are the less explored, due to the inexistence of ad-hoc techniques, procedures or methods for these purposes. Although in the Situation Assessment task, that belongs to the first phase (Business Understanding), of the CRISP-DM (Cross Industry Standard Process for Data Mining) standard process, one of the most used process in the industrial",
+            "citedByCount": 22,
+            "url": "https://doi.org/10.20868/upm.thesis.1946",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7213218660",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7213218660",
+            "doi": null,
+            "title": "Diseño e implementación de un sistema de apoyo a la toma de decisiones para el scouting de jugadores mediante herramientas Big Data.",
+            "publicationDate": "2026-05-01",
+            "workType": "dissertation",
+            "authors": [
+              "Andrea Ruiz Naranjo"
+            ],
+            "source": "TITULA",
+            "abstract": "Desarrollo de modelos híbridos para la predicción de la volatilidad financiera mediante técnicas de stacking que combinan modelos econométricos (HARX-Ridge), aprendizaje automático (XGBoost) y deep learning (LSTM). Se construye un dataset multiescala y se emplea optimización bayesiana junto con validación temporal out-of-sample. Los resultados muestran que los modelos híbridos superan sistemáticamente a los individuales, destacando la combinación HARX-Ridge + XGBoost por su mayor precisión y estabilidad predictiva en mercados financieros",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7213218660",
+            "primaryField": "Economics, Econometrics and Finance"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2745473960",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2745473960",
+            "doi": null,
+            "title": "Solución de inteligencia de negocios basada en minería de datos para apoyar la toma de decisiones en el proceso de cirugía del Hospital Departamental Universitario Santa Sofía de Caldas, en la ciudad de Manizales",
+            "publicationDate": "2016-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Wilson Alejandro Rojas Calvo"
+            ],
+            "source": "UAM Institutional Repository (Universidad Autonoma de Manizales)",
+            "abstract": "La toma de decisiones en la gestión hospitalaria permite avanzar hacia la atención oportuna y humanizada de los usuarios. La administración de recursos relacionados con el proceso de cirugía, permite alcanzar mejores resultados tanto clínicos como financieros. El aumento exponencial de datos clínicos dificulta cada vez más el acceso a la información mediante métodos tradicionales. La Minería de datos y la Inteligencia de Negocios, ofrecen herramientas que permiten lograr altos niveles de autonomía, disponibilidad y facilidad de acceso a la información. La presente investigación busca implementar una solución de inteligencia de negocios que, basada en Minería de Datos, permita apoyar la Gestión Estratégica del Proceso de Cirugía en el Hospital Departamental Universitario Santa Sofía de Caldas, ubicado en la ciudad de Manizales, Colombia. Se aplica la metodología CRISP-DM y mediante el uso de modelos de datos y técnicas de visualización dimensionales, se generan informes dinámicos personalizables por el usuario, reportes activos y despliegue móvil de datos. Así mismo se aplica clustering como técnica de agrupamiento y usando el algoritmo K-Means se exploran datos buscando identificac",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2745473960",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1556524050",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1556524050",
+            "doi": "https://doi.org/10.31428/10317/1022",
+            "title": "Métodos para la comparación de alternativas mediante un Sistema de Ayuda a la Decisión SAD y “Soft Computing\"",
+            "publicationDate": "2009-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "María Socorro García-Cascales"
+            ],
+            "source": "Digital Repository (Polytechnic University of Cartagena)",
+            "abstract": "[ENG] The process of solving problems that making a project supposes is divided into two essential parts: the creative problem which poses the need to find solutions, and the problem of evaluation and decision making which implies the need to choose from all the solutions generated, the optimum option, or that which best satisfies the objectives. In many situations, human beings must make decisions. Those people who must accept the responsibility of taking difficult decisions with consequences that will influence the project or the organization they belong to or manage, are subjected to professional and emotional stresses. These difficult decisions are characterised by observing opposing interests having elements of uncertainty, involving different people in the decision or possessing elements which are difficult to value. Since 1965 when Lofti Zadeh introduced the “fuzzy” concept which permitted an element to belong to a set in a gradual way, and not in an absolute way as classical set theory established, that is to say, admitting belonging valued in the interval [0,1] instead of in the set , the applications and developments based on this simple concept have evolved to such an ex",
+            "citedByCount": 62,
+            "url": "https://doi.org/10.31428/10317/1022",
+            "primaryField": "Decision Sciences"
+          },
+          {
+            "recordId": "crossref:10.4272/978-84-9745-459-9.ch3",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4272/978-84-9745-459-9.ch3",
+            "title": "La racionalidad y las organizaciones:Papel del entorno organizativo e institucional en la toma de decisiones: Ampliacion de factores en la toma de decisiones: Componentes motivacionales y afectivos",
+            "publicationDate": "2011-01-19",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La racionalidad en la toma de decisiones: Analisis de la teoria de la decision de Herbert A. Simon",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4272/978-84-9745-459-9.ch3",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.36576/summa.14246",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36576/summa.14246",
+            "title": "Gestión del conocimiento en los sistemas de información empresarial : el problema del proceso de calidad del software en la toma de decisiones /",
+            "publicationDate": "2019-11-08",
+            "workType": "dissertation",
+            "authors": [
+              "Vidal Alonso Secades"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 6,
+            "url": "https://doi.org/10.36576/summa.14246",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4272/978-84-9745-204-5.ch12",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4272/978-84-9745-204-5.ch12",
+            "title": "Estimacion y toma de decisiones mediante mineria de datos",
+            "publicationDate": "2011-01-19",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Tecnicas cuantitativas para la gestion en la ingenieria del software",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.4272/978-84-9745-204-5.ch12",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26640/cecoldo.articulo_00097",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26640/cecoldo.articulo_00097",
+            "title": "Conocimiento científico como herramienta para la toma de decisiones en la administración pública",
+            "publicationDate": "2024-12-18",
+            "workType": "database",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26640/cecoldo.articulo_00097",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv31zqctc.6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv31zqctc.6",
+            "title": "CONOCIMIENTO PARA ILUSTRAR LA TOMA DE DECISIONES DE POLÍTICA PÚBLICA",
+            "publicationDate": "2013-12-30",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Manual de análisis y diseño de políticas públicas",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.2307/j.ctv31zqctc.6",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El modelo de Cadenas de Impacto de CRISP visualiza la interacción entre peligros climáticos, exposición, vulnerabilidad e impactos.",
+        "searchedAt": "2026-12-16T23:56:25.082Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "error",
+            "message": "Europe PMC respondió HTTP 503"
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.35537/10915/145435",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/145435",
+            "title": "Desplazados climáticos: Análisis de la interacción entre cambio climático, vulnerabilidad social y exposición",
+            "publicationDate": "2022-11-09",
+            "workType": "dissertation",
+            "authors": [
+              "Laura Estefanía Iezzi"
+            ],
+            "source": null,
+            "abstract": "Existe una estrecha interrelación entre el hombre y el medio en el que éste vive. Los humanos han sido moldeados por el ambiente, así como el ambiente ha sido moldeado por los humanos. A partir de los comienzos del siglo XIX con el inicio de las actividades industriales, las emisiones de gases de efecto invernadero (GEIs), especialmente de dióxido de carbono, resultantes de la combustión de combustibles fósiles, indujeron cambios en los patrones climáticos, sobre todo a través de un aumento medio de la temperatura mundial con los subsecuentes impactos sobre la frecuencia y cantidad de precipitaciones, entre otros. Estos cambios en el estado del clima son lo que se conoce como cambio climático, cuyos principales impactos se observan en la agricultura, ya que esta actividad es extremadamente vulnerable a este fenómeno. Esto hace pensar que el cambio climático impactará de manera aún más desfavorable a los países en desarrollo en los que la agricultura representa un mayor porcentaje de su PBI y de población empleada y en donde los agricultores carecen de acceso a técnicas y recursos para adaptarse, lo que representa una amenaza a la seguridad alimentaria. El estudio de esta problemáti",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/145435",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18356/9789210049818c003",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18356/9789210049818c003",
+            "title": "La interacción entre la Ley Modelo y el marco de regulación prudencial",
+            "publicationDate": "2021-08-11",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Guía de prácticas de la CNUDMI relativa a la Ley Modelo sobre Garantías Mobiliarias",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18356/9789210049818c003",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24875/ciru.24000154",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24875/ciru.24000154",
+            "title": "Análisis de vulnerabilidad ante peligros basado en el modelo de Kaiser en la evaluación de riesgos de sucesos y la gestión de emergencias en el quirófano de un hospital de China",
+            "publicationDate": "2025-06-18",
+            "workType": "journal-article",
+            "authors": [
+              "Jihong Li",
+              "Shuo Zhong"
+            ],
+            "source": "Cirugía y Cirujanos",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24875/ciru.24000154",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.165814",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.165814",
+            "title": "Interacción entre los helmintos parásitos y el sistema hemostático de sus hospedadores. La larva infectiva de Ascaris suum como modelo experimental",
+            "publicationDate": "2025-05-22",
+            "workType": "dissertation",
+            "authors": [
+              "Alicia Diosdado Martín"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.165814",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.39864",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.39864",
+            "title": "Modelo multidimensional de los factores que afectan la interacción entre marketing y ventas en el lanzamiento de nuevos productos en Latino América",
+            "publicationDate": "2017-03-30",
+            "workType": "dissertation",
+            "authors": [
+              "Teresa Cometto"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.39864",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La herramienta cubre 23 sistemas agroalimentarios mediante cadenas de impacto validadas por expertos.",
+        "searchedAt": "2026-12-16T23:56:31.748Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "error",
+            "message": "Europe PMC respondió HTTP 503"
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2952805635",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2952805635",
+            "doi": null,
+            "title": "Análisis estratégico de los sistemas agroalimentarios agroindustriales de carne caprina de las provincias de La Pampa y San Luis, Argentina",
+            "publicationDate": "2014-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Santiago Ferro Moreno"
+            ],
+            "source": "INTA Digital (Instituto Nacional de Tecnología Agropecuaria)",
+            "abstract": "Tesis (Doctorado en Ciencias Económicas. Mención en Ciencias Empresariales) -- Universidad Nacional de Córdoba. Facultad de Ciencias Económicas. Escuela de Graduados ; Argentina, 2014.",
+            "citedByCount": 5,
+            "url": "https://openalex.org/W2952805635",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2271288389",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2271288389",
+            "doi": null,
+            "title": "Fortalecimiento de la cadena de valor de tomate y chile verde dulce en El Salvador",
+            "publicationDate": "2016-01-01",
+            "workType": "other",
+            "authors": [
+              "Nahuel Oddone",
+              "Joaquín Salido Marcos",
+              "Jesús Santamaría",
+              "María Magdalena Reynoso"
+            ],
+            "source": "DIGITAL REPOSITORY Economic Commission for Latin America and the Caribbean (United Nations)",
+            "abstract": "Por el alto nivel de demanda y la baja participación de los productores salvadoreños, el mercado del tomate y el chile verde dulce ofrece numerosas oportunidades para su explotación en el país. La producción de estos cultivos es susceptible de gestar una mayor rentabilidad económica que los granos tradicionales, al tiempo que se abrirían ventanas de oportunidad para una diversificación productiva en beneficio de los estratos de la población rural más desfavorecida. En la actualidad, la demanda interna de tomate y chile verde dulce en El Salvador se cubre principalmente mediante la importación. Si se aumentara la productividad y la competitividad de los productores salvadoreños, además de crear oportunidades de desarrollo para el mundo rural, se brindarían espacios para revertir el déficit comercial del país en ambos cultivos.",
+            "citedByCount": 20,
+            "url": "https://openalex.org/W2271288389",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4387568080",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4387568080",
+            "doi": "https://doi.org/10.19083/tesis/667193",
+            "title": "La gestión de la cadena logística en la exportación de arilos de granada con subpartida nacional 0810.90.90.00 desde la Región Lima hacia Estados Unidos periodo 2017-2021",
+            "publicationDate": "2023-01-15",
+            "workType": "dissertation",
+            "authors": [
+              "Roxana Rosales Alva",
+              "Rita Zoraida Alfaro Sanchez"
+            ],
+            "source": "Universidad Peruana de Ciencias Aplicadas (UPC)",
+            "abstract": "En la presente investigación se tuvo el objetivo de comprender la gestión de la cadena logística en la exportación de arilos de granadas con subpartida nacional 0810.90.90.00 desde la región Lima con destino a Estados Unidos, durante el periodo 2017 – 2021. Los objetivos del estudio se desarrollaron en función de los aportes teóricos y metodológicos del estudio de Remondino y Zanin (2022) y los de Borate (2020). La investigación se desarrolló bajo el enfoque cualitativo y la teoría fundamentada, identificándose como población un total de 61 empresas agroexportadoras de arilos de granada registradas al 2021, en la ciudad de Lima. Los resultados mostraron que la gestión de la cadena logística ha tenido un aporte significativo en la exportación del mencionado producto, toda vez que las características productivas del sector agroalimentario del que se deriva la producción de arilos de granada sí han incidido de manera positiva, de la misma forma que las estrategias de optimización de la cadena de suministros, aunque no se observa una percepción igual de mayoritaria en términos de la modernización de la cadena logística.",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.19083/tesis/667193",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2595090292",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2595090292",
+            "doi": "https://doi.org/10.22430/24223182.264",
+            "title": "La gestión del conocimiento herramienta decisiva en la gestión de los recursos intangibles en una Industria Aeroespacial",
+            "publicationDate": "2016-01-30",
+            "workType": "article",
+            "authors": [
+              "Yolanda de la Torre Martínez",
+              "Norma Maricela Ramos-Salinas",
+              "Enrique González-Sosa"
+            ],
+            "source": "Revista CEA",
+            "abstract": "El presente artículo invita a los investigadores y los prácticos facultativos a interrogarse, cada vez más, sobre los pasos factibles para valorizar, perpetuar, trasladar y crear el conocimiento organizativo. Esta investigación, de tipo mixto descriptivo, fue concebida para revisar los diversos procesos de la gestión del conocimiento en una empresa de la industria aeroespacial, ubicada en la ciudad de Querétaro. Para ello fue realizado un análisis acerca de la eficiencia de sus estrategias en el proceso de la gestión del conocimiento, apoyada por las Tecnologías de Información y Comunicación (TIC). La revisión del fenómeno de la gestión y la conversión del conocimiento consistió en evaluar su incidencia en la industria. La evaluación fue llevada a cabo bajo un caso de estudio en la organización KA (empresa estudiada), apoyándose en encuestas a directivos y empleados en general. Los resultados permitieron identificar las funciones sustantivas y administrativas dentro de la espiral de creación de conocimiento organizacional, en una dimensión epistemológica de creación de conocimiento organizacional. Uno de los principales aciertos de esta investigación fue la identificación del proce",
+            "citedByCount": 10,
+            "url": "https://doi.org/10.22430/24223182.264",
+            "primaryField": "Decision Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7171757220",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7171757220",
+            "doi": null,
+            "title": "Integración RFID y Blockchain para mejorar la gestión del inventario en cadenas de suministro",
+            "publicationDate": "2025-09-01",
+            "workType": "dissertation",
+            "authors": [
+              "Mirelys Martínez Noa"
+            ],
+            "source": "El Repositorio Academico Digital de la UANL (Universidad Autónoma de Nuevo León)",
+            "abstract": "la revisión sistemática de literatura . . . . .",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7171757220",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "crossref:10.4060/cd7727es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4060/cd7727es",
+            "title": "El árbol de soluciones: detener la deforestación mediante la transformación de sistemas agroalimentarios sostenibles",
+            "publicationDate": "2026-02-19",
+            "workType": "edited-book",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4060/cd7727es",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.69592/978-84-1194-818-0-cap2",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.69592/978-84-1194-818-0-cap2",
+            "title": "LA SOSTENIBILIDAD DE LOS SISTEMAS AGROALIMENTARIOS",
+            "publicationDate": "2024-12-23",
+            "workType": "book-chapter",
+            "authors": [
+              "Fernando López Simón"
+            ],
+            "source": "La construcción de sistemas agroalimentarios sostenibles: propuestas desde el Derecho",
+            "abstract": "El actual modelo agroalimentario imperante —global, intensivo e industrial— no es sostenible y difícilmente podrá perdurar en el tiempo sin agotar los recursos naturales o dañar gravemente el medio ambiente, además de generar iniquidades. Es necesario un cambio en la producción, transformación, distribución y consumo de alimentos. Existen ya múltiples propuestas y alternativas para paliar las externalidades negativas generadas por el modelo mentado —los sistemas alimentarios locales, la agroecología, el cambio de hábitos alimenticios, el comercio justo, la incorporación de tecnologías agroalimentarias y la innovación, medias correctoras de las desigualdades entre los actores de la cadena, etc.— en la configuración de las cuales el Derecho está llamado a jugar un papel trascendental como instrumento de ordenación y ponderación de intereses. En los quince trabajos que integran esta obra, destacados expertos en Derecho, desde sus respectivas áreas de especialización, abordan los retos y las oportunidades que presenta la transición hacia sistemas agroalimentarios más sostenibles. El libro pretende ser una invitación a la reflexión. A través de este esfuerzo colectivo esperamos contribu",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.69592/978-84-1194-818-0-cap2",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31428/10317/10539",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31428/10317/10539",
+            "title": "Estrategias agroalimentarias como herramienta de diseño de los sistemas agroalimentarios locales",
+            "publicationDate": "2022-01-14",
+            "workType": "proceedings-article",
+            "authors": [
+              "Osorio Acosta Estefanía",
+              "Marqués Pérez Inmaculada",
+              "Segura Baldomero"
+            ],
+            "source": "XIII Congreso de Economía Agroalimentaria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31428/10317/10539",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4060/cc5060es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4060/cc5060es",
+            "title": "La situación de las mujeres en los sistemas agroalimentarios",
+            "publicationDate": "2023-04-13",
+            "workType": "report",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4060/cc5060es",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4060/cd9925es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4060/cd9925es",
+            "title": "Marco de la FAO para la transformación de los sistemas agroalimentarios urbanos",
+            "publicationDate": "2026-06-23",
+            "workType": "edited-book",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4060/cd9925es",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "efc5af5be02a87886435",
+    "slug": "diseno-y-arquitectura-de-la-herramienta-crisp-para-la-gestion-de-riesgos",
+    "title": "Diseño y arquitectura de la herramienta CRISP para la gestión de riesgos climáticos en sistemas agroalimentarios",
+    "excerpt": "Análisis del desarrollo de una plataforma web basada en cadenas de impacto para facilitar la toma de decisiones en la planificación del desarrollo.",
+    "category": "naturaleza",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-18T09:25:13.476Z",
+    "tags": [
+      "naturaleza",
+      "ciencia",
+      "futuro"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Contexto y problemática de la planificación climática",
+        "paragraphs": [
+          "La integración sistemática de los riesgos climáticos en la planificación del desarrollo constituye un desafío persistente debido a la escasez de bases de datos y herramientas accesibles. Según el estudio, los métodos actuales de evaluación de riesgos suelen ser excesivamente complejos, requieren una gran cantidad de recursos o carecen de un diseño adaptado a contextos sectoriales específicos. Esta situación dificulta que los profesionales puedan aplicar consideraciones climáticas de manera efectiva en las etapas tempranas de diseño de proyectos."
+        ]
+      },
+      {
+        "heading": "Arquitectura funcional del modelo CRISP",
+        "paragraphs": [
+          "La herramienta CRISP se fundamenta en un marco modular de 'Cadenas de Impacto' que permite visualizar la interacción entre peligros climáticos, factores de exposición y elementos de vulnerabilidad. Este modelo busca representar cómo estos componentes derivan en impactos en cascada y cómo pueden ser mitigados mediante diversas opciones de adaptación. La plataforma es web, interactiva y transparente, habiendo sido diseñada con un enfoque en la usabilidad para facilitar la gestión de riesgos en diversos entornos."
+        ]
+      },
+      {
+        "heading": "Alcance y limitaciones del procesamiento de datos",
+        "paragraphs": [
+          "Es importante precisar que CRISP no tiene como función la generación de nuevos datos primarios. Su propósito técnico es la curación y organización de información ya existente para hacerla estructurada y accesible. El sistema integra cadenas de impacto validadas por expertos que cubren un total de 23 sistemas agroalimentarios distintos. Por tanto, su utilidad reside en la estructuración del conocimiento previo y no en la producción de evidencia científica original o nuevos registros climáticos."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "CRISP se propone como un soporte para la toma de decisiones mediante la organización de conocimiento validado en 23 sistemas agroalimentarios. Su eficacia depende de la calidad de la información preexistente que cura, limitándose a la estructuración de cadenas de impacto y no a la creación de nuevos datos científicos."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "From impact chains to decision-support: Designing CRISP, a climate risk planning tool for agri-food systems",
+        "url": "https://journals.plos.org/climate/article?id=10.1371%2Fjournal.pclm.0000898"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

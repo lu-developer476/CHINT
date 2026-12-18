@@ -1,0 +1,687 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "ca540c9cb6133475d3bc",
+  "createdAt": "2026-12-18T09:24:10.976Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-neuro",
+    "name": "arXiv — Neuroscience",
+    "url": "https://arxiv.org/abs/2612.27287",
+    "publishedAt": "2026-12-18T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio analiza el modelo de Diniz Behn-Booth (DBB), un sistema de ecuaciones diferenciales que describe las interacciones neuronales que regulan el estado de vigilia, el sueño NREMS y el sueño REMS. Mientras que análisis previos basados en dos escalas de tiempo ofrecían visiones parciales, esta investigación propone un enfoque de tres escalas de tiempo. Este nuevo marco permite explicar tres aspectos críticos: por qué ocurre el ciclo NREMS-REMS bajo ciertos parámetros, qué determina la estructura de estos ciclos en una sola noche (inicio y fin de cada fase REMS) y la relación entre el ciclo y los mapas de inicio del sueño. El estudio revela una estructura geométrica adicional que organiza la dinámica del sueño.",
+    "research_questions": [
+      "¿Cómo explica el enfoque de tres escalas de tiempo la transición entre NREMS y REMS en el modelo DBB?",
+      "¿Qué determina la estructura de los ciclos de sueño (inicio y terminación de fases REMS) en una sola noche según este modelo?",
+      "¿Cuál es la relación entre la dinámica de los ciclos NREMS-REMS y las características de los mapas de inicio del sueño?"
+    ],
+    "claims_to_verify": [
+      "El análisis de tres escalas de tiempo explica por qué el ciclo NREMS-REMS ocurre solo con ciertos parámetros.",
+      "La estructura geométrica adicional identificada organiza la dinámica de los ciclos de sueño.",
+      "El modelo de tres escalas de tiempo permite determinar la iniciación y terminación de cada fase REMS.",
+      "Existe una relación explicable entre el ciclo NREMS-REMS y las características de los mapas de inicio del sueño."
+    ],
+    "limitations": [
+      "El estudio se basa en un modelo matemático (DBB) y no en datos experimentales directos de sujetos humanos.",
+      "El resumen del abstract está incompleto al final de la descripción de fenómenos complejos.",
+      "No se detallan los parámetros específicos que activan o desactivan el ciclo en el texto proporcionado."
+    ],
+    "suggested_angle": "Un análisis técnico sobre cómo el cambio de un modelo de dos escalas a uno de tres escalas de tiempo resuelve lagunas fundamentales en la comprensión matemática de los ciclos de sueño.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-18T09:20:50.632Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "El análisis de tres escalas de tiempo explica por qué el ciclo NREMS-REMS ocurre solo con ciertos parámetros.",
+        "searchedAt": "2026-12-18T09:20:21.826Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "error",
+            "message": "Europe PMC respondió HTTP 503"
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1685681017",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1685681017",
+            "doi": null,
+            "title": "Análisis de los efectos de la nocturnidad laboral permanente y de la rotación de turnos en el bienestar, la satisfacción familiar y el rendimiento perceptivo-visual de los trabajadores",
+            "publicationDate": "2004-07-13",
+            "workType": "dissertation",
+            "authors": [
+              "Juan Manuel Sánchez González"
+            ],
+            "source": "Biblioteca Digital de les Illes Balears (Universitat de les Illes Balears)",
+            "abstract": "En este estudio se analizan los efectos de la nocturnidad laboral permanente y de la rotación de turnos en el bienestar personal, material, laboral y sexual-afectivo, en la satisfacción familiar y en el rendimiento perceptivo-visual de los trabajadores. Se estudian las relaciones existentes entre el dominio familiar y el laboral, y también la incidencia de los problemas médicos, el salario, consumo de medicamentos, conductas de salud, tipología circadiana, duración de la jornada laboral, realización de actividades deportivas, duración total del sueño y de la siesta, número de hijos a cargo, gestión del tiempo personal y familiar, consumo de sustancias adictivas y realización en pareja de las de tareas domésticas, entre otras variables. En total han participado 197 trabajadores voluntarios (policías, vigilantes privados, enfermeros, personal de servicios sociales y maestros) de los turnos diurno, nocturno y rotativo. Se ha utilizado la Escala de Bienestar Psicológico (Sánchez-Cánovas, 1998), la Escala de Satisfacción Familiar por Adjetivos (Barraca y López-Yarto, 1997), la Escala Compuesta de tipología circadiana (Smith, 1989), el Test de Formas Idénticas (Thurstone, 1986), y un cue",
+            "citedByCount": 19,
+            "url": "https://openalex.org/W1685681017",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2609248930",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2609248930",
+            "doi": null,
+            "title": "Análisis del efecto de la modulación de conductancias sub-umbrales sobre la excitabilidad de neuronas talamocorticales mediante el uso de dynamic clamp.",
+            "publicationDate": "2016-12-12",
+            "workType": "dissertation",
+            "authors": [
+              "Javier Omar Portillo"
+            ],
+            "source": "RICABIB - Repositorio Institucional del Centro Atómico Bariloche",
+            "abstract": "El comportamiento oscilatorio de neuronas talamocorticales normalmente esta asociado al procesamiento sensorial y cognitivo. En casos patológicos, este tipo de comportamiento también puede estar asociado a, por ejemplo, distintos tipos de crisis epilépticas. Trabajos previos de nuestro laboratorio realizaron predicciones acerca de la influencia de distintas corrientes de bajo umbral sobre la propensión a oscilar de las neuronas talamocorticales. Se demostró que pequeños cambios en los parámetros que modelan distintas corrientes, podrían empujar al sistema oscilatorio talamocortical fuera del rango fisiológico y hacia el tipo de oscilaciones patológicas que se observan en estos tipos de epilepsia. Este trabajo tuvo como objetivo el estudio experimental de dichas predicciones. Para ello realizamos experimentos en neuronas talamocorticales de ratón. En particular demostramos la importancia de la corriente rectificadora de entrada de potasio I_Kir y la corriente de bajo umbral de calcio I_T en la generación de disparos en ráfaga, que es el modo de disparo asociado a sueño NREM y también a episodios de epilepsia de ausencia. Además se exploro el papel de las conductancias subumbrales so",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2609248930",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2886783166",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2886783166",
+            "doi": null,
+            "title": "La calidad de sueño y el desempeño del aprendizaje de los estudiantes del primer ciclo de la Facultad de Ingeniería y Arquitectura de la Universidad de San Martín de Porres.",
+            "publicationDate": "2017-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Gian Carlo Scarpati Gálvez"
+            ],
+            "source": "Universidad Nacional de Educación Enrique Guzmán y Valle",
+            "abstract": "Los trastornos relacionados a la calidad de sueño constituyen uno de los problemas de salud más relevantes en las sociedades occidentales, y en particular en jóvenes universitarios, en buena parte debido a la adaptación al rigor de la carga académica a la que afrontan especialmente en los primeros ciclos de las carreras de Ingeniería, además de la sobreestimulación producida por el uso de computadores, teléfonos inteligentes, etcétera. Una buena calidad de sueño no solo se relaciona directamente con una buena salud, sino que además es un elemento propiciador de un buen desempeño del estudiante universitario, permitiéndole un adecuado nivel de atención para realizar diferentes tareas. Ello hace que sea fundamental estudiar la incidencia de la mala calidad de sueño en poblaciones de estudiantes universitarios.",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2886783166",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7219196941",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7219196941",
+            "doi": null,
+            "title": "Una revisión sistematizada sobre el papel de la enfermera en el cuidado del paciente con insomnio tratado con benzodiacepinas",
+            "publicationDate": "2026-01-06",
+            "workType": "dissertation",
+            "authors": [
+              "Belén Alacreu Sáez"
+            ],
+            "source": "Rovira & Virgili repository",
+            "abstract": "L'insomni és el trastorn del son més prevalent en la població espanyola, afectant el 43,4% amb algun símptoma. A pesar que la Teràpia Cognitiu-Conductual per a l'insomni (TCC-i) és el tractament de primera línia recomanat, Espanya se situa com un dels països europeus amb major consum de benzodiazepines. Davant aquesta realitat, el paper de la infermera es converteix en una figura clau en l'abordatge integral del pacient insomne. Objectiu general: Identificar el paper de la infermera en la cura del pacient amb insomni en tractament amb benzodiazepines. Metodologia: S'ha realitzat una revisió sistematitzada a través de les bases de dades PubMed, Scopus i Dialnet dels estudis publicats entre 2015 i 2025. Resultats: S'han inclòs un total de 10 articles que analitzen les intervencions de les infermeres en l'abordatge de l'insomni i les seves percepcions en el suport a la desprescripció de benzodiazepines. Conclusions: Els professionals d'infermeria se situen com a figures estratègiques capaces de transformar el model d'atenció actual al pacient amb insomni des de l'enfocament farmacològic a l'enfocament integral centrat en el pacient. La TCC-i destaca com la intervenció no farmacològica",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7219196941",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7163678120",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7163678120",
+            "doi": "https://doi.org/10.5281/zenodo.20549808",
+            "title": "El colapso informacional de la conciencia",
+            "publicationDate": "2026-06-05",
+            "workType": "preprint",
+            "authors": [
+              "Cesar Arturo Del Angel Alvino"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "Este ensayo propone y desarrolla la hipótesis de que la conciencia emerge como colapso informacional dentro de un campo neural autoorganizado: una transición de fase en la que la actividad distribuida del sistema nervioso converge en un estado global coherente, irreducible y auto-referencial. Se articula el argumento en cuatro ejes complementarios. Primero, las bases neurobiológicas que anclan la hipótesis en datos empíricos: correlatos neurales, oscilaciones gamma, conectividad tálamo-cortical y el Índice de Complejidad Perturbacional (PCI). Segundo, el mapa de teorías formales ---IIT, GNWT, principio de energía libre, teorías de orden superior--- con sus predicciones específicas y tensiones mutuas. Tercero, una sección técnica que evalúa con rigor la correspondencia matemática entre redes neuronales de anchura infinita, procesos gaussianos y campos cuánticos libres: se sostiene que dicha correspondencia es un isomorfismo formal legítimo y analíticamente fértil, sin que ello implique que el cerebro sea un sistema cuántico. Cuarto, la reformulación del colapso informacional en términos de sistemas complejos clásicos, la emergencia de la identidad como cierre auto-referencial y la j",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.20549808",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv1m0kh29.7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv1m0kh29.7",
+            "title": "Qué es el análisis de ciclo de vida",
+            "publicationDate": "2019-10-04",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Guía para el análisis de ciclo de vida en el sector industrial de impresión y litografía. El caso de Legis S. A.",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.2307/j.ctv1m0kh29.7",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.c247ds57v",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.c247ds57v",
+            "title": "Escalas de tiempo en la dinámica estocástica transitoria. Modelos inestables con parámetros de control dependientes del tiempo",
+            "publicationDate": "2024-07-04",
+            "workType": "dissertation",
+            "authors": [
+              "Pedro Orea"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.c247ds57v",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.11144/javeriana.10554.15298",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.11144/javeriana.10554.15298",
+            "title": "¿De qué reconocimiento hablamos en Colombia? puede que seamos reconocidos por lo que no somos, pero no podemos reconocernos con lo que no sentimos el hacer político de la mujer transexual femenina inscrito sobre el registro civil de nacimiento : tres estudios comprendidos en el período de tiempo marzo - diciembre de 2012, en Bogotá, Colombia, análi",
+            "publicationDate": "2022-07-25",
+            "workType": "dissertation",
+            "authors": [
+              "Federico Mejía Álvarez Gallón López"
+            ],
+            "source": null,
+            "abstract": "El hacer político es una forma de lograr el reconocimiento de la ciudadanía plena de la mujer transexual femenina en Colombia. En este sentido el alcance de la presente tesis pivota sobre el conflicto auténtico por el reconocimiento legal/formal que una mujer transexual femenina logra sobre su identidad substancial por medio del proceso de agenciamiento político. Ese logro siendo individual es producto de un hacer político de la agente/cuerpo transexual femenina que obtiene su derecho civil y constitucional a ser reconocida legítimamente como mujer en Colombia vía alteración del registro civil de nacimiento y con ello la subjetividad además de ser legalmente reconocida es políticamente legitimada.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.11144/javeriana.10554.15298",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv1m0kh29.5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv1m0kh29.5",
+            "title": "Por qué una guía de ACV en el sector industrial de impresión y litografía",
+            "publicationDate": "2019-10-04",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Guía para el análisis de ciclo de vida en el sector industrial de impresión y litografía. El caso de Legis S. A.",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv1m0kh29.5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4995/caa.2011.860",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/caa.2011.860",
+            "title": "La paradoja del tiempo en animación. Si lo inanimado también experimenta el tiempo real, ¿por qué parece vivo por un momento?",
+            "publicationDate": "2011-07-25",
+            "workType": "journal-article",
+            "authors": [
+              "Andy Joule"
+            ],
+            "source": "Con A de animación",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.4995/caa.2011.860",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La estructura geométrica adicional identificada organiza la dinámica de los ciclos de sueño.",
+        "searchedAt": "2026-12-18T09:20:31.278Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "error",
+            "message": "Europe PMC respondió HTTP 503"
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W118918889",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W118918889",
+            "doi": "https://doi.org/10.4995/thesis/10251/136194",
+            "title": "Aplicación de la teoría de los sistemas complejos y la autoorganización al estudio de la distribución del tamaño de las empresas",
+            "publicationDate": "2007-01-31",
+            "workType": "dissertation",
+            "authors": [
+              "Alicia Llorca Ponce"
+            ],
+            "source": "RiuNet (Universitat Politècnica de València)",
+            "abstract": "[EN] The research work presented below tries to advance the explanation of an empirically contrasted phenomenon: the assymetric behaviour of the distribution of the size of companies. Empirical evidence in this regard has shown that, in most cases, economies are supplied by companies of all sizes. The assymetric behaviour of the distribution indicates us that markets are generally made up of very few large-size companies next to a high number of small-size companies. This behaviour, far from being an exclusive characteristic of the distribution of the size of companies, is present in other phenomena not only economic – for instance, the distribution of a population’s income or the localisation of activities in space – but also belonging to other very different fields. In 1949, linguistic George Kingley Zipf published a work in which he talked about various phenomena, distributed in an assymetric way, where you could see a mathematic relation between the size of an event and the frequency of its appearance. This relation, today known as Zipf’s law, indicates us that the appearance frequency of a certain event inversely depends on its size or intensity. Applied to the distribution of",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4995/thesis/10251/136194",
+            "primaryField": "Economics, Econometrics and Finance"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7155939921",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7155939921",
+            "doi": "https://doi.org/10.5281/zenodo.19806760",
+            "title": "Fundamentación Adélica de la Constante de Estructura Fina y la Masa del Electrón: Un Operador Espectral para el Programa de Hilbert-Pólya.",
+            "publicationDate": "2026-04-27",
+            "workType": "article",
+            "authors": [
+              "José Manuel Mota Burruezo"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "Fundamentación Adélica de la Constante de Estructura Fina y la Masa del Electrón: Un Operador Espectral para el Programa de Hilbert-Pólya. Este trabajo presenta una derivación de las constantes fundamentales de la física ($\\alpha$ y $m_e$) a partir de un operador de Dirac definido sobre el espacio de ideles. Al tratar el vacío cuántico como una membrana de Riemann (Manta adélica), demostramos que los ceros no triviales de la función $\\zeta$ emergen como autovalores de un sistema de fase cuya frecuencia fundamental es $141.7001$ Hz. Se postula la existencia de un residuo de coherencia ultra-lenta (Firma B: $0.00052$ Hz) como prueba experimental de la sintonía biológica con la métrica de los números primos. José Manuel Mota Burruezo · JMMB Ψ✧∴ Instituto de Conciencia φuántica (ICQ) · 2025",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.19806760",
+            "primaryField": "Physics and Astronomy"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7168810154",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7168810154",
+            "doi": "https://doi.org/10.82992/intellectum/handle.10818.6685",
+            "title": "Desarrollo del concepto de número a partir de la resolución de problemas verbales de estructura aditiva en estudiantes de grado primero",
+            "publicationDate": "2016-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Edna Margarita Martínez Ramírez",
+              "Yeimy Eliana Quiroga Verano"
+            ],
+            "source": "Intellectum (Universidad de La Sabana)",
+            "abstract": "En los colegios distritales Gabriel García Márquez y Alfonso López Pumarejo se implementó una unidad didáctica planeada desde el ciclo de análisis didáctico de Gómez (2007) con la cual se contribuyó al desarrollo del concepto de número en estudiantes de grado primero. Esta propuesta se diseñó a partir de las dificultades encontradas en los estudiantes en relación a las técnicas para contar (Baroody, 1997) y los niveles de la secuencia numérica (Castro, 1995), procesos básicos e indispensables en la etapa infantil. La resolución de problemas se utilizó para diseñar las acciones didácticas que configuran el trabajo desarrollado en el aula, en este estudio se aplicaron los problemas verbales de estructura aditiva PVEA categoría cambio. La investigación desarrollada está enmarcada en el enfoque cualitativo, porque pretende interpretar las acciones que los estudiantes realizan al momento de contar durante la resolución de los PVEA categoría cambio; su alcance es de tipo interpretativo y está guiada por el enfoque de investigación acción. Los resultados obtenidos se relacionan con las habilidades adquiridas por los estudiantes para hallar la solución a situaciones problema planteadas en ",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.82992/intellectum/handle.10818.6685",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7247356629",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7247356629",
+            "doi": null,
+            "title": "Filosofia de la complejidad",
+            "publicationDate": "2018-01-01",
+            "workType": "book",
+            "authors": [
+              "Annamaria Anselmo",
+              "Giuseppe Rocco Gembillo"
+            ],
+            "source": "IRIS - University of Messina",
+            "abstract": "En este trabajo los autores han elaborado una Filosofía de la complejidad a partir de los aportes científicos y filosóficos que han permitido el pasaje de una concepción reduccionista a un punto de vista sistémico y complejo de la realidad. Los autores desarrollan un pensamiento que reconoce la historicidad, la organicidad y el pluralismo, al tiempo que promueve la libertad de pensamiento y de acción. La \"Filosofía de la complejidad\" abona una nueva simbiosis entre el hombre y la naturaleza y crea un nuevo vínculo entre la ciencia y la historia.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7247356629",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7225541749",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7225541749",
+            "doi": null,
+            "title": "La educación virtual durante la pandemia por Covid-19 y su relación con los conocimientos matemáticos de los alumnos de nivelación de la Carrera de Pedagogía de la Ciencias Experimentales Matemática y Física en el periodo 2022",
+            "publicationDate": "2022-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Stalin Gabriel Salguero Gualpa"
+            ],
+            "source": "Repositorio Digital de la Universidad Central del Ecuador",
+            "abstract": "La presente investigación, titulada La educación virtual durante la pandemia por Covid 19 y su relación con los conocimientos matemáticos tiene como objetivo examina el desarrollo de los ambientes tecnológicos mediante la elaboración de una etnografía virtual, articulada desde la filosofía, la tecnología, la comunicación y la pedagogía bajo la concordancia de las variables: educación virtual y conocimientos matemáticos. En este sentido, el estudio al tiempo que analiza cómo se ha manejado la relación entre la educación superior y la aplicación de las nuevas tecnologías, remitentes a la educación virtual desarrollada en tiempos de crisis social por la pandemia del Covid-19, averigua también cómo afectó la modalidad virtual de aprendizaje en los conocimientos matemáticos de los estudiantes de nivelación. La metodología se centra en encuestas realizadas a un grupo de estudiantes, misma que dará los resultados pertinentes a sus necesidades académicas para desarrollar la propuesta planteada en el presente estudio",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7225541749",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv233nvw.8",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv233nvw.8",
+            "title": "LA ESTRUCTURA DE LOS CICLOS",
+            "publicationDate": "1988-01-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Tiempo cíclico y eras del mundo en la India",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.2307/j.ctv233nvw.8",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.6018/azufre.274031",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.6018/azufre.274031",
+            "title": "La estructura geométrica de los grados en el universo de los estados espirituales",
+            "publicationDate": "1970-01-01",
+            "workType": "journal-article",
+            "authors": [
+              "Eric Winkel"
+            ],
+            "source": "El Azufre Rojo",
+            "abstract": "La obra al-Futūḥāt al-makkīya (“Las iluminaciones de La Meca”), las revelaciones que Ibn al-ʿArabī recibe y desarrolla en La Meca, es una de las mayores obras de la civilización occidental. Compuesta por unas diez mil páginas, su tamaño ha supuesto por sí solo un obstáculo para el público. La primera edición crítica completa se publicó en 2010 y una segunda edición de El Cairo en 20131. Las traducciones únicamente han abarcado alrededor del uno o dos por ciento del total de la obra. Como traductor, he estado trabajando desde 2002 en la primera traducción completa de al-Futūḥāt al-makkīya, cuya edición ya ha comenzado.Aun siendo considerado uno de los textos más oscuros y densos sobre el islam y el mundo espiritual, al-Futūḥāt al-makkīya se escribió para ser comprendido, e Ibn al-ʿArabī alienta constantemente al público a aprender y comprenderlo, y lo que es aún más importante, a comprobar por uno mismo (el término que utiliza es taḥqīq, de la raíz de ḥaqq, la verdad). No se trata, en absoluto, de un trabajo puramente intelectual, y su comprensión no se consigue solo a través del pensamiento y del análisis. Ibn al-ʿArabī deja muy claro que todo lo que transmite ya ha sido probado, y",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.6018/azufre.274031",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uama.6743.9466",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uama.6743.9466",
+            "title": "Evaluación de la respuesta estructural considerando la incertidumbre en los parámetros del suelo en los efectos de interacción dinámica suelo estructura",
+            "publicationDate": "2023-03-07",
+            "workType": "dissertation",
+            "authors": [
+              "Sergio Rodríguez Magaña"
+            ],
+            "source": null,
+            "abstract": "Expressions to estimate the magnitude of the interval in which the change in the design spectrum ordinate fluctuate are proposed, considering the effects of inertial interaction due to the uncertainty in the dynamic properties of soil. These properties are obtained from cone penetration test (CPT) and geophysical test for the clays of the Valley of Mexico, with soil periods between 1.64 and 1.9 seconds. The influence of the variability on the dynamic properties of the site, necessary for the application of the Complementary Technical Standards of Mexico City for seismic design (NTC-DS, 2020), is assessed. The properties that have the greatest influence on the interaction factor are characterized by means of probability plots. These expressions are proposed to consider the uncertainty in the shear wave velocity (Vs) and are a function of the slenderness (He/Rh), soil layer thickness (Hs/Rh) and depth foundation (D/Rh) ratios, these take into account the branch of the design spectrum in which reinforced concrete, and steel structural systems are found, considering fixed-base.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uama.6743.9466",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.69609",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.69609",
+            "title": "Efectos e interacciones del clima, la estructura y la gestión sobre el crecimiento de los árboles y la dinámica de especies en ecosistemas forestales",
+            "publicationDate": "2022-02-17",
+            "workType": "dissertation",
+            "authors": [
+              "Álvaro Rubio Cuadrado"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.69609",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35537/10915/46809",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/46809",
+            "title": "Dinámica productiva agrícola: la estructura y funcionamiento de los sistemas de producción de los agricultores de las parroquias del noroccidente del cantón Loja, Ecuador",
+            "publicationDate": "2019-09-02",
+            "workType": "dissertation",
+            "authors": [
+              "Ruth Ximena Aguinsaca Caraguay"
+            ],
+            "source": null,
+            "abstract": "La tesis intenta explicar la diversidad de estrategias productivas que se registran en el territorio, desde un enfoque holístico integral que combina aspectos estructurales, funcionales y dinámicos. Es decir se describe las lógicas adoptadas por las familias productoras, para lo cual se planteó la siguiente hipótesis: “La cantidad de factores de producción, tierra, agua, mano de obra y el crédito, permiten diferenciar la lógica productiva. Dicha lógica está explicada por el valor de la producción como variable de resultado”. Los objetivos fueron: - Analizar la estructura y el funcionamiento de los sistemas de producción agrícola del noroccidente del cantón Loja, haciendo hincapié en la lógica productiva y los factores de producción, como aporte para el desarrollo agropecuario. - Caracterizar la estructura de la producción agrícola del noroccidente del cantón Loja. - Describir y analizar el funcionamiento de las lógicas de producción agrícola identificadas, de modo que aporten para el diseño de procesos de intervención para el desarrollo de las comunidades involucradas en el estudio. - Estimar una función de producción explicativa de la estructura agrícola a partir de las lógicas de",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/46809",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El modelo de tres escalas de tiempo permite determinar la iniciación y terminación de cada fase REMS.",
+        "searchedAt": "2026-12-18T09:20:40.301Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "error",
+            "message": "Europe PMC respondió HTTP 503"
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4288035306",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4288035306",
+            "doi": "https://doi.org/10.11144/javeriana.10554.2549",
+            "title": "Análisis de los aportes de la implementación de técnicas de gestión de cambios en comparación a procedimientos tradicionales, implementando la metodología Configuration Management a la obra de edificación BIOTERIO",
+            "publicationDate": "2020-04-16",
+            "workType": "dissertation",
+            "authors": [
+              "Karen Patricia Villeras Espitia",
+              "John Jairo Bonilla Arias"
+            ],
+            "source": "Repositorio Institucional (Pontificia Universidad Javeriana)",
+            "abstract": "Los proyectos de construcción en Colombia presentan incrementos relacionados con el tiempo y los costos, debido a que los procesos de gestión para el control de cambios no se han constituido como una práctica en la industria de la construcción. Los cambios son inevitables en el ciclo de vida de los proyectos y con el fin de minimizarlos es imprescindible implementar técnicas de gestión de cambios; en consecuencia, este estudio analiza los aportes de la implementación de técnicas de gestión de cambios en comparación a procedimientos tradicionales, implementando para ello la metodología Configuration Management a la obra de edificación Bioterio que se construye en la Pontificia Universidad Javeriana (entre el edificio Jesús Emilio Ramírez S.J. y el edificio de la Comunidad Jesuita en Bogotá D.C), consta de dos pisos y un sótano para un área total de 1625 m2. En consecuencia hemos realizado una investigación sobre los procedimientos y procesos con los que cuenta la oficina de construcciones de la Pontificia Universidad Javeriana, identificando la aplicación y el seguimiento de los instrumentos de control que utilizan tradicionalmente en la ejecución de seis de sus proyectos tales como",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.11144/javeriana.10554.2549",
+            "primaryField": "Decision Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1504910438",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1504910438",
+            "doi": null,
+            "title": "Estudio de la pirólisis de residuos plásticos de polietileno y neumáticos usados",
+            "publicationDate": "1996-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Juan Antonio Conesa"
+            ],
+            "source": "RUA, Repositorio Institucional de la Universidad de Alicante (Universidad de Alicante)",
+            "abstract": "Se estudia la pirolisis de dos tipos de polietileno, de diferente grado de ramificacion, y de neumaticos usados. Se realizaron experimentos de pirolisis de polietileno en termobalanza, a velocidades de calefaccion moderada y a temperatura constante. El polietileno se descompone por medio de un esquema de tres reacciones en el que la superficie del material y la masa inicial influyen en la velocidad de descomposicion. Se han analizado los productos resultantes de la pirolisis de los dos polietilenos y de neumaticos usados en un reactor de lecho fluidizado en discontinuo: Metano, eteno, etano, propano, propileno, acetileno, butano, butileno, pentano, 1,3-butadieno, benceno, tolueno, estireno, xilenos, hidrogeno, CO, CO2, sulfuro de hidrogeno, obteniendose rendimientos de gas total cercanos al 100% (en peso) a 800 C para los polietilenos y del 37% para los neumaticos. El polietileno mas ramificado produce mas benceno. La pirolisis de polietileno se ha extendido a operacion en continuo (alimentacion 0.5 a 10 g/min), obteniendose rendimientos parecidos a los obtenidos en discontinuo. La temperatura a la que se descompone el polietileno depende del caudal de alimentacion y es menor que l",
+            "citedByCount": 7,
+            "url": "https://openalex.org/W1504910438",
+            "primaryField": "Energy"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7225489288",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7225489288",
+            "doi": null,
+            "title": "Diseño de un sistema de gestión para el área de prevención de lavado de activos de la Cooperativa de Ahorro y Crédito San Antonio Ltda. - Imbabura en la ciudad de Ibarra",
+            "publicationDate": "2015-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Nataly Elizabeth Galindo Larrea"
+            ],
+            "source": "Repositorio Digital de la Universidad Central del Ecuador",
+            "abstract": "La Cooperativa de Ahorro y Crédito “SAN ANTONIO” LTDA. – IMBABURA, es una institución financiera dedicada a la captación y colocación de dinero, creada con la finalidad de estimular y fomentar el ahorro a fin de mejorar la calidad de vida y la prestación oportuna de crédito para sus socios. Se constituyó jurídicamente mediante Acuerdo Ministerial No. 1596 del 24 de Abril de 1961 e inscrita en el Registro General de Cooperativas con el número de Orden 613 de la misma fecha. La Cooperativa de Ahorro y Crédito “SAN ANTONIO” LTDA. – IMBABURA, está sometida a la aplicación de normas nacionales e internacionales de prevención y control de lavado de activos, así como requerimientos regulatorios emitidos por los organismos de control de las Cooperativas de Ahorro y Crédito, la misma se encuentra bajo control directo de la Superintendencia de Economía Popular Solidaria de Ecuador. En el desarrollo del presente trabajo de investigación se espera proporcionar a la Unidad de Cumplimiento un Sistema de Prevención de Lavado de Activos basado en controles que permitan evitar que la Cooperativa sea utilizada como un medio para lavar activos y financiar delitos relacionados con el terrorismo.",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W7225489288",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W17098547",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W17098547",
+            "doi": null,
+            "title": "Utilidad de los potenciales evocados y niveles de serotonina plaquetar en la comprensión de los mecanismos fisiopatológicos de la fibromialgia.",
+            "publicationDate": "2005-05-19",
+            "workType": "dissertation",
+            "authors": [
+              "Inmaculada Máñez Añón"
+            ],
+            "source": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+            "abstract": "La Fibromialgia (FM) es un reumatismo no articular caracterizado por dolor difuso músculo-esquelético de carácter crónico. Su etiología es desconocida. En la actualidad hay evidencias de alteraciones en la neuromodulación del dolor y asociación de trastornos psicopatológicos a la misma. Objetivos:  Tipificar la alteración de la neuromodulación mediante la utilización de una técnica neurofisiológica: dependencia del estímulo (DIE) en Potenciales Evocados Auditivos (PEA).  Determinar el patrón bioquímico de la serotonina plaquetar.  Valorar la importancia de trastornos depresivos y del sueño en la evolución del proceso y su relación con la gravedad.  Evaluar la posible utilidad de instrumentos que valoran las dimensiones de la personalidad desde su substrato biológico (TPQ). Material y Métodos Estudio Caso-Control en 31 pacientes diagnosticados de FM según los criterios de la Academia Americana de Reumatologia y 29 controles, pareados por edad y sexo, en los que se descartó la presencia de enfermedad. Se realizó: 1) Valoración clínica del proceso de Fibromialgia. 2) Valores de Serotonina hemáticos 3) Estudio de PEA en series de intensidad creciente 4) Valoración Psicológica: a) I",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W17098547",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7155276099",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7155276099",
+            "doi": null,
+            "title": "La junta de resolución de disputas como alternativa de solución de controversias en contratos de obras en entidades públicas de la región Tacna, 2024",
+            "publicationDate": "2025-10-16",
+            "workType": "dissertation",
+            "authors": [
+              "Lizy Núñez Del Prado Vargas"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "La investigación consideró como objetivo general, determinar cuál es la relación entre la junta de resolución de disputas con respecto a la solución de controversias en contratos de obras en las entidades públicas en la región Tacna, 2024, para lo cual contó con una metodología de tipo básica, con un alcance correlacional y enfoque cuantitativo, asimismo planteó un diseño no experimental con corte transversal, considerando la cantidad poblacional de 3 684 sujetos de estudio y una muestra integrada por 348 abogados debidamente registrados y habilitados en el Ilustre Colegio de Abogados de Tacna, a quienes se aplicó la técnica de la encuesta con dos cuestionarios como instrumentos. Dando como resultado una significancia entre las variables de estudio de 0,000 y un valor Rho de Spearman de 0,906; asimismo que los encuestados perciben que la JRD se efectúa de manera regular en un 64,4% y que se soluciona controversias en contratos de obra de manera regular en un 59,2%. Concluyendo que la junta de resolución de disputas se relaciona de manera positiva muy alta con la resolución de controversias en contratos de obras en las entidades públicas de la región Tacna sobre todo respecto a las ",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7155276099",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.24275/uami.tt44pn722",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.tt44pn722",
+            "title": "Métodos para determinar el orden de un modelo autoregresivo y de promedios móviles para series de tiempo",
+            "publicationDate": "2026-05-21",
+            "workType": "dissertation",
+            "authors": [
+              "Alejandro Islas Camargo"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.tt44pn722",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15381/pes.v19i1.12514",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15381/pes.v19i1.12514",
+            "title": "Un caso de la modelización de series de tiempo bivariada para determinar el orden de los hiperparámetros en el modelo estructural",
+            "publicationDate": "2016-09-30",
+            "workType": "journal-article",
+            "authors": [
+              "Rosa Medina",
+              "Ana Cárdenas"
+            ],
+            "source": "Pesquimat",
+            "abstract": "Se busca formular modelos que expliquen la captura - desembarque de anchoveta en función de periodos fríos y cálidos en el mar peruano frente a las costas del Callao. Se realiza un estudio estadístico de las características de la temperatura superficial del mar específicamente con las componentes observables y no observables de ésta, que pueden estar asociadas con los eventos conocidos como “El Niño” y “La Niña”. Se desarrolla modelos estructurales para estimar, con ayuda del filtro de Kalman, el comportamiento de la captura desembarque de anchoveta en función de la temperatura superficial del mar. Se formula un modelo estructural mediante la metodología espacio-estado que incorpora los conceptos de series de tiempo bivariadas por enfoque espectral.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15381/pes.v19i1.12514",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.2041",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.2041",
+            "title": "Caracterización numérica de la turbulencia en el estela de una aeroturbina mediante un modelo de simulación de grandes escalas",
+            "publicationDate": "2022-10-10",
+            "workType": "dissertation",
+            "authors": [
+              "Ángel Jiménez Alvaro"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.2041",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uama.7021.11188",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uama.7021.11188",
+            "title": "El otro tiempo infinito de la dicha: la concepción temporal en tres cuentos y tres obras de teatro de Elena Garro",
+            "publicationDate": "2025-02-14",
+            "workType": "dissertation",
+            "authors": [
+              "Carla Alejandra González de Pedro"
+            ],
+            "source": null,
+            "abstract": "La presente tesis estudia el manejo temporal en seis obras de Elena Garro, entre las que encontramos tres cuentos: El día que fuimos perros, La culpa es de los tlaxcaltecas y Perfecto Luna; así como tres obras de teatro: La señora en su balcón, Un hogar sólido y Los perros. Para acercarnos al manejo temporal en la obra de Garro, se realiza un análisis hermeneútico simbólico, método planteado por Paul Ricoeur (2003) para el acercamiento a los textos míticos. Así entonces, esta lectura busca indagar en las estructuras míticas presentes en estas seis obras de la escritora mexicana, para, a partir de dichas estructuras, determinar el manejo temporal en las mismas, el cual suele distorsionarse dando paso de un tiempo objetivo a uno subjetivo que ayude al individuo a rebasar la realidad cotidiana y volverse consciente de sí mismo y del tiempo trascendental. Como se observa, en esta tesis se abarca tanto la narrativa como la dramaturgia de Elena Garro con la finalidad de encontrar un hilo que conecte ambas expresiones y nos permita aproximarnos a la esencia de la obra de esta escritora, a su visión del mundo, a su filosofía.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uama.7021.11188",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.83214",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.83214",
+            "title": "Análisis del Cuestionario de Autoeficacia para la Reducción de Daños en Drogodependientes mediante el Modelo de Escalas de Calificación",
+            "publicationDate": "2019-07-24",
+            "workType": "dissertation",
+            "authors": [
+              "Paulo Jorge Ferreira Lopes"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.83214",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "ca540c9cb6133475d3bc",
+    "slug": "analisis-de-tres-escalas-temporales-en-el-modelo-diniz-behn-booth-para-l",
+    "title": "Análisis de tres escalas temporales en el modelo Diniz Behn-Booth para la dinámica del sueño",
+    "excerpt": "Un nuevo enfoque matemático sobre el modelo DBB propone una estructura geométrica adicional para explicar la transición entre las fases NREMS y REMS.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-18T09:25:13.475Z",
+    "tags": [
+      "tecnologia",
+      "biotecnologia",
+      "ciencia",
+      "humanidad"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Limitaciones de los modelos de dos escalas",
+        "paragraphs": [
+          "El modelo Diniz Behn-Booth (DBB) utiliza un sistema de ecuaciones diferenciales de primer orden para representar las poblaciones neuronales que regulan la vigilia y los estados de sueño NREMS y REMS. Aunque análisis anteriores han tratado este modelo como un sistema de dos escalas de tiempo (rápido-lento) o mediante mapas de inicio de sueño, estos enfoques no logran explicar la totalidad de la dinámica observada. Específicamente, no resuelven por qué el ciclo entre fases ocurre solo bajo ciertos parámetros o cómo se estructura la alternancia en una noche."
+        ]
+      },
+      {
+        "heading": "El enfoque de tres escalas temporales",
+        "paragraphs": [
+          "La investigación propone abordar el modelo DBB como un problema de tres escalas de tiempo para identificar una estructura geométrica adicional que organiza la dinámica del sueño. Este nuevo marco analítico pretende dar respuesta a tres interrogantes fundamentales: la selectividad paramétrica del ciclo NREMS-REMS, los mecanismos que determinan el inicio y la terminación de cada episodio de sueño REMS durante una noche, y la conexión existente entre estos ciclos y las características de los mapas de inicio del sueño."
+        ]
+      },
+      {
+        "heading": "Implicaciones de la estructura geométrica",
+        "paragraphs": [
+          "Al aplicar este análisis de tres escalas, el trabajo afirma haber hallado una estructura que permite explicar los tres rasgos esenciales mencionados anteriormente. El estudio sugiere que esta organización geométrica es la clave para comprender la complejidad de la transición entre los estados de sueño. No obstante, el alcance de estas conclusiones se limita a la capacidad explicativa del modelo matemático DBB frente a los fenómenos de la dinámica de ciclos NREMS-REMS descritos en el documento."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio presenta un avance en la modelización matemática del sueño al introducir un análisis de tres escalas temporales en el modelo DBB. Si bien este enfoque logra explicar la estructura de los ciclos NREMS-REMS y su relación con los mapas de inicio de sueño, los hallazgos se circunscriben a la resolución de las limitaciones del modelo matemático y no constituyen una validación biológica independiente de los mecanismos neuronales."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Three-timescale analysis reveals mechanisms for cycling between non-rapid eye movement sleep and rapid eye movement sleep in the Diniz Behn-Booth model",
+        "url": "https://arxiv.org/abs/2612.27287"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
