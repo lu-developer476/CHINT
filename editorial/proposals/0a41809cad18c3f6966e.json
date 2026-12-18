@@ -1,0 +1,682 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "0a41809cad18c3f6966e",
+  "createdAt": "2026-12-18T17:35:42.167Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-neuro",
+    "name": "arXiv — Neuroscience",
+    "url": "https://arxiv.org/abs/2612.27438",
+    "publishedAt": "2026-12-18T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio investiga si el orden de las filas en la matriz de actividad neuronal (neurona por tiempo) influye en la complejidad de Lempel-Ziv (LZ), componente central del Índice de Complejidad Perturbacional (PCI). Dado que el algoritmo LZ requiere aplanar la matriz en una secuencia unidimensional, el orden de los canales puede generar efectos topológicos artificiales. Mediante 2,420 redes simuladas con estructuras conocidas, los autores comparan el orden por número de neurona frente al relabelado aleatorio, evaluando el impacto de la clasificación de actividad (activity sorting) en diferentes implementaciones de PCI. Los resultados preliminares indican que el orden por número de neurona afecta la detección de redes tipo Watts-Strogatz.",
+    "research_questions": [
+      "¿Puede el orden de las filas en una matriz de actividad neuronal crear efectos topológicos aparentes en la complejidad de Lempel-Ziv?",
+      "¿Previene la clasificación de actividad (activity sorting) los sesgos introducidos por el orden de los canales en el cálculo del PCI?",
+      "¿Cómo varía la sensibilidad de las implementaciones de PCI ante diferentes ordenamientos de neuronas en redes con estructuras conocidas?"
+    ],
+    "claims_to_verify": [
+      "El orden de las filas en la matriz de actividad influye en los resultados de la complejidad LZ.",
+      "Las redes de Watts-Strogatz muestran efectos significativos cuando las filas están ordenadas por número de neurona.",
+      "La clasificación de actividad (activity sorting) es un método para mitigar la dependencia del orden de las filas.",
+      "Diferentes implementaciones de PCI (LZ76 vs. original) responden de manera distinta al ordenamiento de los datos."
+    ],
+    "limitations": [
+      "El estudio se basa exclusivamente en redes simuladas (2,420 redes de spiking).",
+      "El abstract está incompleto y no presenta los resultados finales detallados de todas las comparaciones.",
+      "No se dispone de datos sobre la aplicación de estos hallazgos en registros cerebrales reales (in vivo/ex vivo)."
+    ],
+    "suggested_angle": "Evaluación del impacto del ordenamiento de datos en la fiabilidad de la complejidad de Lempel-Ziv para la medición de estados cerebrales.",
+    "confidence": "medium"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-18T09:22:36.679Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "El orden de las filas en la matriz de actividad influye en los resultados de la complejidad LZ.",
+        "searchedAt": "2026-12-18T09:22:08.597Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "error",
+            "message": "Europe PMC respondió HTTP 503"
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2109166163",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2109166163",
+            "doi": null,
+            "title": "Papel de las isoformas de AKT en la progresión del cáncer de próstata: regulación por la fosfotirosina fosfatasa SHP-1",
+            "publicationDate": "2011-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Ariel Ernesto Cariaga Martínez"
+            ],
+            "source": "e_Buah",
+            "abstract": "INTRODUCCIÓN: El cáncer de próstata es uno de los tumores más frecuentes en la población masculina en Europa en general y en España en particular. Aunque existen diversos tratamientos, la muerte de éstos pacientes se produce como consecuencia de las metástasis a sitios distales. Por lo tanto, comprender la cascada de señalización intracelular responsable del desarrollo de dichas metástasis es sumamente importante para el desarrollo de nuevas dianas terapéuticas. La vía de PI3K/AKT es una ruta de señalización celular encargada de la generación de inositol trifosfato, siendo éste un segundo mensajero el encargado de la regulación de varias características fenotipícas celulares como la progresión del ciclo celular, la adhesión y la migración celular. Por otra parte, SHP-1 es una fosfotirosina fosfatasa, principalmente expresada en tejidos no hematopoyéticos y moderadamente expresada en tejidos epiteliales, cuyos roles en la progresión tumoral recién comienzan a ser explorados. En éste sentido, nuestro grupo demostró que SHP-1 regula la proliferación celular, mediante una interrelación con la vía de PI3K/AKT en la línea celular PC-3. El principal efector de PI3K es la quinasa AKT, habi",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2109166163",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1577256124",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1577256124",
+            "doi": "https://doi.org/10.35537/10915/18159",
+            "title": "Localización de fuentes de actividad cerebral",
+            "publicationDate": "2012-03-28",
+            "workType": "dissertation",
+            "authors": [
+              "Alejandro Omar Blenkmann"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "En la presente tesis se estudia la localización de fuentes de actividad eléctrica cerebral producida por poblaciones neuronales en la corteza. Es de interés evaluar su localización y organización con métodos no cruentos, como el electroencefalograma (EEG), por su posible aplicación en pacientes con epilepsia y sujetos normales. Este trabajo esta organizado en tres secciones correspondientes a tópicos de interés, que se detallan a continuación. Primero, se desarrolla la localización de espigas interictales en pacientes con epilepsia y displasia cortical focal (FCD). Se estudia la asociación entre la ubicación de las fuentes por medio de el modelo de dipolo equivalente de corriente (ECD) y las lesiones visibles en imágenes de resonancia magnética (MRI). Se proponen indicadores para caracterizar la distancia a la cual se encuentran los ECDs respecto de la lesión. En segundo lugar se analizan las diferencias en la utilización de modelos de fuentes distribuidas y concentradas en la localización de potenciales relacionados a eventos (ERP). Se plantea un nuevo índice para poder describir cuantitativamente las zonas de corteza que se activan. Este índice permite, no solo comparar activacio",
+            "citedByCount": 5,
+            "url": "https://doi.org/10.35537/10915/18159",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2981325643",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2981325643",
+            "doi": "https://doi.org/10.35537/10915/83175",
+            "title": "Aplicación de la teoría de orbitales moleculares al calculo de la estructura de hidrocarburos",
+            "publicationDate": "1988-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Dora J. Barbiric"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "Nuestro trabajo consiste en un estudio de aplicación de procedimientos semiempíricos relacionados con dos áreas: a) el empleo de las técnicas w (omega) b) la transferencia con carácter de parámetros, de los elementos de la matriz de Fock . a) En una primera etapa hemos trabajado, como indicamos, con las técnicas w : la homónima propiamente dicha y una de sus variantes, la técnica w biparamétrica mejorada, consecuente de la anterior y cuya mejora se debe a Castro y Fernández, de la entonces Sección y actual División Química Teórica del INIFTA. De esta forma, tras un breve estudio numérico de la primera de estas técnicas — la w— , referido a la convergencia de las poblaciones atómicas y energías orbitales a sus valores autoconsistentes, se ha aplicado la segunda, la ITPOT ( del inglés, Improved Two-Parameter Omega Technique), al cálculo de momentos dipolares y longitudes de unión de algunos hidrocarburos. Los resultados obtenidos se discuten en cada caso. b) En una segunda etapa, referida concretamente a la transferibilidad de los elementos de matriz de Fock, se ha trabajado en dos terrenos. i) el de la transferencia de elementos calculados a partir de una base ortogonal de orbitales",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/83175",
+            "primaryField": "Physics and Astronomy"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1579765381",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1579765381",
+            "doi": "https://doi.org/10.35537/10915/1449",
+            "title": "Transferencia de calor durante la congelación, el almacenamiento y la descongelación de alimentos",
+            "publicationDate": "1994-03-28",
+            "workType": "dissertation",
+            "authors": [
+              "Viviana Olga Salvadori"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "En el presente trabajo se estudian distintos aspectos relacionados con la congelación y el almacenamiento de productos congelados, con los siguientes objetivos: - Optimizar el diseño de sistemas para la congelación o almacenamiento de alimentos a través de un mejor conocimiento de los fenómenos de transferencia de calor que tienen lugar en los mismos. Esto involucra un adecuado dimensionamiento de los equipos con el consiguiente ahorro en los costos de inversión. - Desarrollar métodos simplificados y muy precisos de predicción de tiempos de congelación y descongelación, con lo que se contribuirá al objetivo anterior y, principalmente, a la operación eficiente de los equipos con los consiguientes ahorros de energía y costos de operación y mejora en la calidad de los productos procesados. - Estudiar el comportamiento térmico de diversas estibas de alimentos congelados frente a fluctuaciones de la temperatura del ambiente de almacenamiento y analizar los efectos de éstas sobre la calidad de los alimentos, para optimizar el diseño de los sistemas de almacenamiento y distribución.",
+            "citedByCount": 15,
+            "url": "https://doi.org/10.35537/10915/1449",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3063143878",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3063143878",
+            "doi": null,
+            "title": "Escritura digital y colaborativa en internet: Análisis de la escritura de estudiantes de nivel medio y superior",
+            "publicationDate": "2018-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Lucía Francisca Godoy"
+            ],
+            "source": "FILO - Digital  (University of Buenos Aires)",
+            "abstract": "Resumen temporalmente no disponible. La presente obra no cuenta con resumen provisto por el autor. Fil: Lauria, Daniela. Universidad de Buenos Aires. Facultad de Filosofía y Letras.",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W3063143878",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.2307/jj.9891551.8",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.9891551.8",
+            "title": "INTRODUCCIÓN",
+            "publicationDate": "2024-12-05",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La Monarquía indiana de Carlos II en la encrujiada",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.9891551.8",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18356/41ba3aad-es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18356/41ba3aad-es",
+            "title": "¿Influye el género en la práctica de la actividad empresarial en el extranjero?",
+            "publicationDate": "2001-04-23",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18356/41ba3aad-es",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4995/thesis/10251/7202",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/thesis/10251/7202",
+            "title": "La gestión de la innovación en las empresas vascas. El papel de las herramientas de gestión de la innovación en la eficiencia de la misma y en la de los resultados de innovación.",
+            "publicationDate": "2015-07-13",
+            "workType": "dissertation",
+            "authors": [
+              "JUAN IGNACIO IGARTUA LÓPEZ"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 5,
+            "url": "https://doi.org/10.4995/thesis/10251/7202",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.36151/tlb_9791370404260",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36151/tlb_9791370404260",
+            "title": "El orden público en las sociedades de capital. Su incidencia en la impugnación de los acuerdos de la junta",
+            "publicationDate": "2026",
+            "workType": "edited-book",
+            "authors": [
+              "Carmen de Vivero de Porras"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.36151/tlb_9791370404260",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.17579/libro_comunicacionessepd2023.p-090",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.17579/libro_comunicacionessepd2023.p-090",
+            "title": "COMPLEJIDAD DE LOS PACIENTES CON VHC ATENDIDOS EN EL ÁMBITO DE LAS ADICCIONES EN PRÁCTICA CLÍNICA REAL. RESULTADOS DEL ESTUDIO COMPLEXADIC.",
+            "publicationDate": "2023",
+            "workType": "proceedings-article",
+            "authors": [],
+            "source": "Libro_Comunicaciones",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.17579/libro_comunicacionessepd2023.p-090",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Las redes de Watts-Strogatz muestran efectos significativos cuando las filas están ordenadas por número de neurona.",
+        "searchedAt": "2026-12-18T09:22:18.959Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "error",
+            "message": "Europe PMC respondió HTTP 503"
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W104395078",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W104395078",
+            "doi": null,
+            "title": "Estudio de la propagación de información en redes complejas de circuitos electrónicos no lineales con ruido",
+            "publicationDate": "2009-09-01",
+            "workType": "dissertation",
+            "authors": [
+              "Rosendo Garganta Laria"
+            ],
+            "source": "UPCommons institutional repository (Universitat Politècnica de Catalunya)",
+            "abstract": "El objeto de este Proyecto Final de Carrera es estudiar la propagación de información a través de redes complejas sometidas a ambientes ruidosos, como las redes neuronales del cerebro.",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W104395078",
+            "primaryField": "Physics and Astronomy"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2247583795",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2247583795",
+            "doi": "https://doi.org/10.13140/rg.2.1.2109.0168",
+            "title": "Análisis territorial del Campo de Gibraltar como sistema y red.",
+            "publicationDate": "2015-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Manuela Ortega Gil"
+            ],
+            "source": "RODIN (Universidad de Cádiz)",
+            "abstract": "La presente tesis doctoral consiste en la introducción del análisis sistémico y de redes al estudio de los territorios. Este tipo de análisis se ha aplicado a las organizaciones empresariales y ha ayudado a la creación de nuevas estructuras y nuevas formas organizativas que se adaptan mejor al mundo cambiante actual (Churchman, Ackoff y Arnoff, 1973; Katz y Kahn, 1983; Navarro, 2001; Louffat, 2004 y 2009), a la optimización de sus recursos y al aumento de la eficacia y eficiencia de estas organizaciones (Beer, 1982). En este trabajo se ha diseñado una metodología específica para el análisis de un territorio como sistema y red y se ha aplicado a la comarca del Campo de Gibraltar. Se ha partido de un marco teórico que aporta los conocimientos necesarios para integrar las diferentes teorías, enfoques y estudios sobre sistemas y redes y fundamenta las ventajas que este tipo de análisis aporta en el ámbito territorial. Con esa metodología se analiza la estructura, las relaciones y el funcionamiento del Campo de Gibraltar como un sistema integral complejo compuesto por elementos y actores que son claves para el desarrollo sostenible de este territorio. Este análisis sistémico al Campo de",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.13140/rg.2.1.2109.0168",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4281789491",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4281789491",
+            "doi": "https://doi.org/10.20868/upm.thesis.2026",
+            "title": "Modelo de redes complejas mediante enlace compatible : aplicación a sistemas reales",
+            "publicationDate": "2009-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Juan Pablo Cardenas Villalobos"
+            ],
+            "source": null,
+            "abstract": "This work is focused on the complexity of networks. The theory of complex networks constitutes a framework for describing the interactions in a system from a purely topological point of view, abstracting away the dynamical processes that take such structure as substrate. From this standpoint a system can be seen as a network composed of a set of nodes connected by links. During the last decade, a wide range of real complex systems were studied from this perspective. A common and non-trivial topology was observed in most of the systems studied13. In particular, the topologies found in these complex networks are characterized by the presence of scaling in the degree distribution of nodes. The degree distribution measures the probability of a node having a given number of links or degree k, and the scaling displays as an asymptotic behavior in the form P(k) _ k−. This phenomenon denotes a high inhomogeneity in the connectivity degrees, unlike the one observed in random networks, which leads to the term scale-free network. Such inhomogeneity points to a nonnegligible presence of densely connected nodes (hubs) in this kind of networks. Complex topologies are also characterized by proper",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.20868/upm.thesis.2026",
+            "primaryField": "Physics and Astronomy"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7217332777",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7217332777",
+            "doi": null,
+            "title": "Sincronización y encarrilamiento de osciladores en redes complejas como modelo del comportamiento del NSQ frente a diferentes topologías de interacción",
+            "publicationDate": "2024-03-27",
+            "workType": "dissertation",
+            "authors": [
+              "Luca Battiston"
+            ],
+            "source": "Repositorio Digital de la UNC (National University of Cordoba)",
+            "abstract": "Tesis (Lic. en Física)--Universidad Nacional de Córdoba, Facultad de Matemática, Astronomía, Física y Computación, 2024.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7217332777",
+            "primaryField": "Physics and Astronomy"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4242568295",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4242568295",
+            "doi": "https://doi.org/10.22201/ceiich.24485705e.2015.6.49468",
+            "title": "Número Completo",
+            "publicationDate": "2015-05-11",
+            "workType": "article",
+            "authors": [
+              "Redacción CEIICH"
+            ],
+            "source": "INTERdisciplina",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22201/ceiich.24485705e.2015.6.49468",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18568/cmc.v7i20.205",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18568/cmc.v7i20.205",
+            "title": "Nuevas formas de consumo cultural: Por qué las redes sociales están ganando la batalla de las audiencias",
+            "publicationDate": "2011-01-14",
+            "workType": "journal-article",
+            "authors": [
+              "Roberto Igarza"
+            ],
+            "source": "Comunicação Mídia e Consumo",
+            "abstract": "Ocio y producción ya no son actividades que ocurren de maneradisociada. A lo largo de una amplia mayoría de las horas que el usuario estáactivo o despierto, la pantalla de la computadora ofrece una grande cantidadde contenidos de ocio y entretenimiento. La participación que está teniendo elusuario en Internet deja entrever el perfil de un consumidor que alterna con másfacilidad que antes entre el rol pasivo y un rol más activo como productor, comonodo de un sistema plural en el que la información que surge de la conversacióncon los pares resulta más confiable que la proveniente de las fuentestradicionales. La construcción de la agenda pública aun pertenece al mundodel off line, en especial a la tv. En este artículo se habla de estos aspectosdesde el punto de vista de las redes sociales, la Generación C e su capacidadpara convertir sus vidas en un espacio colectivo en los medios sociales, losposicionando en el epicentro de un nuevo sistema de consumo de contenidos yde interacción con el sistema cultural-mediático.",
+            "citedByCount": 6,
+            "url": "https://doi.org/10.18568/cmc.v7i20.205",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.n4kenj5jj",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.n4kenj5jj",
+            "title": "Liderazgo de servicio: cuando las personas del equipo están por encima del lucimiento personal del líder",
+            "publicationDate": "2025-10-08",
+            "workType": "posted-content",
+            "authors": [
+              "Benito Araque",
+              "María Ruiz"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.n4kenj5jj",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.132821",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.132821",
+            "title": "Análisis de los procedimientos de medida y protección en las instalaciones eléctricas cuando las ondas están deformadas respecto a la sinusoide",
+            "publicationDate": "2023-06-13",
+            "workType": "dissertation",
+            "authors": [
+              "Silvia María Hernández Martín"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.132821",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4321/s1132-12962010000300002",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4321/s1132-12962010000300002",
+            "title": "Cuando las enfermeras están ausentes",
+            "publicationDate": "2010-12",
+            "workType": "journal-article",
+            "authors": [
+              "Óscar Beltrán-Salazar"
+            ],
+            "source": "Index de Enfermería",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4321/s1132-12962010000300002",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.ft7a6x4wt",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.ft7a6x4wt",
+            "title": "Las redes “sociales” están muertas: ahora son solo trampas de atención",
+            "publicationDate": "2026-02-18",
+            "workType": "posted-content",
+            "authors": [
+              "Fernando García"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.ft7a6x4wt",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La clasificación de actividad (activity sorting) es un método para mitigar la dependencia del orden de las filas.",
+        "searchedAt": "2026-12-18T09:22:27.525Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "error",
+            "message": "Europe PMC respondió HTTP 503"
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W3152306970",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3152306970",
+            "doi": null,
+            "title": "Aplicación de técnicas de machine learning a la ciberseguridad: Aprendizaje supervisado para la detección de amenazas web mediante clasificación basada en árboles de decisión",
+            "publicationDate": "2020-06-02",
+            "workType": "dissertation",
+            "authors": [
+              "José María Dueñas Quesada"
+            ],
+            "source": "O2 - Repositori Institucional (Universitat Oberta de Catalunya)",
+            "abstract": "El objetivo del TFM es desarrollar un modelo predictivo de machine learning basado en árboles de decisión cuya tarea sea clasificar un conjunto de peticiones HTTP en peticiones normales y anómalas. El TFM incluye un estudio del estado del arte sobre las aplicaciones en ciberseguridad del machine learning, la implementación con Python y Scikit-learn de un modelo clasificador basado en aprendizaje supervisado con árboles de decisión y el análisis de los resultados de aplicar dicho modelo sobre el dataset CSIC-2010. El modelo propuesto en este TFM consigue hasta un 100% de exactitud (accuracy) en la clasificación de las peticiones HTTP.",
+            "citedByCount": 8,
+            "url": "https://openalex.org/W3152306970",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7113334469",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7113334469",
+            "doi": null,
+            "title": "Aplicación de la metodología 5S para mejorar la gestión de inventarios de la empresa Multiservicios JHM S.A.C.",
+            "publicationDate": "2024-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Llanos Julcarima, Rossmery Sthefanny"
+            ],
+            "source": "Repositorio Institucional USIL (Universidad San Ignacio de Loyola)",
+            "abstract": "La investigación tuvo como objetivo determinar en cuánto mejora la gestión de inventarios tras la aplicación de la metodología 5S en la empresa Multiservicios JHM S.A.C. Para ello, se adoptó un enfoque aplicado con diseño cuasi experimental y técnicas cuantitativas, utilizando herramientas como el Proceso de Jerarquía Analítica (AHP) y pruebas estadísticas (T de Student). La población estuvo conformada por el personal del área de almacén y se trabajó con una muestra censal. Se diseñaron e implementaron actividades secuenciales correspondientes a las cinco etapas de la metodología 5S: clasificación, orden, limpieza, estandarización y disciplina. Los resultados indicaron una mejora del 84 % en la evaluación global del sistema 5S, un cumplimiento del 95 % en los procedimientos implementados y un 93 % en los formatos de control. La capacitación generó un incremento promedio de 12.80 puntos en la evaluación de conocimientos del personal. En cuanto a la precisión de inventarios, la implementación de un sistema automatizado redujo los errores relativos y el tiempo de búsqueda de inventarios. El análisis económico reveló que una inversión inicial de S/ 23,201.91 generó beneficios anuales e",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7113334469",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2998976473",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2998976473",
+            "doi": null,
+            "title": "La política de comunicación del ejército de tierra durante la participación española en la misiones de Bosnia-Herzegovina (1992-2007)",
+            "publicationDate": "2019-10-03",
+            "workType": "dissertation",
+            "authors": [
+              "Javier Jaspe Nieto"
+            ],
+            "source": "Library Open Repository (Universidad Complutense Madrid)",
+            "abstract": "La investigación analiza el proceso de evolución de las políticas de comunicación pública llevadas a cabo por el Ejército de Tierra español en el marco de las operaciones de paz desarrolladas en Bosnia-Herzegovina entre 1992 y 2007. A lo largo del trabajo, se expone el concepto de comunicación estratégica aplicado al ámbito de actuación de las Fuerzas Armadas en el desempeño de sus cometidos como parte de una fuerza multinacional en el extranjero. Asimismo,se realiza un estudio de los puntos claves de la actividad informativa ejercida por el Ejército y sus implicaciones en la configuración de la defensa nacional contemporánea, así como su repercusión en el avance de las relaciones entre Fuerzas Armadas y sociedad civil. El trabajo profundiza en los métodos de comunicación institucional aplicados por una dotación militar terrestre desplegada en zona de operaciones, en coordinación con una estructura jerárquica encargada de administrar los asuntos públicos del contingente, en el ámbito de una organización internacional, así como en línea con las políticas establecidas por los órganos competentes en la materia en clave nacional. Mediante el estudio de los resultados procedentes del an",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W2998976473",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3012462061",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3012462061",
+            "doi": null,
+            "title": "La representación del cuerpo femenino y la construcción del género en la danza del vientre en occidente",
+            "publicationDate": "2018-09-04",
+            "workType": "dissertation",
+            "authors": [
+              "Gloria María Rodríguez Hevia"
+            ],
+            "source": "Repositorio de la Universidad de Oviedo (RUO)",
+            "abstract": "\"La representación del cuerpo femenino y la construcción del género en la Danza del Vientre en Occidente\" pretende encontrar respuestas coherentes con los principios del pensamiento feminista acerca de la importancia de la corporeidad en la construcción de los géneros, y de cómo ésta influye en la subordinación de las mujeres. Se parte de dos hipótesis: si la danza del vientre gestiona una construcción corporal alternativa a la hegemónica en Occidente, y si dicha construcción puede contribuir a modificar la autoconciencia corporal de las mujeres y a debilitar los discursos de poder que la construyen. Esta tarea se lleva a cabo en una introducción y tres capítulos. En el primero se analiza la construcción sociocultural del cuerpo desde una óptica feminista, y la normativa occidental sobre el cuerpo femenino. En el segundo se estudia la posición subordinada de la danza y la contribución de las mujeres en dicho ámbito. Asimismo se expone la capacidad de la danza para ofrecer respuestas a la subordinación femenina a través de la edificación de feminidades transgresoras, y se elabora un inicial marco de análisis de la fisicalidad con perspectiva de género en el ámbito dancístico. En el ",
+            "citedByCount": 3,
+            "url": "https://openalex.org/W3012462061",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3163161903",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3163161903",
+            "doi": "https://doi.org/10.19083/tesis/624755",
+            "title": "Integración sistémica y evaluación de herramientas de la filosofía lean construction: last planner system y pull planning en la planificación y control de un túnel de trinchera cubierta en el Perú",
+            "publicationDate": "2018-05-01",
+            "workType": "dissertation",
+            "authors": [
+              "Gian Pier Guzmán Arana"
+            ],
+            "source": "Repositorio Académico de la Universidad Peruana de Ciencias Aplicadas (Universidad Peruana de Ciencias Aplicadas)",
+            "abstract": "El objetivo de la siguiente tesis es crear una visión integral de las metodologías de planeamiento y control que forman parte de la filosofía “Lean Construction” para validarlas como buenas prácticas en construcción de obras de ingeniería. Para ello, se eligió el proyecto encargado de la construcción de un Túnel de trinchera cubierta en el Perú y se evaluó la forma de trabajo de las áreas de planeamiento y producción en el contexto de la implementación de las metodologías. Esto define dos momentos diferentes en el proyecto; inicialmente, cuando se trabajaba de manera tradicional y luego con las metodologías ya implementadas. Durante todo este largo proceso se lograron mejoras en el desempeño de la ejecución del túnel. Para constatar ello, se evaluaron las ventajas y limitaciones de los diferentes enfoques. Asimismo, el análisis de la información recopilada permitió mostrar de manera efectiva las mejoras a partir de la evaluación del grado de adherencia o cumplimiento y el análisis de los desvíos entre lo planeado y realizado. Finalmente, como propuesta y aplicación de mejora, la tesis presenta la forma ideal de implantar este sistema de gestión del tiempo en cualquier proyecto de c",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.19083/tesis/624755",
+            "primaryField": "Decision Sciences"
+          },
+          {
+            "recordId": "crossref:10.7764/tesisuc/ing/16544",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/tesisuc/ing/16544",
+            "title": "Desarrollo e implementación de un método para la evaluación de las promociones en la industria del retail.",
+            "publicationDate": "2023-03-13",
+            "workType": "dissertation",
+            "authors": [
+              "Benjamín Castañeda Diez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/tesisuc/ing/16544",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.29173",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.29173",
+            "title": "Un método de diferencias finitas generalizadas para simular la actividad eléctrica de un tejido cardiaco",
+            "publicationDate": "2022-09-30",
+            "workType": "dissertation",
+            "authors": [
+              "Francisco Vicente Payá"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.29173",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv1k03qmt.10",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv1k03qmt.10",
+            "title": "¿Es el control político sobre la actividad de la Administración un control verdaderamente político?",
+            "publicationDate": "2020-03-17",
+            "workType": "book-chapter",
+            "authors": [
+              "GERMÁN LOZANO VILLEGAS"
+            ],
+            "source": "Las transformaciones de la administración pública y del derecho administrativo. Tomo III. Dimensiones del control sobre la actividad administrativa",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv1k03qmt.10",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv1ks0dgk.7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv1ks0dgk.7",
+            "title": "LA AUTONOMÍA DE LAS PERSONAS EN RELACIÓN CON LA VULNERABILIDAD Y LA DEPENDENCIA",
+            "publicationDate": "2021-02-19",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Autonomía, vulnerabilidad, dependencia y derechos humanos",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.2307/j.ctv1ks0dgk.7",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.333",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.333",
+            "title": "Un método de elementos finitos para la resolución de las ecuaciones que rigen el comportamiento del flujo de un fluido bifásico en medio poroso",
+            "publicationDate": "2022-09-30",
+            "workType": "dissertation",
+            "authors": [
+              "Francisco Javier Elorza Tenreiro"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.20868/upm.thesis.333",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "0a41809cad18c3f6966e",
+    "slug": "analisis-del-impacto-del-orden-neuronal-en-la-complejidad-de-lempel-ziv",
+    "title": "Análisis del impacto del orden neuronal en la complejidad de Lempel-Ziv",
+    "excerpt": "Un estudio sobre redes simuladas investiga si la disposición de las filas en matrices de actividad neuronal genera efectos topológicos artificiales en el cálculo del Índice de Complejidad Perturbacional.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-18T17:36:04.927Z",
+    "tags": [
+      "tecnologia",
+      "biotecnologia",
+      "ciencia",
+      "humanidad"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "El problema del aplanamiento de datos en el PCI",
+        "paragraphs": [
+          "La complejidad de Lempel-Ziv (LZ) es una herramienta fundamental para comparar estados cerebrales y constituye el núcleo del Índice de Complejidad Perturbacional (PCI). Sin embargo, el proceso de análisis presenta un desafío metodológico: dado que el algoritmo LZ procesa secuencias unidimensionales, la matriz que contiene la actividad de las neuronas a través del tiempo debe ser aplanada. Esta transformación implica que los resultados finales podrían estar condicionados por el orden de las filas, es decir, por la numeración de los canales o neuronas utilizada durante la grabación o creación de los datos."
+        ]
+      },
+      {
+        "heading": "Metodología de simulación y comparativa de implementaciones",
+        "paragraphs": [
+          "Para evaluar esta cuestión, los autores emplearon un marco de trabajo basado en 2,420 redes de impulsos simuladas, las cuales poseen estructuras y numeraciones variadas e independientes. El estudio utiliza un análisis LZ76 estándar y compara los resultados mediante el uso de respuestas sustitutas (PCI$_z$). La investigación integra tres implementaciones distintas, incluyendo dos versiones publicadas que emplean el parseo original de PCI, permitiendo contrastar el orden por número de neurona frente al relabelado aleatorio, evaluando además la eficacia de la clasificación de actividad (activity sorting)."
+        ]
+      },
+      {
+        "heading": "Hallazgos preliminares sobre redes Watts-Strogatz",
+        "paragraphs": [
+          "Los resultados obtenidos sugieren que la disposición de los datos influye en la interpretación de la estructura de la red. Específicamente, se observa que cuando las filas se organizan según el número de neurona, las redes de tipo Watts-Strogatz (WS) muestran efectos significativos en la medición de la complejidad. Este fenómeno plantea la hipótesis de que el orden de los canales puede generar efectos de topología aparentes que no corresponden necesariamente a la estructura real de la red, lo que subraya la importancia de considerar el orden de los datos en los protocolos de análisis."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio identifica una posible vulnerabilidad en el cálculo de la complejidad LZ: el orden de las filas en la matriz de actividad puede inducir efectos topológicos artificiales. Aunque los resultados preliminares muestran una afectación clara en redes Watts-Strogatz bajo un orden numérico específico, la investigación destaca la necesidad de validar si técnicas como el 'activity sorting' logran mitigar estos sesgos de manera consistente en diversas implementaciones."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Neuron Order Can Create Apparent Topology Effects in Lempel-Ziv Perturbational Complexity",
+        "url": "https://arxiv.org/abs/2612.27438"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
