@@ -1,0 +1,653 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "4125e6aa943cf56783d6",
+  "createdAt": "2026-12-18T00:23:09.042Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "openalex-field-https://openalex.org/fields/34",
+    "name": "OpenAlex — Veterinary",
+    "url": "https://doi.org/10.5281/zenodo.25242108",
+    "publishedAt": "2026-12-15T00:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este conjunto de datos constituye el material de apoyo y el código de análisis para el manuscrito titulado \"Temporal Trends in Animal Species Representation in Endodontic Research, 1952–2026: A Bibliometric Analysis\". El repositorio contiene estrategias de búsqueda, reglas de clasificación, un tesauro de palabras clave, una muestra ampliada de búsquedas en PubMed, resultados agregados y scripts. Debido a restricciones de licencia, los metadatos de Scopus y Web of Science Core Collection no se comparten públicamente, lo que impide la reproducción total de los resultados reportados utilizando únicamente el paquete público disponible.",
+    "research_questions": [
+      "¿Cuáles son las tendencias temporales en la representación de especies animales dentro de la investigación endodóntica entre 1952 y 2026?",
+      "¿Qué elementos metodológicos (estrategias de búsqueda, tesauros y reglas de clasificación) sustentan el análisis bibliométrico de este estudio?",
+      "¿En qué medida la falta de acceso a metadatos de Scopus y Web of Science afecta la reproducibilidad completa de los resultados?"
+    ],
+    "claims_to_verify": [
+      "El análisis bibliométrico cubre un periodo de tiempo desde 1952 hasta 2026.",
+      "El paquete público de datos es insuficiente para reproducir la totalidad de los resultados reportados en el manuscrito original.",
+      "El repositorio incluye una muestra ampliada de búsquedas provenientes de PubMed."
+    ],
+    "limitations": [
+      "Imposibilidad de reproducir todos los resultados debido a la ausencia de metadatos de Scopus y Web of Science.",
+      "La evidencia se limita a los materiales de apoyo y no al análisis completo del manuscrito original.",
+      "El conjunto de datos es un complemento de un estudio bibliométrico, no el estudio de investigación primaria en sí mismo."
+    ],
+    "suggested_angle": "Evaluación de la metodología y la transparencia de datos en el análisis de tendencias sobre el uso de animales en la investigación endodóntica.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-17T12:50:33.679Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "El análisis bibliométrico cubre un periodo de tiempo desde 1952 hasta 2026.",
+        "searchedAt": "2026-12-17T12:50:08.661Z",
+        "resultCount": 7,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 2
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7224978071",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7224978071",
+            "doi": null,
+            "title": "La construcción del relato social de la trata de personas en España : análisis multidisciplinar de la prensa digital, la red social X y la perspectiva del tercer sector",
+            "publicationDate": "2026-07-09",
+            "workType": "dissertation",
+            "authors": [
+              "Sara Parra Ferreras"
+            ],
+            "source": "Docta Complutense (Universidad Complutense de Madrid)",
+            "abstract": "Tesis inédita de la Universidad Complutense de Madrid, Facultad de Ciencias de la Información, leída el 09-07-2026",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7224978071",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4400967096",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4400967096",
+            "doi": "https://doi.org/10.22201/fc.24488100e",
+            "title": "Cymbella Revista de investigación y difusión sobre algas",
+            "publicationDate": "2024-07-24",
+            "workType": "paratext",
+            "authors": [],
+            "source": "Cymbella Revista de investigación y difusión sobre algas",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.22201/fc.24488100e",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.30827/digibug.74536",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.30827/digibug.74536",
+            "title": "Los 100 artículos con mayor número de citaciones por año de Odontopediatría desde 1990 hasta 2019: Un análisis bibliométrico",
+            "publicationDate": "2022-04-25",
+            "workType": "dataset",
+            "authors": [
+              "María Pilar Baca García"
+            ],
+            "source": "Datasets",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.30827/digibug.74536",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.21789/24222704.1283",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.21789/24222704.1283",
+            "title": "PIB y población desde el periodo tardo colonial hasta 2014: el caso venezolano",
+            "publicationDate": "2017-12-14",
+            "workType": "journal-article",
+            "authors": [
+              "Giuseppe Bernardo Decorso Sicilia"
+            ],
+            "source": "Tiempo y economía",
+            "abstract": "El objetivo de este trabajo es múltiple, en primer lugar, propone una serie de población de Venezuela de 1783 a 2015, empleando nuevas estimaciones para el periodo colonial, guerra de independencia e información del censo de 2011, también, se incluye un primer análisis acerca del impacto demográfico de las inmigraciones en el crecimiento de la población en el siglo xx. Por otra parte, se presenta una serie del pib para el periodo 1783-1829. Con la nueva serie de población y del pib se obtiene una serie histórica del producto y la población que abarca desde 1783 hasta el 2014.",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.21789/24222704.1283",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.59590/upsjb/fcs.estomat/tesis/3436",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.59590/upsjb/fcs.estomat/tesis/3436",
+            "title": "Producción científica del programa académico de estomatología de una universidad peruana empleando un análisis bibliométrico durante el periodo 2013-2020",
+            "publicationDate": "2023-09-28",
+            "workType": "dissertation",
+            "authors": [
+              "Fiorella Yesenia Tintaya Tintaya"
+            ],
+            "source": null,
+            "abstract": "Objetivo: Determinar la cantidad de producción científica del Programa Académico de estomatología de una universidad peruana empleando un análisis bibliométrico durante el periodo 2013-2020. Métodos: Se realizó una búsqueda manual de la producción científica del Programa Académico de Estomatología de una universidad peruana desde el año 2013 hasta el 2020 en las bases de datos Pubmed, Scopus, SciELO, BVS, Latindex, Google Académico de artículos y las tesis en el repositorio institucional de la UPSJB para clasificarlas según diseño metodológico, línea de investigación y tipo de revista. Se utilizo para evaluar la producción intelectual, el índice de productividad Lotka que agrupa en pequeños productores (1 publicación y un índice entre 0-1), medianos productores (2 a 9 publicaciones y un índice entre 0-1) y grandes productores (10 o más publicaciones y un índice igual o mayor 1). Se empleo tablas de frecuencias y gráficos de distribución para realizar el análisis de cada variable. Resultados: De los 168 egresados, 19 (11.3%) realizaron tesis de estomatología donde 3 fueron de diseño experimentales y 16 fueron observacionales. Además, se identificaron 5 (3%) tesis que se convirtieron",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.59590/upsjb/fcs.estomat/tesis/3436",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uama.7005.11320",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uama.7005.11320",
+            "title": "Incidencia del sector cultural en el crecimiento económico de Oaxaca (análisis desde un enfoque espacial para el periodo de 2013-2018)",
+            "publicationDate": "2025-02-26",
+            "workType": "dissertation",
+            "authors": [
+              "Luis Enrique López Tolentino"
+            ],
+            "source": null,
+            "abstract": "Se realiza un análisis de la economía cultural regional de Oaxaca a partir de los modelos de base económica desde el enfoque-demanda de la perspectiva neoclásica y keynesiana del crecimiento económico. En ese sentido, esta investigación tiene como objetivo general analizar el papel del sector cultural en la economía regional de Oaxaca en el periodo de 2013 a 2018, para determinar las diferencias de la incidencia del sector cultural en el crecimiento económico de las regiones que conforman el estado; por lo tanto, la pregunta a resolver es: ¿cuál ha sido la incidencia del sector cultural en el crecimiento económico de las diferentes regiones que conforman Oaxaca? En este marco, la investigación persigue tres objetivos particulares: 1)Analizar las diferencias en el desempeño del sector cultural explicadas por la estructura económica de las regiones y su conectividad geográfica. 2) Analizar el papel del sector cultural en la economía regional de Oaxaca. 3) Determinar las diferencias de la incidencia del sector cultural en el crecimiento económico.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uama.7005.11320",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15332/us.v13i1.1397",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15332/us.v13i1.1397",
+            "title": "TENDENCIAS DE PUBLICACIÓN EN USTASALUD DESDE 2002 HASTA 2014: UN ANÁLISIS BIBLIOMÉTRICO",
+            "publicationDate": "2014-01-01",
+            "workType": "journal-article",
+            "authors": [
+              "Martha Juliana Rodríguez Gómez",
+              "José Fernando Pieruccini Arias",
+              "Sonia Patricia Pieruccini Arias",
+              "Sonia Constanza Concha Sánchez"
+            ],
+            "source": "UstaSalud",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15332/us.v13i1.1397",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El paquete público de datos es insuficiente para reproducir la totalidad de los resultados reportados en el manuscrito original.",
+        "searchedAt": "2026-12-17T12:50:14.580Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "error",
+            "message": "Europe PMC respondió HTTP 503"
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7213577219",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7213577219",
+            "doi": "https://doi.org/10.5281/zenodo.22837990",
+            "title": "Factores de riesgo que influyen en la disfunción de los accesos vasculares en pacientes pediátricos del servicio de diálisis de un hospital público del Ecuador, 2026",
+            "publicationDate": "2026-09-18",
+            "workType": "article",
+            "authors": [
+              "Ana Gabriela Nasamues Bustos",
+              "Karla Michelle Changoluisa Paredes",
+              "Lourdes Jeanneth Puli Ávila",
+              "Joselyn Thalia Pilicita- Caiza",
+              "Catalina Magali Hidalgo Calahorrano"
+            ],
+            "source": "Ciencia y Educación",
+            "abstract": "La disfunción del acceso vascular constituye una de las principales limitaciones para la continuidad y la calidad de la hemodiálisis pediátrica. El objetivo fue caracterizar los factores clínicos y asistenciales presentes en los episodios de disfunción de accesos vasculares en pacientes pediátricos atendidos en un servicio público de diálisis del Ecuador durante 2026, y formular lineamientos de mejora sustentados en evidencia reciente. Se realizó un estudio observacional, descriptivo, transversal y retrospectivo, basado en una fuente secundaria de 80 pacientes pediátricos en hemodiálisis. La información se organizó mediante una ficha estructurada que incluyó variables sociodemográficas, tipo de acceso, tiempo en hemodiálisis, episodios de disfunción y elementos del protocolo de manejo. El grupo de 11 a 15 años concentró el 54,8 % de los pacientes y el 53,6 % de los episodios de disfunción. Entre los accesos con disfunción, el 92,9 % correspondió a catéter venoso central y el 7,1 % a fístula arteriovenosa. Aunque el 80 % de los registros indicó la existencia de un protocolo institucional, únicamente el 20 % señaló concordancia con recomendaciones internacionales. Los hallazgos muest",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.22837990",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4387916814",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4387916814",
+            "doi": "https://doi.org/10.61670/informe-1_2023",
+            "title": "El fenómeno de la desinformación: Revisión de experiencias internacionales y en Chile (Informe 1)",
+            "publicationDate": "2023-01-01",
+            "workType": "report",
+            "authors": [
+              "Pedro Anguita Ramírez",
+              "Ingrid Bachmann",
+              "Lionel Brossi",
+              "Claudio Elórtegui-Gómez",
+              "María José Escobar",
+              "Paulina Ibarra",
+              "Jiménez Lara",
+              "Fabián Padilla"
+            ],
+            "source": null,
+            "abstract": "Revisión de experiencias internacionales y en Chile\" que se presenta a continuación fue elaborado durante julio y agosto de 2023 por la Comisión asesora contra la Desinformación convocada por el Ministerio de Ciencia, Tecnología, Conocimiento e Innovación.• El capítulo 1 incluye una introducción conceptual que aborda definiciones iniciales, impactos y el contexto de la desinformación a nivel global y en Chile.• El capítulo 2 profundiza en diversas definiciones clave vinculadas a la desinformación, la información errónea y la información maliciosa.• En el capítulo 3 se sistematizan las experiencias de distintas entidades supranacionales en relación a la desinformación, como Naciones Unidas, la Unión Europea y la OCDE.• El capítulo 4 analiza la situación nacional de la desinformación en Chile, describe el perfil de los usuarios de redes sociales, los tipos de contenidos distribuidos y la situación del factchecking en el país. También repasa la evolución histórica de la regulación y los proyectos de ley en la materia. 01 CAPÍTULO 1 INTRODUCCIÓNEl mundo está enfrentando el fenómeno de la desinformación, un problema tan antiguo 1 como la humanidad misma 2 , pero que, sin embargo, ha rec",
+            "citedByCount": 10,
+            "url": "https://doi.org/10.61670/informe-1_2023",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1521786271",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1521786271",
+            "doi": null,
+            "title": "El nacimiento de la Sexta: análisis de una nueva estrategia competitiva de televisión \"generalista\"",
+            "publicationDate": "2009-06-25",
+            "workType": "dissertation",
+            "authors": [
+              "Fernando García Chamizo"
+            ],
+            "source": "Library Open Repository (Universidad Complutense Madrid)",
+            "abstract": "Nacimiento de una nueva cadena generalista en España y su ambiciosa política de compra de derechos deportivos audiovisuales : fútbol, baloncesto, fórmula 1. Desde 2006, con dos nuevos operadores en competencia y la TDT en marcha, la audiencia de la televisión española se fragmenta aún más, sufriendo todas las cadenas este fenómeno. Estudio de \"Gestora de Inversiones Audiovisuales La Sexta, S.A.\" como caso a analizar y su entrada en el mercado de la televisión en España. Programación de la Sexta desde su nacimiento (marzo 2006) hasta abril de 2009. Un estilo de hacer televisión distinto, divertido y lleno de humor. La audiencia de la Sexta y del resto de cadenas, en los primeros tres años de vida de la cadena, que coinciden co nel liderazgo de Telecinco y La 1 de TVE. Cada cadena de televisión emplea una estrategia para tratar de mantener o subir su cuota de mercado en el reparto de ingresos publicitarios. Alianzas forzadas y contenciosos constantes. Resultados económicos de los operadores de televisión privados en el período 2006-2008 y el impacto de la crisis de la inversión publicitaria en el sector televisivo. Guerra del fútbol entre \"Mediaproducción-La Sexta y Sogecable-Audiovi",
+            "citedByCount": 9,
+            "url": "https://openalex.org/W1521786271",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4205473162",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4205473162",
+            "doi": "https://doi.org/10.51288/00810110",
+            "title": "Preparación de un manuscrito para su presentación a una revista científica",
+            "publicationDate": "2021-03-23",
+            "workType": "article",
+            "authors": [
+              "Sociedad de Obstetricia y Ginecología de Venezuela. Asociación de Editores de Revistas Biomédicas Venezolanas",
+              "Mireya González-Blanco"
+            ],
+            "source": "Revista de Obstetricia y Ginecología de Venezuela",
+            "abstract": "Publishing the product of scientific work is an art and a necessity. If the results of the research are not reported through publication in a scientific journal, researchers miss the opportunity for their work to be known. Preparation of the manuscript is a challenge, particularly for researchers who begin their experience in scientific publication. Each journal has its publication standards available to authors; however, most biomedical publications follow the recommendations of the International Committee of Medical Journal Editors. This document describes the importance of the research process, each of its parts and the different types of scientific documents, but focuses on the description of original articles, highlighting practical recommendations for their proper realization, and presents the most frequent errors observed with the intention of guiding novice researchers throughout the process. Keywords: Scientific paper, Medical publication, Research, recommendations to publish, Original articles.",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.51288/00810110",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7167674283",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7167674283",
+            "doi": "https://doi.org/10.21071/edmetic.v15i2.18696",
+            "title": "Impacto de la inteligencia artificial en la formación docente inclusiva. Una revisión sistemática",
+            "publicationDate": "2026-07-08",
+            "workType": "article",
+            "authors": [
+              "Danny Santiago Delgado Togra",
+              "Aurora Margarita González-Velásquez"
+            ],
+            "source": "EDMETIC",
+            "abstract": "La irrupción de las tecnologías emergentes, con especial énfasis en la Inteligencia Artificial (IA), ha impactado sustancialmente a los docentes, así como ha posibilitado mejor atención a segmentos del estudiantado, esto por sus características de personalización y adaptabilidades que llegan a ser de alto valor para la atención a la diversidad del aula. Métodos: Este estudio presenta una revisión sistemática de trabajos originales centrados en el uso de tecnologías emergentes para el fortalecimiento de prácticas inclusivas en la formación docente. Tuvo un diseño cualitativo de tipo exploratorio-descriptivo, utilizando el protocolo PRISMA y la estrategia PICO. Resultados: Se analizaron 20 artículos publicados entre 2021 y 2025, obtenidos de la base de datos Web of Science. Los resultados demuestran un incremento destacado de la producción científica en 2024, teniendo a China como principal país contribuyente (34%). Discusión y Conclusiones: Se destaca el papel de la IA en: la personalización del aprendizaje, el diseño de itinerarios formativos y el fortalecimiento de competencias docentes. Esta revisión aporta evidencia sistematizada sobre el papel de la IA en la formación docente i",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.21071/edmetic.v15i2.18696",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.4272/978-84-9745-256-4.ch2",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4272/978-84-9745-256-4.ch2",
+            "title": "Analisis exploratorio basico: ¿cual es el primer mensaje de los datos?",
+            "publicationDate": "2012-01-18",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Analisis de datos espacio-temporales para la Economia y el Geomarketing",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.4272/978-84-9745-256-4.ch2",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.56269/20230510/lc",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.56269/20230510/lc",
+            "title": "Ocho propuestas para que el sistema educativo no se quede atrás en la revolución de los datos",
+            "publicationDate": "2023-05-10",
+            "workType": "report-component",
+            "authors": [],
+            "source": "Ocho propuestas para que el sistema educativo no se quede atrás en la revolución de los datos",
+            "abstract": "",
+            "citedByCount": 5,
+            "url": "https://doi.org/10.56269/20230510/lc",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15359/ru.31-2.1",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15359/ru.31-2.1",
+            "title": "Comparación de los resultados en la resolución de ambigüedades para una red de estaciones GNSS en Europa con el uso de datos GPS y la combinación con datos GLONASS, utilizando el programa de procesamiento Bernese",
+            "publicationDate": "2017-07-29",
+            "workType": "journal-article",
+            "authors": [
+              "Diana Paniagua-Jiménez",
+              "Jose Valverde-Calderón"
+            ],
+            "source": "Uniciencia",
+            "abstract": "Los parámetros de la ambigüedad en las ecuaciones de observación originales son números enteros. Técnicamente son necesarios dos pasos para fijar las ambigüedades: primero, los parámetros son estimados como valores reales; en el segundo paso se fijan a números enteros. La fijación de las ambigüedades disminuye el número de parámetros a estimar en el ajuste final, lo cual lleva a un ahorro en número de elementos que se almacena en la memoria, en el tiempo invertido en el procesamiento y una mejora en la calidad del cálculo de las coordenadas. Se efectuó la comparación entre los resultados de dos procesamientos de la misma red: en el primero, se procesaron solo observaciones GPS; en el segundo cálculo, se procesaron de forma conjunta observaciones GPS y GLONASS. La red usada en el proyecto está conformada por 25 estaciones GNSS, ubicadas en Europa. El procesamiento se efectuó con el programa Bernese 5.2. Se concluyó que la selección de la estrategia para fijar ambigüedades es un aspecto que debe analizarse detenidamente, debido al impacto que tiene el método de cálculo seleccionado sobre los resultados finales y el tiempo de procesamiento requerido.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15359/ru.31-2.1",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18359/rfce.1625",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18359/rfce.1625",
+            "title": "Rendición de cuentas en el sector público: ¿cuál es el alcance de la difusión de los resultados de la organización?",
+            "publicationDate": "2015-06-20",
+            "workType": "journal-article",
+            "authors": [
+              "Flávia De Araújo E Silva",
+              "Poueri Do Carmo Mário"
+            ],
+            "source": "Revista Facultad de Ciencias Económicas",
+            "abstract": "El objetivo de esta investigación es estudiar cómo los Tribunales de Cuentas brasileños hacen la rendición de cuentas de los resultados logrados por esas instituciones por medio de la planificación estratégica. La metodología se basa en una búsqueda documental en los planes estratégicos y en los informes de resultados con información sobre el alcance de los objetivos, indicadores y metas. También se hizo una comparación de estos informes con el informe de resultados del TCU, órgano de control externo con jurisdicción nacional. Se encontró que, aunque un fuerte discurso de transparencia esté presente en los planes estratégicos de las instituciones, sea en los valores o en los objetivos estratégicos, la divulgación de informaciones al usuario externo es una iniciativa ejecutada por pocos Tribunales. En conclusión, este estudio demostró que la rendición de cuentas debe ser fortalecida en estas instituciones, un hecho ya reconocido por la mayoría de los representantes de las unidades de planificación de estos Tribunales.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18359/rfce.1625",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/888934073189",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888934073189",
+            "title": "Graphique 5.4. La alineación de los objetivos de los proyectos es menor en la mayoría de los socios para el desarrollo",
+            "publicationDate": "2019-12-10",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.1787/888934073189",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El repositorio incluye una muestra ampliada de búsquedas provenientes de PubMed.",
+        "searchedAt": "2026-12-17T12:50:24.591Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "error",
+            "message": "Europe PMC respondió HTTP 503"
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7113116876",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7113116876",
+            "doi": null,
+            "title": "Taller sobre el uso de motores de búsqueda referidos a la informática médica",
+            "publicationDate": "2025-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Benito, Evangelina Emilia"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "El presente Trabajo Final de Especialización en Docencia Universitaria se centra en la propuesta pedagógica – didáctica de la materia Informática II dictada en el segundo cuatrimestre del tercer año de la carrera Tecnicatura en Prácticas Cardiológicas perteneciente a la Facultad de Ciencias Médicas de la Universidad Nacional de La Plata. Se propone diseñar una innovación que permita una actualización permanente de los contenidos. Esto implica integrar nuevos conocimientos con los ya existentes y generados previamente en el ámbito académico. Al pensar en una propuesta de innovación, es importante reflexionar sobre cómo acercarnos a los conocimientos y cómo facilitar el acceso a ellos para los estudiantes, especialmente. En este sentido, se busca encontrar modos creativos y efectivos de fomentar el aprendizaje significativo y el desarrollo de habilidades clave que permitan a los estudiantes navegar y utilizar la información de manera crítica en el entorno digital actual. Se plantea enseñar a los estudiantes a utilizar repositorios académicos y explorar información a través de motores de búsqueda, fomentando un rol activo en su proceso de aprendizaje y en la selección de los contenido",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7113116876",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1526606357",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1526606357",
+            "doi": null,
+            "title": "Construcción de repositorios institucionales open source con software Greenstone",
+            "publicationDate": "2010-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Susana Eunice Jaroszczuk"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "Se aborda la construcción de repositorios institucionales open source con Software Greenstone. Se realiza un recorrido teórico y otro modélico desarrollando en él una aplicación práctica. El primer recorrido, que constituye el marco teórico, comprende una descripción, de: la filosofía open access (acceso abierto) y open source (código abierto) para la creación de repositorios institucionales. También abarca en líneas generales las temáticas relacionadas al protocolo OAI, el marco legal en lo que hace a la propiedad intelectual, las licencias y una aproximación a los metadatos. En el mismo recorrido se abordan aspectos teóricos de los repositorios institucionales: acepciones, beneficios, tipos, componentes intervinientes, herramientas open source para la creación de repositorios, descripción de las herramientas y finalmente, la descripción ampliada del Software Greenstone; elegido para el desarrollo modélico del repositorio institucional colocado en un demostrativo digital. El segundo recorrido, correspondiente al desarrollo modélico, incluye por un lado el modelo en sí del repositorio con el Software Greenstone; detallándose aquí uno a uno los componentes que lo conforman. Es el in",
+            "citedByCount": 5,
+            "url": "https://openalex.org/W1526606357",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3093300773",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3093300773",
+            "doi": "https://doi.org/10.24215/18539912e101",
+            "title": "Fortalezas y debilidades de las principales bases de datos de información científica desde una perspectiva bibliométrica",
+            "publicationDate": "2020-10-01",
+            "workType": "article",
+            "authors": [
+              "Andrés Vuotto",
+              "Victoria Di Césare",
+              "Natalia Pallotta"
+            ],
+            "source": "Palabra clave",
+            "abstract": "En el presente trabajo se estudian las bases de datos de información científica más relevantes a nivel regional e internacional desde la perspectiva de sus características y funcionalidades. El objetivo principal consiste en identificar las fortalezas y debilidades de estas fuentes secundarias mediante el análisis de sus capacidades de indexación, cobertura, interoperabilidad y búsqueda y recuperación de información científica para la actividad bibliométrica. A partir de la observación y acopio de información desde los portales web de cada base evaluada, se desarrollan dos tablas diseñadas ad hoc que permiten el análisis y la comparación de su desempeño en función de una serie de dimensiones que van desde lo formal (origen, propósito, alcance) hasta lo funcional (acceso, formato, calidad). Se reflexiona sobre el aporte que estas fuentes pueden realizar a la construcción de matrices que permitan elaborar y calcular indicadores para la evaluación de la actividad científica. Se observa una marcada tendencia de los sistemas hacia el servicio de búsqueda y recuperación para la investigación bibliográfica, sin valor añadido para la reutilización de los datos de los registros recuperados.",
+            "citedByCount": 47,
+            "url": "https://doi.org/10.24215/18539912e101",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3121653531",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3121653531",
+            "doi": "https://doi.org/10.35537/10915/109842",
+            "title": "Utilización de recursos educativos abiertos para la promoción del uso de repositorios institucionales: El caso de la Universidad Tecnológica Nacional",
+            "publicationDate": "2020-09-23",
+            "workType": "dissertation",
+            "authors": [
+              "Juan María Palmieri"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "Esta tesis consiste en la propuesta de un programa de diseño y creación de recursos educativos abiertos (REA) que brinde, a docentes de la Facultad Regional Buenos Aires (UTN.BA) de la Universidad Tecnológica Nacional (UTN), las condiciones de formación y apoyo necesarias para su diseño, desarrollo, utilización en asignaturas de carreras de grado y almacenamiento en el repositorio institucional (RI) de la UTN. En el desarrollo de la tesis se demostrará que numerosas instituciones académicas y científicas adhieren a la filosofía del Acceso Abierto (AA) a la información y desarrollan políticas y repositorios institucionales (RRII) con el objetivo de preservar y brindar visibilidad a su producción científica, académica y tecnológica. En Argentina, la promulgación de la Ley Nº26.899 ha promovido el desarrollo de los RI en numerosas universidades y también en la UTN. Esta investigación presenta en un primer momento una revisión bibliográfica sobre el AA, los RRII y los REA con el objetivo de recopilar las principales definiciones, componentes y estado del arte. Se realiza también una descripción del Repositorio Institucional Abierto (RIA) de UTN y se describe su utilización en la UTN y ",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.35537/10915/109842",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1864892807",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1864892807",
+            "doi": null,
+            "title": "Actualización en la detección y manejo de la sepsis en el menor de un año",
+            "publicationDate": "2015-01-01",
+            "workType": "article",
+            "authors": [
+              "Tania Cristobo Bravo",
+              "Odila Quirós Viqueira",
+              "David Rodríguez Bencomo"
+            ],
+            "source": "Revista Archivo Médico de Camagüey",
+            "abstract": "Fundamento: la sepsis es una patología que va en creciente aumento; por lo que requiere para su diagnóstico y manejo de un alto nivel de sospecha, conocimiento y habilidades por parte del profesional. Objetivo: describir aspectos relacionados con la actualización en el diagnóstico y manejo de la sepsis en el menor de un año. Métodos: se realizó una revisión bibliográfica en la que se consultaron las bases de datos biomé-dicas (Medline, Scielo, Pubmed, Lilacs, Secimed), así como repositorios de tesis, se abordaron, además, ar-tículos de revisión, ensayos clínicos y estudios de enfoques epidemiológicos. Desarrollo:el diagnóstico de la sepsis está basado en criterios clínicos conocidos como criterios diagnósticos que la estadifica en: síndrome de respuesta inflamatoria sistémica, sepsis severa, shock sépti-co y disfunción múltiple de órgano. Es vital el manejo basado en metas y en protocolos. Se realizó una revi-sión de las guías internacionales sobre el manejo y tratamiento actualizado de la misma. Conclusiones: el pronóstico de la sepsis en pediatría debe evolucionar y para ello es necesario que se lleven a cabo los esfuerzos encaminados al incremento de la calidad de la atención de",
+            "citedByCount": 10,
+            "url": "https://openalex.org/W1864892807",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "crossref:10.15443/rl3535",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15443/rl3535",
+            "title": "Análisis de movidas retóricas en artículos de investigación en literatura provenientes de una muestra de revistas literarias académicas chilenas",
+            "publicationDate": "2025-10-30",
+            "workType": "journal-article",
+            "authors": [
+              "Marcela Rosario Rosas Lira"
+            ],
+            "source": "Logos",
+            "abstract": "Este artículo se propone describir, desde el enfoque del análisis de género (Genre Analysis), la escritura académica dentro del campo literario nacional a través del estudio de artículos de investigación en literatura publicados en cuatro revistas académicas chilenas (Revista Chilena de Literatura, Taller de Letras, Acta Literaria y Estudios Filológicos) durante el periodo 2010-2019. El propósito es adentrarse en la escritura disciplinar de los estudios literarios para reconocer en ella particularidades que permitan captar los rasgos característicos de una práctica discursiva que ha sido escasamente abordada en su dimensión retórica con lo que se desconoce en gran medida cómo se escribe al interior de la disciplina. Este artículo se propone describir, desde el enfoque del análisis de género (Genre Analysis), la escritura académica dentro del campo literario nacional a través del estudio de artículos de investigación en literatura publicados en cuatro revistas académicas chilenas (Revista Chilena de Literatura, Taller de Letras, Acta Literaria y Estudios Filológicos) durante el periodo 2010-2019. El propósito es adentrarse en la escritura disciplinar de los estudios literarios para ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15443/rl3535",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.30687/978-88-6969-996-2/010",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.30687/978-88-6969-996-2/010",
+            "title": "El pasillo, autobiografía de mis ojos",
+            "publicationDate": "2025-12-18",
+            "workType": "book-chapter",
+            "authors": [
+              "Jacqueline Goldberg"
+            ],
+            "source": "Formas de adaptabilidad: literatura y transmedialidad Una muestra particular",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.30687/978-88-6969-996-2/010",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.30687/978-88-6969-996-2/013",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.30687/978-88-6969-996-2/013",
+            "title": "El patchwork digital de Julia Piera",
+            "publicationDate": "2025-12-18",
+            "workType": "book-chapter",
+            "authors": [
+              "Marcos Canteli"
+            ],
+            "source": "Formas de adaptabilidad: literatura y transmedialidad Una muestra particular",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.30687/978-88-6969-996-2/013",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.17533/udea.boan.20375",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.17533/udea.boan.20375",
+            "title": "Estudio biosocial de una muestra de restos óseos provenientes de la colección osteológica de referencia de la Universidad de Antioquia",
+            "publicationDate": "2014-08-19",
+            "workType": "journal-article",
+            "authors": [
+              "Timisay Monsalve Vargas",
+              "Juliana Isaza"
+            ],
+            "source": "Boletín de Antropología",
+            "abstract": "La presente investigación tuvo como objetivo el análisis de lesiones traumáticas y patológicas en una muestra esquelética de 45 individuos, proveniente de la colección osteológica de referencia de la Universidad de Antioquia. Los resultados fueron articulados a la información documental obtenida en investigaciones sobre causas de muerte en la ciudad de Medellín entre los años 2000 y 2005. Los resultados muestran una correspondencia entre ambas fuentes de datos, especialmente para los mecanismos de lesión y para ciertas enfermedades en momentos específicos del ciclo vital humano.",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.17533/udea.boan.20375",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.30687/978-88-6969-996-2/006",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.30687/978-88-6969-996-2/006",
+            "title": "El robot AI Halim y la poesía no lírica",
+            "publicationDate": "2025-12-18",
+            "workType": "book-chapter",
+            "authors": [
+              "Belén Gache"
+            ],
+            "source": "Formas de adaptabilidad: literatura y transmedialidad Una muestra particular",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.30687/978-88-6969-996-2/006",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "4125e6aa943cf56783d6",
+    "slug": "analisis-de-los-recursos-de-datos-y-codigo-para-el-estudio-de-tendencias",
+    "title": "Análisis de los recursos de datos y código para el estudio de tendencias temporales en endodoncia",
+    "excerpt": "Evaluación de los materiales complementarios y las limitaciones metodológicas en la investigación bibliométrica sobre la representación de especies animales en la endodoncia.",
+    "category": "humanidad",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-18T00:23:28.528Z",
+    "tags": [
+      "humanidad",
+      "social-sciences",
+      "scientometrics-and-bibliometrics-research",
+      "endodontics-and-root-canal-treatments",
+      "animal-testing-and-alternatives"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Componentes del repositorio técnico",
+        "paragraphs": [
+          "El conjunto de datos proporcionado constituye el soporte metodológico para el manuscrito sobre tendencias temporales en la representación de especies animales dentro de la investigación endodóntica. El repositorio integra elementos críticos para la transparencia científica, tales como las estrategias de búsqueda empleadas, las reglas de clasificación aplicadas y un tesauro de palabras clave especializado. Además, incluye una muestra ampliada de búsquedas en PubMed, resultados agregados y los scripts necesarios para el procesamiento de la información técnica."
+        ]
+      },
+      {
+        "heading": "Limitaciones en la reproducibilidad de los datos",
+        "paragraphs": [
+          "Un aspecto fundamental identificado en la documentación es la imposibilidad de reproducir la totalidad de los resultados reportados utilizando exclusivamente el paquete público disponible. Esta limitación técnica se debe a que los metadatos pertenecientes a Scopus y a la Web of Science Core Collection no pueden ser compartidos debido a restricciones de licencia. Por tanto, el análisis de la fuente revela que la integridad de la reconstrucción de los datos depende de información propietaria que no forma parte del repositorio abierto para el público general."
+        ]
+      },
+      {
+        "heading": "Alcance y metodología del soporte",
+        "paragraphs": [
+          "El material de apoyo está diseñado para complementar el estudio publicado en la revista Alternatives to Laboratory Animals. Aunque el repositorio ofrece una estructura robusta mediante el uso de scripts y resultados agregados, su alcance está delimitado por la naturaleza de las bases de datos consultadas. El enfoque se centra en proporcionar las herramientas de análisis y la lógica de clasificación, permitiendo una comprensión de la metodología aplicada, aunque la ausencia de metadatos de terceros impida una validación externa completa de todos los hallazgos."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El repositorio ofrece una base metodológica detallada que incluye estrategias de búsqueda y scripts de análisis, facilitando la comprensión del estudio bibliométrico. No obstante, la restricción de licencias sobre metadatos de Scopus y Web of Science constituye un límite crítico que impide la reproducción integral de los resultados mediante el uso exclusivo de los datos públicos."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Data and code for: Temporal Trends in Animal Species Representation in Endodontic Research, 1952–2026: A Bibliometric Analysis",
+        "url": "https://doi.org/10.5281/zenodo.25242108"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
