@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T04:38:17.426Z",
+  "updatedAt": "2026-12-19T11:47:42.025Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -6305,6 +6305,266 @@
       ],
       "proposalPath": "editorial/proposals/cc1307e62c1609da2d84.json",
       "proposalCommittedAt": "2026-12-19T04:38:17.426Z"
+    },
+    {
+      "id": "248aed56263e0ab3462b",
+      "candidateTitle": "Validation of a multiscale Hill-type actuator against comprehensive benchmarks of motor unit and muscle force measurements",
+      "generatedAt": "2026-12-19T11:46:29.907Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis del desarrollo de un actuador neuromuscular multiescala de tipo Hill",
+        "dek": "Un estudio propone un modelo de actuador neuromuscular que busca superar las simplificaciones de los modelos de Hill convencionales mediante la integración de dinámicas de activación basadas en la cinética del calcio y la distinción de tipos de fibra.",
+        "summary": "El documento analiza el desarrollo de un actuador neuromuscular multiescala diseñado para mejorar la precisión en la simulación de la producción de fuerza muscular. El modelo aborda deficiencias críticas de los modelos de Hill tradicionales, como la incapacidad de representar fibras lentas y rápidas y la dependencia de dinámicas de excitación-activación simplificadas. La investigación se centra en la validación sistemática de este nuevo actuador frente a bancos de pruebas experimentales que abarcan diversas escalas fisiológicas y modos de contracción.",
+        "category": "tecnologia",
+        "sections": [
+          {
+            "heading": "Limitaciones de los modelos de Hill convencionales",
+            "paragraph": "Los modelos computacionales de tipo Hill son ampliamente utilizados en la simulación de la fuerza muscular debido a su eficiencia y capacidad de interpretación fisiológica. No obstante, el trabajo identifica que su formulación actual se basa en supuestos limitantes, tales como simplificaciones multiescala debatidas y una dinámica de excitación-activación que no refleja con precisión la realidad biológica. Además, estos modelos presentan una incapacidad estructural para capturar las diferencias entre fibras musculares lentas y rápidas, lo que restringe su utilidad en contextos de alta complejidad.",
+            "source_ids": [
+              "primary:248aed56263e0ab3462b"
+            ]
+          },
+          {
+            "heading": "Propuesta de un actuador multiescala específico",
+            "paragraph": "Para mitigar estas carencias, los autores proponen un actuador neuromuscular de tipo Hill que es específico para cada tipo de fibra y opera a múltiples escalas. Este modelo se fundamenta en un actuador impulsado por motoneuronas que incorpora dinámicas de activación basadas en la cinética del calcio. La investigación detalla un refinamiento en la formulación de la excitación-activación para fortalecer su base fisiológica, extendiendo además la dinámica de contracción mediante la inclusión de dependencias relacionadas con la longitud y la activación del tejido muscular.",
+            "source_ids": [
+              "primary:248aed56263e0ab3462b"
+            ]
+          },
+          {
+            "heading": "Metodología de validación y alcance",
+            "paragraph": "El enfoque del estudio se centra en la validación sistemática del nuevo actuador frente a bancos de pruebas experimentales exhaustivos. El objetivo es verificar el desempeño del modelo a través de diversos modos de contracción y escalas fisiológicas, áreas donde los modelos existentes han mostrado una validación insuficiente. El trabajo busca establecer si la integración de mecanismos de cinética de calcio y la distinción de fibras permiten una representación más fiel de la producción de fuerza en comparación con las aproximaciones simplificadas utilizadas hasta la fecha.",
+            "source_ids": [
+              "primary:248aed56263e0ab3462b"
+            ]
+          }
+        ],
+        "conclusion": "El estudio presenta un avance en la modelización neuromuscular al intentar integrar la especificidad de las fibras y la cinética del calcio en un actuador de tipo Hill. Si bien el modelo propone resolver limitaciones históricas en la representación de la dinámica de contracción y la excitación, su eficacia definitiva depende de la validación frente a los parámetros experimentales mencionados, buscando cerrar la brecha entre la eficiencia computacional y la precisión fisiológica."
+      },
+      "references": [
+        {
+          "recordId": "primary:248aed56263e0ab3462b",
+          "provider": "Fuente primaria",
+          "title": "Validation of a multiscale Hill-type actuator against comprehensive benchmarks of motor unit and muscle force measurements",
+          "abstract": "by Andrea Sgarzi, Arnault H. Caillet, Matthew Millard, Sven Weidner, Nicos Haralabidis, Théo Meranger, Bart Bolsterlee, Dario Farina, Nigel H. Lovell, Luca Modenese Computational Hill-type muscle models are widely used to simulate muscle force production because of their efficiency and physiological interpretability. However, their formulation relies on limiting assumptions, including debated multiscale simplifications, a simplified excitation-activation dynamics and an inability to capture slow and fast fibres. Moreover, existing Hill-type models remain insufficiently validated across physiological scales, fibre types, and contraction modes. We addressed these limitations by developing a multiscale fibre-type-specific Hill-type neuromuscular actuator with mechanistic excitation-activation dynamics and systematically validated it against comprehensive experimental benchmarks. The model built upon a previously proposed motoneuron-driven actuator incorporating calcium-kinetics-based activation dynamics. The excitation-activation formulation was further refined to strengthen its physiological basis, while the contraction dynamics was extended by including an activation- and length-dep",
+          "publicationDate": "2026-12-18T14:00:00.000Z",
+          "source": "PLOS Computational Biology",
+          "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1014453",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "bb45d33dbb54f9a67658",
+      "candidateTitle": "Editorial: De la sintiencia declarada a la protección efectiva: las infraestructuras jurídicas del derecho animal",
+      "generatedAt": "2026-12-19T11:46:41.798Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "multi_source_analysis",
+      "draft": {
+        "title": "Borrador Editorial: Desafíos de la infraestructura jurídica ante la sintiencia animal",
+        "dek": "Análisis sobre la brecha entre el reconocimiento de la sintiencia y la implementación de mecanismos de protección efectiva en el marco del derecho contemporáneo.",
+        "summary": "Este borrador examina la transición necesaria de la declaración de sintiencia animal hacia la creación de infraestructuras jurídicas operativas. Se analizan las tensiones entre el bienestar animal y otros derechos establecidos, así como el riesgo de deshumanización o cosificación mediante la digitalización de datos de producción.",
+        "category": "humanidad",
+        "sections": [
+          {
+            "heading": "La insuficiencia del reconocimiento formal",
+            "paragraph": "El reconocimiento jurídico de los animales como seres sintientes representa un avance significativo, pero la fuente primaria advierte que este estatus no garantiza por sí solo una protección efectiva. Para que la sintiencia trascienda lo declarativo, se requiere la construcción de infraestructuras que incluyan normas coherentes, autoridades competentes y sistemas de trazabilidad. Sin mecanismos de control y recursos suficientes, la descosificación de los animales corre el riesgo de permanecer en un plano meramente formal, sin impacto real en su bienestar cotidiano.",
+            "source_ids": [
+              "openalex:https://openalex.org/W7252683309"
+            ]
+          },
+          {
+            "heading": "Conflictos normativos y tensiones jurídicas",
+            "paragraph": "La implementación de derechos animales enfrenta contradicciones estructurales en diversas ramas del derecho. Existen tensiones documentadas entre el bienestar animal y derechos como la propiedad, la libertad religiosa o los derechos culturales y económicos de las comunidades. Mientras algunos marcos buscan un enfoque biocéntrico, otros estudios señalan falencias en la identificación del bien jurídico protegido, especialmente cuando se confunde el derecho al medio ambiente con derechos de bienestar común o se permiten excepciones basadas en la costumbre.",
+            "source_ids": [
+              "openalex:https://openalex.org/W4416711500",
+              "openalex:https://openalex.org/W2911990073"
+            ]
+          },
+          {
+            "heading": "Digitalización y el riesgo de la cosificación",
+            "paragraph": "En el contexto europeo, la integración de nuevas tecnologías plantea un escenario ambivalente. Si bien la digitalización y los sistemas de identificación avanzados pueden fortalecer la vigilancia y la protección, existe la hipótesis de que estos procesos podrían generar nuevas formas de cosificación. El riesgo radica en que la gestión tecnológica reduzca a los animales a simples unidades de datos o elementos de producción, despojándolos de su dimensión de seres sintientes para integrarlos exclusivamente en flujos de información técnica.",
+            "source_ids": [
+              "openalex:https://openalex.org/W7252683309",
+              "crossref:10.2307/j.ctv2t8b706.9"
+            ]
+          }
+        ],
+        "conclusion": "La transición hacia una protección animal efectiva depende de la creación de infraestructuras jurídicas de cuidado que superen la mera declaración de sintiencia. Los hallazgos sugieren que persisten contradicciones entre el bienestar animal y otros derechos fundamentales, además de un riesgo latente de cosificación mediante la digitalización. La evidencia indica que el éxito del derecho animal requiere resolver estas tensiones normativas y asegurar que la tecnología sirva a la protección y no a la reducción del animal a un dato de producción."
+      },
+      "references": [
+        {
+          "recordId": "openalex:https://openalex.org/W7252683309",
+          "provider": "OpenAlex",
+          "openAlexId": "https://openalex.org/W7252683309",
+          "doi": "https://doi.org/10.5565/rev/da.766",
+          "title": "Editorial: De la sintiencia declarada a la protección efectiva: las infraestructuras jurídicas del derecho animal",
+          "publicationDate": "2026-12-17",
+          "workType": "editorial",
+          "authors": [
+            "Joaquín Rodríguez Álvarez",
+            "Lidia García Martín"
+          ],
+          "source": "Derecho Animal Forum of Animal Law Studies",
+          "abstract": "El reconocimiento jurídico de los animales como seres sintientes constituye un avance decisivo, pero no garantiza por sí solo su protección efectiva. La sintiencia debe traducirse en normas coherentes, procedimientos adaptados, autoridades competentes, sistemas de trazabilidad, mecanismos de control y recursos suficientes. Las contribuciones de este número analizan las contradicciones que todavía persisten en ámbitos como el Derecho constitucional, administrativo, civil, procesal y penal, así como en los conflictos entre bienestar animal, libertad religiosa, propiedad y vulnerabilidad. También examinan formas de violencia insuficientemente visibilizadas y la necesidad de superar una descosificación meramente formal. En el contexto europeo, la digitalización y los nuevos sistemas de identificación pueden reforzar la protección, pero también generar nuevas formas de cosificación si reducen a los animales a datos o unidades de producción. El futuro del Derecho animal depende, por tanto, de la construcción de auténticas infraestructuras jurídicas de cuidado capaces de convertir la sintiencia declarada en una práctica efectiva de protección, responsabilidad y justicia.",
+          "citedByCount": 0,
+          "url": "https://doi.org/10.5565/rev/da.766",
+          "primaryField": "Social Sciences"
+        },
+        {
+          "recordId": "openalex:https://openalex.org/W4416711500",
+          "provider": "OpenAlex",
+          "openAlexId": "https://openalex.org/W4416711500",
+          "doi": "https://doi.org/10.51247/st.v8is2.18",
+          "title": "Análisis de la Jurisprudencia Constitucional en casos de maltrato animal: implicaciones para la protección de los derechos de la naturaleza",
+          "publicationDate": "2025-11-01",
+          "workType": "article",
+          "authors": [
+            "Marcela Vanessa Carrasco-Guadalupe",
+            "Willam Enrique Redrobán Barreto"
+          ],
+          "source": "Sociedad & Tecnología",
+          "abstract": "El presente estudio analizó la dicotomía existente entre la jurisprudencia constitucional sobre el maltrato animal y la construcción de los derechos de la naturaleza, estableciendo su marco teórico y jurídico de referencia. El objetivo central fue examinar cómo las cortes constitucionales, especialmente en Europa y América Latina, han abordado la protección animal desde un enfoque biocéntrico, y cómo estos precedentes influyen en la configuración de un constitucionalismo ecológico en Ecuador. Se aplicó una metodología cualitativa sustentada en el método PRISMA, mediante el cual se seleccionaron 34 documentos jurídicos y doctrinarios relevantes. De ellos, se analizaron de forma detallada 12 sentencias paradigmáticas que incorporaron fundamentos como la sintiencia, la dignidad animal y la personalidad jurídica no humana, con especial atención al caso ecuatoriano de la mona Estrellita, considerado un hito en la jurisprudencia ambiental y de protección animal. Los resultados evidenciaron una tendencia progresiva hacia el paradigma biocéntrico, aunque persisten tensiones entre los derechos de la naturaleza y los derechos culturales y económicos de las comunidades humanas. Se observó que",
+          "citedByCount": 2,
+          "url": "https://doi.org/10.51247/st.v8is2.18",
+          "primaryField": "Social Sciences"
+        },
+        {
+          "recordId": "crossref:10.2307/j.ctv2t8b706.9",
+          "provider": "Crossref",
+          "openAlexId": null,
+          "doi": "https://doi.org/10.2307/j.ctv2t8b706.9",
+          "title": "Alcances del ambiente, la dignidad humana y la sintiencia animal como fuentes de Protección de los animales",
+          "publicationDate": "2022-04-25",
+          "workType": "book-chapter",
+          "authors": [],
+          "source": "Derecho sintiente",
+          "abstract": "",
+          "citedByCount": 1,
+          "url": "https://doi.org/10.2307/j.ctv2t8b706.9",
+          "primaryField": null
+        },
+        {
+          "recordId": "openalex:https://openalex.org/W2911990073",
+          "provider": "OpenAlex",
+          "openAlexId": "https://openalex.org/W2911990073",
+          "doi": null,
+          "title": "La protección a los animales por el derecho fundamental de bienestar común - Comas, 2016",
+          "publicationDate": "2017-01-01",
+          "workType": "dissertation",
+          "authors": [
+            "María Fransheska Pineda Rojas"
+          ],
+          "source": "renati",
+          "abstract": "El objetivo general de la presente investigación tiene como propósito prevenir la protección a los animales por el derecho fundamental de bienestar común, a razón que en el desarrollo legal del derecho fundamental que avala la protección a los animales se encuentran falencias graves en su identificación y en su tratamiento, pues con la ley contra el maltrato animal, se encuentra la tipificación del delito especial que engloba las conductas típicas y sancionables en este caso, sin embargo se confunde el bien jurídico protejo del cual debe derivar en realidad así como establece excepciones como la costumbre que no están acorde a la teoría del delito ni son lógicas por el tipo de derecho en el cual se fundamentan, que es el derecho al medio ambiente, el cual a su vez pertenece al rubro de los derechos de bienestar que se caracterizan por ser bienes comunes o derechos colectivos.",
+          "citedByCount": 2,
+          "url": "https://openalex.org/W2911990073",
+          "primaryField": "Social Sciences"
+        }
+      ]
+    },
+    {
+      "id": "3b7e9ac37194077a38a2",
+      "candidateTitle": "Pharmacokinetics of cefovecin (Convenia®) after 8 mg/kg intramuscular administration in bottlenose dolphins (Tursiops truncatus): age-related differences",
+      "generatedAt": "2026-12-19T11:47:13.801Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis farmacocinético de la cefovecina en Tursiops truncatus: variaciones según la edad",
+        "dek": "Un estudio sobre la administración intramuscular de cefovecina en delfines nariz de botella revela diferencias significativas en la vida media de eliminación y la duración del efecto terapéutico entre adultos y neonatos.",
+        "summary": "La investigación evalúa el perfil farmacocinético de la cefovecina (Convenia®) en 18 ejemplares de Tursiops truncatus. Los resultados indican que la edad del espécimen influye en la permanencia del fármaco en el organismo, observándose una menor duración de las concentraciones plasmáticas por encima de la MIC₉₀ en neonatos en comparación con adultos y subadultos.",
+        "category": "biotecnologia",
+        "sections": [
+          {
+            "heading": "Objetivo y metodología del estudio",
+            "paragraph": "El estudio analiza la farmacocinética de la cefovecina, una cefalosporina de tercera generación, tras su administración intramuscular a una dosis de 8 mg/kg en 18 delfines nariz de botella. El enfoque busca determinar cómo el perfil farmacológico de este antibiótico se comporta en mamíferos marinos, una aplicación relevante para reducir el estrés por manipulación en fauna silvestre. La muestra incluyó adultos, un juvenil y siete neonatos, utilizando un método de cromatografía líquida de alta resolución con detección UV para medir las concentraciones plasmáticas.",
+            "source_ids": [
+              "primary:3b7e9ac37194077a38a2"
+            ]
+          },
+          {
+            "heading": "Diferencias farmacocinéticas por grupos etarios",
+            "paragraph": "Los datos muestran una distinción clara entre los grupos de edad. En adultos y subadultos, la vida media de eliminación mediana fue de 3.91 días, manteniendo niveles por encima de la MIC₉₀ durante 19.30 días. Por el contrario, los neonatos presentaron una vida media significativamente más corta, de 2.50 días, y un tiempo de permanencia sobre la MIC₉₀ de solo 13.00 días. El individuo juvenil mostró un comportamiento intermedio, con una vida media similar a la de los neonatos, lo que sugiere que la madurez biológica es un factor determinante en la cinética del fármaco.",
+            "source_ids": [
+              "primary:3b7e9ac37194077a38a2"
+            ]
+          },
+          {
+            "heading": "Evaluación de la escalada de dosis",
+            "paragraph": "Para explorar el efecto de aumentar la dosificación, se administró una dosis única de 16.6 mg/kg a un neonato. Aunque este procedimiento incrementó la concentración plasmática máxima alcanzada, no se observó una prolongación en la duración del efecto terapéutico. Es importante notar que el análisis individual de farmacocinética se limitó a 13 animales clasificados como clínicamente sanos, ya que otros ejemplares no contaban con muestras de plasma suficientes para un estudio detallado, lo que establece un límite en la exhaustividad de los datos para toda la población estudiada.",
+            "source_ids": [
+              "primary:3b7e9ac37194077a38a2"
+            ]
+          }
+        ],
+        "conclusion": "El estudio demuestra que la cefovecina presenta una farmacocinética dependiente de la edad en Tursiops truncatus, con una eficacia temporal reducida en neonatos. La investigación identifica que el aumento de la dosis no extiende la duración del efecto en ejemplares jóvenes y subraya la necesidad de considerar la edad al aplicar este tratamiento en medicina de fauna marina."
+      },
+      "references": [
+        {
+          "recordId": "primary:3b7e9ac37194077a38a2",
+          "provider": "Fuente primaria",
+          "title": "Pharmacokinetics of cefovecin (Convenia®) after 8 mg/kg intramuscular administration in bottlenose dolphins (Tursiops truncatus): age-related differences",
+          "abstract": "Cefovecin is a third-generation cephalosporin approved for use in dogs and cats, characterized by an exceptionally long elimination half-life in these species that allows for a 14-day dosing interval. This pharmacological profile makes it particularly attractive for wildlife medicine, including marine mammal practice, where repeated handling for drug administration can induce significant stress and increase the risk of accidents or even mortality in neonates. A total of 18 bottlenose dolphins ( Tursiops truncatus ) were included in the study: 10 adults/subadults (5–30 years), one juvenile (2 years and 9 months), and seven neonates (< 4 months). Cefovecin sodium (Convenia ® ) was administered intramuscularly (IM) at a standard dose of 8 mg/kg to 17 animals. One neonate within the study population received a single higher dose of 16.6 mg/kg to explore the effect of dose escalation on the pharmacokinetic (PK) profile and was analyzed separately. Of the 17 dolphins receiving the standard dose, 13 were classified as clinically healthy (7 adults/subadults, 1 juvenile, and 5 neonates) and had sufficient serial plasma samples for individual PK analysis, with sampling extending up to 35 days post-administration. The remaining 4 animals, which were not classified as clinically healthy at the time of sampling, had more limited plasma sampling and were therefore included only to provide supplementary concentration data. These data were not used for individual PK analysis. Plasma concentrations were measured using a validated high-performance liquid chromatography method with UV detection, and PK parameters were estimated individually using a non-compartmental analysis. In adults/subadults, the median elimination half-life (t ½β ) was 3.91 days, with plasma concentrations remaining above the MIC₉₀ (0.12–2.00 µg/ml, susceptible cut-offs for canine and feline pathogens, according to 2024 CLSIVET01S) for a median duration of 19.30 days. Neonates exhibited a significantly shorter time above the MIC₉₀ (13.00 days; p = 0.009) and a shorter elimination half-life (2.50 days; p = 0.001). The juvenile individual showed an intermediate duration above the MIC₉₀ compared to adults and neonates, although its elimination half-life was similar to that of neonates. Administration of a double dose (16.6 mg/kg) in one neonate increased peak plasma concentration but did not prolong the dura",
+          "publicationDate": "2026-12-18T00:00:00.000Z",
+          "source": "OpenAlex — Veterinary",
+          "url": "https://doi.org/10.1186/s12917-026-06208-x",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "5ad16474ba803fe73ade",
+      "candidateTitle": "Beyond anesthesia: Oxidative, hepatic, and immune responses to supra-optimal clove oil exposure in Nile tilapia (Oreochromis niloticus)",
+      "generatedAt": "2026-12-19T11:47:42.025Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la toxicidad tisular del aceite de clavo en tilapia del Nilo bajo dosis supraóptimas",
+        "dek": "Un estudio sobre Oreochromis niloticus revela que concentraciones elevadas de aceite de clavo pueden provocar daño oxidativo no compensado y respuestas hepáticas divergentes según la edad del ejemplar.",
+        "summary": "La investigación evalúa los efectos del aceite de clavo en tilapia del Nilo expuesta a concentraciones de 40 a 120 mg/L. Se identifican límites de tolerancia donde la peroxidación lipídica supera la capacidad antioxidante y se observan variaciones significativas en las enzimas hepáticas y la inmunoglobulina M entre alevines y adultos.",
+        "category": "naturaleza",
+        "sections": [
+          {
+            "heading": "Respuesta oxidativa y límites de tolerancia",
+            "paragraph": "El estudio analiza la respuesta al estrés oxidativo mediante la medición de malondialdehído (MDA) y superóxido dismutasa (SOD). Se observó un incremento dependiente de la dosis en el MDA, alcanzando niveles de 10.2 y 11.0 nmol/mL a 120 mg/L en adultos y alevines, respectivamente. Aunque la SOD mostró una respuesta compensatoria inicial entre 40 y 60 mg/L, colapsó por debajo de los niveles de control a 120 mg/L, lo que sugiere una lesión oxidativa no compensada. El umbral donde la peroxidación supera la defensa antioxidante se situó en 80 mg/L para alevines y 60 mg/L para adultos.",
+            "source_ids": [
+              "primary:5ad16474ba803fe73ade"
+            ]
+          },
+          {
+            "heading": "Divergencia en la respuesta hepática según la edad",
+            "paragraph": "Los efectos en el tejido hepático mostraron comportamientos distintos según la clase de tamaño de los peces. Los alevines presentaron un aumento de transaminasas a 80 mg/L (ALT 96; AST 100 U/L), lo cual es compatible con una fuga hepatocellular aguda. En contraste, los adultos exhibieron una supresión profunda de la AST, descendiendo de 187 a valores entre 67 y 80 U/L. El estudio señala que la causa de esta supresión —ya sea por reducción de la fuga, alteración en la depuración enzimática o hemodilución— permanece como una hipótesis que requiere confirmación mediante análisis histológicos.",
+            "source_ids": [
+              "primary:5ad16474ba803fe73ade"
+            ]
+          },
+          {
+            "heading": "Dinámica inmunológica y efectos del vehículo",
+            "paragraph": "Respecto a la inmunoglobulina M (IgM), se registró una supresión en dosis bajas y por el uso del vehículo de etanol, aunque en adultos se observó un aumento progresivo hasta los 120 mg/L. Debido a que la síntesis de novo de IgM requiere varios días, los autores plantean la hipótesis de que estos cambios agudos reflejan una redistribución hematológica o variaciones en el volumen plasmático, más que una modulación humoral real. Asimismo, se advierte que el vehículo de etanol por sí solo elevó el MDA y la ALT, lo que subraya la necesidad de controles de solvente ajustados a la dosis.",
+            "source_ids": [
+              "primary:5ad16474ba803fe73ade"
+            ]
+          }
+        ],
+        "conclusion": "El trabajo concluye que el rango de 40–60 mg/L constituye una ventana de tolerancia provisional y no un umbral de seguridad general. Los hallazgos destacan la importancia de incluir parámetros oxidativos y hepáticos en las evaluaciones de seguridad de anestésicos naturales, advirtiendo que la toxicidad del aceite de clavo en dosis supraóptimas es dependiente de la edad y del estado fisiológico del organismo."
+      },
+      "references": [
+        {
+          "recordId": "primary:5ad16474ba803fe73ade",
+          "provider": "Fuente primaria",
+          "title": "Beyond anesthesia: Oxidative, hepatic, and immune responses to supra-optimal clove oil exposure in Nile tilapia (Oreochromis niloticus)",
+          "abstract": "Clove oil is widely promoted as a safe natural anesthetic, yet its tissue-level toxicity at supra-optimal doses remains poorly characterized. This study evaluated oxidative, hepatic, and immune responses in Nile tilapia (Oreochromis niloticus) fingerlings (approx. 50 g) and adults (450–600 g) exposed to 40–120 mg/L with negative and ethanol vehicle controls. Malondialdehyde (MDA) rose dose-dependently (from 60 mg/L in adults and 80 mg/L in fingerlings), reaching 10.2 and 11.0 nmol/mL at 120 mg/L, while superoxide dismutase (SOD) rose compensatorily at 40–60 mg/L then collapsed below control at 120 mg/L (29.2 and 27.2 U/mL), indicating uncompensated oxidative injury; this trajectory was largely similar between size classes. Hepatic responses diverged by age: fingerlings showed a transaminase spike at 80 mg/L (ALT 96; AST 100 U/L) consistent with acute hepatocellular leakage, whereas adults displayed profound transaminase suppression (AST fell from 187 to 67–80 U/L); reduced leakage, altered enzyme clearance, or hemodilution remain plausible hypotheses pending histology. Immunoglobulin M was suppressed at low doses and by the vehicle but escalated progressively in adults, peaking at 212 mg/L IgM at the 120 mg/L dose; because de novo IgM synthesis requires days, these acute shifts more parsimoniously reflect hematological redistribution or plasma-volume changes than true humoral modulation. The ethanol vehicle alone elevated MDA and ALT and suppressed SOD and IgM; because it matched only the 120 mg/L carrier load, lower-dose vehicle effects remain unquantified. Under the present conditions (nominal concentrations, acute sampling, single strain), 80 mg/L was the lowest nominal concentration at which lipid peroxidation exceeded antioxidant compensation (operationally defined as significant MDA increase with concurrent SOD decline), and 40–60 mg/L emerged as a provisional tolerance window rather than a general safety threshold. We suggest incorporating oxidative and hepatic endpoints and dose-matched solvent controls into anesthesia safety assessment.",
+          "publicationDate": "2026-12-18T00:00:00.000Z",
+          "source": "OpenAlex — Veterinary",
+          "url": "https://doi.org/10.1371/journal.pone.0364491",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
