@@ -1,6 +1,6 @@
 # Análisis editorial: Registro de la entrada APOD sobre Pinhole Panorama Solargraph
 
-> Propuesta editorial pendiente de aprobación humana. No está publicada.
+> Artículo publicado tras aprobación editorial manual.
 
 Evaluación técnica de la entrada del archivo Astronomy Picture of the Day correspondiente al 19 de diciembre de 2026.
 
