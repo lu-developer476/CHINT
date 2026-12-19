@@ -1,0 +1,623 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "248aed56263e0ab3462b",
+  "createdAt": "2026-12-19T11:46:29.907Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "plos-computational-biology",
+    "name": "PLOS Computational Biology",
+    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1014453",
+    "publishedAt": "2026-12-18T14:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio presenta el desarrollo y la validación de un actuador neuromuscular de tipo Hill multiescala y específico para tipos de fibra. Los modelos de Hill convencionales suelen basarse en simplificaciones limitadas, como dinámicas de excitación-activación simplificadas y la incapacidad de representar fibras lentas y rápidas. La investigación propone un modelo que incorpora una dinámica de activación basada en la cinética del calcio y una formulación de contracción extendida que incluye dependencia de la longitud y la activación. El objetivo es superar las limitaciones de los modelos actuales mediante una validación sistemática frente a bancos de pruebas experimentales exhaustivos que cubren diversas escalas fisiológicas y modos de contracción.",
+    "research_questions": [
+      "¿Cómo mejora un modelo de tipo Hill multiescala y específico para tipos de fibra la representación de la producción de fuerza muscular en comparación con los modelos convencionales?",
+      "¿De qué manera la incorporación de una dinámica de activación basada en la cinética del calcio afecta la precisión del modelo neuromuscular?",
+      "¿Es posible validar un modelo de actuador neuromuscular a través de múltiples escalas fisiológicas y modos de contracción?"
+    ],
+    "claims_to_verify": [
+      "El nuevo modelo de tipo Hill es capaz de capturar las diferencias entre fibras musculares lentas y rápidas.",
+      "La inclusión de una dinámica de excitación-activación basada en la cinética del calcio proporciona una base fisiológica más sólida que los modelos actuales.",
+      "El modelo multiescala supera las limitaciones de los modelos de Hill tradicionales en términos de precisión y representatividad fisiológica.",
+      "El actuador desarrollado ha sido validado sistemáticamente contra bancos de pruebas experimentales exhaustivos."
+    ],
+    "limitations": [
+      "El extracto no proporciona los resultados específicos de la validación ni los datos cuantitativos de mejora.",
+      "No se detallan los resultados de la comparación directa con modelos de Hill existentes.",
+      "La información sobre los tipos específicos de fibras musculares evaluadas es incompleta en el texto proporcionado."
+    ],
+    "suggested_angle": "Evaluación de la eficacia de un nuevo modelo neuromuscular multiescala para superar las limitaciones fisiológicas de los actuadores de tipo Hill tradicionales.",
+    "confidence": "medium"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-19T04:36:53.081Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "El nuevo modelo de tipo Hill es capaz de capturar las diferencias entre fibras musculares lentas y rápidas.",
+        "searchedAt": "2026-12-19T04:36:45.432Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2400613499",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2400613499",
+            "doi": null,
+            "title": "Modelos de neuronas artificiales en software para su uso en preparaciones de electrofisiología",
+            "publicationDate": "2016-02-01",
+            "workType": "dissertation",
+            "authors": [
+              "Jenniffer Cubillos Martínez"
+            ],
+            "source": "Biblos-e Archivo (Universidad Autónoma de Madrid)",
+            "abstract": "Este proyecto tiene por objetivo la implementación y validación online o en tiempo real de circuitos híbridos compuestos por neuronas vivas de sistemas biológicos y neuronas electrónicas implementadas en software. En estos circuitos híbridos las neuronas vivas y las neuronas artificiales interactúan bidireccionalmente a través de sinapsis artificiales. El desarrollo de estos circuitos híbridos es de gran interés en el contexto de la investigación en neurociencia ya que permiten caracterizar la dinámica de neuronas y redes neuronales biológicas. Además, este tipo de circuitos facilitan la observación de aspectos del comportamiento de la actividad neuronal, permitiendo mejorar el control de la actividad irregular, lo cual no sería posible de llevar a cabo con las técnicas neurofisiológicas tradicionales. Para llevar a cabo la validación del proyecto se implementaron en software modelos neuronales capaces de producir un comportamiento de ráfagas de disparo en la variable que representa el potencial de membrana. Durante el desarrollo de los circuitos híbridos, se tuvo en cuenta las restricciones temporales impuestas por la neurona viva, las particularidades del registro y escalado de l",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2400613499",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2288452654",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2288452654",
+            "doi": null,
+            "title": "Estimación de fuerzas musculares durante el movimiento del brazo humano mediante optimización estático-fisiológica",
+            "publicationDate": "2016-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Alejandro Zar Casás"
+            ],
+            "source": "RUC (Universidade Da Coruña)",
+            "abstract": "Traballo fin de grao (UDC.EPS). Enxeñaría mecánica. Curso 2015/2016.",
+            "citedByCount": 4,
+            "url": "https://openalex.org/W2288452654",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W813446066",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W813446066",
+            "doi": null,
+            "title": "Control radiológico de filtros de carbono y microbiológico de filtros HEPA en las Áreas del centro de Medicina Nuclear y Molecular en el Hospital Carlos Andrade Marín.",
+            "publicationDate": "2013-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Tatiana Elizabeth Román Muñoz"
+            ],
+            "source": "Repositorio Digital de la Universidad Central del Ecuador",
+            "abstract": "El presente trabajo de investigación, plantea, controlar radiológicamente los filtros de carbono y microbiológicamente los filtros HEPA. Se determina la eficacia de los filtros de carbono mediante 5 mediciones tomadas aleatoriamente en 5 semanas, mediciones, realizadas antes y después de cada emisión de radiaciones ionizantes; para los filtros HEPA se tomaron muestras del área donde se ubica cada filtro, utilizado el método de sedimentación en placa por 30 minutos de acuerdo con las especificaciones de la U.S.P. 35 para áreas estériles para bacterias y hongos. Para la protección del público y del personal expuesto a las radiaciones emanadas por las chimeneas de filtración de aire, es necesario tener controlado el nivel de radiación a través de los filtros instalados y mantenerlos dentro de parámetros establecidos. Para la producción de productos farmacéuticos inyectables es necesario contar con instalaciones estériles para lo cual es importante el control riguroso de los filtros HEPA purificadores de dichas áreas garantizando así la calidad e inocuidad de los radiofármacos. Los resultados fueron favorables por que se determinó que los filtros de carbono son eficaces sobre el 87%, m",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W813446066",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2996894144",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2996894144",
+            "doi": null,
+            "title": "Biomimétoca Neuronal del Sistema Sensorial Periférico de las Vibrisas de la Rata",
+            "publicationDate": "2018-03-22",
+            "workType": "dissertation",
+            "authors": [
+              "Alvaro Gabriel Pizá"
+            ],
+            "source": "CONICET Digital (CONICET)",
+            "abstract": "Este trabajo de tesis está basado en un importante know-how de procedimientos electrofisiológicos para el estudio del sistema vibrisal de la rata, los cuales incluyen estudios de conducción nerviosa para comprender los mecanismos fisiológicos del sistema y estudios conductuales. Estos estudios fueron dirigidos a una de las capacidades sensoriales más sobresalientes de la rata: la capacidad de discriminar objetos de diferentes texturas. Se pusieron en evidencia estrategias conductuales que permitirían a los roedores mejorar la percepción de la información táctil y la existencia de patrones temporales en los aferentes primarios relacionados a la rugosidad de las superficies palpadas. Estos hallazgos electrofisiológicos condujeron, naturalmente, a preguntas tales como: ¿qué característica física de la superficie de rozamiento está siendo codificada por el sistema vibrisal en determinadas condiciones?, ¿Cómo se trasmite esa información? y ¿todas las vibrisas transmiten de igual forma la información? Para comenzar a responder estas preguntas, fue necesario abordar el estudio de las características morfológicas relevantes de las superficies de rozamiento, desarrollar técnicas de procesam",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2996894144",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2730107077",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2730107077",
+            "doi": null,
+            "title": "Características mecánicas de la musculatura isquibial superficial en función del grado de dolor lumbar inespecífico y el efecto agudo del estiramiento de las fascias",
+            "publicationDate": "2015-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "María Jesús Gil Méndez"
+            ],
+            "source": "Acceda (Universidad de Las Palmas de Gran Canaria)",
+            "abstract": "Programa de doctorado: Avances en traumatología, Medicina del deporte, cuidado de heridas",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2730107077",
+            "primaryField": "Health Professions"
+          },
+          {
+            "recordId": "crossref:10.55277/researchhub.oo90q0ry.1",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.55277/researchhub.oo90q0ry.1",
+            "title": "(Read) Vivir de las Fibras - El nuevo modelo de inversión en bienes raíces",
+            "publicationDate": "2026-04-10",
+            "workType": "report",
+            "authors": [
+              "frenda acillasa"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.55277/researchhub.oo90q0ry.1",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.55277/researchhub.xetivacn.1",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.55277/researchhub.xetivacn.1",
+            "title": "[Grab] Vivir de las Fibras - El nuevo modelo de inversión en bienes raíces",
+            "publicationDate": "2026-04-09",
+            "workType": "report",
+            "authors": [
+              "cirra fandana"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.55277/researchhub.xetivacn.1",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.55277/researchhub.ra4brsns.1",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.55277/researchhub.ra4brsns.1",
+            "title": "(Secure Now) Vivir de las Fibras - El nuevo modelo de inversión en bienes raíces",
+            "publicationDate": "2026-04-22",
+            "workType": "report",
+            "authors": [
+              "lena giopia"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.55277/researchhub.ra4brsns.1",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.55277/researchhub.mo0exujk.1",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.55277/researchhub.mo0exujk.1",
+            "title": "[Explore Now] Vivir de las Fibras - El nuevo modelo de inversión en bienes raíces",
+            "publicationDate": "2026-04-15",
+            "workType": "report",
+            "authors": [
+              "qawilla huntrasea"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.55277/researchhub.mo0exujk.1",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.11606/t.3.2004.tde-05122024-093529",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.11606/t.3.2004.tde-05122024-093529",
+            "title": "Novos modelos biofísicos para descrever o comportamento de fibras musculares tipo S e tipo F.",
+            "publicationDate": "2024-12-05",
+            "workType": "dissertation",
+            "authors": [
+              "Daniel Gustavo Goroso"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.11606/t.3.2004.tde-05122024-093529",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La inclusión de una dinámica de excitación-activación basada en la cinética del calcio proporciona una base fisiológica más sólida que los modelos actuales.",
+        "searchedAt": "2026-12-19T04:36:46.644Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1564971772",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1564971772",
+            "doi": "https://doi.org/10.4995/thesis/10251/9104",
+            "title": "Estudio de la vulnerabilidad a reentradas a través de modelos matemáticos y simulación de la aurícula humana",
+            "publicationDate": "2010-12-16",
+            "workType": "dissertation",
+            "authors": [
+              "Carlos Alberto Ruiz Villa"
+            ],
+            "source": "RiuNet (Universitat Politècnica de València)",
+            "abstract": "Los modelos de la actividad eléctrica cardiaca son esquemas teóricos de los fenómenos electro fisiológicos basados en formulaciones matemáticas y forman parte de los esfuerzos encaminados a facilitar su comprensión y la predicción de su comportamiento en distintas situaciones normales y patológicas. La modelización matemática y de estructuras anatómicas virtuales, unida a la simulación por ordenador contribuyen a analizar y comprender con mayor detalle el origen de las reentradas que dan lugar a las arritmias auriculares de origen eléctrico, ya que la complejidad inherente a este fenómeno hace muy difícil su estudio utilizando solamente la vía experimental. Este trabajo está basado en el desarrollo de dos modelos tridimensionales de aurícula humana, un modelo de dimensiones fisiológicas y otro con dilatación en la aurícula izquierda (remodelado estructural). A ambos modelos se les incorporó una orientación realista de las fibras y conducción anisotrópica. El remodelado eléctrico y el remodelado de gap junctions, ocasionados por episodios de fibrilación auricular crónica fueron simulados. De esta forma, el estudio contempla cuatro diferentes modelos: 1) un modelo en condiciones fisi",
+            "citedByCount": 8,
+            "url": "https://doi.org/10.4995/thesis/10251/9104",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4403793129",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4403793129",
+            "doi": "https://doi.org/10.14201/gredos.160397",
+            "title": "Efectividad de la electropunción frente a otras técnicas de fisioterapia sobre el dolor y la activación muscular epicondílea en jugadores de tenis. Ensayo Clínico aleatorizado.",
+            "publicationDate": "2024-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Roberto González Raja"
+            ],
+            "source": "Gredos (University of Salamanca)",
+            "abstract": "[ES] El dolor ha sido uno de los síntomas más estudiados en los últimos tiempos en el mundo de la fisioterapia, tanto su etiología, como su fisiopatología, sus formas de aparición, etc. De entre todos los tipos de dolor uno de los más frecuentes en la población es el de origen muscular, en concreto el de origen miofascial, el cual será objeto de estudio en este proyecto. En concreto, se estudiará la efectividad de algunas técnicas fisioterapéuticas convencionales y actuales en el dolor de la musculatura epicondílea, en concreto la musculatura extensora de muñeca y mano, con inserción proximal en el epicóndilo lateral del húmero, en jugadores de tenis, todo esto registrado con electromiografía de superficie",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.160397",
+            "primaryField": "Health Professions"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3000864298",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3000864298",
+            "doi": null,
+            "title": "Actividad en membranas modelo de péptidos apoptóticos",
+            "publicationDate": "2017-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Edel Cunill-Semanat"
+            ],
+            "source": "Repository of Digital Objects for Teaching Research and Culture (University of Valencia)",
+            "abstract": "Los fragmentos mínimos de Bax son capaces de reproducir la actividad permeabilización de membranas de la proteína, incluyendo la capacidad de liberar el citocromo c del interior de las mitocondrias y de activar la apoptosis en las células. Estos hechos significan que la actividad de la proteína puede ser vista como la adición de actividades de sus partes constituyentes, que además es la base de cualquier estrategia reduccionista para investigar sistemas complejos. Sin embargo, el mecanismo molecular de acción de los fragmentos de la proteína Bax es poco conocido. En particular, aunque la especie activa de Bax en la membrana es un oligómero, el estado de agregación de los fragmentos activos era desconocido. Además, no se había determinado el tamaño de los poros y ni su densidad en la membrana. Por otra parte, se ha demostrado que Bax presenta actividad de remoción de membrana, pero esto no se había investigado en fragmentos activos mínimos de esta proteína. El objetivo de la tesis fue encontrar soluciones satisfactorias a estos problemas. Las propiedades de un solo poro fueron investigadas para el caso de un fragmento que contenía la hélice 5 de Bax (Bax-α5). Para ello, primero desa",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W3000864298",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2807465582",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2807465582",
+            "doi": null,
+            "title": "Utilidad de los biomarcadores séricos en el diagnóstico y pronóstico de los estados hipertensivos del embarazo.",
+            "publicationDate": "2017-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Juan Martínez Uriarte"
+            ],
+            "source": "RIUCAM",
+            "abstract": "Los trastornos hipertensivos del embarazo incluyen distintas entidades, pero clínicamente la preeclampsia (PE) es el desorden más relevante por sus consecuencias clínicas, complicando el 3 % de los embarazos La diferencia entre las distintas entidades que configuran las enfermedades hipertensivas de la gestación es esencial, pues la PE asocia importantes repercusiones perinatales y maternas. Clásicamente la PE se ha definido como la aparición de hipertensión y proteinuria en una gestante de más de 20 semanas. En los últimos años las nuevas clasificaciones amplían la definición de PE a la aparición de hipertensión más al menos uno de éstos: proteinuria, insuficiencia renal, alteración función hepática, complicaciones neurológicas, complicaciones hematológicas. La PE se clasifica según la edad gestacional de debut. La PE con debut anterior a la semana 34 se denomina PE precoz, frente a la que clínicamente comienza tras la semana 34, llamada PE tardía. En los últimos años nuevos biomarcadores han emergido junto a una explicación más fisiopatológica de la PE, implicando un disbalance angiogénico respecto al embarazo normal. La hipertensión representa el signo más frecuente de la PE, pe",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2807465582",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1520771060",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1520771060",
+            "doi": null,
+            "title": "Estudio del comportamiento in vivo de una placa para ensayos dinámicos",
+            "publicationDate": "2010-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Belinda Mentado Almeida"
+            ],
+            "source": "Acceda (Universidad de Las Palmas de Gran Canaria)",
+            "abstract": "Programa de doctorado: Tecnología industrial",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W1520771060",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "crossref:10.24275/uami.mp48sd46k",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.mp48sd46k",
+            "title": "Estudio de la estabilidad cinética de quimopapaína: efecto del PH en los parámetros de activación",
+            "publicationDate": "2024-08-20",
+            "workType": "dissertation",
+            "authors": [
+              "Luis Horacio Gutiérrez González"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.mp48sd46k",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.54103/2240-5437/16741",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.54103/2240-5437/16741",
+            "title": "Algo más que una invitación a la lectura. En defensa de una posmodernidad progresista",
+            "publicationDate": "2021-11-17",
+            "workType": "journal-article",
+            "authors": [
+              "Juan Carlos Abril"
+            ],
+            "source": "Tintas. Quaderni di Letterature iberiche e iberoamericane",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.54103/2240-5437/16741",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.37514/rle-j.2025.2.4.07",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.37514/rle-j.2025.2.4.07",
+            "title": "“Éramos más que una, éramos más que cada una”: Configuraciones identitarias en la escritura de estudiantes universitarias en la cárcel",
+            "publicationDate": "2025",
+            "workType": "journal-article",
+            "authors": [
+              "Yanina Elisabeth García"
+            ],
+            "source": "Revista Latinoamericana de Estudios de la Escritura",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.37514/rle-j.2025.2.4.07",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.37572/edart_3107261543",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.37572/edart_3107261543",
+            "title": "EDUCACIÓN PARA EL EMPRENDIMIENTO DE UN AGRONEGOCIO: DISEÑO DE UNA PROPUESTA FORMATIVA BASADA EN LA ELABORACIÓN DE PROYECTOS DE INVERSIÓN",
+            "publicationDate": "2026-07-31",
+            "workType": "book-chapter",
+            "authors": [
+              "Mónica Araceli Reyes Rodríguez",
+              "Herlinda Landín Alcantar",
+              "Araceli Hernández Tinoco"
+            ],
+            "source": "Perspectivas Actuales en Educación: Inclusión, Emociones y Transformación de los Procesos de Enseñanza",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.37572/edart_3107261543",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18239/ins_2026_156.08",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18239/ins_2026_156.08",
+            "title": "Propuestas y recomendaciones para una enseñanza de la Educación Física basada en modelos pedagógicos",
+            "publicationDate": "2026-03",
+            "workType": "book-chapter",
+            "authors": [
+              "Roberto Sánchez Gómez"
+            ],
+            "source": "Ediciones Institucionales",
+            "abstract": "Las primeras innovaciones en EF asociadas a lo que hoy denominamos modelos pedagógicos comienzan a gestarse en los años 70 como metodologías alternativas a una enseñanza descontextualizada e “inconexa con la realidad de la práctica deportiva” (Calderón et al., 2011, p.65). Este es el caso de los modelos pioneros como la ECD y el MED cuyo impacto en la enseñanza de la EF ha sido muy relevante, al menos teniendo en cuenta la abundante bibliografía sobre investigación y aplicación práctica que han generado en todo este tiempo (Guijarro et al., 2020; Sánchez et al., 2014). En la misma época, las ideas de Hellison cristalizaron en el modelo de responsabilidad personal y social (MRPS) cuya aspiración era abrir “un nuevo horizonte en la práctica de la Educación Física” introduciendo estrategias inspiradas en la filosofía humanista, dirigidas especialmente a jóvenes en riesgo de exclusión social (Richards y Shiver, 2020, p.305).",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18239/ins_2026_156.08",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El modelo multiescala supera las limitaciones de los modelos de Hill tradicionales en términos de precisión y representatividad fisiológica.",
+        "searchedAt": "2026-12-19T04:36:48.347Z",
+        "resultCount": 6,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 1
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7142578523",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7142578523",
+            "doi": null,
+            "title": "Desenvolupament d estratègies de validació per a l avaluació de l efecte farmacològic en assajos computacionals de seguretat cardíaca",
+            "publicationDate": "2026-03-26",
+            "workType": "dissertation",
+            "authors": [
+              "Carla Ortigosa-Calatayud"
+            ],
+            "source": "RiuNet (Universitat Politècnica de València)",
+            "abstract": "[ES] La arritmia conocida como Torsade de Pointes (TdP) es una taquicardia ventricular potencialmente mortal que puede ser inducida por fármacos, lo que ha llevado a la retirada de ciertos compuestos del mercado en el pasado. En consecuencia, las agencias reguladoras exigen la evaluación del riesgo de TdP durante el desarrollo de nuevos medicamentos. Con este propósito, se han desarrollado ensayos de seguridad farmacológica orientados a determinar el potencial riesgo arritmogénico y detener a tiempo el desarrollo y uso de moléculas proarrítmicas. Sin embargo, estos primeros tests mostraban una baja precisión para identificar adecuadamente el riesgo de TdP en fármacos. En este contexto surgió la iniciativa CiPA (Comprehensive in-vitro Proarrhythmic Assays), que promueve, entre otros métodos, el uso de modelado y simulación computacional para mejorar las clasificaciones. No obstante, a pesar de las ventajas que ofrece el uso de modelos matemáticos, tanto las agencias reguladoras como la industria farmacéutica mantienen cierta reticencia a su implementación, principalmente por la necesidad de demostrar la credibilidad y la verosimilitud de los resultados predichos por los modelos. En ",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7142578523",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "crossref:10.18682/jcs.v0i10.810",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18682/jcs.v0i10.810",
+            "title": "El Índice de la Felicidad Nacional Bruta como complemento ante las limitaciones de los modelos socio-económicos tradicionales: El caso del Reino de Bután",
+            "publicationDate": "2018-04-26",
+            "workType": "journal-article",
+            "authors": [
+              "Nicolás Font"
+            ],
+            "source": "Journal de Ciencias Sociales",
+            "abstract": "",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.18682/jcs.v0i10.810",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/3466923",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/3466923",
+            "title": "El modelo médico dominante y las limitaciones y posibilidades de los modelos antropológicos",
+            "publicationDate": "1985-01",
+            "workType": "journal-article",
+            "authors": [
+              "Eduardo L. Menendez"
+            ],
+            "source": "Desarrollo Económico",
+            "abstract": "",
+            "citedByCount": 16,
+            "url": "https://doi.org/10.2307/3466923",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.30827/arenal.v21i2.2628",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.30827/arenal.v21i2.2628",
+            "title": "Modelos desautorizadores de las mujeres en los cuentos tradicionales",
+            "publicationDate": "2014-12-18",
+            "workType": "journal-article",
+            "authors": [
+              "Cristina Segura Graíño"
+            ],
+            "source": "Arenal. Revista de historia de las mujeres",
+            "abstract": "Los cuentos infantiles tradicionales reproducen modelos de comportamiento patriarcales. Lo cual tiene una gran transcendencia pues es un modo de inculcar desde la niñez formas de actuación. En este escrito se valoran cuatro de los cuentos infantiles más conocidos: Caperucita Roja, La Bella Durmiente, La Cenicienta y Blancanieves. Se tienen en cuenta los modelos que reproducen y la forma de transmitir estos modelos para educar a las niñas en los principios domésticos y en los trabajos y comportamientos.",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.30827/arenal.v21i2.2628",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4185/cac51",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4185/cac51",
+            "title": "La gestión de los medios tradicionales en las redes sociales digitales",
+            "publicationDate": "2014-01-10",
+            "workType": "report",
+            "authors": [
+              "Francisco Campos Freire"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 7,
+            "url": "https://doi.org/10.4185/cac51",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24875/ciru.25000347",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24875/ciru.25000347",
+            "title": "Precisión y limitaciones de los chatbots de IA para responder a las preguntas de los pacientes sobre la cirugía de escoliosis",
+            "publicationDate": "2026-10-01",
+            "workType": "journal-article",
+            "authors": [
+              "GuÓngör Alibakan",
+              "Yusuf SuÓlek"
+            ],
+            "source": "Cirugía y Cirujanos",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24875/ciru.25000347",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "248aed56263e0ab3462b",
+    "slug": "analisis-del-desarrollo-de-un-actuador-neuromuscular-multiescala-de-tipo",
+    "title": "Análisis del desarrollo de un actuador neuromuscular multiescala de tipo Hill",
+    "excerpt": "Un estudio propone un modelo de actuador neuromuscular que busca superar las simplificaciones de los modelos de Hill convencionales mediante la integración de dinámicas de activación basadas en la cinética del calcio y la distinción de tipos de fibra.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-19T11:47:44.993Z",
+    "tags": [
+      "tecnologia",
+      "biotecnologia",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Limitaciones de los modelos de Hill convencionales",
+        "paragraphs": [
+          "Los modelos computacionales de tipo Hill son ampliamente utilizados en la simulación de la fuerza muscular debido a su eficiencia y capacidad de interpretación fisiológica. No obstante, el trabajo identifica que su formulación actual se basa en supuestos limitantes, tales como simplificaciones multiescala debatidas y una dinámica de excitación-activación que no refleja con precisión la realidad biológica. Además, estos modelos presentan una incapacidad estructural para capturar las diferencias entre fibras musculares lentas y rápidas, lo que restringe su utilidad en contextos de alta complejidad."
+        ]
+      },
+      {
+        "heading": "Propuesta de un actuador multiescala específico",
+        "paragraphs": [
+          "Para mitigar estas carencias, los autores proponen un actuador neuromuscular de tipo Hill que es específico para cada tipo de fibra y opera a múltiples escalas. Este modelo se fundamenta en un actuador impulsado por motoneuronas que incorpora dinámicas de activación basadas en la cinética del calcio. La investigación detalla un refinamiento en la formulación de la excitación-activación para fortalecer su base fisiológica, extendiendo además la dinámica de contracción mediante la inclusión de dependencias relacionadas con la longitud y la activación del tejido muscular."
+        ]
+      },
+      {
+        "heading": "Metodología de validación y alcance",
+        "paragraphs": [
+          "El enfoque del estudio se centra en la validación sistemática del nuevo actuador frente a bancos de pruebas experimentales exhaustivos. El objetivo es verificar el desempeño del modelo a través de diversos modos de contracción y escalas fisiológicas, áreas donde los modelos existentes han mostrado una validación insuficiente. El trabajo busca establecer si la integración de mecanismos de cinética de calcio y la distinción de fibras permiten una representación más fiel de la producción de fuerza en comparación con las aproximaciones simplificadas utilizadas hasta la fecha."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio presenta un avance en la modelización neuromuscular al intentar integrar la especificidad de las fibras y la cinética del calcio en un actuador de tipo Hill. Si bien el modelo propone resolver limitaciones históricas en la representación de la dinámica de contracción y la excitación, su eficacia definitiva depende de la validación frente a los parámetros experimentales mencionados, buscando cerrar la brecha entre la eficiencia computacional y la precisión fisiológica."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Validation of a multiscale Hill-type actuator against comprehensive benchmarks of motor unit and muscle force measurements",
+        "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1014453"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
