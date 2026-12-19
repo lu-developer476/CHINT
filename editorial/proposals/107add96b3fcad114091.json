@@ -1,0 +1,640 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "107add96b3fcad114091",
+  "createdAt": "2026-12-19T16:50:50.151Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "openalex-field-https://openalex.org/fields/34",
+    "name": "OpenAlex — Veterinary",
+    "url": "https://doi.org/10.1038/s41598-026-84623-8",
+    "publishedAt": "2026-12-18T00:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio presenta SydLab™, una plataforma automatizada de fenómica de organismo completo basada en Caenorhabditis elegans para el cribado de toxicidad para el desarrollo y la reproducción (DART). El sistema permite el monitoreo continuo del crecimiento, la reproducción y el desarrollo de la progenie, superando las limitaciones de los ensayos in vitro tradicionales al mantener la complejidad fisiológica. Mediante pruebas con compuestos de referencia y un cribado de 21 compuestos de referencia y 45 agroquímicos, la plataforma demostró precisiones equilibradas del 84% y 78%, respectivamente. El objetivo es servir como una Metodología de Nuevo Enfoque (NAM) para la identificación temprana de peligros y la priorización de compuestos antes de realizar estudios vertebrados costosos.",
+    "research_questions": [
+      "¿Puede la plataforma automatizada SydLab™ utilizar C. elegans para identificar eficazmente la toxicidad DART?",
+      "¿Qué capacidad tiene el sistema para distinguir entre la toxicidad materna y los efectos directos en embriones o progenie?",
+      "¿Cuál es la precisión de este modelo no mamífero al predecir resultados de toxicidad conocidos en vertebrados?"
+    ],
+    "claims_to_verify": [
+      "SydLab™ permite el monitoreo continuo y estandarizado del crecimiento, reproducción y desarrollo de la progenie en C. elegans.",
+      "El sistema puede diferenciar entre toxicidad materna y efectos específicos en la progenie.",
+      "El ensayo alcanzó una precisión equilibrada del 84% en un cribado de 21 compuestos de referencia.",
+      "El ensayo alcanzó una precisión equilibrada del 78% en un cribado de 45 agroquímicos.",
+      "La plataforma funciona como una Metodología de Nuevo Enfoque (NAM) para la priorización de compuestos antes de estudios en vertebrados."
+    ],
+    "limitations": [
+      "El estudio utiliza modelos no mamíferos (C. elegans) para inferir riesgos de toxicidad DART.",
+      "La precisión reportada varía según el tipo de compuesto (84% vs 78%).",
+      "No se especifica la correlación exacta entre los resultados de C. elegans y los mecanismos fisiológicos específicos de los vertebrados."
+    ],
+    "suggested_angle": "La automatización de la fenómica en C. elegans como una alternativa escalable y fisiológicamente compleja para la detección temprana de toxicidad reproductiva.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-19T16:49:05.534Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "SydLab™ permite el monitoreo continuo y estandarizado del crecimiento, reproducción y desarrollo de la progenie en C. elegans.",
+        "searchedAt": "2026-12-19T16:48:51.653Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.19137/cienvet.v27.8896",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.19137/cienvet.v27.8896",
+            "title": "Monitoreo del crecimiento mensual de largo de mecha en ovinos Texel: información preliminar para el desarrollo de un indicador del bienestar animal en la provincia de La Pampa",
+            "publicationDate": "2025-02-20",
+            "workType": "journal-article",
+            "authors": [
+              "Ivan Rodriguez Vivas",
+              "Pablo Colunga Salas",
+              "Sokani Sánchez Montes",
+              "Gabriela Janett Flota Burgos"
+            ],
+            "source": "Ciencia Veterinaria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.19137/cienvet.v27.8896",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4000/books.ifea.4597",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4000/books.ifea.4597",
+            "title": "8. Demanda de servicios de monitoreo del crecimiento",
+            "publicationDate": "2003",
+            "workType": "book-chapter",
+            "authors": [
+              "Tom Hoerée",
+              "Edgar Sejas",
+              "Edgar Ardúz"
+            ],
+            "source": "Miradas cruzadas en el niño",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4000/books.ifea.4597",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.12795/jdu.2018.i01.23",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.12795/jdu.2018.i01.23",
+            "title": "La metodología de “aprendizaje basado en problemas” para la enseñanza de la asignatura “economía mundial”: el mito del desarrollo y del crecimiento económico infinito.",
+            "publicationDate": "2018",
+            "workType": "journal-article",
+            "authors": [
+              "Carolina Márquez Guerrero"
+            ],
+            "source": "JORNADAS DE FORMACIÓN E INNOVACIÓN DOCENTE DEL PROFESORADO",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.12795/jdu.2018.i01.23",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/j.rprh.2018.03.002",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/j.rprh.2018.03.002",
+            "title": "LA MEDICINA PERINATAL: CAMPO DE LAS ESPECIALIDADES MÉDICAS CON UN AREA DE INFLUENCIA EN CONTINUO CRECIMIENTO",
+            "publicationDate": "2017-09",
+            "workType": "journal-article",
+            "authors": [
+              "Addy Cecilia Helguera Repetto"
+            ],
+            "source": "Perinatología y Reproducción Humana",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/j.rprh.2018.03.002",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20430/ete.v92i365.2700",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20430/ete.v92i365.2700",
+            "title": "Modalidades de reproducción y determinantes del crecimiento de la manufactura en México",
+            "publicationDate": "2025-01-03",
+            "workType": "journal-article",
+            "authors": [
+              "Jorge Isaac Egurrola"
+            ],
+            "source": "El Trimestre Económico",
+            "abstract": "La recomposición productiva mundial obliga a revisar la situación que guarda la industria en México. Este artículo ofrece una evaluación crítica de la manufactura y sus ramas a partir del análisis de los determinantes del crecimiento y sus modalidades de reproducción en el periodo neoliberal, tanto por el lado de la oferta como por el de la demanda, y desde una perspectiva estructural de largo plazo que abarca de 1970 a 2018. Los resultados muestran que los estilos de reproducción de la manufactura le imponen limitaciones estructurales para crecer de manera dinámica y sostenida. Desde el ámbito de la producción, el crecimiento se ha visto frenado por la combinación perversa de la contención de las capacidades productivas y la escasa cadencia de la productividad, con una insuficiencia crónica para absorber la fuerza laboral. En cuanto a la demanda, las ventajas de su propensión exportadora, concentrada en un puñado de ramas, se contrarrestan por la elevada dependencia externa, con lo cual la maltrecha demanda interna prevalece como un decisivo factor del crecimiento. Así, la fractura de las cadenas productivas nacionales y el elevado componente importado de la oferta restringen nota",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.20430/ete.v92i365.2700",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El sistema puede diferenciar entre toxicidad materna y efectos específicos en la progenie.",
+        "searchedAt": "2026-12-19T16:49:00.475Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2933407917",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2933407917",
+            "doi": null,
+            "title": "Exposición a disruptores endocrinos y otros factores paternos en la etiología del hipospadias y la criptorquidia",
+            "publicationDate": "2019-02-13",
+            "workType": "dissertation",
+            "authors": [
+              "B Sastre"
+            ],
+            "source": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+            "abstract": "[spa] INTRODUCCIÓN: Los denominados “disruptores endocrinos” (DE) son un conjunto de substancias químicas capaces de alterar el equilibrio hormonal y producir alteraciones en el desarrollo embrionario de un individuo o su progenie. La gran mayoría de estas substancias están producidas por el hombre y se encuentran formando parte del medio ambiente como contaminantes industriales, plásticos, plaguicidas y varios productos cosméticos, entre otros. Como es sabido, el desarrollo del sistema genital masculino es un proceso altamente dependiente de hormonas, por lo que es lógico pensar que estas substancias puedan actuar negativamente sobre él. El hipospadias y la criptorquidia, constituyen actualmente las dos malformaciones congénitas del aparato reproductor más prevalentes en los niños. En la criptorquidia, los testículos se localizan fuera de su ubicación habitual, el escroto, y en el hipospadias, existe una hipoplasia de los tejidos ventrales del pene la cual condiciona un desarrollo incompleto de la uretra, y en muchos casos, la presencia de incurvación; ambas malformaciones precisan cirugía para su corrección y pueden tener repercusiones negativas en la fertilidad de estos paciente",
+            "citedByCount": 3,
+            "url": "https://openalex.org/W2933407917",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2788057491",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2788057491",
+            "doi": null,
+            "title": "Investigación traslacional en enfermedades infecciosas: análisis de la activación crónica del sistema inmune en la hepatitis C crónica y estudio de la actividad antiviral in vitro e in vivo de nanopartículas",
+            "publicationDate": "2017-06-16",
+            "workType": "dissertation",
+            "authors": [
+              "Pilar García‐Broncano"
+            ],
+            "source": "Library Open Repository (Universidad Complutense Madrid)",
+            "abstract": "Durante la evolución de la hepatitis C crónica, la progresión de la fibrosis y la cirrosis hepática conlleva el desarrollo de complicaciones específicas de la enfermedad hepática avanzada. Se ha caracterizado el fenotipo celular por citometría de flujo multiparamétrica, junto al perfil inmunológico y el grado de activación/inflamación en plasma por ELISA multiplex, en pacientes coinfectados por VIH/VHC en distintos estadios clínicos de fibrosis y cirrosis en comparación con controles sanos y pacientes monoinfectados VIH. Los pacientes coinfectados VIH/VHC tuvieron mayores porcentajes de células T activadas y Treg, así como valores plasmáticos de biomarcadores de translocación bacteriana, inflamación, disfunción endotelial, coagulopatía, y citoquinas reguladoras del sistema inmune (Th1 y Th2) más altos. Por otra parte, la rigidez hepática (kPa) de estos pacientes coinfectados se asoció con disfunción del sistema inmune, encontrando una relación positiva entre el estadio de rigidez hepática y los marcadores de activación y senescencia del sistema inmune, translocación bacteriana, inflamación, disfunción endotelial y coagulopatía, observando una relación inversa con los valores plasmá",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2788057491",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2605951443",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2605951443",
+            "doi": null,
+            "title": "Utilidad de diferentes técnicas serológicas y moleculares en el diagnóstico y seguimiento de la enfermedad de Chagas y en la caracterización de Trypanosoma cruzi",
+            "publicationDate": "2017-03-08",
+            "workType": "dissertation",
+            "authors": [
+              "Alba Abras Feliu"
+            ],
+            "source": "Dipòsit Digital de la Universitat de Barcelona (Universitat de Barcelona)",
+            "abstract": "Los movimientos migratorios han permitido la expansión de la enfermedad de Chagas a zonas no endémicas. Se dispone de una gran cantidad de pruebas para el diagnóstico de la enfermedad, la mayoría de ellas serológicas, pero su utilidad en diferentes grupos de población, fases de la infección y seguimiento de la enfermedad todavía no es bien conocida. Recientemente se han desarrollado técnicas de nueva generación que no han sido tenidas en cuenta en los protocolos existentes, los que implican el análisis de un gran número de muestras por varias pruebas serológicas, con costes elevados en el presupuesto de salud. Por otro lado, el diagnóstico serológico tiene el inconveniente de la elevada persistencia de los anticuerpos tipo inmunoglobulina G (IgG) en pacientes crónicos y la detección de IgG pasivas de origen materno en recién nacidos. La caracterización molecular de Trypanosoma cruzi en muestras de los pacientes busca identificar asociaciones entre las Unidades Discretas de Tipificación (UDTs) del parásito y el desarrollo clínico de la enfermedad. Existen diferentes marcadores moleculares, pero no hay consenso sobre un protocolo. El objetivo principal del presente trabajo fue evalua",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2605951443",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3164006538",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3164006538",
+            "doi": "https://doi.org/10.51451/np.v8i2.403",
+            "title": "Etiología de las neumonías adquiridas en comunidad en la población infantil",
+            "publicationDate": "2021-10-08",
+            "workType": "article",
+            "authors": [
+              "Olga Morales",
+              "Harold Durango",
+              "Yenny González"
+            ],
+            "source": "Neumología Pediátrica",
+            "abstract": "Las infecciones respiratorias de vías aéreas inferiores siguen siendo una de las principales causas de mortalidad en niños pequeños alrededor del mundo, particularmente en países en desarrollo. La Neumonía Adquirida en la Comunidad (NAC), es la neumonía de etiología infecciosa que adquiere un individuo previamente sano, fuera de un hospital. En el 2012, la OMS, establece que S. pneumoniae y H. influenzae tipo b (Hib) son la primera y segunda causa más común de etiología bacteriana en niños, respectivamente; mientras que el Virus Sincitial Respiratorio es la causa más frecuente de neumonía viral. La evaluación y el manejo de un niño con una infección respiratoria de vías aéreas inferiores, se convierte un reto ya que no sólo las manifestaciones clínicas de las infecciones por virus, bacterias o bacterias atípicas pueden solaparse, sino que también ocurren frecuentemente coinfecciones. Los agentes etiológicos de las neumonías en niños se pueden dividir en 3 grupos: bacterias comunes (S. pneumoniae, H. influenza, S. aureus, M. catarrhalis, S. pyogenes, B. pertussis, M. tuberculosis, entre otros), virus respiratorios (VSR, Influenza A y B, Parainfluenza 1, 2 y 3, Adenovirus, Rhinovirus",
+            "citedByCount": 6,
+            "url": "https://doi.org/10.51451/np.v8i2.403",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1587533552",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1587533552",
+            "doi": null,
+            "title": "Estimación de la exposición a xenoestrógenos en el cáncer de mama y seguimiento de las pacientes tras el tratamiento instaurado",
+            "publicationDate": "2011-04-13",
+            "workType": "dissertation",
+            "authors": [
+              "Francisco Huertas Peña"
+            ],
+            "source": "Institutional Repository of the University of Granada (University of Granada)",
+            "abstract": "Tesis Univ. Granada. Departamento de Cirugia y sus especialidades. Leida el 1 de marzo de 2005",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W1587533552",
+            "primaryField": "Environmental Science"
+          },
+          {
+            "recordId": "crossref:10.31167/csecfv5i46.19908",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31167/csecfv5i46.19908",
+            "title": "El viaje de la vecería. Efectos transgeneracionales en la progenie de Pinus pinaster",
+            "publicationDate": "2020-10-22",
+            "workType": "journal-article",
+            "authors": [
+              "Nerea Mallo Nevado",
+              "Rafael Zas",
+              "Asier Rodriguez"
+            ],
+            "source": "Cuadernos de la Sociedad Española de Ciencias Forestales",
+            "abstract": "La vecería es el fenómeno por el cual ciertas especies de árboles alternan años de fuerte producción de flores, frutos o semillas con años de poca o ninguna. Un aspecto principal es que se trata de un fenómeno poblacional causado por la floración y fructificación sincronizadas de todos o la mayor parte de los individuos de una masa forestal. La alternancia entre cosechas abundantes y otras que no tiene una gran repercusión ecológica y económica tanto en el ámbito de la agricultura como en el forestal. Desde el punto de vista ecológico, la vecería repercute de forma directa en toda la comunidad de animales que dependen directa o indirectamente de las semillas o frutos, así como en la propia dinámica reproductiva de las masas arbóreas, cuya regeneración dependerá del banco de semillas disponibles en cada momento. La transmisión de caracteres a la progenie no sólo depende de la componente genética y ambiental sino también de la componente ambiental del entorno materno (plasticidad transgeneracional). Podemos entender la vecería como un fenómeno adaptativo poblacional que afecta a las propiedades de las semillas a través de mecanismos no ligados a conflictos por los recursos. &#x0D; &#",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31167/csecfv5i46.19908",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.7764/tesisuc/med/28673",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/tesisuc/med/28673",
+            "title": "Efectos de la hipercolesterolemia materna suprafisiológica sobre el tráfico de colesterol en la placenta humana.",
+            "publicationDate": "2023-03-09",
+            "workType": "dissertation",
+            "authors": [
+              "Bárbara Fuenzalida Saavedra"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/tesisuc/med/28673",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvjhzqzz.7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvjhzqzz.7",
+            "title": "La institucionalidad puede esperar:",
+            "publicationDate": "2015-06-25",
+            "workType": "book-chapter",
+            "authors": [
+              "JOSÉ BERNARDO MASINI AGUILERA"
+            ],
+            "source": "Medios de comunicación y derecho a la información en Jalisco, 2014",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctvjhzqzz.7",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35537/10915/71937",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/71937",
+            "title": "Efectos de la desregulación del sistema universitario en el mercado laboral en Perú",
+            "publicationDate": "2019-09-02",
+            "workType": "dissertation",
+            "authors": [
+              "César Edinho Del Pozo Loayza"
+            ],
+            "source": null,
+            "abstract": "En 1995 se reformó el sistema universitario peruano, flexibilizando los requerimientos para la entrada de nuevas universidades. El resultado de esta reforma fue un aumento relevante en el número de universidades, alrededor de 2018% entre 1996 y 2017. La reforma generó que una proporción significativa de trabajadores, especialmente aquellos nacidos después de 1980 alcancen estudios superiores, que en ausencia de la reforma no habría podido acceder al sistema universitario. Diferencias en la exposición a la reforma, en términos del año de nacimiento de los trabajadores permite recuperar efectos causales positivos de la educación universitaria sobre los salarios y mejoras en las condiciones laborales, principalmente una menor probabilidad de informalidad laboral.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/71937",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.35139438.10",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.35139438.10",
+            "title": "La justicia predictiva en Francia:",
+            "publicationDate": "2024-12-31",
+            "workType": "book-chapter",
+            "authors": [
+              "Michèle Mestrot"
+            ],
+            "source": "Estudios sobre los efectos de la aplicación de la Inteligencia Artificial en el Sistema Jurídico",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.35139438.10",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El ensayo alcanzó una precisión equilibrada del 84% en un cribado de 21 compuestos de referencia.",
+        "searchedAt": "2026-12-19T16:49:03.886Z",
+        "resultCount": 12,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 2
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7131915557",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7131915557",
+            "doi": null,
+            "title": "Efectos de un programa de entrenamiento muscular inspiratorio en pacientes tras un ictus en fase aguda y subaguda. Un ensayo clínico controlado aleatorizado.",
+            "publicationDate": "2021-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "A Tovar-Alcaraz"
+            ],
+            "source": "RIUCAM",
+            "abstract": "Tras un ictus, van a aparecer una combinación de déficits sensitivos, motores, cognitivos y/o emocionales, de los que la hemiparesia y la hemiplejia son los déficits sensitivo-motores más frecuentes. La asimetría del tono y sensibilidad que ambas conllevan, dificultan capacidades funcionales tales como el control del tronco, el control de la postura, el equilibrio y la marcha independiente del individuo, capacidades imprescindibles para la recuperación de su autonomía y su reinserción social y laboral. De la misma manera, diversas investigaciones sostienen que se asocia una alteración de la función pulmonar, y una disminución de la fuerza muscular inspiratoria. El entrenamiento muscular inspiratorio es un método seguro y eficaz para mejorar la fuerza y la resistencia muscular inspiratoria. Estudios recientes que han evaluado este entrenamiento en estos pacientes sostienen que éste provoca otros efectos como la mejora la función pulmonar, la tolerancia al ejercicio, disminuye la disnea y reduce las complicaciones respiratorias tras un ictus. Además, esta mejora de la fuerza muscular inspiratoria podría tener un efecto sobre el control de tronco y el equilibrio. Las investigaciones s",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W7131915557",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7132078912",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7132078912",
+            "doi": null,
+            "title": "Transfusión de hemoderivados en el ámbito extrahospitalario: una revisión sistemática",
+            "publicationDate": "2025-06-01",
+            "workType": "dissertation",
+            "authors": [
+              "Julio Rivera Biosca"
+            ],
+            "source": "TITULA",
+            "abstract": "Introducción: El trauma grave continúa siendo una causa importante de mortalidad a nivel mundial, y la hemorragia masiva es un factor clave. La atención prehospitalaria ha avanzado hacia enfoques más eficaces como la reanimación de control de daños. En este marco, la transfusión de hemoderivados extrahospitalaria surge como una estrategia prometedora, aunque la evidencia sobre su efectividad sigue siendo limitada y contradictoria, lo que justifica una revisión del tema. Objetivo: Este trabajo busca comparar la eficacia, seguridad y viabilidad de la transfusión de hemoderivados en el ámbito extrahospitalario frente a la transfusión convencional hospitalaria en pacientes con shock hemorrágico. También se analiza su impacto clínico, las complicaciones asociadas, nuevas estrategias y los criterios utilizados para su indicación. Metodología: Se realizó una revisión sistemática de artículos publicados entre 2015 y 2025, siguiendo la guía PRISMA. Se consultaron las bases de datos PubMed, Web of Science y CINAHL, aplicando criterios de inclusión estrictos. Finalmente, se seleccionaron 14 estudios relevantes, principalmente ensayos clínicos aleatorizados y metaanálisis. Resultados: Los estu",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W7132078912",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2530135186",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2530135186",
+            "doi": null,
+            "title": "Cribado de germoplasma de tomate y especies silvestres relacionadas para su uso en programas de mejora de tomate con elevado contenido en ácido L-ascórbico",
+            "publicationDate": "2014-07-28",
+            "workType": "dissertation",
+            "authors": [
+              "David Drago Domenech"
+            ],
+            "source": "Repositori UJI (Universitat Jaume I)",
+            "abstract": "tomate y especies relacionadas",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2530135186",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1496735336",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1496735336",
+            "doi": null,
+            "title": "Validación de la versión española del BDI-FS: un instrumento para la detección de la depresión en atención primaria",
+            "publicationDate": "2012-10-18",
+            "workType": "dissertation",
+            "authors": [
+              "Amaia Izquierdo"
+            ],
+            "source": "Library Open Repository (Universidad Complutense Madrid)",
+            "abstract": "La evaluación es una parte fundamental de la psicología clínica y de la salud y, en general, de todas las disciplinas clínicas. La evaluación se desarrolla y es importante a lo largo de todo el proceso terapéutico, y así es entendida en esta tesis doctoral, es decir, se trataría tanto de la detección, exploración y diagnóstico de patologías como de la monitorización del progreso terapéutico y de los cambios clínicamente significativos, y para cada uno de esos objetivos es importante contar con instrumentos con las debidas garantías de fiabilidad y validez. En particular, esta tesis doctoral versa sobre la validación psicométrica de un instrumento en la población española de pacientes de atención primaria (AP). Se trata de un instrumento para la evaluación de la sintomatología depresiva y el cribado de trastornos depresivos en pacientes médicos, el Inventario de Depresión de Beck–Cribado Rápido o BDI-FS (Beck Depression Inventory–Fast Screen). Sin embargo, este instrumento puede también utilizarse en otros tipos de pacientes (p. ej., pacientes médicos hospitalizados, pacientes geriátricos) y para otros tipos de objetivos (p. ej., para la monitorización del progreso terapéutico) y, s",
+            "citedByCount": 4,
+            "url": "https://openalex.org/W1496735336",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W193302849",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W193302849",
+            "doi": null,
+            "title": "Evaluación in vitro e in vivo del potencial bioactivo sobre neuroprotección y obesidad de un extracto de olivo",
+            "publicationDate": "2014-04-01",
+            "workType": "dissertation",
+            "authors": [
+              "Carmen Veciana-Galindo"
+            ],
+            "source": "RediUMH (Universidad Miguel Hernández de Elche)",
+            "abstract": "El olivo constituye una fuente de compuestos bioactivos. Algunos de estos compuestos han mostrado beneficios para la salud, sinedo objeto de esta tesis la evaluacion de un extracto procedente del olivo en materia de neuroproteccion y regulacion de la obesidad, mediante el empleo de ensayos in vitro e in vivo. Para ello se determina en primer lugar la citotoxicidad en lineas celulares asi como la bioseguridad del extracto en modelos in vivo como es el modelo de pez cebra. En cuanto a los estudios de neuroproteccion, se evalua el extracto con ensayos in vitro mediante un analisis generico de la actividad del extracto con un biomarcador como NFKb y un analisis especifico de la expresion genica mediante los genes Bax y Bcl2. En la evaluacion de la neuroproteccion se emplea el modelo in vivo de pez cebra estudiando el efecto del extracto en fenomenos de neuroproteccion y desarrollo del SNC. Para el estudio de la regulacion de la obesidad se emplean las lineas celulares de fibroblasto diferenciadas en adipocitos y se mide la reduccion de cumulos de grasa con el extracto, a continuacion un analisis mas especifico de la expresion genica con los genes leptina y grelina. En el modelo in vivo",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W193302849",
+            "primaryField": "Chemistry"
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvt9k3fk.10",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvt9k3fk.10",
+            "title": "EL TIEMPO DE LOS ÁNGELES",
+            "publicationDate": "2015-05-25",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El aroma del tiempo",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctvt9k3fk.10",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4995/ia.2004.2519",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/ia.2004.2519",
+            "title": "Influencia de la advección de calor sensible en la precisión de los métodos de cálculo de la evapotranspiración de referencia en el valle del Guadalquivir",
+            "publicationDate": "2004-03-31",
+            "workType": "journal-article",
+            "authors": [
+              "Pedro Gavilán",
+              "Joaquín Berengena"
+            ],
+            "source": "Ingeniería del agua",
+            "abstract": "El método más generalizado de cálculo de las necesidades de agua de los cultivos, propuesto por Doorenbos y Pruitt (1975), obliga a calcular previamente la llamada evapotranspiración de referencia (ETo). Se dispone de numerosos métodos para ello, principalmente en función de las variables meteorológicas. Durante los años 1999, 2000 y 2001 se realizó una evaluación lisimétrica diaria y horaria de diferentes métodos de estimación de la ETo, en las condiciones advectivas del valle del Guadalquivir en Córdoba. Para ello se utilizaron un lisímetro gravimétrico, con una resolución de 0.02 mm h-1, y una estación agrometeorológica automática, que registraron valores horarios de evapotranspiración y de las principales variables meteorológicas, respectivamente, ubicados sobre una parcela de festuca (Festuca arundinacea Schreb.). Para estimaciones diarias, los métodos más precisos fueron, por este orden, el de Penman, con una función de viento ajustada a las condiciones locales, y el de Penman-Monteith FAO-56. Los tres métodos evaluados recomendados en el manual FAO-24 dieron lugar a sobrestimaciones considerables. Para estimaciones horarias, el método de Penman-Monteith subestimó para valore",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4995/ia.2004.2519",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv13vdgmh.7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv13vdgmh.7",
+            "title": "LA PONDERACION Y EL ANÁLISIS ECONÓMICO DEL DERECHO INTEGRADOS:",
+            "publicationDate": "2013-10-28",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La ponderación y el Análisis Económico del Derecho integrados",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv13vdgmh.7",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31819/9783954878338-016",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31819/9783954878338-016",
+            "title": "El ensayo según Pedro Salinas: una literatura de remoción de conciencia",
+            "publicationDate": "2015-12-31",
+            "workType": "book-chapter",
+            "authors": [
+              "Natalia Vara Ferrero"
+            ],
+            "source": "Ondulaciones",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31819/9783954878338-016",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4272/978-84-9745-061-4.ch6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4272/978-84-9745-061-4.ch6",
+            "title": "El ciclo de vida medio del cliente",
+            "publicationDate": "2011-01-19",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Un modelo integral de gestion del valor de clientes: Una nueva forma de gestion en banca",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4272/978-84-9745-061-4.ch6",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:PMC6592539",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LIX Congreso Nacional de la Sociedad Española de Hematología y Hemoterapia : Málaga, España, 26–28 de octubre, 2017",
+            "publicationDate": "2017-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC6592539",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC4622474",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LVII CONGRESO NACIONAL DE LA SOCIEDAD ESPAÑOLA DE HEMATOLOGÍA Y HEMOTERAPIA, VALENCIA, SPAIN, 22–24 DE OCTUBRE, 2015",
+            "publicationDate": "2015-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC4622474",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "107add96b3fcad114091",
+    "slug": "analisis-de-la-plataforma-sydlab-one-para-el-cribado-de-toxicidad-dart",
+    "title": "Análisis de la plataforma SydLab™ One para el cribado de toxicidad DART",
+    "excerpt": "Evaluación de una nueva metodología basada en fenómica de Caenorhabditis elegans para la identificación temprana de riesgos en toxicidad reproductiva y del desarrollo.",
+    "category": "biotecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-19T16:51:10.804Z",
+    "tags": [
+      "biotecnologia",
+      "veterinary",
+      "animal-testing-and-alternatives",
+      "environmental-toxicology-and-ecotoxicology",
+      "zebrafish-biomedical-research-applications"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Contexto y necesidad de nuevas metodologías",
+        "paragraphs": [
+          "La evaluación de la toxicidad para el desarrollo y la reproducción (DART) en vertebrados enfrenta desafíos críticos debido a su elevado coste y lentitud, lo que dificulta el escalado para bibliotecas químicas extensas. Aunque los ensayos in vitro ofrecen un mayor rendimiento, el documento señala que sus lecturas suelen ser no integrativas y no reflejan la fisiología de un organismo completo. En este contexto, las Metodologías de Nuevo Enfoque (NAMs) se proponen como un puente para mantener la complejidad fisiológica mediante modelos in vivo no mamíferos que permitan una mayor escalabilidad en los procesos de cribado."
+        ]
+      },
+      {
+        "heading": "Funcionamiento y capacidades de SydLab™ One",
+        "paragraphs": [
+          "La plataforma SydLab™ One se describe como un sistema totalmente automatizado e integrado que permite la fenómica de alto contenido en Caenorhabditis elegans. El sistema facilita el cultivo estandarizado y el monitoreo continuo de variables clave como el crecimiento, la reproducción y el desarrollo de la progenie. Según el trabajo, esta capacidad de observación permite realizar comparaciones directas entre diferentes compuestos y experimentos. Además, la metodología demostró capacidad para distinguir entre la toxicidad materna y los efectos específicos dirigidos directamente a los embriones o a la progenie."
+        ]
+      },
+      {
+        "heading": "Validación y resultados del cribado",
+        "paragraphs": [
+          "Para validar la resolución del ensayo, se utilizaron dos compuestos de referencia tras establecer las dinámicas basales bajo condiciones de control. El estudio reporta un cribado ciego de 21 compuestos de referencia con resultados conocidos en vertebrados, junto con un cribado aplicado de 45 compuestos, principalmente agroquímicos. Los resultados obtenidos muestran precisiones equilibradas del 84% y 78% para estos dos grupos, respectivamente. El autor plantea que SydLab™ One puede funcionar como una herramienta práctica para la identificación temprana de peligros y la priorización de compuestos antes de proceder a estudios en vertebrados."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio propone a SydLab™ One como una alternativa tecnológica para optimizar el cribado DART mediante el uso de modelos no mamíferos automatizados. Si bien los resultados muestran precisiones significativas en compuestos de referencia y agroquímicos, la plataforma se posiciona como una herramienta de identificación temprana y priorización, no como un sustituto definitivo de los estudios en vertebrados, cuya complejidad fisiológica sigue siendo un factor diferenciador."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Whole-organism phenomics for developmental and reproductive toxicity screening",
+        "url": "https://doi.org/10.1038/s41598-026-84623-8"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
