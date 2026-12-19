@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T16:51:10.939Z",
+  "updatedAt": "2026-12-19T21:04:40.914Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -6781,6 +6781,206 @@
       ],
       "proposalPath": "editorial/proposals/657e882212e830b6e2db.json",
       "proposalCommittedAt": "2026-12-19T16:51:10.939Z"
+    },
+    {
+      "id": "e92362da25f8adecf2e8",
+      "candidateTitle": "Heterogeneous Delays Bias Bump Stability While Preserving a Continuous Attractor",
+      "generatedAt": "2026-12-19T21:03:49.316Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la estabilidad en atractores continuos bajo retrasos de propagación heterogéneos",
+        "dek": "Un estudio sobre campos neuronales examina cómo la topografía de los retrasos sinápticos afecta la estabilidad de los bultos sin alterar la continuidad del atractor.",
+        "summary": "La investigación analiza el impacto de los retrasos de propagación heterogéneos en la codificación de variables continuas dentro de modelos de atractores de bulto (bump attractors). El trabajo propone que, si bien la forma de los bultos estacionarios permanece constante, la heterogeneidad en los tiempos de señalización altera su estabilidad local y su posición final.",
+        "category": "tecnologia",
+        "sections": [
+          {
+            "heading": "Modelado de retrasos en la arquitectura neuronal",
+            "paragraph": "Los modelos de circuitos neuronales convencionales suelen asumir que los retrasos de propagación son uniformes o dependen exclusivamente de la distancia entre neuronas, lo que preserva la simetría de traslación. No obstante, este trabajo plantea que la topografía heterogénea de la arquitectura neuronal real podría imponer relaciones de retraso más complejas. El estudio se centra en un campo neuronal donde el retraso de acoplamiento depende de las posiciones tanto de las neuronas presinápticas como de las postsinápticas, buscando entender cómo esta variabilidad afecta la codificación de variables continuas.",
+            "source_ids": [
+              "primary:e92362da25f8adecf2e8"
+            ]
+          },
+          {
+            "heading": "Dinámica de estabilidad y perturbaciones",
+            "paragraph": "Mediante la linealización de las ecuaciones de interfaz, los autores obtienen un sistema de ecuaciones diferenciales con retraso para rastrear los bordes de los bultos. El análisis revela que, aunque la forma de los bultos estacionarios no se ve afectada, su estabilidad local sí experimenta cambios significativos. Para perturbaciones de mayor magnitud, se emplea un flujo de bordes no lineal que mantiene la evolución no lineal de las posiciones de los bordes, permitiendo observar cómo la heterogeneidad influye en la respuesta del sistema ante cambios en el ancho del bulto.",
+            "source_ids": [
+              "primary:e92362da25f8adecf2e8"
+            ]
+          },
+          {
+            "heading": "Persistencia del modo de traslación",
+            "paragraph": "A pesar de la heterogeneidad introducida, el modo de traslación marginalmente estable persiste, lo que significa que el continuo de bultos se mantiene intacto. Sin embargo, el estudio identifica que las perturbaciones en el ancho del bulto impulsan su movimiento a lo largo de dicho continuo, sesgando el punto donde este se establece finalmente. Utilizando una expansión de modos de Fourier para heterogeneidades débiles, el trabajo sugiere que el desplazamiento final está determinado por las diferencias en la estructura de los retrasos de propagación.",
+            "source_ids": [
+              "primary:e92362da25f8adecf2e8"
+            ]
+          }
+        ],
+        "conclusion": "El estudio demuestra que la heterogeneidad en los retrasos de propagación no destruye el atractor continuo, pero sí introduce un sesgo en la posición de los bultos ante perturbaciones de ancho. El hallazgo principal reside en la distinción entre la forma estacionaria del bulto, que permanece inalterada, y su estabilidad local, que se ve condicionada por la topografía de los retrasos sinápticos."
+      },
+      "references": [
+        {
+          "recordId": "primary:e92362da25f8adecf2e8",
+          "provider": "Fuente primaria",
+          "title": "Heterogeneous Delays Bias Bump Stability While Preserving a Continuous Attractor",
+          "abstract": "arXiv:2612.27747v1 Announce Type: new Abstract: Propagation delays arise in neural circuits from the finite speed of membrane and synaptic signaling. Circuit models typically take delays to be uniform or to depend on the distance between neurons, which preserves translation symmetry. However, the heterogeneous topography of neural architecture may impose more intricate propagation delay relationships. We study a neural field whose coupling delay depends on the positions of both presynaptic and postsynaptic neurons, and we ask how this heterogeneity affects the encoding of continuous variables in bump attractors. The form of stationary bumps is unaffected, but their local stability is. To study these effects, we linearize the interface equations to obtain a delay differential equation system tracking bump edges. For larger perturbations, a nonlinear edge flow retains the nonlinear evolution of the edge positions. The marginally stable translation mode persists, so the continuum of bumps remains, but width perturbations drive a bump along it and bias where it settles. This linear system and a Fourier-mode expansion for weak heterogeneity show that the final shift is set by the differ",
+          "publicationDate": "2026-12-18T05:00:00.000Z",
+          "source": "arXiv — Neuroscience",
+          "url": "https://arxiv.org/abs/2612.27747",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "54e0b5f63d007a97e70e",
+      "candidateTitle": "A controlled evaluation of three commercial pelleted diets in captive monk parakeets (Myiopsitta monachus) using a reproducible framework for psittacine nutrition research part I: an exploratory analysis of feed intake, clinical health measures, and physiological outcomes",
+      "generatedAt": "2026-12-19T21:04:07.751Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Evaluación de dietas comerciales en pellet para cotorras monje: un análisis exploratorio de salud y fisiología",
+        "dek": "Un estudio de once meses compara el impacto de tres formulaciones nutricionales en Myiopsitta monachus, identificando divergencias en la respuesta fisiológica y la incidencia de eventos adversos.",
+        "summary": "La investigación analiza cómo tres dietas comerciales de pellet afectan la salud clínica y los parámetros fisiológicos de 40 cotorras monje adultas. Mediante un diseño longitudinal, se observaron diferencias significativas en la regulación de electrolitos, la carga de eventos adversos y la estabilidad metabólica entre los grupos experimentales.",
+        "category": "naturaleza",
+        "sections": [
+          {
+            "heading": "Metodología y diseño del estudio",
+            "paragraph": "El estudio empleó un diseño longitudinal de 11 meses con 40 ejemplares adultos de Myiopsitta monachus, distribuidos mediante aleatorización estratificada por peso y edad. Se evaluaron tres tipos de dietas en pellet: una con sabores naturales, otra sin colorantes ni sabores artificiales, y una tercera de carácter orgánico y alta energía. El objetivo fue aislar los efectos dietéticos bajo condiciones estandarizadas, monitoreando la ingesta diaria, el peso corporal, la condición muscular, análisis hematológicos y bioquímicos, así como la presencia de eventos de salud adversos.",
+            "source_ids": [
+              "primary:54e0b5f63d007a97e70e"
+            ]
+          },
+          {
+            "heading": "Divergencias en la respuesta fisiológica",
+            "paragraph": "Los resultados revelaron trayectorias longitudinales distintas entre los grupos. La Dieta A mostró señales de mayor tensión fisiológica acumulada, manifestada en un incremento de leucocitos y heterófilos, la detección de heterófilos tóxicos, mayor severidad en barras de estrés y una mayor incidencia de lipomas. Por su parte, la Dieta B presentó desviaciones relacionadas con la regulación de electrolitos, específicamente en los niveles de sodio (Na) y cloro (Cl). En contraste, la Dieta C demostró una mayor estabilidad en la regulación mineral y concentraciones de lactato más bajas.",
+            "source_ids": [
+              "primary:54e0b5f63d007a97e70e"
+            ]
+          },
+          {
+            "heading": "Eventos adversos y mortalidad",
+            "paragraph": "Un hallazgo crítico fue la carga de eventos adversos, la cual fue notablemente superior en el grupo de la Dieta A, registrándose incluso un caso de mortalidad en este grupo. Este exceso de eventos persistió en los modelos estadísticos incluso tras omitir el fallecimiento y considerar la dependencia entre congéneres. La Dieta C se caracterizó por mantener una menor carga de eventos adversos en comparación con las otras formulaciones. El estudio sugiere que, en psitácidos de larga vida, las diferencias fisiológicas sutiles podrían influir en la carga alostática a largo plazo.",
+            "source_ids": [
+              "primary:54e0b5f63d007a97e70e"
+            ]
+          }
+        ],
+        "conclusion": "El estudio identifica diferencias significativas en la respuesta fisiológica y clínica de las cotorras monje según la dieta de pellet consumida. Mientras la Dieta C mostró mayor estabilidad metabólica, la Dieta A se asoció con mayor tensión fisiológica y eventos adversos. No obstante, los autores señalan que estos resultados provienen de un análisis exploratorio y que las diferencias observadas podrían requerir décadas para manifestar su impacto total en la resiliencia de especies longevas."
+      },
+      "references": [
+        {
+          "recordId": "primary:54e0b5f63d007a97e70e",
+          "provider": "Fuente primaria",
+          "title": "A controlled evaluation of three commercial pelleted diets in captive monk parakeets (Myiopsitta monachus) using a reproducible framework for psittacine nutrition research part I: an exploratory analysis of feed intake, clinical health measures, and physiological outcomes",
+          "abstract": "Introduction Pelleted diets are widely recommended for captive psittacines, yet few controlled trials have evaluated their long-term effects on health and behavior. We conducted an exploratory 11-month study in adult Monk Parakeets (Myiopsitta monachus) comparing feed intake, clinical health, and systemic physiology across three commercially available pelleted diets marketed as nutritionally balanced. Methods Forty grossly clinically healthy adults (20 pairs) from a research colony were assigned by stratified randomization (body weight (BW) and age) to three diets in a blocked longitudinal design (Diets A and B each occupied one of two adjacent MegaBlocks in the same room, and Diet C both) and maintained on 100% pelleted formulations to isolate diet effects under standardized conditions. The formulations contained natural flavors and food-grade dyes; no artificial dyes or flavors; or were organic and high-energy. Monitoring included daily feed intake and waste, BW and muscle condition scores, repeated physical examinations, hematologic and plasma biochemical analyses, adverse health events, and end-of-study blood lactate. Results Baseline parameters were comparable among groups (feed variables used an early post-transition reference period), and most analytes remained within conventional reference intervals. However, longitudinal trajectories diverged across diets. Diet A showed the strongest signals of cumulative physiological strain, including increasing leukocyte and heterophil counts, occasional but exclusive detection of toxic heterophils, greater stress bar severity, more and larger lipomas, more abnormal examination findings, the greatest adverse event burden, and the only mortality among the 40 birds. The Diet A adverse-event excess persisted when the death was omitted and cage-mates were modeled as dependent; no diet contrast changed direction when Diet C was restricted to the shared MegaBlock. Diet B diverged primarily through electrolyte regulation, including increases in Na and Cl, and intake-output dynamics. Diet C remained comparatively stable across domains, maintaining balanced mineral regulation, lower adverse event burden, and lower lactate concentrations. Discussion In long-lived parrots, modest but sustained physiological differences may accumulate over years to decades, altering allostatic load and influencing long-term health, resilienc",
+          "publicationDate": "2026-12-18T00:00:00.000Z",
+          "source": "OpenAlex — Veterinary",
+          "url": "https://doi.org/10.3389/fvets.2026.1963140",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "977eed0c5560d137e021",
+      "candidateTitle": "Bacillus subtilis preserves carbohydrate-fermenting gut microbial functions and microbial community composition compared with carbadox in Escherichia coli-challenged piglets",
+      "generatedAt": "2026-12-19T21:04:28.465Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis del impacto de Bacillus subtilis frente al carbadox en la microbiota intestinal de lechones",
+        "dek": "Un estudio comparativo evalúa cómo la suplementación con Bacillus subtilis preserva la composición microbiana y las funciones metabólicas en lechones desafiados con Escherichia coli, frente al uso de carbadox.",
+        "summary": "La investigación analiza la eficacia de Bacillus subtilis como microbio de alimentación directa (DFM) en comparación con el antibiótico carbadox en lechones destetados con desafío de E. coli F18. El estudio utiliza secuenciación de genoma completo para observar cambios en la abundancia de géneros bacterianos, rutas metabólicas y perfiles de resistencia antimicrobiana (AMR).",
+        "category": "naturaleza",
+        "sections": [
+          {
+            "heading": "Metodología y diseño experimental",
+            "paragraph": "El estudio empleó un diseño con cuatro tratamientos en lechones destetados: un control negativo sin desafío de E. coli, un control positivo con desafío, un grupo con carbadox (50 mg/kg) y un grupo con Bacillus subtilis (2.56 × 10^9 CFU/kg). Tras 21 días de la inoculación inicial de E. coli, se recolectaron muestras fecales de 32 individuos para realizar una secuenciación de genoma completo (Whole Genome Shotgun Sequencing) mediante la plataforma NovaSeq S4 PE150, permitiendo un análisis detallado del ADN microbiano total.",
+            "source_ids": [
+              "primary:977eed0c5560d137e021"
+            ]
+          },
+          {
+            "heading": "Alteraciones en la composición y función microbiana",
+            "paragraph": "Los resultados indican que la suplementación con Bacillus subtilis mantuvo una mayor abundancia relativa de Lactobacillus, Bifidobacterium y Gemmiger en comparación con el grupo de carbadox, además de reducir la presencia de Streptococcus y Clostridium. En términos funcionales, el grupo DFM mostró una mayor abundancia en rutas de metabolismo de carbohidratos, como la degradación de glucosa y xilosa, y en la biosíntesis de L-lisina y L-metionina I, mientras que el carbadox mostró una menor abundancia en rutas como la glucólisis.",
+            "source_ids": [
+              "primary:977eed0c5560d137e021"
+            ]
+          },
+          {
+            "heading": "Perfiles de resistencia antimicrobiana (AMR)",
+            "paragraph": "El análisis de genes de resistencia mostró que el grupo de control negativo presentó el conteo total más alto de genes AMR, mientras que el grupo de carbadox registró el nivel más bajo. Específicamente, el carbadox incrementó la abundancia de genes de resistencia a aminoglucósidos y redujo la de rifamicina. Por su parte, la administración de Bacillus subtilis logró disminuir la abundancia del gen de resistencia a la cefamicina en comparación con el control negativo, sugiriendo un impacto diferenciado sobre el perfil de resistencia.",
+            "source_ids": [
+              "primary:977eed0c5560d137e021"
+            ]
+          }
+        ],
+        "conclusion": "El estudio sugiere que Bacillus subtilis actúa preservando poblaciones microbianas beneficiosas y funciones metabólicas clave frente al desafío de E. coli, a diferencia del carbadox. No obstante, los hallazgos se limitan a la observación de perfiles de resistencia específicos y cambios en la microbiota bajo condiciones controladas, planteando su potencial como aditivo alimentario para la salud intestinal."
+      },
+      "references": [
+        {
+          "recordId": "primary:977eed0c5560d137e021",
+          "provider": "Fuente primaria",
+          "title": "Bacillus subtilis preserves carbohydrate-fermenting gut microbial functions and microbial community composition compared with carbadox in Escherichia coli-challenged piglets",
+          "abstract": "Growing evidence suggests that direct-fed microbials (DFM) can improve growth performance and immune responses in pigs and may serve as promising alternatives to antibiotic growth promoters. This study compared the impacts of carbadox and Bacillus subtilis on the fecal microbiome, functional metabolic pathways, and antimicrobial resistance (AMR) gene profiles of weaned pigs challenged with Escherichia coli (E. coli) F18. Four experimental treatments were: (1) negative control, without E. coli challenge, (2) positive control, with E. coli challenge, (3) antibiotic group, 50 mg/kg of carbadox with E. coli challenge, and (4) DFM group, 2.56 × 10 9 CFU/kg of Bacillus subtilis with E. coli challenge. Fecal samples (n = 32) were directly collected from the rectum on day 21 after the first E. coli inoculation. Total microbial DNA was extracted and subjected to Whole Genome Shotgun Sequencing (NovaSeq S4 PE150). At the genus level, DFM maintained (p < 0.05) the relative abundance of Lactobacillus, Bifidobacterium, and Gemmiger, compared with carbadox. DFM supplementation also decreased (p < 0.05) the relative abundance of Streptococcus and Clostridium. Functionally, the DFM group exhibited greater (p < 0.05) relative abundances of pathways involved in carbohydrate metabolism, including glucose and xylose degradation than the carbadox group. Core metabolic pathways, including glycolysis, were less (p < 0.05) abundant in the carbadox group. DFM group exhibited greater (p < 0.05) abundance of L-lysine and L-methionine biosynthesis I, compared with carbadox group. Negative control group had the highest (p < 0.05) total count of AMR genes, while carbadox group had the lowest among all treatments. Carbadox increased (p < 0.05) the abundances of aminoglycoside resistance genes, while reducing the rifamycin resistance gene. In contrast, DFM supplementation reduced (p < 0.05) the abundance of the cephamycin resistance gene compared with negative control. Overall, Bacillus subtilis helped preserve beneficial gut microbial populations and metabolic functions while reducing selected antimicrobial resistance genes, supporting its potential as a promising feed additive for improving overall gut health in weaned pigs challenged with E. coli F18.",
+          "publicationDate": "2026-12-18T00:00:00.000Z",
+          "source": "OpenAlex — Veterinary",
+          "url": "https://doi.org/10.3389/fmicb.2026.2054265",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "832aa70fc0e0d8d24e0e",
+      "candidateTitle": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
+      "generatedAt": "2026-12-19T21:04:40.913Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis del posible resguardo clandestino de un manuscrito católico por Sir John Gage",
+        "dek": "Un hallazgo de seis páginas sugiere que un ejecutor de las reformas de Enrique VIII pudo haber preservado material religioso prohibido.",
+        "summary": "Investigadores han identificado evidencia que vincula a Sir John Gage con la protección secreta de un manuscrito católico durante la era Tudor, desafiando la percepción de su lealtad absoluta a las reformas religiosas de Enrique VIII.",
+        "category": "ciencia",
+        "sections": [
+          {
+            "heading": "Contexto del hallazgo documental",
+            "paragraph": "La investigación se centra en el descubrimiento de seis páginas que se consideraban desaparecidas de un manuscrito católico de carácter sensible. Este hallazgo permite plantear la hipótesis de que Sir John Gage, una figura de gran influencia y ejecutor de las reformas religiosas de Enrique VIII, pudo haber actuado de manera distinta a su función oficial. El análisis sugiere que estas páginas fueron preservadas de forma deliberada en lugar de ser destruidas según los mandatos de la época.",
+            "source_ids": [
+              "primary:832aa70fc0e0d8d24e0e"
+            ]
+          },
+          {
+            "heading": "Implicaciones sobre la lealtad de Gage",
+            "paragraph": "El estudio de estas páginas ofrece una perspectiva sobre las posibles lealtades conflictivas de Gage dentro del marco de la era Tudor. Si bien su rol público era asegurar el cumplimiento de las reformas religiosas, la evidencia de la salvaguarda de este texto sugiere la existencia de esfuerzos clandestinos para proteger el conocimiento religioso católico. Este comportamiento plantea una dualidad entre su deber institucional y sus acciones privadas de preservación documental.",
+            "source_ids": [
+              "primary:832aa70fc0e0d8d24e0e"
+            ]
+          },
+          {
+            "heading": "Alcance y limitaciones de la evidencia",
+            "paragraph": "Es importante señalar que la presencia de estas seis páginas constituye una evidencia de preservación, pero no permite determinar con certeza la totalidad de las motivaciones de Gage. El trabajo se limita a la identificación de este acto de salvaguarda y no establece un patrón de conducta sistemático sin más pruebas. La investigación proporciona una visión de los métodos de preservación de conocimiento en contextos de censura, pero la interpretación de la intención de Gage sigue siendo una hipótesis basada en el hallazgo.",
+            "source_ids": [
+              "primary:832aa70fc0e0d8d24e0e"
+            ]
+          }
+        ],
+        "conclusion": "El hallazgo de las páginas sugiere que Sir John Gage pudo haber protegido un manuscrito católico prohibido, lo que indica posibles lealtades duales. No obstante, la evidencia se limita a este acto de preservación específico y no permite confirmar de forma definitiva la naturaleza de sus motivaciones personales."
+      },
+      "references": [
+        {
+          "recordId": "primary:832aa70fc0e0d8d24e0e",
+          "provider": "Fuente primaria",
+          "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
+          "abstract": "Researchers have uncovered evidence that Sir John Gage, a powerful enforcer of Henry VIII’s religious reforms, secretly safeguarded a dangerous Catholic manuscript. The discovery of six missing pages reveals his conflicting loyalties and offers a fascinating glimpse into clandestine efforts to preserve religious knowledge during the Tudor era.",
+          "publicationDate": "2026-12-16T11:41:05.000Z",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
