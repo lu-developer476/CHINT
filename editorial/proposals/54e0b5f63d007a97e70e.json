@@ -1,0 +1,800 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "54e0b5f63d007a97e70e",
+  "createdAt": "2026-12-19T21:04:07.751Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "openalex-field-https://openalex.org/fields/34",
+    "name": "OpenAlex — Veterinary",
+    "url": "https://doi.org/10.3389/fvets.2026.1963140",
+    "publishedAt": "2026-12-18T00:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio exploratorio de 11 meses evaluó el impacto de tres dietas comerciales en pellet en 40 cotorras monje (Myiopsitta monachus). Se compararon formulaciones con sabores naturales, sin colorantes artificiales y una opción orgánica de alta energía. Los resultados mostraron divergencias longitudinales significativas: la Dieta A presentó señales de mayor tensión fisiológica, incluyendo aumento de leucocitos, heterófilos tóxicos, mayor severidad de barras de estrés, más lipomas y la única mortalidad registrada. La Dieta B mostró alteraciones en la regulación de electrolitos (Na y Cl). La Dieta C se mantuvo más estable, con mejor regulación mineral, menor carga de eventos adversos y concentraciones de lactato más bajas.",
+    "research_questions": [
+      "¿Cómo afectan tres dietas comerciales en pellet la salud clínica y la fisiología sistémica de las cotorras monje a largo plazo?",
+      "¿Existen diferencias significativas en la carga de eventos adversos y parámetros hematológicos entre dietas con distintos perfiles de ingredientes?",
+      "¿De qué manera la composición de la dieta influye en la regulación de electrolitos y el estrés fisiológico en psitácidos cautivos?"
+    ],
+    "claims_to_verify": [
+      "La Dieta A se asocia con un mayor riesgo de eventos adversos, incluyendo mortalidad y anomalías hematológicas.",
+      "La Dieta B provoca cambios en la regulación de electrolitos, específicamente incrementos en Na y Cl.",
+      "La Dieta C ofrece una mayor estabilidad fisiológica y menor carga de eventos adversos en comparación con las otras dietas.",
+      "Las diferencias en la dieta pueden influñar en la carga alostática y la salud a largo plazo de los loros."
+    ],
+    "limitations": [
+      "Estudio exploratorio de corta duración (11 meses) para especies de larga vida.",
+      "Tamaño de muestra limitado (40 aves).",
+      "Diseño de bloques donde las dietas compartían espacio (MegaBlocks), lo que podría introducir variables de entorno.",
+      "Resultados basados en una sola especie (Myiopsitta monachus)."
+    ],
+    "suggested_angle": "Comparativa de la estabilidad fisiológica y la carga de eventos adversos entre tres dietas comerciales en pellet para psitácidos.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-19T11:46:03.276Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "La Dieta A se asocia con un mayor riesgo de eventos adversos, incluyendo mortalidad y anomalías hematológicas.",
+        "searchedAt": "2026-12-19T11:45:44.279Z",
+        "resultCount": 15,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 5
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2991064792",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2991064792",
+            "doi": "https://doi.org/10.31434/rms.v4i9.319",
+            "title": "Factores para un embarazo de riesgo",
+            "publicationDate": "2019-09-01",
+            "workType": "article",
+            "authors": [
+              "Esteban Sánchez Gaitán"
+            ],
+            "source": "Revista Medica Sinergia",
+            "abstract": "El embarazo de riesgo se define como el embarazo en el que se detectan una o más factores que podrían causar un riesgo para la gestación actual, pudiendo afectar negativamente los resultados materno fetales. Algunos factores de riesgos atención son: edad materna, estilo de vida poco saludables, enfermedades co-esxistentes, etc. Es de suma importancia los controles periódicos y tempranos ya que al identificar un embarazo temprano se puede abordar con mejor calidad cualquier factor de riesgo que presente.",
+            "citedByCount": 56,
+            "url": "https://doi.org/10.31434/rms.v4i9.319",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2484998073",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2484998073",
+            "doi": null,
+            "title": "Análisis de los beneficios y riesgos de la fortificación de harina de trigo con ácido fólico en Chile",
+            "publicationDate": "2014-06-27",
+            "workType": "dissertation",
+            "authors": [
+              "Cecilia Castillo-Lancellotti"
+            ],
+            "source": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+            "abstract": "La fortificación mandataria de harina de trigo con ácido fólico ha sido implementada en numerosos países con el objetivo de reducir el número de recién nacidos con defectos del tubo neural (DTN). Chile implementó esta intervención nutricional a partir del año 2000. El ácido fólico es la vitamina más utilizada en alimentos fortificados y suplementos vitamínicos y corresponde a una forma más oxidada que la natural. Actúa como cofactor y co-sustrato para la metilación biológica y la síntesis de ácidos nucleicos, transportando unidades activas monocarbonadas necesarias para la síntesis de purinas y timidilato, así como para la síntesis, replicación y reparación del ácido desoxirribonucleico (ADN). La revisión sistemática de estudios no controlados de diferentes países que fortifican harina con ácido fólico muestra una importante reducción de DTN. En Chile esta reducción alcanza a 55% considerando un período de diez años a partir del inicio de la fortificación. Chile monitorea el nivel de ácido fólico en harina de trigo desde el año 2005. El análisis de esta información muestra una importante dispersión del nivel de ácido fólico cuando se compara con lo establecido en la norma chilena (",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2484998073",
+            "primaryField": "Nursing"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2799346047",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2799346047",
+            "doi": null,
+            "title": "Factores de Riesgo de Compromiso Cardíaco en Pacientes con Lupus Eritematoso Sistémico",
+            "publicationDate": "2010-01-16",
+            "workType": "dissertation",
+            "authors": [
+              "Miranda Pinto Alejandro Ruthbaldo"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "Introducción: El Lupus Eritematoso sistémico es una enfermedad crónica inflamatoria multisistemica cuya incidencia está en aumento. Actualmente la enfermedad cardiovascular puede ser causa de morbilidad y mortalidad en los pacientes con LES por lo cual desde el punto de vista epidemiológico es importante señalar que factores de riesgo cardiovascular pueden explicar satisfactoriamente la arteriosclerosis temprana y acelerada que padecen estos pacientes y que finalmente es causa de muerte. Metodología: Se realizo un estudio con 34 pacientes los cuales se distribuyeron en dos grupos; 17 Casos (paciente con LES y cardiopatía) y 17 controles (Pacientes con LES sin cardiopatía). El número de pacientes incluidos en el estudio se obtuvo para una seguridad del 95% (α=0.05), para el análisis estadístico se empleo la prueba Chi cuadrado y se calculo la asociación de riesgo mediante el Odds ratio considerándose significativa un OR>3. Resultados: los factores de riesgo para cardiopatía en pacientes con LES considerados en nuestro estudio y que tuvieron diferencia estadística fueron los siguientes; HTA (OR 8.4), HDL baja (OR 5.3), Obesidad (OR 4.4), Tiempo de enfermedad mayor de 10 años (OR 4.6)",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2799346047",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2564147559",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2564147559",
+            "doi": null,
+            "title": "Caracterización de la población celíaca en Aragón: aspectos psicosociales de la adherencia a la dieta sin gluten",
+            "publicationDate": "2016-09-13",
+            "workType": "dissertation",
+            "authors": [
+              "Ricardo Fueyo‐Díaz",
+              "Santiago Gascón",
+              "Rosa Magallón Botaya"
+            ],
+            "source": "Zaguan (Universidad de Zaragoza)",
+            "abstract": "Propósito del estudio: Aunque existe una extensa investigación acerca de la etiopatogenia de la enfermedad celíaca, los factores psicosociales de la adherencia a la dieta sin gluten sólo ahora empiezan a ser estudiados. La escasez de instrumentos y escalas desarrollados o validados en castellano hace que este tipo de estudios se base siempre en preguntas autoinformadas de una fiabilidad cuestionable. La expectativa de autoeficacia tiene un papel central en el desarrollo de muchos hábitos saludables sin que se haya estudiado en detalle su rol en la adherencia a la dieta sin gluten. Este estudio tiene por lo tanto el objetivo de desarrollar un cuestionario para la determinación de los niveles de autoeficacia específica en el paciente celíaco y su estudio, junto con otras variables de manera que se pueda describir la población celíaca aragonesa. Metodología: Se proponen tres metodologías bien diferenciadas, una primera epidemiológica encaminada a determinar la prevalencia de la enfermedad celíaca en Aragón. Una segunda de construcción y validación de un cuestionario que permita determinar los niveles de autoeficacia específica en el paciente celíaco y una tercera, basada en una metodo",
+            "citedByCount": 5,
+            "url": "https://openalex.org/W2564147559",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2725159853",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2725159853",
+            "doi": null,
+            "title": "Factores de riesgo de parto pretérmino: Un estudio caso-control con mujeres embarazadas atendidas en el Hospital Alemán entre julio del 2014 y junio del 2015",
+            "publicationDate": "2016-03-01",
+            "workType": "dissertation",
+            "authors": [
+              "Ana Gabriela Vílchez Torres"
+            ],
+            "source": "Repositorio Universidad Nacional Autonoma de Nicaragua-Managua (Universidad Nacional Autonoma de Nicaragua Managua)",
+            "abstract": "Se llevó a cabo un estudio que tuvo por objetivo determinar cuáles son los principales factores de riesgo de parto pretérmino en mujeres atendidas en el Hospital Alemán Nicaragüense, entre el 1ro de julio del 2014 y el 30 de junio del 2015. Para esto se realizó un estudio caso-control investigando 80 mujeres con parto pretérmino (casos) y 80 mujeres por parto a término (Controles). Entre los hallazgos se encontró un incremento significativo del riesgo de parto pretérmino en las mujeres que trabajar en comparación con las que no trabajan. La edad, estado civil y procedencia no se asociaron con la ocurrencia de parto pretérmino; sin embargo las edades extremas se observa un incremento en el riesgo no significativo. Los factores relacionados con los antecedentes gineco-obstétricos no patológicos, ninguno se asoció de forma significativa a un incremento en el riesgo de parto pretérmino; la multiparidad (> de 3 embarazos o partos) se asoció a un incremento no significativo. Los factores de riesgo relacionados con los antecedentes patológicos no gineco-obstétricos y gineco-obstétricos, los antecedentes familiares de hipertensión, diabetes, diabetes gestacional, cardiopatías, y el anteced",
+            "citedByCount": 6,
+            "url": "https://openalex.org/W2725159853",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "crossref:10.1016/s1130-8621(03)73828-5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/s1130-8621(03)73828-5",
+            "title": "Una mayor ratio de pacientes quirúrgicos por enfermera se asocia con un incremento de la mortalidad y con un mayor burnout e insatisfacción laboral",
+            "publicationDate": "2003-01",
+            "workType": "journal-article",
+            "authors": [
+              "María Teresa Icart",
+              "Ramona Bernat"
+            ],
+            "source": "Enfermería Clínica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/s1130-8621(03)73828-5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.55783/amf.s180101",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.55783/amf.s180101",
+            "title": "¿La inactividad física en pacientes adultos se asocia con un mayor riesgo de resultados graves de COVID-19?",
+            "publicationDate": "2022-01-01",
+            "workType": "journal-article",
+            "authors": [
+              "Elena M.ª Fernández Quijada",
+              "Isabel Saura García"
+            ],
+            "source": "Actualización en Medicina de Familia",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.55783/amf.s180101",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.51987/evidencia.v16i1.6145",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.51987/evidencia.v16i1.6145",
+            "title": "El consumo elevado de carne roja se asocia con mayor mortalidad",
+            "publicationDate": "2013-04-01",
+            "workType": "journal-article",
+            "authors": [
+              "Alejandra Delfante"
+            ],
+            "source": "Evidencia, actualizacion en la práctica ambulatoria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.51987/evidencia.v16i1.6145",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/s0210-5705(26)00538-8",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/s0210-5705(26)00538-8",
+            "title": "112 - LA ACTIVIDAD DE LOBBYING DE LA INDUSTRIA DEL ALCOHOL SE ASOCIA CON MAYOR CONSUMO DE RIESGO DE ALCOHOL Y MAYOR MORTALIDAD POR ENFERMEDAD HEPÁTICA EN EUROPA Y ESTADOS UNIDOS",
+            "publicationDate": "2026-02",
+            "workType": "journal-article",
+            "authors": [
+              "Chiara Manuli",
+              "Jordi Gratacós-Ginès",
+              "Elisa Pose",
+              "Hugo López-Pelayo",
+              "Edilmar Alvarado-Tapias",
+              "David Martí-Aguado",
+              "Ramon Bataller"
+            ],
+            "source": "Gastroenterología y Hepatología",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/s0210-5705(26)00538-8",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.51987/evidencia.v8i3.5363",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.51987/evidencia.v8i3.5363",
+            "title": "Un intervalo intergestacional menor a seis meses se asocia con mayor riesgo de parto pretérmino y muerte neonatal",
+            "publicationDate": "2005-07-01",
+            "workType": "journal-article",
+            "authors": [
+              "Hugo Krupitzky"
+            ],
+            "source": "Evidencia, actualizacion en la práctica ambulatoria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.51987/evidencia.v8i3.5363",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:42052786",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31083/rn50865",
+            "title": "[Comunicaciones LXI Reunión Anual de la SENFC Granada, 29 a 31 de Octubre de 2025].",
+            "publicationDate": "2026-04-01",
+            "workType": null,
+            "authors": [],
+            "source": "Revista de neurologia",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31083/rn50865",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:40613407",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31083/rn38514",
+            "title": "Comunicaciones LX Reunión Anual SENFC Barcelona, 2 a 4 de octubre de 2024.",
+            "publicationDate": "2025-06-01",
+            "workType": null,
+            "authors": [],
+            "source": "Revista de neurologia",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31083/rn38514",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:33410315",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3324/haematol.2020.s3",
+            "title": "LXII Congreso Nacional de la SEHH, XXXVI Congreso Nacional de la SETH Virtual, 26-30 de octubre, 2020.",
+            "publicationDate": "2020-10-23",
+            "workType": null,
+            "authors": [
+              "The Authors"
+            ],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3324/haematol.2020.s3",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC10548480",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "Citicolina: revisión farmacológica y clínica, actualización 2022 Citicoline: pharmacological and clinical review, 2022 update",
+            "publicationDate": "2022-01-01",
+            "workType": null,
+            "authors": [
+              "Secades J",
+              "Gareri P"
+            ],
+            "source": "Revista de neurologia",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC10548480",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC6187869",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LX Congreso Nacional de la Sociedad Española de Hematología y Hemoterapia Granada, España, 11-13 de octubre, 2018",
+            "publicationDate": "2018-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC6187869",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      },
+      {
+        "claim": "La Dieta B provoca cambios en la regulación de electrolitos, específicamente incrementos en Na y Cl.",
+        "searchedAt": "2026-12-19T11:45:47.482Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1502148576",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1502148576",
+            "doi": null,
+            "title": "Efecto de la diferencia electrolítica de la dieta sobre la homeostasis ácido-base y el metabolismo óseo en perros beagle",
+            "publicationDate": "2007-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "María Isabel Rodríguez Piñeiro"
+            ],
+            "source": "Repositorio institucional da Universidade de Santiago de Compostela (University of Santiago de Compostela)",
+            "abstract": "Los minerales de la dieta, aunque elementos minoritarios, son componentes esenciales de la misma, ya que sus excesos y defectos traen consigo el desarrollo de importantes patologias tanto en el hombre como en los animales. A pesar de los numerosos estudios existentes en nutricion canina, las concentraciones de minerales y las proporciones de electrolitos han recibido poca atencion. Generalmente los diferentes estudios se han centrado en el establecimiento de los margenes de seguridad y de los requerimientos diarios minimos, sin tener en consideracion las interaciones entre los electrolitos dieteticos. El termino diferencia electrolitica de la dieta fue planteado por Mongin hace casi treinta anos en las aves y, desde ese momento, los beneficios y perjuicios de la modificacion dietetica de este parametro continuan siendo estudiados ampliamente, sobre todo, en asociacion a la produccion y al rendimiento carnico de los animales de renta (vacas, ovejas, cerdos y aves). Los resultados de los estudios realizados hasta ahora indican que la variacion de la DED supone, en la mayoria de los casos, la aparicion de importantes cambios en el metabolismo acido-base y mineral lo que consideramos p",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W1502148576",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1561265306",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1561265306",
+            "doi": null,
+            "title": "Inducción de estrés oxidativo en Tilapias (Oreochromis sp.) Expuestas a Microcistinas y Potencial utilidad de Antioxidantes en la dieta.",
+            "publicationDate": "2013-06-07",
+            "workType": "dissertation",
+            "authors": [
+              "Ana Isabel Prieto Ortega"
+            ],
+            "source": "Deposito de Investigacion Universidad de Sevilla (University of Seville)",
+            "abstract": "Las cianobacterias son protofitas pigmentadas, grupo de vegetales con una organización sencilla y primitiva que se sitúan en el límite entre el reino animal y vegetal. Cuentan con aproximadamente 150 géneros y unas 2000 especies y su crecimiento de forma masiva recibe el nombre de floración o afloramiento ( bloom ). Las floraciones de cianobacterias se disponen en la superficie de las masas de aguas formando una lámina verde más o menos viscosa que puede tener aspecto de espuma (Pizzolon, 1996). Con frecuencia dominan el fitoplancton en aguas templadas ricas en nutrientes, como por ejemplo, los lagos eutróficos durante el verano o lagos subtropicales eutróficos perennes (Sommer y col., 1986; Zohary y Robarts, 1989; Mez y col., 1998). En concreto, los objetivos más específicos del presente trabajo son: 1- Comprobar la producción de estrés oxidativo en tilapias macho (Oreochromis sp.) por exposición a células de cianobacterias que contienen MC, estudiando la influencia del tiempo de exposición (14 y 21 días) y forma de administración con la dieta (liofilizado triturado y no triturado). Dicho estudio se lleva a cabo en hígado, riñón y branquias de los peces expuestos evaluando los cam",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W1561265306",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2897719180",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2897719180",
+            "doi": null,
+            "title": "Evaluacion del uso de vitaminerales (Fortamin plex) y grasa sobrepasante (Energivac) en la dieta de novillas encastadas en la etapa crecimiento-desarrollo",
+            "publicationDate": "2014-04-01",
+            "workType": "dissertation",
+            "authors": [
+              "Cristian Fernando Bonilla Hernández",
+              "Angela Concepción Castellón Monterroza",
+              "Argentina Maricruz Zepeda Lobo"
+            ],
+            "source": "Institutional Repository of the University of El Salvador (University of El Salvador)",
+            "abstract": "Uno de los principales problemas que enfrenta la ganadería de nuestro país, es la baja producción de leche debido a que los reemplazos pierden su potencial productivo a consecuencia de un inadecuado desarrollo, producto principalmente de una mala alimentación desde el destete hasta la edad de primer parto. Por lo cual, el objetivo de la presente investigación fue evaluar el uso de vitaminerales (fortamin plex) y grasa sobre pasante (energivac) en la utilización de los nutrientes de la ración diaria de los animales en estudio. El fortamin plex es una mezcla de vitaminas y minerales esenciales para la síntesis de proteína, desarrollo normal de los huesos y la reproducción; energivac es una grasa de sobre paso, se presenta como una alternativa para incrementar la densidad energética en la ración suministrada a los animales. Estos productos fueron usados de manera individual y en forma combinada en la dieta alimenticia de novillas en la etapa crecimiento-desarrollo. Las variables en estudio fueron: peso vivo, ganancia diaria de peso, consumo de alimento, conversión alimenticia, altura a la cruz y evaluación económica. Se utilizó un diseño completamente al azar con desigual número de re",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2897719180",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2607337916",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2607337916",
+            "doi": "https://doi.org/10.35869/11093/448",
+            "title": "Melatonina en el tracto gastrointestinal de la trucha arco iris : regulación y papel fisiológico",
+            "publicationDate": "2011-09-30",
+            "workType": "dissertation",
+            "authors": [
+              "Jose Luis Muñoz Perez"
+            ],
+            "source": "Investigo repository of University of Vigo (University of Vigo)",
+            "abstract": "La presente tesis doctoral tuvo como objetivo determinar la síntesis, ubicación, regulación y función de la melatonina (MEL) en el tracto gastrointestinal (TGI) de la trucha arco iris. La síntesis de esta hormona se conoce típicamente en órganos fotorreceptores, aunque estudios recientes demostraron la presencia de altas concentraciones de melatonina en el TGI de distintas especies de teleósteos. Además, se ha descrito la expresión de genes de enzimas de la síntesis de melatonina en el TGI de trucha arco iris.",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.35869/11093/448",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W340081953",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W340081953",
+            "doi": null,
+            "title": "Cambios en la composición corporal tras intervenciones nutricionales para el tratamiento de la obesidad",
+            "publicationDate": "2014-11-06",
+            "workType": "dissertation",
+            "authors": [
+              "María Isabel Yagüe Lobo"
+            ],
+            "source": "Library Open Repository (Universidad Complutense Madrid)",
+            "abstract": "IntroducciónActualmente el control de peso es un tema de interés sanitario prioritario debido al aumento en la incidencia de sobrepeso y obesidad en los países desarrollados (Aranceta & Serra, 2006;Aranceta, Moreno, Moya, & Anadón, 2009). En España el 39,2% de la población adulta padece sobrepeso (IMC 25-29.9kg/m 2 ), y el 23% obesidad (IMC ≥30 kg/m 2 ). Este incremento de la prevalencia de obesidad, constituye un riesgo sanitario, ya que se asocia con un mayor riesgo de morbimortalidad y de sufrir",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W340081953",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "crossref:10.24275/uami.zp38wd08x",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.zp38wd08x",
+            "title": "Cambios agudos y lateralidad en la regulación de la presión arterial por auriculopuntura en sujetos sanos",
+            "publicationDate": "2024-01-30",
+            "workType": "dissertation",
+            "authors": [
+              "María Aurora Gómez Cristóbal"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.zp38wd08x",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35537/10915/31308",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/31308",
+            "title": "Dieta y estrés oxidativo: cambios precoces en el metabolismo y la expresión de genes en la patogenia de la diabetes tipo 2",
+            "publicationDate": "2019-08-20",
+            "workType": "dissertation",
+            "authors": [
+              "María Elisa García"
+            ],
+            "source": null,
+            "abstract": "La Diabetes Mellitus Tipo 2 (DMT2) es una enfermedad crónica y grave cuyo aumento creciente se relaciona con la adopción de estilos de vida no saludables como dietas inadecuadas, sedentarismo y estrés crónico. Se asocia frecuentemente con otros factores de riesgo cardiovascular como obesidad de tipo central, hipertensión arterial y dislipidemia. Se demostró también la importancia de la distribución corporal del tejido adiposo en el desarrollo de los desórdenes metabólicos tales como la tolerancia a la glucosa alterada, dislipemia y enfermedad cardiovascular. Aunque la aparición de la DMT2 implica una falla de la función de las células β productoras de insulina, su patogenia es compleja, por lo que su estudio requiere de un enfoque múltiple con la inclusión de otros órganos claves para explicar la disfunción metabólica existente, como es el caso del tejido adiposo abdominal (TAA). Alteraciones en la masa y función del TAA inducen la aparición de insulinorresistencia (IR). La IR afecta a la función hepática, aumentando la liberación de glucosa y triglicéridos. Estas alteraciones se acompañan de disfunción endotelial con aumento de la actividad de la NADPH-oxidasa -que aumenta la prod",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/31308",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv1k03sk8.25",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv1k03sk8.25",
+            "title": "La regulación frente a cambios disruptivos",
+            "publicationDate": "2020-03-13",
+            "workType": "book-chapter",
+            "authors": [
+              "LUIS ALEJANDRO PANDO LÓPEZ"
+            ],
+            "source": "Anuario iberoamericano en Derecho de la Energía. Vol. II, Regulación de la transición Energética",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.2307/j.ctv1k03sk8.25",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.9g54xh72b",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.9g54xh72b",
+            "title": "Efecto de una dieta hipercolesterolémica en la regulación de la NADPH oxidasa mediada por HGF-c-MET",
+            "publicationDate": "2021-04-13",
+            "workType": "dissertation",
+            "authors": [
+              "Alberto Gabriel López Reyes"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.9g54xh72b",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.6h440t10d",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.6h440t10d",
+            "title": "Cambios histológicos e inflamatorios en la vesícula biliar por el consumo crónico de una dieta alta en colesterol",
+            "publicationDate": "2025-02-28",
+            "workType": "dissertation",
+            "authors": [
+              "Jaqueline Quevedo Ocampo"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.6h440t10d",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La Dieta C ofrece una mayor estabilidad fisiológica y menor carga de eventos adversos en comparación con las otras dietas.",
+        "searchedAt": "2026-12-19T11:45:55.419Z",
+        "resultCount": 11,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 1
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7165296660",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7165296660",
+            "doi": null,
+            "title": "Efecto de la dieta mediterránea sobre la prevención de caídas y la función física en adultos mayores: una revisión sistemática",
+            "publicationDate": "2026-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Nicolás Díaz Guimaraens"
+            ],
+            "source": "Academica-e (Universidad Pública de Navarra)",
+            "abstract": "Antecedentes: Con el envejecimiento aumenta la prevalencia de síndromes geriátricos como la fragilidad, la sarcopenia o las caídas. Esto supone importante morbimortalidad para esta parte de la población. La dieta mediterránea está ganando peso como una intervención prometedora para su prevención. Objetivo: Evaluar el impacto de la dieta mediterránea sobre el riesgo de caídas, la función física, la sarcopenia y la fragilidad en personas de 65 años o más. Metodología: Se realizó una revisión sistemática siguiendo la declaración PRISMA 2020. Se consultaron las bases de datos PubMed y SCOPUS en febrero de 2026, atendiendo a ensayos clínicos y estudios observacionales. Se comparó la alta adherencia a este patrón frente a dietas habituales. Las variables principales (caídas, handgrip o SPPB, entre otras) se evaluaron con pruebas objetivas. Resultados: Se incluyeron 8 artículos con 7.752 participantes (51,3% mujeres; edades medias entre 66,8 y 86,3 años). La alta adherencia redujo la incidencia de caídas en estudios prospectivos (IRR: 0,94). Cuatro estudios asociaron esta adherencia con mayor fuerza y menor riesgo de sarcopenia, y tres con mejoras en la marcha y rendimiento físico (SPPB >",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7165296660",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7132886916",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7132886916",
+            "doi": null,
+            "title": "Efecto de la adición de fitasas sobre la digestibilidad de calcio y fosforo de una dieta rica en fibra para cerdos en crecimiento.",
+            "publicationDate": "2012-01-01",
+            "workType": "article",
+            "authors": [
+              "Andrés Felipe Álvarez Gil",
+              "Juan Carlos asesor Blandón Martínez"
+            ],
+            "source": "Repositorio Institucional POLIJIC",
+            "abstract": "La escasa disponibilidad de las fuentes alimenticias convencionales dada por sus altos precios y competencia con otros sectores, incluyendo el consumo humano y la producción de biocombustibles, constituye un obstáculo para la rentabilidad y estabilidad del sector porcícola, lo que ha hecho que la nutrición mire hacia el uso de materias primas no convencionales y subproductos industriales en la alimentación de los cerdos. Ya muchas investigaciones han resaltado la importancia de la fibra de la dieta en los animales no rumiantes debido a su capacidad de incluir una gran variedad de compuestos con diferentes propiedades físico-químicas que inciden sobre los procesos digestivos. Por su parte, el uso de enzimas en los alimentos para animales, también ha tenido un desarrollo importante, ya que facilitan la digestibilidad de los nutrientes de la dieta haciendo más productivos los animales. Existen varias técnicas para medir el rendimiento de los animales con base en determinadas dietas, sin embargo el método de mayor importancia es el empleo de los coeficientes de digestibilidad de los nutrientes en la formulación de raciones.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7132886916",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2945513920",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2945513920",
+            "doi": "https://doi.org/10.35537/10915/74338",
+            "title": "Incorporación de lino en la dieta de bovinos y su efecto sobre la calidad de la carne y performance productiva",
+            "publicationDate": "2018-12-12",
+            "workType": "dissertation",
+            "authors": [
+              "Federico Esteban Mutti"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "La calidad de la carne se define en función de su composición, teniendo en cuenta los elementos nutritivos que cubren las distintas necesidades nutricionales, y de los factores de palatabilidad tales como aspecto, olor, firmeza, jugosidad, terneza y sabor. La probable implicancia de las grasas en los desórdenes cardiovasculares ha contribuido a la disminución de su consumo y las técnicas agrícolas modernas, han sido causa de esta pérdida de calidad nutricional siendo el sistema de producción uno de los principales factores que pueden modificar estos parámetros. Además, se ha observado que existe un efecto de la raza utilizada sobre algunos de los parámetros de calidad. Es posible modificar a través de la dieta la composición de los ácidos grasos de la grasa intramuscular, en un sentido favorable para la salud, utilizando por ejemplo fuentes lipídicas complementarias. El objetivo general de la tesis fue determinar el efecto de la inclusión de lino procesado en la dieta de terminación de novillos de diferente tipo genético, recriados con alimentación pastoril, y su efecto sobre la calidad de la carne y la performance productiva de los animales. Se alimentaron novillos de distintos ti",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.35537/10915/74338",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2483433356",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2483433356",
+            "doi": null,
+            "title": "Influencia de la dieta y la terapia con atorvastatina sobre la progresión-regresión de la arteriosclerosis en troncos supra-aórticos y correlación con lesiones hepáticas en un modelo experimental en pollos.",
+            "publicationDate": "2013-06-21",
+            "workType": "dissertation",
+            "authors": [
+              "Mª Teresa Sánchez Polo"
+            ],
+            "source": "Digitum: Institutional Repository of the University of Murcia (University of Murcia)",
+            "abstract": "Este estudio evalúa el impacto de la hipercolesterolemia e hipertrigliceridemia en los troncos supra-aórticos, los efectos de la dieta ± atorvastatina sobre la progresión-regresión de la arteriosclerosis y su correlación con la enfermedad grasa hepática no alcohólica (EGHNA). Cien pollos fueron divididos en cinco grupos: A: Dieta normal durante 6 meses; B: Dieta hiperlipémica durante 6 meses; C: Dieta hiperlipémica durante tres meses e hiperlipémica durante los siguientes 3 meses; D: dieta hiperlipémica durante 3 meses y dieta normal con atorvastatina durante los siguientes 3 meses; E: dieta hiperlipémica durante 6 meses y atorvastatina en los últimos 3 meses. El grupo D mostró una menor afectación arteriosclerótica y una mayor afectación en el grupo B, con una fuerte asociación entre los hallazgos histológicos de arteriosclerosis y los de la EGHNA. Esto contribuye a la hipótesis de que la EGHNA y la arteriosclerosis pueden ser dos aspectos de una misma enfermedad.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2483433356",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2530042996",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2530042996",
+            "doi": null,
+            "title": "Efectos de la actividad física y una dieta con un aporte nutricional con base láctea, sobre las variables que determinan el riesgo de enfermedad cardiovascular de personas entre 50 y 70 años",
+            "publicationDate": "2016-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Daniel Romero Sánchez"
+            ],
+            "source": "Institutional Repository of the University of Granada (University of Granada)",
+            "abstract": "Me gustaría destacar en este apartado que mis estudios han ido orientados hacia esta línea motivados por el incremento tan sustancial de población considerada como 3ª edad que la sociedad actual acontece. Además las enfermedades cardiovasculares (ECV) se han convertido en los últimos tiempo es uno de las causas de muerte más importantes en nuestra sociedad. Esto ha generado que los especialistas en actividad física desempeñamos un rol fundamental tratando de orientar a este grupo de población hacia la salud y la calidad de vida. Traducido a niveles económicos para esta mermada sociedad actual, se vuelve un gran ahorro para las instituciones sanitarias ya que, tal y como veremos durante el desarrollo de esta tesis, el incremento de la actividad física genera una mayor calidad de vida y una mejora de la salud, lo cual repercute directamente sobre el gasto económico en salud. El trabajo orientado hacia la mejora de la salud ha sido la guía o el objetivo que siempre ha buscado tanto mi formación como mi aún temprana experiencia profesional. Pienso que la sociedad actual demanda actividad física para compensar una vida cada vez más cómoda y sedentaria, lo cual está siendo el caldo de cu",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2530042996",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "crossref:10.31819/9783964565921-050",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31819/9783964565921-050",
+            "title": "Más de dos Españas. La identidad semiótica de las Comunidades Autónomas en comparación con la de otras entidades territoriales",
+            "publicationDate": "2007-12-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Una de las dos Españas",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31819/9783964565921-050",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1159/000507142",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1159/000507142",
+            "title": "Optimización de la atención al paciente y reconocimiento temprano de eventos adversos relacionados con el sistema inmunitario",
+            "publicationDate": "2020",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Fast Facts: Manejo de eventos adversos relacionados con el sistema inmunitario en oncología",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.1159/000507142",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35376/10324/66294",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35376/10324/66294",
+            "title": "Ensayo clínico comparativo de dos dietas hipocalóricas: dieta con patrón Mediterráneo, frente a dieta hipograsa en pacientes con esteatosis hepática metabólica (EHMET). Papel del polimorfismo PNPLA3 en la respuesta a la dieta.",
+            "publicationDate": "2024-02-17",
+            "workType": "dissertation",
+            "authors": [
+              "Cristina Laserna Del Gallego"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35376/10324/66294",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1159/000507139",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1159/000507139",
+            "title": "Eventos adversos relacionados con el sistema endocrino",
+            "publicationDate": "2020",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Fast Facts: Manejo de eventos adversos relacionados con el sistema inmunitario en oncología",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1159/000507139",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1159/000507138",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1159/000507138",
+            "title": "Eventos adversos dermatológicos",
+            "publicationDate": "2020",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Fast Facts: Manejo de eventos adversos relacionados con el sistema inmunitario en oncología",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1159/000507138",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:38648647",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24875/acm.m24000095",
+            "title": "Clinical practice guidelines for diagnostic and treatment of the chronic heart failure.",
+            "publicationDate": "2024-01-01",
+            "workType": null,
+            "authors": [
+              "Pavía-López AA",
+              "Magaña-Serrano JA",
+              "Cigarroa-López JA",
+              "Chávez-Mendoza A",
+              "Mayorga-Butrón JL",
+              "Araiza-Garaygordobil D",
+              "Ivey-Miranda JB",
+              "Méndez-Machado GF"
+            ],
+            "source": "Archivos de cardiologia de Mexico",
+            "abstract": "Chronic heart failure continues to be one of the main causes of impairment in the functioning and quality of life of people who suffer from it, as well as one of the main causes of mortality in our country and around the world. Mexico has a high prevalence of risk factors for developing heart failure, such as high blood pressure, diabetes, and obesity, which makes it essential to have an evidence-based document that provides recommendations to health professionals involved in the diagnosis and treatment of these patients. This document establishes the clinical practice guide (CPG) prepared at the initiative of the Mexican Society of Cardiology (SMC) in collaboration with the Iberic American Agency for the Development and Evaluation of Health Technologies, with the purpose of establishing recommendations based on the best available evidence and agreed upon by an interdisciplinary group of experts. This document complies with international quality standards, such as those described by the US Institute of Medicine (IOM), the National Institute of Clinical Excellence (NICE), the Intercollegiate Network for Scottish Guideline Development (SIGN) and the Guidelines International Network (",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.24875/acm.m24000095",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "54e0b5f63d007a97e70e",
+    "slug": "evaluacion-de-dietas-comerciales-en-pellet-para-cotorras-monje-un-analis",
+    "title": "Evaluación de dietas comerciales en pellet para cotorras monje: un análisis exploratorio de salud y fisiología",
+    "excerpt": "Un estudio de once meses compara el impacto de tres formulaciones nutricionales en Myiopsitta monachus, identificando divergencias en la respuesta fisiológica y la incidencia de eventos adversos.",
+    "category": "naturaleza",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-19T21:04:44.016Z",
+    "tags": [
+      "naturaleza",
+      "agricultural-and-biological-sciences",
+      "animal-behavior-and-welfare-studies",
+      "animal-nutrition-and-physiology",
+      "veterinary-medicine-and-surgery"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Metodología y diseño del estudio",
+        "paragraphs": [
+          "El estudio empleó un diseño longitudinal de 11 meses con 40 ejemplares adultos de Myiopsitta monachus, distribuidos mediante aleatorización estratificada por peso y edad. Se evaluaron tres tipos de dietas en pellet: una con sabores naturales, otra sin colorantes ni sabores artificiales, y una tercera de carácter orgánico y alta energía. El objetivo fue aislar los efectos dietéticos bajo condiciones estandarizadas, monitoreando la ingesta diaria, el peso corporal, la condición muscular, análisis hematológicos y bioquímicos, así como la presencia de eventos de salud adversos."
+        ]
+      },
+      {
+        "heading": "Divergencias en la respuesta fisiológica",
+        "paragraphs": [
+          "Los resultados revelaron trayectorias longitudinales distintas entre los grupos. La Dieta A mostró señales de mayor tensión fisiológica acumulada, manifestada en un incremento de leucocitos y heterófilos, la detección de heterófilos tóxicos, mayor severidad en barras de estrés y una mayor incidencia de lipomas. Por su parte, la Dieta B presentó desviaciones relacionadas con la regulación de electrolitos, específicamente en los niveles de sodio (Na) y cloro (Cl). En contraste, la Dieta C demostró una mayor estabilidad en la regulación mineral y concentraciones de lactato más bajas."
+        ]
+      },
+      {
+        "heading": "Eventos adversos y mortalidad",
+        "paragraphs": [
+          "Un hallazgo crítico fue la carga de eventos adversos, la cual fue notablemente superior en el grupo de la Dieta A, registrándose incluso un caso de mortalidad en este grupo. Este exceso de eventos persistió en los modelos estadísticos incluso tras omitir el fallecimiento y considerar la dependencia entre congéneres. La Dieta C se caracterizó por mantener una menor carga de eventos adversos en comparación con las otras formulaciones. El estudio sugiere que, en psitácidos de larga vida, las diferencias fisiológicas sutiles podrían influir en la carga alostática a largo plazo."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio identifica diferencias significativas en la respuesta fisiológica y clínica de las cotorras monje según la dieta de pellet consumida. Mientras la Dieta C mostró mayor estabilidad metabólica, la Dieta A se asoció con mayor tensión fisiológica y eventos adversos. No obstante, los autores señalan que estos resultados provienen de un análisis exploratorio y que las diferencias observadas podrían requerir décadas para manifestar su impacto total en la resiliencia de especies longevas."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "A controlled evaluation of three commercial pelleted diets in captive monk parakeets (Myiopsitta monachus) using a reproducible framework for psittacine nutrition research part I: an exploratory analysis of feed intake, clinical health measures, and physiological outcomes",
+        "url": "https://doi.org/10.3389/fvets.2026.1963140"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

@@ -1,0 +1,539 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "e92362da25f8adecf2e8",
+  "createdAt": "2026-12-19T21:03:49.316Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-neuro",
+    "name": "arXiv — Neuroscience",
+    "url": "https://arxiv.org/abs/2612.27747",
+    "publishedAt": "2026-12-18T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio investiga cómo los retrasos de propagación heterogéneos en circuitos neuronales afectan la estabilidad de los atractores continuos (bump attractors). A diferencia de los modelos tradicionales que asumen retrasos uniformes o dependientes solo de la distancia, esta investigación analiza un campo neuronal donde el retraso depende de las posiciones de las neuronas presinápticas y postsinápticas. Los resultados indican que, aunque la forma de los bultos (bumps) estacionarios no cambia, su estabilidad local sí se ve afectada. Las perturbaciones en el ancho del bulto impulsan su movimiento, sesgando su posición final, aunque se mantiene el modo de traslación marginalmente estable que permite el continuo de bultos.",
+    "research_questions": [
+      "¿Cómo afecta la heterogeneidad en los retrasos de propagación a la estabilidad local de los bump attractors?",
+      "¿De qué manera la dependencia del retraso en las posiciones de las neuronas presinápticas y postsinápticas altera la codificación de variables continuas?",
+      "¿Cómo influyen las perturbaciones de ancho en el desplazamiento final de un bulto en un sistema con retrasos heterogéneos?"
+    ],
+    "claims_to_verify": [
+      "La heterogeneidad de los retrasos de propagación afecta la estabilidad local de los bultos sin alterar su forma estacionaria.",
+      "El modo de traslación marginalmente estable persiste a pesar de la heterogeneidad en los retrasos.",
+      "Las perturbaciones de ancho en el bulto provocan un desplazamiento que sesga su posición final.",
+      "El sistema puede describirse mediante ecuaciones diferenciales con retraso al linealizar las ecuaciones de la interfaz."
+    ],
+    "limitations": [
+      "El estudio se basa en modelos de campos neuronales y ecuaciones diferenciales de interfaz que podrían no capturar toda la complejidad biológica.",
+      "La evidencia presentada se centra en la estabilidad local y el comportamiento de los bordes del bulto.",
+      "El texto del resumen está incompleto al final ('the final shift is set by the differ'), omitiendo la conclusión exacta del factor determinante."
+    ],
+    "suggested_angle": "El impacto de la arquitectura topográfica heterogénea y los retrasos de señalización en la estabilidad de la memoria de corto plazo en modelos de redes neuronales.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-18T17:34:40.342Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "La heterogeneidad de los retrasos de propagación afecta la estabilidad local de los bultos sin alterar su forma estacionaria.",
+        "searchedAt": "2026-12-18T17:34:30.219Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.14201/gredos.128317",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.128317",
+            "title": "Estudio de los mecanismos que favorecen la restauración forestal en zonas degradadas: facilitación, forma del bosque y estrategias de propagación",
+            "publicationDate": "2019-07-24",
+            "workType": "dissertation",
+            "authors": [
+              "Ana Inés Gómez Milder"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.128317",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv13vdh0p.18",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv13vdh0p.18",
+            "title": "LA APLICACIÓN DEL DERECHO DE ENRIQUECIMIENTO SIN CAUSA",
+            "publicationDate": "2014-11-03",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El principio de Estado de Derecho y los contratos estatales. La forma escrita de los contratos en Colombia y Alemania",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv13vdh0p.18",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.48035/tesis/2454/40312",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.48035/tesis/2454/40312",
+            "title": "Estudio de la estabilidad de los parámetros del hemograma y su relación con las alarmas generadas por los autoanalizadores hematológicos",
+            "publicationDate": "2021-08-11",
+            "workType": "dissertation",
+            "authors": [
+              "Irene Pérez Casas"
+            ],
+            "source": null,
+            "abstract": "Esta tesis es un compendio de tres trabajos realizados durante el periodo de doctorado y durante el periodo de formación de la autora como especialista en análisis clínicos en el Laboratorio Hospital Universitario Donostia (LHUD). Estas publicaciones son consecuencia de una observación derivada de nuestra práctica clínica diaria en el laboratorio de hematimetría. La hipótesis inicial era una observación subjetiva del aumento del número de alarmas generadas por el analizador conforme aumentaba el tiempo entre la extracción sanguínea y su análisis. El objetivo consistía en demostrar dicha observación, pero descubrimos a lo largo de la evaluación de datos que el comportamiento no era igual en todos los tipos de parámetros. Las muestras empleadas en este estudio son sangre total EDTA de pacientes que se analizan de manera rutinaria tras petición médica. A excepción de algunos criterios mínimos de calidad, como son la inspección visual para evitar interferencias de tipo endógenas (lipemia, hemólisis e ictericia), las muestras fueron seleccionadas de manera aleatoria tratando de cubrir todo el rango analítico de medición del parámetro en cuestión.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.48035/tesis/2454/40312",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24965/reala.vi306.9378",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24965/reala.vi306.9378",
+            "title": "Las fuentes de financiación y el impacto de los derivados en la estabilidad económico-financiera de los entes locales italianos",
+            "publicationDate": "2008-01-01",
+            "workType": "journal-article",
+            "authors": [
+              "Paolo Tenuta"
+            ],
+            "source": "Revista de Estudios de la Administración Local y Autonómica",
+            "abstract": "&#x0D;",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24965/reala.vi306.9378",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.d791sg943",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.d791sg943",
+            "title": "Relación entre estabilidad termodinámica y la estructura de los dominios de la papaína",
+            "publicationDate": "2025-11-26",
+            "workType": "dissertation",
+            "authors": [
+              "Andrés Hernández Arana"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.d791sg943",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El modo de traslación marginalmente estable persiste a pesar de la heterogeneidad en los retrasos.",
+        "searchedAt": "2026-12-18T17:34:35.849Z",
+        "resultCount": 11,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 1
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1550364669",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1550364669",
+            "doi": null,
+            "title": "Federalismo fiscal en México. Una propuesta para fortalecer la hacienda pública estatal",
+            "publicationDate": "2010-03-17",
+            "workType": "book",
+            "authors": [
+              "Nicolás Mandujano Ramos"
+            ],
+            "source": "Repositorio Universitario RU-Económicas (Universidad Nacional Autónoma de México)",
+            "abstract": "Durante las últimas décadas México ha experimentado cambios trascendentales en su estructura económica, fundamentalmente en la democratización de sus instituciones políticas y de modo correlativo en el marco del federalismo fiscal, fomentando la transferencia de recursos federales hacia los gobiernos subnacionales y, por ende, influyendo sobre la hacienda pública estatal y municipal. Igualmente, se ha agudizado la heterogeneidad económica-social entre los diferentes niveles de gobierno, derivado del desequilibrio financiero vertical y horizontal, a la par del relajamiento del esfuerzo recaudatorio estatal, lo cual lleva a sus haciendas públicas a una menor captación impositiva dada la exigua potestad tributaria con la que cuentan. En México, las relaciones fiscales intergubernamentales además de estar determinadas por un indefinido marco jurídico constitucional, se encuentran influenciadas por el grado de desarrollo presente entre los estados de la República, con la particularidad de que el papel de la federación en materia de concurrencia tributaria es dominante, mientras que para los estados y municipios se limita a la administración y organización de los programas federales por ",
+            "citedByCount": 11,
+            "url": "https://openalex.org/W1550364669",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7163044418",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7163044418",
+            "doi": "https://doi.org/10.25062/9786287818279",
+            "title": "Salud operacional y medicina militar: un enfoque desde la estrategia para la seguridad y defensa nacional",
+            "publicationDate": "2025-11-07",
+            "workType": "book",
+            "authors": [
+              "Wilson Javier Castro Torres",
+              "Alexander Clavijo Otero",
+              "Adriana Marcela Rodríguez Veloz",
+              "Oswaldo Enrique Florez Molinares",
+              "Nina Viviana Ocampo Torre",
+              "Nurys del Carmen Angulo Soto",
+              "Angélica Rocío Ayala de la Rosa",
+              "Edna Margarita Lizcano Perdomo"
+            ],
+            "source": null,
+            "abstract": "Esta obra tiene como objetivo presentar, desde una perspectiva multidisciplinaria, los desafíos, innovaciones y enfoques que definen la medicina militar en el contexto, centrándose en los componentes estratégicos, clínicos y tecnológicos, así como en la preparación, prevención, atención y rehabilitación del personal involucrado en operaciones militares. De este modo, la sanidad militar observada desde lo estratégico, multidisciplinario y ético, es uno de los campos más dinámicos, relevantes y complejos del sector defensa. Su desarrollo requiere el fortalecimiento de capacidades institucionales, la adopción de tecnologías avanzadas, la integración de enfoques de salud mental y física, y una política de gestión ética, inclusiva y sostenible. Los retos de la medicina militar incluyen responder ante amenazas emergentes, reducir la morbilidad osteomuscular, promover la resiliencia y la salud mental, y liderar procesos de innovación e investigación aplicada. Es imperativo la consolidación de la medicina militar como disciplina estratégica, anclada en la evidencia científica y el rigor académico, siendo garantía de preparación, eficacia y resiliencia para las Fuerzas Militares en el siglo",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.25062/9786287818279",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7209458539",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7209458539",
+            "doi": null,
+            "title": "Boletín Económico del BCE. Número 3/2026",
+            "publicationDate": "2026-05-15",
+            "workType": "review",
+            "authors": [],
+            "source": "Repositorio Institucional del Banco de España",
+            "abstract": "evolución del crédito RecuadrosAnálisis de la integración transfronteriza de los mercados de renta variable en la zona del euro: evidencia obtenida de un modelo de gravedad El impacto del auge industrial de China en la zona del euro Dispersión del crecimiento del PIB real entre los países de la zona del euro: evolución y determinantes Ahorra tu energía: cómo podría afectar la guerra en Oriente Próximo al ahorro de los hogares y a la economía ¿Qué factores explican las tendencias del empleo entre los trabajadores de mayor edad? Resultados principales de los contactos recientes del BCE con sociedades no financieras Novedades en el IAPC: actualización de la clasificación en 2026 y sus implicaciones para el análisis de la inflación ArtículosAranceles e inversión extranjera directa: una relación con matices Determinantes de la población activa en la zona del euro BCE -Boletín Económico, Número 3/2026 -Evolución económica, financiera y monetaria Resumen 2 Evolución económica, financiera y monetaria Resumen En su reunión del 30 de abril de 2026, el Consejo de Gobierno decidió mantener sin variación los tres tipos de interés oficiales del BCE.Si bien la información más reciente ha sido en ",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7209458539",
+            "primaryField": "Economics, Econometrics and Finance"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7211347500",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7211347500",
+            "doi": null,
+            "title": "Boletín económico [junio 2016]",
+            "publicationDate": "2016-01-01",
+            "workType": "article",
+            "authors": [
+              "Banco de España"
+            ],
+            "source": "Repositorio Institucional del Banco de España",
+            "abstract": "La actuación de las Administraciones Públicas",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7211347500",
+            "primaryField": "Economics, Econometrics and Finance"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7211124032",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7211124032",
+            "doi": null,
+            "title": "Boletín económico [octubre 2006]",
+            "publicationDate": "2006-01-01",
+            "workType": "article",
+            "authors": [
+              "Banco de España"
+            ],
+            "source": "Repositorio Institucional del Banco de España",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7211124032",
+            "primaryField": "Economics, Econometrics and Finance"
+          },
+          {
+            "recordId": "crossref:10.64628/aao.qk956m37e",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.qk956m37e",
+            "title": "El retraso en el lanzamiento de Artemis es el último de los muchos retrasos de la NASA por motivos de seguridad",
+            "publicationDate": "2022-11-15",
+            "workType": "posted-content",
+            "authors": [
+              "Michael Dodge"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.qk956m37e",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4995/thesis/10251/11552",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/thesis/10251/11552",
+            "title": "Metodología de diseño para minimizar el consumo de potencia y los retrasos en redes inalámbricas de sensores y actuadores con retrasos acotados",
+            "publicationDate": "2015-07-29",
+            "workType": "dissertation",
+            "authors": [
+              "DIEGO MARTÍNEZ CASTRO"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4995/thesis/10251/11552",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv1rcf1nm.6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv1rcf1nm.6",
+            "title": "LAS DESIGUALDADES EN EL MERCADO DEL TRABAJO A PARTIR DE LA HETEROGENEIDAD ESTRUCTURAL",
+            "publicationDate": "2020-03-25",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El principio de igualdad en la configuración de los regímenes pensionales",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv1rcf1nm.6",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.9s5vexa79",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.9s5vexa79",
+            "title": "La originalidad en el cine sigue existiendo (a pesar de los ‘remakes’)",
+            "publicationDate": "2024-03-05",
+            "workType": "posted-content",
+            "authors": [
+              "Lucía Díaz"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.9s5vexa79",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.7764/tesisuc/ing/57637",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/tesisuc/ing/57637",
+            "title": "Análisis de los factores que influyen en la elección de modo de transporte hacia el colegio en el Gran Santiago",
+            "publicationDate": "2023-03-14",
+            "workType": "dissertation",
+            "authors": [
+              "Sofía Paz Hernández Benavides"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/tesisuc/ing/57637",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:33410315",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3324/haematol.2020.s3",
+            "title": "LXII Congreso Nacional de la SEHH, XXXVI Congreso Nacional de la SETH Virtual, 26-30 de octubre, 2020.",
+            "publicationDate": "2020-10-23",
+            "workType": null,
+            "authors": [
+              "The Authors"
+            ],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3324/haematol.2020.s3",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      },
+      {
+        "claim": "Las perturbaciones de ancho en el bulto provocan un desplazamiento que sesga su posición final.",
+        "searchedAt": "2026-12-18T17:34:38.012Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.46377/dilemas.v28i1.1622",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.46377/dilemas.v28i1.1622",
+            "title": "Determinación de las causas que provocan la deserción en las carreras universitarias y su relación con el promedio de materias reprobadas y el promedio de estudiantes que eligieron la Carrera.",
+            "publicationDate": "2019-09-01",
+            "workType": "journal-article",
+            "authors": [
+              "Olga Gloria Barbón Pérez",
+              "Ruth Ysabel Tavera Lits",
+              "Sandra Gauytarilla Salas",
+              "Rosa María Montalvo Pantoja",
+              "María Verónica Aveiga Hidalgo."
+            ],
+            "source": "Dilemas contemporáneos: Educación, Política y Valores",
+            "abstract": "El trabajo que se presenta forma parte del movimiento internacional orientado a obtener evidencias de por qué, cómo y dónde se produce la deserción en la enseñanza superior y establecer cuál es la relación entre las variables promedio de materias reprobadas y el promedio de estudiantes que eligieron la carrera. La investigación se considera cuantitativa y correlacional y en lo que respecta al tipo de investigación es de tipo inferencial.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.46377/dilemas.v28i1.1622",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv893hr0.5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv893hr0.5",
+            "title": "La toma de posición domingueña en el Poema heroico",
+            "publicationDate": "2018-12-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Hernando Domínguez Camargo y su Poema heroico",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv893hr0.5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.5938920.3",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.5938920.3",
+            "title": "El ethos de las víctimas de desplazamiento en la narrativa colombiana.",
+            "publicationDate": "2022-09-02",
+            "workType": "book-chapter",
+            "authors": [
+              "Tatiana Saavedra Flórez"
+            ],
+            "source": "El ethos de las víctimas de desplazamiento en la narrativa colombiana",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.5938920.3",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24965/da.v0i232-233.5310",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24965/da.v0i232-233.5310",
+            "title": "Participación de las Comunidades Autónomas en la formación de la posición que el Estado ha de trasladar a las Instituciones comunitarias",
+            "publicationDate": "1992-06-01",
+            "workType": "journal-article",
+            "authors": [
+              "Alberto Pérez Calvo"
+            ],
+            "source": "Documentación Administrativa",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24965/da.v0i232-233.5310",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31235/osf.io/85mdy_v1",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31235/osf.io/85mdy_v1",
+            "title": "El contrato que cambia de manos: la cesión de la posición contractual en el derecho comparado y su silencio en el derecho chileno (revisión de un estudio de 2023 a la luz del Code civil reformado y del Código Civil y Comercial argentino)",
+            "publicationDate": "2026-08-28",
+            "workType": "posted-content",
+            "authors": [
+              "Andrés Gabriel Varas Quijón"
+            ],
+            "source": null,
+            "abstract": "Este trabajo revisa y pone al día, desde la perspectiva chilena, un estudio del propio autor de2023 sobre la cesión de contrato: la transferencia de la calidad de parte —créditos, deudas, potestades ycargas— que uno de los contratantes hace a un tercero. El paisaje comparado cambió de raíz: Franciacodificó la figura en los artículos 1216 a 1216-3 del Code (reforma de 2016), zanjando por ley el duelo entremonismo y dualismo; Argentina la reguló en los artículos 1636 a 1640 del Código Civil y Comercial (2015);Italia la consagra desde 1942 y Alemania la practica como construcción jurisprudencial; los PrincipiosUNIDROIT y los PECL la reciben como derecho uniforme. Chile, en cambio, mantiene el silencio: islas decesión legal sin archipiélago, una doctrina clásica que la negó por la incesibilidad de la deuda y una práctica—promesas inmobiliarias, suministro, concesiones, carteras de contratos— que la celebra a diario sinrégimen. El artículo demuestra la admisibilidad de la figura en el derecho chileno sobre el artículo 1545,propone su régimen supletorio (consentimiento del cedido como condición de eficacia liberatoria, cesiónperfecta e imperfecta, oponibilidad por las reglas de la cesión",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31235/osf.io/85mdy_v1",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "e92362da25f8adecf2e8",
+    "slug": "analisis-de-la-estabilidad-en-atractores-continuos-bajo-retrasos-de-prop",
+    "title": "Análisis de la estabilidad en atractores continuos bajo retrasos de propagación heterogéneos",
+    "excerpt": "Un estudio sobre campos neuronales examina cómo la topografía de los retrasos sinápticos afecta la estabilidad de los bultos sin alterar la continuidad del atractor.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-19T21:04:44.015Z",
+    "tags": [
+      "tecnologia",
+      "biotecnologia",
+      "ciencia",
+      "humanidad"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Modelado de retrasos en la arquitectura neuronal",
+        "paragraphs": [
+          "Los modelos de circuitos neuronales convencionales suelen asumir que los retrasos de propagación son uniformes o dependen exclusivamente de la distancia entre neuronas, lo que preserva la simetría de traslación. No obstante, este trabajo plantea que la topografía heterogénea de la arquitectura neuronal real podría imponer relaciones de retraso más complejas. El estudio se centra en un campo neuronal donde el retraso de acoplamiento depende de las posiciones tanto de las neuronas presinápticas como de las postsinápticas, buscando entender cómo esta variabilidad afecta la codificación de variables continuas."
+        ]
+      },
+      {
+        "heading": "Dinámica de estabilidad y perturbaciones",
+        "paragraphs": [
+          "Mediante la linealización de las ecuaciones de interfaz, los autores obtienen un sistema de ecuaciones diferenciales con retraso para rastrear los bordes de los bultos. El análisis revela que, aunque la forma de los bultos estacionarios no se ve afectada, su estabilidad local sí experimenta cambios significativos. Para perturbaciones de mayor magnitud, se emplea un flujo de bordes no lineal que mantiene la evolución no lineal de las posiciones de los bordes, permitiendo observar cómo la heterogeneidad influye en la respuesta del sistema ante cambios en el ancho del bulto."
+        ]
+      },
+      {
+        "heading": "Persistencia del modo de traslación",
+        "paragraphs": [
+          "A pesar de la heterogeneidad introducida, el modo de traslación marginalmente estable persiste, lo que significa que el continuo de bultos se mantiene intacto. Sin embargo, el estudio identifica que las perturbaciones en el ancho del bulto impulsan su movimiento a lo largo de dicho continuo, sesgando el punto donde este se establece finalmente. Utilizando una expansión de modos de Fourier para heterogeneidades débiles, el trabajo sugiere que el desplazamiento final está determinado por las diferencias en la estructura de los retrasos de propagación."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio demuestra que la heterogeneidad en los retrasos de propagación no destruye el atractor continuo, pero sí introduce un sesgo en la posición de los bultos ante perturbaciones de ancho. El hallazgo principal reside en la distinción entre la forma estacionaria del bulto, que permanece inalterada, y su estabilidad local, que se ve condicionada por la topografía de los retrasos sinápticos."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Heterogeneous Delays Bias Bump Stability While Preserving a Continuous Attractor",
+        "url": "https://arxiv.org/abs/2612.27747"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
