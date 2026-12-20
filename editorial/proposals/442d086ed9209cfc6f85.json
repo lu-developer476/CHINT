@@ -1,0 +1,597 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "442d086ed9209cfc6f85",
+  "createdAt": "2026-12-20T17:06:33.028Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-neuro",
+    "name": "arXiv — Neuroscience",
+    "url": "https://arxiv.org/abs/2511.05232",
+    "publishedAt": "2026-12-18T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio investiga las ondas viajeras en redes de neuronas de tipo leaky integrate-and-fire con inhibición lateral, moduladas por un canal iónico lento de voltaje que actúa como variable de adaptación lineal. Los resultados indican que un aumento en la fuerza del canal iónico incrementa la velocidad de las ondas al interactuar con la inhibición lateral. Además, el canal iónico permite la aparición de oscilaciones subumbrales, las cuales estructuran los intervalos de disparo en soluciones de ondas viajeras débilmente acopladas según el periodo natural de la neurona. Este fenómeno también facilita la ocurrencia de bifurcaciones de tipo grazing de codimensión-2 y bifurcaciones de pliegue (fold) en las ramas de soluciones de onda.",
+    "research_questions": [
+      "¿Cómo influye la fuerza de un canal iónico lento en la velocidad de las ondas viajeras en una red de neuronas con inhibición lateral?",
+      "¿De qué manera las oscilaciones subumbrales inducidas por el canal iónico afectan la estructura de los intervalos de disparo en las ondas viajeras?",
+      "¿Qué tipos de bifurcaciones matemáticas emergen de la interacción entre las oscilaciones subumbrales y las soluciones de onda?"
+    ],
+    "claims_to_verify": [
+      "El aumento de la fuerza del canal iónico incrementa la velocidad de las ondas viajeras.",
+      "El canal iónico permite la existencia de oscilaciones subumbrales en la red.",
+      "Los intervalos entre eventos de disparo en ondas débilmente acopladas están estructurados por el periodo natural de la neurona.",
+      "Las oscilaciones subumbrales permiten la ocurrencia de bifurcaciones de grazing de codimensión-2.",
+      "Se observa la emergencia de bifurcaciones de pliegue (fold) a lo largo de las ramas de solución de onda."
+    ],
+    "limitations": [
+      "El estudio se basa en modelos de neuronas leaky integrate-and-fire, que pueden no capturar toda la complejidad biológica real.",
+      "La investigación utiliza un canal iónico que actúa como una variable de adaptación lineal, lo cual es una simplificación.",
+      "Los resultados se presentan en el contexto de redes con inhibición lateral específica."
+    ],
+    "suggested_angle": "Análisis de la influencia de la dinámica de canales iónicos lentos en la velocidad y estabilidad de las ondas de actividad neuronal.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-19T16:48:51.653Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "El aumento de la fuerza del canal iónico incrementa la velocidad de las ondas viajeras.",
+        "searchedAt": "2026-12-19T16:48:45.726Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1573444684",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1573444684",
+            "doi": null,
+            "title": "Procedimiento de actuación para la aplicación de la directiva marco del agua a los lagos artificiales creados por la rehabilitación de las explotaciones mineras a cielo abierto",
+            "publicationDate": "2013-12-18",
+            "workType": "dissertation",
+            "authors": [
+              "María José Mijares Coto"
+            ],
+            "source": "RUC (Universidade Da Coruña)",
+            "abstract": "[Resumen] Las características particulares de las grandes explotaciones a cielo abierto de la minería metálica y de la minería del carbón, que originan huecos de grandes dimensiones, hacen que la única opción, viable, razonable y sostenible de rehabilitación del espacio directamente afectado por la excavación sea su inundación, dando lugar a los llamados “lagos de mina”. Esta solución no está exenta, en principio, de complicaciones; sin embargo, hay que destacar que actualmente se conocen diferentes métodos y técnicas de tratamiento para controlar y mejorar la calidad de las aguas de estas masas, lo que hace que la transformación de los huecos de explotación en lagos ofrezca la oportunidad de poner en valor el paisaje minero a través de nuevas opciones de uso sostenible del suelo. El objeto del presente trabajo, que se presenta como tesis doctoral, es demostrar que la formación de lagos mineros no es sólo una solución ambiental eficaz y óptima para la restauración de las explotaciones a cielo abierto, sino que además constituye una solución a otras problemáticas de la ordenación del territorio, en particular la relativa a la gestión de los recursos hídricos y la planificación hidro",
+            "citedByCount": 3,
+            "url": "https://openalex.org/W1573444684",
+            "primaryField": "Environmental Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1814190009",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1814190009",
+            "doi": null,
+            "title": "Medida de coeficientes de transporte en jet usando la técnica de inyección de pellets",
+            "publicationDate": "2011-10-20",
+            "workType": "dissertation",
+            "authors": [
+              "José Ramón Martín Solis"
+            ],
+            "source": "Library Open Repository (Universidad Complutense Madrid)",
+            "abstract": "La inyección de pequeños pellets en el plasma es empleada para obtener los coeficientes de transporte de calor y partículas en el tokamak jet. Las principales contribuciones descritas en esta tesis son: a) la medida simultanea en la región central del plasma de los coeficientes de difusión de calor y densidad electrónica en distintos regímenes de confinamiento a partir de la evolución de las perturbaciones inducidas por un pellet al entrar en el plasma; b) análisis de las propiedades del transporte electrónico en el borde del plasma a partir de la propagación hacia el borde del plasma de las perturbaciones de temperatura y densidad producidas por un pellet de deuterio; c) medida del coeficiente de difusión de electrones supratermicos durante lhcd.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W1814190009",
+            "primaryField": "Physics and Astronomy"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1527845790",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1527845790",
+            "doi": null,
+            "title": "BASES BIOFÍSICAS DE LA AUDICIÓN",
+            "publicationDate": "2004-01-05",
+            "workType": "article",
+            "authors": [
+              "Julio César Sánchez"
+            ],
+            "source": "Scientia et technica",
+            "abstract": "Hearing is one of the special senses more important to the human and animal communication and the developing of language and socialization. The ear is the organ that is specialized in capture the sound waves, conducting them to the sensorial organ and translating them in electrical signals that can be analyzed and integrated in the central nervous system. The present review describes the principal biophysical mechanisms used by this organ and its structures to make this task.",
+            "citedByCount": 5,
+            "url": "https://openalex.org/W1527845790",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1855601193",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1855601193",
+            "doi": null,
+            "title": "Evaluación del factor peso inferior a 1500 gramos al nacer como indicador de riesgo para la hipoacusia neurosensorial en el programa de cribaje universal de la hipoacusia infantil del Complejo Hospitalario Universitario Insular Materno Infantil de Gran Canaria durante el periodo 2007-2010",
+            "publicationDate": "2013-06-19",
+            "workType": "dissertation",
+            "authors": [
+              "S.A. Borkoski Barreiro"
+            ],
+            "source": "Acceda (Universidad de Las Palmas de Gran Canaria)",
+            "abstract": "Programa de doctorado: Avances en Traumatología, Medicina del Deporte y Cuidados de Heridas",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W1855601193",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2484996265",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2484996265",
+            "doi": null,
+            "title": "Experiencia inicial (2003-2010)del programa de implantes cocleares del Hospital Clínico Universitario \"Virgen de la Arrixaca\"",
+            "publicationDate": "2015-05-08",
+            "workType": "dissertation",
+            "authors": [
+              "José Domingo Cubillana Herrero"
+            ],
+            "source": "Digitum: Institutional Repository of the University of Murcia (University of Murcia)",
+            "abstract": "El implante coclear (IC) se define como un dispositivo electrónico que sustituye al oído externo, medio e interno, capaz de recoger los sonidos, transformarlos en estímulos eléctricos para transmitirlos al nervio auditivo, y restablecer el flujo de información auditiva que llega al cerebro. El Programa de Implantes Cocleares del Hospital Clínico Universitario Virgen de la Arrixaca (PIC-HCUVA) comenzó en el año 2003. Surge de la necesidad de dar respuesta en forma de tratamiento global a las demandas surgidas del Programa Regional de screening de Hipoacusias implantado dos años antes. Una vez iniciado el programa, en concreto 4 años más tarde, diversas asociaciones de padres de niños sordos cuestionaron los resultados del PIC-HCUVA. Dicha inquietud provocó que desde diversas instancias incluido el propio Servicio de Otorrinolaringología (ORL) del HCUVA se planteara una evaluación externa de los resultados de nuestro programa. Desde la Secretaria Autonómica de Atención al Ciudadano se creó un comité de evaluación. Una vez ya asentado el PIC-HCUVA, analizamos los resultados del programa, tras 10 años de implantación, con los siguientes objetivos: En primer lugar mostrar los resultados",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2484996265",
+            "primaryField": "Health Professions"
+          },
+          {
+            "recordId": "crossref:10.12795/ie.2018.i96.04",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.12795/ie.2018.i96.04",
+            "title": "Entrenamiento de los movimientos oculares para el aumento de la velocidad lectora en Educación Primaria",
+            "publicationDate": "2018",
+            "workType": "journal-article",
+            "authors": [
+              "Ramón Cruz del Moral",
+              "Sandra María Arjona Luque"
+            ],
+            "source": "Revista Investigación en la Escuela",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.12795/ie.2018.i96.04",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.22201/igeof.00167169p.1986.25.3.1223",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22201/igeof.00167169p.1986.25.3.1223",
+            "title": "Estructura de la corteza al oriente de la Sierra Madre Occidental, México, basada en la velocidad de grupo de las ondas de Rayleigh",
+            "publicationDate": "1986-07-01",
+            "workType": "journal-article",
+            "authors": [
+              "J. Rivera",
+              "L. Ponce"
+            ],
+            "source": "Geofísica Internacional",
+            "abstract": "Se usa la dispersión de las ondas de Rayleigh en su modo fundamental, correspondiente a dos explosiones nucleares efectuadas en Nevada, USA, y registradas en la estación sismológica UNM, en la ciudad de México, para estimar la estructura de la velocidad de la onda de cizalle en un perfil que corre aproximadamente a lo largo del flanco oriental de la Sierra Madre Occidental, México. Los datos observados de la dispersión de la velocidad de grupo para el rango de períodos de 10 a 21 segundos pueden explicarse con 5 capas horizontales, elásticas y homogéneas sobre un semi espacio. El espesor promedio obtenido para la corteza es del orden de 40 km. Las velocidades de cizalle y los espesores obtenidos son los siguientes: Sedimentos, Vs1 = 1.5 km/s, h1 = 1.2 km; Granito, Vs2 = 2.90 km/s h2 = 2.2 km y Vs3 = 3.56 km/s, h 3 = 26 km; Basalto, Vs4= 4.10 km/s, h4= 10.0 km; Manto Superior Vs5 = 4.50 km/s, hs = 10.0 km; Manto, Vs6=4.15 km/s, h6= ∞. Se presupone una razón de 1.78 para el cociente Vp/Vs. Este modelo de velocidades sugiere que la estructura del flanco oriental de la Sierra Madre Occidental es transicional entre una de tipo Alpino y otra de tipo Basin and Range. El modelo concuerda s",
+            "citedByCount": 8,
+            "url": "https://doi.org/10.22201/igeof.00167169p.1986.25.3.1223",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4185/cac105",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4185/cac105",
+            "title": "El principio del fin de las televisiones públicas. La deriva de Canal 9",
+            "publicationDate": "2016-05-12",
+            "workType": "report",
+            "authors": [
+              "CM López Rico"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4185/cac105",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.19083/tesis/625208",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.19083/tesis/625208",
+            "title": "Obtención de perfiles de velocidad de ondas de corte mediante la inversión del cociente espectral H/V en el distrito de Santa Rosa - Lima",
+            "publicationDate": "2019-04-03",
+            "workType": "dissertation",
+            "authors": [
+              "Sergio Antonio Nalvarte Beltrán"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.19083/tesis/625208",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.7764/tesisuc/eur/64509",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/tesisuc/eur/64509",
+            "title": "Transformaciones socio-territoriales en el Área Metropolitana de Santiago : el aumento de la feminización de la fuerza de trabajo",
+            "publicationDate": "2023-03-14",
+            "workType": "dissertation",
+            "authors": [
+              "Gloria Yañez Warner"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/tesisuc/eur/64509",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El canal iónico permite la existencia de oscilaciones subumbrales en la red.",
+        "searchedAt": "2026-12-19T16:48:47.425Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7223590996",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7223590996",
+            "doi": null,
+            "title": "Efectividad de la movilización articular y neurodinámica en el tratamiento del dolor radicular cervical. Un metaanálisis en red",
+            "publicationDate": "2026-06-18",
+            "workType": "dissertation",
+            "authors": [
+              "Susana García Juez"
+            ],
+            "source": "Docta Complutense (Universidad Complutense de Madrid)",
+            "abstract": "Tesis inédita de la Universidad Complutense de Madrid, Facultad de Enfermería, Fisioterapia y Podología, leída el 18-06-2026",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7223590996",
+            "primaryField": "Health Professions"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1564473104",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1564473104",
+            "doi": null,
+            "title": "Caracterización y distribución de los terminales en candelabro en la corteza cerebral: relación con el segmento inicial del axón",
+            "publicationDate": "2008-05-14",
+            "workType": "dissertation",
+            "authors": [
+              "María del Carmen Inda García"
+            ],
+            "source": "Library Open Repository (Universidad Complutense Madrid)",
+            "abstract": "Las células en candelabro representan el único tipo de interneurona cuyos terminales axónicos (terminales-Ch) forman sinapsis exclusivamente con el segmento inicial del axón (SIA) de las células piramidales. En este trabajo, nuestro objetivo principal fue el estudio de la organización del SIA y su inervación GABAérgica por parte de los terminales-Ch. Para ello, mediante inmunohistoquímica contra el transportador GAT-1 estudiamos la distribución de los terminales en candelabro en varias áreas corticales y no corticales del telencéfalo de ratón. Asimismo, analizamos la densidad de terminales-Ch en las áreas sensoriales, motoras, cinguladas, y asociativas temporales y frontales de la neocorteza humana. En conjunto, las diferencias de distribución de terminals-Ch reflejan diferencias de inervación GABAérgica del SIA de las células piramidales que podrían estar relacionadas con los diferentes atributos funcionales de las regiones analizadas. Por otro lado, el resultado más importante respecto a la organización de los canales iónicos dependientes de voltaje y sus proteínas asociadas en el SIA de las células piramidales en la neocorteza humana, se encuentran solo parcialmente segregados y",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W1564473104",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W179815147",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W179815147",
+            "doi": null,
+            "title": "Plasticidad y dinámica en redes neuronales.",
+            "publicationDate": "2011-03-15",
+            "workType": "dissertation",
+            "authors": [
+              "Román Rossi-Pool"
+            ],
+            "source": "RICABIB - Repositorio Institucional del Centro Atómico Bariloche",
+            "abstract": "En esta tesis se analizan diversos aspectos de plasticidad neuronal y de dinámica de redes neuronales. En primer lugar, se estudia la plasticidad dependiente del tiempo desde un punto de vista de la optimización de entropía condicional. Se analizan los efectos de los tipos de dinámica neuronal (Tipo I o Tipo II) sobre las ventanas de plasticidad obtenidas con este principio. Se utilizan para ésto modelos neuronales reducidos con una función de escape que depende del valor de voltaje neuronal e introduce aleatoriedad en el sistema. Sin embargo, este modelo no permite analizar los efectos de las diferentes distribuciones de ruido sobre las ventanas de plasticidad y sólo es una buena aproximación para el ruido Gaussiano blanco. Debido a esto, se utilizan luego otros tipos de ruido para las evoluciones, haciéndose especial hincapié en ruidos simétricos y asimétricos. Se observa que algunas características de estas distribuciones tienen un gran efecto sobres las ventanas de plasticidad obtenidas. En particular, ruidos con más intensidad dan lugar a mayor LTD (long term depression) y ruidos más asimétricos separan las constantes temporales de LTD y LTP (long term potentiation). Utilizand",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W179815147",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2576113339",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2576113339",
+            "doi": null,
+            "title": "Implementación en hardware de neuronas electrónicas",
+            "publicationDate": "2016-07-01",
+            "workType": "dissertation",
+            "authors": [
+              "Gonzalo Baonza Cubillo"
+            ],
+            "source": "Biblos-e Archivo (Universidad Autónoma de Madrid)",
+            "abstract": "Este proyecto se centra en la simulación e implementación de neuronas electrónicas, capaces de replicar el funcionamiento de neuronas biológicas en tiempo real. Este tipo de neuronas permiten validar las restricciones temporales de los modelos software para construir circuitos híbridos en los que neuronas vivas y neuronas artificiales interactúan bidireccionalmente. El diseño se basa en el modelo de Hindmarsh-Rose (HR) por su bajo grado de dimensionalidad y porque representa, fielmente, el comportamiento hallado en varios tipos de neuronas reales. En primer lugar, resolviendo las ecuaciones de los modelos, se han realizado simulaciones de la dinámica de las neuronas en el ordenador. Se han modificado los parámetros de los modelos para comprobar sus distintos regímenes de comportamiento. Se han analizado las propiedades no lineales de las curvas de voltajes en tiempo real. Las oscilaciones emulan las características del potencial de la membrana de una neurona. Posteriormente, se ha creado la neurona electrónica que implementa una versión del modelo de HR mediante componentes analógicos. Se han examinado los comportamientos no lineales que presenta la neurona aislada: comportamiento ",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W2576113339",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2977298605",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2977298605",
+            "doi": null,
+            "title": "Aportaciones a la caracterización electro-térmica de FETs de AlGaN/GaN con tecnologías avanzadas",
+            "publicationDate": "2017-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Raúl Rodríguez Del Rosario"
+            ],
+            "source": "Acceda (Universidad de Las Palmas de Gran Canaria)",
+            "abstract": "En los HEMT de AlGaN/GaN estudiados se han aplicado exitosamente técnicas de extracción de parámetros para los FET, a distintas temperaturas, para determinar la tensión umbral, la movilidad de electrones a campos bajos y las resistencias extrínsecas. También se ha extraído la dependencia con la temperatura de la resistencia térmica, empleando la técnica de la conductancia en AC. Estos parámetros se han empleado posteriormente en simulaciones numéricas y/o en modelado. En cuanto a simulaciones numéricas, haciendo uso de la resistencia térmica medida y teniendo en cuenta la degradación de la conductividad térmica en las capas finas del dispositivo, se ha establecido un procedimiento para reproducir adecuadamente el autocalentamiento. En caso de los HEMT del ISOM con puertas Schottky ha sido necesario distribuir la resistencia térmica entre el terminal de puerta y el fondo de la estructura simulada (bajo el canal). Mientras que con estructuras MOS de puerta (en los MOS-HEMT del CEA-Leti) se ha localizado toda la resistencia térmica bajo el canal. Este resultado es coherente con la esperada dispersión del calor, internamente generado por efecto Joule, hacia el exterior del dispositivo.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2977298605",
+            "primaryField": "Physics and Astronomy"
+          },
+          {
+            "recordId": "crossref:10.26512/2358-82842021e40595",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26512/2358-82842021e40595",
+            "title": "¿El ABISMO PARA LA EXISTENCIA O LA EXISTENCIA PARA EL ABISMO? FE Y FILOSOFIA EN LA FE FILOSÓFICA DE KARL JASPERS",
+            "publicationDate": "2022-10-10",
+            "workType": "journal-article",
+            "authors": [
+              "Ángel Enrique Garrido Maturano"
+            ],
+            "source": "Revista Brasileira de Filosofia da Religião",
+            "abstract": "The article analyzes critically Karl Jaspers’s views on “philosophical faith”. First, it examines the fundamental traits of this faith by means of the notions of “The Encompassing”, “unconditioned requirement” and “cipher”. Second, in Jaspers’s notion of philosophical faith, the properly philosophical aspects are distinguished from those that are the outcome of a spring unto existential faith. As a conclusion, a strictly philosophical faith with a cosmological character is set against the existential faith advanced by Jaspers and faith grounded on revelation. It is also shown what this mode of faith consists in and what legitimates it.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26512/2358-82842021e40595",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.34366961.7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.34366961.7",
+            "title": "El papel de la memoria en el conflicto colombiano y su rol en la sociedad",
+            "publicationDate": "2024-12-10",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La vida desnuda: una narrativa sobre la fragilidad de la existencia humana en Colombia",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.34366961.7",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.51987/evidencia.v4i5.4930",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.51987/evidencia.v4i5.4930",
+            "title": "La adición de salmeterol permite reducir los corticoides inhalatorios en pacientes con asma persistente",
+            "publicationDate": "2001-11-01",
+            "workType": "journal-article",
+            "authors": [
+              "Alicia De La Canal"
+            ],
+            "source": "Evidencia, actualizacion en la práctica ambulatoria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.51987/evidencia.v4i5.4930",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.21555/top.v730.2958",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.21555/top.v730.2958",
+            "title": "Cartografías, estoicismo y modos de existencia. En torno a la aproximación geométrica a la filosofía en el pensamiento de Gilles Deleuze",
+            "publicationDate": "2025-08-25",
+            "workType": "journal-article",
+            "authors": [
+              "Luis Armando Hernández Cuevas"
+            ],
+            "source": "Tópicos. Revista de Filosofía",
+            "abstract": "This article has three objectives: first, to understand, through the philosophy of Gilles Deleuze, how a philosophical cartography is created; second, to present one as an example, in this case, that of ancient Stoicism; third, to think about how the generation of cartographies makes it possible to conceive the creation of philosophical maps as openings towards dissimilar modes of existence. Thus, fixed on these difficulties, the text first discusses the Logic (as a technical term) of relationships, the images of philosophers, and the “figures of thought” as the framework under which philosophy creates cartographies. Second, it presents Stoicism as a Logic of incorporeals that created a way of existence that affirms “the event”. Finally, the article discusses how the creation of cartographies, assumed as philosophical (geometric) nomadology, breaks with the idea of a sedentary history of philosophy.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.21555/top.v730.2958",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.36576/summa.31332",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36576/summa.31332",
+            "title": "Oscilaciones en la Teología pastoral de la Educación tras el Vaticano II, el magisterio de Gravissimum educationis momentum",
+            "publicationDate": "2013-01-01",
+            "workType": "journal-article",
+            "authors": [
+              "José Luis Corzo"
+            ],
+            "source": "Salmanticensis",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.36576/summa.31332",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Los intervalos entre eventos de disparo en ondas débilmente acopladas están estructurados por el periodo natural de la neurona.",
+        "searchedAt": "2026-12-19T16:48:50.135Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.4321/repisalud.5425",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4321/repisalud.5425",
+            "title": "Temperaturas umbrales de disparo de la mortalidad atribuible al calor en España en el periodo 2000-2009",
+            "publicationDate": "2015-07",
+            "workType": "book",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.4321/repisalud.5425",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.19083/tesis/625764",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.19083/tesis/625764",
+            "title": "Impacto en la rentabilidad de los laboratorios farmacéuticos ubicados en Lima en el periodo 2017 por la medición de los medicamentos oncológicos devueltos por vencer",
+            "publicationDate": "2020-01-24",
+            "workType": "dissertation",
+            "authors": [
+              "Kiara Miluska Barbarán Tapahuasco"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.19083/tesis/625764",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.17579/libro_comunicacionessepd2023.p-072",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.17579/libro_comunicacionessepd2023.p-072",
+            "title": "\"PREVALENCIA DE TRASTORNO POR CONSUMO DE SUSTANCIAS ENTRE LOS SUICIDIOS CONSUMADOS EN LA PROVINCIA DE BADAJOZ EN UN PERIODO DE 5 AÑOS\"",
+            "publicationDate": "2023",
+            "workType": "proceedings-article",
+            "authors": [],
+            "source": "Libro_Comunicaciones",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.17579/libro_comunicacionessepd2023.p-072",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/888934073626",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888934073626",
+            "title": "Graphique 7.5. Las mejoras en el aporte de información a la IATI están motivadas por los socios multilaterales",
+            "publicationDate": "2019-12-10",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/888934073626",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4321/repisalud.5433",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4321/repisalud.5433",
+            "title": "Temperaturas umbrales de disparo de la mortalidad atribuible al frío en España en el periodo 2000-2009. Comparación con la mortalidad atribuible al calor",
+            "publicationDate": "2016-03",
+            "workType": "book",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4321/repisalud.5433",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "442d086ed9209cfc6f85",
+    "slug": "analisis-de-la-modulacion-de-ondas-viajeras-mediante-canales-ionicos-len",
+    "title": "Análisis de la modulación de ondas viajeras mediante canales iónicos lentos en redes neuronales",
+    "excerpt": "Un estudio sobre redes de neuronas leaky integrate-and-fire examina cómo la actividad de canales iónicos lentos influye en la velocidad y dinámica de las ondas de disparo.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-20T17:07:14.172Z",
+    "tags": [
+      "tecnologia",
+      "biotecnologia",
+      "ciencia",
+      "humanidad"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Dinámica de redes y modulación iónica",
+        "paragraphs": [
+          "La investigación se centra en redes de neuronas de tipo leaky integrate-and-fire que presentan inhibición lateral. El modelo introduce un canal iónico lento regulado por voltaje, el cual actúa como una variable de adaptación lineal para modular la actividad. El estudio busca comprender cómo la dinámica de la neurona individual influye en el comportamiento a escala de la red, específicamente en la formación de ondas de disparo que son fundamentales en procesos sensoriales y cognitivos."
+        ]
+      },
+      {
+        "heading": "Interacción con la inhibición y velocidad de onda",
+        "paragraphs": [
+          "Los resultados del modelo indican que existe una relación directa entre la fuerza del canal iónico y la velocidad de propagación de las ondas. Al incrementar la intensidad de este canal, su interacción con la inhibición lateral provoca un aumento en las velocidades de las ondas viajeras. Este fenómeno sugiere que la presencia de la variable de adaptación es un factor determinante en la cinética de la actividad eléctrica dentro de la red neuronal analizada."
+        ]
+      },
+      {
+        "heading": "Oscilaciones subumbrales y bifurcaciones",
+        "paragraphs": [
+          "El canal iónico permite la existencia de oscilaciones subumbrales, las cuales estructuran los intervalos de disparo en soluciones de ondas débilmente acopladas basándose en el periodo natural de la neurona. Estas oscilaciones facilitan la aparición de fenómenos matemáticos complejos, tales como bifurcaciones de pliegue (fold) y bifurcaciones de tipo grazing de codimensión-2, también denominadas bifurcaciones de doble grazing, en las ramas de las soluciones de onda."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio demuestra que la actividad de canales iónicos lentos modula significativamente la velocidad de las ondas y la estructura de los disparos mediante oscilaciones subumbrales. No obstante, el análisis se limita a un modelo de redes de neuronas leaky integrate-and-fire con inhibición lateral, por lo que los hallazgos sobre bifurcaciones y velocidades de onda deben interpretarse dentro de este marco teórico específico."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Travelling waves modulated by slow ionic channel activity in spiking networks of integrate-and-fire neurons",
+        "url": "https://arxiv.org/abs/2511.05232"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

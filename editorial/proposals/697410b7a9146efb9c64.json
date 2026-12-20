@@ -1,0 +1,532 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "697410b7a9146efb9c64",
+  "createdAt": "2026-12-20T17:06:49.423Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "openalex-field-https://openalex.org/fields/34",
+    "name": "OpenAlex — Veterinary",
+    "url": "https://doi.org/10.1111/avj.70168",
+    "publishedAt": "2026-12-18T00:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio describe la necropsia de 'Cassius', un cocodrilo de agua salada de 5.55 m que vivió 40 años en cautiverio. Tras su muerte, se descubrió un gran absceso pleural junto al pulmón izquierdo, no diagnosticado durante décadas. El examen histológico mostró inflamación activa, granulomas heterofílicos y abundantes bacterias. Los cultivos identificaron Morganella morganii y Aerococcus viridans como principales aislados. Aunque se sabía que el animal sufrió lesiones previas (pérdida de una pata delantera), las heridas externas parecían sanadas. El estudio sugiere que la vejez pudo afectar su capacidad para contener la infección y advierte que las heridas aparentemente curadas en crocodilianos no garantizan la ausencia de patologías subyacentes.",
+    "research_questions": [
+      "¿Qué patógenos bacterianos fueron responsables del absceso pleural en el ejemplar?",
+      "¿Cómo influye la edad avanzada en la capacidad de los crocodilianos para contener infecciones crónicas?",
+      "¿De qué manera las heridas externas aparentemente sanadas pueden enmascarar infecciones internas persistentes?"
+    ],
+    "claims_to_verify": [
+      "El absceso pleural fue causado por Morganella morganii y Aerococcus viridans.",
+      "Las heridas externas sanadas no son un indicador fiable de la resolución de infecciones internas.",
+      "La edad avanzada pudo haber contribuido a la incapacidad del animal para contener la infección.",
+      "El absceso se localizaba en la cavidad pleural adyacente al pulmón izquierdo."
+    ],
+    "limitations": [
+      "El estudio se basa en un único caso clínico (n=1).",
+      "No se establece una relación causal definitiva entre la edad y la falta de contención de la infección, solo se sugiere.",
+      "No se dispone de datos sobre el historial clínico preventivo o diagnósticos previos realizados durante los 40 años de cautiverio."
+    ],
+    "suggested_angle": "La importancia de realizar evaluaciones de salud profundas en crocodilianos, ya que las heridas externas sanadas pueden ocultar infecciones crónicas internas.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-20T04:23:46.853Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "El absceso pleural fue causado por Morganella morganii y Aerococcus viridans.",
+        "searchedAt": "2026-12-20T04:23:42.916Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.52226/revista.v32i116.300",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.52226/revista.v32i116.300",
+            "title": "Notificación de absceso cerebral por Morganella morganii productor de KPC: descripción microbiológica y clínica",
+            "publicationDate": "2024-11-25",
+            "workType": "journal-article",
+            "authors": [
+              "Juan Martín Vargas",
+              "María Paula Moreno Mochi",
+              "María Jure"
+            ],
+            "source": "Actualizaciones en Sida e Infectología",
+            "abstract": "Morganella morganii es un bacilo anaerobio facultativo gramnegativo, que pertenece a la microbiota comensal intestinal humana que puede adquirir resistencia a múltiples antibiotcs. Presentamos aquí el aislamiento de la cepa de Morganella morganii positiva para blaKPC de un solo paciente y el abordaje clínico y la descripción concomitantes. Presentamos la caracterización clínica, microbiológica y molecular de un absceso cerebral por Morganella morganii productora de KPC y el tratamiento aplicado.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.52226/revista.v32i116.300",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1021/jacs.4c15158.s001",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1021/jacs.4c15158.s001",
+            "title": "Unusual Phospholipids from Morganella morganii Linked to Depression",
+            "publicationDate": "2025-01-16",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1021/jacs.4c15158.s001",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1079/cabicompendium.94995",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1079/cabicompendium.94995",
+            "title": "Aerococcus viridans var. homari",
+            "publicationDate": "2019-11-20",
+            "workType": "dataset",
+            "authors": [],
+            "source": "CABI Compendium",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1079/cabicompendium.94995",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.32388/cvl8e9",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.32388/cvl8e9",
+            "title": "Aerococcus viridans",
+            "publicationDate": "2020-02-07",
+            "workType": "reference-entry",
+            "authors": [],
+            "source": "Definitions",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.32388/cvl8e9",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.32388/n8oade",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.32388/n8oade",
+            "title": "Morganella morganii",
+            "publicationDate": "2020-02-07",
+            "workType": "reference-entry",
+            "authors": [],
+            "source": "Definitions",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.32388/n8oade",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Las heridas externas sanadas no son un indicador fiable de la resolución de infecciones internas.",
+        "searchedAt": "2026-12-20T04:23:43.909Z",
+        "resultCount": 6,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 1
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2784525156",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2784525156",
+            "doi": null,
+            "title": "Adaptación cultural y validación al español de la escala Perineal Assessment Tool",
+            "publicationDate": "2017-06-13",
+            "workType": "dissertation",
+            "authors": [
+              "Sandra Alexandre Lozano"
+            ],
+            "source": "RECERCAT (Consorci de Serveis Universitaris de Catalunya)",
+            "abstract": "Introducció: La incontinència pot donar complicacions com Dermatitis Associada a la Incontinència (DAI). L'etiologia de la DAI és complexa i multifactorial i sovint es confon amb úlceres per pressió (UPP). La Perineal Assessment Tool (PAT) és una escala que valora el risc de DAI però no està validada en l'àmbit espanyol. Objectius: Fase I: Traduir i adaptar a l'espanyol l'escala PAT. Fase II: Determinar la fiabilitat Intra i Interobservador, Viabilitat i Validesa de contingut. Fase III: Determinar la Consistència Interna, la Validesa de Constructe i la Validesa de Criteri. Determinar estadísticament la puntuació de tall. Determinar la prevalença de DAI en la mostra estudiada. Material i mètode: Fase I: Es va realitzar la traducció-retrotraducció per dos traductors professionals. Fase II: va correspondre a la prova pilot. La mostra va ser de 15 pacients majors de 65 anys, institucionalitzats i diagnosticats amb algun tipus d'incontinència. Fase III: estudi transversal amb una mostra d'estudi de 171 pacients diagnosticats amb algun tipus d'incontinència.",
+            "citedByCount": 3,
+            "url": "https://openalex.org/W2784525156",
+            "primaryField": "Nursing"
+          },
+          {
+            "recordId": "crossref:10.15304/9791388118326.11",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15304/9791388118326.11",
+            "title": "Balance investigador acerca de la cooperación territorial en las fronteras externas de España",
+            "publicationDate": "2026-07-15",
+            "workType": "book-chapter",
+            "authors": [
+              "Juan M. Trillo Santamaría"
+            ],
+            "source": "Fronteras externas e internas de España",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15304/9791388118326.11",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35537/10915/142931",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/142931",
+            "title": "MERCOSUR-ALCA",
+            "publicationDate": "2007",
+            "workType": "book",
+            "authors": [],
+            "source": null,
+            "abstract": "Este libro se basa en una investigación que los autores realizaran en el Instituto de Integración Latinoamericana de la Universidad Nacional de La Plata, en el marco del Programa de Incentivos al Docente-Investi- gador del Ministerio de Educación, Ciencia y Tecnología de la Nación. Teniendo en cuenta que la investigación concluyó en el mes de diciembre de 2005, algunas consideraciones pueden haber sido superadas por el dinamismo propio del proceso MERCOSUR. No obstante, el trabajo pretende obligar a repensar el proceso de integración desde otra perspectiva y los interrogantes sin respuestas que generen en los lectores constituyen en sí un mérito para sus autores. Nuestro agradecimiento a todos aquellos que de alguna manera colaboraron para la realización efectiva de la investigación y su posterior publicación. Dentro del Instituto, un reconocimiento especial a Mirta Miranda y al personal por la apoyatura administrativa que nos brindan. Por último, a nuestro círculo familiar por su acompañamiento de cada día.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/142931",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.52501/cc.324.05",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.52501/cc.324.05",
+            "title": "Desafíos y oportunidades en la transferencia de tecnología en el Instituto Politécnico Nacional: Un análisis desde las condiciones internas y externas",
+            "publicationDate": "2026-09",
+            "workType": "book-chapter",
+            "authors": [
+              "Sergio Arias Martínez"
+            ],
+            "source": "Aportaciones de la academia a los procesos de democratización del conocimiento",
+            "abstract": "Este capítulo explora las múltiples facetas que afectan la transferencia de tecnología en el Instituto Politécnico Nacional (IPN). Se analizan tanto las condiciones externas, como las leyes y el financiamiento externo, así como las condiciones internas del IPN, incluyendo su estructura organizativa, reglamentos y funciones por dirección. Se examina cómo estos factores pueden actuar tanto como facilitadores como barreras en el proceso de investigación, gestión de la propiedad intelectual y la transferencia de tecnología. A través de este análisis se busca proporcionar una visión integral de los desafíos y las oportunidades que enfrenta el IPN en su esfuerzo por promover la innovación y fortalecer su impacto tecnológico y científico. Como método, se empleó la revisión documental sobre literatura científica internacional referente a los ecosistemas para la transferencia tecnológica universitaria. Asimismo, se analizó documentación institucional procedente de instancias externas e internas al IPN, agencias gubernamentales, leyes y reglamentos nacionales. Esta revisión permite una comprensión detallada de los marcos normativos y las prácticas en gestión que influyen en dicha transferenc",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.52501/cc.324.05",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15304/9791388118326.12",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15304/9791388118326.12",
+            "title": "Balance investigador en fronteras internas de España: alternativas a los desafíos y a las disfunciones observadas en espacios afectados por un límite interautonómico",
+            "publicationDate": "2026-07-15",
+            "workType": "book-chapter",
+            "authors": [
+              "Maria Teresa Vadrí Fortuny"
+            ],
+            "source": "Fronteras externas e internas de España",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15304/9791388118326.12",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14422/cir.i05.y2016.005",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14422/cir.i05.y2016.005",
+            "title": "Las dinámicas de seguridad internas y externas de la política de Catar frente al levantamiento sirio",
+            "publicationDate": "2016-04-14",
+            "workType": "journal-article",
+            "authors": [
+              "Kristian Coates Ulrichsen"
+            ],
+            "source": "Comillas Journal of International Relations",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14422/cir.i05.y2016.005",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La edad avanzada pudo haber contribuido a la incapacidad del animal para contener la infección.",
+        "searchedAt": "2026-12-20T04:23:45.419Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4404765435",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4404765435",
+            "doi": "https://doi.org/10.22533/at.ed.7422421111",
+            "title": "LA ENSEÑANZA DEL CUIDADO HUMANO EN LA FORMACIÓN DEL LICENCIADO EN ENFERMERÍA",
+            "publicationDate": "2024-11-21",
+            "workType": "book-chapter",
+            "authors": [
+              "Neris Marina Ortega-Guevara",
+              "Yanetzi Loimig Arteaga Yánez",
+              "Cesar Patricio Jumbo Diaz",
+              "Katty Maribell Maldonado Erreyes",
+              "Milton Junior Requelme Jaramillo",
+              "Kerly Leonor Rosales Solano",
+              "Christian Alexander Machado Rodas",
+              "Edgar Miguel Suárez Choez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.22533/at.ed.7422421111",
+            "primaryField": "Nursing"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W205405175",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W205405175",
+            "doi": "https://doi.org/10.29375/01237047.2084",
+            "title": "Tuberculosis en Colombia, de la historia al entendimiento de la enfermedad",
+            "publicationDate": "2014-03-10",
+            "workType": "article",
+            "authors": [
+              "Sergio Alexander Ordóñez Sánchez",
+              "Fernando Augusto López Osma"
+            ],
+            "source": "Medunab",
+            "abstract": "Introducción: La Tuberculosis es una de las enfermedades más antiguas que ha afectado al hombre, siendo en el pasado la principal causa de muerte en personas jóvenes y en la actualidad un grave problema de salud pública en Colombia. A pesar de que existen medios preventivos para evitar su incremento en la comunidad, la incidencia de la tuberculosis ha seguido aumentando en nuestro país. Por lo que se requiere reforzar la prevención primaria y secundaria con medidas que lleven a mejorar la calidad de vida de los pacientes, garantizando la eficacia y la oportunidad del diagnóstico bacteriológico y cortando la cadena de transmisión de persona enferma a sana, mediante la búsqueda, localización precoz y tratamiento oportuno. Por tanto, se debe fortalecer las alianzas entre las entidades de salud con el fin de desarrollar e implementar estrategias de participación comunitaria para la prevención y el control de la enfermedad. A pesar de poseer nuevos conocimientos sobre la biología y la epidemiologia de esta entidad, consiguiendo alterar efectivamente la historia natural de la misma, no se ha logrado erradicar la enfermedad definitivamente, debido a múltiples razones, como son, entre otra",
+            "citedByCount": 16,
+            "url": "https://doi.org/10.29375/01237047.2084",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4412768983",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4412768983",
+            "doi": "https://doi.org/10.35985/9786287604018",
+            "title": "MANUAL PARA LA SALUD MENTAL EN ATENCIÓN PRIMARIA EN EL VALLE DEL CAUCA",
+            "publicationDate": "2022-05-13",
+            "workType": "book",
+            "authors": [
+              "Juan Felipe Martínez Flórez"
+            ],
+            "source": "Editorial Universidad Santiago de Cali eBooks",
+            "abstract": "El presente documento pretende ser una guía-manual dirigida a todos los profesionales en los servicios de atención primaria en el departamento del suroccidente de Colombia. Está específicamente diseñado para servir de guía al momento de recibir en los servicios de atención primaria en salud algún paciente con signos de trastorno mental o afectado por alguna de las problemáticas psicosociales más prevalen- tes en la región.",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.35985/9786287604018",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2098701742",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2098701742",
+            "doi": null,
+            "title": "La cultura de los olores : una aproximación a la antropología de los sentidos",
+            "publicationDate": "1997-01-01",
+            "workType": "article",
+            "authors": [
+              "Cristina Larrea-Killinger"
+            ],
+            "source": "UNM’s Digital Repository (University of New Mexico)",
+            "abstract": "Colección Biblioteca Abya-Yala 46",
+            "citedByCount": 43,
+            "url": "https://openalex.org/W2098701742",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2738323575",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2738323575",
+            "doi": null,
+            "title": "Descubrimiento racional de compuestos químicos para el tratamiento de la leishmaniosis y la enfermedad de Chagas",
+            "publicationDate": "2016-12-01",
+            "workType": "dissertation",
+            "authors": [
+              "Sergio Sifontes"
+            ],
+            "source": "Library Open Repository (Universidad Complutense Madrid)",
+            "abstract": "La leishmaniosis y la enfermedad de Chagas son dos enfermedades olvidadas de alta prevalencia e impacto en la salud pública a escala mundial. Tienen en común que afectan primordialmente a los países más pobres, no existen vacunas eficaces y seguras para prevenirlas, los medicamentos disponibles son caros, tóxicos e ineficaces y cada día es más agravante el desarrollo de resistencia de los parásitos a los medicamentos en uso. En el presente trabajo se llevó a cabo una búsqueda de compuestos potencialmente activos frente a estos protozoos empleando herramientas quimio-informáticas acopladas a ensayos biológicos, y se orientó a fármacos licenciados con otras indicaciones. Se modelaron dos bases de datos de cientos de miles de compuestos previamente probados frente a promastigotes de Leishmania major y de amastigotes intracelulares de Trypanosoma cruzi. Se calcularon los descriptores 0-2D implementados en el programa DRAGON y se obtuvieron modelos de clasificación (activos/inactivos) mediante los métodos estadísticos de análisis discriminante lineal y k-vecinos más cercanos. A partir de los modelos más diversos que cumplieron requisitos mínimos de ajuste se construyeron multiclasificad",
+            "citedByCount": 4,
+            "url": "https://openalex.org/W2738323575",
+            "primaryField": "Pharmacology, Toxicology and Pharmaceutics"
+          },
+          {
+            "recordId": "crossref:10.62727/dsalut.aquas/15205",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.62727/dsalut.aquas/15205",
+            "title": "Fotobiomodulación para la detección y mejora de depresión y problemas del sueño en personas de edad avanzada",
+            "publicationDate": "2026",
+            "workType": "report",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.62727/dsalut.aquas/15205",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.37774/9789275320426",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.37774/9789275320426",
+            "title": "Directrices para el tratamiento de la infección avanzada por el VIH y el inicio rápido del tratamiento antirretroviral",
+            "publicationDate": "2018",
+            "workType": "book",
+            "authors": [],
+            "source": null,
+            "abstract": "En el 2016, la OMS publicó sus directrices unificadas sobre el uso de los antirretrovirales (ARV) en el tratamiento y la prevención de la infección por el VIH. Como parte de esta revisión, la OMS reconoce que, a medida que se amplíe la escala del tratamiento antirretroviral (TAR) y que los países adopten la política de “tratar a todos”, será necesario diferenciar los servicios de TAR para proporcionar conjuntos de intervenciones de atención de salud adaptados a las personas con infección por el VIH con necesidades clínicas diversas. Con este fin, se definen cuatro grupos de personas: 1) las que acuden por primera vez o regresan en busca de atención presentando una infección avanzada por el VIH; 2) las que acuden por primera vez o regresan en busca de atención encontrándose bien desde el punto de vista clínico; 3) las que se encuentran clínicamente estables mientras siguen el TAR; y 4) las que reciben un esquema de TAR que no está siendo eficaz...El público destinatario de estas directrices está constituido principalmente por directores de programas nacionales del VIH, que son los responsables de adaptar estas nuevas recomendaciones a nivel del país. Las directrices son también pert",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.37774/9789275320426",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15581/016.39.15804",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15581/016.39.15804",
+            "title": "La incapacidad relativa y la incapacidad para la relación conyugal del c. 1095, 3º en la Jurisprudencia de la Rota Romana 1993-1995",
+            "publicationDate": "2018-02-05",
+            "workType": "journal-article",
+            "authors": [
+              "José Antonio Fuentes"
+            ],
+            "source": "Ius Canonicum",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15581/016.39.15804",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.62659/se0900501",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.62659/se0900501",
+            "title": "Conclusiones del Seminario La Nueva Regulación de la Incapacidad Temporal y la Incapacidad Permanente: Cuestiones Aplicativas. Madrid, del 17 al 19 de junio de 2009",
+            "publicationDate": "2009",
+            "workType": "book-part",
+            "authors": [],
+            "source": "La nueva regulación de la incapacidad temporal y la incapacidad permanente: cuestiones aplicativas",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.62659/se0900501",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20453/rnp.v65i1.1503",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20453/rnp.v65i1.1503",
+            "title": "Infección por el virus de la inmunodeficiencia humana(VIH) en la edad avanzada",
+            "publicationDate": "2013-03-09",
+            "workType": "journal-article",
+            "authors": [
+              "M. Lucho",
+              "R. Jerí"
+            ],
+            "source": "Revista de Neuro-Psiquiatría",
+            "abstract": "res",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20453/rnp.v65i1.1503",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "697410b7a9146efb9c64",
+    "slug": "hallazgo-de-absceso-pleural-cronico-en-un-cocodrilo-de-agua-salada-tras",
+    "title": "Hallazgo de absceso pleural crónico en un cocodrilo de agua salada tras su muerte",
+    "excerpt": "Un estudio de necropsia en un ejemplar de 5.55 metros revela una infección bacteriana contenida durante décadas, planteando interrogantes sobre la evaluación de salud en reptiles de gran tamaño.",
+    "category": "biotecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-20T17:07:14.172Z",
+    "tags": [
+      "biotecnologia",
+      "veterinary",
+      "veterinary-medicine-and-surgery",
+      "amphibian-and-reptile-biology",
+      "comparative-animal-anatomy-studies"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Hallazgos de la necropsia y análisis histológico",
+        "paragraphs": [
+          "Tras el fallecimiento del ejemplar, la necropsia macroscópica permitió identificar un absceso de gran tamaño localizado en la cavidad pleural, adyacente al pulmón izquierdo. El examen histológico de la pared del absceso evidenció procesos de inflamación activa y la presencia de granulomas heterofílicos en diversos tejidos. Asimismo, se detectó una abundancia de bacterias intralesionales en todos los tejidos inflamados, lo que confirma la naturaleza persistente de la condición patológica en el organismo del reptil."
+        ]
+      },
+      {
+        "heading": "Identificación bacteriana y antecedentes clínicos",
+        "paragraphs": [
+          "Los cultivos bacterianos realizados durante el estudio identificaron a Morganella morganii y Aerococcus viridans como los principales aislados responsables de la infección. El historial del animal indicaba lesiones previas a su captura, incluyendo la pérdida de una extremidad anterior, posiblemente por conflictos intraespecíficos. Aunque las heridas externas se consideraban completamente sanadas, el hallazgo del absceso demuestra que la apariencia de cicatrización externa no garantiza la resolución de procesos infecciosos internos subyacentes."
+        ]
+      },
+      {
+        "heading": "Limitaciones diagnósticas y factores de edad",
+        "paragraphs": [
+          "El estudio plantea la hipótesis de que la edad avanzada del ejemplar pudo haber comprometido su capacidad para contener la infección dentro del absceso. No obstante, el documento subraya la dificultad de diagnosticar y gestionar este tipo de condiciones en crocodilianos, especialmente en especímenes de gran tamaño. Este caso resalta una limitación en los protocolos de evaluación de salud para animales capturados en estado salvaje, donde las lesiones aparentemente curadas pueden enmascarar patologías crónicas."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El caso de 'Cassius' demuestra que la cicatrización externa de heridas en crocodilianos no es un indicador definitivo de salud sistémica. El hallazgo de Morganella morganii y Aerococcus viridans en un absceso pleural de larga duración sugiere la necesidad de revisar los métodos de diagnóstico en reptiles de gran tamaño, considerando que la senescencia podría alterar la respuesta inmunológica ante infecciones contenidas."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cassius's secret: A large pleural abscess in a saltwater crocodile (Crocodylus porosus) undiagnosed for over 40 years in captivity",
+        "url": "https://doi.org/10.1111/avj.70168"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
