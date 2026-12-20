@@ -1,0 +1,786 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "49d0bae04a3da0ea527a",
+  "createdAt": "2026-12-20T21:21:29.448Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "science-daily",
+    "name": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261211205658.htm",
+    "publishedAt": "2026-12-15T00:23:49.000Z"
+  },
+  "researchBrief": {
+    "summary": "Investigadores han descubierto que un fármaco experimental contra el cáncer puede fortalecer los huesos y reducir la grasa corporal en ratones que presentan cambios hormonales similares a la menopausia. Un aspecto relevante es que estos efectos se observaron incluso sin una reducción en la ingesta de alimentos. Este hallazgo sugiere la posibilidad de desarrollar un tratamiento futuro capaz de combatir simultáneamente la osteoporosis y el aumento de peso asociado a la menopausia.",
+    "research_questions": [
+      "¿Cuál es el mecanismo biológico por el cual un fármaco contra el cáncer afecta la densidad ósea y la composición de grasa corporal?",
+      "¿Cómo logra el fármaco reducir la grasa corporal sin una disminución en la ingesta de alimentos?",
+      "¿Es posible trasladar estos resultados de modelos murinos a ensayos clínicos en humanos?"
+    ],
+    "claims_to_verify": [
+      "El fármaco experimental fortalece los huesos en modelos de menopausia.",
+      "El fármaco reduce la grasa corporal en ratones con cambios hormonales menopáusicos.",
+      "La reducción de grasa corporal ocurre independientemente de la ingesta de alimentos.",
+      "El fármaco utilizado es originalmente un tratamiento contra el cáncer."
+    ],
+    "limitations": [
+      "Los resultados se basan exclusivamente en estudios con ratones.",
+      "No se especifica el nombre del fármaco ni su mecanismo de acción.",
+      "No se dispone de datos sobre la seguridad o efectos secundarios en humanos.",
+      "La evidencia es preliminar y proviene de un resumen de ScienceDaily."
+    ],
+    "suggested_angle": "Explorar el potencial terapéutico de fármacos oncológicos existentes para el tratamiento dual de la osteoporosis y la obesidad menopáusica.",
+    "confidence": "medium"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-15T12:01:19.304Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "El fármaco experimental fortalece los huesos en modelos de menopausia.",
+        "searchedAt": "2026-12-15T12:00:07.054Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2516919550",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2516919550",
+            "doi": null,
+            "title": "Efectividad de un programa educativo sobre el autocuidado en el tratamiento de quimioterapia en los pacientes oncológicos. Departamento de Oncología Hospital María Auxiliadora 2014",
+            "publicationDate": "2015-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Pryscila Cynthia. Cruz Polo"
+            ],
+            "source": null,
+            "abstract": "CRUZ Polo, Pryscila Cynthia. Efectividad de un programa educativo sobre el autocuidado en el tratamiento de quimioterapia en los pacientes oncológicos. Departamento de Oncología Hospital María Auxiliadora 2014. Trabajo de Investigación (Especialista en Enfermería Oncológica). Lima, Perú: Universidad Nacional Mayor de San Marcos, Facultad de Medicina Humana, Escuela de Post-Grado, 2015. 162 h.",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2516919550",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W191219212",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W191219212",
+            "doi": "https://doi.org/10.26153/tsw/47818",
+            "title": "Transitando los mundos terapéuticos de la acupuntura en Buenos Aires: perspectivas y experiencias de los usuarios",
+            "publicationDate": "2010-03-01",
+            "workType": "article",
+            "authors": [
+              "Betina Freidin",
+              "Rosana Abrutzky"
+            ],
+            "source": "Repositorio Digital Institucional de la Universidad de Buenos Aires (Universidad de Buenos Aires)",
+            "abstract": "La utilización de medicinas alternativas y complementarias (MACs) es un fenómeno global, y de gran importancia en nuestro país. Si bien existen varios estudios sobre el tema, fundamentalmente en el campo de la antropología, el caso de la acupuntura ha sido menos explorado, a pesar de su gran popularidad en nuestro medio. El presente estudio se centra en los usuarios de acupuntura en la ciudad de Buenos Aires. El objetivo es conocer sus razones para utilizar esta medicina, las modalidades de uso y las experiencias con los tratamientos, y enmarcar la utilización de la acupuntura en sus estrategias más generales de cuidado de la salud. Entendiendo que el cuidado de la salud es una práctica socio-cultural que se constituye en la interacción social, indagamos más específicamente: 1) el rol que juegan las redes sociales en la orientación del consumo de acupuntura, en la selección de sus proveedores y en la circulación de credibilidad en una terapia culturalmente exótica en nuestro medio; y 2) el proceso de construcción de confianza en los especialistas a partir del encuentro de la acupuntura en distintos contextos de provisión separados por barreras profesionales y étnicas. A través de",
+            "citedByCount": 20,
+            "url": "https://doi.org/10.26153/tsw/47818",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1551218489",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1551218489",
+            "doi": null,
+            "title": "Influencia de la vitamina D en la consolidación de fracturas en ratas ancianas",
+            "publicationDate": "2013-03-12",
+            "workType": "dissertation",
+            "authors": [
+              "Alberto Damián Delgado-Martínez"
+            ],
+            "source": "RUJA (Universidad de Jaén)",
+            "abstract": "Para conocer el efecto de la Vitamina D sobre la consolidación de las fracturas , se diseño un modelo experimental en rata Wistar hembra de 18 meses de edad . 55 ratas iniciaron el estudio, dividiéndose aleatoriamente en dos grupos : uno, en el que se indujo un déficit dietético de Vitamina D durante 6 semanas , y otro , control, sin déficit. Tras este periodo , se realizó una fractura experimental en el tercio medio de ambos fémures. En ese momento se subdividieron ambos grupos en dos : uno en los que se realizó una suplementación con Calcidiol durante la consolidación de la fractura, y otro en el que no (control). Tras 5 semanas de consolidación , se sacrificaron los animales , extrayéndose los fému res y las tibias . Se obtuvierón muestras de sangre al inicio del estudio , 2 días antes de la fractura, y al sacrificio , determinándose los niveles séricos de Calcidiol, Calcitriol y PTH. Se realizó estudio histológico sobre 16 callos de fractura, midiéndose la anchura máxima media de los ribetes de osteoide , así como la proporción de los distintos tipos de tejido (óseo, cartilaginoso, fibroso) en el callo . No se encontraron diferencias significativas entre los distintos grupos. S",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W1551218489",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1551568946",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1551568946",
+            "doi": null,
+            "title": "Efectividad del programa educativo innovador en el nivel de conocimiento sobre prevención de osteoporosis de las mujeres en el climaterio : Programa Vaso de Leche Micaela Bastidas : Ate Vitarte, 2013",
+            "publicationDate": "2014-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Yulisa Patricia Pedraza Huarcaya"
+            ],
+            "source": "Cybertesis (National University of San Marcos)",
+            "abstract": "*** Osteoporosis is a common disease in postmenopausal women and its high morbidity and mortality public health problem. Knowledge of prevention and treatment of osteoporosis is essential if we are to increase the quality of life in this population. This study is very important for professional nursing since the essence of its function is to provide comprehensive care to the person and family oriented and strengthening behaviors and healthy lifestyles to get avoiding the presence of factors that encourage diseases such as osteoporosis and prevent this chronic degenerative and disabling disease. Thus the present study entitled “Effectiveness of Innovative Education Program in the level of knowledge about Osteoporosis Prevention in Women Menopause. Programa de Vaso de Leche Micaela Bastidas. Ate. 2013”. The aim of this study is to determine the effectiveness of Innovative Education Program in the level of knowledge about Osteoporosis Prevention in Women Menopause Programa de Vaso de Leche Micaela Bastidas . Ate Vitarte. The study is level application, quantitative, quasi-experimental method. The sample consists of 37 women of Programa de Vaso de Leche Micaela Bastidas ages 40-60 year",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W1551568946",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7225481459",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7225481459",
+            "doi": null,
+            "title": "Nivel de autoestima en pacientes oncológicos durante el proceso de quimioterapia",
+            "publicationDate": "2019-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Fausto Andrés Hidalgo Gallo"
+            ],
+            "source": "Repositorio Digital de la Universidad Central del Ecuador",
+            "abstract": "Investigación en Psicología Clínica y Salud Mental, realizada en el Hospital Militar de la ciudad de Quito, tiene como objetivo describir el nivel de autoestima en pacientes oncológicos durante el proceso de quimioterapia, con una metodología de carácter cuantitativa, de tipo descriptiva, no experimental. Se toman en cuenta también variables sociodemográficas y médico–oncológicas, siendo éstas; edad, género, ocupación, estado civil, diagnósticos y ciclos de quimioterapia. Se utilizó como instrumento de medición el Test de autoestima de Rosenberg que establece los niveles de autoestima en alta, media y baja. La investigación se aplicó a una población de 50 pacientes oncológicos en proceso de quimioterapia evidenciando un nivel de autoestima alta en un 46%, siendo éste el nivel de autoestima más frecuentemente observado en pacientes según casi todas las variables sociodemográficas y médico-oncológicas. Aun así, una cantidad clínicamente significativa de pacientes evidenciaron tener un nivel bajo de autoestima (28%). Existieron más mujeres que asisten a quimioterapia con un 58%, además el diagnóstico de cáncer más frecuente era él de mama en un 24%. Por lo tanto, se pudo evidenciar qu",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W7225481459",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "crossref:10.3726/978-3-0352-6469-2/15",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3726/978-3-0352-6469-2/15",
+            "title": "“Con el sol español puesto en la cara y el de Cuba en los huesos”. Pablo de la Torriente Brau en la Guerra Civil Española",
+            "publicationDate": "2016-07-11",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Viajeros, diplomáticos y exiliados",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.3726/978-3-0352-6469-2/15",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35376/10324/59927",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35376/10324/59927",
+            "title": "El metabolismo económico de los hogares en España. Un análisis regional de los flujos físicos y el impacto ambiental de los modelos de consumo.",
+            "publicationDate": "2023-06-22",
+            "workType": "dissertation",
+            "authors": [
+              "Mónica Di Donato"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.35376/10324/59927",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.30462/9788429028140/",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.30462/9788429028140/",
+            "title": "La telemedicina. Una aproximación a los distintos modelos de regulación en el marco europeo",
+            "publicationDate": "2024-02-16",
+            "workType": "monograph",
+            "authors": [
+              "Sandra Camacho Clavijo"
+            ],
+            "source": null,
+            "abstract": "&lt;p class=\"Contra\"&gt;El presente trabajo estudia el concepto de la telemedicina a trav&eacute;s del riguroso an&aacute;lisis de los distintos modelos de regulaci&oacute;n en pa&iacute;ses como Alemania, Austria, Francia, Espa&ntilde;a e Italia. En primer lugar, se examina el concepto de telemedicina, sus caracter&iacute;sticas y su clasificaci&oacute;n legal para, con posterioridad, estudiar la equivalencia funcional entre el acto m&eacute;dico y el acto de telemedicina. Esta equivalencia implica una nueva concepci&oacute;n de la relaci&oacute;n personal e inmediata entre m&eacute;dico y paciente, que es analizada en sistemas jur&iacute;dicos como Francia, Italia, Alemania, Austria o Espa&ntilde;a. Tambi&eacute;n se estudian los dos principios que garantizan la percepci&oacute;n m&eacute;dica del paciente en la telemedicina: a) El principio de conocimiento previo del paciente y; 2&ordm;) La valoraci&oacute;n m&eacute;dica sobre la idoneidad y suficiencia del tratamiento a distancia. En el trabajo se realiza un amplio an&aacute;lisis de la regulaci&oacute;n de estos principios en los diferentes ordenamientos jur&iacute;dicos estudiados. Asimismo, se parte del modelo de regulaci&o",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.30462/9788429028140/",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.gjry3w7ce",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.gjry3w7ce",
+            "title": "Una historia en los huesos: las pandemias en el camino del hombre",
+            "publicationDate": "2020-07-17",
+            "workType": "posted-content",
+            "authors": [
+              "Lorenza Bove"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.gjry3w7ce",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvt9k31s.12",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvt9k31s.12",
+            "title": "LAS CONSECUENCIAS DE UN MODELO CENTRADO EN EL FÁRMACO PARA ENTENDER LOS MEDICAMENTOS PSIQUIÁTRICOS",
+            "publicationDate": "2013-11-15",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Hablando claro",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctvt9k31s.12",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El fármaco reduce la grasa corporal en ratones con cambios hormonales menopáusicos.",
+        "searchedAt": "2026-12-15T12:00:15.147Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4249921200",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4249921200",
+            "doi": "https://doi.org/10.24275/uami.gb19f5942",
+            "title": "Efecto a corto plazo de la Tibolona sobre el estrés oxidante y el metabolismo en suero de ratas ovariectomizadas alimentadas con dieta alta en fructosa y grasa",
+            "publicationDate": "2019-07-01",
+            "workType": "dissertation",
+            "authors": [
+              "Norma Angélica Estrada-Cruz"
+            ],
+            "source": null,
+            "abstract": "en suero de ratas ovariectomizadas alimentadas con dieta alta en fructosa y grasa\"",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.gb19f5942",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1894033690",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1894033690",
+            "doi": null,
+            "title": "Evaluación del papel de la esclerostina en el metabolismo óseo de pacientes con diabetes mellitus tipo 2",
+            "publicationDate": "2012-10-03",
+            "workType": "dissertation",
+            "authors": [
+              "Antonia García Martín"
+            ],
+            "source": "Institutional Repository of the University of Granada (University of Granada)",
+            "abstract": "que supone una continuación de la suya.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W1894033690",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4403849532",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4403849532",
+            "doi": "https://doi.org/10.14201/gredos.160406",
+            "title": "Interferencia en las vías de señalización de la involución postlactancia como estrategia quimiopreventiva contra el cáncer de mama",
+            "publicationDate": "2024-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Alejandro Jiménez‐Navas"
+            ],
+            "source": "Gredos (University of Salamanca)",
+            "abstract": "[ES] A medida que avanzan nuestras capacidades para evaluar el riesgo de cáncer de mama, es crucial desarrollar estrategias de quimioprevención más efectivas y seguras. El cáncer de mama no solo es el tumor más diagnosticado entre las mujeres, sino también la principal causa de muerte por cáncer en la población femenina a nivel mundial. Se proyecta que para 2050, la incidencia de cáncer de mama alcanzará aproximadamente 3.6 millones de nuevos casos anuales, con más de 1.1 millones de muertes. Estas cifras alarmantes subrayan la urgencia de intensificar las investigaciones y la implementación de estrategias de prevención efectivas 400,401. Las actuales estrategias de quimioprevención, aunque valiosas, están lejos de ser completamente efectivas y están asociadas con efectos secundarios adversos significativos que a menudo desalientan a las mujeres a adherirse a estos tratamientos. Estos efectos pueden incluir síntomas menopáusicos, riesgos cardiovasculares y, en algunos casos, un aumento en la incidencia de cánceres secundarios, como el cáncer de endometrio asociado con el tamoxifeno. Esta situación es complicada aún más por una falta de familiarización con las opciones de quimioprev",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.14201/gredos.160406",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1844495253",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1844495253",
+            "doi": null,
+            "title": "Papel de la angiografía ecográfica con Power Doppler tridimensional (sistema vocal) en el manejo de masas anexiales sospechosas de malignidad",
+            "publicationDate": "2009-04-03",
+            "workType": "dissertation",
+            "authors": [
+              "David Rodríguez Morante"
+            ],
+            "source": "Dipòsit Digital de la Universitat de Barcelona (Universitat de Barcelona)",
+            "abstract": "OBJETIVO. El objetivo de este estudio fue explorar la capacidad de la ecografía tridimensional con Power Doppler (3DPD) para discriminar los tumores benignos y malignos dentro del grupo de masas anexiales sólido-quísticas con vascularización central y definir los puntos de corte de los índices 3DPD que se deben utilizar en un entorno clínico. MÉTODOS. Un total de 143 mujeres consecutivas (edad media, 50,4 años, rango, 17-82 años) con diagnóstico de lesión sólido-quística o sólida en modo B y con vascularización central en el 2DPD fueron evaluadas con ecografía 3D PD antes de la cirugía. El 3DPD se utilizó para evaluar la vascularización en las proyecciones papilares y áreas sólidas. Los índices vasculares (índice de vascularización [VI], índice de flujo [FI], y el índice vascularization-flujo [VFI]) se calculan automáticamente. El diagnóstico histológico definitivo se obtuvo en cada caso. RESULTADOS. Un total de 113 masas (74%) eran malignas y 39 (26%) fueron benignoa. La evaluación morfológica reveló 30 uniloculares sólidas (19,7%), 43 multilocular sólidas (28,3%), y 79 masas sólidas (52%). La media VI (9,365% frente al 3,3%, P <.001), FI (34,318 versus 28,794; p <.001), y VFI (3,",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W1844495253",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1677019028",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1677019028",
+            "doi": null,
+            "title": "Marcadores de metabolismo óseo en mujeres con osteoporosis postmenopáusica tratadas con alendronato",
+            "publicationDate": "2011-04-13",
+            "workType": "dissertation",
+            "authors": [
+              "Rebeca Reyes‐García"
+            ],
+            "source": "Institutional Repository of the University of Granada (University of Granada)",
+            "abstract": "Tesis realizada en el Servicio de Endocrinología y Nutrición del Hospital Universitario San Cecilio (Granada)",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W1677019028",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "crossref:10.11144/javeriana.10554.1560",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.11144/javeriana.10554.1560",
+            "title": "Evaluación de procesos relacionados con el control de grasa corporal en ratas wistar alimentadas con dieta alta en grasa y tratadas con péptidos similares a leptina",
+            "publicationDate": "2022-07-25",
+            "workType": "dissertation",
+            "authors": [
+              "Elpidia Poveda Espinosa"
+            ],
+            "source": null,
+            "abstract": "Los efectos de reducción del peso corporal, el apetito y la glucemia a partir de la administración de leptina recombinante o de los péptidos 116-130 o 116-122, y la aplicación clínica de péptidos miméticos para el tratamiento de diversas patologías, demuestran el potencial de uso de péptidos análogos de leptina en el tratamiento de la obesidad y las comorbilidades asociadas. Antecedentes del estudio: Con el interés de estudiar posibles alternativas de tratamiento para obesidad, nuestro grupo de investigación generó un primer estudio teórico computacional en el cual se pretendió: 1) Identificar el péptido humano similar al 116-130 de leptina de ratón con probabilidad de ejercer los mismos efectos biológicos reportados con la administración del péptido 116-130 de leptina de ratón. 2) A partir de estas secuencias, diseñar péptidos similares al péptido humano homologo al 116-130 de ratón que pudieran tener una actividad biológica mayor para realizar los efectos reportados con el nativo 116-130 de leptina de ratón (reducción de peso corporal, apetito y glucemia). De esta investigación, se demostró que la secuencia de leptina humana 95-109 corresponde al segmento homologo al péptido 116-",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.11144/javeriana.10554.1560",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.19083/tesis/648800",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.19083/tesis/648800",
+            "title": "Asociación entre el porcentaje de grasa corporal y la resistencia a la insulina en adultos con Índice de Masa Corporal menor a 25 kg/m2 en una clínica privada de Lima",
+            "publicationDate": "2020-11-17",
+            "workType": "dissertation",
+            "authors": [
+              "Paolo André Zegarra Lizana",
+              "Elizabeth Jeanette Ramos Orosco"
+            ],
+            "source": null,
+            "abstract": "Objetivo: Evaluar la asociación entre porcentaje de grasa corporal (%GC) elevada y la prevalencia de resistencia a la insulina (RI) en población adulta con Índice de masa corporal (IMC) en rango normal. Metodología: Realizamos un estudio transversal analítico. Los participantes se atendieron de forma ambulatoria entre los años 2012 y 2016 en una clínica privada en Lima Perú, entre 18 y 60 años con IMC entre 19 y 24,9 kg/m2. Definimos %GC elevado si el valor era mayor de 25% en varones y 30% en mujeres; y RI con el punto de corte de HOMA-RI en el percentil 75. Realizamos un modelo lineal generalizado de la familia de Poisson (crudo y ajustado) con errores estándares robustos para evaluar la asociación entre %GC y RI. Reportamos como medida de asociación la razón de prevalencias (RP) con sus respectivos intervalos de confianza (IC) al 95%. Resultados: Incluimos 284 participantes, el promedio de edad fue 33,77 ± 10,86 (DE) años y el porcentaje de mujeres fue 88,1%. La prevalencia de %GC elevado fue 71,13% y la prevalencia de RI fue 25%. Encontramos asociación entre el %GC y RI (RP= 3,172; IC 95% 1,456 - 6,907). Conclusiones: El porcentaje de grasa corporal parece ser un buen indicador",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.19083/tesis/648800",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.30827/digibug.45269",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.30827/digibug.45269",
+            "title": "Modificación de la composición corporal con el objetivo de reducir la masa grasa mediante un programa de intervención combinado de dieta y ejercicio en mujer postmenopáusica",
+            "publicationDate": "2020-12-03",
+            "workType": "dissertation",
+            "authors": [
+              "Salvador Olivares Guerrero"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.30827/digibug.45269",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20960/nh.270",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20960/nh.270",
+            "title": "Cambios en la composición corporal por impedancia bioeléctrica y su asociación con el deterioro de la capacidad funcional en pacientes con insufi ciencia cardiaca crónica estable",
+            "publicationDate": "2016-06-30",
+            "workType": "journal-article",
+            "authors": [
+              "Lilia Castillo-Martínez"
+            ],
+            "source": "Nutrición Hospitalaria",
+            "abstract": "Introducción: los pacientes con insufi ciencia cardiaca (IC) desarrollan cambios importantes en la composición corporal; sin embargo, pocosestudios han evaluado prospectivamente la asociación entre estos cambios y el empeoramiento de la clase funcional en pacientes con IC crónicaestable.Objetivo: el objetivo de este estudio fue evaluar si los cambios en los parámetros de la bioimpedancia estaban relacionados con el deterioro dela clase funcional de la clasifi cación de la New York Heart Association (NYHA) después de 6 meses.Métodos: se incluyeron 275 sujetos con IC crónica estable confi rmada por ecocardiograma. Se les realizaron mediciones de composicióncorporal por impedancia bioeléctrica de cuerpo completo con un equipo de múltiples frecuencias BodyStat QuadScan 4000 y se determinó laclase funcional por la clasifi cación de la New York Heart Association (NYHA) después de seis meses.Resultados: sesenta y seis (24%) sujetos mostraron deterioro de su clase funcional y 209 la mejoraron o no cambiaron. Se encontró mayorproporción de pacientes que cuya clase funcional se deterioró, en los que aumentó &gt; 5% el agua extracelular y que desarrollaron hipervolemiade acuerdo a su localiza",
+            "citedByCount": 6,
+            "url": "https://doi.org/10.20960/nh.270",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35376/10324/783",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35376/10324/783",
+            "title": "Efecto del calcio de la dieta sobre el peso corporal y características del perfil energético y mineral en ratones",
+            "publicationDate": "2019-06-13",
+            "workType": "dissertation",
+            "authors": [
+              "Marta Gómez Sánchez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35376/10324/783",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La reducción de grasa corporal ocurre independientemente de la ingesta de alimentos.",
+        "searchedAt": "2026-12-15T12:00:36.294Z",
+        "resultCount": 15,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 5
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W99571977",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W99571977",
+            "doi": null,
+            "title": "Efectos de la administración exógena de rhGH sobre la ingesta, composición corporal y nómica Canaria",
+            "publicationDate": "2012-02-14",
+            "workType": "dissertation",
+            "authors": [
+              "Ángel Agis Torres"
+            ],
+            "source": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+            "abstract": "y eficacia de depósito de sustratos en ratón BALB/C entre destete y la pubertad.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W99571977",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2111569754",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2111569754",
+            "doi": null,
+            "title": "Relación entre la insafisfacción con la imagen corporal, autoestima, autoconcepto físico y la composición corporal en el alumnado de segundo ciclo de Educación Secundaria de la ciudad de Alicante",
+            "publicationDate": "2013-02-28",
+            "workType": "dissertation",
+            "authors": [
+              "Manuel Estévez Díaz"
+            ],
+            "source": "Institutional Repository of the University of Granada (University of Granada)",
+            "abstract": "Hoy en día se considera probado que la actividad física y la práctica deportiva guardan relación directa con el autoconcepto y que dicha relación es bidireccional (Balaguer & García Merita, 1994; Goñi & Zulaika, 2000; Goñi, Ruiz de Azúa & Rodríguez, 2004). Pero esta afirmación tiene que ser matizada ya que también se sabe, por ejemplo, que no derivan sin más efectos beneficiosos de toda actividad física, que se han encontrado asociaciones entre la insatisfacción corporal y el ejercicio excesivo o que resulta inadecuado aludir al autoconcepto de forma genérica sin diferenciar dimensiones del mismo (Goñi et al., 2004). Se han realizado múltiples investigaciones que analizaban los efectos beneficiosos que la práctica deportiva posee en la autoestima y el autoconcepto de las personas (Balaguer et al., 1994; Esnaola, 2003; Sonstroem, 1997). En los últimos años se presta también atención al estudio de la relación que la actividad físico-deportiva mantiene con las dimensiones específicas del autoconcepto. Concretamente, los estudios han analizado las relaciones que se establecen entre la actividad físico-deportiva y el autoconcepto físico (Sonstroem, 1997). Los resultados de los mismos mu",
+            "citedByCount": 54,
+            "url": "https://openalex.org/W2111569754",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1505535938",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1505535938",
+            "doi": null,
+            "title": "Influencia de un patrón de dieta mediterránea en la distribución de la grasa corporal en pacientes canarios con riesgo cardiovascular",
+            "publicationDate": "2013-09-28",
+            "workType": "dissertation",
+            "authors": [
+              "Jacqueline Álvarez-Pérez"
+            ],
+            "source": "Acceda (Universidad de Las Palmas de Gran Canaria)",
+            "abstract": "Programa de doctorado: Salud pública (epidemilogía, planificación y nutrición)",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W1505535938",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1577726590",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1577726590",
+            "doi": null,
+            "title": "Relación entre la insatisfacción con la imagen corporal, autoestima, autoconcepto físico y la composición corporal en el alumnado de primer ciclo de Educación Secundaria de la ciudad de Jaén",
+            "publicationDate": "2010-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "María Amparo Ortega Becerra"
+            ],
+            "source": "Institutional Repository of the University of Granada (University of Granada)",
+            "abstract": "Indagar sobre la percepción de la imagen corporal que tiene el alumnado de Primer Ciclo de Educación Secundaria de la ciudad de Jaén, así como determinar el índice de masa corporal y el porcentaje de tejido graso. Conocer la relación entre la satisfacción con la imagen corporal, la autoestima y el autoconcepto físico del alumnado de la muestra. Analizar la influencia que en la construcción de la imagen corporal, la autoestima y el autoconcepto físico tienen los agentes de socialización primarios y secundarios y la actividad físico-deportiva. La metodología integra técnicas cualitativas (grupo de discusión) y cuantitativas (cuestionarios, pruebas antropométricas y de composición corporal), para recabar información, con la intención de combinar esta estructura metodologíca. La muestra es extraida de entre el alumnado de Primer Ciclo de Educación Secundaria (primer y segundo curso) de los centros educativos de la ciudad de Jaén. Está distribuida entre 157 alumnos y alumnas de primer curso (74 chicos y 83 chicas) y 139 de segundo curso (74 chicos y 65 chicas). En cuanto al entorno familiar, social, económico y cultural esta en niveles heterogéneos, pues pertenecen a centros de difrente",
+            "citedByCount": 45,
+            "url": "https://openalex.org/W1577726590",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1921507764",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1921507764",
+            "doi": null,
+            "title": "Análisis de la repercusión de la ingesta dietética durante la lactancia sobre la composición de vitaminas A y E y ácidos grasos de la leche humana",
+            "publicationDate": "2011-04-13",
+            "workType": "dissertation",
+            "authors": [
+              "José Luis Gómez Llorente"
+            ],
+            "source": "Institutional Repository of the University of Granada (University of Granada)",
+            "abstract": "La leche humana de mujeres sanas y bien nutridas es el metodo ideal para alimentar a los recien nacidos sanos. Los nutrientes que aporta la leche humana permiten un adecuado crecimiento y desarrollo del bebe. Los lipidos de la leche humana representan la mayor fuente de energia para el bebe alimentado al pecho y son fuente de nutrientes esenciales como las vitaminas liposolubles y los acidos grasos poliinsaturados. Los acidos grasos esenciales, acido linoleico y alfa-linolenico (LA y ALA) son precursores de acidos grasos poliinsaturados de cadena larga incluyendo el acido araquidonico (AA) y el docosahexaenoico (DHA) (Koletzko, 2001b). Los acidos grasos poliinsaturados de cadena larga (AGPI-CL) aportados mediante la leche humana se han relacionado con el desarrollo de diferentes funciones tales como la capacidad visual o el desarrollo cognitivo durante el primer ano de vida. Estudios realizados con isotopos estables indican que la mayor proporcion de acidos grasos poliinsaturados en la leche humana no se derivan directamente de la dieta materna, pero son liberados de los depositos maternos (Koletzko, 1999). No solo la ingesta dietetica durante la lactancia, sino tambien el estado n",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W1921507764",
+            "primaryField": "Nursing"
+          },
+          {
+            "recordId": "crossref:10.5546/aap.2014.537",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5546/aap.2014.537",
+            "title": "Utilidad de las técnicas nucleares en nutrición: evaluación de la masa grasa corporal y de la ingesta de leche materna",
+            "publicationDate": "2014-12-01",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Archivos Argentinos de Pediatria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5546/aap.2014.537",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64239/pi-es-vl39",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64239/pi-es-vl39",
+            "title": "Trastornos alimentarios y de la ingesta de alimentos",
+            "publicationDate": "2021-03-01",
+            "workType": "report",
+            "authors": [
+              "Timothy Brewerton"
+            ],
+            "source": null,
+            "abstract": "Reconocer los diferentes trastornos de la conducta alimentaria y de la ingesta de alimentos. Identificar estrategias psicofarmacológicas basadas en la evidencia para el tratamiento de los diversos trastornos de la conducta alimentaria y de la ingesta de alimentos abordados.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64239/pi-es-vl39",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64239/pi-es-vl3902",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64239/pi-es-vl3902",
+            "title": "Trastorno de evitación-restricción de la ingesta de alimentos",
+            "publicationDate": "2021-02-16",
+            "workType": "report",
+            "authors": [
+              "Mercedes Guaia Memita Guaia"
+            ],
+            "source": null,
+            "abstract": "No existen ensayos aleatorizados, doble ciego y controlados con placebo de ningún agente psicofarmacológico para el ARFID. La evidencia respalda el uso de olanzapina adyuvante en dosis muy bajas. Mirtazapina iniciando a 7.5 mg/día puede ser de utilidad.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64239/pi-es-vl3902",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.29057/icsa.v6i12.3103",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.29057/icsa.v6i12.3103",
+            "title": "Insatisfacción corporal y conductas alimentarias de riesgo como factores determinantes en el desarrollo de trastornos alimentarios y de la ingesta de alimentos",
+            "publicationDate": "2018-06-05",
+            "workType": "journal-article",
+            "authors": [
+              "ES Onofre-Pérez",
+              "Guzmán-Saldaña RME"
+            ],
+            "source": "Educación y Salud Boletín Científico de Ciencias de la Salud del ICSa",
+            "abstract": "La Insatisfacción Corporal se presenta cuando los juicios valorativos que se tienen sobre el cuerpo no coinciden con la realidad. Por otro lado, entre los métodos principales para el control de peso y de la figura corporal, se encuentra la realización de Conductas Alimentarias de Riesgo, que conllevan distintos comportamientos nocivos y perjudiciales para la salud del individuo. Ambos factores son claves en el origen y desarrollo de Trastornos Alimentarios y de la Ingesta de Alimentos. Por ello, el objetivo de este ensayo es explicar la relación existente entre la Insatisfacción Corporal y las Conductas Alimentarias de Riesgo como variables determinantes en el proceso de desarrollar un Trastorno Alimentario y de la Ingesta de Alimentos.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.29057/icsa.v6i12.3103",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4995/thesis/10251/48477",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/thesis/10251/48477",
+            "title": "EFECTO DE LA REDUCCIÓN DEL CONTENIDO DE NaCl Y/O GRASA EN LA CALIDAD DE EMBUTIDOS CURADO-MADURADOS Y ESTUDIO DE NUEVAS ESTRATEGIAS PARA LA POTENCIACIÓN DEL AROMA.",
+            "publicationDate": "2015-08-21",
+            "workType": "dissertation",
+            "authors": [
+              "SARA CORRAL SILVESTRE"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.4995/thesis/10251/48477",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:40489711",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5281/zenodo.14199883",
+            "title": "[Omega-3 polyunsaturated fatty acids in pediatric patients with acute lymphoblastic leukemia].",
+            "publicationDate": "2025-01-02",
+            "workType": null,
+            "authors": [
+              "Morales-Montes SB",
+              "Atilano-Miguel S",
+              "Barbosa-Cortés ML"
+            ],
+            "source": "Revista medica del Instituto Mexicano del Seguro Social",
+            "abstract": "Interest in omega-3 long-chain polyunsaturated fatty acids has increased in recent years. Several studies suggest that supplementation with these fatty acids decreases metabolic risk, plasma triglyceride levels and attenuates the loss of lean body mass, modulating the inflammatory response. In adults with cancer, the results of different studies that have evaluated the effects of the administration of these fatty acids suggest that they can be used as adjuvants during treatment acting as receptor agonists, modulating different molecular pathways, reducing the inflammatory response, increasing the efficacy of chemotherapy and consequently improving the overall survival of cancer patients. The role of nutrition in onco-hematological treatment has not been sufficiently understood, although nutritional status is a modifiable prognostic factor. Currently, the evidence demonstrating the effect of supplementation with these fatty acids in pediatric patients with leukemia is limited. It reports benefits related to the preservation of lean body mass, control of dyslipidemias, cardiovascular risk factors, and methotrexate hepatotoxicity during therapy. Therefore, this review highlights the r",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.14199883",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:39613355",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/j.aprim.2024.103123",
+            "title": "[Cardiovascular preventive recommendations. PAPPS 2024 thematic updates].",
+            "publicationDate": "2024-11-01",
+            "workType": null,
+            "authors": [
+              "Orozco-Beltrán D",
+              "Brotons-Cuixart C",
+              "Banegas JR",
+              "Gil-Guillen VF",
+              "Cebrián-Cuenca AM",
+              "Martín-Rioboó E",
+              "Jordá-Baldó A",
+              "Vicuña J"
+            ],
+            "source": "Atencion primaria",
+            "abstract": "The recommendations of the semFYC's Program for Preventive Activities and Health Promotion (PAPPS) for the prevention of vascular diseases (VD) are presented. New in this edition are new sections such as obesity, chronic kidney disease and metabolic hepatic steatosis, as well as a 'Don't Do' section in the different pathologies treated. The sections have been updated: epidemiological review, where the current morbidity and mortality of CVD in Spain and its evolution as well as the main risk factors are described; vascular risk (VR) and recommendations for the calculation of CV risk; main risk factors such as arterial hypertension, dyslipidemia and diabetes mellitus, describing the method for their diagnosis, therapeutic objectives and recommendations for lifestyle measures and pharmacological treatment; indications for antiplatelet therapy, and recommendations for screening of atrial fibrillation, and recommendations for management of chronic conditions. The quality of testing and the strength of the recommendation are included in the main recommendations.",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.1016/j.aprim.2024.103123",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:42052786",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31083/rn50865",
+            "title": "[Comunicaciones LXI Reunión Anual de la SENFC Granada, 29 a 31 de Octubre de 2025].",
+            "publicationDate": "2026-04-01",
+            "workType": null,
+            "authors": [],
+            "source": "Revista de neurologia",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31083/rn50865",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:41342034",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.52787/agl.v53i2.303",
+            "title": "[Hereditary Hemochromatosis].",
+            "publicationDate": "2023-04-01",
+            "workType": null,
+            "authors": [
+              "Yamasato F",
+              "Daruich J"
+            ],
+            "source": "Acta gastroenterologica Latinoamericana",
+            "abstract": "Hereditary or genetic hemochromatosis is a group of disorders in which different mutations lead to iron overload affecting different organs and systems. This disease left to its natural history can cause cirrhosis, hepatocarcinoma, diabetes mellitus and arthropathies, among other pathologies. The involvement of one or more components of the hepcidin-ferroportin axis of the iron metabolism system is the common denominator of the different types of hereditary hemochromatosis. The HFE C282Y gene mutation is the most frequently detected mutation in Northern European patients and offspring. Diagnosis is based on the biochemical phenotype, magnetic resonance imaging showing hepatic iron overload and detection of the HFE C282Y mutation, in the absence of other comorbidities. However, in South America, the HFE C282Y gene mutation is rare, which changes the algorithm for diagnosing the disease. The treatments of choice, which can reverse the involvement of organs affected by iron overload, are phlebotomies or erythropheresis.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.52787/agl.v53i2.303",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:36435583",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/j.aprim.2022.102444",
+            "title": "[Cardiovascular preventive recommendations. PAPPS 2022 thematic updates. Working groups of the PAPPS].",
+            "publicationDate": "2022-10-01",
+            "workType": null,
+            "authors": [
+              "Orozco-Beltrán D",
+              "Brotons Cuixart C",
+              "Banegas Banegas JR",
+              "Gil Guillén VF",
+              "Cebrián Cuenca AM",
+              "Martín Rioboó E",
+              "Jordá Baldó A",
+              "Vicuña J"
+            ],
+            "source": "Atencion primaria",
+            "abstract": "The recommendations of the semFYC's Program for Preventive Activities and Health Promotion (PAPPS) for the prevention of cardiovascular diseases (CVD) are presented. The following sections are included: epidemiological review, where the current morbidity and mortality of CVD in Spain and its evolution as well as the main risk factors are described; cardiovascular (CV) risk and recommendations for the calculation of CV risk; main risk factors such as arterial hypertension, dyslipidemia and diabetes mellitus, describing the method for their diagnosis, therapeutic objectives and recommendations for lifestyle measures and pharmacological treatment; indications for antiplatelet therapy, and recommendations for screening of atrial fibrillation, and recommendations for management of chronic conditions. The quality of testing and the strength of the recommendation are included in the main recommendations.",
+            "citedByCount": 8,
+            "url": "https://doi.org/10.1016/j.aprim.2022.102444",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "49d0bae04a3da0ea527a",
+    "slug": "analisis-de-efectos-de-un-farmaco-experimental-contra-el-cancer-en-model",
+    "title": "Análisis de efectos de un fármaco experimental contra el cáncer en modelos de cambios hormonales",
+    "excerpt": "Evaluación de la capacidad de un compuesto oncológico para influir en la densidad ósea y la composición corporal en modelos murinos.",
+    "category": "ciencia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-20T21:21:51.221Z",
+    "tags": [
+      "ciencia",
+      "biotecnologia",
+      "futuro"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Observaciones en modelos murinos",
+        "paragraphs": [
+          "La investigación se centra en el uso de un fármaco experimental contra el cáncer en ratones que presentan cambios hormonales análogos a la menopausia. Los resultados indican que la administración de este compuesto permite fortalecer la estructura ósea y reducir la acumulación de grasa corporal en los sujetos de estudio. Un dato relevante es que estos cambios metabólicos y estructurales se manifestaron sin que mediara una disminución en la ingesta de alimentos por parte de los animales."
+        ]
+      },
+      {
+        "heading": "Mecanismos y potencial terapéutico",
+        "paragraphs": [
+          "El enfoque del trabajo sugiere que el fármaco podría actuar sobre procesos que vinculan la salud ósea con el metabolismo de los lípidos. Según el reporte, la capacidad de mitigar la pérdida de densidad ósea y el aumento de peso simultáneamente abre una línea de investigación para futuros tratamientos. No obstante, el estudio se limita a la observación de efectos en modelos animales, lo que plantea la necesidad de validar si estos mecanismos son extrapolables a la fisiología humana."
+        ]
+      },
+      {
+        "heading": "Limitaciones del hallazgo actual",
+        "paragraphs": [
+          "Es fundamental señalar que los resultados presentados corresponden exclusivamente a un entorno experimental con ratones. Aunque la hipótesis plantea la posibilidad de combatir la osteoporosis y el aumento de peso asociado a la menopausia, no se dispone de evidencia que confirme la seguridad o eficacia en humanos. El estudio identifica una correlación entre el fármaco y los cambios observados, pero requiere de investigaciones adicionales para determinar la causalidad exacta y los riesgos asociados."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio demuestra que un fármaco oncológico experimental puede fortalecer los huesos y reducir la grasa en ratones con cambios hormonales, incluso sin restricción dietética. Sin embargo, la aplicación clínica sigue siendo una hipótesis que depende de futuras validaciones más allá del modelo murino."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Experimental cancer drug could strengthen bones and fight weight gain after menopause",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261211205658.htm"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
