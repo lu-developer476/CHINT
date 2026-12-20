@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T04:24:45.610Z",
+  "updatedAt": "2026-12-20T11:54:07.272Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -7197,6 +7197,206 @@
       ],
       "proposalPath": "editorial/proposals/9c9eebd9bd014ef1df6b.json",
       "proposalCommittedAt": "2026-12-20T04:24:45.610Z"
+    },
+    {
+      "id": "bc2b4e6eb363e2062c90",
+      "candidateTitle": "Intracranial recordings from different subjects as a geometry prior for reading natural sounds from human fMRI",
+      "generatedAt": "2026-12-20T11:53:24.535Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Uso de registros intracraneales como guía geométrica para la interpretación de fMRI ante sonidos naturales",
+        "dek": "Un estudio analiza si la información de electrocorticografía (ECoG) de un grupo de sujetos puede mejorar la decodificación de respuestas de fMRI en otros individuos ante estímulos auditivos.",
+        "summary": "La investigación explora la posibilidad de utilizar la resolución de las grabaciones intracraneales (ECoG) para compensar la falta de detalle en la resonancia magnética funcional (fMRI). Al emplear datos de 15 pacientes con ECoG y 10 voluntarios con fMRI expuestos a los mismos 165 sonidos, se evaluó si la estructura de respuesta de la ECoG puede servir como un 'prior geométrico' para interpretar la actividad cerebral captada por fMRI en sujetos distintos.",
+        "category": "tecnologia",
+        "sections": [
+          {
+            "heading": "Metodología y correlación de datos",
+            "paragraph": "El estudio utiliza datos públicos que comprenden 15 componentes de respuesta obtenidos de 272 electrodos en 15 pacientes, junto con las respuestas de fMRI de 10 voluntarios ante 165 sonidos naturales. El enfoque busca determinar si la descripción de sonidos captada mediante ECoG en un grupo ayuda a interpretar los mismos sonidos en fMRI de otro grupo. Los autores reportan que ambos conjuntos de datos organizaron los sonidos de manera similar, alcanzando un coeficiente de Spearman de 0.66.",
+            "source_ids": [
+              "primary:bc2b4e6eb363e2062c90"
+            ]
+          },
+          {
+            "heading": "Rendimiento del modelo de regresión",
+            "paragraph": "Al emplear la disposición de la ECoG como objetivo de una regresión desde la fMRI, el modelo logró que sonidos no vistos anteriormente se clasificaran correctamente en su grupo en un 80% de los casos. Este resultado se comparó con un rendimiento del 53% para las dos direcciones principales de fMRI por sí sola y un 66% utilizando todos los vóxeles. El experimento incluyó pruebas con sonidos excluidos del ajuste inicial y con sesiones de escaneo mantenidas aparte para validar la capacidad de generalización.",
+            "source_ids": [
+              "primary:bc2b4e6eb363e2062c90"
+            ]
+          },
+          {
+            "heading": "Identificación de música y habla",
+            "paragraph": "Al comparar la eficacia de la ECoG frente a las descripciones acústicas tradicionales, la fMRI mostró una mayor adherencia al modelo de ECoG en tareas específicas. En la identificación de música cantada, el modelo siguió la descripción de ECoG en un 75% frente al 47% de las descripciones acústicas, mientras que en el habla la diferencia fue de 86% contra 63%. En pruebas de elección entre dos sonidos desconocidos, el uso de ECoG permitió una precisión del 97.3%, superando ligeramente el 94.5% de las características acústicas.",
+            "source_ids": [
+              "primary:bc2b4e6eb363e2062c90"
+            ]
+          }
+        ],
+        "conclusion": "El trabajo sugiere que la información de ECoG puede actuar como un marco de referencia para mejorar la lectura de fMRI en tareas auditivas, superando las limitaciones de resolución de la resonancia. No obstante, el estudio se basa en una muestra limitada de pacientes con cobertura de electrodos dispersa, lo que define el alcance de sus conclusiones sobre la aplicabilidad de este 'prior geométrico'."
+      },
+      "references": [
+        {
+          "recordId": "primary:bc2b4e6eb363e2062c90",
+          "provider": "Fuente primaria",
+          "title": "Intracranial recordings from different subjects as a geometry prior for reading natural sounds from human fMRI",
+          "abstract": "arXiv:2612.28496v1 Announce Type: new Abstract: Intracranial recordings resolve neural populations that functional MRI blurs, but they come from few patients with sparse electrode coverage. Here, we ask whether a description of natural sounds taken from electrocorticography (ECoG) in one group of people helps to read the same sounds from fMRI in another. We used public data: 15 response components from 272 electrodes in 15 patients, and the fMRI responses of 10 volunteers to the same 165 sounds. Every test was scored on sounds left out of fitting and on a held-out scan session. The two data sets arranged the sounds alike (Spearman \\r{ho} = 0.66). With the ECoG arrangement as the target of a regression from fMRI, unseen sounds fell into their own group in 80% of cases, against 53% for the two main directions of fMRI alone and 66% for all voxels. When ECoG and acoustic descriptions were matched for how well they identified sung music or speech by themselves, fMRI followed only the ECoG description (75% against 47% for sung music, 86% against 63% for speech). Of two unseen sounds, the right one was picked in 97.3% of pairs with ECoG and in 94.5% with acoustic features. This advantage ",
+          "publicationDate": "2026-12-18T05:00:00.000Z",
+          "source": "arXiv — Neuroscience",
+          "url": "https://arxiv.org/abs/2612.28496",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "2b93d8718146102bb37e",
+      "candidateTitle": "Comprehensive multi-parametric in silico safety and pharmacokinetic assessment of bilin from petroleum",
+      "generatedAt": "2026-12-20T11:53:40.109Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Evaluación in silico de la seguridad y farmacocinética de la bilina derivada del petróleo",
+        "dek": "Un análisis mediante modelado computacional examina el perfil de toxicidad y la permeabilidad de la bilina, identificando bajos riesgos celulares pero señalando posibles efectos respiratorios y ambientales.",
+        "summary": "El estudio utiliza plataformas predictivas como ProTox y Tox21 para evaluar la seguridad preclínica de la bilina de origen petrolífero. Los resultados sugieren una baja toxicidad celular y ausencia de disrupción endocrina, aunque se observan riesgos limítrofes en toxicidad respiratoria y ecotoxicidad.",
+        "category": "biotecnologia",
+        "sections": [
+          {
+            "heading": "Metodología de evaluación predictiva",
+            "paragraph": "La investigación emplea flujos de trabajo integrados de modelado computacional para realizar una evaluación exhaustiva de la seguridad preclínica de la bilina derivada del petróleo. Mediante el uso de plataformas in silico de vanguardia, específicamente los perfiles ProTox y Tox21, el estudio analiza la estructura química del compuesto para predecir toxicidades orgánicas en sistemas hepático, renal, cardíaco, neural y respiratorio. Este enfoque busca identificar eventos iniciadores moleculares y potenciales efectos adversos antes de fases experimentales.",
+            "source_ids": [
+              "primary:2b93d8718146102bb37e"
+            ]
+          },
+          {
+            "heading": "Perfil de seguridad y respuesta celular",
+            "paragraph": "Los resultados del modelado indican que la bilina presenta un riesgo bajo de citotoxicidad, mutagenicidad e inmunotoxicidad. El análisis revela que el compuesto no activa vías críticas de respuesta al estrés celular, tales como p53, nrf2/ARE, HSE, MMP o ATAD5. Asimismo, el perfil de disrupción endocrina muestra una inactividad completa frente a los receptores nucleares investigados, incluyendo AR, ER, PPAR-γ y aromatasa. Además, el análisis de redes confirma la ausencia de interacciones con objetivos metabólicos y del sistema nervioso central.",
+            "source_ids": [
+              "primary:2b93d8718146102bb37e"
+            ]
+          },
+          {
+            "heading": "Farmacocinética y riesgos identificados",
+            "paragraph": "En cuanto a la farmacocinética, el estudio reporta una alta probabilidad de permeabilidad de la barrera hematoencefálica, con un valor de 0.85. No obstante, el análisis identifica áreas de precaución que requieren atención: se detectó un riesgo limítrofe de toxicidad respiratoria con una probabilidad de 0.53 y una toxicidad ambiental moderada con una probabilidad de 0.64. Estos hallazgos delimitan el perfil de seguridad del compuesto, separando la baja reactividad celular de los posibles efectos sistémicos y ecológicos detectados por el modelo.",
+            "source_ids": [
+              "primary:2b93d8718146102bb37e"
+            ]
+          }
+        ],
+        "conclusion": "El estudio concluye que la bilina posee un perfil de baja toxicidad celular, mutagénica y endocrina según los modelos in silico aplicados. Sin embargo, la alta permeabilidad de la barrera hematoencefálica y los riesgos detectados en toxicidad respiratoria y ecotoxicidad establecen límites importantes para su evaluación de seguridad integral."
+      },
+      "references": [
+        {
+          "recordId": "primary:2b93d8718146102bb37e",
+          "provider": "Fuente primaria",
+          "title": "Comprehensive multi-parametric in silico safety and pharmacokinetic assessment of bilin from petroleum",
+          "abstract": "Computer modeling plays a key role in the early stages of drug discovery by predicting adverse effects and optimizing candidate selection. The present study aims to provide a comprehensive evaluation of the preclinical safety, organ toxicity, and molecular initiating events of the compound Bilin from petroleum using state-of-the-art in silico platforms. Integrated predictive workflows, including ProTox and Tox21 profiling, were applied to the chemical structure of Bilin to assess its organ-specific toxicities (hepatic, renal, cardiac, neural, and respiratory), mutagenic and carcinogenic potentials, nuclear receptor pathways, cell stress responses, cytochrome P450 (CYP) inhibition, and off-target interactions across 16 critical pharmacological receptors. The compound exhibits a low risk of cytotoxicity, mutagenicity, and immunotoxicity, without activating key cellular stress response pathways (p53, nrf2/ARE, HSE, MMP, ATAD5). Endocrine disruption profiling revealed complete inactivity across investigated nuclear receptors (including AR, ER, PPAR-γ, and Aromatase). Pharmacokinetic assessment indicated high blood-brain barrier (BBB) permeability with a probability of 0.85. Crucially, cluster network analysis and the binding affinity heatmap confirmed the absence of interaction with major central nervous system, steroid, and metabolic targets (such as AChE, GABAR, glutamate receptors, MAO-A, and COX-1), thereby minimizing the potential for off-target side effects. The only identified safety concerns involve a borderline risk of respiratory toxicity (probability = 0.53) and moderate ecotoxicity (probability = 0.64).",
+          "publicationDate": "2026-12-18T00:00:00.000Z",
+          "source": "OpenAlex — Veterinary",
+          "url": "https://doi.org/10.1051/bioconf/202627201018",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "4fb5565a64db99b6d8e1",
+      "candidateTitle": "Multisystemic deterioration secondary to compounding husbandry deficits in a captive veiled chameleon (Chamaeleo calyptratus)",
+      "generatedAt": "2026-12-20T11:53:54.358Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de deterioro multisistémico por deficiencias de manejo en un camaleón velado",
+        "dek": "Un reporte de caso clínico documenta la fatalidad de un ejemplar de Chamaeleo calyptratus debido a la acumulación de factores ambientales y nutricionales inadecuados.",
+        "summary": "El estudio analiza el caso de un camaleón velado adulto con un peso significativamente bajo que presentó un cuadro clínico crítico tras dos semanas de deterioro. La investigación identifica la falta de radiación UVB, una dieta restrictiva y la ausencia de control térmico como factores determinantes en el colapso multisistémico del animal.",
+        "category": "naturaleza",
+        "sections": [
+          {
+            "heading": "Presentación clínica y hallazgos físicos",
+            "paragraph": "El reporte describe a un macho adulto de Chamaeleo calyptratus con un peso de 33 g, cifra notablemente inferior al rango esperado de 80 a 200 g. Al momento de la evaluación, el ejemplar se encontraba en estado de coma, con una hipotermia profunda evidenciada por una temperatura cloacal de 21°C. El cuadro clínico también incluyó bradicardia, depresión respiratoria y una deshidratación severa, lo que sugiere un compromiso sistémico avanzado derivado de las condiciones de su entorno.",
+            "source_ids": [
+              "primary:4fb5565a64db99b6d8e1"
+            ]
+          },
+          {
+            "heading": "Factores de riesgo y diagnósticos presuntivos",
+            "paragraph": "La historia clínica reveló deficiencias críticas en el manejo, tales como una dieta basada exclusivamente en tenebrios, la ausencia de radiación ultravioleta B (UVB) y la falta de calefacción suplementaria en un ambiente con aire acondicionado intenso. Basándose en estos antecedentes y en la exploración física, se establecieron diagnósticos presuntivos de hipotermia, deshidratación, hipocalcemia e hipoglucemia. Es importante señalar que no se realizaron pruebas bioquímicas para confirmar estas hipótesis.",
+            "source_ids": [
+              "primary:4fb5565a64db99b6d8e1"
+            ]
+          },
+          {
+            "heading": "Intervención terapéutica y desenlace",
+            "paragraph": "A pesar de la implementación de medidas de soporte, que incluyeron calentamiento controlado, fluidoterapia subcutánea, suplementación de calcio parenteral, administración de dextrosa oral y oxígeno suplementario, el animal falleció. El desenlace fue consistente con el pronóstico grave asignado inicialmente. El trabajo concluye que la acumulación de deficiencias en el mantenimiento puede provocar un deterioro fatal rápido, recomendando evaluaciones estructuradas del entorno térmico en reptiles.",
+            "source_ids": [
+              "primary:4fb5565a64db99b6d8e1"
+            ]
+          }
+        ],
+        "conclusion": "El caso demuestra la peligrosidad de las deficiencias combinadas en el manejo de reptiles, específicamente en el control térmico y nutricional. No obstante, la ausencia de pruebas bioquímicas limita la confirmación definitiva de los desequilibrios metabólicos internos, dejando los diagnósticos como presunciones clínicas basadas en la historia de mantenimiento del ejemplar."
+      },
+      "references": [
+        {
+          "recordId": "primary:4fb5565a64db99b6d8e1",
+          "provider": "Fuente primaria",
+          "title": "Multisystemic deterioration secondary to compounding husbandry deficits in a captive veiled chameleon (Chamaeleo calyptratus)",
+          "abstract": "A 33 g, adult, male veiled chameleon (markedly below the expected adult range of 80–200 g) was presented following 2 weeks of progressive clinical deterioration. History confirmed exclusive mealworm feeding, no ultraviolet B radiation provision and no supplemental heating in a heavily air‐conditioned environment. On examination, the animal was comatose, profoundly hypothermic (cloacal temperature 21°C), bradycardic, respiratory depressed and severely dehydrated. Presumptive diagnoses of hypothermia, dehydration, hypocalcaemia and hypoglycaemia were made on the basis of clinical findings and husbandry history; no biochemical testing was performed. Treatment included controlled warming, subcutaneous fluid therapy, parenteral calcium supplementation, oral dextrose and supplemental oxygen. The animal died despite supportive care, consistent with the grave prognosis assigned at presentation. This case highlights how compounding husbandry deficits can produce rapidly fatal multisystemic deterioration in captive chameleons. Structured husbandry assessment at first presentation is recommended for newly acquired reptiles, with thermal provision given particular priority.",
+          "publicationDate": "2026-12-18T00:00:00.000Z",
+          "source": "OpenAlex — Veterinary",
+          "url": "https://doi.org/10.1002/vrc2.70746",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "a2aa58c24f58995463a1",
+      "candidateTitle": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
+      "generatedAt": "2026-12-20T11:54:07.272Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la observación estelar masiva mediante el Telescopio Espacial Roman",
+        "dek": "Evaluación técnica de la captura de 10 millones de estrellas en una galaxia vecina y su potencial para la medición de la expansión del universo.",
+        "summary": "El Telescopio Espacial Roman de la NASA ha registrado una vista sin precedentes de más de 10 millones de estrellas en una galaxia adyacente, permitiendo observar la actividad estelar dinámica y el comportamiento rítmico de su brillo.",
+        "category": "humanidad",
+        "sections": [
+          {
+            "heading": "Alcance de la observación estelar",
+            "paragraph": "El Telescopio Espacial Roman ha logrado capturar una imagen de una escala sin precedentes, identificando más de 10 millones de estrellas dentro de una galaxia vecina. Este registro permite visualizar un paisaje caracterizado por una actividad estelar dinámica. El enfoque principal de este hallazgo radica en la capacidad del instrumento para observar la magnitud de la población estelar en entornos galácticos cercanos, proporcionando una base de datos visual de gran densidad para el estudio astronómico actual.",
+            "source_ids": [
+              "primary:a2aa58c24f58995463a1"
+            ]
+          },
+          {
+            "heading": "Mecanismos de variabilidad y medición",
+            "paragraph": "Un aspecto central del trabajo consiste en el seguimiento de estrellas que presentan variaciones rítmicas en su luminosidad, alternando entre periodos de mayor y menor brillo. Según la información disponible, el rastreo de estos patrones de brillo podría servir como una herramienta para que los astrónomos realicen mediciones del universo con una precisión superior. No obstante, el documento plantea esto como una posibilidad técnica derivada de la observación de la variabilidad, sin detallar aún los protocolos de cálculo definitivos.",
+            "source_ids": [
+              "primary:a2aa58c24f58995463a1"
+            ]
+          },
+          {
+            "heading": "Implicaciones para la cosmología temprana",
+            "paragraph": "La capacidad de observación del telescopio Roman se vincula con la hipótesis de que estos datos podrían ayudar a desentrañar aspectos de la historia temprana del universo. Al analizar la actividad estelar y la dinámica de la galaxia observada, se busca obtener información sobre la evolución cósmica. Es importante señalar que la relación entre la observación de estas 10 millones de estrellas y la comprensión de los orígenes del cosmos se presenta como un objetivo potencial de la misión, sujeto a la validación de los datos obtenidos.",
+            "source_ids": [
+              "primary:a2aa58c24f58995463a1"
+            ]
+          }
+        ],
+        "conclusion": "La captura de 10 millones de estrellas por el Telescopio Roman representa un avance en la observación de la actividad estelar dinámica. Si bien la variabilidad rítmica del brillo estelar ofrece una vía potencial para mejorar la precisión en las mediciones del universo y estudiar su historia temprana, estos resultados se mantienen como objetivos de investigación que dependen de la interpretación de los patrones observados."
+      },
+      "references": [
+        {
+          "recordId": "primary:a2aa58c24f58995463a1",
+          "provider": "Fuente primaria",
+          "title": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
+          "abstract": "NASA’s Roman Space Telescope has captured an unprecedented view of more than 10 million stars in a neighboring galaxy, revealing a dynamic landscape of stellar activity. By tracking stars that rhythmically brighten and dim, Roman could help astronomers measure the universe with greater precision and unlock secrets of its early history.",
+          "publicationDate": "2026-12-13T12:28:40.000Z",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
