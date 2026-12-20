@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "bc2b4e6eb363e2062c90",
+  "createdAt": "2026-12-20T11:53:24.535Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-neuro",
+    "name": "arXiv — Neuroscience",
+    "url": "https://arxiv.org/abs/2612.28496",
+    "publishedAt": "2026-12-18T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio investiga si las grabaciones intracraneales (ECoG) de un grupo de sujetos pueden servir como un 'prior geométrico' para interpretar las respuestas de fMRI a sonidos naturales en otros individuos. Utilizando datos públicos de 15 pacientes con ECoG y 10 voluntarios con fMRI expuestos a los mismos 165 sonidos, los autores encontraron una correlación de Spearman de 0.66 entre ambos conjuntos de datos. Al usar la disposición de ECoG como objetivo de regresión desde fMRI, el modelo logró clasificar sonidos no vistos con un 80% de precisión, superando significativamente el rendimiento del fMRI por sí solo o mediante descripciones acústicas, especialmente en la identificación de música cantada y habla.",
+    "research_questions": [
+      "¿Puede la descripción de sonidos naturales obtenida mediante ECoG en un grupo de sujetos mejorar la decodificación de respuestas de fMRI en un grupo distinto?",
+      "¿Cómo se compara el rendimiento de la regresión de fMRI basada en ECoG frente a las descripciones acústicas tradicionales?",
+      "¿Existe una correlación significativa entre la organización de los sonidos en grabaciones intracraneales y las respuestas de fMRI?"
+    ],
+    "claims_to_verify": [
+      "La disposición de los sonidos en ECoG y fMRI muestra una correlación de Spearman de 0.66.",
+      "El uso de ECoG como objetivo de regresión permite clasificar sonidos no vistos con un 80% de precisión.",
+      "El modelo basado en ECoG supera al modelo basado únicamente en características acústicas en la identificación de música cantada y habla.",
+      "La precisión en la elección correcta de un sonido entre dos opciones no vistas es del 97.3% cuando se utiliza ECoG."
+    ],
+    "limitations": [
+      "Tamaño de muestra reducido (15 pacientes para ECoG y 10 voluntarios para fMRI).",
+      "Cobertura de electrodos dispersa en los pacientes de ECoG.",
+      "El estudio utiliza datos públicos preexistentes, lo que limita el control experimental directo sobre la recolección de datos."
+    ],
+    "suggested_angle": "El uso de datos de alta resolución intracraneal como marco de referencia para optimizar la interpretación de la actividad cerebral mediante fMRI.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-19T11:45:44.279Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "La disposición de los sonidos en ECoG y fMRI muestra una correlación de Spearman de 0.66.",
+        "searchedAt": "2026-12-19T11:45:30.240Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.15581/10171/124077",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15581/10171/124077",
+            "title": "Uso de feedback visual mediante ecografía en la intervención de los Trastornos de los Sonidos del Habla en niños y niñas con discapacidad auditiva. Una propuesta de intervención logopédica",
+            "publicationDate": "2026-03-25",
+            "workType": "dissertation",
+            "authors": [
+              "Judit Ayala Alcalde"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15581/10171/124077",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.22201/fcpys.2448492xe.1991.143.51948",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22201/fcpys.2448492xe.1991.143.51948",
+            "title": "En la aventura de los sonidos",
+            "publicationDate": "2015-08-31",
+            "workType": "journal-article",
+            "authors": [
+              "Ana Goutman"
+            ],
+            "source": "Revista Mexicana de Ciencias Políticas y Sociales",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22201/fcpys.2448492xe.1991.143.51948",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35537/10915/130253",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/130253",
+            "title": "Análisis de los hábitos de estudio en una muestra de alumnos universitarios",
+            "publicationDate": "2022-02-01",
+            "workType": "dissertation",
+            "authors": [
+              "María Mónica Beti"
+            ],
+            "source": null,
+            "abstract": "En este trabajo de investigación orientado a la finalización de la Maestría en Educación Odontológica, proponemos reconstruir los hábitos de estudio de estudiantes universitarios de las carreras de Sociología y de Trabajo Social. En este sentido, buscaremos analizar las experiencias en sí mismas a la vez que planteamos un estudio comparativo de dos disposiciones diferentes para el pasaje por la universidad. Entendemos entonces que el recorrido para nuestros objetivos se basa en descubrir cuáles son las estrategias de estudio de estudiantes avanzados/as a su vez que en el caso de estudiantes ingresantes. Para ello, indagaremos sobre los métodos y técnicas que emplean para estudiar, en la organización de los tiempos y en los vínculos que se desprenden entre estudiantes, docentes y la Universidad en general. En este sentido, buscamos acercarnos a las experiencias de estudio de los/as estudiantes para poder pensar y problematizar el rol pedagógico de los/as docentes en contextos donde los paradigmas de enseñanza y aprendizaje se ven constantemente desafiados. Para ello, hemos realizado 50 encuestas a cada una de las facultades, y hemos acudido a fuentes secundarias como los planes de e",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.35537/10915/130253",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.30827/digibug.31627",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.30827/digibug.31627",
+            "title": "Disposición y uso de recursos informáticos para la enseñanza-aprendizaje del ingles: una descripción a partir de una muestra en cien centros públicos de educación infantil y primaria de la Comunidad de Madrid",
+            "publicationDate": "2007-06",
+            "workType": "journal-article",
+            "authors": [
+              "Antonio Durán Fernández"
+            ],
+            "source": "Porta Linguarum Revista Interuniversitaria de Didáctica de las Lenguas Extranjeras",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.30827/digibug.31627",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.30687/978-88-6969-996-2/018",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.30687/978-88-6969-996-2/018",
+            "title": "Sonidos fijados. Otra literatura",
+            "publicationDate": "2025-12-18",
+            "workType": "book-chapter",
+            "authors": [
+              "Pía Sommer"
+            ],
+            "source": "Formas de adaptabilidad: literatura y transmedialidad Una muestra particular",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.30687/978-88-6969-996-2/018",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El uso de ECoG como objetivo de regresión permite clasificar sonidos no vistos con un 80% de precisión.",
+        "searchedAt": "2026-12-19T11:45:33.700Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2504491003",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2504491003",
+            "doi": null,
+            "title": "Clasificación de patrones de imaginación motora en una interfaz cerebro computador de bajo costo usando software libre",
+            "publicationDate": "2014-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "John Edison Muñoz Cardona"
+            ],
+            "source": "Americanae (AECID Library)",
+            "abstract": "Las interfaces cerebro computador (BCI) son sistemas que le permiten a un usuario controlar una aplicación o un dispositivo sólo a través de su actividad neural. Una de las etapas más importantes para una aplicación con un sistema BCI es la implementación de algoritmos para la clasificación de los diferentes comandos necesarios para generar la interacción. Existen varias estrategias mentales para la interacción con sistemas BCI que pueden ser usadas en los experimentos neurocientíficos, una de ellas se conoce como Imaginación Motora, la cual permite la generación de eventos relacionados a desincronizaciones (ERDs) los cuales son decrementos temporales en la potencia de las ondas de EEG en las bandas alfa y beta. Estos ERDs ocurren cuando un sujeto realiza una imaginación de un movimiento en particular, como mover una de sus manos. Está tesis se focaliza en el desarrollo de un experimento neurocientífico a través de la implementación de las diferentes etapas de una aplicación con una interface cerebro computador: pre-procesamiento, procesamiento, extracción de características, clasificación y aplicación. Se presentan 3 algoritmos que utilizan técnicas de aprendizaje de máquina para ",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2504491003",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7237326930",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7237326930",
+            "doi": null,
+            "title": "Modelos computacionales para el análisis de datos clínicos",
+            "publicationDate": "2026-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Julio Montes-Torres"
+            ],
+            "source": "Repositorio Institucional de la Universidad de Málaga (University of Málaga)",
+            "abstract": "En los últimos años hemos observado un rápido desarrollo de las nuevas arquitecturas computacionales basadas en redes neuronales de grandes dimensiones y un incremento, cada vez mayor, de información clínica en forma de historias electrónicas y de estudios moleculares. Estos cambios han abierto nuevas vías de investigación en el campo de la Bioinformática, en particular, en el análisis, diseño e implementación de arquitecturas de aprendizaje computacional destinadas a procesar datos clínicos para apoyar al personal asistencial en el diagnóstico, en la clasificación de enfermedades o en el descubrimiento de variables explicativas. El objetivo de este trabajo es explorar la aplicación de estas tecnologías desde tres planteamientos complementarios: (i) ofreciendo una propuesta de implementación de una aplicación basada en el modelo cliente/servidor para realizar estudios de supervivencia con una arquitectura basada en redes neuronales artificiales para la predicción del tiempo de supervivencia de los pacientes a partir de información clínico-patológica; (ii) estudiando la viabilidad de las técnicas de aprendizaje profundo para la predicción del exitus o muerte del paciente a partir de",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7237326930",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2896290910",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2896290910",
+            "doi": null,
+            "title": "Optimización y personalización de interfaces cerebro-máquina basados en potenciales visuales evocados",
+            "publicationDate": "2018-09-01",
+            "workType": "dissertation",
+            "authors": [
+              "David Rodríguez Muñoz"
+            ],
+            "source": "Biblos-e Archivo (Universidad Autónoma de Madrid)",
+            "abstract": "Podemos definir los interfaces cerebro máquina (BCIs) como sistemas de comunicación que nos permiten interactuar con sistemas electrónicos mediante la actividad cerebral del usuario. En los últimos años ha habido un gran auge en el estudio de los interfaces cerebro máquina mediante electroencefalografía (EEG), y aunque se han logrado avances notables en las últimas dos décadas, son sistemas con bajas tasas de transmisión de información por diferentes motivos. Nosotros nos centraremos en los BCI basados en la señal Steady State Visual Evoked Potentials (SSVEPs), la cual consiste en modulaciones de señal a una frecuencia determinada cuando el sujeto recibe un estímulo visual parpadeante a esa frecuencia. En este proyecto se ha pretendido buscar la forma en que estos tipos de BCI mejoren su fiabilidad minimizando la tasa de fallos en la comunicación cerebro-máquina mediante la optimización del estímulo y la detección de señales, así como la adaptación al usuario. Para ello, primero se ha tratado de emular resultados obtenidos por estudios de los últimos años utilizando nuevas formas de detección de señal y estimulación mixta de frecuencia y fase. Además, también para mejorar los nivel",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2896290910",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7247346909",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7247346909",
+            "doi": null,
+            "title": "Correlatos electroencefalográficos de la memoria explícita e implícita utilizando fragmentos y raíces de palabras",
+            "publicationDate": "2018-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Héctor de Jesús Cervantes Méndez"
+            ],
+            "source": "DSpace (Universidad Veracruzana)",
+            "abstract": "Understanding human memory and its neural substrates has been a key purpose in cognitive science, including the study of explicit and implicit memory. Despite much progress having been made, various unknowns remain, including the neural systems involved in each type of memory. On the other hand, the importance of processing demands has been shown for both types of memory, although neurophysiological studies seldom take these into account. In this study, the neural correlates of explicit and implicit memory were explored using two types of tasks. We predicted behavioral and neural differences between explicit and implicit memory, regardless of the task used.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7247346909",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4287078818",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4287078818",
+            "doi": "https://doi.org/10.5281/zenodo.5095425",
+            "title": "Neuroergonomia (Volumen 1, 2021)",
+            "publicationDate": "2021-07-13",
+            "workType": "book",
+            "authors": [
+              "Ángel Correa Torres"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "Recopilación de artículos publicados en el Volumen 1 (2021) de la revista Neuroergonomía: Candela Salomón, D. (2021). ¿Pueden los robots de compañía combatir los efectos de soledad y aislamiento social en personas mayores? Revisión sistemática. Neuroergonomía, 1, 1-25. Cantiani, A. (2021). Interfaces cerebro-computadora aplicadas a la rehabilitación motora en accidente cerebrovascular. Neuroergonomía, 2, 1-18. López-Contreras, A. (2021). Aplicabilidad de fNIRS para la detección de la mentira. Neuroergonomía, 3, 1-16. Solana, P. (2021). Las máquinas toman el control: efectos neurocognitivos de la conducción automatizada sobre la atención y cómo hacerles frente. Neuroergonomía, 4, 1-19. Fuentes-Guerra, Á. (2021). Neuroarquitectura aplicada a espacios educativos. Neuroergonomía, 5, 1-17. Denisiewicz, W. (2021). Asimetría alfa frontal: ¿Una herramienta útil en neuromarketing y experiencia del usuario? Neuroergonomía, 6, 1-12. García-López, E. (2021). Seguimiento ocular y carga cognitiva en personas con dislexia durante el escaneo y la lectura en la web. Neuroergonomía, 7, 1-17. Talavera, P. (2021). Potenciación cognitiva en población envejecida: neurofeedback. Neuroergonomía, 8, 1-15.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.5095425",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "crossref:10.35376/10324/39231",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35376/10324/39231",
+            "title": "El bombo con platillo porteño. Sonidos, espacios e identidad musical de un instrumento urbano",
+            "publicationDate": "2019-11-18",
+            "workType": "dissertation",
+            "authors": [
+              "Salvatore Rossano"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35376/10324/39231",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.17579/sepd2021p052s",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.17579/sepd2021p052s",
+            "title": "SWITCH DE MORFINA A METADONA CON EL OBJETIVO DE MEJORAR LA TOLERABILIDAD DEL TRATAMIENTO CRÓNICO CON OPIÁCEOS. A PROPÓSITO DE UN CASO",
+            "publicationDate": "2021",
+            "workType": "proceedings-article",
+            "authors": [],
+            "source": "LIBRO COMUNICACIONES",
+            "abstract": "INTRODUCCION Se presenta el caso clínico de una mujer de 52 años que ingresa para desintoxicación de cocaína, la cual refiere consumir para contrarrestar los efectos sedativos de analgésico opiáceo (morfina), pautados por enfermedad de Still del adulto con fibromialgia secundaria, con toma previa al ingreso de 5 g de cocaína cada 3 días y 185 mg de morfina diarios. OBJETIVOS: Describir el switch farmacológico de morfina a metadona con los objetivos de mejoría de efectos secundarios derivados del tratamiento con opiodes junto control del dolor, a propósito de un caso. MATERIALES Y METODOS: Se recogen antecedentes médicos y psiquiátricos durante el ingreso de desintoxicación hospitalaria, resultados de la escala Opiate Withdrawal Scale (OWS) administrada diariamente, así como pautas farmacológicas realizadas en el switch y resultados de pruebas complementarias. RESULTADOS: Se realiza switch farmacológico de morfina 175mg a metadona 75mg (relación 2:1) con puntuaciones en escala OWS de 16 al ingreso y 10 al alta, con máximo de 44 a lo largo del ingreso. El cambio se realiza con disminución y aumento progresivo solapado de los respectivos opioides. Junto a la desintoxicación de cocaína",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.17579/sepd2021p052s",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26507/paper.2642",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26507/paper.2642",
+            "title": "Agricultura de precisión aplicada en el departamento de Cundinamarca con el uso de tecnologías Deep Learning",
+            "publicationDate": "2022-09-07",
+            "workType": "proceedings-article",
+            "authors": [
+              "Cristian Castro Santana",
+              "Iván Carrillo Rodríguez"
+            ],
+            "source": "Encuentro Internacional de Educación en Ingeniería",
+            "abstract": "El desarrollo de las tecnologías deep learning aplicadas en Colombia en gran escala son dadas distintos campos de aprendizaje frente a los alcances de tecnología e innovación de las industrias 4.0, una de las falencias más grandes a la relevancia frente a los procesos productivos del campo donde el desarrollo de la tecnología es mínima, las herramientas de productividad son escasas incluyendo la agricultura de precisión es un término poco conocido frente al aprovechamiento de recursos e innovación de los campos en Colombia, en la actualidad países latinoamericanos, aplican sistemas de automatización y control, dispositivos de detección y monitoreo y gestión de sistemas de granjas en cara a los objetivos de desarrollo sostenible y a la mejora y gestión de la agricultura; este documento busca fomentar la investigación del desarrollo de tecnologías deep learning frente a los procesos de los cultivos del departamento de Cundinamarca aplicando las tecnologías habilitantes de la agricultura de precisión para el aprendizaje los agricultores de las distintas zonas del departamento, la mejora de herramientas frente a la tecnología utilizada en el desarrollo de los cultivos, productividad y ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26507/paper.2642",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31819/9783954875771-005",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31819/9783954875771-005",
+            "title": "4. Estudiar las locuciones prepositivas en castellano medieval: ¿un objetivo inalcanzable?",
+            "publicationDate": "2016-12-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La conformación y el uso de las locuciones prepositivas en castellano medieval",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31819/9783954875771-005",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4995/thesis/10251/17175",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/thesis/10251/17175",
+            "title": "UN MARCO DE REFERENCIA PARA EL DISEÑO DE POLÍTICAS DE INVENTARIO EN REVISIÓN PERIÓDICA CON DEMANDA DISCRETA Y FILL RATE OBJETIVO",
+            "publicationDate": "2015-08-09",
+            "workType": "dissertation",
+            "authors": [
+              "Ester Guijarro Tarradellas"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4995/thesis/10251/17175",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El modelo basado en ECoG supera al modelo basado únicamente en características acústicas en la identificación de música cantada y habla.",
+        "searchedAt": "2026-12-19T11:45:39.867Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.11144/javeriana.10554.63614",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.11144/javeriana.10554.63614",
+            "title": "Modelo basado en inteligencia artificial para la gestión de excepciones en el sector hidrocarburos",
+            "publicationDate": "2023-05-30",
+            "workType": "dissertation",
+            "authors": [
+              "Paula Andrea Castro Aguilar"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.11144/javeriana.10554.63614",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.12795/jdu.2018.i01.28",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.12795/jdu.2018.i01.28",
+            "title": "Del modelo didáctico práctico al modelo basado en el principio de investigación. Aplicación a la asignatura typologies of tourism areas del grado de turismo",
+            "publicationDate": "2018",
+            "workType": "journal-article",
+            "authors": [
+              "Belen Pedregal Mateos"
+            ],
+            "source": "JORNADAS DE FORMACIÓN E INNOVACIÓN DOCENTE DEL PROFESORADO",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.12795/jdu.2018.i01.28",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.70959",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.70959",
+            "title": "Modelo de Aprendizaje Basado en Proyectos para el desarrollo de competencias de contabilidad: aplicación en la UPS",
+            "publicationDate": "2022-07-06",
+            "workType": "dissertation",
+            "authors": [
+              "Jorge Luis García Bacuilima"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.70959",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.36576/summa.180601",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36576/summa.180601",
+            "title": "Propuesta de un Modelo de Gobernanza Ética de la Inteligencia Artificial en Salud para la Provincia de Mendoza, Argentina, basado en el Modelo de la Quíntuple Hélice",
+            "publicationDate": "2026-10-06",
+            "workType": "dissertation",
+            "authors": [
+              "María Florencia Ojeda García"
+            ],
+            "source": null,
+            "abstract": "El presente trabajo de fin de máster propone un modelo de gobernanza ética para la implementación de la inteligencia artificial en el sistema de salud de la Provincia de Mendoza, Argentina, basado en el modelo de la Quíntuple Hélice. Mediante una metodología cualitativa, descriptiva, analítica, comparada y propositiva, se analiza el marco jurídico argentino y provincial, los principales estándares internacionales y la literatura científica especializada. Los resultados evidencian que, si bien existen avances en materia de transformación digital, historia clínica electrónica y protección de datos, persisten brechas regulatorias e institucionales para garantizar una gobernanza ética integral. Como respuesta, se propone un modelo que articula la acción coordinada del Estado, la academia, la industria, las organizaciones de la sociedad civil y la ciudadanía, incorporando mecanismos de coordinación, evaluación de impacto algorítmico, supervisión humana, auditoría y participación. Se concluye que la gobernanza ética y la colaboración entre los actores de la Quíntuple Hélice constituyen condiciones indispensables para una implementación responsable, transparente y centrada en las personas",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.36576/summa.180601",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.23857/dom.cien.pocaip.2017.3.4.oct.264-283",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.23857/dom.cien.pocaip.2017.3.4.oct.264-283",
+            "title": "Implantación de un sistema de gestión de seguridad y Salud en el trabajo basado en el modelo Ecuador",
+            "publicationDate": "2017-11-06",
+            "workType": "database",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 8,
+            "url": "https://doi.org/10.23857/dom.cien.pocaip.2017.3.4.oct.264-283",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "bc2b4e6eb363e2062c90",
+    "slug": "uso-de-registros-intracraneales-como-guia-geometrica-para-la-interpretac",
+    "title": "Uso de registros intracraneales como guía geométrica para la interpretación de fMRI ante sonidos naturales",
+    "excerpt": "Un estudio analiza si la información de electrocorticografía (ECoG) de un grupo de sujetos puede mejorar la decodificación de respuestas de fMRI en otros individuos ante estímulos auditivos.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-20T11:54:10.580Z",
+    "tags": [
+      "tecnologia",
+      "biotecnologia",
+      "ciencia",
+      "humanidad"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Metodología y correlación de datos",
+        "paragraphs": [
+          "El estudio utiliza datos públicos que comprenden 15 componentes de respuesta obtenidos de 272 electrodos en 15 pacientes, junto con las respuestas de fMRI de 10 voluntarios ante 165 sonidos naturales. El enfoque busca determinar si la descripción de sonidos captada mediante ECoG en un grupo ayuda a interpretar los mismos sonidos en fMRI de otro grupo. Los autores reportan que ambos conjuntos de datos organizaron los sonidos de manera similar, alcanzando un coeficiente de Spearman de 0.66."
+        ]
+      },
+      {
+        "heading": "Rendimiento del modelo de regresión",
+        "paragraphs": [
+          "Al emplear la disposición de la ECoG como objetivo de una regresión desde la fMRI, el modelo logró que sonidos no vistos anteriormente se clasificaran correctamente en su grupo en un 80% de los casos. Este resultado se comparó con un rendimiento del 53% para las dos direcciones principales de fMRI por sí sola y un 66% utilizando todos los vóxeles. El experimento incluyó pruebas con sonidos excluidos del ajuste inicial y con sesiones de escaneo mantenidas aparte para validar la capacidad de generalización."
+        ]
+      },
+      {
+        "heading": "Identificación de música y habla",
+        "paragraphs": [
+          "Al comparar la eficacia de la ECoG frente a las descripciones acústicas tradicionales, la fMRI mostró una mayor adherencia al modelo de ECoG en tareas específicas. En la identificación de música cantada, el modelo siguió la descripción de ECoG en un 75% frente al 47% de las descripciones acústicas, mientras que en el habla la diferencia fue de 86% contra 63%. En pruebas de elección entre dos sonidos desconocidos, el uso de ECoG permitió una precisión del 97.3%, superando ligeramente el 94.5% de las características acústicas."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El trabajo sugiere que la información de ECoG puede actuar como un marco de referencia para mejorar la lectura de fMRI en tareas auditivas, superando las limitaciones de resolución de la resonancia. No obstante, el estudio se basa en una muestra limitada de pacientes con cobertura de electrodos dispersa, lo que define el alcance de sus conclusiones sobre la aplicabilidad de este 'prior geométrico'."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Intracranial recordings from different subjects as a geometry prior for reading natural sounds from human fMRI",
+        "url": "https://arxiv.org/abs/2612.28496"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

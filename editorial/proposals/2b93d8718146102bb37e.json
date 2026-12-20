@@ -1,0 +1,616 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "2b93d8718146102bb37e",
+  "createdAt": "2026-12-20T11:53:40.109Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "openalex-field-https://openalex.org/fields/34",
+    "name": "OpenAlex — Veterinary",
+    "url": "https://doi.org/10.1051/bioconf/202627201018",
+    "publishedAt": "2026-12-18T00:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio utiliza plataformas in silico para evaluar la seguridad preclínica y la farmacocinética de la Bilina derivada del petróleo. Mediante flujos de trabajo predictivos como ProTox y Tox21, se analizaron toxicidades orgánicas, potencial mutagénico, carcinogénico y perfiles de receptores nucleares. Los resultados indican un bajo riesgo de citotoxicidad, mutagenicidad e inmunotoxicidad, así como una inactividad en la disrupción endocrina. Se identificó una alta permeabilidad de la barrera hematoencefálica (0.85). No obstante, se detectaron riesgos limítrofes de toxicidad respiratoria (0.53) y una toxicidad ambiental moderada (0.64). El análisis de redes confirma la ausencia de interacciones con objetivos críticos del sistema nervioso central y metabólicos.",
+    "research_questions": [
+      "¿Cuál es el perfil de seguridad preclínica y toxicidad orgánica de la Bilina derivada del petróleo mediante modelos in silico?",
+      "¿Presenta la Bilina potencial de disrupción endocrina o interacción con receptores nucleares clave?",
+      "¿Qué riesgos de toxicidad respiratoria y ecotoxicidad se identifican en el compuesto?"
+    ],
+    "claims_to_verify": [
+      "La Bilina presenta un bajo riesgo de mutagenicidad, carcinogenicidad y citotoxicidad.",
+      "El compuesto no actúa como disruptor endocrino en los receptores nucleares investigados.",
+      "Existe una alta probabilidad (0.85) de permeabilidad de la barrera hematoencefálica.",
+      "Se identifica un riesgo limítrofe de toxicidad respiratoria (0.53).",
+      "El compuesto muestra una toxicidad ambiental moderada (0.64)."
+    ],
+    "limitations": [
+      "El estudio se basa exclusivamente en modelos computacionales (in silico) sin validación in vivo o in vitro reportada.",
+      "La toxicidad respiratoria se identifica como un riesgo limítrofe (probabilidad 0.53), lo que requiere mayor precisión.",
+      "Los resultados de ecotoxicidad son de carácter predictivo y moderado.",
+      "No se dispone de datos sobre la eficacia terapéutica, solo sobre seguridad y farmacocinética."
+    ],
+    "suggested_angle": "Evaluación del perfil de seguridad in silico de la Bilina: entre la baja toxicidad celular y los riesgos respiratorios y ambientales detectados.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-20T04:23:23.066Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "La Bilina presenta un bajo riesgo de mutagenicidad, carcinogenicidad y citotoxicidad.",
+        "searchedAt": "2026-12-20T04:23:13.771Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.2307/j.ctv2gz3s8d.5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv2gz3s8d.5",
+            "title": "FORMAS EN LAS QUE SE PRESENTA LA EXCLUSIÓN EDUCATIVA:",
+            "publicationDate": "2022-02-23",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Vulnerabilidad, exclusión y trayectorias educativas de jóvenes en riesgo. Un marco para su comprensión",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv2gz3s8d.5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.1528",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.1528",
+            "title": "Desarrollo de un modelo de optimización de servicios aéreos bajo condiciones de riesgo e incertidumbre",
+            "publicationDate": "2022-10-10",
+            "workType": "dissertation",
+            "authors": [
+              "Jacinto Julio Alonso Pérez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.20868/upm.thesis.1528",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1080/02109395.1987.10821483",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1080/02109395.1987.10821483",
+            "title": "Teoría prospectiva: un análisis de la decisión bajo riesgo",
+            "publicationDate": "1987-01",
+            "workType": "journal-article",
+            "authors": [
+              "Daniel Kahneman",
+              "Amos Tversky"
+            ],
+            "source": "Estudios de Psicología",
+            "abstract": "",
+            "citedByCount": 15,
+            "url": "https://doi.org/10.1080/02109395.1987.10821483",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.17981/moducuc.15.1.2015.04",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.17981/moducuc.15.1.2015.04",
+            "title": "La gestión del riesgo bajo un enfoque sostenible y de derechos",
+            "publicationDate": "2015-06-01",
+            "workType": "journal-article",
+            "authors": [
+              "Carmen Meza"
+            ],
+            "source": "MÓDULO ARQUITECTURA CUC",
+            "abstract": "El riesgo está implícito en cada dinámica de ocupación, producción y transformación que impone el ser humano en los territorios; el enfoque de derechos implica aumentar las competencias y capacidades de acción de las personas, organizaciones y sociedades para tomar decisiones asociadas al desarrollo. Promover la sostenibilidad ambiental, social y económica debe ser el principio que guíe la formulación de las políticas públicas locales para la gestión de un plan de ordenamiento territorial que logre por medio de acciones estratégicas disminuir los factores de riesgo. El presente artículo es el resultado de una investigación elaborada en el marco de los proyectos de desarrollo y paz en la Región Caribe, una apuesta a la construcción de escenarios colectivos de participación para la construcción de estrategias de fortalecimiento institucional, rol que desempeñan las organizaciones públicas y privadas para el manejo de la gestión del riesgo en cada municipio.",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.17981/moducuc.15.1.2015.04",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/j.hipert.2011.06.003",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/j.hipert.2011.06.003",
+            "title": "Análisis de la persistencia de pacientes bajo tratamiento antihipertensivo en un programa de educación y administración de medicación",
+            "publicationDate": "2011-07",
+            "workType": "journal-article",
+            "authors": [
+              "M.A. Giorgi",
+              "S. Volman",
+              "L. Pereira",
+              "A. Coca"
+            ],
+            "source": "Hipertensión y Riesgo Vascular",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.1016/j.hipert.2011.06.003",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El compuesto no actúa como disruptor endocrino en los receptores nucleares investigados.",
+        "searchedAt": "2026-12-20T04:23:16.474Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2900922780",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2900922780",
+            "doi": null,
+            "title": "Consecuencias de la exposición materno-infantil a disruptores endocrinos: Impacto en el ámbito de los trastornos reproductivos",
+            "publicationDate": "2018-05-30",
+            "workType": "dissertation",
+            "authors": [
+              "Lara Díaz González"
+            ],
+            "source": "UCrea (University of Cantabria)",
+            "abstract": "Los disruptores endocrinos son un conjunto de contaminantes medioambientales capaces de alterar la homeostasis endocrina de un organismo y producir efectos nocivos sobre su salud o la de su progenie, suponiendo un importante problema de Salud Pública. La lista de sustancias con capacidad disruptora es muy amplia y por tanto también lo son sus mecanismos de acción. Aunque la mayoría actúan mimetizando o bloqueando las acciones de las hormonas endógenas mediante la unión a sus receptores, también pueden actuar alterando la síntesis de hormonas esteroideas o incluso provocando cambios epigenéticos. Gracias al desarrollo de estudios epidemiológicos analíticos y ensayos realizados sobre animales se ha podido establecer la implicación de determinadas sustancias con actividad disruptora endocrina conocida en la aparición de alteraciones reproductivas, determinados cánceres hormono-dependientes y otras enfermedades como el síndrome metabólico. El objetivo de esta revisión bibliográfica es analizar las implicaciones que la exposición a disruptores endocrinos puede tener sobre la salud reproductiva tanto sobre la población expuesta como en su descendencia, pues se trata de un importante tema",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W2900922780",
+            "primaryField": "Environmental Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7164465711",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7164465711",
+            "doi": null,
+            "title": "Disruptores endocrinos y cáncer de próstata: rol de los pesticidas utilizados en los Andes venezolanos",
+            "publicationDate": "2026-01-01",
+            "workType": "article",
+            "authors": [
+              "Anderson Ramones Torres",
+              "Luis Antonio Suárez Zambrano"
+            ],
+            "source": "Revista GICOS",
+            "abstract": "Objective: To describe the etiological and pathogenic link between pesticides used in the Venezuelan Andes as endocrine disruptors (EDCs) and the development and progression of prostate cancer (PCa). Methodology: A documentary research based on a narrative review. Scientific articles, editorials, and consensus papers from the last five years (2022-2026) in Spanish and English were analyzed, retrieved from Google ScholarTM, PubMedTM, and CochraneTM. Specific descriptors and Boolean operators were used, selecting a final sample of sources based on thematic relevance and scientific rigor. Results: Common pesticides in the Andean region, such as mancozeb, chlorothalonil, and various pyrethroids, were identified as EDCs acting through genomic and non-genomic mechanisms. These compounds alter the androgen receptor, activate alternative cell survival pathways (ZIP9, Wnt/β-catenin), and induce transgenerational epigenetic changes. The identification of 12 \"Hub Genes\" whose expression is altered by 17 types of EDCs stands out, promoting aggressive and castration-resistant PCa phenotypes. Likewise, the implications of environmental pollution and ED in prostate cancer are linked to hormonal s",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7164465711",
+            "primaryField": "Environmental Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2808360770",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2808360770",
+            "doi": null,
+            "title": "Influence of endocrine disrupting chemicals on adipogénesis [Influencia de disruptores endocrinos medioambientales sobre la adipogénesis]",
+            "publicationDate": "2018-01-01",
+            "workType": "article",
+            "authors": [
+              "Jorge Enrique González-Casanova",
+              "Sonia Liliana Pertuz Cruz",
+              "Mónica Chávez",
+              "Diana Marcela Rojas-Gómez"
+            ],
+            "source": "Repositorio Institucional Académico , Sistema de Bibliotecas Universidad Andrés Bello (UNAB) (Universidad Andrés Bello (UNAB))",
+            "abstract": "A raíz del incremento a nivel mundial de la prevalencia de sobrepeso y obesidad tanto en adultos como en niños, con consecuencias en la salud pública, la obesidad se ha convertido en un blanco de estudio de diferentes grupos de investigación, lo que a su vez involucra el entendimiento del proceso de adipogénesis. El proceso de diferenciación de adipocitos es complejo e incluye varios pasos altamente regulados que inducen al fenotipo característico de adipocito maduro, proceso promovido por la activación de los reguladores maestros de las familias de PPARƳ y C/EBPs. La adipogénesis es afectada por diversos factores que incluyen el estado nutricional, mecanismos fisiológicos y también por factores ambientales. Por otra parte, se ha propuesto que diversos contaminantes ambientales, especialmente aquellos con actividades disruptivas endocrinas, están emergiendo como nuevos factores de riesgo para desarrollar obesidad. Químicos disruptores endocrinos son sustancias ambientales que presentan actividad biológica cuyo blanco es la alteración de la función del sistema endocrino, influyendo también en la regulación fisiológica del tejido adiposo. En la presente revisión se expondrán los dife",
+            "citedByCount": 4,
+            "url": "https://openalex.org/W2808360770",
+            "primaryField": "Environmental Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1890216230",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1890216230",
+            "doi": null,
+            "title": "Salud reproductiva en jóvenes y su relación con exposición a disruptores endocrinos",
+            "publicationDate": "2011-04-13",
+            "workType": "dissertation",
+            "authors": [
+              "Ignacio Durán Salas"
+            ],
+            "source": "Institutional Repository of the University of Granada (University of Granada)",
+            "abstract": "Tesis Univ. Granada. Departamento de Radiologia y Medicina Fisica. Leida el 5 de octubre de 2007",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W1890216230",
+            "primaryField": "Environmental Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2933407917",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2933407917",
+            "doi": null,
+            "title": "Exposición a disruptores endocrinos y otros factores paternos en la etiología del hipospadias y la criptorquidia",
+            "publicationDate": "2019-02-13",
+            "workType": "dissertation",
+            "authors": [
+              "B Sastre"
+            ],
+            "source": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+            "abstract": "[spa] INTRODUCCIÓN: Los denominados “disruptores endocrinos” (DE) son un conjunto de substancias químicas capaces de alterar el equilibrio hormonal y producir alteraciones en el desarrollo embrionario de un individuo o su progenie. La gran mayoría de estas substancias están producidas por el hombre y se encuentran formando parte del medio ambiente como contaminantes industriales, plásticos, plaguicidas y varios productos cosméticos, entre otros. Como es sabido, el desarrollo del sistema genital masculino es un proceso altamente dependiente de hormonas, por lo que es lógico pensar que estas substancias puedan actuar negativamente sobre él. El hipospadias y la criptorquidia, constituyen actualmente las dos malformaciones congénitas del aparato reproductor más prevalentes en los niños. En la criptorquidia, los testículos se localizan fuera de su ubicación habitual, el escroto, y en el hipospadias, existe una hipoplasia de los tejidos ventrales del pene la cual condiciona un desarrollo incompleto de la uretra, y en muchos casos, la presencia de incurvación; ambas malformaciones precisan cirugía para su corrección y pueden tener repercusiones negativas en la fertilidad de estos paciente",
+            "citedByCount": 3,
+            "url": "https://openalex.org/W2933407917",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "crossref:10.18567/sebbmdiv_anc.2010.08.1",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18567/sebbmdiv_anc.2010.08.1",
+            "title": "La Superfamilia de los Receptores Nucleares",
+            "publicationDate": "2010-08-01",
+            "workType": "report",
+            "authors": [
+              "Ana Aranda"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18567/sebbmdiv_anc.2010.08.1",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/s0214-9168(03)78924-4",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/s0214-9168(03)78924-4",
+            "title": "Los receptores nucleares como nuevas dianas terapéuticas para un manejo integral de las dislipemias",
+            "publicationDate": "2003-01",
+            "workType": "journal-article",
+            "authors": [
+              "A. Rigotti"
+            ],
+            "source": "Clínica e Investigación en Arteriosclerosis",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/s0214-9168(03)78924-4",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.11606/t.42.2017.tde-17112017-102040",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.11606/t.42.2017.tde-17112017-102040",
+            "title": "Sítios de interação alternativos em receptores nucleares e sua viabilidade como alvos terapêuticos usando triagem computacional e experimental.",
+            "publicationDate": "2018-04-10",
+            "workType": "dissertation",
+            "authors": [
+              "Thales Kronenberger"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.11606/t.42.2017.tde-17112017-102040",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4067/s0071-17132005000100012",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4067/s0071-17132005000100012",
+            "title": "Los tiempos verbales como marcadores evidenciales: El caso del pretérito perfecto compuesto",
+            "publicationDate": "2005-09",
+            "workType": "journal-article",
+            "authors": [
+              "Fernando Bermúdez"
+            ],
+            "source": "Estudios filológicos",
+            "abstract": "",
+            "citedByCount": 7,
+            "url": "https://doi.org/10.4067/s0071-17132005000100012",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1590/s1020-49891998001200015",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1590/s1020-49891998001200015",
+            "title": "La nicotina actúa en el cerebro como las drogas adictivas",
+            "publicationDate": "1998-12",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Revista Panamericana de Salud Pública",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1590/s1020-49891998001200015",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Existe una alta probabilidad (0.85) de permeabilidad de la barrera hematoencefálica.",
+        "searchedAt": "2026-12-20T04:23:18.421Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2733219339",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2733219339",
+            "doi": null,
+            "title": "Diseño in silico de inhibidores selectivos de la GSK-3β con actividad quelante para el tratamiento de la enfermedad Alzheimer",
+            "publicationDate": "2017-03-23",
+            "workType": "article",
+            "authors": [
+              "Héctor Ulises Mancilla Díaz",
+              "José Luis Guzmán de los Rios"
+            ],
+            "source": "Memorias del Concurso Lasallista de Investigación Desarrollo e innovación",
+            "abstract": "El Alzheimer es una enfermedad cerebral que ocasiona problemas relacionados con la memoria, el pensamiento y el comportamiento. Las investigaciones suelen asociar la enfermedad con la aparición de placas seniles y ovillos neurofibrilares. La GSK-3 es una serina/treonina cinasa que interviene en muchos procesos fisiológicos, el cofactor más importante de esta cinasa es el Mg2+. Los principales sustratos que relacionan esta cinasa con el Alzheimer son la proteína Tau y la proteína amiloide. Se ha demostrado presencia de GSK3 activa en neuronas con cambios pre-entrelazados y hay un incremento en la actividad de la GSK3 en la corteza frontal. Estas observaciones han llevado a la teoría de que la GSK-3 tiene un papel muy importante en el desarrollo del Alzheimer. Las cinasas tienen un sitio de fosforilación similar, pero las pequeñas diferencias que tienen nos permiten diseñar moléculas selectivas. Con esta evidencia decidimos proponer una serie de moléculas selectivas hacia la GSK-3 y con potencial quelante para el Mg2+. En este trabajo se propone una serie de moléculas con diseño de novo basado en estructuras privilegiadas que fueron evaluadas in silico con el programa Molegro Virtual",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2733219339",
+            "primaryField": "Pharmacology, Toxicology and Pharmaceutics"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2997902309",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2997902309",
+            "doi": null,
+            "title": "Canales de calcio y dolor: Investigación del mecanismo de acción de la pregabalina sobre la neurotransmisión",
+            "publicationDate": "2019-04-26",
+            "workType": "dissertation",
+            "authors": [
+              "Pablo Martínez San Segundo"
+            ],
+            "source": "Dipòsit Digital de la Universitat de Barcelona (Universitat de Barcelona)",
+            "abstract": "Los gabapentinoides son una familia de fármacos que se unen con gran afinidad a la subunidad α2δ-1 de los canales de calcio voltaje-dependientes (VGCCs). Fármacos de esta familia como la pregabalina o la gabapentina se utilizan como tratamientos de primera línea para aliviar el dolor neuropático en enfermedades como la fibromialgia, la neuropatía diabética o la neuralgia del trigémino. Sin embargo, su uso extensivo contrasta con el limitado conocimiento sobre las implicaciones funcionales que produce la interacción de los gabapentinoides con la subunidad α2δ-1 y cuáles son sus efectos sobre la neurotransmisión. Los resultados generados a lo largo de esta tesis ayudan a obtener una imagen más nítida sobre la capacidad de la pregabalina para modificar la neurotransmisión de forma aguda. Estudiando la población homogénea de sinapsis presentes en los cultivos autápticos de neuronas colinérgicas del ganglio cervical superior de rata (SCMs), demostramos que la interacción de la pregabalina y del ectodominio de la neurexina-1α con la subunidad α2δ-1 inhibe la liberación sincrónica de vesículas sinápticas controlada por los canales de calcio dependientes de voltaje de tipo N, de forma agud",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2997902309",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3200157674",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3200157674",
+            "doi": "https://doi.org/10.35376/10324/48688",
+            "title": "Desarrollo y validación de una escala predictora de riesgo de delirium en cirugía cardiaca: DELIPRECAS (DELIrium PREvention Cardiac Surgery)",
+            "publicationDate": "2021-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Olga de la Varga Martínez"
+            ],
+            "source": "UVaDOC UVaDOC University of Valladolid Documentary Repository (University of Valladolid)",
+            "abstract": "El delirium postoperatorio es una complicación grave que incrementa la morbimortalidad de los pacientes y la estancia y costes hospitalarios, cuya incidencia aumenta en los pacientes sometidos a cirugía cardíaca. El objetivo del estudio por tanto es desarrollar y validar un modelo preoperatorio de predicción del riesgo de delirium para pacientes sometidos a cirugía cardíaca. Se diseñó un estudio observacional prospectivo multicéntrico en seis unidades de cuidados críticos en España. Se registraron 689 pacientes sometidos a cirugía cardíaca de forma consecutiva, de 18 años o más. La variable principal de estudio fue el desarrollo de delirium postoperatorio, diagnosticado mediante el Método de Evaluación de la Confusión en Unidades de Cuidados Intensivos (CAM-ICU), durante la estancia en la unidad de cuidados críticos después de la cirugía cardíaca. Se desarrolló un modelo preoperatorio de predicción de riesgo de desarrollo de delirium postoperatorio con 345 pacientes consecutivos sometidos a cirugía cardíaca y fue validado con otros 344 pacientes. El 17,1% (n = 59) y el 16,9% (n = 58) de los pacientes desarrollaron delirium, respectivamente en los grupos de desarrollo y validación d",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.35376/10324/48688",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4383751769",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4383751769",
+            "doi": "https://doi.org/10.25009/eb.v13i33.2615",
+            "title": "Análisis in silico de los compuestos de Aloysia triphylla con potencial actividad ansiolítica y predicción de sus propiedades farmacocinéticas",
+            "publicationDate": "2022-10-13",
+            "workType": "article",
+            "authors": [
+              "Carlos Alberto Lobato-Tapia",
+              "Enrique Aguilar-Muñoz"
+            ],
+            "source": "eNeurobiología",
+            "abstract": "Los trastornos de ansiedad, caracterizados por una preocupación persistente, tienen una prevalencia a nivel mundial que oscila entre un 3.8 a un 25 %. Los tratamientos disponibles producen efectos adversos que, en ocasiones, limitan su continuidad en los pacientes. Una opción al uso de este tipo de tratamientos es el empleo de plantas medicinales con la capacidad de inducir estados de relajación y tranquilidad en quienes las usan, tal es el caso de Aloysia triphylla (cedrón o verbena de limón). El objetivo del presente trabajo es determinar, in silico, la actividad de los diferentes compuestos encontrados en A. triphylla y, evaluar el comportamiento farmacocinético de aquellos compuestos que resulten con mejores actividades con ayuda de la plataforma ADMET lab 2.0. Se realizó la búsqueda de los compuestos reportados en Google Scholar y Pubmed, una vez obtenido el listado, se introdujeron en la plataforma de PASS online para obtener sus actividades más probables. Se eligieron aquellas actividades relacionadas con la ansiedad y a esos compuestos se les evalúo su comportamiento farmacocinético en el servidor ADMET Lab 2.0. Los resultados muestran que, treinta y siete compuestos result",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.25009/eb.v13i33.2615",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2950763729",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2950763729",
+            "doi": null,
+            "title": "La inactivación de pim quinasas potencia la muerte celular mediada por el ligando de muerte trail en glioblastoma",
+            "publicationDate": "2019-04-12",
+            "workType": "dissertation",
+            "authors": [
+              "Santiago Serrano Sáenz"
+            ],
+            "source": "Institutional Repository of the University of Granada (University of Granada)",
+            "abstract": "El Glioblastoma multiforme (GBM) es un tipo de cáncer cerebral altamente agresivo producido por la proliferación descontrolada de las células astrocíticas. A pesar de ser el tumor cerebral primario más frecuente, las opciones terapéuticas son muy escasas, y el pronóstico que se plantea a los pacientes es muy pobre. El protocolo actual contra esta enfermedad consiste en eliminar la masa tumoral primaria con cirugía, seguida de un tratamiento combinado de radio- y quimioterapia con temozolomida. Sin embargo, la alta infiltración de células tumorales a través del tejido cerebral, unida a la gran resistencia que presentan las células de este tumor a la apoptosis inducida por la terapia estándar provocan la recaída del paciente a los pocos meses. De este modo, a pesar del gran esfuerzo que se está llevando a cabo en la investigación biomédica actual, los pacientes de GBM presentan una esperanza de vida de 14,6 meses. Ante este devastador escenario, urge la necesidad de encontrar nuevas terapias que planteen una esperanza curativa a estos pacientes. Uno de los proyectos de nuestro laboratorio estudia los mecanismos celulares y moleculares del GBM, con el fin de encontrar terapias de prec",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2950763729",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "crossref:10.24275/uami.8910jt72z",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.8910jt72z",
+            "title": "Mecanismos involucrados en el incremento de la permeabilidad de la barrera hematoencefálica después de la restricción crónica de sueño de movimientos oculares rápidos",
+            "publicationDate": "2021-08-19",
+            "workType": "dissertation",
+            "authors": [
+              "Gabriela Hurtado Alvarado"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.8910jt72z",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.x059c814k",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.x059c814k",
+            "title": "Efecto protector de nicotinamida sobre la integridad de la barrera hematoencefálica y el déficit cognitivo en ratas alimentadas con una dieta hipercalórica",
+            "publicationDate": "2026-05-21",
+            "workType": "dissertation",
+            "authors": [
+              "Armando Ramírez Cruz"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.x059c814k",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18597/rcog.807",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18597/rcog.807",
+            "title": "Permeabilidad de la barrera hematoencefálica al magnesio en preeclampsia",
+            "publicationDate": "1994-09-30",
+            "workType": "journal-article",
+            "authors": [
+              "Rodrigo Cifuentes",
+              "Ricardo Paredes",
+              "Agustín Conde",
+              "Roberto Romero"
+            ],
+            "source": "Revista Colombiana de Obstetricia y Ginecología",
+            "abstract": "Determinar si el magnesio cruza la barrera hematoencefálica en pacientes con preeclampsia.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18597/rcog.807",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.jm214q005",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.jm214q005",
+            "title": "Papel de la astroglía en la alteración de la barrera hematoencefálica durante la pérdida de sueño",
+            "publicationDate": "2026-05-21",
+            "workType": "dissertation",
+            "authors": [
+              "Jessica Janeth Avilez Avilez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.jm214q005",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.zp38wc685",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.zp38wc685",
+            "title": "Participación de mediadores inflamatorios en la alteración estructural y funcional de la barrera hematoencefálica inducida por la restricción de sueño",
+            "publicationDate": "2020-11-24",
+            "workType": "dissertation",
+            "authors": [
+              "Gabriela Hurtado Alvarado"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.zp38wc685",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "2b93d8718146102bb37e",
+    "slug": "evaluacion-in-silico-de-la-seguridad-y-farmacocinetica-de-la-bilina-deri",
+    "title": "Evaluación in silico de la seguridad y farmacocinética de la bilina derivada del petróleo",
+    "excerpt": "Un análisis mediante modelado computacional examina el perfil de toxicidad y la permeabilidad de la bilina, identificando bajos riesgos celulares pero señalando posibles efectos respiratorios y ambientales.",
+    "category": "biotecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-20T11:54:10.581Z",
+    "tags": [
+      "biotecnologia",
+      "pharmacology-toxicology-and-pharmaceutics",
+      "computational-drug-discovery-methods",
+      "animal-testing-and-alternatives",
+      "carcinogens-and-genotoxicity-assessment"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Metodología de evaluación predictiva",
+        "paragraphs": [
+          "La investigación emplea flujos de trabajo integrados de modelado computacional para realizar una evaluación exhaustiva de la seguridad preclínica de la bilina derivada del petróleo. Mediante el uso de plataformas in silico de vanguardia, específicamente los perfiles ProTox y Tox21, el estudio analiza la estructura química del compuesto para predecir toxicidades orgánicas en sistemas hepático, renal, cardíaco, neural y respiratorio. Este enfoque busca identificar eventos iniciadores moleculares y potenciales efectos adversos antes de fases experimentales."
+        ]
+      },
+      {
+        "heading": "Perfil de seguridad y respuesta celular",
+        "paragraphs": [
+          "Los resultados del modelado indican que la bilina presenta un riesgo bajo de citotoxicidad, mutagenicidad e inmunotoxicidad. El análisis revela que el compuesto no activa vías críticas de respuesta al estrés celular, tales como p53, nrf2/ARE, HSE, MMP o ATAD5. Asimismo, el perfil de disrupción endocrina muestra una inactividad completa frente a los receptores nucleares investigados, incluyendo AR, ER, PPAR-γ y aromatasa. Además, el análisis de redes confirma la ausencia de interacciones con objetivos metabólicos y del sistema nervioso central."
+        ]
+      },
+      {
+        "heading": "Farmacocinética y riesgos identificados",
+        "paragraphs": [
+          "En cuanto a la farmacocinética, el estudio reporta una alta probabilidad de permeabilidad de la barrera hematoencefálica, con un valor de 0.85. No obstante, el análisis identifica áreas de precaución que requieren atención: se detectó un riesgo limítrofe de toxicidad respiratoria con una probabilidad de 0.53 y una toxicidad ambiental moderada con una probabilidad de 0.64. Estos hallazgos delimitan el perfil de seguridad del compuesto, separando la baja reactividad celular de los posibles efectos sistémicos y ecológicos detectados por el modelo."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio concluye que la bilina posee un perfil de baja toxicidad celular, mutagénica y endocrina según los modelos in silico aplicados. Sin embargo, la alta permeabilidad de la barrera hematoencefálica y los riesgos detectados en toxicidad respiratoria y ecotoxicidad establecen límites importantes para su evaluación de seguridad integral."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Comprehensive multi-parametric in silico safety and pharmacokinetic assessment of bilin from petroleum",
+        "url": "https://doi.org/10.1051/bioconf/202627201018"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
