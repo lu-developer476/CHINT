@@ -1,6 +1,6 @@
 # Análisis de la plataforma TWTR1 para la validación de configuraciones VTOL
 
-> Propuesta editorial pendiente de aprobación humana. No está publicada.
+> Artículo publicado tras aprobación editorial manual.
 
 Evaluación de los datos de rendimiento del Tilt-Wing Test Rig Test 1 en el contexto de las limitaciones actuales de las herramientas de diseño para la Movilidad Aérea Avanzada.
 
