@@ -1,0 +1,467 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "8181df88ceccdc6a3ea5",
+  "createdAt": "2026-12-20T04:24:09.028Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "nasa-breaking",
+    "name": "NASA Breaking News",
+    "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data",
+    "publishedAt": "2026-12-19T03:21:02.000Z"
+  },
+  "researchBrief": {
+    "summary": "El documento presenta datos de rendimiento del Tilt-Wing Test Rig Test 1 (TWTR1), un banco de pruebas diseñado para abordar los desafíos en el desarrollo de aeronaves para el mercado de la Movilidad Aérea Avanzada (AAM). El texto destaca que las herramientas de diseño actuales carecen de una validación completa para aeronaves de despegue y aterrizaje vertical (VTOL) de configuración multi-rotor, específicamente en modelos de ala basculante (tilt-wing) y ala soplada (blown-wing). El objetivo principal parece ser la validación de estas configuraciones mediante el uso de la plataforma TWTR1.",
+    "research_questions": [
+      "¿En qué medida los datos del TWTR1 validan las herramientas de diseño actuales para configuraciones tilt-wing y blown-wing?",
+      "¿Cuáles son las deficiencias específicas de las herramientas de diseño existentes para aeronaves VTOL multi-rotor?",
+      "¿Cómo contribuye el banco de pruebas TWTR1 al desarrollo de la flota de aeronaves para el mercado de la Movilidad Aérea Avanzada?"
+    ],
+    "claims_to_verify": [
+      "Las herramientas de diseño existentes no están totalmente validadas para aeronaves VTOL multi-rotor.",
+      "Las configuraciones tilt-wing y blown-wing presentan desafíos de diseño particulares que requieren validación.",
+      "El TWTR1 proporciona datos de rendimiento relevantes para el mercado de la Movilidad Aérea Avanzada."
+    ],
+    "limitations": [
+      "El extracto no proporciona los datos de rendimiento específicos obtenidos en el Test 1.",
+      "No se detallan las métricas técnicas utilizadas para la validación.",
+      "Falta información sobre la metodología de comparación entre las herramientas de diseño y los resultados del banco de pruebas."
+    ],
+    "suggested_angle": "Evaluación de la capacidad del banco de pruebas TWTR1 para cerrar la brecha de validación en el diseño de aeronaves VTOL de ala basculante.",
+    "confidence": "medium"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-19T04:37:16.740Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "Las herramientas de diseño existentes no están totalmente validadas para aeronaves VTOL multi-rotor.",
+        "searchedAt": "2026-12-19T04:37:09.727Z",
+        "resultCount": 7,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 2
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7204511428",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7204511428",
+            "doi": null,
+            "title": "Diseño y simulación de una unidad de vuelo de ala fija para servicio de paquetería de hasta 1 Kg en zonas aisladas del Ecuador",
+            "publicationDate": "2026-08-01",
+            "workType": "dissertation",
+            "authors": [
+              "Oscar Lizandro Mora Ruiz"
+            ],
+            "source": "Universidad Politécnica Salesiana Repositorio Digital (Universidad Politécnica Salesiana)",
+            "abstract": "El presente proyecto se centra en la entrega de paquetería en zonas aisladas del Ecuador, mediante el uso de vehículos aéreos no tripulados (VANT), considerando distancias entre 30 – 50 km, en un país como Ecuador, en el que las condiciones geográficas y sobre todo una baja densidad atmosférica resultan un desafío en la ingeniería del VANT. Bajo estas condiciones iniciales se selecciona el tipo adecuado para la entrega de paquetería y posteriormente se diseña el VANT con una eficiencia que permita su viabilidad en este tipo de aplicaciones, considerando aspectos aerodinámicos y estructurales más adecuados para su cometido. Para cumplir con el objetivo inicialmente se analizan los diferentes tipos de VANT: multirrotores, de ala rotativa y de ala fija, para determinar el óptimo para este proyecto, en términos de eficiencia, autonomía, velocidad de desplazamiento y la carga útil; con estos criterios el más adecuado es el VANT de ala fija. A continuación, se calcula el número de Reynolds en los diferentes regímenes de vuelo que tendrá el VANT, en las velocidades crucero entre 50 y 80 km/h (13.9 y 22.2 m/s) y la carga límite (limit load) de diseño (peso VANT + Peso carga) con una densid",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7204511428",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3096849865",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3096849865",
+            "doi": null,
+            "title": "Arquitectura para el transporte de mercancías mediante UAS",
+            "publicationDate": "2020-07-14",
+            "workType": "dissertation",
+            "authors": [
+              "Pau Duran Garcia"
+            ],
+            "source": "UPCommons institutional repository (Universitat Politècnica de Catalunya)",
+            "abstract": "This document proposes and theoretically develops an UAS network for goods delivery applications. Likewise, it dentifies its main organizational and technology difficulties, suggests possible solutions and determine the aspects that deserve particular attention from the competent authorities and the future researchers. The network presented has been specially designed to respond the needs of potential users which have been identified as companies b2c with a last-mile delivery in urban areas and companies b2b with a JIT storage strategy. This project also contemplates the current and future legislation to find necessary modifications and setting the network to legality. In this field solutions have been proposed based on sectorized STS and automatic flight plan validations. Moreover, this document reviews the required UAV’s characteristics to perform a goods delivery operation. Specifically, it assess the different implications of the employable power sources, presents the necessary protocols and control systems, and establish the optimum vehicle's frame according to each service and task. Besides, different VLL structures have also been proposed depending on the region where the ne",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W3096849865",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "crossref:10.4995/thesis/10251/86215",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/thesis/10251/86215",
+            "title": "Estudio y evaluación de las actuales herramientas de promoción y divulgación para el diseño.",
+            "publicationDate": "2017-09-01",
+            "workType": "dissertation",
+            "authors": [
+              "José Miguel Abarca Fernández"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4995/thesis/10251/86215",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31899/pgy12.1053",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31899/pgy12.1053",
+            "title": "Diseño de un Programa Centrado en las Niñas: Un juego de herramientas para desarrollar, fortalecer y expandir programas para niñas adolescentes",
+            "publicationDate": "2011",
+            "workType": "report",
+            "authors": [
+              "Karen Austrian",
+              "Dennitah Ghati"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31899/pgy12.1053",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uama.6341.2024.10.18",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uama.6341.2024.10.18",
+            "title": "Memoria e imaginación: Herramientas para el diseño para la transición",
+            "publicationDate": "2024-12",
+            "workType": "book-chapter",
+            "authors": [
+              "María Fernanda Romero Amaro"
+            ],
+            "source": "De los métodos y las maneras 10",
+            "abstract": "Design goes beyond aesthetics and functionality; currently, design trends seek to provide systematic solutions to current societal problems. By integrating memory and imagination, solutions are created that evoke positive emotional responses, thus addressing society’s challenges more effectively. Collaboration in design, combining individual memories that transform into historical memory and collective aspirations that seek the common good, results in contextualized and precise solutions. The relationship between memory and society is profound; culture influences how we remember and vice versa. This is essential when addressing issues of memory and its impact on society. Thus, if the design for transition is approached from memory and imagination, it can offer solutions that emotionally connect on both individual and collective levels. An example of this approach is the water crisis in cities, a topic I address in my research. Through emotions, historical memory, and imagination of sustainable futures, the aim is to solve this challenge from the design for transition perspective. From this approach, a paradigm shift is sought by transforming the perception of water resources; this ",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.24275/uama.6341.2024.10.18",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4272/84-9745-098-1.ch6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4272/84-9745-098-1.ch6",
+            "title": "Diseño del contenido. Estructura y narracion. Formatos y generos para la informacion",
+            "publicationDate": "2011-01-19",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Las herramientas tecnologicas de la nueva informacion periodistica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4272/84-9745-098-1.ch6",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18682/cdc.vi288.13186",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18682/cdc.vi288.13186",
+            "title": "Desde los cuidados para todas las personas: herramientas y experiencias didácticas para un diseño con perspectiva de género",
+            "publicationDate": "2026-01-29",
+            "workType": "journal-article",
+            "authors": [
+              "Citlalli Judith Rivera Domínguez",
+              "Edrei Ibarra Martínez"
+            ],
+            "source": "Cuadernos del Centro de Estudios de Diseño y Comunicación",
+            "abstract": "El diseño, en todas sus manifestaciones, refleja y reproduce las estructuras socioculturales que lo enmarcan; de tal forma que en sociedades capitalistas y patriarcales los objetos, imágenes, espacios y ciudades perpetúan las normas y los comportamientos arraigados.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18682/cdc.vi288.13186",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Las configuraciones tilt-wing y blown-wing presentan desafíos de diseño particulares que requieren validación.",
+        "searchedAt": "2026-12-19T04:37:10.795Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.37618/paradigma.1011-2251.2023.p351-373.id1388",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.37618/paradigma.1011-2251.2023.p351-373.id1388",
+            "title": "De las configuraciones semióticas a las configuraciones epistémicas de una tarea de dibujo geométrico: lo que se espera y lo que se implementa",
+            "publicationDate": "2023-05-31",
+            "workType": "journal-article",
+            "authors": [
+              "Elvira Garci Mora",
+              "Francisco Javier Díez Palomar"
+            ],
+            "source": "PARADIGMA",
+            "abstract": "El uso del constructo configuración epistémica permite reflexionar sobre los objetos matemáticos movilizados en una tarea y ayuda en la identificación de conflictos cognitivos y semióticos. Lo anterior es posible al reconocer términos verbales, simbólicos y gráficos (lenguaje matemático), ejercicios y ejemplos (situaciones-problema), las definiciones, los procedimientos, las proposiciones y los argumentos utilizados en un episodio dentro del aula . El profesor en activo es consciente de las variaciones que sufre una tarea al momento de su implementación en el aula. En una implementación exitosa, los alumnos reaccionen más o menos según lo diseñado. Al utilizar herramientas de análisis didáctico, como la configuración epistémica, el profesor observa que en un episodio de clase exitoso se presentan los seis objetos primarios según se tenía previsto al momento del diseño. Cuando la implementación de la tarea no muestra las evidencias de aprendizaje previstas, el profesor puede identificar las variaciones en los objetos primarios previstos al contrastar la configuración epistémica hipotética o esperada con la configuración epistémica real o de la implementación. El objetivo de esta com",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.37618/paradigma.1011-2251.2023.p351-373.id1388",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.21142/tl.2022.2674",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.21142/tl.2022.2674",
+            "title": "Desafíos en los padres con hijos que presentan altas capacidades",
+            "publicationDate": "2023-01-03",
+            "workType": "dissertation",
+            "authors": [
+              "Claudia Ivonne Moreno Santa Cruz"
+            ],
+            "source": null,
+            "abstract": "El presente estudio indaga en los desafíos que han presentado los padres de hijos con altas capacidades en cuatro dimensiones: emocional, personalidad, social y académico. Por ello, se optó por realizar un estudio de corte cualitativo con diseño fenomenológico. En tanto, para la recopilación de información se empleó la guía de entrevista en profundidad de elaboración propia con una muestra de 11 padres de familia. El análisis se realizó por medio del programa ATLAS.ti, que categorizó los desafíos principales de acuerdo con un marco teórico referencial. Con ello se obtuvo que, en el área emocional, lo más complicado de manejar ha sido la tolerancia a la frustración; en el área social, algunas formas de interactuar con sus pares; en el área de personalidad, ciertas características de personalidad, como la autoexigencia, el perfeccionismo y las demandas por aprender más, y en el área académica, la desinformación y su repercusión en el alumno.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.21142/tl.2022.2674",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14264/b8e846c",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14264/b8e846c",
+            "title": "Characterisation of Wing Joint Aerodynamics in Tilt Wing Unmanned Aerial Vehicles using Numerical Methods",
+            "publicationDate": "2022-06-09",
+            "workType": "dissertation",
+            "authors": [
+              "Matthew Lockhart"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14264/b8e846c",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.33349/2024.112.5606",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.33349/2024.112.5606",
+            "title": "Adaptarse a las necesidades que presentan las obras dentro de su entorno",
+            "publicationDate": "2024-04-30",
+            "workType": "journal-article",
+            "authors": [
+              "José Mª Espinar"
+            ],
+            "source": "revista PH",
+            "abstract": "Cuando se plantea la necesidad de intervenir una obra dentro de un entorno sacro, como puede ser una Hermandad hay que tener en cuenta muchos factores. Dándole gran importancia a las necesidades que presenta la obra. Es esencial tener en cuenta todos los valores de la obra y en base a ello, adaptarse al entorno y las costumbres que la rodean a la hora de establecer las pautas a seguir para su intervención. Es importante escuchar y entender el punto de vista de los titulares de la obra, así como se debe comprender también la postura del profesional en la materia, estableciendo así un vínculo de confianza entre ambas partes.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.33349/2024.112.5606",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2514/6.2022-1024",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2514/6.2022-1024",
+            "title": "Selection of Propeller-Wing Configuration for Blown Wing Aircraft",
+            "publicationDate": "2022-01-03",
+            "workType": "proceedings-article",
+            "authors": [
+              "George N. Hawkswell",
+              "Rob Miller",
+              "Graham Pullan"
+            ],
+            "source": "AIAA SCITECH 2022 Forum",
+            "abstract": "",
+            "citedByCount": 5,
+            "url": "https://doi.org/10.2514/6.2022-1024",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El TWTR1 proporciona datos de rendimiento relevantes para el mercado de la Movilidad Aérea Avanzada.",
+        "searchedAt": "2026-12-19T04:37:11.826Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.11144/javeriana.cc24.avac",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.11144/javeriana.cc24.avac",
+            "title": "¿Son relevantes los cambios voluntarios de auditores para el mercado brasileño? Un análisis basado en el rendimiento y el volumen de negociación de acciones",
+            "publicationDate": "2023-04-18",
+            "workType": "journal-article",
+            "authors": [
+              "Adolfo Henrique Coutinho e Silva",
+              "Moacir Sancovschi",
+              "Anderson Monteiro de Andrade"
+            ],
+            "source": "Cuadernos de Contabilidad",
+            "abstract": "Este artigo explora a reação do mercado e dos investidores ao anúncio de mudanças de voluntárias de auditores (MVAs) de companhias abertas brasileiras entre 2012 e 2019. Para isso, foi aplicado o método de estudo de eventos sobre retorno e volume de negociação de ações, diante de uma amostra de 80 MVAs realizadas por 66 empresas. A amostra principal também foi segregada em subamostras de acordo com o porte da auditoria e a opinião emitida pelo auditor substituído. Os resultados indicam que, em geral, não há reação do mercado nem dos investidores ao anúncio das MVAs. Além disso, identificamos que muitas empresas brasileiras não divulgaram os motivos das MVAs ou deram motivos genéricos. Esse achado é importante porque mostra que ambientes institucionais que possuem mudanças obrigatórias de auditor em períodos curtos, como do Brasil, podem reduzir o efeito surpresa da divulgação das MVAs. Este fato, somado à opacidade dos motivos de mudança do auditor, consequentemente minimizaria a relevância das MVAs para o mercado.",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.11144/javeriana.cc24.avac",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvr0qs0t.28",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvr0qs0t.28",
+            "title": "De la reproducción de la palabra, el sonido y la imagen y de los instrumentos que permiten archivar y conocer datos relevantes para el proceso",
+            "publicationDate": "2018-12-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La LEC práctica en fichas",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctvr0qs0t.28",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.17811/ruo_datasets.86773",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.17811/ruo_datasets.86773",
+            "title": "Datos de: Eficacia de un juego serio digital para la mejora de la comprensión lectora y el rendimiento académico",
+            "publicationDate": "2026-12-03",
+            "workType": "dataset",
+            "authors": [
+              "Susana Sánchez Castro"
+            ],
+            "source": "Datasets",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.17811/ruo_datasets.86773",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.20522971.27",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.20522971.27",
+            "title": "De la reproducción de la palabra, el sonido y la imagen y de los instrumentos que permiten archivar y conocer datos relevantes para el proceso",
+            "publicationDate": "2024-03-22",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La LEC práctica en fichas",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.20522971.27",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5821/dissertation-2117-94084",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5821/dissertation-2117-94084",
+            "title": "La relevancia del valor de los datos contables en el mercado de valores español : un estudio empírico para el período 1986-2003",
+            "publicationDate": "2023-10-02",
+            "workType": "dissertation",
+            "authors": [
+              "Fina Alemany"
+            ],
+            "source": null,
+            "abstract": "La línea de investigación basada en la relevancia del valor de los datos contables respecto al precio de mercado de los títulos, ha recibido mucha atención en la literatura contable sobre la investigación en contabilidad basada en el mercado. Beaver (2002) afirma que los estudios sobre la relevancia del valor es la mayor línea de investigación empírica de los últimos diez años. Estos estudios examinan la asociación entre el precio de los títulos y un conjunto de datos contables. Un dato se considera relevante si está significativamente asociado a la variable a explicar y por tanto, tiene capacidad en reflejar la información relevante. Un dato es relevante si tiene capacidad de influir en las decisiones de los inversores. El objetivo principal de esta tesis es contrastar si la información contable que se publica influye en el mercado de capitales y si esta asociación ha experimentado cambios a lo largo del período de estudio. Se analiza en qué medida las variables contables básicas: el resultado neto y el valor contable tienen capacidad de influir y explicar los precios de mercado de los títulos, y comprobar si los datos contables han perdido relevancia en la formación del precio du",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5821/dissertation-2117-94084",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "8181df88ceccdc6a3ea5",
+    "slug": "analisis-de-la-plataforma-twtr1-para-la-validacion-de-configuraciones-vt",
+    "title": "Análisis de la plataforma TWTR1 para la validación de configuraciones VTOL",
+    "excerpt": "Evaluación de los datos de rendimiento del Tilt-Wing Test Rig Test 1 en el contexto de las limitaciones actuales de las herramientas de diseño para la Movilidad Aérea Avanzada.",
+    "category": "futuro",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-20T04:24:45.399Z",
+    "tags": [
+      "futuro",
+      "ciencia",
+      "tecnologia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Desafíos en el diseño de la Movilidad Aérea Avanzada",
+        "paragraphs": [
+          "El desarrollo de flotas de aeronaves destinadas al mercado de la Movilidad Aérea Avanzada (AAM) presenta retos técnicos significativos. Según el informe, uno de los obstáculos principales radica en que las herramientas de diseño existentes no cuentan con una validación completa para aeronaves de despegue y aterrizaje vertical (VTOL) que utilicen sistemas multi-rotor. Esta carencia de validación técnica dificulta la precisión en el modelado de nuevas arquitecturas de vuelo."
+        ]
+      },
+      {
+        "heading": "Enfoque en configuraciones tilt-wing y blown-wing",
+        "paragraphs": [
+          "La investigación se centra específicamente en la insuficiencia de datos para configuraciones de ala basculante (tilt-wing) y ala soplada (blown-wing). El uso de la plataforma Tilt-Wing Test Rig Test 1 (TWTR1) surge como una respuesta para proporcionar datos de rendimiento que permitan cerrar la brecha de conocimiento actual. El objetivo es utilizar este banco de pruebas para obtener información empírica que las herramientas de diseño actuales no pueden garantizar por sí solas."
+        ]
+      },
+      {
+        "heading": "Alcance y limitaciones de la plataforma TWTR1",
+        "paragraphs": [
+          "El documento identifica que la problemática técnica reside en la falta de validación de modelos para configuraciones multi-rotor específicas. Aunque la plataforma TWTR1 se presenta como una herramienta para abordar estos desafíos, el texto se limita a señalar la necesidad de estos datos de rendimiento. No se detallan resultados experimentales concluyentes en este extracto, sino que se establece la premisa de la necesidad de validación para el sector AAM."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El análisis concluye que existe una brecha crítica en la validación de herramientas de diseño para aeronaves VTOL de configuración multi-rotor. La plataforma TWTR1 se propone como un medio para obtener datos de rendimiento en modelos de ala basculante y soplada, aunque el documento actual se enfoca en la identificación del problema técnico más que en la presentación de resultados finales."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+        "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
