@@ -1,6 +1,6 @@
 # Análisis morfológico de un caracol fósil preservado en ámbar de 99 millones de años
 
-> Propuesta editorial pendiente de aprobación humana. No está publicada.
+> Artículo publicado tras aprobación editorial manual.
 
 El hallazgo de un espécimen con estructuras de flecos distintivas y una compuerta cónica inédita plantea nuevas interrogantes sobre su morfología evolutiva.
 
