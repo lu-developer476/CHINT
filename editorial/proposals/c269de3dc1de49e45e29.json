@@ -1,0 +1,516 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "c269de3dc1de49e45e29",
+  "createdAt": "2026-12-21T14:45:19.360Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-neuro",
+    "name": "arXiv — Neuroscience",
+    "url": "https://arxiv.org/abs/2612.29490",
+    "publishedAt": "2026-12-21T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio investiga la prevalencia de las oscilaciones cerebrales rítmicas en registros de EEG de larga duración (días o semanas). Utilizando una métrica denominada 'circulance', los autores buscan posicionar las series temporales en un espectro continuo entre la periodicidad y la aleatoriedad. El objetivo es evaluar la relevancia de la dinámica cerebral oscilatoria frente a la no oscilatoria, la cual podría representar la mayor parte de los registros de EEG. La investigación analiza la frecuencia con la que ocurren dinámicas periódicas o cuasiperiódicas en diferentes sitios cerebrales durante periodos extendidos.",
+    "research_questions": [
+      "¿Con qué frecuencia ocurren las dinámicas cerebrales periódicas o cuasiperiódicas en diferentes sitios cerebrales durante periodos prolongados?",
+      "¿Cuál es la relevancia de la dinámica cerebral no oscilatoria en comparación con la oscilatoria en registros de EEG de larga duración?",
+      "¿Cómo puede la métrica 'circulance' posicionar las series temporales de EEG en un espectro entre la periodicidad y la aleatoriedad?"
+    ],
+    "claims_to_verify": [
+      "La dinámica cerebral no oscilatoria podría constituir la mayor parte de los registros de EEG.",
+      "La métrica 'circulance' permite posicionar de forma sensible y robusta las series temporales en un espectro de periodicidad a aleatoriedad.",
+      "Las características espaciales y temporales de las oscilaciones están vinculadas a condiciones fisiológicas y patofisiológicas."
+    ],
+    "limitations": [
+      "El extracto no proporciona los resultados específicos de la investigación tras la aplicación de la métrica.",
+      "No se detallan los sitios cerebrales específicos analizados ni la muestra de sujetos.",
+      "El texto se corta antes de describir las conclusiones de la investigación de múltiples días."
+    ],
+    "suggested_angle": "Reevaluación de la importancia de las oscilaciones rítmicas frente a la dinámica no oscilatoria en registros de EEG de larga duración mediante la métrica circulance.",
+    "confidence": "medium"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-21T14:43:29.581Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "La dinámica cerebral no oscilatoria podría constituir la mayor parte de los registros de EEG.",
+        "searchedAt": "2026-12-21T14:43:14.445Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4396906196",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4396906196",
+            "doi": "https://doi.org/10.52611/11447/8744",
+            "title": "La experiencia de atender las señales del cuerpo: Bases neurofisiológicas de la relación entre la atención interoceptiva y el reconocimiento emocional.",
+            "publicationDate": "2024-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Pizarro Cordero, Claudia Constanza"
+            ],
+            "source": null,
+            "abstract": "Internal body processes give rise to signals that are perceived and integrated by the brain, generating an instantaneous monitoring of the internal body state in a process called interoception, differentiated from attention to external signals (exteroception). The overall objective of the present study was to characterize at the physiological and behavioral level the relationship between interoceptive attention and emotional recognition. Behavioral analyses of the first experiment indicate that the presentation of emotional stimuli did not have an enhancing effect on performance in interoceptive recognition tasks. Although interoceptive processes are related to emotional processes, the relevant dynamic is one of attentional compensation. In this sense, based on this idea the behavioral results of the second experiment suggest that the differences in performance on emotional recognition tasks according to attentional focus were specific to the emotional recognition task on faces. Whereas the EEG data distinguished between interoceptive and exteroceptive attentional processes, particularly during the early phase (P100) only for the emotional face recognition tasks. The group without ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.52611/11447/8744",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2174161216",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2174161216",
+            "doi": "https://doi.org/10.1016/j.pse.2015.08.002",
+            "title": "Neurociencia y Educación: ¿podemos ir de la investigación básica a su aplicación? Un posible marco de referencia desde la investigación en dislexia",
+            "publicationDate": "2015-11-17",
+            "workType": "article",
+            "authors": [
+              "Usha Goswami"
+            ],
+            "source": "Psicología Educativa",
+            "abstract": "Neuroscience has the potential to transform education because it provides novel methods for understanding human learning and cognitive development. It therefore offers deeper understanding of causal mechanisms in learning and an empirical approach to evaluating the efficacy of different pedagogies. However, this will be a long-term enterprise and there will be few immediate pay-offs. Here I set out one possible framework for linking basic research in neuroscience to pedagogical questions in education. I suggest that the developing field of educational neuroscience must first study how sensory systems build cognitive systems over developmental time. I focus on one cognitive system, language, the efficient functioning of which is critical for reading acquisition. Small initial differences in sensory function, for example auditory function, have the potential to cause large differences in linguistic performance over the learning trajectory. The tools offered by neuroscience can enable better understanding of the causal developmental mechanisms linking audition, phonological development and literacy development, in fine-grained detail. Following this basic research, neuroscience can th",
+            "citedByCount": 35,
+            "url": "https://doi.org/10.1016/j.pse.2015.08.002",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7163678120",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7163678120",
+            "doi": "https://doi.org/10.5281/zenodo.20549808",
+            "title": "El colapso informacional de la conciencia",
+            "publicationDate": "2026-06-05",
+            "workType": "preprint",
+            "authors": [
+              "Cesar Arturo Del Angel Alvino"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "Este ensayo propone y desarrolla la hipótesis de que la conciencia emerge como colapso informacional dentro de un campo neural autoorganizado: una transición de fase en la que la actividad distribuida del sistema nervioso converge en un estado global coherente, irreducible y auto-referencial. Se articula el argumento en cuatro ejes complementarios. Primero, las bases neurobiológicas que anclan la hipótesis en datos empíricos: correlatos neurales, oscilaciones gamma, conectividad tálamo-cortical y el Índice de Complejidad Perturbacional (PCI). Segundo, el mapa de teorías formales ---IIT, GNWT, principio de energía libre, teorías de orden superior--- con sus predicciones específicas y tensiones mutuas. Tercero, una sección técnica que evalúa con rigor la correspondencia matemática entre redes neuronales de anchura infinita, procesos gaussianos y campos cuánticos libres: se sostiene que dicha correspondencia es un isomorfismo formal legítimo y analíticamente fértil, sin que ello implique que el cerebro sea un sistema cuántico. Cuarto, la reformulación del colapso informacional en términos de sistemas complejos clásicos, la emergencia de la identidad como cierre auto-referencial y la j",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.20549808",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7240677514",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7240677514",
+            "doi": null,
+            "title": "Caracterización de las alteraciones del lenguaje y de los mecanismos neurales subyacentes a lo largo del continuo de la enfermedad de Huntington",
+            "publicationDate": "2026-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Arnau Puig Davi"
+            ],
+            "source": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+            "abstract": "La malaltia de Huntington és una malaltia neurodegenerativa hereditària causada per l'expansió CAG en el gen HTT. Tot i que clàssicament s'ha caracteritzat pels seus símptomes motors, la seva expressió clínica inclou alteracions cognitives, conductuals i psiquiàtriques que poden aparèixer anys abans del diagnòstic motor. A més, tot i tenir una causa monogènica, la malaltia presenta un curs clínic marcadament heterogeni, amb diferències rellevants entre individus pel que fa a l'edat d'inici, la progressió i el perfil d'afectació cognitiva. En aquest context, el llenguatge constitueix una funció especialment rellevant, ja que integra processos motors, fonològics, lèxics, semàntics, sintàctics, mnèsics i executius, i depèn de la interacció entre circuits corticoestriatals i xarxes corticals distribuïdes. Per això, el seu estudi pot oferir una finestra sensible per caracteritzar l'heterogeneïtat cognitiva de la malaltia i aproximar-se als mecanismes neurals que la sustenten. L'objectiu general d'aquesta tesi va ser caracteritzar les alteracions del llenguatge en la malaltia de Huntington al llarg del continu presimptomàtic-simptomàtic, estudiar-ne els mecanismes neurals estructurals i ",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7240677514",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1504367786",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1504367786",
+            "doi": null,
+            "title": "Complejidad cerebral y patología psiquiátrica: un análisis normativo",
+            "publicationDate": "2012-10-03",
+            "workType": "dissertation",
+            "authors": [
+              "Anahí María Serra González"
+            ],
+            "source": "Library Open Repository (Universidad Complutense Madrid)",
+            "abstract": "En la actualidad se ha demostrado que los métodos de análisis no lineal pueden ofrecer información relevante acerca de la dinámica cortical registrada en las señales de electroencefalografía (EEG) y magnetoencefalografía (MEG) (Jeong, Kim, & Han, 1998). Entre estos métodos se encuentra la medida de complejidad algorítmica propuesta por Abraham Lempel y Jacob Ziv introducida en 1976, que relaciona el número de distintos patrones en una determinada secuencia y su frecuencia de ocurrencia (Lempel & Ziv, 1976). La complejidad c(n) refleja el orden que se mantiene en la secuencia. Una reducción en el valor de esta medida indica un aumento en el orden. Está métrica, es sensible a los cambios que se producen en la actividad cerebral a lo largo del tiempo (Gusev et al., 1999) y ha demostrado utilidad en la exploración de la complejidad de la actividad electromagnética del cerebro. La investigación en neurociencia, ha dirigido su interés en registrar y analizar la actividad del cerebro, ya sea en estado basal, como en respuesta ante determinadas tareas cognitivas. En general las investigaciones con MEG han confirmado los hallazgos encontrados previamente gracias a la literatura EEG: la acti",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W1504367786",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "crossref:10.18800/9786124146329.044",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18800/9786124146329.044",
+            "title": "¿Podría decirse : Los ríos profundos, los sujetos, las literaturas, la novela?",
+            "publicationDate": "2013",
+            "workType": "book-chapter",
+            "authors": [
+              "Mauricio Zabalgoitia"
+            ],
+            "source": "Arguedas: la dinámica de los encuentros culturales",
+            "abstract": "Los ríos profundos lleva a cabo un acto de descentramiento, un acto bien conocido, mas no del todo aprehendido, y que las literaturas peruana y latinoamericana habrían ya instrumentalizado. Revisitar, entonces, dicha novela, puede esbozar el principio de otro acto, el de una repetición, reproducción del sujeto arguediano y su muy particular principio de descolonización, ahí donde habría que seguir cuestionando: ¿cómo es que tras más de un siglo de literatura sobre los indígenas, acerca de la variedad y la diferencia étnica y racial y del giro de la llamada literatura culta hacia un afán de representación, de inclusión, el indígena no ha podido aún liberarse, hablar, ser escuchado o ejercer una instancia de poder y enunciación? Y, en otro extremo, ¿cómo es que las literaturas peruana y latinoamericana, a pesar de violentas irrupciones, como la de Los ríos profundos, aún se establecen como los vehículos esenciales, universalizantes, para su administración, su dominio, su representación y su exclusión?",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18800/9786124146329.044",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.62659/cf0904903",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.62659/cf0904903",
+            "title": "La percepción ciudadana sobre el funcionamiento de los registros civiles",
+            "publicationDate": "2010",
+            "workType": "book-part",
+            "authors": [
+              "Raquel Blázquez Martín"
+            ],
+            "source": "Registro Civil y su dinámica actual",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.62659/cf0904903",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5354/0365-7779.1850.1973",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5354/0365-7779.1850.1973",
+            "title": "Memoria sobre las causas de la falta de solidez que se nota en la mayor parte de los edificios que se construyen en el país",
+            "publicationDate": "2010-08-31",
+            "workType": "journal-article",
+            "authors": [
+              "José Gandarillas"
+            ],
+            "source": "Anales de la Universidad de Chile",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5354/0365-7779.1850.1973",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15425/2017.140",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15425/2017.140",
+            "title": "Análisis de las situaciones problemáticas. Una mirada a la parte dinámica de la jurisdicción",
+            "publicationDate": "2018-04-14",
+            "workType": "book-chapter",
+            "authors": [
+              "Luis guillermo Acero Gallego"
+            ],
+            "source": "Puesta en Práctica del Código General del Proceso",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.15425/2017.140",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.55467/reder.v4i2.56",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.55467/reder.v4i2.56",
+            "title": "La Prevención, Fase cero en la Gestión del Riesgo: ¿Se podría haber evitado parte de los daños del COVID19 con prevención?",
+            "publicationDate": "2020-07-24",
+            "workType": "journal-article",
+            "authors": [
+              "Montserrat Ferrer Julià"
+            ],
+            "source": "Revista de Estudios Latinoamericanos sobre Reducción del Riesgo de Desastres REDER",
+            "abstract": "¿Se imaginan la magnitud del terremoto o inundación que tendría que acontecer en España para que el número de víctimas mortales superase las más de 25.000 que lleva esta pandemia del Covid-19? Pero un terremoto es un fenómeno natural impredecible en el tiempo. Sin embargo, este desconocimiento en el cuándo, no impide conocer dónde van a suceder los fenómenos de este tipo. De ahí que un gran número de estudios de amenazas naturales tengan como resultado una cartografía en la que se señalan aquellas zonas del territorio que tienen una mayor probabilidad de sufrir un evento que pueda causar daños, de mayor o menor magnitud.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.55467/reder.v4i2.56",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La métrica 'circulance' permite posicionar de forma sensible y robusta las series temporales en un espectro de periodicidad a aleatoriedad.",
+        "searchedAt": "2026-12-21T14:43:18.833Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.31819/9783968691442-006",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31819/9783968691442-006",
+            "title": "3. La métrica y la música en las academias",
+            "publicationDate": "2021-12-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Las academias en el teatro áureo",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31819/9783968691442-006",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64285/ensayosbcra18.y1981.596",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64285/ensayosbcra18.y1981.596",
+            "title": "Evolución de las tasas de interés en la Argentina, un análisis de series temporales",
+            "publicationDate": "1981-06-01",
+            "workType": "journal-article",
+            "authors": [
+              "Tomás Baliño"
+            ],
+            "source": "Ensayos Económicos",
+            "abstract": "A partir de junio de 1977 las regulaciones existentes para el mercado financiero argentino fueron modificadas sustancialmente. Se pasó de un esquema de depósitos centralizados, semejante en muchos aspectos a un sistema de encaje legal del 100%, a un sistema de encaje fraccionario. Además, se liberalizaron otras regulaciones, como el régimen de apertura de sucursales y entidades financieras. Dentro de este programa se decidió también liberar las tasas de interés que las distintas entidades financieras pueden cobrar y pagar a sus clientes. Estas reformas plantean situaciones nuevas que la autoridad monetaria debe analizar, en particular acerca del comportamiento de las tasas de interés. En un trabajo anterior se presentaron dos modelos alternativos que procuraban identificar los principales determinantes de las tasas de interés a nivel mensual. El presente trabajo trata de analizar el comportamiento de las tasas de interés semanales sobre depósitos a 30 días y la tasa de corte pagada con Letras de Tesorería a 28 días, desde la reforma hasta setiembre de 1980, y la relación entre las tasas de interés y la cantidad de dinero, definida para el caso como la base monetaria ajustada. Clasi",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.64285/ensayosbcra18.y1981.596",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.46608/conceptos.vi12.760",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.46608/conceptos.vi12.760",
+            "title": "Metamorfosis y cambios de forma en la España del Siglo de Oro. Un locus revelador de las tensiones de la Temprana Modernidad",
+            "publicationDate": "2025-12-20",
+            "workType": "journal-article",
+            "authors": [
+              "Christine OROBITG"
+            ],
+            "source": "Conceφtos",
+            "abstract": "En la Temprana Edad Moderna, el tema de la metamorfosis, heredado de la cultura clásica grecolatina, aparece en numerosos textos de ficción en prosa o en verso, así como en numerosas producciones de las artes plásticas. En la cultura popular, la metamorfosis nunca perdió su vitalidad y aparece en numerosos relatos de la tradición oral. Sin embargo, al mismo tiempo que fascina y suscita innumerables manifestaciones artísticas y literarias, tanto cultas como populares, la metamorfosis se ve tajantemente refutada por el dogma cristiano que reafirma, con gran regularidad, que es imposible cambiar de forma. Analizaremos entonces la metamorfosis como espacio en que se manifiestan una serie de tensiones, características de la Temprana Edad Moderna. También analizaremos qué nos dicen estos discursos sobre la metamorfosis acerca de lo que es la forma: ¿cómo la conciben? ¿en qué medida, al disertar sobre la metamorfosis, estos discursos elaboran al mismo tiempo una reflexión sobre las formas?",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.46608/conceptos.vi12.760",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv253f6sp.5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv253f6sp.5",
+            "title": "LAS TASAS DE ENCARCELAMIENTO EN ESPAÑA (1971-2020) Y SUS CAUSAS",
+            "publicationDate": "2021-08-24",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La evolución del encarcelamiento en España (1971-2020)",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv253f6sp.5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv253f6sp.7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv253f6sp.7",
+            "title": "ANÁLISIS EMPÍRICO SOBRE LAS CAUSALES DE LAS TASAS DE ENCARCELAMIENTO MEDIANTE MODELOS ARD Y ARIMAX",
+            "publicationDate": "2021-08-24",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La evolución del encarcelamiento en España (1971-2020)",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv253f6sp.7",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Las características espaciales y temporales de las oscilaciones están vinculadas a condiciones fisiológicas y patofisiológicas.",
+        "searchedAt": "2026-12-21T14:43:23.783Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.55104/rjl_00238",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.55104/rjl_00238",
+            "title": "La lista abierta (numerus apertus) de condiciones de trabajo susceptibles de modificación sustancial (artículo 41.1 ET): no están todas las que son ni son todas las que están.",
+            "publicationDate": "2021-05-16",
+            "workType": "journal-article",
+            "authors": [
+              "María Areta Martinez"
+            ],
+            "source": "Revista de Jurisprudencia Laboral",
+            "abstract": "El artículo 41.1 del ET conforma un numerus apertus (lista abierta) de condiciones de trabajo susceptibles de modificación sustancial; conviene señalar que no están todas las que son ni son todas las que están. L'article 41 du texte refondu de la Loi espagnole sur le Statut des Travailleurs (ET) prévoit un numerus apertus des conditions de travail, dont la modification par l'employeur est considérée substantielle. Il est important de souligner que ni toutes celles qui s'y trouvent le sont ni toutes celles qui le sont s'y trouvent.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.55104/rjl_00238",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18567/sebbmrev_225.202506.dc3",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18567/sebbmrev_225.202506.dc3",
+            "title": "Cómo las plantas protegen su actividad fotosintética frente a las condiciones adversas: estrategias moleculares y fisiológicas",
+            "publicationDate": "2025-06-13",
+            "workType": "report",
+            "authors": [
+              "Antonio Jesús Serrato"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18567/sebbmrev_225.202506.dc3",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4995/thesis/10251/67272",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/thesis/10251/67272",
+            "title": "Modelos predictivos de las características prestacionales de hormigones fabricados en condiciones industriales",
+            "publicationDate": "2016-07-07",
+            "workType": "dissertation",
+            "authors": [
+              "Ferrán Navarro Ferrer"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4995/thesis/10251/67272",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4000/books.ifea.3402",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4000/books.ifea.3402",
+            "title": "Capítulo V. Distribuciones espaciales y temporales de las piedras grabadas",
+            "publicationDate": "1999",
+            "workType": "book-chapter",
+            "authors": [
+              "Jean Guffroy (†)"
+            ],
+            "source": "El arte rupestre del antiguo Perú",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4000/books.ifea.3402",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.3989/estgeogr.201719",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3989/estgeogr.201719",
+            "title": "Variaciones espaciales y temporales de las condiciones bioclimáticas en la España peninsular (1951-2010)",
+            "publicationDate": "2017-12-30",
+            "workType": "journal-article",
+            "authors": [
+              "M. L. López",
+              "D. Peña-Angulo",
+              "R. Marco",
+              "M. S. López",
+              "J. C. González-Hidalgo"
+            ],
+            "source": "Estudios Geográficos",
+            "abstract": "Hemos analizado los cambios de las condiciones bioclimáticas de la España peninsular en las décadas más recientes mediante la clasificación Worldwide Bioclimatic Classification System. La comparación entre las treintenas 1951-1980 y 1981-2010 ha permitido identificar cambios en los niveles más bajos de la clasificación (Continentalidad, y régimen térmico y ombrotérmico), no observándose grandes variaciones espaciales en la distribución de los niveles elevados (Macrobioclimas, Bioclimas/Variantes), pero sí en el nivel de Piso Bioclimático (Termotipos y Ombrotipos). Los resultados sugieren que los cambios ocurridos en las condiciones bioclimáticas han afectado con preferencia a la mitad norte peninsular, y no han sido tan intensos ni extensos como cabría pensar de anteriores estudios.",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.3989/estgeogr.201719",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "c269de3dc1de49e45e29",
+    "slug": "analisis-de-la-prevalencia-de-oscilaciones-ritmicas-en-dinamicas-de-eeg",
+    "title": "Análisis de la prevalencia de oscilaciones rítmicas en dinámicas de EEG de larga duración",
+    "excerpt": "Un estudio propone evaluar la relevancia de la dinámica cerebral no oscilatoria mediante la métrica 'circulance' en registros de electroencefalografía extendidos.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-21T14:46:20.799Z",
+    "tags": [
+      "tecnologia",
+      "biotecnologia",
+      "ciencia",
+      "humanidad"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Contexto de la dinámica cerebral en EEG",
+        "paragraphs": [
+          "Históricamente, el estudio de las oscilaciones cerebrales mediante electroencefalografía se ha centrado en características espaciales y temporales vinculadas a condiciones fisiológicas y patológicas. Tradicionalmente, los registros de EEG han sido de corta duración, abarcando desde segundos hasta minutos, o se han obtenido mediante experimentos de perturbación como actividades evocadas. Sin embargo, la disponibilidad de sistemas de adquisición modernos permite ahora realizar registros continuos que se prolongan durante días o incluso semanas, lo que plantea un cambio en el enfoque de la investigación hacia las dinámicas no oscilatorias."
+        ]
+      },
+      {
+        "heading": "Metodología y la métrica circulance",
+        "paragraphs": [
+          "El trabajo busca aportar al debate sobre la relevancia de las dinámicas oscilatorias frente a las no oscilatorias, sugiriendo que estas últimas podrían constituir la mayor parte de los registros de EEG actuales. Para investigar la frecuencia de las dinámicas periódicas o cuasiperiódicas en distintos sitios cerebrales durante periodos extendidos, los autores emplean una métrica denominada 'circulance'. Esta herramienta se describe como un método sensible y robusto diseñado para posicionar las series temporales a lo largo de un espectro continuo que transita desde la periodicidad absoluta hasta la aleatoriedad total."
+        ]
+      },
+      {
+        "heading": "Alcance y objetivos de la investigación",
+        "paragraphs": [
+          "El objetivo central es determinar con qué frecuencia ocurren las oscilaciones rítmicas en el cerebro cuando se analizan datos de larga duración. El estudio intenta clarificar si el enfoque tradicional en las oscilaciones es suficiente para representar la complejidad de la actividad cerebral capturada por la tecnología contemporánea. Al analizar la transición entre orden y caos mediante la métrica propuesta, el estudio pretende cuantificar la presencia de patrones rítmicos en el contexto de una señal de EEG que, en su mayor parte, podría no presentar un comportamiento oscilatorio definido."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio plantea una transición necesaria en el análisis de EEG hacia la comprensión de las dinámicas no oscilatorias mediante el uso de la métrica 'circulance'. Aunque se propone un método para mapear la periodicidad frente a la aleatoriedad, la investigación se limita a investigar la frecuencia de estos eventos en registros de larga duración, sin establecer aún una conclusión definitiva sobre la proporción exacta de la actividad no oscilatoria en el cerebro."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Prevalence of rhythmic brain oscillations in EEG dynamics",
+        "url": "https://arxiv.org/abs/2612.29490"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
