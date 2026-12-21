@@ -1,0 +1,810 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "36f7c24e162972d4d799",
+  "createdAt": "2026-12-21T04:55:08.289Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "openalex-field-https://openalex.org/fields/34",
+    "name": "OpenAlex — Veterinary",
+    "url": "https://doi.org/10.3389/fvets.2026.1978615",
+    "publishedAt": "2026-12-18T00:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio comparó la administración intranasal (IN) frente a la intramuscular (IM) de medetomidina y vatinoxan en conejas New Zealand White para evaluar efectos sedantes y fisiológicos. Los resultados indican que ambas vías producen sedación clínicamente observable. Sin embargo, la sedación máxima fue significativamente menor tras la administración IN en comparación con la IM (mediana 7 frente a 8; p = 0.031). No se detectaron diferencias estadísticamente significativas entre las rutas en cuanto al tiempo para alcanzar la sedación máxima, el área bajo la curva de la puntuación de sedación o las variables fisiológicas (frecuencia cardíaca, respiratoria, saturación de oxígeno y presión arterial).",
+    "research_questions": [
+      "¿Existen diferencias en la intensidad de la sedación máxima entre la administración intranasal e intramuscular de medetomidina-vatinoxan en conejos?",
+      "¿Cómo afecta la vía de administración (IN vs. IM) a los parámetros fisiológicos como la frecuencia cardíaca y la presión arterial en este modelo?",
+      "¿Es la administración intranasal una alternativa eficaz para la sedación en conejos en comparación con la vía intramuscular?"
+    ],
+    "claims_to_verify": [
+      "La administración intranasal produce una puntuación de sedación máxima significativamente menor que la intramuscular.",
+      "No hay diferencias estadísticamente significativas en las variables fisiológicas entre la administración IN e IM.",
+      "Ambas vías de administración logran una sedación clínicamente observable.",
+      "La saturación de oxígeno periférico descendió por debajo del 90% en cuatro sesiones de tratamiento (dos IN y dos IM)."
+    ],
+    "limitations": [
+      "Tamaño de muestra pequeño (diez conejas adultas).",
+      "Estudio limitado exclusivamente a conejas New Zealand White.",
+      "No se reportan diferencias en el tiempo para alcanzar la sedación máxima, lo que requiere análisis de la cinética completa.",
+      "La muestra de eventos de hipoxia (saturación <90%) es limitada (4 sesiones)."
+    ],
+    "suggested_angle": "Comparativa de la eficacia sedante y seguridad fisiológica entre la vía intranasal e intramuscular de medetomidina-vatinoxan en conejos.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-20T11:52:45.781Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "La administración intranasal produce una puntuación de sedación máxima significativamente menor que la intramuscular.",
+        "searchedAt": "2026-12-20T11:52:36.417Z",
+        "resultCount": 11,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 1
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4235206866",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4235206866",
+            "doi": "https://doi.org/10.17579/sepd2021p035s",
+            "title": "CARACTERÍSTICAS DE LA ADMINISTRACIÓN DE MEDICACIÓN EN UNA MUESTRA DE PACIENTES ADICTOS",
+            "publicationDate": "2021-01-01",
+            "workType": "conference-paper",
+            "authors": [],
+            "source": "LIBRO COMUNICACIONES",
+            "abstract": "DESCRIPCIÓN DE OBJETIVOS: Durante el ingreso en la Unidad de desintoxicación del Complejo Asistencial de Salamanca la medicación se administra sin que el paciente conozca los fármacos administrados para realizar la desintoxicación de las distintas drogas. El objetivo de este estudio es evaluar el grado de satisfacción de los pacientes respecto a este método empleado con la finalidad de facilitar el proceso de desintoxicación. MÉTODOS Y MATERIALES: La muestra está compuesta por 80 pacientes a los que se les aplica una encuesta formada por 6 preguntas de respuesta SI/NO y una última pregunta de respuesta libre sobre los medicamentos que creen haber tomado. RESULTADOS Y CONCLUSIONES: El desconocimiento por parte de los pacientes de los fármacos administrados para la desintoxicación facilita el cumplimiento del tratamiento y las posibilidades de éxito en el proceso de desintoxicación. Los pacientes valoran positivamente este método que contribuye al mejor cumplimiento terapéutico y a una mayor adherencia al tratamiento. Al ser preguntados, los pacientes reconocen la eficacia de este método y se muestran de acuerdo con su utilización.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.17579/sepd2021p035s",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7135263139",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7135263139",
+            "doi": null,
+            "title": "Sedación y Analgesia en la Unidad de Cuidados Intensivos Neonatales: Revisión Actualizada de Prácticas y Protocolos",
+            "publicationDate": "2024-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Carolina María García Rojas"
+            ],
+            "source": "Investigative News in Education (Universidad de Costa Rica)",
+            "abstract": "Esta revisión sistemática se centra en las prácticas y protocolos actuales para la sedación y analgesia en cuidados intensivos neonatales. Destaca los importantes desafíos que existen en el manejo del dolor y la angustia, y explora diversas herramientas de evaluación, que incluyen métodos fisiológicos, conductuales y neurofisiológicos avanzados. Se subraya la necesidad de un enfoque multimodal que integre diferentes indicadores para lograr una evaluación precisa del dolor. Además, la revisión examina intervenciones no farmacológicas, como el contacto piel a piel, la contención y la administración de sacarosa, así como diversos enfoques farmacológicos, que abarcan opioides, acetaminofén, benzodiazepinas y anestesia regional. Se evalúa la efectividad de estas intervenciones y sus posibles efectos secundarios, prestando especial atención al impacto de la sedación prolongada y al riesgo de complicaciones neuroconductuales. El principal objetivo de esta revisión es sintetizar la literatura médica existente y proponer un conjunto básico de recomendaciones para el manejo clínico, así como algoritmos que se adapten a diferentes escenarios. De este modo, se busca establecer un manejo protoc",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7135263139",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W177466029",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W177466029",
+            "doi": null,
+            "title": "Estudio de la farmacocinética de la buprenorfina tras la administración intravenosa y transdérmica. Determinación de la eficacia analgésica de la buprenorfina administrada subcutánea y transdérmicamente en perras ovariohisterectomizadas",
+            "publicationDate": "2008-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Xavier Moll"
+            ],
+            "source": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+            "abstract": "La Buprenorfina, opioide semisintético agonista parcial de los receptores mu y antagonista de los receptores kappa, es un analgésico habitualmente empleado en medicina veterinaria. Pocos estudios han evaluado la farmacocinética y la farmacodinamia de la buprenorfina en sus diferentes presentaciones. En este estudio se pretende valorar, en primer lugar, la farmacocinética de esta tras la administración de un bolo intravenoso (fase 1); en segundo lugar, las concentraciones plasmáticas tras su administración transdérmica durante 108 horas (fase 2); y en tercer lugar, la eficacia analgésica de la buprenorfina administrada subcutánea y transdérmicamente en perras sometidas a una ovariohisterectomía (fase 3). En la fase 1 se emplearon 6 Beagles machos de 3-4 años de edad con unos pesos entre 12-15 Kg. Tras la administración de un bolo intravenoso de 20 μg/kg se observó que la buprenorfina sigue una cinética tricompartimental, caracterizada por una fase inicial dónde se produce una rápida distribución hacia tejidos vascularizados, una fase segunda mediada por los procesos de eliminación del fármaco y una fase tercera dónde se refleja la lenta asociación/disociación de la buprenorfina en s",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W177466029",
+            "primaryField": "Veterinary"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2945257031",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2945257031",
+            "doi": "https://doi.org/10.18002/10612/10746",
+            "title": "Manejo de la fobia y ansiedad dental mediante la utilización de la sedación consciente inhalatoria en la clínica dental = Management of patients with dental anxiety and phobia using inhalation sedation in the dental surgery",
+            "publicationDate": "2018-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Clara Jacobo Orea"
+            ],
+            "source": "Buleria (Universidad de León)",
+            "abstract": "Pese al constante progreso de las Ciencias de la Salud en general y de la salud bucodental en particular, un porcentaje importante de pacientes presentan un miedo extremo ante el tratamiento odontológico y el profesional que lo lleva a cabo. Es importante conocer las causas, la incidencia y la prevalencia de este problema que lleva a descuidar la salud bucal a las personas que lo padecen. El profesional de la salud bucodental es consciente del problema y aplica diversas técnicas psicológicas para disminuir la ansiedad del paciente ante el tratamiento dental, pero no siempre es suficiente, pudiendo afectar negativamente al equipo odontológico. Una herramienta que puede ser muy eficaz para disminuir la fobia del paciente al tratamiento odontológico es la sedación consciente inhalatoria con óxido nitroso. En el presente estudio se pretende: 1. Poner de manifiesto la prevalencia de la fobia al tratamiento dental en la población general. 2. Demostrar la eficacia de la sedación consciente inhalatoria en un grupo de pacientes con patología odontológica de tratamiento quirúrgico. 3. Comparar dos formas de aplicación de los gases utilizados en la sedación consciente. Un 3-7% de la población",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18002/10612/10746",
+            "primaryField": "Dentistry"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4386946735",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4386946735",
+            "doi": "https://doi.org/10.14482/sun.39.02.619.510",
+            "title": "Dolor en recién nacidos:Una revisión de la literatura",
+            "publicationDate": "2023-09-22",
+            "workType": "article",
+            "authors": [
+              "Natalia Santamaria Castiblanco",
+              "Daniela Polo Rivas",
+              "María Belén Tovar"
+            ],
+            "source": "Salud Uninorte",
+            "abstract": "El dolor es definido como una experiencia sensitiva y emocional desagradable ocasionada por una lesión tisular real o potencial. En los recién nacidos, esta interpretación del dolor es subjetiva debido a la inmadurez de todos sus sistemas, lo cual determina una disminución en la capacidad de controlar y expresar el dolor. Adicionalmente, tienen la capacidad de desarrollar respuestas frente al dolor que pueden generar efectos adversos a largo plazo si es tratado de manera insuficiente, lo cual puede conllevar a un aumento de la morbimortalidad, alteraciones en el comportamiento y en el desarrollo neurológico. Por lo anterior, se han desarrollado diferentes escalas que evalúan el dolor en esta población con base en sus características fisiológicas, autonómicas y conductuales. Será importante así, realizar un manejo de forma dirigida, tanto farmacológico como no farmacológico según las condiciones del niño, que eviten las complicaciones previamente descritas. En el presente artículo, se realiza una revisión bibliográfica sobre la fisiología del dolor, las escalas de medición y las recomendaciones de manejo disponibles en la literatura.",
+            "citedByCount": 5,
+            "url": "https://doi.org/10.14482/sun.39.02.619.510",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "crossref:10.3989/cyv.2014.v53.i5.1303",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3989/cyv.2014.v53.i5.1303",
+            "title": "Hidrofugante que menor variación cromática produce en la cerámica porosa cara vista",
+            "publicationDate": "2014-10-31",
+            "workType": "journal-article",
+            "authors": [
+              "J. A. Coronado Martín",
+              "A. García Santos"
+            ],
+            "source": "Boletín de la Sociedad Española de Cerámica y Vidrio",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3989/cyv.2014.v53.i5.1303",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24965/da.vi200.4759",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24965/da.vi200.4759",
+            "title": "Los estudios sobre la Administración Pública: la necesidad de construir una disciplina que sea la base formativa de una clase directiva profesionalizada",
+            "publicationDate": "1984-06-01",
+            "workType": "journal-article",
+            "authors": [
+              "Alejandro Nieto García"
+            ],
+            "source": "Documentación Administrativa",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.24965/da.vi200.4759",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.36151/rcap.4.5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36151/rcap.4.5",
+            "title": "Cuestiones prácticas en la tramitación de la contratación menor",
+            "publicationDate": "2025-01-09",
+            "workType": "journal-article",
+            "authors": [
+              "María Teresa Peiró García-Machiñena"
+            ],
+            "source": "Revista Canaria de Administración Pública",
+            "abstract": "Se pretende ofrecer unas pautas para una aplicación correcta de la contratación menor, ajustada a la normativa de aplicación, actualmente recogida en la LCSP y basándose en informes de las diferentes juntas consultivas.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.36151/rcap.4.5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.mp4pxw9k7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.mp4pxw9k7",
+            "title": "Lo que una granja en Cataluña nos enseñó sobre el origen de la vida",
+            "publicationDate": "2021-04-28",
+            "workType": "posted-content",
+            "authors": [
+              "César Menor-Salván"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.mp4pxw9k7",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35429/p.2019.1.1.6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35429/p.2019.1.1.6",
+            "title": "Análisis de la necesidad de una plataforma que ayude en la enseñanza de la administración de proyectos integradores",
+            "publicationDate": "2019-01-31",
+            "workType": "book-chapter",
+            "authors": [
+              "Susy MERCADO-AVILÉS",
+              "Ricardo SOTO-MORALES"
+            ],
+            "source": "Proceedings Ingenieria TI",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35429/p.2019.1.1.6",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:42052786",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31083/rn50865",
+            "title": "[Comunicaciones LXI Reunión Anual de la SENFC Granada, 29 a 31 de Octubre de 2025].",
+            "publicationDate": "2026-04-01",
+            "workType": null,
+            "authors": [],
+            "source": "Revista de neurologia",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31083/rn50865",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      },
+      {
+        "claim": "No hay diferencias estadísticamente significativas en las variables fisiológicas entre la administración IN e IM.",
+        "searchedAt": "2026-12-20T11:52:41.555Z",
+        "resultCount": 15,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 5
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2124468542",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2124468542",
+            "doi": "https://doi.org/10.1080/02109395.1989.10821126",
+            "title": "El lugar de las diferencias individuales en la psicología científica",
+            "publicationDate": "1989-01-01",
+            "workType": "article",
+            "authors": [
+              "Hans Jurgen Eysenck"
+            ],
+            "source": "Studies in Psychology Estudios de Psicología",
+            "abstract": "Una de las pretensiones de este informe consiste en volver a colocar los aspectos biológicos en el sitio que les corresponde en el marco conceptual de lo que entendemos por naturaleza humana, resaltar su importancia y sugerir el tipo de metodologías que serán precisas para asignar a los factores tanto biológicos como sociales el puesto que les corresponde en la explicación de la conducta humana. Se da a entender que ninguna teoría de las diferencias individuales es viable si no está íntimamente vinculada a la concepción bio-social de la conducta humana, cuya motivación viene propiciada tanto por factores biológicos como sociales y culturales, y que muestran que las diferencias respecto a los demás de una especie, en términos de rasgos y aptitudes, están determinados genéticamente y socialmente. A manera de ejemplo, para ilustrar la hipótesis de partida se ha elegido el tema de las diferencias de sexo y genero.",
+            "citedByCount": 15,
+            "url": "https://doi.org/10.1080/02109395.1989.10821126",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7137475916",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7137475916",
+            "doi": null,
+            "title": "La investigación en Administración",
+            "publicationDate": "2021-07-15",
+            "workType": "article",
+            "authors": [
+              "Elkin Fabriany Pineda-Henao",
+              "Carlos Tello-Castrillón",
+              "Jorge Alberto Rivera Godoy",
+              "Andrea Roa Correa",
+              "Carolina Sarasty Crespo",
+              "Ana Cristina Galvis Galvis",
+              "Isabel Cristina Quintero Sepúlveda",
+              "María Pérez de Paz"
+            ],
+            "source": "Directory of Open access Books (OAPEN Foundation)",
+            "abstract": "Comúnmente se considera que la administración es una disciplina eminentemente práctica. Sin embargo, a nivel epistemológico es posible identificar que la administración es una disciplina científica que tiene tres objetos de estudio y puede agrupar tres tipos diferentes de investigación: la investigación básica, la investigación aplicada y la investigación humanística. En ese orden de ideas, este libro presenta algunas investigaciones que se pueden clasificar dentro de estas tendencias y que son elaboradas por investigadores de distintas universidades, con distintas posturas ideológicas y de variadas disciplinas. Se presentan discusiones epistemológicas sobre la investigación en administración, educación y análisis financiero, discusiones prácticas y teóricas acerca de la responsabilidad social y los objetivos de desarrollo sostenible, liderazgo y tecnología. Lo anterior demuestra que en la Administración no es posible ubicar un solo tipo de investigación y que esta amalgama de posturas y objetos de análisis complejizan su estudio lo que le hace traspasar las fronteras de una sola disciplina.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7137475916",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2123213817",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2123213817",
+            "doi": null,
+            "title": "Emociones en la vejez: diferencias asociadas a la edad",
+            "publicationDate": "2014-10-08",
+            "workType": "dissertation",
+            "authors": [
+              "Diana León Aguilera"
+            ],
+            "source": "Biblos-e Archivo (Universidad Autónoma de Madrid)",
+            "abstract": "Tesis doctoral inédita leída en la Universidad Autónoma de Madrid, Facultad de Psicología, Departamento de Psicología Biológica y de la Salud. Fecha de lectura: 10 de abril de 2014",
+            "citedByCount": 13,
+            "url": "https://openalex.org/W2123213817",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1542255893",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1542255893",
+            "doi": null,
+            "title": "Valoración de la movilidad dentaria fisiológica en el perro mediante la técnica Periotest",
+            "publicationDate": "2004-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Pilar Pérez‐Lloret"
+            ],
+            "source": "Library Open Repository (Universidad Complutense Madrid)",
+            "abstract": "Se estudiaron 102 animales adultos de la especie canina, hembras y machos, de edades comprendidas entre 1.5-8 años, libres de enfermedad periodontal, dividiéndolos en 3 grupos según su peso: A de 0-10 kg, B de 10-25 kg, C > 25 kg. Se procedió a la valoración de la movilidad dentaria bajo anestesia general y con la técnica Periotest en los dientes sanos de los animales problema. Mediante la valoración estadística de los resultados obtenidos con la técnica Periotest, se concluye que: El rango de movilidad dentaria obtenido con el método Periotest, va desde (-0.8) a (+2.5) VPT; el grupo dental de mayor movilidad de la boca del perro es el de los incisivos; los 4os premolares superiores y los 1eros molares inferiores o también llamadas muelas carniceras, son las piezas que menor movilidad fisiológica tienen. Dentro de estos grupos dentarios y con independencia del grupo experimental al que pertenezcan, los dientes que más se mueven son los incisivos centrales 301 y 401. Los que menos, los premolares superiores 108 y 208. En general los dientes maxilares se mueven menos que los mandibulares siendo esta afirmación estadísticamente válida para los tres grupos, en el caso de los incisivos.",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W1542255893",
+            "primaryField": "Veterinary"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1525471222",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1525471222",
+            "doi": null,
+            "title": "Relación entre el clima organizacional y la satisfacción del cliente en una empresa de servicios telefónicos",
+            "publicationDate": "2010-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Oswaldo Clemente Pelaes León"
+            ],
+            "source": "Cybertesis (National University of San Marcos)",
+            "abstract": "El propósito de este estudio fue determinar el grado de relación entre el clima organizacional y la satisfacción del cliente. Con este fin se aplico una escala de Clima Organizacional a un grupo de 200 empleados de la empresa Telefónica del Perú y un Cuestionario de Satisfacción a sus respectivos clientes. La Hipótesis Principal señalaba que existía relación entre el Clima Organizacional y la Satisfacción del Cliente en el sentido que al mejorar el Clima Organizacional se incrementa la Satisfacción del Cliente. La principal conclusión comprobó que hay relación entre las dos variables, es decir, el clima organizacional se relaciona con la satisfacción del cliente. A nivel de las hipótesis específicas se comprobó que las Relaciones Interpersonales, el Estilo de Dirección, el Sentido de Pertenencia, la Retribución, la Estabilidad, la Claridad y Coherencia de la Dirección y los Valores Colectivos se relacionaban significativamente con la satisfacción del cliente en la empresa Telefónica del Perú. No se encontró relación entre la Distribución de Recursos y la satisfacción del cliente en la empresa Telefónica del Perú. Palabras Claves: Clima Organizacional; Satisfacción del Cliente; Aten",
+            "citedByCount": 198,
+            "url": "https://openalex.org/W1525471222",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "crossref:10.58493/ecca.2026.4.2.01",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.58493/ecca.2026.4.2.01",
+            "title": "Formación y desempeño laboral: Un análisis de las percepciones y las diferencias significativas entre los grupos de empleados.",
+            "publicationDate": "2026-06-30",
+            "workType": "journal-article",
+            "authors": [
+              "Juan José Maldonado Miranda"
+            ],
+            "source": "Espacio Científico de Contabilidad y Administración",
+            "abstract": "La capacitación laboral se ha consolidado como un elemento estratégico para el fortalecimiento del capital humano y la mejora del desempeño dentro de las organizaciones, particularmente en entornos caracterizados por cambios constantes y mayores niveles de competitividad. A pesar de que múltiples estudios han señalado su contribución al incremento de la productividad, la eficiencia operativa y la satisfacción laboral, la efectividad de los programas de formación puede variar en función de factores individuales, organizacionales y contextuales que influyen en la forma en que los empleados perciben y aplican los conocimientos adquiridos. En este contexto, el objetivo del presente estudio es analizar el impacto de la capacitación en el desempeño laboral a partir de las percepciones de los empleados, considerando tres dimensiones principales: productividad, eficiencia y satisfacción en el trabajo. La investigación adopta un enfoque empírico de carácter descriptivo y comparativo, basado en la aplicación de encuestas y entrevistas a empleados que han participado en distintos procesos de capacitación. Asimismo, se realiza un análisis comparativo entre diferentes grupos de trabajadores con",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.58493/ecca.2026.4.2.01",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.51481/amc.v52i6.319",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.51481/amc.v52i6.319",
+            "title": "¿Hay diferencias significativas entre tratamientos? Segunda parte",
+            "publicationDate": "2009-05-11",
+            "workType": "journal-article",
+            "authors": [
+              "Jorge Camacho Sandoval"
+            ],
+            "source": "Acta Médica Costarricense",
+            "abstract": "En la nota estadística anterior (AMC, 49 (2): 81 - 82), se abordaron dos formas de decidir si la diferencia observada entre el promedio de una población estimado mediante una muestra y un valor de referencia, era estadísticamente significativa, o si por el contrario, obedecía al azar…….",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.51481/amc.v52i6.319",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.51481/amc.v52i6.301",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.51481/amc.v52i6.301",
+            "title": "¿Hay diferencias significativas entre tratamientos? Primera parte",
+            "publicationDate": "2009-05-08",
+            "workType": "journal-article",
+            "authors": [
+              "Jorge Camacho Sandoval"
+            ],
+            "source": "Acta Médica Costarricense",
+            "abstract": "Los investigadores en ciencias de la salud se hacen preguntas como: ¿Se deben las diferencias entre muestras al efecto de los tratamientos?, ¿se deben las diferencias al criterio de clasificación de los grupos, por ejemplo al sexo, grupo edad o etnia?, o simplemente, ¿se deben las diferencias a que las muestras están compuestas por individuos distintos?, dicho de otra manera, ¿se deben las diferencias al azar o son estadísticamente significativas?",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.51481/amc.v52i6.301",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.48193/revistamexicanadeurologa.v77i2.12",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.48193/revistamexicanadeurologa.v77i2.12",
+            "title": "Prostatectomía radical, radioterapia y vigilancia activa sin diferencias estadísticamente significativas en los resultados de mortalidad de pacientes con cáncer de próstata localizado",
+            "publicationDate": "2017-02-14",
+            "workType": "journal-article",
+            "authors": [
+              "Abraham Orozco Martínez"
+            ],
+            "source": "Revista Mexicana de Urología",
+            "abstract": "El cáncer de próstata es uno de los principales problemas de salud pública en la población adulta y la neoplasia más frecuente en hombres mayores de 40 años de edad. La Agencia Internacional de Investigación del Cáncer (GLOBOCAN) señala que la incidencia más alta se registra en Austria y América del Norte (111.6 y 97.2 casos por cada 100,000 hombres, respec tivamente) y la más baja en los países asiáticos (4.5 a 10.5 casos por 100,000 hombres). En África del Sur y el Caribe las tasas de mortalidad son más altas en poblaciones afrodescendientes (19 a 24 muertes por cada 100,000 hombres).",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.48193/revistamexicanadeurologa.v77i2.12",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.48193/rmu.v77i2.12",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.48193/rmu.v77i2.12",
+            "title": "Prostatectomía radical, radioterapia y vigilancia activa sin diferencias estadísticamente significativas en los resultados de mortalidad de pacientes con cáncer de próstata localizado",
+            "publicationDate": "2017-02-14",
+            "workType": "journal-article",
+            "authors": [
+              "Abraham Orozco Martínez"
+            ],
+            "source": "Revista Mexicana de Urología",
+            "abstract": "El cáncer de próstata es uno de los principales problemas de salud pública en la población adulta y la neoplasia más frecuente en hombres mayores de 40 años de edad. La Agencia Internacional de Investigación del Cáncer (GLOBOCAN) señala que la incidencia más alta se registra en Austria y América del Norte (111.6 y 97.2 casos por cada 100,000 hombres, respec tivamente) y la más baja en los países asiáticos (4.5 a 10.5 casos por 100,000 hombres). En África del Sur y el Caribe las tasas de mortalidad son más altas en poblaciones afrodescendientes (19 a 24 muertes por cada 100,000 hombres).",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.48193/rmu.v77i2.12",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:38648647",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24875/acm.m24000095",
+            "title": "Clinical practice guidelines for diagnostic and treatment of the chronic heart failure.",
+            "publicationDate": "2024-01-01",
+            "workType": null,
+            "authors": [
+              "Pavía-López AA",
+              "Magaña-Serrano JA",
+              "Cigarroa-López JA",
+              "Chávez-Mendoza A",
+              "Mayorga-Butrón JL",
+              "Araiza-Garaygordobil D",
+              "Ivey-Miranda JB",
+              "Méndez-Machado GF"
+            ],
+            "source": "Archivos de cardiologia de Mexico",
+            "abstract": "Chronic heart failure continues to be one of the main causes of impairment in the functioning and quality of life of people who suffer from it, as well as one of the main causes of mortality in our country and around the world. Mexico has a high prevalence of risk factors for developing heart failure, such as high blood pressure, diabetes, and obesity, which makes it essential to have an evidence-based document that provides recommendations to health professionals involved in the diagnosis and treatment of these patients. This document establishes the clinical practice guide (CPG) prepared at the initiative of the Mexican Society of Cardiology (SMC) in collaboration with the Iberic American Agency for the Development and Evaluation of Health Technologies, with the purpose of establishing recommendations based on the best available evidence and agreed upon by an interdisciplinary group of experts. This document complies with international quality standards, such as those described by the US Institute of Medicine (IOM), the National Institute of Clinical Excellence (NICE), the Intercollegiate Network for Scottish Guideline Development (SIGN) and the Guidelines International Network (",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.24875/acm.m24000095",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:33410315",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3324/haematol.2020.s3",
+            "title": "LXII Congreso Nacional de la SEHH, XXXVI Congreso Nacional de la SETH Virtual, 26-30 de octubre, 2020.",
+            "publicationDate": "2020-10-23",
+            "workType": null,
+            "authors": [
+              "The Authors"
+            ],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3324/haematol.2020.s3",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC6187869",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LX Congreso Nacional de la Sociedad Española de Hematología y Hemoterapia Granada, España, 11-13 de octubre, 2018",
+            "publicationDate": "2018-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC6187869",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC6592539",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LIX Congreso Nacional de la Sociedad Española de Hematología y Hemoterapia : Málaga, España, 26–28 de octubre, 2017",
+            "publicationDate": "2017-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC6592539",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC5080843",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LVIII Congreso Nacional de la Sociedad Española de Hematología y Hemoterapia, Santiago de Compostela, Spain, 20–22 de octubre, 2016",
+            "publicationDate": "2016-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC5080843",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      },
+      {
+        "claim": "Ambas vías de administración logran una sedación clínicamente observable.",
+        "searchedAt": "2026-12-20T11:52:43.540Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7135702513",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7135702513",
+            "doi": null,
+            "title": "YapeChequéate, una solución para elevar el uso de tamizajes preventivos de cáncer de estómago en la población masculina afiliada al Seguro Integral de Salud del departamento de Lima",
+            "publicationDate": "2025-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Indira Antonela Ccorimanya Fernández",
+              "Juliette Marie Del Valle Rojas",
+              "Maritza Abigail Rosales Román"
+            ],
+            "source": "Communities in DSpace (Pontifical Catholic University of Peru)",
+            "abstract": "En el Perú, el cáncer de estómago constituye una de las principales causas de morbilidad y mortalidad en la población masculina. Esta situación se relaciona con el bajo nivel de tamizajes preventivos realizados por los hombres, a pesar del papel fundamental que estos cumplen en la detección oportuna de la enfermedad. En este contexto, la presente investigación tuvo como objetivo identificar las principales causas que explican la baja participación de los hombres en los tamizajes preventivos de cáncer de estómago. Entre las causas identificadas destacan: el \"Bajo conocimiento sobre el acceso a los servicios de salud en el tamizaje” y el “Rol del autocuidado en las masculinidades”. A partir de este análisis, se planteó el desafío de innovación orientado a enfrentar el problema público identificado: ¿Cómo podemos ampliar el conocimiento y la percepción de los hombres sobre la disponibilidad y los beneficios de los servicios de tamizaje para la detección oportuna del cáncer de estómago? En este sentido, la solución propuesta para abordar este desafío fue YapeChequéate, una iniciativa que consiste en incorporar una opción dentro de la plataforma digital de Yape, con el objetivo de facil",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7135702513",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4383743870",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4383743870",
+            "doi": "https://doi.org/10.58995/lb.redlic.13",
+            "title": "Investigación contemporánea desde una visión multidisciplinar. Libro 2. Odontología",
+            "publicationDate": "2023-07-04",
+            "workType": "book",
+            "authors": [
+              "Cristian Danilo Urgiles Urgiles",
+              "Ángel Aurelio Morocho Macas",
+              "Daniela San Martín Andrade",
+              "Marcela Verónica Jiménez Alemán",
+              "Cruz Esquivel Ana Libia Cruz Esquivel",
+              "John Patricio Romero Andrade",
+              "Geanella Anael Samaniego-Rivera",
+              "Jhandry Alexander Pérez Guamán"
+            ],
+            "source": null,
+            "abstract": "En las últimas décadas, la odontología, una disciplina médica especializada y centrada en la salud bucal, ha experimentado un progreso significativo. La integración de tecnología de vanguardia y la evolución de técnicas y enfoques clínicos novedosos han revolucionado la odontología moderna, ofreciendo a las pacientes opciones de tratamiento más eficientes, precisas y estéticamente agradables. En este contexto, el presente libro realiza un análisis exhaustivo de los avances y tendencias más importantes en el campo de la odontología mediante una exploración meticulosa de la literatura científica y la recopilación de investigaciones y estudios influyentes, explorando así los temas más pertinentes que han dado forma a la odontología contemporánea. Este libro brinda a los profesionales de la odontología y a las personas interesadas en el campo la oportunidad de examinar los avances recientes, las tendencias emergentes y las investigaciones importantes en la odontología contemporánea. Confiamos en que este trabajo será una valiosa herramienta para el crecimiento y la actualización en esta apasionante área de las ciencias de la salud.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.58995/lb.redlic.13",
+            "primaryField": "Dentistry"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2766997398",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2766997398",
+            "doi": null,
+            "title": "Análisis de estilos de personalidad género y salud en parejas que presentan problemas de fertilidad",
+            "publicationDate": "2017-06-14",
+            "workType": "dissertation",
+            "authors": [
+              "Lorena García‐Quintáns"
+            ],
+            "source": "Docta Complutense (Universidad Complutense de Madrid)",
+            "abstract": "La infertilidad se ha convertido en uno de los principales problemas de salud reproductiva (Pérez-Milán, 2011), hasta el punto de ser reconocida como un problema de salud pública (Boivin, Bunting, Collins y Nygren, 2007). El término infertilidad ha sido definido por la Organización Mundial de la Salud como “enfermedad del sistema reproductivo que se caracteriza por la no consecución de un embarazo clínico tras 12 meses o más de relaciones sexuales habituales sin anticoncepción” (Zegers-Hochschild et al., 2009). Sin embargo, supone un fenómeno complejo de delimitar, tanto por el criterio temporal como por la aceptación de la infertilidad como una enfermedad. Esta investigación surge para contribuir al escaso desarrollo del estudio de la personalidad, y su relación con la salud, en las mujeres y los hombres que presentan dificultades para concebir. También pretende aportar evidencias que acaben con las hipótesis psicógenas que atribuyen el origen de la infertilidad a conflictos intrapsíquicos inconscientes y a rasgos neuróticos de personalidad (por ej. estudios como los de Christie, 1998, y Hertz, 1982). El planteamiento de esta investigación contextualiza el estudio de las caracterí",
+            "citedByCount": 5,
+            "url": "https://openalex.org/W2766997398",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7200314469",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7200314469",
+            "doi": null,
+            "title": "Epilepsia en el adulto mayor: revisión bibliográfica, diagnóstico diferencial y propuesta de algoritmo de abordaje diagnóstico y terapéutico",
+            "publicationDate": "2026-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Mauricio Esteban Jiménez Víquez"
+            ],
+            "source": "Investigative News in Education (Universidad de Costa Rica)",
+            "abstract": "El envejecimiento poblacional progresivo ha condicionado un aumento significativo en la incidencia de la epilepsia, consolidando esta entidad como un desafío emergente de salud pública. En la población geriátrica, las crisis epilépticas suelen manifestarse de forma sutil y atípica, mimetizando frecuentemente otros grandes síndromes geriátricos, lo cual provoca que esta entidad constituya un verdadero reto diagnóstico y se dificulte su reconocimiento y tratamiento oportunos. El presente trabajo corresponde a una revisión exhaustiva de la literatura con el objetivo de sintetizar la evidencia científica sobre el diagnóstico y manejo integral de las crisis epilépticas en geriatría. Asimismo, analiza críticamente la relación entre epilepsia, riesgo cardiovascular y deterioro cognitivo. En el ámbito terapéutico, se enfatiza la necesidad de individualizar el tratamiento farmacológico, priorizando el uso de fármacos anticrisis epilépticas de nueva generación, como lamotrigina y levetiracetam, con el propósito de minimizar interacciones medicamentosas y reducir efectos adversos que comprometan el estado funcional y cognitivo del paciente. Como principal aporte clínico, se propone el algorit",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7200314469",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7154479932",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7154479932",
+            "doi": "https://doi.org/10.14201/gredos.170971",
+            "title": "Evaluación de la efectividad y seguridad de los glucocorticoides en el manejo del dolor postoperatorio en cirugía endodóntica periapical",
+            "publicationDate": "2026-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Heilyn Joanna Nils"
+            ],
+            "source": "Gredos (University of Salamanca)",
+            "abstract": "[EN] Introduction: In contemporary endodontic practice, corticosteroids have been employed both as adjuncts to combined antibiotic or antihistaminic regimens and as monotherapy either systemic or local with the aim of amenuating postoperative symptomatology resulting from surgical manipulation of pulpal and periapical tissues. Their inclusion as intracanal medicaments is justified by their capacity to modulate the inflammatory cascade at early stages following biomechanical instrumentation. This physiological duality necessitates a critical appraisal of its applicability in surgicalendodontic contexts. Against this background, the present study aims to evaluate the clinical efficacy of a single 4 mg oral dose of dexamethasone administered preoperatively in single-visit endodontic treatments, with the objective of optimizing symptom control and contributing robust evidence to bemer define its therapeutic role in modern endodontic practice. Material and Method: A randomized phase IV clinical trial was conducted at the Endodontic Clinic of the Doctoral School of the University of Salamanca. A total of 41 patients were enrolled and received a single oral dose of 4 mg dexamethasone one ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.170971",
+            "primaryField": "Dentistry"
+          },
+          {
+            "recordId": "crossref:10.25100/cdea.v40i78.13021",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.25100/cdea.v40i78.13021",
+            "title": "La eficiencia técnica en educación secundaria y salud en países desarrollados y en vías de desarrollo: una estimación para 2018",
+            "publicationDate": "2024-03-18",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Cuadernos de Administración",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.25100/cdea.v40i78.13021",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5867/medwave.2007.11.1272",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5867/medwave.2007.11.1272",
+            "title": "Vías de administración de anticonceptivos en adolescentes",
+            "publicationDate": "2007-12-01",
+            "workType": "journal-article",
+            "authors": [
+              "Jorge Sandoval"
+            ],
+            "source": "Medwave",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5867/medwave.2007.11.1272",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.48190/9789942242037",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.48190/9789942242037",
+            "title": "Macroeconomía y administración pública: Una visión para países en vías de desarrollo",
+            "publicationDate": "2024-05",
+            "workType": "edited-book",
+            "authors": [
+              "Sebastián Londoño Espinosa",
+              "Adriana Morales Noriega",
+              "Lady León Serrano"
+            ],
+            "source": null,
+            "abstract": "La macroeconomía permite analizar y estudiar a grupos de personas y de empresas, y cómo son sus interacciones a través de los mercados. Por otro lado, desde la visión de macroeconomía para el desarrollo genera gran debate especialmente por la esencia de definición del propio desarrollo, por lo cual la idea detrás del concepto será clave para el seguimiento del libro en su totalidad.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.48190/9789942242037",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.16925/greylit.2096",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.16925/greylit.2096",
+            "title": "Guía práctica para la colecta de muestras sanguíneas y vías de administración de medicamentos en bovinos",
+            "publicationDate": "2006",
+            "workType": "report",
+            "authors": [
+              "Avigdor Roberto Guerrero-García"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.16925/greylit.2096",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64239/pi-es-vl10408",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64239/pi-es-vl10408",
+            "title": "Antidepresivos cuando el paciente no puede tragar: vías de administración, fármacos disponibles y orientación práctica",
+            "publicationDate": "2026-05-28",
+            "workType": "report",
+            "authors": [
+              "Siobhan Gee"
+            ],
+            "source": null,
+            "abstract": "• La administración sublingual de formulaciones inyectables de ketamina puede superar a las vías IV o subcutánea en términos de tolerabilidad. Considere esta vía en primer lugar cuando la ketamina sea apropiada. La selegilina transdérmica 6 mg/24 horas evita las restricciones dietéticas relacionadas con la tiramina. Elude el metabolismo de primer paso y ha demostrado eficacia antidepresiva. El citalopram IV no está autorizado, pero puede obtenerse directamente del fabricante. La monitorización cardíaca es obligatoria debido al riesgo de prolongación del intervalo QT.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64239/pi-es-vl10408",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "36f7c24e162972d4d799",
+    "slug": "analisis-comparativo-de-la-administracion-intranasal-e-intramuscular-de",
+    "title": "Análisis comparativo de la administración intranasal e intramuscular de medetomidina-vatinoxan en conejos",
+    "excerpt": "Un estudio prospectivo evalúa la eficacia sedante y la respuesta fisiológica de dos vías de administración en conejas New Zealand White, revelando diferencias en la intensidad de la sedación máxima.",
+    "category": "biotecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-21T04:55:26.557Z",
+    "tags": [
+      "biotecnologia",
+      "veterinary",
+      "veterinary-pharmacology-and-anesthesia",
+      "anesthesia-and-sedative-agents",
+      "animal-behavior-and-welfare-studies"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Metodología y enfoque del estudio",
+        "paragraphs": [
+          "El estudio emplea un diseño crossover prospectivo con diez conejas adultas de la raza New Zealand White para comparar la administración de medetomidina (0.1 mg/kg) y vatinoxan (2 mg/kg). El objetivo es evaluar los efectos sedantes y fisiológicos de las vías intranasal e intramuscular. Se implementó un periodo de lavado de siete días entre administraciones y se monitorizaron variables como la frecuencia cardíaca, respiratoria, la presión arterial no invasiva y la saturación de oxígeno periférica en intervalos de cinco minutos durante un periodo de 45 minutos."
+        ]
+      },
+      {
+        "heading": "Resultados de la eficacia sedante",
+        "paragraphs": [
+          "Los datos indican que ambas rutas de administración logran una sedación clínicamente observable en los sujetos. No obstante, se identificó una diferencia estadística en la intensidad del efecto: la puntuación de sedación máxima fue menor tras la administración intranasal en comparación con la intramuscular, con una mediana de 7 frente a 8 (p = 0.031). A pesar de esto, el estudio no halló diferencias significativas en el tiempo necesario para alcanzar la sedación máxima ni en el área bajo la curva de las puntuaciones de sedación evaluadas."
+        ]
+      },
+      {
+        "heading": "Evaluación de parámetros fisiológicos",
+        "paragraphs": [
+          "En cuanto a la estabilidad fisiológica, la interacción entre la ruta de administración y el tiempo no afectó significativamente a las variables medidas. No se detectaron diferencias estadísticas entre las rutas en la frecuencia cardíaca, respiratoria o la presión arterial. Un hallazgo relevante fue la disminución de la saturación de oxígeno periférica por debajo del 90% en cuatro sesiones de tratamiento, afectando a dos conejas en el grupo de administración intranasal y a otras dos en el grupo intramuscular, lo que sugiere un riesgo potencial en ambos casos."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "La administración intranasal de medetomidina-vatinoxan es una alternativa viable para la sedación en conejos, aunque produce una intensidad de sedación máxima inferior a la vía intramuscular. Si bien la estabilidad fisiológica general no mostró diferencias significativas entre rutas, la observación de descensos en la saturación de oxígeno subraya la necesidad de cautela clínica."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Comparison of the sedative effects of intranasal and intramuscular medetomidine–vatinoxan administration in rabbits",
+        "url": "https://doi.org/10.3389/fvets.2026.1978615"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
