@@ -1,0 +1,688 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "50e14c1817778acaa19b",
+  "createdAt": "2026-12-22T06:08:22.733Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "plos-computational-biology",
+    "name": "PLOS Computational Biology",
+    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015030",
+    "publishedAt": "2026-12-21T14:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio investiga la dimensionalidad de las representaciones neuronales en la corteza prefrontal (PFC) durante la memoria de trabajo con objetos visuales. Los investigadores descubrieron que las representaciones de objetos son de baja dimensión, ocupando solo entre 3 y 6 dimensiones efectivas tanto en la fase de codificación como en el mantenimiento. Al comparar la PFC con los modelos de redes neuronales profundas de sus entradas en la corteza inferotemporal (IT), se observó una reducción de dimensionalidad de aproximadamente 7 veces. Los resultados sugieren que las representaciones se comprimen en un manifold de baja dimensión, lo que podría estar relacionado con la dinámica de atractores y facilitar el control cognitivo.",
+    "research_questions": [
+      "¿Cuál es la dimensionalidad de las representaciones de objetos en la corteza prefrontal durante la memoria de trabajo?",
+      "¿Cómo se compara la dimensionalidad de la PFC con la de los modelos de redes neuronales profundas de las entradas de la corteza inferotemporal?",
+      "¿Es la baja dimensionalidad observada un artefacto del número de objetos o de la muestra de neuronas?"
+    ],
+    "claims_to_verify": [
+      "Las representaciones de objetos en la PFC ocupan solo entre 3 y 6 dimensiones efectivas.",
+      "La dimensionalidad en la PFC es aproximadamente 7 veces menor que en los modelos de redes neuronales profundas de las entradas IT.",
+      "La baja dimensionalidad se mantiene tanto en la codificación como en el mantenimiento de la memoria de trabajo.",
+      "La dimensionalidad no está limitada por el número de objetos (40) ni por el número de neuronas muestreadas (~100)."
+    ],
+    "limitations": [
+      "El tamaño de la muestra de neuronas es de aproximadamente 100.",
+      "El número de objetos probados es de 40.",
+      "No se especifica la naturaleza exacta de los modelos de redes neuronales profundas utilizados para la comparación."
+    ],
+    "suggested_angle": "La compresión de información en la corteza prefrontal mediante manifolds de baja dimensión como mecanismo para optimizar el control cognitivo.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-22T06:06:56.760Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "Las representaciones de objetos en la PFC ocupan solo entre 3 y 6 dimensiones efectivas.",
+        "searchedAt": "2026-12-22T06:06:28.099Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1598243111",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1598243111",
+            "doi": null,
+            "title": "Diseño de las bases de una logística aplicada a desastres y catástrofes en el ámbito de la Provincia de Barcelona",
+            "publicationDate": "2008-05-01",
+            "workType": "dissertation",
+            "authors": [
+              "Oriol Manich Biel"
+            ],
+            "source": "UPCommons institutional repository (Universitat Politècnica de Catalunya)",
+            "abstract": "El presente proyecto se enmarca en el conjunto de trabajos desarrollados alrededor de un estudio de doctorado (Bravo, 2008), y en este caso se ha centrado más en la innovación en la gestión de emergencias, desastres y catástrofes. El propósito del proyecto es establecer unas directrices básicas para el diseño e implementación de un sistema que permita optimizar la logística implicada en el servicio de asistencia en emergencias y de protección civil en la Provincia de Barcelona. Los objetivos marcados para la realización del proyecto han pasado por exponer el marco teórico en el que se inscribe el diseño; analizar el estado actual de los servicios de emergencias, seguridad pública y protección civil; analizar la casuística existente desde una óptica logística y confeccionar los posibles escenarios en base a criterios de afectación; diseñar unas bases logísticas que den respuesta y optimicen el servicio actual y definir las líneas a seguir en próximos trabajos. El método utilizado se ha basado en la descripción y análisis del sistema, y el posterior diseño optimizado del mismo, mediante soluciones que incluyen nuevas propuestas, introducción de mejoras y reestructuraciones. Se ha pre",
+            "citedByCount": 3,
+            "url": "https://openalex.org/W1598243111",
+            "primaryField": "Decision Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1531925344",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1531925344",
+            "doi": null,
+            "title": "La influencia de los mecanismos reguladores de las emociones en la toma de decisión de compra en hombres: un estudio con resonancia magnética funcional por imagen",
+            "publicationDate": "2013-07-16",
+            "workType": "dissertation",
+            "authors": [
+              "Mikel Alonso López"
+            ],
+            "source": "Library Open Repository (Universidad Complutense Madrid)",
+            "abstract": "Dentro del comportamiento del consumidor, el foco de este trabajo de investigacion esta centrado en el proceso de toma de decision. ?Que razones llevan al consumidor a decantarse por una opcion determinada desechando el resto? Los investigadores se han centrando principalmente en el denominado ?componente racional? de la toma de decisiones. Segun este enfoque, el consumidor, a la hora de valorar las distintas opciones, realiza un analisis de las mismas, eligiendo aquella cuyo valor final es el superior. Segun esta vision tradicional, las emociones se consideran elementos externos que influyen de forma negativa en el analisis racional de las distintas opciones, atribuyendo mas o menos valor a algun atributo del producto o servicio del que d aria un consumidor que fuese capaz de ?aislarse de las emociones?. A principios de los 80, comenzaron a surgir investigadores que destacaban la presencia de las emociones en la toma de decisiones habitual de los consumidores, considerando que tambie n las emociones eran capaces de dar valor anadido a algunas decisiones. La presente investigacion defiende la idea de que las emociones estan presentes en la totalidad de la toma de decisiones del con",
+            "citedByCount": 11,
+            "url": "https://openalex.org/W1531925344",
+            "primaryField": "Decision Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4410769155",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4410769155",
+            "doi": "https://doi.org/10.35537/10915/179551",
+            "title": "Revisitando el PFC: El Proyecto Final de Carrera como recurso de formación continua",
+            "publicationDate": "2024-11-15",
+            "workType": "book",
+            "authors": [
+              "Goldwaser Yankelevich, Nathalie",
+              "Gutarra Sebastián, Sergio Eduardo"
+            ],
+            "source": "Facultad de Arquitectura y Urbanismo (UNLP) eBooks",
+            "abstract": "El libro Revisitando el PFC documenta lo realizado en el Taller “El PFC (Proyecto Final de Carrera) como recurso de formación continua”, llevado a cabo de abril a agosto de 2024. Durante este periodo, se produjeron una serie de artículos inéditos que abordan aspectos disciplinares de la arquitectura desde diversas perspectivas, escritos por graduados y graduadas de la FAU. Los artículos fueron elaborados por los arquitectos y arquitectas Emiliano Mario Frega, Facundo Sánchez Martínez, Ricardo David Chávez Llumiquinga, Tomás González García, Wanda B. Melo, Gina M. Lo Blundo y Delfina L. Róbalo Santos, bajo la guía de los profesores Dra. Nathalie Goldwaser Yankelevich y el Esp. Sergio E. Gutarra Sebastian. Estos trabajos son el resultado del proceso de integración de contenidos en la etapa final de la carrera durante el PFC, cuyo aporte intelectual permitió profundizar en temas de interés personal en líneas de investigación. Los trabajos presentados muestran cómo el PFC permite desarrollar una experiencia que puede llevar a una formación libre y abierta, promoviendo un aprendizaje amplio y reflexivo. A través del Taller, se buscó estimular, fortalecer y enriquecer el conocimiento aca",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/179551",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2786210454",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2786210454",
+            "doi": null,
+            "title": "TERRITORIO, PAISAJE Y TURISMO:metodologias docentes en las escuelas de arquitectura",
+            "publicationDate": "2017-10-01",
+            "workType": "other",
+            "authors": [
+              "Manfredi Leone",
+              "Susana García Bujalance"
+            ],
+            "source": "IRIS UniPA (University of Palermo)",
+            "abstract": "La experiencia de la didác ca italiana que se describe en este libro está enfocada sobre todo en el trabajo que se hace en la Escuela Politécnica de la Universidad de Palermo, con la par cipación de unos compañeros que enseñan a la Universidad de Brescia de Roma, de Génova y de Florencia. Las contribuciones que se publican aquí están dirigidas a diferentes áreas de conocimiento, pero todas están dirigidas a los temas de territorio y sus transformaciones, paisaje y proyecto. Las experiencias que los docentes cuentan la experiencia de ac vidades desarrolladas todas en talleres teóricos/prác cos, donde el estudiante de la carrera de Urbanismo y de Arquitectura enfrentan muchas de la ac vidades con las cuales construirán su futuro como profesionales. Todas las experiencias que aquí están en muestra denotan una metodología muy clara: una análisis del contexto en primera instancia, una mirada a la dimensión sica y geográ ca de los ámbitos elegidos en seguida, ejercicios grá cos y proyectos por n son los ingredientes comunes de todos los recorridos trazados.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2786210454",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3111839723",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3111839723",
+            "doi": "https://doi.org/10.15517/aie.v21i1.42543",
+            "title": "Escuela y participación: La implementación de un plan de formación ciudadana en establecimientos educacionales de Chile",
+            "publicationDate": "2021-01-01",
+            "workType": "article",
+            "authors": [
+              "Rodrigo Arturo Salazar Jiménez",
+              "Cristian Eduardo Orellana-Fonseca",
+              "Carlos Muñóz Labraña",
+              "Héctor Cárcamo Vásquez"
+            ],
+            "source": "Actualidades Investigativas en Educación",
+            "abstract": "La investigación de carácter cualitativa que presentamos pretende aportar al debate respecto a las posibilidades que tiene la escuela de contribuir a la formación ciudadana de sus estudiantes a propósito del cumplimiento de una ley chilena que data del año 2016, la cual obliga a los establecimientos educacionales del país a tener un plan de formación ciudadana, con actividades que incluyan a la niñez que ingresa a la educación inicial, hasta aquella que cursa el último año de enseñanza media. El objetivo de esta investigación ha sido reconocer la forma en que ha enfrentado la escuela este desafío y especialmente, el nivel de participación que ha tenido la comunidad escolar en la confección de los planes. Geográficamente, la investigación se realizó en dos regiones de Chile, Maule y Biobío. Para recopilar la información se realizaron siete grupos de discusión, y para procesar y analizar los datos, se recurrió a la estrategia de análisis cualitativo elaborada por Strauss, con la ayuda del software Atlas.ti 7. Los resultados muestran que, en su elaboración e implementación, el plan de formación ciudadana encuentra una serie de condicionamientos propios de la escuela como organización ",
+            "citedByCount": 30,
+            "url": "https://doi.org/10.15517/aie.v21i1.42543",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.2307/jj.28833718.15",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.28833718.15",
+            "title": "Vías para hacer efectivas las garantías de cumplimiento de los contratos estatales en Colombia",
+            "publicationDate": "2025-04-05",
+            "workType": "book-chapter",
+            "authors": [
+              "SANDRA VERANO HENAO",
+              "JUAN CAMILO NEIRA PINEDA"
+            ],
+            "source": "Las dimensiones de la responsabilidad en la contratación del Estado",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.28833718.15",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.33115/udg_bib/cp.v8i17.22368",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.33115/udg_bib/cp.v8i17.22368",
+            "title": "Trazando el origen de la fotografía en 2 dimensiones y 3 dimensiones a través de las representaciones de animales",
+            "publicationDate": "2019-12-21",
+            "workType": "journal-article",
+            "authors": [
+              "Ana Maria Guerra"
+            ],
+            "source": "Communication Papers",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.33115/udg_bib/cp.v8i17.22368",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.56162/transdigitalbc31",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.56162/transdigitalbc31",
+            "title": "Dimensiones en los objetos de estudio de la investigación social",
+            "publicationDate": "2026-12-11",
+            "workType": "edited-book",
+            "authors": [],
+            "source": null,
+            "abstract": "Esta obra colectiva reúne catorce capítulos que abordan objetos de estudio de la investigación social desde tres dimensiones: social, ambiental y política. En la dimensión social se analizan la reconversión laboral ante la inteligencia artificial, la salud y la productividad en pymes, las expectativas laborales de la generación Z, los riesgos psicosociales, el estrés en agentes de seguros y las habilidades directivas en instituciones de salud. La dimensión ambiental examina el consumo sostenible de los centennials, la economía circular en la cafeticultura y el sector agroalimentario mexicano. La dimensión política estudia el liderazgo escolar para la inclusión, la burocracia como juego estratégico, la gobernanza hídrica en Xalapa y el papel de la alta dirección en las instituciones de educación superior.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.56162/transdigitalbc31",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31819/9783964565921-023",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31819/9783964565921-023",
+            "title": "La capital dividida entre las dos Españas: Madrid en la literatura de la Guerra Civil",
+            "publicationDate": "2007-12-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Una de las dos Españas",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.31819/9783964565921-023",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.43178331.10",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.43178331.10",
+            "title": "Entre la abnegación y la frustración:",
+            "publicationDate": "1905-07-16",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La mujer espectáculo",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.43178331.10",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La dimensionalidad en la PFC es aproximadamente 7 veces menor que en los modelos de redes neuronales profundas de las entradas IT.",
+        "searchedAt": "2026-12-22T06:06:35.527Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4404906172",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4404906172",
+            "doi": "https://doi.org/10.29393/tdudec-55zgl1ba55",
+            "title": "Biblioteca para el análisis de la conectividad cerebral y su aplicación en base de datos de pacientes con tinnitus.",
+            "publicationDate": "2024-07-31",
+            "workType": "dissertation",
+            "authors": [
+              "Lázara Liset González Rodríguez"
+            ],
+            "source": null,
+            "abstract": "La Resonancia Magnética por difusión (dMRI) es una poderosa herramienta, ampliamente empleada para el estudio de la conectividad cerebral estructural tanto en la salud como en la enfermedad. A partir de las dMRI se pueden obtener datos de tractografía cerebral, que contienen fibras cerebrales en 3D representando los tractos de la materia blanca (WM) del cerebro. Utilizando las dMRI como datos de entrada, tenemos los siguientes dos planteamientos a resolver. Primero, sabemos que el análisis de los datos de tractografía es una tarea compleja debido a la geometría de las fibras, el formato de los archivos y el gran tamaño de los conjuntos de datos. A pesar de la existencia de algoritmos para su análisis, la manipulación de estos datos sigue siendo un desafío significativo. Segundo, la enferdad de tinnitus es la percepción de sonido en ausencia de una fuente externa. Hasta la fecha, según nuestro conocimiento, no se ha descrito completamente cómo los procesos neuronales del cerebro y el sistema auditivo causan esta condición. Creemos que, utilizando las dMRI y herramientas para el análisis de tractografía cerebral, podemos contribuir a una mejor descripción de las alteraciones de la WM",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.29393/tdudec-55zgl1ba55",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3026590538",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3026590538",
+            "doi": null,
+            "title": "El software qlikview como herramienta para el aprendizaje de la correcta toma de decisiones empresariales en los estudiantes de la Universidad Técnica de Cotopaxi, de la carrera de Ingeniería Comercial período 2012-2013.",
+            "publicationDate": "2015-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Gladis Victoria Tapia Guerrero",
+              "Narcisa de Jesús Villacís Albán"
+            ],
+            "source": "Digital Repository Technical University of Cotopaxi (Universidad Técnica de Cotopaxi)",
+            "abstract": "When the company manager or owner or, any person begins to detect the need for Smart Business solution, it may be for several causes, but the most common is a situation which is responsible of the different required areas to dispose more information than they can provide their actual management system. It is for this reason which today, that we will want, it is to get results as soon as possible because they will be living at the technology age; therefore, company always try to be aware of the most relevant because through them have managed to optimize times, financial, material and human resources are allowing what before it is taking to make in a month, at present it may make it even less than half of that time. That is, which this research, aim is to provide the QlikView Software, this is designed for taking immediate decisions in any company type where it could be used, it should not take ruls based only on data or figures many times isolated to the reality or many cases, just by sampling, but taking into account each and every one of the data business own cases, without the need to use different programs. QlikView Software joins whole company database and immediately it throws",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W3026590538",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7169822570",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7169822570",
+            "doi": null,
+            "title": "Aplicación Web para la Visualización de Predicciones sobre Tráfico y la Calidad del Aire",
+            "publicationDate": "2026-06-01",
+            "workType": "dissertation",
+            "authors": [
+              "Pablo Vázquez Tomé"
+            ],
+            "source": "Archivo Digital UPM (Universidad Politécnica de Madrid)",
+            "abstract": "En la actualidad, las emisiones contaminantes relacionadas con los vehículos motorizados por combustibles fósiles, son uno de los temas más controvertidos del momento, debido a la influencia que estos tienen sobre la salud pública y el medio ambiente. La contaminación urbana está estrechamente vinculada al tráfico de vehículos, ya que el proceso de combustión en automóviles, autobuses y camiones genera una parte significativa de las emisiones de gases contaminantes y partículas en suspensión que deterioran la calidad del aire. En muchas ciudades, el aumento del número de vehículos y la congestión vial intensifican este problema, afectando tanto al medio ambiente como a la salud pública. Sin embargo, a pesar de la clara relación entre movilidad y contaminación, sigue existiendo una falta de acceso a herramientas integradas que permitan analizar y gestionar ambos factores de manera conjunta. Esta carencia limita la capacidad de ciudadanos, investigadores y responsables políticos para comprender plenamente el impacto del tráfico en la calidad del aire, tomar decisiones informadas en el día a día y para diseñar estrategias eficaces que reduzcan las emisiones y mejoren la planificación ",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7169822570",
+            "primaryField": "Environmental Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7204886566",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7204886566",
+            "doi": "https://doi.org/10.5281/zenodo.22228974",
+            "title": "Hacia un modelo de Sistema Cooperativo Diferenciado",
+            "publicationDate": "2026-08-31",
+            "workType": "book",
+            "authors": [
+              "Rafael Perlestain"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "Este libro examina la arquitectura del sistema hegemónico contemporáneo mediante un marco analítico multivectorial que integra realismo geopolítico, teoría de sistemas-mundo, neurociencia cognitiva, análisis crítico del discurso y lingüística forense. El argumento central es que el modelo hegemónico coercitivo actual genera un Costo de Desalineación Ética (CDE) sistémico y medible —la brecha acumulada entre los valores declarados del hegemón y sus acciones observables— que erosiona su propia eficacia hegemónica de manera estructuralmente predecible. Este CDE no es accidental sino constitutivo del modelo, y no es corregible mediante ajustes marginales de política sino que requiere transformación arquitectónica: el Sistema Cooperativo Diferenciado (SCD). El libro desarrolla los siete principios operacionales del modelo SCD, analiza evidencia empírica de su necesidad mediante casos históricos y contemporáneos —incluyendo análisis forense-lingüístico de testimonios congresionales de alto nivel (Bondi, Noem, Patel, Rubio) y datos cuantitativos de instituciones internacionales— y propone una agenda de investigación para su operacionalización. La viabilidad del modelo SCD depende de una p",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.22228974",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7237377165",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7237377165",
+            "doi": null,
+            "title": "Life expectancy forecast for the population of Colombia using machine learning",
+            "publicationDate": "2025-02-28",
+            "workType": "dissertation",
+            "authors": [
+              "Angie Estefanía Peralta Hernández"
+            ],
+            "source": "Repositorio Universidad Distrital",
+            "abstract": "Introducción: Este estudio evaluó la esperanza de vida en Colombia, analizando los determinantes sociodemográficos, macroeconómicos y de salud mediante algoritmos de machine learning para identificar patrones significativos en los datos. Objetivo: Pronosticar la esperanza de vida en Colombia utilizando modelos de machine learning basados en factores socioeconómicos y demográficos. Materiales y métodos: Se desarrolló un modelo dinámico de esperanza de vida mediante algoritmos de machine learning, integrando variables de demografía, economía y salud, superando las limitaciones de las tablas de mortalidad tradicionales. Resultados: El modelo Gradient Boosting Machines mostró la mayor precisión, proporcionando proyecciones confiables a nivel nacional y por género. Los resultados ofrecen un panorama integral sobre la evolución de la esperanza de vida en Colombia y sus principales determinantes. Conclusión: La esperanza de vida en Colombia está influenciada por factores demográficos, económicos, educativos y de salud. Es esencial implementar políticas públicas que reduzcan las desigualdades estructurales y garanticen servicios esenciales, especialmente en comunidades rurales y vulnerable",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7237377165",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.17488/rmib.41.1.9",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.17488/rmib.41.1.9",
+            "title": "Estimación en la Intención de Agarres: Cilíndrico, Esférico y Gancho Utilizando Redes Neuronales Profundas",
+            "publicationDate": "2020-08-16",
+            "workType": "dissertation",
+            "authors": [
+              "L. H. Rascón-Madrigal"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.17488/rmib.41.1.9",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.70675/ed38869dzb302z4ab6z843cz8cebf53b049a",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.70675/ed38869dzb302z4ab6z843cz8cebf53b049a",
+            "title": "Framework para la Evaluación Automática de la Calidad de los Requerimientos de Software basado en Redes Neuronales",
+            "publicationDate": "2026-04-08",
+            "workType": "dissertation",
+            "authors": [
+              "María Gramajo"
+            ],
+            "source": null,
+            "abstract": "Cadre pour l'évaluation automatique de la qualité des exigences logicielles basé sur les réseaux neuronaux Le langage naturel est largement utilisé pour obtenir et documenter les exigences logicielles, ainsi que pour l'élicitation et la documentation de ces exigences. Bien que des modèles formels et des notations soient également utilisés, le langage naturel est largement prédominant dans la plupart des secteurs en raison de sa facilité d'utilisation et de sa flexibilité compréhensible. Cependant, sa nature flexible et expressive peut entraîner des incohérences, des redondances et des ambiguïtés dans les exigences, ce qui a un impact négatif sur le cycle de vie du logiciel. Cela peut conduire à la conception de logiciels de faible qualité ou à la présence de bogues de faible qualité. Pour résoudre ce problème, il est nécessaire de mettre en place des mécanismes de contrôle de la qualité dès les premières étapes du projet. La qualité des exigences est considérée comme un facteur déterminant de la réussite d'un projet logiciel. Dans ce sens, l'intégration de l'Intelligence Artificielle (IA) dans le processus de développement de logiciels a montré des résultats prometteurs en ingénier",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.70675/ed38869dzb302z4ab6z843cz8cebf53b049a",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.e7576c4nr",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.e7576c4nr",
+            "title": "Nobel de Física para los pioneros de las redes neuronales que sentaron las bases de la IA",
+            "publicationDate": "2024-10-08",
+            "workType": "posted-content",
+            "authors": [
+              "Aaron Snoswell"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.e7576c4nr",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.46608/conceptos.vi11.747",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.46608/conceptos.vi11.747",
+            "title": "Esconder la pobreza tras los telones: los adornos de los cabildos municipales en las juras y entradas reales de la monarquía española, s. XVII-XIX",
+            "publicationDate": "2025-12-18",
+            "workType": "journal-article",
+            "authors": [
+              "Inmaculada RODRÍGUEZ MOYA"
+            ],
+            "source": "Conceφtos",
+            "abstract": "Durante los siglos XVIII y XIX, bajo el reinado de la dinastía Borbón, los rituales de exaltación de los nuevos monarcas, continuaron realizándose como en los siglos anteriores en todos los territorios de la monarquía. En ellos la ciudad tenía un gran protagonismo en los recorridos que las cabalgatas realizaban por sus calles. Pero muchas de ellas se veían obligadas a esconder sus fachadas o a fingir edificios de una modernidad artística que no existía. Este texto analiza a través del estudio de varios casos en varias ciudades de la monarquía española donde por diversas razones se emplearon estos telones para esconder su pobreza económica y urbanística.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.46608/conceptos.vi11.747",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.33414/ajea.5.779.2020",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.33414/ajea.5.779.2020",
+            "title": "Reducción de la Dimensionalidad en Perfiles Tumorales con Metodos de Kernel y Redes Neuronales",
+            "publicationDate": "2020-10-05",
+            "workType": "journal-article",
+            "authors": [
+              "Martin Palazzo",
+              "Patricio Yankilevich",
+              "Pierre Beauseroy"
+            ],
+            "source": "AJEA",
+            "abstract": "Los perfiles tumorales en humanos pueden ser caracterizados por su genómica mediante la expresión de miles de genes. Este tipo de señales pueden ser aprovechadas para detectar estadísticamente patrones que permitan clasificar o agrupar de manera supervisada o no supervisada perfiles tumorales según su fenotipo. En esta presentación y revisión se busca listar dos casos para poder reducir la dimensionalidad genómica y encontrar biomarcadores que permitan realizar las tareas de aprendizaje estadístico mencionadas. Para reducir la dimensionalidad se utilizan funciones de Kernel en combinación con redes Neuronales Artificiales. Los resultados obtenidos en la presente revisión muestran el potencial de estas herramientas para el procesamiento de datos genómicos en pacientes oncológicos.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.33414/ajea.5.779.2020",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La baja dimensionalidad se mantiene tanto en la codificación como en el mantenimiento de la memoria de trabajo.",
+        "searchedAt": "2026-12-22T06:06:46.489Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1626523596",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1626523596",
+            "doi": "https://doi.org/10.20868/upm.thesis.675",
+            "title": "El dibujo en la enseñanza de la arquitectura : las escuelas de arquitectura en México",
+            "publicationDate": "1999-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Alfonso Rodríguez Pulido"
+            ],
+            "source": null,
+            "abstract": "Las condiciones de la enseñanza de la arquitectura, en fin de siglo, resumen los acontecimientos académicos mediante los cuales, la pedagogía basada en el dibujo y sustentada por una estructura teórica determinada, fue siendo sustituida sistemáticamente por otros campos de información comunicables, hasta casi hacerla desaparecer en lo operativo. Este documento se compone de dos partes: La primera, de los Capítulos 1 al 5, revisa el caso de estudio: Las escuelas de arquitectura en México. Para tener un panorama adecuado a la cuestión, se incluyen referencias hacia la historiografia de la enseñanza de la arquitectura europea, específicamente las Academias de Arte y los movimientos de las vanguardias, ya que las influencias de estas secuencias históricas de la enseñanza se verán reflejadas tanto en los planes y programas de estudios de las escuelas mexicanas como en la propia arquitectura. En la segunda parte, los Capítulos 6 y 7; se presentan planteamientos conjeturales acerca de la visualización actual del dibujo y su relación con el proyecto y los mecanismos imaginativos del pensamiento. Las secciones que integran estos Capítulos -aunque sus planteamientos derivan o están basados e",
+            "citedByCount": 15,
+            "url": "https://doi.org/10.20868/upm.thesis.675",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1555050368",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1555050368",
+            "doi": null,
+            "title": "Influencia de la marca de los eventos en la formación de la imagen del destino turístico: una contribución a la explicación de la fidelidad",
+            "publicationDate": "2014-05-06",
+            "workType": "dissertation",
+            "authors": [
+              "José Antonio Folgado Fernández"
+            ],
+            "source": "Institutional Repository University of Extremadura (University of Extremadura)",
+            "abstract": "El impacto económico del turismo es reconocido en todo el mundo como pieza clave para el desarrollo de los territorios. Los gestores responsables del turismo en una zona deben invertir considerables recursos para atraer visitantes. En las últimas décadas, la mayoría de las investigaciones han dirigido sus esfuerzos a estudiar distintas variables, como los eventos, desde la óptica de los beneficios socioeconómicos que reportan. Sin embargo, son menos frecuentes contribuciones empíricas que analicen conjuntamente la influencia sobre la imagen del destino de diferentes eventos y la marca, en su contribución a la fidelidad del turista. El objetivo de esta investigación es mejorar la comprensión sobre el grado de influencia de los eventos, los elementos estructurales y la marca, en relación a la imagen del destino y la lealtad. Una vez analizada la literatura, se propone un nuevo modelo (BEDIL) que incorpora las variables anteriormente señaladas. Este modelo amplía las contribuciones obtenidas hasta ahora, al aplicarse empíricamente a dos muestras de eventos de carácter diferente (cultural y gastronómica), proporcionando factores determinantes sobre la posición de los destinos ante el a",
+            "citedByCount": 4,
+            "url": "https://openalex.org/W1555050368",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1602554684",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1602554684",
+            "doi": null,
+            "title": "Estudio de la estructura formal de la defensa en voleibol masculino de alto rendimiento",
+            "publicationDate": "2014-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Díaz Bento",
+              "Martín Martínez-Salvador"
+            ],
+            "source": "Repositorio Institucional de la Universidad de Huelva (Universidad de Huelva)",
+            "abstract": "Los avances científicos en el campo de la actividad física y más concretamente en el deporte han sido numerosos e importantes. El voleibol también ha evolucionando a todos los niveles. Con ello, el control del rendimiento se ha convertido en un pilar fundamental del deporte de élite. Es por esto que el avance de la tecnología en áreas como la informática y los medios audiovisuales han abierto muchas posibilidades en el control del rendimiento. El uso de las estadísticas se ha generalizado en el voleibol, no sólo para los técnicos y deportistas, sino también para el resto de ámbitos relacionados con el alto rendimiento. En voleibol la mayoría de los estudios han tenido como objeto de estudio los elementos del ataque, y son escasos los estudios que toman como objeto de investigación todos los elementos que integran la defensa. Por ello, a través de la metodología observacional, pretendemos en esta investigación estudiar la defensa como acción de juego determinante en el voleibol moderno de alto nivel. Para dar respuesta al problema planteado se ha creado un instrumento de observación ad hoc, validada a través de la técnica Delphi. Y completamos la investigación con un estudio cualita",
+            "citedByCount": 4,
+            "url": "https://openalex.org/W1602554684",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3135767454",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3135767454",
+            "doi": null,
+            "title": "Análisis de la factibilidad de la aplicación de técnicas de Deep Learning para el procesamiento de lenguaje natural a la generación de secuencias de optimizaciones en la compilación de programas SW",
+            "publicationDate": "2020-11-20",
+            "workType": "dissertation",
+            "authors": [
+              "Jesús Morales Millán"
+            ],
+            "source": "RODIN (Universidad de Cádiz)",
+            "abstract": "El presente trabajo modela el conocido problema de la secuencialización de optimizaciones utilizando técnicas propias de los problemas de procesado de lenguaje natural, o NLP. Para ello, se hace una analogía entre la \"palabra\", unidad mínima de información de un lenguaje natural, y la \"optimización\", la unidad mínima de las secuencializaciones. El objetivo a cumplir es el de, usando algoritmos NLP, lograr generar secuencias de optimizaciones que intenten mejorar el rendimiento de aquellas secuencias ofrecidas por Clang, frontend del compilador LLVM.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W3135767454",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7217794949",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7217794949",
+            "doi": null,
+            "title": "El rol del razonamiento analógico en la generación de hipótesis científicas",
+            "publicationDate": "2026-07-30",
+            "workType": "dissertation",
+            "authors": [
+              "Leandro Emmanuel Rivas"
+            ],
+            "source": "Repositorio Digital de la UNC (National University of Cordoba)",
+            "abstract": "Esta tesis examina cómo estudiantes universitarios sin formación especializada en ciencias naturales utilizan conocimientos análogos para generar hipótesis plausibles sobre fenómenos desconocidos y qué factores condicionan la recuperación espontánea de esos conocimientos. Se realizaron cuatro experimentos que abordaron dos preguntas de investigación: cómo influyen en la recuperación y transferencia analógica la similitud de objetos y la similitud de dominio entre el análogo base y el fenómeno meta, y si el orden de presentación de ambos casos modifica la probabilidad de recuperación espontánea tras un intento fallido de explicación. Los Experimentos 1 y 2 manipularon de manera independiente la similitud de objetos y la similitud de dominio. En ambos estudios, estas dos dimensiones facilitaron de forma independiente la recuperación y el uso espontáneo del análogo, sin evidencia de una interacción entre ellas. Los resultados sugieren que la similitud de dominio funciona como un marco semántico capaz de orientar la búsqueda en la memoria durante la generación de hipótesis. El Experimento 3 comparó la secuencia tradicional base-meta con una secuencia meta-base. La recuperación espontán",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7217794949",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv9hvtgw.5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv9hvtgw.5",
+            "title": "La flexibilidad en el tiempo y en el lugar de trabajo como elemento de mantenimiento de las trabajadoras con responsabilidades familiares en el mercado de trabajo",
+            "publicationDate": "2018-11-26",
+            "workType": "book-chapter",
+            "authors": [
+              "Patricia NIETO ROJAS"
+            ],
+            "source": "Los ODS como punto de partida para el fomento de la calidad del empleo femenino.",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.2307/j.ctv9hvtgw.5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/888933848816",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888933848816",
+            "title": "Figura 2.14. El trigo se mantiene como el cereal más importante de la región",
+            "publicationDate": "2018-10-26",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/888933848816",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.12795/e-rips.2020.i02.01",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.12795/e-rips.2020.i02.01",
+            "title": "¿SE MANTIENE EL CARÁCTER PREFERENTE DEL TRABAJO A DISTANCIA EN SU NUEVA REGULACIÓN?.",
+            "publicationDate": "2020",
+            "workType": "journal-article",
+            "authors": [
+              "Esperanza Macarena Sierra Benítez"
+            ],
+            "source": "E-REVISTA INTERNACIONAL DE LA PROTECCION SOCIAL",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.12795/e-rips.2020.i02.01",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.36286/mrlad.v3i6.211",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36286/mrlad.v3i6.211",
+            "title": "LA ACTUACIÓN COMO TRABAJO Y VOCACIÓN EN EL ARCHIVO DE LA DIPPBA: MEMORIA DISCURSIVA Y DISOCIACIÓN DE NOCIONES EN EL DISCURSO DE VIGILANCIA AL TEATRO",
+            "publicationDate": "2024-08-15",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Metáfora. Revista de literatura y análisis",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.36286/mrlad.v3i6.211",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctt20fw6rx.8",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctt20fw6rx.8",
+            "title": "MECANISMOS Y ARTICULACIONES DISCURSIVAS EN LA CONSTRUCCIÓN DE LA MEMORIA GENEALÓGICA:",
+            "publicationDate": "2018-03-01",
+            "workType": "book-chapter",
+            "authors": [
+              "Arsenio Dacosta"
+            ],
+            "source": "La conciencia de los antepasados",
+            "abstract": "",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.2307/j.ctt20fw6rx.8",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "50e14c1817778acaa19b",
+    "slug": "analisis-de-la-dimensionalidad-en-las-representaciones-de-la-corteza-pre",
+    "title": "Análisis de la dimensionalidad en las representaciones de la corteza prefrontal",
+    "excerpt": "Un estudio sobre la memoria de trabajo sugiere que la corteza prefrontal comprime la información visual en un manifold de baja dimensión.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-22T06:09:19.962Z",
+    "tags": [
+      "tecnologia",
+      "biotecnologia",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "El debate sobre la dimensionalidad neuronal",
+        "paragraphs": [
+          "Existe una controversia científica respecto a la naturaleza de las representaciones neuronales: mientras algunos modelos proponen códigos de alta dimensión con respuestas neuronales independientes, otros sugieren el uso de subespacios o manifolds de baja dimensión. Este trabajo investiga específicamente cómo la corteza prefrontal (PFC) representa objetos visuales durante los procesos de memoria de trabajo, buscando determinar si la información se organiza de forma compleja o comprimida."
+        ]
+      },
+      {
+        "heading": "Hallazgos sobre la codificación y el mantenimiento",
+        "paragraphs": [
+          "Los datos obtenidos muestran que las representaciones de objetos en la PFC son de baja dimensión, ocupando únicamente entre 3 y 6 dimensiones efectivas. Este fenómeno se mantiene constante tanto en la fase de codificación como en la de mantenimiento de la memoria. El estudio emplea análisis de control para asegurar que estos resultados no sean un artefacto derivado del número de objetos evaluados (40) ni del tamaño de la muestra neuronal analizada (aproximadamente 100 neuronas)."
+        ]
+      },
+      {
+        "heading": "Comparativa con modelos de redes neuronales",
+        "paragraphs": [
+          "Al contrastar la dimensionalidad de la PFC con modelos de redes neuronales profundas que simulan las entradas de la corteza inferotemporal (IT), se detectó una reducción de dimensionalidad de aproximadamente siete veces. Los autores plantean la hipótesis de que esta compresión en un manifold de baja dimensión podría estar vinculada a la dinámica de atractores, lo que facilitaría la interacción con otras variables y el control cognitivo durante la tarea."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio identifica una representación de baja dimensión (3-6 dimensiones) en la PFC durante la memoria de trabajo, evidenciando una reducción de dimensionalidad respecto a las entradas de la IT. Aunque los resultados sugieren una posible relación con la dinámica de atractores y el control cognitivo, estas conexiones permanecen como hipótesis derivadas de la observación de la compresión de datos en el manifold neuronal."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Low-dimensional prefrontal representations of objects during working memory",
+        "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015030"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
