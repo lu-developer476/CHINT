@@ -1,0 +1,793 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "3e45f4d8727ff3a88088",
+  "createdAt": "2026-12-23T05:32:53.135Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.31364",
+    "publishedAt": "2026-12-22T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El artículo introduce el concepto de 'resistencia a la IA' en la ciencia de materiales para describir problemas fundamentales que ningún algoritmo conocido, incluida la IA, puede garantizar resolver en pasos polinómicos. Mientras que la IA ha acelerado el cribado y la propuesta de candidatos, su capacidad para resolver problemas básicos es incierta. El estudio identifica siete problemas resistentes a la IA que abarcan escalas electrónicas, atómicas y macroscópicas, tales como interacciones multielectrónicas, el modelo Ising, optimización de cúmulos atómicos, predicción de estructuras cristalinas, reconstrucción de estructuras, conformación de polímeros y optimización de parámetros de composición y procesamiento. Se sugiere que los experimentos podrían superar estas limitaciones de complejidad computacional.",
+    "research_questions": [
+      "¿Qué define técnicamente el concepto de 'resistencia a la IA' en el contexto de la ciencia de materiales?",
+      "¿Por qué los experimentos físicos podrían ser más efectivos que la IA para resolver problemas de alta complejidad computacional?",
+      "¿Cuáles son las características comunes de los siete problemas identificados como resistentes a la IA?"
+    ],
+    "claims_to_verify": [
+      "La IA en ciencia de materiales se limita principalmente al cribado y propuesta de candidatos en lugar de resolver problemas fundamentales.",
+      "Existen problemas en ciencia de materiales que no pueden ser resueltos por algoritmos en pasos polinómicos.",
+      "Los experimentos no están limitados por la complejidad computacional de la misma forma que la IA.",
+      "Los siete problemas listados (desde interacciones multielectrónicas hasta optimización de procesos) son efectivamente resistentes a la IA."
+    ],
+    "limitations": [
+      "El documento es un 'Announce Type' (preprint), lo que implica que los detalles metodológicos profundos podrían no estar presentes.",
+      "No se proporciona una demostración matemática exhaustiva de la complejidad polinómica para cada uno de los siete problemas en el extracto.",
+      "El texto no detalla la comparación cuantitativa de coste-efectividad entre IA y experimentación."
+    ],
+    "suggested_angle": "Explorar la frontera donde la capacidad computacional de la IA colisiona con la complejidad intrínseca de los problemas fundamentales en ciencia de materiales.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-22T22:56:40.242Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "La IA en ciencia de materiales se limita principalmente al cribado y propuesta de candidatos en lugar de resolver problemas fundamentales.",
+        "searchedAt": "2026-12-22T22:56:32.242Z",
+        "resultCount": 13,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 3
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4415300375",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4415300375",
+            "doi": "https://doi.org/10.36443/9791387585174",
+            "title": "XI Jornadas de investigadoras de Castilla y León. La aventura de la ciencia y tecnología",
+            "publicationDate": "2025-10-01",
+            "workType": "book",
+            "authors": [
+              "Cristina Alonso Tristán",
+              "Rebeca García González",
+              "Ana García Rodríguez",
+              "Sol García Rodríguez"
+            ],
+            "source": "Universidad de Burgos eBooks",
+            "abstract": "Este libro recoge los resúmenes de las comunicaciones presentadas en las XI Jornadas de Investigadoras de Castilla y León (España), la Aventura de la Ciencia y la Tecnología, organizadas por la Universidad de Burgos y celebradas en Burgos entre el 3 y 4 de abril de 2025, en colaboración con las universidades de León, Valladolid y Salamanca. Mediante la realización de estas Jornadas se quiere fomentar activamente la visibilidad y el reconocimiento de la labor de las mujeres en las disciplinas STEM (Science, Technology, Engineering and Mathematics), así como mostrar a las estudiantes más jóvenes el importante papel de investigadoras y científicas en las citadas disciplinas. En estas Jornadas han participado 6 ponentes senior, figuras de reconocido prestigio científico tanto a nivel nacional como internacional. Junto con ellas, han participado también jóvenes investigadoras y estudiantes de Grado y Máster. Las comunicaciones se presentaron mediante tres formatos: oral, póster y video, siendo retransmitidas a través del canal de YouTube. Además de las participantes universitarias, también han presentado sus trabajos en formato póster alumnos pertenecientes a varios Institutos de Castil",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.36443/9791387585174",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7234943899",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7234943899",
+            "doi": "https://doi.org/10.63792/978-9907-858-02-0",
+            "title": "METODOLOGÍA DE INVESTIGACIÓN EN LA ERA DE LA IA: Nuevos métodos, herramientas y competencias del investigador",
+            "publicationDate": "2026-11-11",
+            "workType": "book",
+            "authors": [
+              "Jesús Alejandro Gamero Núñez",
+              "Marcia Juana Quequezana-Bedregal",
+              "Yenhny Margareth Cárdenas Núñez",
+              "Esteban Xavier Chiliquinga Cevallos",
+              "Yenny Aminda Eguigure Torres"
+            ],
+            "source": null,
+            "abstract": "Artificial intelligence is reshaping the tasks involved in designing, conducting and communicating scientific research. Its use can support information organization, search strategy development, data analysis and manuscript revision, but it can also introduce fabricated references, unsupported inferences, biases and loss of traceability. This book examines the relationship between methodological foundations and digital tools, emphasizing the continuing responsibility of researchers. It discusses problem definition, research questions and objectives, literature reviews, document management and critical skills needed to evaluate automated outputs. Quantitative, qualitative and mixed methods are addressed alongside experimental and observational designs, sampling, instrument development, validity and interpretation of findings. The discussion draws on published research about reproducibility, data stewardship and the limitations of generative systems, including Ibero-American contributions to editorial transparency. A central distinction is maintained throughout: operational efficiency is not the same as scientific validity. Artificial intelligence is presented as an auditable aid, ne",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.63792/978-9907-858-02-0",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7224922547",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7224922547",
+            "doi": "https://doi.org/10.5281/zenodo.23799495",
+            "title": "Digitalización de la orientación: Revisión de prácticas emergentes y propuesta de competencias digitales en las áreas del marco IAEVG",
+            "publicationDate": "2026-10-30",
+            "workType": "report",
+            "authors": [
+              "Alicia Jaén Martínez",
+              "María Isabel Fariña Sánchez",
+              "Antonio Hilario Martín Padilla",
+              "Jonatan Castaño‐Muñoz"
+            ],
+            "source": "Deposito de Investigacion Universidad de Sevilla (University of Seville)",
+            "abstract": "Informe técnico de resultados del proyecto OrientaDig (PID2023-148173NA-I00), financiado por MICIU/AEI/10.13039/501100011033 y por FEDER, UE. Presenta una revisión sistemática de la literatura, realizada según la declaración PRISMA 2020, sobre la digitalización de la orientación educativa y profesional en publicaciones de 2015 a 2025. El corpus está formado por 61 documentos (33 artículos científicos y 28 documentos de literatura gris), analizados con NVivo a partir de las competencias especializadas del marco de la International Association for Educational and Vocational Guidance (IAEVG). Los resultados muestran cómo la inteligencia artificial, el big data, los algoritmos de emparejamiento, la realidad virtual o la comunicación en línea reconfiguran las funciones de cada área del marco. Además, se identifican cinco áreas competenciales emergentes: gestión actitudinal, ética digital y auditoría tecnológica, coconstrucción digital de la carrera, comunicación interpersonal y presencia digital, y diseño estratégico de servicios digitales. El informe constituye la base para el desarrollo participativo de un marco de competencias digitales específico para el personal de orientación.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.23799495",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7212206127",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7212206127",
+            "doi": null,
+            "title": "Influencia de la inteligencia emocional en el rendimiento y la toma de decisiones en traders: una revisión sistemática de la literatura científica.",
+            "publicationDate": "2026-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Alex Darío Torres Coque"
+            ],
+            "source": "Universidad Politécnica Salesiana Repositorio Digital (Universidad Politécnica Salesiana)",
+            "abstract": "Mediante la recopilación como también la revisión de artículos de cinco años de anterioridad, para que el trader comprenda la ventaja de utilizar la inteligencia emocional frente a la inteligencia artificial que se sirve de modelos algorítmicos para la realización de operaciones bursátiles en milisegundos frente a la toma de decisiones en conjunto del grupo, quienes priorizan los factores psicológicos frente a la incertidumbre con el fin de conseguir un rendimiento estable, el cual ha tomado crecimiento de manera ideológica en las inversiones bursátiles. Las cuales en conjunto se dé de la versatilidad comunicativa para evitar sesgos cognitivos los cuales afectar la toma de decisiones de los inversores bursátiles quienes como población determinada entre la autonomía del inversor y la utilización de la inteligencia artificial con aprendizaje autónomo que puede realizar varias operaciones en segundos de todos modos conseguir el rendimiento es lo que se ve priorizado, la perspectiva de tener ingresos los cuales puedan tener un beneficio rentable si se invierte en la bolsa de valores, especificando que tanto la inteligencia emocional en conjunto del contexto del individuo para entender ",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7212206127",
+            "primaryField": "Economics, Econometrics and Finance"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7170066635",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7170066635",
+            "doi": "https://doi.org/10.48209/978-65-5417-766-5",
+            "title": "EDUCACIÓN UNIVERSITARIA APLICACIÓN DE LA INTELIGENCIA ARTIFICIAL EN LAS CIENCIAS NATURALES",
+            "publicationDate": "2026-01-01",
+            "workType": "book",
+            "authors": [
+              "Alfonso Miranda Leiva",
+              "Francisco José Olano Martinez",
+              "Vilma Vicuña de Bardales",
+              "Juana Elsy Arrestegui Alcántara de Gómez",
+              "Shirley Fiorella Simbrón Espejo"
+            ],
+            "source": null,
+            "abstract": "Artificial intelligence (AI)-based chatbots have established themselves as tools in higher education, although their adoption and specific applications among natural science students have not yet been systematically characterized. For this reason, the objective of this chapter is to analyze the adoption and applications of chatbots among natural science students (biology, chemistry, and physics) based on the available evidence. To this end, the PRIS-MA 2020 guidelines for systematic reviews were followed, with searches conducted in the PubMed, Scopus, and Springer databases using terms in Spanish and English (\"chatbots,\" \"biology students,\" \"chemistry students,\" \"physics students\"). We included indexed, peer-reviewed, open-access articles focused on natural science students. We found that these tools are perceived as effective by both students and teachers. However, their adoption is influenced by factors such as tech anxiety, as well as subjective, technical, and ethical norms. Students primarily use chatbots for simple tasks and as a supplement. Meanwhile, their application to complex scientific skills is limited and not recommended without adequate supervision. It is concluded t",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.48209/978-65-5417-766-5",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.137148",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.137148",
+            "title": "Análisis de la interacción profesor-alumno al resolver problemas no rutinarios en aulas de primaria",
+            "publicationDate": "2019-07-24",
+            "workType": "dissertation",
+            "authors": [
+              "Beatriz Sánchez Barbero"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.137148",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1590/scielopreprints.3498",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1590/scielopreprints.3498",
+            "title": "PROBLEMAS SOCIALES DE LA CIENCIA EN TORNO AL DESARROLLO DE COMPETENCIAS EMOCIONALES EN DIRECTIVOS UNIVERSITARIOS",
+            "publicationDate": "2022-01-13",
+            "workType": "posted-content",
+            "authors": [
+              "Yudit Orta Lorenzo"
+            ],
+            "source": null,
+            "abstract": "El presente trabajo plantea como objetivo general: Fundamentar los problemas sociales de la ciencia en torno al desarrollo de competencias emocionales en directivos universitarios. En este sentido se reflexiona sobre la gestión universitaria y la importancia de incluir con mayor énfasis, dentro de los planes de formación y capacitación de los directivos, el entrenamiento de competencias tanto en el área intrapersonal (autoconocimiento, autocontrol, automotivación) como en el área de las habilidades sociales (empatía y manejo de relaciones, trabajo en equipo, negociación de conflictos). Cada vez más el éxito en la dirección de los procesos sustantivos en la Educación Superior cubana se relaciona con el desarrollo y despliegue de estas competencias en virtud de responder a las demandas de los complejos escenarios educativos, en los cuales los directivos científicos y académicos tienen un rol esencial. Se emplearon métodos de nivel teórico, tales como: analítico-sintético, inducción-deducción, histórico-lógico y análisis documental. Los resultados apuntan a la necesidad de diseñar e implementar en las Instituciones de Educación Superior (IES), una metodología para el desarrollo de com",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1590/scielopreprints.3498",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.70747/cr.v5i3.1428",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.70747/cr.v5i3.1428",
+            "title": "Estudio Preexperimental sobre la Integración de los Sistemas de Representación en la Resolución de Problemas Fundamentales de Trigonometría en Estudiantes Universitarios",
+            "publicationDate": "2026-09-30",
+            "workType": "journal-article",
+            "authors": [
+              "Rocio Lisbeth Quispe Quispe"
+            ],
+            "source": "Ciencia y Reflexión",
+            "abstract": "La resolución de problemas trigonométricos representa una competencia fundamental en la formación inicial docente; sin embargo, algunos estudiantes universitarios suelen evidenciar dificultades en su dominio conceptual. Por lo que este estudio aplicado con enfoque cuantitativo buscó evaluar los cambios asociados temporalmente a la integración de los sistemas de representación en dicha competencia. La investigación empleó un diseño preexperimental de preprueba y posprueba con un grupo de 16 estudiantes del programa de Matemática y Física, de la Facultad de Educación, de la Universidad Nacional de San Antonio Abad del Cusco (UNSAAC) durante el semestre académico 2023-II. La medición se realizó con un cuestionario de 20 ítems dicotómicos (KR-20 = 0,72). Dado que la prueba de Shapiro-Wilk mostró una distribución no normal (p = 0,011), se utilizó la prueba no paramétrica de Wilcoxon. Se observaron cambios estadísticamente significativos entre las mediciones del pretest y el postest, para la hipótesis general (p = 0,000) como para las 4 dimensiones (p &lt; 0,05). La dimensión con mayor aumento fue la modelación geométrica, donde el 25 % de los estudiantes alcanzó el nivel “Bueno” mientra",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.70747/cr.v5i3.1428",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18800/9789972428937.016",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18800/9789972428937.016",
+            "title": "El art. 27 del Código Penal : el actuar en lugar de otro en derecho penal",
+            "publicationDate": "2009",
+            "workType": "book-chapter",
+            "authors": [
+              "Percy García Cavero"
+            ],
+            "source": "Problemas fundamentales de la parte general del Código Penal",
+            "abstract": "El objetivo de este trabajo es contribuir a esta tarea interpretativa. Sin embargo, conviene señalar que la doctrina penal alemana y la española se ocupan del actuar en lugar de otro desde hace mucho tiempo.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18800/9789972428937.016",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.37811/cl_rcm.v9i1.16576",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.37811/cl_rcm.v9i1.16576",
+            "title": "Competencias de Resolución de Problemas en Álgebra: Diagnóstico y Propuesta de Mejora en la Zona Rural del Municipio de Tierralta Córdoba",
+            "publicationDate": "2025-03-13",
+            "workType": "journal-article",
+            "authors": [
+              "Marlin Carolina Acosta Ferrer"
+            ],
+            "source": "Ciencia Latina Revista Científica Multidisciplinar",
+            "abstract": "Este artículo tiene en cuenta que las instituciones rurales presentan dificultades específicas por las condiciones de estas, en el ámbito de enseñanza y aprendizaje, estudios como el de Viana Barceló et al (2018) muestran que los estudiantes pertenecientes a los colegios rurales presentan un 5,62% más de ineficiencia en su desempeño educativo que los urbanos, en concordancia con otros estudios internacionales como (Zhao et al 2017). Partiendo de este ámbito descrito, este artículo define como objetivo general Diseñar un modelo de enseñanza que permita mejorar la competencia de resolución de problemas en álgebra en las instituciones educativas de las zonas rurales del municipio de Tierralta, Córdoba. Para este artículo se emplea el método de análisis estructural del estructuralismo o también conocido como método etnográfico. Se concluye que el estudio de la educación en las zonas rurales de Colombia, particularmente en Tierralta, Córdoba, evidencia la necesidad urgente de rediseñar estrategias pedagógicas y políticas educativas que respondan a las necesidades y realidades de estas comunidades. Para lograr una mejora sostenible en la competencia de resolución de problemas en matemáti",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.37811/cl_rcm.v9i1.16576",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:33410315",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3324/haematol.2020.s3",
+            "title": "LXII Congreso Nacional de la SEHH, XXXVI Congreso Nacional de la SETH Virtual, 26-30 de octubre, 2020.",
+            "publicationDate": "2020-10-23",
+            "workType": null,
+            "authors": [
+              "The Authors"
+            ],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3324/haematol.2020.s3",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC6592539",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LIX Congreso Nacional de la Sociedad Española de Hematología y Hemoterapia : Málaga, España, 26–28 de octubre, 2017",
+            "publicationDate": "2017-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC6592539",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC5080843",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LVIII Congreso Nacional de la Sociedad Española de Hematología y Hemoterapia, Santiago de Compostela, Spain, 20–22 de octubre, 2016",
+            "publicationDate": "2016-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC5080843",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      },
+      {
+        "claim": "Existen problemas en ciencia de materiales que no pueden ser resueltos por algoritmos en pasos polinómicos.",
+        "searchedAt": "2026-12-22T22:56:34.462Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4288038234",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4288038234",
+            "doi": "https://doi.org/10.11144/javeriana.10554.15392",
+            "title": "Estrategias de optimización con algoritmos genéticos complejos en la resolución de problemas de asignación de canales en redes celulares",
+            "publicationDate": "2020-04-16",
+            "workType": "dissertation",
+            "authors": [
+              "Héctor Efraín Rodelo Torres"
+            ],
+            "source": "Repositorio Institucional (Pontificia Universidad Javeriana)",
+            "abstract": "En esta investigación se presentan los resultados comparativos de la implementación de algoritmos genéticos para la solución del problema de asignación de canales fijos en el contexto de comunicaciones móviles celulares. Se evalúa la convergencia y eficiencia de algoritmos genéticos paralelo con 6 islas interconectadas según las topologías anillo, estrella y malla, inspiradas en los postulados de la teoría de \"Evolución de las especies por selección natural\", para los Benchmarking de Philadelphia. Adicionalmente se presenta la comparación de resultados entre el algoritmo F-DR, algoritmo simple y paralelos, teniendo en cuenta una distribución genes dominantes.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.11144/javeriana.10554.15392",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2520410083",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2520410083",
+            "doi": null,
+            "title": "Algoritmos constructivos para la programación de operaciones en entornos job shop flexibles",
+            "publicationDate": "2015-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Clara María González de Diego"
+            ],
+            "source": "UVaDOC UVaDOC University of Valladolid Documentary Repository (University of Valladolid)",
+            "abstract": "Debido a la complejidad que presentan los problemas de tipo job shop flexible en programación de operaciones, el desarrollo de métodos exactos que encuentren la solución óptima en un tiempo razonable es muy difícil. Por lo tanto, es necesario centrarse en el uso de métodos heurísticos que encuentren de manera eficiente soluciones lo más cercanas posibles al óptimo. Se implementará un programa que combine dos métodos heurísticos constructivos, el método de lanzamiento y el método de Giffler y Thompson, con distintas reglas de lanzamiento. Finalmente se evaluarán los resultados obtenidos para determinar cuál es la mejor combinación.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2520410083",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W209789319",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W209789319",
+            "doi": null,
+            "title": "Algoritmo de dispatching para la programación de la producción en una planta de fabricación",
+            "publicationDate": "2009-12-01",
+            "workType": "dissertation",
+            "authors": [
+              "Gema Calleja Sanz"
+            ],
+            "source": "UPCommons institutional repository (Universitat Politècnica de Catalunya)",
+            "abstract": "Este proyecto tiene por objetivo resolver un problema real de secuenciación de operaciones de una empresa del sector automoción, en un ambiente de taller mecánico con máquinas en paralelo, de forma que se cumpla con las fechas de entrega o, en su defecto, se minimice el retraso medio de los pedidos. Como punto de partida se describe el problema, mostrando la situación inicial de la planta, explicando cómo se realiza la programación de la producción en la actualidad y destacando los inconvenientes que existen. En el análisis teórico posterior el problema se identifica como un caso de taller mecánico denominado Flexible Job-Shop Scheduling Problem (FJSSP), y se detalla un estado del arte de los métodos de resolución. Se comparan las diferentes alternativas disponibles hasta la fecha y se propone como procedimiento de resolución un método heurístico basado en la implementación informática de un algoritmo de dispatching. A continuación se desarrolla el procedimiento de resolución y se muestra el funcionamiento de la aplicación creada. A partir de los datos del plan de entregas, el algoritmo propuesto genera como resultado la secuencia de operaciones necesaria para cumplir el plan y su ",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W209789319",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2904323166",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2904323166",
+            "doi": null,
+            "title": "Aplicación de algoritmos evolutivos a la búsqueda de motivos biológicos en bases de regiones promotras de ADN",
+            "publicationDate": "2012-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Jordán Martínez",
+              "Carlos Josué"
+            ],
+            "source": "Repositorio DSpace ESPOL (Escuela Superior Politécnica del Litoral)",
+            "abstract": "El presente trabajo explora dos métodos de búsqueda de motivos biológicos sobre bases de ADN. Los motivos biológicos son patrones de nucleótidos que se ubican en la zona de regulación de los genes, y que controlan la primera etapa del proceso de sintetización de las proteínas, fase conocida como transcripción genética. Las proteínas son moléculas esenciales para la vida, pues constituyen no solo parte estructural de las células, sino que participan también de los procesos de comunicación intracelular y entre células; basta mencionar unas pocas: colágeno, insulina, globulinas y una infinidad de hormonas. El identificar estos patrones permitiría a la industria farmacéutica y agrícola fabricar compuestos químicos orientados a la cura natural de múltiples enfermedades y plagas con base en el estímulo o supresión de las proteínas involucradas en la anomalía biológica. Este problema constituye para la ciencia y la tecnología un verdadero desafío, pues no se conoce a priori cual es el patrón que se busca, donde está ubicado en la zona de regulación y que longitud tiene; más aun, el patrón buscado muta de una instancia a otra. La solución de este problema se reduce a efectuar una búsqueda ",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2904323166",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2481704267",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2481704267",
+            "doi": null,
+            "title": "Implementación de un Algoritmo de Recocido Simulado para el Problema de Planificación de Tareas en una Empresa de Manufactura de Cosméticos-Edición Única",
+            "publicationDate": "2009-11-01",
+            "workType": "dissertation",
+            "authors": [
+              "Miranda Flores",
+              "Mayra Georgina."
+            ],
+            "source": "Repositorio del Tecnológico de Monterrey (Tecnológico de Monterrey)",
+            "abstract": "La creciente competencia que enfrenta la industria mexicana de cosméticos frente a las empresas trasnacionales hace necesaria una adecuada administración de los recursos a fin de mejorar la competitividad y responder con mayor eficiencia a las condiciones del mercado y los requerimientos de los clientes. La planificación de tareas es una herramienta de apoyo en la administración de los recursos y facilita la toma de decisiones dentro de un ambiente de manufactura mediante la generación de secuencias de producción factibles que deriven en un calendario de producción en el que los diferentes recursos disponibles sean asignados con el objetivo de satisfacer la demanda del cliente en tiempo y forma.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2481704267",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "crossref:10.63804/9f6zhv67",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.63804/9f6zhv67",
+            "title": "Fundamentos de Programación - Teoría, problemas propuestos y resueltos con algoritmos, pruebas de escritorio y código fuente en Java.",
+            "publicationDate": "2024-08-24",
+            "workType": "monograph",
+            "authors": [
+              "Claudio Borja",
+              "Diana Alegría"
+            ],
+            "source": null,
+            "abstract": "La programación combina la lógica, la creatividad y la resolución de problemas, este libro está diseñado para guiar a los lectores a través de los fundamentos de la programación, brindándoles una sólida base teórica y práctica. Exploraremos los conceptos fundamentales de la programación, desde las estructuras secuenciales, de control y de repetición, cada concepto se explicará de manera detallada y se ilustrará con ejemplos prácticos para facilitar su comprensión. Una de las características distintivas de este libro es la inclusión de problemas propuestos y resueltos, están cuidadosamente seleccionados para reflejar situaciones del mundo real y desafiar a los lectores a aplicar los conceptos aprendidos, cada problema se abordará utilizando diferentes enfoques a parte de los algoritmos, se proporcionarán diagramas de flujo para cada problema resuelto, se realizarán pruebas de escritorio para cada solución y finalmente, se proporcionará el código fuente en Java para cada problema resuelto. Este libro no solo se enfoca en los aspectos técnicos de la programación, sino que también aborda la importancia de la planificación, el diseño y la documentación, ya sea que seas un estudiante de ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.63804/9f6zhv67",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24965/reala.vi166.7706",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24965/reala.vi166.7706",
+            "title": "EL SECRETARIO Y EL DEPOSITARIO DE UNA CORPORACION LOCAL NO PUEDEN SER CONSIDERADOS COMO DENUNCIANTES FISCALES EN LA MISMA CORPORACION EN QUE PRESTAN SUS SERVICIOS NI, POR TANTO, PUEDEN PERCIBIR EL PREMIO QUE AL DENUNCIANTE CONCEDE LA LEY.",
+            "publicationDate": "1970-06-30",
+            "workType": "journal-article",
+            "authors": [
+              "Nemesio Rodríguez Moro"
+            ],
+            "source": "Revista de Estudios de la Administración Local y Autonómica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24965/reala.vi166.7706",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18235/0001630",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18235/0001630",
+            "title": "Nota PISA #17 Ecuador: ¿Se pueden cerrar las brechas de aprendizaje que existen en el país?",
+            "publicationDate": "2019-03-27",
+            "workType": "report",
+            "authors": [
+              "María Soledad Bos",
+              "Anne Sofie Westh Olsen",
+              "Emiliana Vegas",
+              "Adriana Viteri",
+              "Pablo Zoido"
+            ],
+            "source": null,
+            "abstract": "La presente nota presenta los resultados de la evaluación PISA-D en Ecuador, con todos los resultados del estudio a escala nacional. Con resultados cercanos al promedio de la región, y que superan a todos los países de PISA-D, Ecuador tiene el desafío de mejorar su desempeño académico y cerrar las brechas de aprendizaje por género y grupo socioeconómico. Para esto se requiere una inversión y atención equitativa a los grupos más desfavorecidos.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18235/0001630",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18356/4c704ca6-es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18356/4c704ca6-es",
+            "title": "Tipos de pruebas materiales que se pueden encontrar en la escena del delito y su valor probatorio",
+            "publicationDate": "2009-12-31",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18356/4c704ca6-es",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5821/ebook-9788498802115",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5821/ebook-9788498802115",
+            "title": "Materiales en ingeniería : problemas resueltos",
+            "publicationDate": "2000-01",
+            "workType": "edited-book",
+            "authors": [
+              "José M. Cabrera Marrero",
+              "M. Lluïsa Maspoch Rulduà",
+              "Luis Miguel Llanes Pitarch",
+              "Maria Núria Salán Ballesteros"
+            ],
+            "source": null,
+            "abstract": "En este libro se han planteado una serie de problemas complementarios al temario de la asignatura de Materiales, divididos en seis grandes apartados: 1. Estructura cristalina. 2. Propiedades físicas de los materiales. 3. Materiales poliméricos. 4. Diagramas de equilibrio. 5. Propiedades mecánicas de los materiales. 6. Metalografía. Los autores han pretendido que este libro sea de utilidad para el conocimiento y la comprensión de los materiales a partir del planteamiento y la resolución de problemas.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5821/ebook-9788498802115",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Los experimentos no están limitados por la complejidad computacional de la misma forma que la IA.",
+        "searchedAt": "2026-12-22T22:56:37.052Z",
+        "resultCount": 12,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 2
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1796637653",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1796637653",
+            "doi": "https://doi.org/10.18002/10612/903",
+            "title": "Aproximación a la lingüística computacional",
+            "publicationDate": "2010-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Milka Villayandre Llamazares"
+            ],
+            "source": "Buleria (Universidad de León)",
+            "abstract": "Esta tesis surge con el objetivo de intentar dar respuesta, desde la perspectiva de la Lingüística, a una serie de preguntas básicas planteadas a raíz de una primera toma de contacto con el campo de la Lingüística Computacional. En primer lugar, buscando delimitar el objeto, finalidad, líneas de investigación e historia de la disciplina. En segundo lugar, analizando las implicaciones del tratamiento computacional del lenguaje a través de sus principales áreas de trabajo, así como algunas de las aplicaciones de la LC. Por último, incidiendo en uno de los aspectos que más interés han suscitado, el de la recopilación de grandes muestras textuales de uso de la lengua, o corpus. Todos estos puntos se han articulado en sendos materiales en línea que sirven desde hace algunos años como apoyo de la docencia de las asignaturas correspondientes de la licenciatura en Lingüística y que son de consulta libre para todos aquellos que quieran utilizarlos",
+            "citedByCount": 23,
+            "url": "https://doi.org/10.18002/10612/903",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4385781362",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4385781362",
+            "doi": "https://doi.org/10.31219/osf.io/z2y7c",
+            "title": "La Inteligencia Artificial al servicio de la gestión y la implementación en la educación",
+            "publicationDate": "2023-08-11",
+            "workType": "preprint",
+            "authors": [
+              "José César Piedra Isusqui",
+              "Ismael Edwin Salazar Villavicencio",
+              "César Vilchez Inga",
+              "Hernán Óscar Cortez Gutiérrez",
+              "Bertila Liduvina García Díaz",
+              "Kelly Luz Amaya Amaya"
+            ],
+            "source": "OSF Preprints (OSF Preprints)",
+            "abstract": "La Inteligencia Artificial (IA), una nueva tecnología que está revolucionando muchos campos, incluido el educativo, ha demostrado su papel en la gestión educativa al automatizar y personalizar el aprendizaje. Esta tecnología se ha utilizado en la gestión de la educación para automatizar tareas repetitivas y mejorar la eficiencia, por ejemplo, la inteligencia artificial se puede utilizar para la clasificación y organización de documentos, el seguimiento automatizado de la asistencia y las calificaciones, y la programación de tareas, lo que reduce la carga de trabajo de los administradores y maestros, permitiéndoles centrarse en tareas más importantes, como la enseñanza y el desarrollo de los estudiantes. Además de la automatización, la IA también puede personalizar el aprendizaje de los estudiantes analizando sus patrones de aprendizaje y creando perfiles personalizados, recomendando actividades y recursos que satisfagan las necesidades de aprendizaje individuales de cada estudiante y facilitando el aprendizaje de los mismo, obteniendo, así, mejores resultados acedémicos y más altas calificaciones. Un sistema de IA puede analizar las respuestas de los estudiantes para determinar su ",
+            "citedByCount": 90,
+            "url": "https://doi.org/10.31219/osf.io/z2y7c",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7128767734",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7128767734",
+            "doi": "https://doi.org/10.5281/zenodo.18626698",
+            "title": "IA. Introducción a la IA para Docentes. De los Fundamentos a la Práctica",
+            "publicationDate": "2026-02-13",
+            "workType": "book",
+            "authors": [
+              "Jesús A. Torrecilla-Pinero"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "Introducción a la IA para Docentes: De los Fundamentos a la Práctica Guía completa y actualizada dirigida a docentes universitarios que desean integrar la inteligencia artificial generativa en su práctica pedagógica de manera informada, crítica y ética. El documento combina fundamentos conceptuales sólidos con orientaciones prácticas aplicables, y se estructura en cuatro partes: Fundamentos: conceptos esenciales sobre IA generativa, modelos de lenguaje (LLMs) y técnicas de prompt engineering. Herramientas: guía práctica de plataformas y herramientas disponibles, desde interfaces web conversacionales hasta sistemas avanzados como herramientas CLI, el protocolo MCP (Model Context Protocol) y agentes autónomos. Aplicaciones en la docencia: estrategias concretas para el diseño de materiales didácticos, aprendizaje activo, evaluación, desarrollo del pensamiento crítico y consideraciones éticas y legales. Implementación práctica: guía paso a paso para poner en práctica lo aprendido, acompañada de casos de estudio y experiencias reales. Se complementa con anexos que incluyen un glosario de términos, directorio de recursos, plantillas reutilizables, checklists de implementación y preguntas",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.5281/zenodo.18626698",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7160925106",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7160925106",
+            "doi": "https://doi.org/10.5281/zenodo.20146305",
+            "title": "La potencia útil de la IA deriva del humano que la activa",
+            "publicationDate": "2026-05-12",
+            "workType": "article",
+            "authors": [
+              "FEDERICO GORDIN"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "¿Y si la consideración central con la IA no fuera la misma IA, sino la pregunta que le estamos haciendo? Este working paper sostiene una tesis incómoda y productiva: la potencia útil de la inteligencia artificial no reside en el artefacto técnico, sino en el ser humano que lo activa. La IA, en su materialidad computacional, es funcionalmente neutra; pero es hija de los compromisos —primero, del sujeto u organización que quiere algo y se compromete con ese querer; después, del algoritmo profundo y su diseño, nunca inocente—. A partir de esta premisa el paper propone una fórmula heurística que articula tres factores —el ser humano actual de época, diez habilidades humanas hoy imprescindibles, y la IA desplegada en dos frentes (productividad personal y framework corporativo)— y nombra la unidad emergente que de allí surge: el Líder Centauro, en homenaje y precisión a la figura propuesta por Kasparov. No es O, es Y. El texto recorre la filosofía de la técnica, la evidencia empírica reciente sobre productividad asistida, el plano relacional donde la articulación humano-IA efectivamente se decide —mesura aristotélica, comunicación productiva, feedback— y cierra con un capítulo de regreso",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.20146305",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1621195813",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1621195813",
+            "doi": null,
+            "title": "Inteligencia computacional inspirada en la vida",
+            "publicationDate": "2010-01-01",
+            "workType": "book",
+            "authors": [
+              "José Muñoz Pérez"
+            ],
+            "source": "Repositorio Institucional de la Universidad de Málaga (University of Málaga)",
+            "abstract": "El desarrollo actual de la mayoría de las disciplinas del conocimiento humano no se hubiera alcanzado si no hubiera sido por el gran avance de la informática en los últimos años. En esta lección inaugural del curso 2010-2011 de la universidad de Málaga se realiza un breve recorrido sobre los paradigmas de la Inteligencia Computacional como una parte importante de la informática. Se comienza con las redes neuronales artificiales que son modelos matemáticos inspirados en el conocimiento actual que tenemos sobre el funcionamiento del cerebro. Los principios de organización de las neuronas biológicas, los flujos de información y los mecanismos de aprendizaje y memorización son utilizados en el diseño de dichos modelos. Por otra parte, la evolución biológica se puede contemplar como un proceso de optimización cuyo objetivo es mejorar la capacidad de un organismo para sobrevivir en ambientes competitivos que cambian dinámicamente. Así surge la computación evolutiva que está inspirada en los procesos de la evolución natural y que presenta múltiples ventajas. Asimismo, observando el comportamiento de las hormigas se ha comprobado que encuentran el camino más corto entre el hormiguero y la ",
+            "citedByCount": 15,
+            "url": "https://openalex.org/W1621195813",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "crossref:10.32457/marcone-lopresti-esp2025112",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.32457/marcone-lopresti-esp2025112",
+            "title": "¿Por qué los humanos que utilizamos la IA necesitamos a Tomás de Aquino y Aristóteles?",
+            "publicationDate": "2025-12-15",
+            "workType": "report",
+            "authors": [
+              "Rodolfo Marcone-Lo Presti"
+            ],
+            "source": null,
+            "abstract": "Vivimos deslumbrados por la elocuencia sintética. La irrupción de los Grandes Modelos de Lenguaje (LLM) ha transformado nuestra interacción con la información de una manera radical. Sin embargo, mientras celebramos la capacidad de estas máquinas algorítmicas para procesar datos, estamos olvidando peligrosamente la capacidad humana para procesar la verdad, esto lo viene denunciando Byung Chul Han desde hace años. Ante la marea de algoritmos probabilísticos que dan vida a la IA, la filosofía no es un adorno del pasado. Es el sistema operativo crítico de la mente humana, especialmente algunos principios metafísicos nacidos de la lógica. Es fundamental partir de una premisa ontológica: la Inteligencia Artificial no conoce el \"ser\", sólo la estadística. Los modelos de lenguaje son esencialmente matemáticos, carecen de lo que la escolástica llamaba intencionalidad. No tienen un compromiso intrínseco con la realidad, con la realidad dada, tal como la conocemos los seres humanos, sino con la probabilidad del siguiente \"token\". Son los LLM usando la analogía: espejos que reflejan los datos de su entrenamiento, heredando sesgos y siendo susceptibles a la manipulación. Ante un interlocutor qu",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.32457/marcone-lopresti-esp2025112",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.s66gh4a7x",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.s66gh4a7x",
+            "title": "La abrumadora demanda de poder computacional que exige la IA",
+            "publicationDate": "2024-02-12",
+            "workType": "posted-content",
+            "authors": [
+              "Facundo Molina"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.s66gh4a7x",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.51660/ridhs22316",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.51660/ridhs22316",
+            "title": "Cibercrimen: Un breve análisis doctrinal de los ciberdelitos y su relación con la inteligencia artificial",
+            "publicationDate": "2025-07-01",
+            "workType": "journal-article",
+            "authors": [
+              "Leónidas Salvador Tapia Sánchez"
+            ],
+            "source": "Revista Internacional de Desarrollo Humano y Sostenibilidad",
+            "abstract": "Humanity through technology has reached limits that, centuries ago, were utopian or unrealistic. This research is based on the analysis of the design and emerging development of Artificial Intelligence of AI, a concept coined since 1956 by John McCarthy, but which has been gaining groung within today´´´s society with tools for academic, work or social use, such as the famous ChatGPT. Therefore, it also addresses the way in which AI tools create fakenews that misinforms the population with the aim of creting chaos or distorting reality; as well as deepfakes that imitate the voice, image of certain patterns of a person of a groups of people to commit scams on the internet, such as romance scam, phishing, doxxing, and identity theft or impersonation. Likewise, the aspects are addressed and analyzed, as well as others related to cybercrime and cybersecutity. The corollary of this research, in relation to the objectives set, was that, indeed, Artificial Intelligence or AI has a special participation in the comission of certain cybercrimes, that it is an adjuvant not a perpetrator of cybercrimes, and that, a contrario sensu, there are also AI tools that are used for the investigation of ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.51660/ridhs22316",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.jun33jvms",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.jun33jvms",
+            "title": "¿Por qué la IA no habla igual todos los idiomas? La brecha lingüística que esconden los algoritmos",
+            "publicationDate": "2025-12-08",
+            "workType": "posted-content",
+            "authors": [
+              "Isabel Muñoz"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.jun33jvms",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.55997/ps1006liii158pr2",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.55997/ps1006liii158pr2",
+            "title": "Contar a grandes rasgos la historia de la razón humana en los tiempos que anduvo separada de la revelación, para compararla con la historia de la misma razón iluminada por los resplandores de la fe divina",
+            "publicationDate": "2018-01-01",
+            "workType": "journal-article",
+            "authors": [
+              "Jenaro Buitrago de la Rosa, OP"
+            ],
+            "source": "Philippiniana Sacra",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.55997/ps1006liii158pr2",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:33410315",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3324/haematol.2020.s3",
+            "title": "LXII Congreso Nacional de la SEHH, XXXVI Congreso Nacional de la SETH Virtual, 26-30 de octubre, 2020.",
+            "publicationDate": "2020-10-23",
+            "workType": null,
+            "authors": [
+              "The Authors"
+            ],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3324/haematol.2020.s3",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC5080843",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LVIII Congreso Nacional de la Sociedad Española de Hematología y Hemoterapia, Santiago de Compostela, Spain, 20–22 de octubre, 2016",
+            "publicationDate": "2016-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC5080843",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "3e45f4d8727ff3a88088",
+    "slug": "analisis-del-concepto-de-resistencia-a-la-ia-en-la-ciencia-de-materiales",
+    "title": "Análisis del concepto de resistencia a la IA en la ciencia de materiales",
+    "excerpt": "Un estudio explora los límites computacionales de la inteligencia artificial frente a problemas fundamentales de la ciencia de materiales que podrían requerir enfoques experimentales.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-23T05:34:15.284Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "El concepto de resistencia a la IA",
+        "paragraphs": [
+          "El trabajo propone el término 'resistencia a la IA' para definir aquellos problemas dentro de la ciencia de materiales que ningún algoritmo conocido, incluida la inteligencia artificial, puede garantizar resolver en pasos polinómicos. El autor señala que, si bien la IA ha demostrado éxito en disciplinas abstractas y matemáticas, su aplicación en ciencias experimentales se ha limitado principalmente a acelerar procesos de cribado y propuesta de candidatos, dejando su capacidad para resolver problemas fundamentales en un estado de incertidumbre técnica."
+        ]
+      },
+      {
+        "heading": "Limitaciones computacionales y escalas",
+        "paragraphs": [
+          "Se plantea la hipótesis de que, a pesar del uso de una capacidad de cómputo masiva, la IA podría resultar insuficiente o poco rentable para abordar una clase amplia de problemas fundamentales. El estudio destaca una distinción relevante: mientras que la IA enfrenta barreras de complejidad computacional, los experimentos físicos no están sujetos a estas mismas limitaciones. Esta resistencia se manifiesta en múltiples niveles, abarcando desde la escala electrónica hasta la macroscópica, lo que sugiere una complejidad intrínseca en la materia."
+        ]
+      },
+      {
+        "heading": "Identificación de problemas críticos",
+        "paragraphs": [
+          "El análisis identifica siete áreas específicas que presentan esta resistencia algorítmica: interacciones multielectrónicas, el modelo Ising, optimización de cúmulos atómicos, predicción de estructuras cristalinas, reconstrucción de estructuras, conformación de polímeros y la optimización de parámetros de composición y procesamiento. Estos problemas representan desafíos donde la resolución mediante algoritmos actuales no está asegurada, subrayando la brecha entre el procesamiento de datos y la comprensión de fenómenos físicos complejos."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio establece que la ciencia de materiales posee problemas estructurales que la IA no puede resolver de manera garantizada debido a la complejidad computacional. Aunque la tecnología es útil para el cribado, la existencia de problemas 'resistentes' sugiere que la experimentación física sigue siendo un pilar necesario frente a las limitaciones de los algoritmos actuales."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+        "url": "https://arxiv.org/abs/2612.31364"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
