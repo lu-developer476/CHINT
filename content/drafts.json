@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T05:34:15.444Z",
+  "updatedAt": "2026-12-23T13:31:41.955Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -9277,6 +9277,206 @@
       ],
       "proposalPath": "editorial/proposals/2c317b16da8d7ba2e83c.json",
       "proposalCommittedAt": "2026-12-23T05:34:15.444Z"
+    },
+    {
+      "id": "079ee172850b40b9decd",
+      "candidateTitle": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+      "generatedAt": "2026-12-23T13:30:44.329Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la automatización de adversarios inteligentes en la planificación operativa mediante IA",
+        "dek": "Un estudio examina la integración de modelos de lenguaje y razonamiento geoespacial para simular fuerzas opositoras en entornos de wargaming.",
+        "summary": "El documento analiza el potencial de los modelos de lenguaje para actuar como fuerzas opositoras en simulaciones de combate, utilizando doctrina e inteligencia como base para su comportamiento. Se exploran avances en razonamiento geoespacial y estructuras de mando jerárquicas, aunque el estudio reconoce limitaciones significativas en la escala de las pruebas realizadas.",
+        "category": "inteligencia-artificial",
+        "sections": [
+          {
+            "heading": "El cambio de enfoque hacia el adversario inteligente",
+            "paragraph": "El trabajo plantea que, mientras la automatización en el desarrollo de cursos de acción ha progresado considerablemente, la automatización de los wargames que enfrentan estas opciones a un enemigo con capacidad de pensamiento es un área menos explorada pero más crítica. El autor sostiene que la capacidad de simular un adversario inteligente es el factor más relevante para la planificación operativa actual. Se propone que un modelo de lenguaje puede procesar doctrina, informes de inteligencia e intención del comandante en texto plano para actuar como una fuerza opositora cuyo comportamiento refleje el carácter doctrinal de la fuerza analizada.",
+            "source_ids": [
+              "primary:079ee172850b40b9decd"
+            ]
+          },
+          {
+            "heading": "Componentes técnicos para la viabilidad operativa",
+            "paragraph": "Para que este enfoque sea práctico, el artículo identifica dos avances tecnológicos fundamentales. Primero, el razonamiento geoespacial permite que los planes se fundamenten en terrenos reales en lugar de utilizar cuadrículas abstractas. Segundo, la implementación de una estructura de mando de dos niveles permite que un comandante superior establezca la intención general, mientras que los comandantes subordinados planifican para unidades individuales. Estos elementos buscan dotar a la simulación de una mayor coherencia con la realidad táctica y la jerarquía militar convencional.",
+            "source_ids": [
+              "primary:079ee172850b40b9decd"
+            ]
+          },
+          {
+            "heading": "Evidencia experimental y limitaciones de escala",
+            "paragraph": "Mediante el uso de un banco de pruebas interno, el estudio demuestra cómo la entrada de datos doctrinales moldea la personalidad del comandante de IA resultante, vinculando cada movimiento a una cláusula específica de la doctrina. No obstante, el autor identifica debilidades operativas mediante procesos de benchmarking. Es crucial señalar que la investigación presenta un límite de escala evidente: los experimentos y pruebas descritos no han sido ejecutados en niveles superiores al de pelotón, lo que restringe la generalización de los resultados a operaciones de mayor envergadura.",
+            "source_ids": [
+              "primary:079ee172850b40b9decd"
+            ]
+          }
+        ],
+        "conclusion": "El estudio propone un modelo donde la IA actúa como un adversario doctrinalmente coherente mediante el uso de modelos de lenguaje y datos geoespaciales. Sin embargo, los hallazgos se limitan a un entorno de pruebas controlado y a niveles tácticos de pequeña escala (pelotón), dejando pendiente la validación de estas capacidades en estructuras de mando superiores."
+      },
+      "references": [
+        {
+          "recordId": "primary:079ee172850b40b9decd",
+          "provider": "Fuente primaria",
+          "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+          "abstract": "arXiv:2612.35591v1 Announce Type: new Abstract: The automation of course of action development is well advanced. The automation of the wargame that tests those options against a thinking enemy is less discussed, and this article argues that it is the more consequential half, because of the recent advances the intelligent adversary is the one that matters most to a planner today. A language model can take in doctrine, intelligence reporting and commander's intent as plain text, then act within a wargame as an opposing force whose behaviour reflects the doctrinal character of the force it has read, with each move linked to the clause the model cites. Two further advances make this practical. Geospatial reasoning grounds a plan in real terrain rather than an abstract grid, and a two-level command structure lets a senior commander set the intent while junior commanders plan for individual units. The article reviews these developments, identifies the operational weaknesses that benchmarking exposes, and uses an internal testbed to show how doctrinal input shapes the AI commander that emerges. Nothing above platoon level has been run.",
+          "publicationDate": "2026-12-23T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.35591",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "d938114d7c461907213b",
+      "candidateTitle": "Motivated Emotional Mind: Selective Reactivation of Sensory Maps",
+      "generatedAt": "2026-12-23T13:31:10.680Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis del modelo Motivated Emotional Mind y la reactivación de mapas sensoriales",
+        "dek": "Un estudio basado en el modelo MEM explora cómo las proyecciones descendentes de una población de alto nivel pueden influir en la representación de características sensoriales tras la desaparición de un estímulo.",
+        "summary": "El trabajo investiga un circuito inspirado en la corteza visual dentro del marco del modelo Motivated Emotional Mind (MEM). Mediante simulaciones de spiking y un modelo de retroalimentación de dos niveles con retardo, los autores analizan la interacción entre un mapa sensorial de bajo nivel y una población integradora de características de alto nivel, evaluando la estabilidad del estado de reposo y la capacidad de reactivación de patrones aprendidos.",
+        "category": "tecnologia",
+        "sections": [
+          {
+            "heading": "Arquitectura del circuito y modelado matemático",
+            "paragraph": "La investigación se centra en un circuito derivado del modelo Motivated Emotional Mind (MEM) que emula la organización de la corteza visual. Este sistema establece una conexión entre un mapa sensorial de bajo nivel, análogo a la corteza visual primaria, y una población de nivel superior encargada de integrar características de objetos. El modelo emplea una vía de alimentación hacia adelante para señales sensoriales y proyecciones descendentes para la reactivación de patrones aprendidos. Los autores derivan un modelo de retroalimentación de dos niveles con retardo para identificar el umbral de pérdida de estabilidad del estado de reposo.",
+            "source_ids": [
+              "primary:d938114d7c461907213b"
+            ]
+          },
+          {
+            "heading": "Simulaciones de spiking y dinámica de la actividad",
+            "paragraph": "A través de simulaciones de spiking que incorporan excitación e inhibición local, se midió la actividad de alto nivel y la identidad de las características decodificadas en el mapa de bajo nivel tras el cese del estímulo (cue offset). En un conjunto de 384 ensayos distribuidos en 16 redes, la tasa de disparo media de la población de alto nivel superó el umbral en la ventana de 65 a 125 ms en el 90.4% de los casos con el circuito intacto. Al realizar un intercambio de los objetivos de las conexiones descendentes, la tasa de superación del umbral se mantuvo en un 90.1%, demostrando la persistencia de la actividad de alto nivel.",
+            "source_ids": [
+              "primary:d938114d7c461907213b"
+            ]
+          },
+          {
+            "heading": "Decodificación de características y efectos del intercambio",
+            "paragraph": "El estudio revela que la manipulación de las proyecciones descendentes altera la información decodificada en el nivel sensorial. Tras el intercambio de los objetivos de las conexiones, se decodificó la característica opuesta en 319 ensayos. No obstante, el factor temporal resultó crítico: al desplazar la ventana de observación apenas 5 ms hacia atrás, el resultado cambió a 322 decodificaciones de la característica consistente con el estímulo original. Estos datos sugieren que la influencia de la población de alto nivel sobre el mapa sensorial es dependiente de la dinámica temporal del circuito analizado.",
+            "source_ids": [
+              "primary:d938114d7c461907213b"
+            ]
+          }
+        ],
+        "conclusion": "El modelo MEM demuestra que las proyecciones descendentes pueden reactivar patrones de características aprendidas en mapas sensoriales tras la desaparición de un estímulo. Los hallazgos subrayan una fuerte dependencia de la ventana temporal para la decodificación de características, aunque el estudio se limita a simulaciones de spiking y un modelo matemático específico sin extender sus conclusiones a otros sistemas biológicos."
+      },
+      "references": [
+        {
+          "recordId": "primary:d938114d7c461907213b",
+          "provider": "Fuente primaria",
+          "title": "Motivated Emotional Mind: Selective Reactivation of Sensory Maps",
+          "abstract": "arXiv:2612.36029v1 Announce Type: new Abstract: Within the Motivated Emotional Mind (MEM) model, we investigate a circuit inspired by the organisation of the visual cortex. It connects a lower-level sensory map, as in primary visual cortex, to a higher-level population that integrates object features. The feedforward pathway conveys sensory signals, and descending projections can reactivate a pattern corresponding to a learned feature. We derive a two-level feedback model with delay from the MEM equations and identify the threshold at which the resting state loses stability. In a spiking simulation incorporating local excitation and inhibition, we measure higher-level activity and the identity of the feature decoded from the lower-level map separately after cue offset. Across 384 trials in 16 networks, the mean firing rate of the higher-level population exceeded threshold in the 65 up to125 ms window in 90.4 percent of trials in the intact circuit and 90.1 percent after the targets of descending connections were swapped. After this swap, the opposite feature was decoded in 319 trials. Shifting the window 5 ms earlier yielded 322 decodes of the cue-consistent feature. After a coordi",
+          "publicationDate": "2026-12-23T05:00:00.000Z",
+          "source": "arXiv — Neuroscience",
+          "url": "https://arxiv.org/abs/2612.36029",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "1a9a89efce427f2ee1c0",
+      "candidateTitle": "Levantamento de dados sobre abandonos e castrações de animais no Centro de Ciências Agrárias da Universidade Federal do Piauí",
+      "generatedAt": "2026-12-23T13:31:26.396Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis del abandono y control reproductivo animal en el campus de la UFPI",
+        "dek": "Un estudio descriptivo en el Centro de Ciências Agrárias de la Universidade Federal do Piauí examina la incidencia de abandono de mascotas y la ejecución de programas de castración durante el primer semestre de 2026.",
+        "summary": "El documento analiza la dinámica de abandono de perros y gatos y las acciones de control poblacional mediante castraciones en el CCA-UFPI. A través de un levantamiento de datos retrospectivo, se identifican patrones de ubicación de abandono y perfiles de especie y sexo en los procedimientos quirúrgicos realizados.",
+        "category": "humanidad",
+        "sections": [
+          {
+            "heading": "Contexto y metodología del estudio",
+            "paragraph": "La investigación aborda el abandono de animales domésticos en entornos universitarios como un problema que afecta el bienestar animal y la salud pública debido al riesgo de zoonosis. El estudio es de carácter descriptivo y retrospectivo, fundamentado en registros recopilados por estudiantes del proyecto de extensión AUMIGOS en el CCA-UFPI. Se analizaron dos bancos de datos independientes correspondientes al periodo de enero a junio de 2026, enfocándose en variables como especie, sexo y localización geográfica de los eventos.",
+            "source_ids": [
+              "primary:1a9a89efce427f2ee1c0"
+            ]
+          },
+          {
+            "heading": "Distribución de abandonos y perfiles de castración",
+            "paragraph": "Se registraron 18 casos de abandono, con una prevalencia de 10 felinos y 8 caninos, concentrándose principalmente en el Hospital Veterinario Universitario y las cercanías del canil. En cuanto al control reproductivo, se realizaron 18 castraciones, de las cuales 13 correspondieron a felinos (predominando los machos con ocho casos) y 5 a caninos. Es importante notar que los datos de abandono y los de castración se recolectaron de forma independiente, por lo que no existe una correspondencia directa entre los animales abandonados y los intervenidos.",
+            "source_ids": [
+              "primary:1a9a89efce427f2ee1c0"
+            ]
+          },
+          {
+            "heading": "Limitaciones y desafíos en el manejo poblacional",
+            "paragraph": "El estudio señala que las castraciones fueron ejecutadas en el NUPCelt bajo un proyecto financiado por PROEXT-PG/CAPES. A pesar de estas acciones, los resultados indican la persistencia del abandono en el campus. Un factor limitante identificado para el control poblacional efectivo es la presencia de individuos ferales, cuya captura resulta difícil. El trabajo sugiere que estas condiciones representan un desafío continuo para las estrategias de manejo de poblaciones de perros y gatos en el ámbito institucional.",
+            "source_ids": [
+              "primary:1a9a89efce427f2ee1c0"
+            ]
+          }
+        ],
+        "conclusion": "El estudio documenta la coexistencia de casos de abandono y programas de castración en la UFPI, destacando la predominancia de felinos en ambos registros. No obstante, la falta de vinculación directa entre los datos de abandono y los de castración, sumada a la dificultad de capturar animales ferales, limita la capacidad de establecer una relación causal inmediata entre las intervenciones y la reducción del abandono en el periodo analizado."
+      },
+      "references": [
+        {
+          "recordId": "primary:1a9a89efce427f2ee1c0",
+          "provider": "Fuente primaria",
+          "title": "Levantamento de dados sobre abandonos e castrações de animais no Centro de Ciências Agrárias da Universidade Federal do Piauí",
+          "abstract": "INTRODUÇÃO: O abandono de animais domésticos em ambientes universitários constitui uma problemática recorrente que compromete o bem-estar animal e representa um risco à saúde pública, favorecendo o crescimento descontrolado das populações de cães e gatos e a disseminação de zoonoses. Nesse contexto, programas institucionais de controle reprodutivo, como campanhas de castração, constituem estratégias relevantes para o manejo populacional desses animais em ambientes universitários. OBJETIVO: Descrever o perfil dos casos de abandono e das castrações de cães e gatos registrados no Centro de Ciências Agrárias da Universidade Federal do Piauí (CCA-UFPI), relacionando-os às ações de controle populacional desenvolvidas no local. MÉTODOS: Trata-se de um estudo descritivo, retrospectivo, baseado no levantamento de dados registrados por discentes integrantes do projeto de extensão AUMIGOS do CCA-UFPI, responsáveis pelo acompanhamento dos casos de abandono e das castrações realizadas no campus. Foram constituídos dois bancos de dados referentes ao período de janeiro a junho de 2026. Para os casos de abandono, foram consideradas as variáveis espécie e local de ocorrência, enquanto, para as castrações, foram consideradas espécie e sexo. RESULTADOS: Durante o período avaliado, foram identificados 18 casos de abandono, sendo 10 felinos e oito caninos, com maior concentração de ocorrências no Hospital Veterinário Universitário e nas proximidades do canil, com quatro casos em cada local, seguidos pelo Colégio Técnico de Teresina e pelo restaurante universitário, com três casos em cada, e pelas lanchonetes, com dois casos. Os demais registros distribuíram-se por outros locais do campus. No mesmo período, foram realizadas 18 castrações, sendo 13 em felinos (cinco fêmeas e oito machos) e cinco em caninos (três fêmeas e dois machos), com predomínio de felinos machos. Os procedimentos foram realizados no NUPCelt, no âmbito de um projeto financiado pelo PROEXT-PG/CAPES. Os levantamentos foram conduzidos de forma independente, sem correspondência direta entre os animais abandonados e aqueles submetidos à castração. CONCLUSÃO: Os resultados evidenciam a persistência do abandono de animais no ambiente universitário e os desafios relacionados ao controle populacional, especialmente diante da presença de indivíduos ferais de difícil captura. Ressalta-se a necessidade de fortalecimento d",
+          "publicationDate": "2026-12-21T00:00:00.000Z",
+          "source": "OpenAlex — Veterinary",
+          "url": "https://doi.org/10.5281/zenodo.25502543",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "ac7c8cc46f86a01fc217",
+      "candidateTitle": "A vitamin B2 compound could unlock a hidden immune defense against cancer",
+      "generatedAt": "2026-12-23T13:31:41.955Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Potencial de un compuesto derivado de la vitamina B2 en la activación inmunitaria contra el cáncer",
+        "dek": "Un hallazgo científico sugiere que la interacción entre un derivado de la vitamina B2 y bacterias en tumores pulmonares podría activar una rama inmunitaria previamente desatendida.",
+        "summary": "Investigadores han identificado un compuesto basado en la vitamina B2 que, al interactuar con bacterias presentes en tumores pulmonares, podría despertar una respuesta del sistema inmunitario. Este mecanismo plantea la posibilidad de desarrollar inmunoterapias más accesibles y menos dependientes de la personalización extrema.",
+        "category": "ciencia",
+        "sections": [
+          {
+            "heading": "Mecanismo de interacción biológica",
+            "paragraph": "El estudio describe un proceso en el cual un compuesto derivado de la vitamina B2 actúa en conjunto con bacterias localizadas en el interior de tumores pulmonares. Esta interacción tiene como objetivo principal la activación de una rama del sistema inmunitario que, según el reporte, ha sido ignorada o subestimada en investigaciones previas. El enfoque se centra en cómo esta sinergia biológica puede desencadenar una respuesta defensiva contra las células cancerosas.",
+            "source_ids": [
+              "primary:ac7c8cc46f86a01fc217"
+            ]
+          },
+          {
+            "heading": "Implicaciones para la inmunoterapia",
+            "paragraph": "La identificación de este mecanismo abre una vía de investigación hacia una nueva generación de tratamientos oncológicos. El documento plantea que este descubrimiento podría facilitar el desarrollo de inmunoterapias que sean más accesibles para la población general. A diferencia de los modelos actuales, este enfoque sugiere una reducción en la dependencia de los tratamientos altamente personalizados, buscando una alternativa terapéutica con un alcance potencialmente más amplio.",
+            "source_ids": [
+              "primary:ac7c8cc46f86a01fc217"
+            ]
+          },
+          {
+            "heading": "Alcance y naturaleza del hallazgo",
+            "paragraph": "Es importante señalar que la información presentada se basa en la capacidad de este compuesto para despertar una respuesta inmunitaria específica en entornos de tumores pulmonares. El trabajo se posiciona como una base para futuras investigaciones en inmunoterapia, aunque el extracto no detalla los protocolos clínicos necesarios para validar su eficacia en humanos. La propuesta se mantiene en el ámbito de la posibilidad científica para transformar la accesibilidad de los tratamientos actuales.",
+            "source_ids": [
+              "primary:ac7c8cc46f86a01fc217"
+            ]
+          }
+        ],
+        "conclusion": "El hallazgo identifica un potencial mecanismo de activación inmunitaria mediante un derivado de la vitamina B2 y bacterias tumorales. Si bien ofrece una hipótesis prometedora para crear inmunoterapias más accesibles y menos personalizadas, su aplicación clínica definitiva requiere de validación adicional más allá de la interacción biológica descrita."
+      },
+      "references": [
+        {
+          "recordId": "primary:ac7c8cc46f86a01fc217",
+          "provider": "Fuente primaria",
+          "title": "A vitamin B2 compound could unlock a hidden immune defense against cancer",
+          "abstract": "Scientists have discovered that a compound derived from vitamin B2 can work with bacteria inside lung tumors to awaken a powerful but overlooked branch of the immune system. The discovery could pave the way for a new generation of cancer immunotherapies that are more accessible and less dependent on personalized treatments.",
+          "publicationDate": "2026-12-12T12:28:04.000Z",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209235649.htm",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
