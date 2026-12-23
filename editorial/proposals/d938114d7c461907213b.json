@@ -1,0 +1,617 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "d938114d7c461907213b",
+  "createdAt": "2026-12-23T13:31:10.680Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-neuro",
+    "name": "arXiv — Neuroscience",
+    "url": "https://arxiv.org/abs/2612.36029",
+    "publishedAt": "2026-12-23T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio investiga el modelo 'Motivated Emotional Mind' (MEM) mediante un circuito inspirado en la corteza visual. El modelo conecta un mapa sensorial de bajo nivel con una población de alto nivel que integra características de objetos. A través de un modelo de retroalimentación de dos niveles con retardo y simulaciones de spiking, los autores analizan cómo las proyecciones descendentes pueden reactivar patrones de características aprendidas. Los resultados muestran que, tras un intercambio de los objetivos de las conexiones descendentes, se decodificó la característica opuesta en 319 ensayos, sugiriendo que la actividad de alto nivel influye en la representación sensorial tras la desaparición del estímulo.",
+    "research_questions": [
+      "¿Cómo influyen las proyecciones descendentes de una población de alto nivel en la reactivación de mapas sensoriales de bajo nivel?",
+      "¿Cuál es el umbral en el que el estado de reposo pierde estabilidad en un modelo de retroalimentación de dos niveles con retardo?",
+      "¿Cómo afecta el tiempo de respuesta (ventana temporal) a la consistencia de la decodificación de características tras el cese del estímulo?"
+    ],
+    "claims_to_verify": [
+      "Las proyecciones descendentes pueden reactivar patrones correspondientes a una característica aprendida en el mapa sensorial.",
+      "La actividad de la población de alto nivel supera el umbral en la ventana de 65 a 125 ms en el 90.4% de los ensayos en circuitos intactos.",
+      "El intercambio de los objetivos de las conexiones descendentes provoca la decodificación de la característica opuesta.",
+      "Un desplazamiento de 5 ms en la ventana de observación altera la consistencia de la decodificación de la característica."
+    ],
+    "limitations": [
+      "El estudio se basa en simulaciones de spiking y modelos matemáticos, no en datos experimentales in vivo.",
+      "El texto se corta abruptamente al final, omitiendo conclusiones o datos adicionales.",
+      "La muestra se limita a 384 ensayos en 16 redes simuladas."
+    ],
+    "suggested_angle": "El papel de la retroalimentación de alto nivel en la reconfiguración de la percepción sensorial bajo el modelo MEM.",
+    "confidence": "medium"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-23T13:28:49.537Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "Las proyecciones descendentes pueden reactivar patrones correspondientes a una característica aprendida en el mapa sensorial.",
+        "searchedAt": "2026-12-23T13:28:27.051Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4312208954",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4312208954",
+            "doi": "https://doi.org/10.36737/9786287627031",
+            "title": "A propósito del desarrollo del pensamiento y las posibilidades comunicativas : una experiencia de trabajo entre aprendientes – enseñantes",
+            "publicationDate": "2022-12-14",
+            "workType": "book",
+            "authors": [
+              "Secretaría de Educación del Distrito",
+              "Tovar Cortés Elsa"
+            ],
+            "source": null,
+            "abstract": "Este libro da cuenta de la experiencias, memorias y registro de los aprendizajes en la División de Educación Comunitaria, un espacio de grupos de maestros que potenciaron el desarrollo humano desde el Equipo Técnico de Investigación, cuyos miembros coordinaron cada factor de desarrollo y campo de formación: en el caso de Elsa Tovar, la coordinación del desarrollo del pensamiento y la posibilidad comunicativa. Con este grupo se propuso convivenciar un proceso de autocapacitación que permitiese paulatinamente borrar la impronta social de enseñar con modelos que muestran la realidad como réplica, en su oposición a un modelo donde a través de interacciones físicas, vivencias-experiencias sociales y de abstracciones tanto empíricas como reflexivas se llegase a conceptualizaciones, reconceptualizaciones y re-elaboraciones conceptuales.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.36737/9786287627031",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2994897964",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2994897964",
+            "doi": "https://doi.org/10.35537/10915/86792",
+            "title": "Neuroanatomía y neurofisiología en psicología: Neuroplasticidad y comportamiento",
+            "publicationDate": "2019-01-01",
+            "workType": "book",
+            "authors": [
+              "Augusto Leonardo Luisi"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "Con un recorrido de progresiva complejidad, este libro alcanza una actitud crítica y reflexiva en torno a las bases neurobiológicas del psiquismo. Estableciendo el nexo entre la Psicología y la Biología en el campo de la Neurociencia, se abordan los mecanismos del procesamiento de la información, consciente y no consciente, asociando las actividades psíquicas a la sensoriomotricidad. Se analizan los procesos cognitivos dependientes del control ejecutivo, como la toma de decisiones, el razonamiento y la resolución de problemas. Se enfoca el rol del cerebro en la cognición social, en la regulación del comportamiento humano, del ciclo vigilia sueño, del estado de conciencia, y de la percepción de la realidad. Y a través de las bases neurales de las emociones y de la memoria, se estudian los mecanismos cerebrales involucrados en la adaptación y en la supervivencia que le permiten al sujeto alcanzar un aprendizaje basado en la neuroplasticidad.",
+            "citedByCount": 5,
+            "url": "https://doi.org/10.35537/10915/86792",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7164940674",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7164940674",
+            "doi": "https://doi.org/10.5281/zenodo.20721063",
+            "title": "Neurociencia Universal — El Cerebro como Sistema de Tensiones, Coherencias, Atractores, Rupturas e Ingeniería Inversa",
+            "publicationDate": "2026-06-16",
+            "workType": "book",
+            "authors": [
+              "ERICK OMAR SANTOS HERNANDEZ"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "Este volumen, segundo en la Serie Universal, aplica el marco T-C-A-R-II al sistema nervioso humano, reinterpretando la neurociencia como un sistema de tensiones electroquímicas, coherencias anatómicas y funcionales, atractores cognitivos, rupturas patológicas e ingeniería inversa computacional. El libro recorre todos los niveles de organización del cerebro: desde la neurona y la sinapsis hasta las redes cerebrales, los sistemas sensoriales y motores, las funciones cognitivas superiores, la consciencia, el desarrollo, la neurociencia social, la psicopatología y la neurociencia del futuro. Integra hallazgos clásicos —como el modelo de Hodgkin-Huxley, la regla de Hebb, la plasticidad sináptica y la neuroanatomía funcional— con avances contemporáneos en neuroimagen, optogenética, conectómica, inteligencia artificial y teoría de energía libre. Cada capítulo incluye una tabla T-C-A-R-II que sintetiza la dinámica del operador dominante en ese nivel. El resultado es un marco unificado para comprender el cerebro como el sistema más complejo del universo conocido, capaz de generar experiencia subjetiva, aprendizaje, conducta, lenguaje y consciencia mediante la interacción organizada de miles",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.20721063",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7226059769",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7226059769",
+            "doi": null,
+            "title": "“Tendencias de Perfiles Básicos de Gestión de los Futuros Profesionales de las Carreras de Pedagogía en Educación Física, de Terapia en Actividad Física y Salud y de Entrenador Deportivo de la Universidad de Santiago de Chile”",
+            "publicationDate": "2026-06-09",
+            "workType": "dissertation",
+            "authors": [
+              "Andrés Arnoldo Moreno Villafaña"
+            ],
+            "source": "RUJA (Universidad de Jaén)",
+            "abstract": "RESUMEN EN CASTELLANO El estudio, pretende identificar, tempranamente, las tendencias de estilos de gestión de estudiantes en formación en las especialidades de Pedagogía en Educación Física, Terapia en Actividad Física y Salud, y, Entrenador Deportivo de la Universidad de Santiago de Chile, a través de la aplicación del Test de Estilo de Efectividad Gerencial que tiene como sustento la teoría de las tres dimensiones de William Reddin (3D): Orientación hacia las relaciones, Orientación hacia las tarea y Efectividad. Los resultados obtenidos, en gran medida reflejan el perfil de cada persona. Cada uno debe ser capaz de aceptar dicho perfil para establecer un plan de mejora para perfeccionar su estilo y conseguir mejores logros en su desempeño y le permita acercarse a los indicadores de impacto esperados. El marco teórico de este trabajo enuncia una variedad de ciencias y disciplinas que deben considerarse para que cada uno, necesariamente deba manejar en su desempeño profesional. RESUMEN EN INGLÉS The study aims to identify, at an early stage, the trends in management styles of students in training in the specialties of Pedagogy in Physical Education, Physical Activity Therapy and H",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7226059769",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7252697827",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7252697827",
+            "doi": "https://doi.org/10.22370/actas.ciauv.2026",
+            "title": "Actas VIII Jornadas de Investigación y Experimentación Artística. Centro de investigaciones artísticas de la Universidad de Valparaíso",
+            "publicationDate": "2026-01-01",
+            "workType": "book",
+            "authors": [
+              "Patricia Artés Ibáñez"
+            ],
+            "source": null,
+            "abstract": "organizadas por el Centro de Investigaciones Artísticas de la Universidad de Valparaíso (CIA-UV), los días 26, 27 y 28 de agosto de 2026, en la Sala Rubén Darío y las dependencias del CIAE de la Universidad de Valparaíso. Las contribuciones publicadas incluyen ponencias, guiones de perfoconferencias, ensayos visuales y otros materiales que dan cuenta de la diversidad de formatos y aproximaciones a la investigación artística. En coherencia con el propósito de estas actas de dar cuenta de lo acontecido durante las Jornadas, se han respetado los estilos y modos de presentación de las contribuciones originales.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22370/actas.ciauv.2026",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "crossref:10.17227/ted.num18-456",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.17227/ted.num18-456",
+            "title": "EL SENTIDO, UNA CARACTERÍSTICA IMPORTANTE EN LAS SITUACIONES",
+            "publicationDate": "2005-07-22",
+            "workType": "journal-article",
+            "authors": [
+              "Francisco Javier Camelo Bustos",
+              "Gabriel Mancera Ortiz"
+            ],
+            "source": "TED: Tecné, Episteme y Didaxis",
+            "abstract": "En los últimos 30 años, desde investigaciones internacionales en educación matemática, se ha construido una base crítica a la perspectiva de enseñanza tradicional en matemáticas. Paralela a ésta se han desarrollado alternativas que centran su atención no en la enseñanza, sino en el aprendizaje. Una de ellas es el aprendizaje a través de las situaciones problema, potenciando de esta manera el trabajo autónomo de los estudiantes y desarrollando procesos de aprendizaje signifi cativos con un mayor sentido para ellos. El presente documento muestra una perspectiva teórica sobre el aprendizaje de las matemáticas, basado en las situaciones problema, teniendo en cuenta elementos tanto de la teoría de los campos conceptuales como de las situaciones didácticas.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.17227/ted.num18-456",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24215/26185474e019",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24215/26185474e019",
+            "title": "Crowdfunding, una solución de financiamiento alternativo para el sistema de emprendimiento e innovación. Análisis de las implicaciones tributarias en el Ecuador",
+            "publicationDate": "2022-05-05",
+            "workType": "journal-article",
+            "authors": [
+              "Stalin O. Guamán Aguiar",
+              "Patricia E. Saltos Zúñiga"
+            ],
+            "source": "Proyecciones",
+            "abstract": "Durante décadas, tanto el sistema financiero como el sistema bursátil han sido los mecanismos de financiamiento convencionales para quienes han querido emprender o garantizar su inversión. No obstante, estos sectores han impuesto sus regulaciones limitando, en muchos casos, su accesibilidad. Es así que, surge un mecanismo de financiamiento alternativo conocido como crowdfunding (CF)[1]; una vía que ha permitido, especialmente, llevar a cabo proyectos de donación e inversión. El crowdfunding ha experimentado un fuerte crecimiento a nivel mundial; sin embargo, en el Ecuador es totalmente nuevo; a partir de la creación de la Ley Orgánica de Emprendimiento e Innovación y su Reglamento en el 2020 se permite la institución de plataformas de fondos colaborativos o –crowdfunding– debidamente reguladas y acreditadas; No obstante, por su reciente implementación, su impacto no ha podido ser evaluado El presente artículo pretende analizar los beneficios y riesgos inherentes por el uso del crowdfunding y las implicaciones tributarias para los promotores e inversores; y, la eficacia de este mecanismo de financiamiento con la finalidad de garantizar la sostenibilidad del sistema de emprendimiento",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.24215/26185474e019",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31819/9783964566584-003",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31819/9783964566584-003",
+            "title": "Mapa de desmembraciones territoriales de Bolivia",
+            "publicationDate": "2017-12-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Bolivia en el siglo XXI",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31819/9783964566584-003",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.55277/researchhub.untvd44s.1",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.55277/researchhub.untvd44s.1",
+            "title": "SOÑARÁN EN EL JARDÍN (MAPA DE LAS LENGUAS) ePub gratis",
+            "publicationDate": "2026-05-03",
+            "workType": "report",
+            "authors": [
+              "Richard Forbes"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.55277/researchhub.untvd44s.1",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.52195/pm.v20i1.859",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.52195/pm.v20i1.859",
+            "title": "Desmontando las políticas públicas en el sector de la vivienda en la España del siglo XXI: una perspectiva de las externalidades negativas que pueden llegar a tener las ayudas",
+            "publicationDate": "2023-07-25",
+            "workType": "journal-article",
+            "authors": [
+              "ESMERALDA GÓMEZ LÓPEZ"
+            ],
+            "source": "REVISTA PROCESOS DE MERCADO",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.52195/pm.v20i1.859",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La actividad de la población de alto nivel supera el umbral en la ventana de 65 a 125 ms en el 90.4% de los ensayos en circuitos intactos.",
+        "searchedAt": "2026-12-23T13:28:35.740Z",
+        "resultCount": 6,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 1
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4303980308",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4303980308",
+            "doi": "https://doi.org/10.20868/upm.thesis.3707",
+            "title": "Ruido de la aviación militar y sus efectos sobre el corazón de las tripulaciones y personal de tierra",
+            "publicationDate": "2010-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Fredesvinda M. Méndez Castillo"
+            ],
+            "source": null,
+            "abstract": "In the last years, some of the factors contributing to human mortality rate are cardiovascular diseases. Unfortunately, new factors such as environmental noise have now added to the equation. On top of this, there is lack of scientific work that actually proves the connection between heart diseases and noise impact. Instead, research has been devoted to demonstrate auditory route as the means through which neuro-hormonal changes are induced, resulting in cardiovascular variation. Pathologies mostly studied in aviation medicine are related to pressure, altitude, acceleration, and the relationship between circadian rhythm, time zones and subjects’ immobility, during long flights. But what is the case for subjects exposed to airplane noise during working hours? Statistics show that most of these subjects’ main cause of impairment is due to cardiac pathologies. So, noise might be presumed as a factor of risk for the heart. For this reason, in this thesis the non-auditory effects of noise and its potential role as cardiac pathology generator, caused by military aircrafts on crew members and ground maintenance staff, is analyzed. This research was possible thanks to the Venezuelan Milita",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.20868/upm.thesis.3707",
+            "primaryField": "Physics and Astronomy"
+          },
+          {
+            "recordId": "crossref:10.53287/thob6377pi28g",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.53287/thob6377pi28g",
+            "title": "Nivel de conocimiento sobre el Síndrome de Down de la población femenina en edad fértil de las ciudades de La Paz y El Alto, Bolivia",
+            "publicationDate": "2025-02-25",
+            "workType": "journal-article",
+            "authors": [
+              "German Melean"
+            ],
+            "source": "Salud Pública en Acción",
+            "abstract": "Introducción. El Síndrome de Down es una condición genética causada por la trisomía del cromosoma 21, que ocurre por un error de disyunción durante la meiosis, siendo el principal factor de riesgo la edad materna. En la población hay poca información sobre el Síndrome de Down, por esta razón se decide realizar el presente estudio, para medir el nivel de conocimiento sobre el Síndrome de Down de la población femenina en edad fértil de la ciudad de La Paz y El Alto. Método. Tipo de estudio descriptivo transversal, en el que participaron 302 mujeres en edad fértil entre los 15 y los 45 años, residentes de la ciudad de La Paz y El Alto, a través de una encuesta, previo consentimiento informado. Resultados. El 59 % desconoce qué es el Síndrome de Down, 8 % indicó que va relacionado con retraso mental y la edad materna fue reconocida como factor de riesgo en un 15%. A pesar del conocimiento sobre Síndrome de Down, el 60% se harían pruebas durante el embarazo para saber si su hijo tendría Síndrome de Down y el 20 % optaría por interrumpir su embarazo en caso de su diagnóstico en edad gestacional. Conclusiones. La mayoría de la población femenina estudiada, desconoce la etiología y el prin",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.53287/thob6377pi28g",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24310/riccafd.2020.v9i3.9996",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24310/riccafd.2020.v9i3.9996",
+            "title": "Construyendo un marco en el desarrollo y creación de circuitos funcionales en el deporte de alto rendimiento una visión desde la fisioterapia: un estudio de reflexión",
+            "publicationDate": "2020-12-22",
+            "workType": "journal-article",
+            "authors": [
+              "Jose Ivan Alfonso Mantilla"
+            ],
+            "source": "Revista Iberoamericana de Ciencias de la Actividad Física y el Deporte",
+            "abstract": "Introducción En el deporte de alto rendimiento, las habilidades físicas juegan un papel fundamental en el desarrollo de atletas de nivel élite, dichas habilidades pueden ser adaptadas a ciclos de carga específicos con el fin de desarrollar periodos de adaptación y optimización de estas cualidades. En la actualidad, los conceptos de movimiento, evaluación funcional, rehabilitación funcional y entrenamiento funcional han sido los más utilizados en el área deportiva, se realizan adaptaciones específicas de enfoques integrales del movimiento corporal humano basado en factores neuromusculares, sinergias musculares, aprendizaje motor, control motor, fuerza, potencia, velocidad mediada por metodologías de entrenamiento específico. Metodología se realizó un estudio de reflexión basado en una revisión de literatura que tenía como fin describir un marco en el desarrollo y creación de circuitos funcionales de movimiento por habilidad física, se realizó la revisión de evidencia científica en bases de datos como Pubmed, EBSCO, Medline, Scopus, Google académico y con términos DeCS: High Performance Sport, Functional Training, Physical Theraphy, Physical abilities, Movement screening, Circuit Tra",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.24310/riccafd.2020.v9i3.9996",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35537/10915/139815",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/139815",
+            "title": "¿Cómo distribuye el Ministerio de Educación de la Nación el capital cultural de la educación física en relación a la población con discapacidad en el nivel superior en la República Argentina?",
+            "publicationDate": "2022-08-03",
+            "workType": "dissertation",
+            "authors": [
+              "Jonatan Laspina"
+            ],
+            "source": null,
+            "abstract": "El énfasis en la Política Educativa de la República Argentina está centrado en “trabajar junto a las provincias por una educación cada vez más inclusiva y generadora de oportunidades para todos los argentinos” (frase de presentación del portal web oficial del Ministerio de Educación de la Nación: https://www.argentina.gob.ar/educacion); siendo su responsabilidad primordial “(…) proveer una educación integral, permanente y de calidad para todos/as los/as habitantes de la Nación, garantizando la igualdad, gratuidad y equidad en el ejercicio de este derecho (…), asegurando una educación de calidad con igualdad de oportunidades y posibilidades, sin desequilibrios regionales ni inequidades sociales”. Por lo tanto, es responsabilidad del Ministerio de Educación de la Nación a través del Instituto Nacional de Formación Docente (IFOD) -organismo desconcentrado de dicho ministerio- delinear un Diseño Curricular para el Profesorado en Educación Física que a nivel nacional, jurisdiccional e institucional resulte acorde a dicho dilema planteado, asegurando el derecho a una formación de calidad a todos los estudiantes (independientemente de sus particularidades personales, sociales, culturales,",
+            "citedByCount": 5,
+            "url": "https://doi.org/10.35537/10915/139815",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.21678/978-9972-57-469-6-3",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.21678/978-9972-57-469-6-3",
+            "title": "Concentración de la actividad económica y de la población en el Perú, 1795-2018",
+            "publicationDate": "2021-07",
+            "workType": "book-chapter",
+            "authors": [
+              "Bruno Seminario",
+              "Luis Palomino"
+            ],
+            "source": "En búsqueda de un desarrollo integral: 20 ensayos en torno al Perú del Bicentenario",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.21678/978-9972-57-469-6-3",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.1205",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.1205",
+            "title": "Estudio de la actividad de conmutación de circuitos electrónicos digitales descritos en el nivel de transferencia de registros mediante técnicas probabilísticas. Propuesta de un método de estimación",
+            "publicationDate": "2022-10-10",
+            "workType": "dissertation",
+            "authors": [
+              "Felipe Machado Sánchez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.1205",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El intercambio de los objetivos de las conexiones descendentes provoca la decodificación de la característica opuesta.",
+        "searchedAt": "2026-12-23T13:28:43.283Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7242666377",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7242666377",
+            "doi": null,
+            "title": "La velocidad de procesamiento y la comprensión lectora de los estudiantes de 4to año de EGB de la unidad educativa Juan Montalvo de la ciudad de Sangolquí",
+            "publicationDate": "2017-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Beatriz Isabel Analuisa Candonga"
+            ],
+            "source": "Repositorio Digital de la Universidad Central del Ecuador",
+            "abstract": "La presente investigación abordó la Velocidad de Procesamiento y la Comprensión Lectora, problema educativo en los niños y niñas de cuarto año de Educación General Básica de la Unidad Educativa “Juan Montalvo” en el año lectivo 2015-2016. Tuvo como objetivos establecer la relación que existe entre las dos variables, la Velocidad de Procesamiento y la Comprensión lectora, con un enfoque cualitativo de tipo correlacional, se aplicó el subíndice Velocidad de Procesamiento y la Prueba ACL de Comprensión Lectora a 200 estudiantes, con una correlación 0,5 directa y significativa, lo que determina que a mayor Velocidad de Procesamiento mejor nivel de comprensión lectora. Ante esta problemática se elabora una propuesta denominada “Estrategias Didácticas para estimular la velocidad de procesamiento y mejorar la comprensión lectora de cuarto Año de Educación Básica General”.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7242666377",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7252504811",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7252504811",
+            "doi": null,
+            "title": "Análisis de la influencia de los factores externos en la QoS del Servicio Móvil Avanzado en algunas zonas de la provincia de Pichincha y propuestas para el mejoramiento de la QoS",
+            "publicationDate": "2014-02-04",
+            "workType": "dissertation",
+            "authors": [
+              "Liliana Raquel Guanga Baldeón"
+            ],
+            "source": "Repositorio Digital (Escuela Politécnica Nacional)",
+            "abstract": "El proyecto contempla un análisis de la influencia de factores externos en los parámetros de calidad de servicio (QoS) controlados por la SUPERTEL a las operadoras del SMA (Servicio Móvil Avanzado), en base a mediciones de campo del nivel de potencia de señal recibida (cobertura) en tecnologías 2G y 3G en algunas zonas de la provincia de Pichincha. Se describen los fundamentos del SMA, situación actual y marco regulatorio en Ecuador. Además se incluyen conceptos de propagación en un canal móvil y la QoS que se debe brindar en un servicio de telecomunicaciones. Se establecen y analizan diferentes factores que afectan a la QoS en las redes móviles. Se describen sistemas, herramientas de medición y programas de procesamiento empleados por la SUPERTEL. Se definen escenarios para la realización y evaluación de las pruebas de los parámetros de QoS. Se obtiene el parámetro deseado (rxpower o Ec/Io) en cada una de mediciones realizadas, se analiza y evalúa el servicio que ofrece cada Operadora; se determina el nivel de calidad de servicio, factores influyentes y su grado de influencia. Una vez obtenidos y analizados los resultados se proponen alternativas en la estructura de la red y así e",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7252504811",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2469762389",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2469762389",
+            "doi": null,
+            "title": "Amor, género y clase social: la experiencia de los adultos jóvenes en la ciudad de Madrid",
+            "publicationDate": "2015-10-21",
+            "workType": "dissertation",
+            "authors": [
+              "Concepción Castrillo Bustamante"
+            ],
+            "source": "Library Open Repository (Universidad Complutense Madrid)",
+            "abstract": "El objetivo fundamental de esta tesis doctoral es comprender, desde un punto de vista sociológico, la experiencia del amor y la pareja de los adultos jóvenes heterosexuales en la ciudad de Madrid. Esta experiencia es multidimensional y en base a los diferentes niveles en los que se desarrolla hemos planteado los objetivos específicos de esta investigación, que pasamos a enumerar: 1) Conocer las formas y procesos de emparejamiento de los y las jóvenes y la composición interna de las parejas en términos de las categorías sociológicas en las que se encuadran sus miembros. 2) Identificar los “repertorios culturales” (Swidler, 2001) con los que los adultos jóvenes dan sentido a su experiencia y cuáles son los usos que hacen de tales repertorios. 3) Comprender el manejo de las emociones en lo que respecta al amor y la pareja. Abordaremos las prácticas que implican “gestión emocional” en las relaciones de pareja y las estrategias que se ponen en práctica para lidiar con las propias emociones. 4) Analizar la modelación social del deseo a través del estudio de los ideales de masculinidad y feminidad asumidos como atractivos en la pareja o la potencial pareja. Todo ello será analizado tenien",
+            "citedByCount": 8,
+            "url": "https://openalex.org/W2469762389",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2248465619",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2248465619",
+            "doi": null,
+            "title": "Estudio y comparación de la tecnología de los sistemas móviles",
+            "publicationDate": "2000-07-01",
+            "workType": "dissertation",
+            "authors": [
+              "Juan José Robayo Contreras"
+            ],
+            "source": "Repositorio Digital (Escuela Politécnica Nacional)",
+            "abstract": "Las comunicaciones móviles han evolucionado desde varios años atrás, se comenzó con el empleo de sistemas para grupos privados como el caso del paging o del trunking, los que funcionan en frecuencias fijas de tal forma que todos los miembros del grupo pueden escuchar los mensajes. Luego se crean los sistemas móviles públicos que en la región de América se los conoce como celulares, que a diferencia de los anteriores trabajan con canales al azar dentro de un ancho de banda. La comunicaciones móviles se clasifican en tres generaciones: tecnología analógica AMPS, TACS, NMT, C-450; tecnología digital dentro del área local DAMPS, COMA, GSM, tecnología digital com cobertura mundial GSM 1900, FCS. También incluye un breve resumen de los objetivos que el IMT 2000 está tratando de establecer.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2248465619",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W162029182",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W162029182",
+            "doi": null,
+            "title": "Diseño de un sistema de telemetría y telecontrol (SCADA) para la red de distribución de agua potable de la ciudad de Loja",
+            "publicationDate": "2010-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Leonel Francisco Aleaga Loaiza"
+            ],
+            "source": "Repositorio Institucional (Universidad de Cuenca)",
+            "abstract": "El presente trabajo está estructurado en 4 capítulos que corresponde al estudio de factibilidad y las bases de diseño del sistema de telemetría y telecontrol para la red de agua potable de la ciudad de Loja, aquí se aborda primero una fase introductoria de los principios teóricos para luego realizar el diagnostico del estado actual de la red para conformar las bases del diseño de la solución. Se desarrolla las fases de diseño de acuerdo a la secuencia de los niveles inferior a superior en forma de la pirámide del modelo de referencia de automatización de sistemas CIM, en cada nivel se deja constancia de la tecnología de especificaciones de comunicación, instrumentación y automatización necesarias esto acompañado de las especificaciones técnicas de los equipos en cada caso. En el ultimo capitulo se realiza el análisis económico en cuanto a las ventajas cuantitativas que traería la implantación del presente proyecto.",
+            "citedByCount": 3,
+            "url": "https://openalex.org/W162029182",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "crossref:10.18356/60d5f3b1-es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18356/60d5f3b1-es",
+            "title": "Acceso a los mercados (intercambio comercial)",
+            "publicationDate": "2012-12-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Informes del Grupo de Tareas Sobre el Desfase en el Logro de los Objetivos de Desarrollo del Milenio",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18356/60d5f3b1-es",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20318/universitas.2025.9588",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20318/universitas.2025.9588",
+            "title": "Conexiones entre la ética animalista y la protección de los derechos humanos en el marco de los objetivos de desarrollo sostenible",
+            "publicationDate": "2025-06-13",
+            "workType": "journal-article",
+            "authors": [
+              "Daniel Romero Campoy"
+            ],
+            "source": "UNIVERSITAS. Revista de Filosofía, Derecho y Política",
+            "abstract": "Este artículo pretende evidenciar las conexiones entre la ética animalista y la protección de los derechos humanos en relación con los Objetivos de Desarrollo Sostenible (ODS). Los argumentos se desarrollan en torno a tres ejes: (1) Vidas, cambio climático y sostenibilidad, (2) Alimentación, salud y bienestar y (3) Justicia, paz y convivencia. Este trabajo sugiere que para proteger algunos derechos humanos es necesario abandonar cualquier manifestación de la lógica de la dominación, especialmente la referida al resto de animales. Además, la evidencia científica muestra que la explotación animal tiene consecuencias negativas no solo para el resto de animales, sino también para los humanos, ya que conlleva peores indicadores medioambientales y de salud. Al contrario de lo que generalmente se piensa, la ética animalista puede ser compatible con el discurso de los derechos humanos.",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.20318/universitas.2025.9588",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv2zp4x57.10",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv2zp4x57.10",
+            "title": "EJEMPLOS DE ANÁLISIS DE LA APLICACIÓN DE LAS NORMAS O DE LA CONSECUCIÓN DE SUS OBJETIVOS EN LOS INFORMES DE LAS ICEX",
+            "publicationDate": "2021-09-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Las instituciones de control, el análisis conductual y el derecho a la buena regulación",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv2zp4x57.10",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.61303/2735668x.v1i1.12",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.61303/2735668x.v1i1.12",
+            "title": "El papel de la traducción en el aula comunicativa: otra forma de abordar los objetivos de conexiones y comparaciones de los estándares",
+            "publicationDate": "2022-11-30",
+            "workType": "journal-article",
+            "authors": [
+              "Manuela González Bueno"
+            ],
+            "source": "Ducere. Revista de Investigación Educativa",
+            "abstract": "La traducción es parte de la vida real en situaciones en las que dos culturas con sus respectivos idiomas entran en contacto. Hay situaciones reales en las que traducir se hace necesario. Los estudiantes de lenguas extranjeras deben estar expuestos a las técnicas de traducción porque la necesidad de utilizarlas en la vida real es muy alta. Este ensayo presenta una justificación para incorporar ejercicios de traducción en el aula de lenguas extranjeras. Se ofrecen ejemplos de actividades pedagógicas que usan la traducción.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.61303/2735668x.v1i1.12",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18356/669c0b21-es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18356/669c0b21-es",
+            "title": "Acceso a los mercados (intercambio comercial)",
+            "publicationDate": "2013-12-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Informes del Grupo de Tareas Sobre el Desfase en el Logro de los Objetivos de Desarrollo del Milenio",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18356/669c0b21-es",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "d938114d7c461907213b",
+    "slug": "analisis-del-modelo-motivated-emotional-mind-y-la-reactivacion-de-mapas",
+    "title": "Análisis del modelo Motivated Emotional Mind y la reactivación de mapas sensoriales",
+    "excerpt": "Un estudio basado en el modelo MEM explora cómo las proyecciones descendentes de una población de alto nivel pueden influir en la representación de características sensoriales tras la desaparición de un estímulo.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-23T13:31:46.088Z",
+    "tags": [
+      "tecnologia",
+      "biotecnologia",
+      "ciencia",
+      "humanidad"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Arquitectura del circuito y modelado matemático",
+        "paragraphs": [
+          "La investigación se centra en un circuito derivado del modelo Motivated Emotional Mind (MEM) que emula la organización de la corteza visual. Este sistema establece una conexión entre un mapa sensorial de bajo nivel, análogo a la corteza visual primaria, y una población de nivel superior encargada de integrar características de objetos. El modelo emplea una vía de alimentación hacia adelante para señales sensoriales y proyecciones descendentes para la reactivación de patrones aprendidos. Los autores derivan un modelo de retroalimentación de dos niveles con retardo para identificar el umbral de pérdida de estabilidad del estado de reposo."
+        ]
+      },
+      {
+        "heading": "Simulaciones de spiking y dinámica de la actividad",
+        "paragraphs": [
+          "A través de simulaciones de spiking que incorporan excitación e inhibición local, se midió la actividad de alto nivel y la identidad de las características decodificadas en el mapa de bajo nivel tras el cese del estímulo (cue offset). En un conjunto de 384 ensayos distribuidos en 16 redes, la tasa de disparo media de la población de alto nivel superó el umbral en la ventana de 65 a 125 ms en el 90.4% de los casos con el circuito intacto. Al realizar un intercambio de los objetivos de las conexiones descendentes, la tasa de superación del umbral se mantuvo en un 90.1%, demostrando la persistencia de la actividad de alto nivel."
+        ]
+      },
+      {
+        "heading": "Decodificación de características y efectos del intercambio",
+        "paragraphs": [
+          "El estudio revela que la manipulación de las proyecciones descendentes altera la información decodificada en el nivel sensorial. Tras el intercambio de los objetivos de las conexiones, se decodificó la característica opuesta en 319 ensayos. No obstante, el factor temporal resultó crítico: al desplazar la ventana de observación apenas 5 ms hacia atrás, el resultado cambió a 322 decodificaciones de la característica consistente con el estímulo original. Estos datos sugieren que la influencia de la población de alto nivel sobre el mapa sensorial es dependiente de la dinámica temporal del circuito analizado."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El modelo MEM demuestra que las proyecciones descendentes pueden reactivar patrones de características aprendidas en mapas sensoriales tras la desaparición de un estímulo. Los hallazgos subrayan una fuerte dependencia de la ventana temporal para la decodificación de características, aunque el estudio se limita a simulaciones de spiking y un modelo matemático específico sin extender sus conclusiones a otros sistemas biológicos."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Motivated Emotional Mind: Selective Reactivation of Sensory Maps",
+        "url": "https://arxiv.org/abs/2612.36029"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
