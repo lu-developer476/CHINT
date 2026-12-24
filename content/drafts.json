@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T20:33:52.630Z",
+  "updatedAt": "2026-12-24T01:20:27.286Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -9693,6 +9693,206 @@
       ],
       "proposalPath": "editorial/proposals/2d932f1e705a57a1726f.json",
       "proposalCommittedAt": "2026-12-23T20:33:52.630Z"
+    },
+    {
+      "id": "2305fb54192e37ec3c7f",
+      "candidateTitle": "Sequence-based predictability of non-canonical RNA interactions is highly motif-specific",
+      "generatedAt": "2026-12-24T01:19:34.065Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la predictibilidad de interacciones de ARN no canónicas mediante aprendizaje profundo",
+        "dek": "Un estudio evalúa la capacidad del modelo Signal Decoding Transformer para identificar motivos estructurales de ARN a partir de secuencias primarias, revelando una predictibilidad altamente dependiente del motivo específico.",
+        "summary": "La investigación analiza si los patrones de interacción no canónica en el ARN están codificados directamente en su secuencia primaria. Utilizando el marco Signal Decoding Transformer (SDT), los autores descubrieron que la predictibilidad no es uniforme: mientras algunos motivos dependen del contexto terciario, otros, como el sarcin–ricin, presentan señales de secuencia excepcionalmente fuertes.",
+        "category": "tecnologia",
+        "sections": [
+          {
+            "heading": "Marco metodológico y el modelo SDT",
+            "paragraph": "El estudio aborda la incertidumbre sobre cómo las secuencias primarias de ARN codifican sus interacciones no canónicas, esenciales para la arquitectura terciaria. Para investigar esto, se desarrolló el Signal Decoding Transformer (SDT), un marco de aprendizaje profundo de tipo par (pairwise). Este modelo se utilizó para evaluar la predictibilidad de los motivos de ARN, empleando como líneas de base metodológicas a los predictores de estructura 2D ya establecidos en la disciplina.",
+            "source_ids": [
+              "primary:2305fb54192e37ec3c7f"
+            ]
+          },
+          {
+            "heading": "Variabilidad en la predictibilidad de motivos",
+            "paragraph": "Los resultados indican que la capacidad de predecir interacciones a partir de la secuencia no es una propiedad universal de los motivos de ARN. Arquitecturas recurrentes como los k-turns, C-loops y los tetraloops GNRA mostraron señales débiles derivadas de la secuencia. Este hallazgo sugiere la hipótesis de que sus contactos no canónicos dependen significativamente del contexto terciario más amplio, y no solo de la información contenida en la secuencia lineal inmediata.",
+            "source_ids": [
+              "primary:2305fb54192e37ec3c7f"
+            ]
+          },
+          {
+            "heading": "Excepciones estructurales y precisión del modelo",
+            "paragraph": "El motivo sarcin–ricin se identificó como una excepción notable debido a su firma predictiva inusualmente fuerte. En este caso específico, el marco SDT logró resolver de manera única los pares de bases no canónicos y sus geometrías exactas de Leontis–Westhof directamente desde la secuencia, alcanzando un valor F1 de 0.80. Esto demuestra que los determinantes estructurales codificados en la secuencia son altamente localizados y específicos de cada motivo estructural.",
+            "source_ids": [
+              "primary:2305fb54192e37ec3c7f"
+            ]
+          }
+        ],
+        "conclusion": "El estudio concluye que la predictibilidad de las interacciones de ARN no canónicas mediante secuencias es altamente dependiente del motivo analizado. Mientras que el modelo SDT muestra una alta eficacia en motivos como el sarcin–ricin, la debilidad de las señales en otros motivos sugiere que la secuencia primaria por sí sola es insuficiente para predecir estructuras que dependen del contexto terciario."
+      },
+      "references": [
+        {
+          "recordId": "primary:2305fb54192e37ec3c7f",
+          "provider": "Fuente primaria",
+          "title": "Sequence-based predictability of non-canonical RNA interactions is highly motif-specific",
+          "abstract": "by Paulina Hladki, Marta Szachniuk RNA tertiary architecture is stabilized by both canonical and non-canonical base pairs, yet the degree to which non-canonical interaction patterns are directly encoded in primary sequences remains poorly understood. In this study, we developed a pairwise deep learning framework, the Signal Decoding Transformer (SDT), to investigate the sequence-based predictability of non-canonical RNA motifs, alongside established RNA 2D structure predictors as methodological baselines. Our findings reveal that the sequence-encoded predictability of non-canonical interactions is not universal. While recurrent architectures such as k-turns, C-loops, and GNRA tetraloops exhibit weak sequence-derived signals – suggesting their non-canonical contacts depend heavily on broader tertiary context – the sarcin–ricin motif stands out as a remarkable exception with an unusually strong predictive signature. For this motif, our SDT framework uniquely resolves non-canonical base pairs and their exact Leontis–Westhof geometries directly from sequence (F1 = 0.80). These results establish that sequence-encoded structural determinants in RNA are highly localized and inherently mot",
+          "publicationDate": "2026-12-23T14:00:00.000Z",
+          "source": "PLOS Computational Biology",
+          "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015033",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "0c14998250693b033dda",
+      "candidateTitle": "Identifying gaps and envisioning adaptation futures: Collaborative insights from Early Career Researchers",
+      "generatedAt": "2026-12-24T01:19:47.488Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Perspectivas de investigadores noveles sobre la adaptación climática transformacional",
+        "dek": "Un ensayo colaborativo de 26 investigadores de cinco continentes propone un cambio de paradigma hacia la adaptación multiescalar y el intercambio de conocimientos equitativo.",
+        "summary": "Este borrador analiza el ensayo coescrito por investigadores en etapas tempranas (ECRs) que aboga por una adaptación climática que desafíe los sistemas sociopolíticos actuales. El documento sugiere integrar la mitigación de emisiones con estrategias de adaptación mediante la participación comunitaria y la accesibilidad de la investigación.",
+        "category": "naturaleza",
+        "sections": [
+          {
+            "heading": "Propuesta de adaptación transformacional",
+            "paragraph": "El trabajo sostiene que la crisis climática demanda transformaciones a nivel de sistema que vinculen la adaptación efectiva con una mitigación ambiciosa de emisiones. Los autores proponen la implementación de iniciativas multiescalares con el objetivo de cuestionar los sistemas sociopolíticos que generan tanto el cambio climático como las vulnerabilidades diferenciales en la población. Esta visión busca trascender los enfoques tradicionales para abordar las causas estructurales del problema.",
+            "source_ids": [
+              "primary:0c14998250693b033dda"
+            ]
+          },
+          {
+            "heading": "Metodologías para el intercambio de conocimientos",
+            "paragraph": "Para alcanzar los objetivos planteados, el ensayo sugiere que tanto investigadores como profesionales deben facilitar procesos de intercambio de conocimientos que sean equitativos y efectivos. Se recomienda el uso de métodos de compromiso comunitario, la planificación participativa y la creación de productos de investigación que sean accesibles. Estas herramientas se presentan como mecanismos esenciales para asegurar que la ciencia sea útil y aplicable en diversos contextos sociales.",
+            "source_ids": [
+              "primary:0c14998250693b033dda"
+            ]
+          },
+          {
+            "heading": "Naturaleza y alcance del estudio",
+            "paragraph": "El documento se presenta como un esfuerzo de coautoría realizado por 26 investigadores en etapas tempranas (ECRs) provenientes de cinco continentes. El grupo abarca múltiples disciplinas, etapas profesionales y experiencias de vida, tras su participación en la conferencia Adaptation Futures (AF) 2025. El enfoque es propositivo y se basa en la diversidad de perspectivas de este colectivo, aunque el extracto no detalla metodologías de recolección de datos empíricos específicos.",
+            "source_ids": [
+              "primary:0c14998250693b033dda"
+            ]
+          }
+        ],
+        "conclusion": "El ensayo plantea la necesidad de una adaptación climática que sea transformacional y sistémica, integrando la mitigación y desafiando estructuras sociopolíticas. Si bien ofrece una hoja de ruta basada en la participación y la equidad en el conocimiento, su alcance se define por la perspectiva colaborativa de un grupo diverso de investigadores noveles tras un encuentro académico."
+      },
+      "references": [
+        {
+          "recordId": "primary:0c14998250693b033dda",
+          "provider": "Fuente primaria",
+          "title": "Identifying gaps and envisioning adaptation futures: Collaborative insights from Early Career Researchers",
+          "abstract": "by Ashley Eugley, Kieren Rudge, Ana Amorim-Maia, Natalie Barnett, Estefania Arteaga, Fernanda Contreras Caballero, Chia-Wei Chang, Valeria Di Fant, Aminata Diallo, Dalila Gharbaoui, Kendrick Hardaway, Ben Christopher Howard, Avery Krovetz, Johanna Loeher, Rebecca McNaught, Esdras Obossou, Takahiro Oyama, Mia Cassidy Prall, Zoe Qu, Georgia Sharp, Amy Steel, Karan Titus, Arthur Wyns, Qiuyan Wu, Nicola Yuen, Johanna Nalau The climate crisis requires system-level transformations that pair effective adaptation with ambitious emissions mitigation. In this essay, we advocate for transformational adaptation through multi-scalar initiatives that challenge the social-political systems that produce climate change and differential vulnerabilities. To achieve this, researchers and practitioners should facilitate equitable and effective knowledge-sharing through community-engaged methods, participatory planning, and accessible research products. We present this essay as a co-authorship endeavor by 26 Early Career Researchers (ECRs) across five continents, spanning multiple disciplines, professional stages, research and life experiences, all of whom attended the Adaptation Futures (AF) 2025 confe",
+          "publicationDate": "2026-12-23T14:00:00.000Z",
+          "source": "PLOS Climate",
+          "url": "https://journals.plos.org/climate/article?id=10.1371%2Fjournal.pclm.0001135",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "584b38f962eb63faecb7",
+      "candidateTitle": "Uptake transporters relevant to veterinary drug disposition in cattle: evidence, limitations, and research priorities",
+      "generatedAt": "2026-12-24T01:20:06.889Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de los transportadores de captación en la disposición de fármacos en ganado bovino",
+        "dek": "Una revisión narrativa evalúa la evidencia actual sobre transportadores celulares en bovinos, señalando la brecha entre los modelos experimentales y la farmacocinética en el animal completo.",
+        "summary": "El documento analiza el papel de diversos transportadores de captación (PEPTs, OATPs, OATs, OCTs y NTs) en el ganado bovino. Aunque se presentan evidencias funcionales en sistemas de expresión y modelos epiteliales, la investigación aún no permite establecer la contribución de transportadores individuales a la disposición de fármacos en el organismo completo, ni fundamentar recomendaciones de dosificación.",
+        "category": "biotecnologia",
+        "sections": [
+          {
+            "heading": "Evidencia funcional en sistemas bovinos",
+            "paragraph": "La revisión identifica hallazgos funcionales mediante el uso de proteínas y células bovinas. Se reporta transporte mediado por PEPT2, PEPT1 y OATP1A2 en sistemas de expresión, además de la captación de péptidos en modelos epiteliales intestinales y mamarios. Asimismo, se observa transporte de nucleósidos dependiente de sodio en vesículas de membrana renal e intestinal, junto con una actividad similar al transportador de nucleósidos equilibrativo 1 (ENT1) en células renales bovinas. Estos datos ofrecen una base sobre la entrada de sustratos a nivel celular.",
+            "source_ids": [
+              "primary:584b38f962eb63faecb7"
+            ]
+          },
+          {
+            "heading": "Metodologías y limitaciones interpretativas",
+            "paragraph": "El estudio emplea diversas técnicas, incluyendo encuestas de expresión de transcriptos tisulares, ensayos de unión de sustratos con el transportador de cationes orgánicos 1 (OCT1) purificado y estudios en células epiteliales mamarias cultivadas. No obstante, el autor advierte que cada uno de estos métodos posee limitaciones interpretativas distintas. Se hace una distinción necesaria entre la captación mamaria y la secreción en la leche mediada por la proteína de resistencia al cáncer de mama (ABCG2), subrayando la complejidad de los mecanismos de transporte.",
+            "source_ids": [
+              "primary:584b38f962eb63faecb7"
+            ]
+          },
+          {
+            "heading": "Prioridades de investigación y aplicaciones clínicas",
+            "paragraph": "A pesar de los avances, la evidencia actual es insuficiente para caracterizar los roles específicos de los fármacos en bovinos o para establecer su contribución a la disposición farmacológica en el animal completo. Por tanto, los hallazgos no respaldan la implementación de recomendaciones de dosificación o periodos de retiro basadas únicamente en estos transportadores. Se establece como prioridad científica vincular las mediciones de transporte de sustratos específicos con los perfiles farmacocinéticos y la depuración de residuos de fármacos.",
+            "source_ids": [
+              "primary:584b38f962eb63faecb7"
+            ]
+          }
+        ],
+        "conclusion": "La revisión concluye que, si bien existen pruebas de actividad de transportadores en modelos celulares y tisulares, la información es incompleta para predecir el comportamiento de los fármacos en el ganado bovino. La investigación debe evolucionar desde la observación de sistemas aislados hacia la integración de datos con la farmacocinética sistémica para permitir aplicaciones clínicas seguras."
+      },
+      "references": [
+        {
+          "recordId": "primary:584b38f962eb63faecb7",
+          "provider": "Fuente primaria",
+          "title": "Uptake transporters relevant to veterinary drug disposition in cattle: evidence, limitations, and research priorities",
+          "abstract": "Uptake transporters contribute to cellular substrate entry, but their drug-specific roles in cattle remain incompletely characterized. This narrative review evaluates tissue-level observations in cattle, studies using bovine proteins or cells, and comparative findings for peptide transporters (PEPTs), organic anion transporting polypeptides (OATPs), organic anion transporters (OATs), organic cation transporters (OCTs), and nucleoside transporters (NTs). Functional evidence from bovine systems includes PEPT2-, PEPT1-, and OATP1A2-mediated transport in expression systems; peptide uptake in intestinal and mammary epithelial models; sodium-dependent nucleoside transport in intestinal and renal membrane vesicles; and equilibrative nucleoside transporter 1 (ENT1)-like activity in bovine kidney cells. Surveys of tissue transcript expression, substrate-binding assays using purified organic cation transporter 1 (OCT1), and studies on cultured mammary epithelial cells provide complementary evidence, although each has distinct interpretive limitations. Collectively, these findings do not yet establish the contribution of individual uptake transporters to whole-animal drug disposition in cattle. Developmental, inflammatory, nutritional, and pharmacological factors are also examined in relation to available evidence and the species and experimental endpoints investigated. Mammary uptake is distinguished from breast cancer resistance protein (ABCG2)-mediated secretion into milk. A major research priority is to link substrate-specific bovine transport measurements with pharmacokinetic profiles and drug-residue depletion. Current evidence provides a basis for prioritizing further investigations but does not support dosing or withdrawal recommendations based on uptake transporters in cattle.",
+          "publicationDate": "2026-12-18T00:00:00.000Z",
+          "source": "OpenAlex — Veterinary",
+          "url": "https://doi.org/10.3389/fvets.2026.2027777",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "95e3b0bf2f5bd57c7bb3",
+      "candidateTitle": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
+      "generatedAt": "2026-12-24T01:20:27.286Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la hipótesis del Planet X2 en los confines del Sistema Solar",
+        "dek": "Simulaciones computacionales plantean la existencia de un cuerpo celeste con hasta el doble de la masa terrestre para explicar anomalías orbitales en objetos helados.",
+        "summary": "Un nuevo modelo basado en simulaciones sugiere que un hipotético planeta, denominado Planet X2, podría estar ubicado más allá de Neptuno. Este cuerpo, que se distingue de la hipótesis del Planeta Nueve, se propone como una explicación para las órbitas inusuales de objetos helados en la periferia del sistema solar.",
+        "category": "humanidad",
+        "sections": [
+          {
+            "heading": "Naturaleza de la hipótesis del Planet X2",
+            "paragraph": "El estudio presentado propone la existencia de un mundo hipotético denominado Planet X2, situado en los límites distantes de nuestro Sistema Solar. Según los modelos computacionales analizados, este cuerpo celeste podría alcanzar una masa de hasta dos veces la de la Tierra. Es fundamental señalar que la presencia de este objeto no es un hecho observado, sino una propuesta derivada de simulaciones que buscan dar sentido a ciertos fenómenos astronómicos detectados en la región transneptuniana.",
+            "source_ids": [
+              "primary:95e3b0bf2f5bd57c7bb3"
+            ]
+          },
+          {
+            "heading": "Diferenciación de modelos previos",
+            "paragraph": "Una característica relevante de esta investigación es la distinción que establece entre el Planet X2 y la hipótesis ya conocida del Planeta Nueve. Mientras que el Planeta Nueve es un concepto ampliamente discutido en la comunidad científica, el modelo del Planet X2 se presenta como una alternativa distinta en términos de propiedades y ubicación. El enfoque de este trabajo se centra en cómo este nuevo candidato podría interactuar con la dinámica de los objetos situados en las zonas más remotas del sistema.",
+            "source_ids": [
+              "primary:95e3b0bf2f5bd57c7bb3"
+            ]
+          },
+          {
+            "heading": "Implicaciones en la dinámica orbital",
+            "paragraph": "La motivación principal para proponer el Planet X2 radica en la necesidad de explicar las órbitas inusuales que presentan diversos objetos helados más allá de la órbita de Neptuno. Las simulaciones sugieren que la influencia gravitatoria de este hipotético planeta podría ser el factor determinante detrás de estos movimientos extraños. No obstante, la validez de esta explicación depende de la confirmación directa del objeto, ya que actualmente solo se cuenta con la evidencia teórica proporcionada por los modelos computacionales.",
+            "source_ids": [
+              "primary:95e3b0bf2f5bd57c7bb3"
+            ]
+          }
+        ],
+        "conclusion": "La hipótesis del Planet X2 ofrece una posible explicación teórica para las anomalías orbitales de objetos helados en el Sistema Solar exterior, diferenciándose de la hipótesis del Planeta Nueve. Sin embargo, la existencia de este cuerpo con hasta el doble de la masa terrestre permanece como una posibilidad basada en simulaciones computacionales y no como un hallazgo empírico verificado."
+      },
+      "references": [
+        {
+          "recordId": "primary:95e3b0bf2f5bd57c7bb3",
+          "provider": "Fuente primaria",
+          "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
+          "abstract": "A hidden planet up to twice Earth’s mass could be lurking in the distant outskirts of our Solar System. Computer simulations suggest that this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune. The proposed planet is distinct from the larger and better-known Planet Nine hypothesis.",
+          "publicationDate": "2026-12-14T13:02:35.000Z",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
