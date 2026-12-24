@@ -1,0 +1,578 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "4dfcf3e9a9c9cce4aaa1",
+  "createdAt": "2026-12-24T18:35:24.946Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-neuro",
+    "name": "arXiv — Neuroscience",
+    "url": "https://arxiv.org/abs/2612.37999",
+    "publishedAt": "2026-12-24T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este comentario de Shervin Safavi analiza la propuesta de Whyte et al. sobre la teoría mínima de la percepción adaptativa. El autor destaca la utilidad de un marco normativo basado en la inferencia activa, que trata la percepción y la acción como inferencia bayesiana aproximada en un modelo generativo. La propuesta es valorada por integrar fenómenos tradicionalmente estudiados por separado —contenidos de la percepción, estados cerebrales globales y procesamiento interoceptivo— bajo un único formalismo. Este enfoque permite comparar cantidades mediante la optimización de funciones objetivo comunes (precisión, complejidad, riesgo, ambigüedad y novedad) y ofrece una teoría de procesos que vincula cuentas normativas con la dinámica neuronal.",
+    "research_questions": [
+      "¿Cómo integra el marco de la inferencia activa fenómenos de percepción, estados cerebrales y procesamiento interoceptivo en un único formalismo?",
+      "¿De qué manera los términos de las funciones objetivo (precisión, complejidad, riesgo, ambigüedad y novedad) explican diferentes efectos neurocientíficos?",
+      "¿Cómo logra la teoría mapear cuentas normativas de la percepción en la dinámica neuronal?"
+    ],
+    "claims_to_verify": [
+      "La propuesta de Whyte et al. utiliza la inferencia activa como un marco normativo para la percepción adaptativa.",
+      "El formalismo permite comparar contenidos de la percepción, estados cerebrales globales y procesamiento interoceptivo mediante las mismas cantidades.",
+      "Los modelos optimizan dos funciones objetivo que se descomponen en precisión, complejidad, riesgo, ambigüedad y novedad.",
+      "Existe una teoría de procesos que vincula las cuentas normativas con la dinámica neuronal."
+    ],
+    "limitations": [
+      "El texto es un comentario sobre una propuesta y no presenta los datos experimentales originales de Whyte et al.",
+      "No se detallan los resultados específicos de la aplicación de la teoría de procesos a la dinámica neuronal.",
+      "La evidencia se limita a la descripción del marco teórico y su estructura formal."
+    ],
+    "suggested_angle": "Análisis de la unificación de procesos perceptivos y cerebrales mediante el formalismo de la inferencia activa y la optimización bayesiana.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-24T10:03:21.543Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "La propuesta de Whyte et al. utiliza la inferencia activa como un marco normativo para la percepción adaptativa.",
+        "searchedAt": "2026-12-24T10:02:59.594Z",
+        "resultCount": 8,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 3
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4210699651",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4210699651",
+            "doi": "https://doi.org/10.6035/14117.2022.442458",
+            "title": "La ética ante la cinética del turismo. Aportaciones desde la teoría crítica de la resonancia de Hartmut Rosa",
+            "publicationDate": "2022-01-24",
+            "workType": "dissertation",
+            "authors": [
+              "José Luis López González"
+            ],
+            "source": "Repositori UJI (Universitat Jaume I)",
+            "abstract": "This doctoral thesis examines the potential of an ethical critique on the constant need for acceleration, growth and innovation, and to make everything available for tourism. The hypothesis is that the dynamics created by these aspects can affect life forms, and undermine the capacity for dialogue for conflict resolution among those involved or affected by tourism. Taking a systematic and interdisciplinary study of the kinetics of tourism as its starting point, this thesis analyses the coercive and cultural nature of the engines of its acceleration and its manifestations, and broadens the scope for reflection on the ethics of tourism through Rosa’s Resonance Critical Theory. It concludes that resonance offers foundations compatible with the model of procedural ethics required by ethical pluralism, and the demands of justice, which could help to address the challenges posed by kinetics in tourism through institutions, social practices and modes of socialization.",
+            "citedByCount": 5,
+            "url": "https://doi.org/10.6035/14117.2022.442458",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7212214273",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7212214273",
+            "doi": null,
+            "title": "Detección de elementos espaciales mediante deep learning a partir de sensores LiDAR",
+            "publicationDate": "2026-06-01",
+            "workType": "dissertation",
+            "authors": [
+              "Francisco Javier de Andrés Sánchez"
+            ],
+            "source": "Archivo Digital UPM (Universidad Politécnica de Madrid)",
+            "abstract": "Este Trabajo de Fin de Máster presenta el diseño, desarrollo y validación de una solución computacional para la generación de datos sintéticos LiDAR y el entrenamiento de modelos de aprendizaje profundo. El trabajo aborda la escasez de conjuntos de datos LiDAR 2D con precisión geométrica, una limitación clave para la navegación autónoma en interiores. Para resolverlo, se construye un generador de datos sobre ROS2 y Gazebo que genera entornos aleatorios parametrizables y proyecta la información sensorial en representaciones de vista cenital o Bird’s Eye View (BEV). El principal aporte técnico reside en un algoritmo de etiquetado automatizado en formato de cajas orientadas (OBB), el cual preserva la orientación y el grosor de paredes y columnas, minimizando el ruido espacial. Este flujo incorpora estrictos filtros de validación mediante heurísticas geométricas, como el análisis de dispersión y el soporte mínimo de píxeles, garantizando la calidad de las muestras y evitando la fuga de datos entre los conjuntos de entrenamiento, validación y prueba. Para la fase de aprendizaje, se implementa la arquitectura YOLOv8n-OBB, operando en altas resoluciones para evitar errores de discretizaci",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7212214273",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7214962265",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7214962265",
+            "doi": "https://doi.org/10.5281/zenodo.22162260",
+            "title": "A testable network-based quadriune functional architecture of human consciousness",
+            "publicationDate": "2026-08-29",
+            "workType": "preprint",
+            "authors": [
+              "Elsa Elena Mora-Durand"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "EN: Bilingual preprint presenting a testable network-based quadriune functional architecture of human consciousness within Transcomplex Architecture of Systemic Coherence (TASC), theory under construction by the author. The English and Spanish files are semantically equivalent author versions with matched editorial design. ES: Preprint bilingüe que presenta una arquitectura funcional cuatriuna de la consciencia humana, basada en redes y empíricamente contrastable, dentro de la Arquitectura Transcompleja de Coherencia Sistémica (TASC), teoría en proceso de construcción de la autora. Los archivos en inglés y español son versiones de autor semánticamente equivalentes y con diseño editorial homólogo.",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.5281/zenodo.22162260",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "crossref:10.24275/uami.d791sg86d",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.d791sg86d",
+            "title": "Biomarcadores para estimar la capacidad adaptativa de la anémona Bunodosoma cavernatum: propuesta como modelo de vulnerabilidad",
+            "publicationDate": "2025-11-26",
+            "workType": "dissertation",
+            "authors": [
+              "Fernando Misael Matadamas Guzmán"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.d791sg86d",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.kd17ct14p",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.kd17ct14p",
+            "title": "De la tolerancia negativa a la tolerancia activa: un análisis normativo",
+            "publicationDate": "2022-10-26",
+            "workType": "dissertation",
+            "authors": [
+              "Xochiquetzal Panuhaya Chagoya"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.kd17ct14p",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.33349/2018.0.4112",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.33349/2018.0.4112",
+            "title": "La búsqueda activa de un modelo de resiliencia como estrategia preventiva-adaptativa",
+            "publicationDate": "2018-01-18",
+            "workType": "journal-article",
+            "authors": [
+              "Eugenio Ismael Rodríguez Castillo"
+            ],
+            "source": "revista PH",
+            "abstract": "Las múltiples amenazas que se ciernen sobre el patrimonio natural y cultural, por causa de los fenómenos naturales, o por acciones deliberadas en situaciones de conflicto, y sus efectos sobre el patrimonio y las comunidades locales, no son eliminables o eludibles, su prevención es incompleta, y pueden devenir en graves desastres con pérdidas humanas, materiales, medioambientales y económicas. En la categoría de fenómenos naturales, el cambio climático representa una amenaza cierta que multiplica la frecuencia y el poder destructivo sobre el patrimonio natural y cultural de los fenómenos ambientales, al tiempo que agrava los problemas de conservación del patrimonio cultural. En la categoría de actos deliberados de destrucción del patrimonio por grupos extremistas en situaciones de conflicto, se pone de relieve la impunidad con la que se cometen tales actos de barbarie y su utilidad instrumental como recurso de manipulación y propaganda. Así mismo, se exponen las motivaciones de estos grupos, como la búsqueda de financiación directa a través del tráfico ilícito de bienes culturales, y la aniquilación cultural de las comunidades sometidas. Se incluyen algunos casos de referencia oblig",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.33349/2018.0.4112",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5209/rced.103982",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5209/rced.103982",
+            "title": "Repensar la Educación para la Ciudadanía Global desde la ciudadanía de la infancia: propuesta de un marco interpretativo",
+            "publicationDate": "2026-10-01",
+            "workType": "journal-article",
+            "authors": [
+              "María Barba Núñez",
+              "Laura Cruz López",
+              "Renée DePalma"
+            ],
+            "source": "Revista Complutense de Educación",
+            "abstract": "The promotion of Global Citizenship Education (GCE) has not always been accompanied by the necessary reflection on the concept of citizenship on which it is based. In contrast to adult-centred perspectives, this study explicitly aligns with approaches that conceive childhood as a subject of citizenship in the present, with agency and the capacity to influence the transformation of their own realities from a differentiated position. The aim of the study is to critically reinterpret the classical dimensions of Global Citizenship Education through the theoretical frameworks of childhood citizenship and participation, in order to construct an interpretative framework to guide educational practices. From a theoretical-analytical methodological approach, the study is based on the intentional identification of relevant sources on childhood citizenship, the extraction of their conceptual contributions and their articulation with the traditional dimensions of Global Citizenship Education (awareness-raising, education–research, advocacy and transformation). As a result, the article offers an interpretative framework that integrates the categories of Global Citizenship Education with contempo",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5209/rced.103982",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.48160/18532330me12.345",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.48160/18532330me12.345",
+            "title": "jerarquía de virtudes como un desafío para la Inferencia a la Mejor Explicación: un análisis crítico de “La inferencia a la mejor explicación: una breve defensa”",
+            "publicationDate": "2024-09-24",
+            "workType": "journal-article",
+            "authors": [
+              "Gabriel Chiarotti Sardi"
+            ],
+            "source": "Metatheoria – Revista de Filosofía e Historia de la Ciencia",
+            "abstract": "Víctor Alfonso Costeño Chilaca publicó en la última edición de Metatheoria (vol. 12, núm. 1, 2021) un artículo fructífero en el que explica en qué consiste la Inferencia a la Mejor Explicación (IME) y cómo las críticas dirigidas a este modelo inferencial pueden ser respondidas de manera satisfactoria. El autor resalta el papel importante desempeñado por las “virtudes explicativas” para una correcta aplicación de la IME. Sin embargo, a pesar del excelente trabajo realizado para aclarar estos aspectos filosóficos, queda un desafío complejo para la IME según la caracterización de Costeño Chilaca: ¿cómo jerarquizar los grados de relevancia de las virtudes explicativas para evitar que la IME se convierta en un razonamiento trivial?",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.48160/18532330me12.345",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El formalismo permite comparar contenidos de la percepción, estados cerebrales globales y procesamiento interoceptivo mediante las mismas cantidades.",
+        "searchedAt": "2026-12-24T10:03:05.999Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.35537/10915/2492",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/2492",
+            "title": "El formalismo de la función distribución de Wigner en el procesamiento óptico de la información",
+            "publicationDate": "2019-08-20",
+            "workType": "dissertation",
+            "authors": [
+              "Dobryna J. V. Zalvidea"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/2492",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35537/10915/2513",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/2513",
+            "title": "El formalismo de la transformada de Fourier fraccionaria en el procesamiento óptico de la información",
+            "publicationDate": "2019-10-30",
+            "workType": "dissertation",
+            "authors": [
+              "Sergio Carlos Granieri"
+            ],
+            "source": null,
+            "abstract": "El objetivo general de este trabajo de tesis consiste en investigar la incidencia del formalismo de la transformada de Fourier fraccionaria en el procesamiento óptico de la información, analizar su relación con otras transformadas de interés óptico y desarrollar sus posibles aplicaciones",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/2513",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.29393/tdudec-33hh1me33",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.29393/tdudec-33hh1me33",
+            "title": "Modelado de estados en la dinámica de las redes cerebrales en estado de reposo.",
+            "publicationDate": "2023-08-23",
+            "workType": "dissertation",
+            "authors": [
+              "Pamela Guevara",
+              "Wael EL-Deredy"
+            ],
+            "source": null,
+            "abstract": "La dinámica de las redes cerebrales en estado de reposo (RSNs) es objeto de intensa investigación como posible predictor del estado cognitivo y conductual actual y futuro. Para modelar la actividad cerebral regional como una combinación lineal de la actividad pasada en todas las demás regiones se utilizan Autoregresores Multivariados (MAR). Los coeficientes del MAR se toman como estimaciones de la conectividad efectiva de la red cerebral. Sin embargo, la suposición de estacionariedad junto con el gran número de coeficientes, hace que el MAR sea poco práctico para la estimación precisa o eficiente de las redes a partir de series de tiempo de neuroimagen estándar con duración limitada. El método propuesto en esta tesis, HsMM-MAR-AC, es un modelo novedoso, híbrido, discreto-continuo y disperso para la estimación eficiente de redes cerebrales efectivas dependientes del tiempo, a partir de series de tiempo de actividad cerebral no estacionarias. Los estados cerebrales discretos cuasi estacionarios y el rápido cambio entre ellos se modelan mediante un Modelo Semi-Markov Oculto cuyas emisiones continuas se extraen de un MAR disperso. Los coeficientes dispersos del MAR se restringen median",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.29393/tdudec-33hh1me33",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4995/thesis/10251/30777",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/thesis/10251/30777",
+            "title": "Estudio de la estructura dinámica de las interacciones funcionales en el hipocampo mediante procesado de registros electrofisiológicos cerebrales en rata.",
+            "publicationDate": "2015-09-09",
+            "workType": "dissertation",
+            "authors": [
+              "MARÍA VICTORIA GABALDÓN LÓPEZ"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4995/thesis/10251/30777",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.47377/neurociencias.5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.47377/neurociencias.5",
+            "title": "Bases cerebrales y funcionales del procesamiento matemático",
+            "publicationDate": "2021-07-28",
+            "workType": "book-chapter",
+            "authors": [
+              "Jahaziel Molina del Rio"
+            ],
+            "source": "Una mirada a las neurociencias: de las neuronas a la cognición",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.47377/neurociencias.5",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Los modelos optimizan dos funciones objetivo que se descomponen en precisión, complejidad, riesgo, ambigüedad y novedad.",
+        "searchedAt": "2026-12-24T10:03:13.766Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1535862991",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1535862991",
+            "doi": null,
+            "title": "La calidad total en organizaciones y entornos complejos: análisis en una aerolínea de bandera",
+            "publicationDate": "2011-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Roncalli Silva Maranhão"
+            ],
+            "source": "Biblos-e Archivo (Universidad Autónoma de Madrid)",
+            "abstract": "Doctorado en Contabilidad y Organización de Empresas",
+            "citedByCount": 9,
+            "url": "https://openalex.org/W1535862991",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7154760310",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7154760310",
+            "doi": "https://doi.org/10.17613/2vzd1-hnk42",
+            "title": "El aula invertida potenciada por inteligencia artificial: un modelo híbrido para el desarrollo de competencias complejas",
+            "publicationDate": "2026-03-02",
+            "workType": "book",
+            "authors": [
+              "Juan Carlos Lázaro Guillermo",
+              "Oscar Eliseo Chávez Chavez",
+              "Claudia Patricia Yon Delgado",
+              "Fanny Remigia Mancco Rivas",
+              "Danés Carlos Enrique Niño Cueva",
+              "Moisés Ronal Niño Cueva",
+              "Duliano Christian Ramirez Morales"
+            ],
+            "source": null,
+            "abstract": "Este libro se fundamenta en tres pilares conceptuales: la evolución del aprendizaje invertido, la teoría de la carga cognitiva en la era de la inteligencia artificial (IA) y la taxonomía de competencias complejas en entornos digitales. Primero, se profundiza en el modelo de Aula Invertida, que ha pasado de ser una simple inversión de tareas a convertirse en un ecosistema de aprendizaje dinámico. En este contexto, el espacio individual se vuelve un entorno de aprendizaje adaptativo gracias a la IA, y el espacio grupal se transforma en un escenario de cocreación. Para el segundo, la IA ayuda a disminuir la carga cognitiva intrínseca al descomponer conceptos complejos mediante explicaciones adaptadas, lo que facilita que el cerebro del estudiante se concentre en la carga germinal, es decir, en la formación de nuevos esquemas mentales y en la resolución de problemas. En el tercer pilar, describimos las competencias complejas como la habilidad de combinar conocimientos, habilidades y actitudes en situaciones de incertidumbre, alejándonos de la taxonomía clásica de Bloom para adoptar una perspectiva más integral.",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.17613/2vzd1-hnk42",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7240117718",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7240117718",
+            "doi": null,
+            "title": "El SEO en la era de la IA generativa : transformaciones en las prácticas profesionales y la visibilidad digital",
+            "publicationDate": "2026-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Mikel Dewisme Simisterra",
+              "Universitat Autònoma de Barcelona. Facultat de Ciències de la Comunicació"
+            ],
+            "source": "Dipòsit Digital de Documents de la UAB (Universitat Autònoma de Barcelona)",
+            "abstract": "Aquest treball analitza com la irrupció de la intel·ligència artificial generativa transforma el SEO com a disciplina professional. Mitjançant revisió documental, anàlisi comparativa de sis consultes en Google, ChatGPT i Perplexity, i entrevistes amb quatre professionals del sector, el treball examina l'impacte sobre el trànsit orgànic, les pràctiques professionals i la visibilitat digital. Els resultats indiquen que els fonaments del SEO es mantenen com a condició necessària però no suficient: la lògica tècnica continua vigent mentre la cadena de conversió econòmica s'erosiona. El debat no és extinció o revolució, sinó transformació selectiva d'una disciplina en ràpida evolució.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7240117718",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7214923015",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7214923015",
+            "doi": "https://doi.org/10.5281/zenodo.23071756",
+            "title": "TAXONOMÍA Ω-1 DE TECNOLOGÍAS CIVILIZATORIAS",
+            "publicationDate": "2026-10-01",
+            "workType": "book",
+            "authors": [
+              "Fermin Ulaneo"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "TAXONOMÍA Ω-1 DE TECNOLOGÍAS CIVILIZATORIAS Arquitectura recursiva de ciencia, inteligencia, materia, energía, biología, fabricación, conocimiento y expansión civilizatoria bajo un fundamento antropológico, tecnológico y teológico De la máquina como unidad industrial a la capacidad como unidad fundamental del progreso; de la capacidad a la meta-capacidad; y de la tecnología acumulativa a la civilización inventora TRATADO DOCTORAL INDEPENDIENTE Marco teórico-conceptual para la clasificación, integración y genealogía de tecnologías capaces de ampliar sistemáticamente las capacidades de descubrimiento, conocimiento, fabricación, energía, inteligencia, acción física, preservación, coordinación, exploración e invención de una civilización. ACLARACIÓN FUNDAMENTAL La presente obra constituye un tratado teórico-conceptual y prospectivo de ingeniería civilizatoria, construido deliberadamente sobre un escenario Ω-1 de carácter hipotético. Sus tecnologías, arquitecturas, escalas temporales, capacidades y sistemas integrados no deben interpretarse como una descripción de tecnologías actualmente existentes ni como una predicción empírica determinada del futuro. La taxonomía funciona como una ar",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.23071756",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7117321734",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7117321734",
+            "doi": "https://doi.org/10.53595/eip.023.2025",
+            "title": "La sociedad del emprendimiento",
+            "publicationDate": "2025-12-26",
+            "workType": "book",
+            "authors": [
+              "Francisco Javier Mejía Ochoa",
+              "Marco Antonio Rosas Leyva",
+              "Isaac Sánchez Anastacio"
+            ],
+            "source": null,
+            "abstract": "Este libro se inscribe en el territorio incierto donde la filosofía se cruza con la sociología de la subjetividad y la crítica cultural. La sociedad del emprendimiento describe una mutación antropológica: el paso del hombre productivo al hombre performativo, del trabajador al sujeto-proyecto, del creador al calculado. La obra continúa una genealogía del poder que Michel Foucault solo alcanzó a vislumbrar: la transición de las disciplinas visibles al control invisible, de la coerción externa al gobierno del yo. Si el siglo XIX se organizó en torno al cuerpo dócil, el XXI se organiza en torno al alma dócil. La obediencia no se impone: se internaliza. La explotación ahora es voluntaria. El sujeto del emprendimiento es la figura más refinada de esa biopolítica espiritual. Byung-Chul Han, en La sociedad del cansancio y Psicopolítica, diagnosticó el nacimiento de un sujeto que se devora a sí mismo en nombre de la libertad. Este libro prolonga ese diagnóstico en la dimensión del emprendimiento como religión secular. El emprendedor es el emblema teológico de la modernidad tardía: el creyente del rendimiento. Su dios no es trascendente, es motivacional. Su salvación se mide en métricas. Fre",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.53595/eip.023.2025",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.15332/22484914/5201",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15332/22484914/5201",
+            "title": "Factores que incrementan el riesgo de que los jóvenes se vean involucrados en situaciones violentas o delictivas en dos alcaldías de la Ciudad de México",
+            "publicationDate": "2019-06-07",
+            "workType": "journal-article",
+            "authors": [
+              "Alejandra Pérez Pérez"
+            ],
+            "source": "Revista CIFE: Lecturas de Economía Social",
+            "abstract": "Se presentan dos modelos de regresión logística para explicar el involucramiento de jóvenes en situaciones de riesgo de iniciar una carrera delictiva o tener conductas violentas. Se incluyen habitantes de las ciudades más violentas de México y dos alcaldías de la Ciudad de México para identificar las desventajas que ayuden a explicar su involucramiento en situaciones como el consumo de alcohol y drogas, formar parte de pandillas o poseer armas. Se consideran características en el nivel individual (sexo, edad y ocupación); del hogar (estrato socioeconómico, tipo de hogar, índices de convivencia); y del entorno (percepción de riesgo en la colonia). En general, a nivel nacional y local las desventajas tienen un impacto similar en los jóvenes, siendo el sexo y la edad las que tuvieron el mayor impacto; en la Ciudad de México, características como tipo de hogar, estrato socioeconómico y ocupación no tienen significancia estadística.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15332/22484914/5201",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1163/9789004412569_hrla-c02149",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1163/9789004412569_hrla-c02149",
+            "title": "Programa de los actos y funciones religiosas que se verificaran en esta ciudad de La Paz, con ocasión del Sínodo Diocesano en los dias que corren del 19 al 22 de noviembre de 1925.",
+            "publicationDate": "2023-07-25",
+            "workType": "dataset",
+            "authors": [],
+            "source": "History of Religiosity in Latin America Online, c. 1830–1970",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1163/9789004412569_hrla-c02149",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1163/9789004412569_hrla-c02127",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1163/9789004412569_hrla-c02127",
+            "title": "Programa de los actos y funciones religiosas que se verificarán en esta ciudad de Santiago de Chile con ocasión del Sinodo diocesano en los días que corren del 7 al 17 de Septiembre de 1895",
+            "publicationDate": "2023-07-25",
+            "workType": "dataset",
+            "authors": [],
+            "source": "History of Religiosity in Latin America Online, c. 1830–1970",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1163/9789004412569_hrla-c02127",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.17058/barbaroi.v0i0.5239",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.17058/barbaroi.v0i0.5239",
+            "title": "¿Resulta posible que un pueblo se autogobierne? Una paradoja generada por la ambigüedad entre participación y representación en la libertad de los modernos en el contexto de la libertad de los antiguos",
+            "publicationDate": "2017-07-05",
+            "workType": "journal-article",
+            "authors": [
+              "José Agustín Millán Macsabio"
+            ],
+            "source": "Barbarói",
+            "abstract": "El propósito de este texto es exponer, una relación sociológica obviada por muchos analistas políticos en la actualidad entre el concepto de pueblo, la crisis de representación del cuerpo de lo político que de aquel concepto se deriva y la ambigüedad que se patentiza con las crisis entre participación y representación de la libertad de los modernos, en el contexto de la libertad de los antiguos. &#x0D; &#x0D; De esta manera, queremos realizar una comprensión sociológica sobre esa relación relegada, al desplegar sobre ella una pregunta concerniente la posibilidad de que un pueblo se autogobierne y las consecuencias de anulación y destrucción de los ejercicios de deberes y derechos que toda ciudadanía democrática reporta. y el pasmo que esto supone en el concepto de habitante, como base de aquel, permitiendo la construcción ideológica y utópica de una ficción de un pueblo soberano: en definitiva ralentización , parálisis y anulación de la ciudadanía moderna.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.17058/barbaroi.v0i0.5239",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14198/fem.2014.23.02",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14198/fem.2014.23.02",
+            "title": "Domesticidad y familia: ambigüedad y contradicción en los modelos de feminidad en el franquismo",
+            "publicationDate": "2014",
+            "workType": "journal-article",
+            "authors": [
+              "Eider de Dios Fernández"
+            ],
+            "source": "Feminismo/s",
+            "abstract": "",
+            "citedByCount": 7,
+            "url": "https://doi.org/10.14198/fem.2014.23.02",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "4dfcf3e9a9c9cce4aaa1",
+    "slug": "analisis-del-marco-normativo-en-la-percepcion-adaptativa-mediante-infere",
+    "title": "Análisis del marco normativo en la percepción adaptativa mediante inferencia activa",
+    "excerpt": "Un comentario sobre la propuesta de Whyte et al. examina la integración de la percepción y la acción bajo un formalismo bayesiano unificado.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-24T18:36:01.477Z",
+    "tags": [
+      "tecnologia",
+      "biotecnologia",
+      "ciencia",
+      "humanidad"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Fundamentos del marco normativo",
+        "paragraphs": [
+          "La propuesta analizada por Safavi se distancia de la construcción de teorías basadas en paradigmas experimentales preferentes. En su lugar, establece un marco normativo que define la percepción y la acción como procesos de inferencia bayesiana aproximada dentro de un modelo generativo, concepto conocido como inferencia activa. Este enfoque busca identificar qué explicaciones sobre el procesamiento consciente están implícitas en los modelos desarrollados bajo este esquema, permitiendo una síntesis teórica que integra diversos aspectos del funcionamiento cognitivo."
+        ]
+      },
+      {
+        "heading": "Unificación de fenómenos y funciones objetivo",
+        "paragraphs": [
+          "Uno de los aspectos centrales del trabajo es la capacidad de tratar fenómenos tradicionalmente aislados —como los contenidos de la percepción, los estados cerebrales globales y el procesamiento interoceptivo— mediante un único formalismo. Esto permite la comparación de cantidades entre distintas áreas de estudio. El modelo opera mediante la optimización de dos funciones objetivo que se descomponen en términos interpretables: precisión, complejidad, riesgo, ambigüedad y novedad, facilitando la identificación de qué término específico explica cada efecto observado."
+        ]
+      },
+      {
+        "heading": "Vinculación con la dinámica neuronal",
+        "paragraphs": [
+          "El marco propuesto no se limita a una descripción abstracta, sino que se acompaña de una teoría de procesos. Esta teoría tiene como objetivo mapear ciertas explicaciones normativas directamente sobre la dinámica neuronal. De este modo, el modelo intenta establecer un puente entre las estructuras matemáticas de la inferencia activa y los mecanismos biológicos subyacentes, buscando una conexión entre la lógica de la optimización y el comportamiento físico de las neuronas en el sistema nervioso."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El análisis destaca la utilidad de un formalismo unificado para integrar la percepción, la acción y la interocepción mediante la optimización de funciones objetivo comunes. No obstante, la eficacia del modelo reside en su capacidad para vincular estas cuentas normativas con la dinámica neuronal real, un proceso de mapeo que constituye el núcleo de su propuesta teórica."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "How minimal is the minimal theory of adaptive perception? Comment on \"On the minimal theory of consciousness implicit in active inference\" by Whyte et al",
+        "url": "https://arxiv.org/abs/2612.37999"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

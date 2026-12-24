@@ -1,0 +1,441 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "2b903bf33ad2e81e19f0",
+  "createdAt": "2026-12-24T18:35:57.290Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "openalex-field-https://openalex.org/fields/34",
+    "name": "OpenAlex — Veterinary",
+    "url": "https://doi.org/10.13023/etd.2026.512",
+    "publishedAt": "2026-12-15T00:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio investiga los mecanismos moleculares de la activación miometrial en la placentitis ascendente equina, principal causa de aborto tardío y mortalidad perinatal. Mediante análisis transcriptómicos, se caracterizaron genes diferencialmente expresados (DEGs) en casos de placentitis crónica frente a controles. Los resultados destacan la participación de vías de inflamación, reclutamiento leucocitario, remodelación de la matriz extracelular, señalización de prostaglandinas y uniones gap. El receptor TLR2 se identificó como un regulador upstream central de la señalización inflamatoria y de genes asociados a la contracción. Además, la integración de mRNA y microRNA reveló redes regulatorias que involucran procesos de apoptosis, angiogénesis y señalización de calcio, identificando miRNAs específicos que podrían regular a TLR2.",
+    "research_questions": [
+      "¿Cuáles son los mecanismos moleculares que impulsan la pérdida de la quiescencia miometrial durante la placentitis ascendente equina?",
+      "¿Qué diferencias existen en la expresión de mRNA y microRNA entre la placentitis crónica, la aguda y el periodo preparto normal?",
+      "¿Cómo interactúan los microRNAs con los genes diana para regular las redes de activación miometrial?"
+    ],
+    "claims_to_verify": [
+      "El receptor TLR2 actúa como un regulador upstream central de la señalización inflamatoria y de genes de contracción (PTGS2, MMP1, GJC2).",
+      "La placentitis ascendente provoca una expresión diferencial de genes relacionados con la remodelación de la matriz extracelular y la señalización de prostaglandinas.",
+      "Existen mecanismos de activación miometrial compartidos y específicos entre la placentitis crónica, aguda y el preparto normal.",
+      "Ciertos microRNAs (como eca-miR-1248 y novel_61) tienen el potencial de regular a TLR2 y otros reguladores de la activación miometrial.",
+      "La señalización de Toll-like receptor y TGF-beta está sobrerepresentada en todos los grupos estudiados (crónico, agudo y preparto)."
+    ],
+    "limitations": [
+      "El estudio se basa en un modelo de placentitis inducida experimentalmente.",
+      "La relación entre los microRNAs identificados y sus dianas es predictiva mediante integración de datos.",
+      "No se especifica el tamaño de la muestra o la representatividad de los sujetos de estudio en el extracto proporcionado."
+    ],
+    "suggested_angle": "Identificación de la vía TLR2 y redes de microRNA como posibles dianas terapéuticas para prevenir el parto prematuro por placentitis en equinos.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-19T04:36:40.000Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "El receptor TLR2 actúa como un regulador upstream central de la señalización inflamatoria y de genes de contracción (PTGS2, MMP1, GJC2).",
+        "searchedAt": "2026-12-19T04:36:31.556Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.7764/tesisuc/bio/27030",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/tesisuc/bio/27030",
+            "title": "La señalización de la quinasa Abl1 restringe la expresión de un programa de genes sinápticos relacionado con la memoria y el aprendizaje.",
+            "publicationDate": "2023-03-06",
+            "workType": "dissertation",
+            "authors": [
+              "Adrián González Martín"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/tesisuc/bio/27030",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.160406",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.160406",
+            "title": "Interferencia en las vías de señalización de la involución postlactancia como estrategia quimiopreventiva contra el cáncer de mama",
+            "publicationDate": "2024-10-29",
+            "workType": "dissertation",
+            "authors": [
+              "Alejandro Jiménez-Navas"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.160406",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.7764/tesisuc/med/15627",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/tesisuc/med/15627",
+            "title": "Estudio de marcadores de disfunción endotelial en el síndrome metabólico : evaluación de la vía RhoA/ROCK como posible eje de señalización",
+            "publicationDate": "2023-03-09",
+            "workType": "dissertation",
+            "authors": [
+              "Alberto Andrés Leguina Ruzzi"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/tesisuc/med/15627",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35376/10324/25304",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35376/10324/25304",
+            "title": "El FGF2 como regulador de la actividad mitogénica de precursores neurales en el nicho celular del cerebro embrionario de ratón",
+            "publicationDate": "2019-06-13",
+            "workType": "dissertation",
+            "authors": [
+              "José Francisco Lamus Molina"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35376/10324/25304",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.30827/digibug.33496",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.30827/digibug.33496",
+            "title": "Relación de la expresión de los genes de síntesis y señalización de melatonina en el cáncer colorrectal conel estatus de P53.",
+            "publicationDate": "2020-12-03",
+            "workType": "dissertation",
+            "authors": [
+              "Almudena María Íñigo Chaves"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.30827/digibug.33496",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La placentitis ascendente provoca una expresión diferencial de genes relacionados con la remodelación de la matriz extracelular y la señalización de prostaglandinas.",
+        "searchedAt": "2026-12-19T04:36:36.477Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.7764/tesisuc/bio/23690",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/tesisuc/bio/23690",
+            "title": "Mímica vasculogénica presenta una arquitectura interna diferente de vasos sanguíneos y requiere de la señalización de la matriz extracelular para su formación.",
+            "publicationDate": "2023-03-06",
+            "workType": "dissertation",
+            "authors": [
+              "Andrés Felipe Valdivia Román"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/tesisuc/bio/23690",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.7764/tesisuc/bio/27030",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/tesisuc/bio/27030",
+            "title": "La señalización de la quinasa Abl1 restringe la expresión de un programa de genes sinápticos relacionado con la memoria y el aprendizaje.",
+            "publicationDate": "2023-03-06",
+            "workType": "dissertation",
+            "authors": [
+              "Adrián González Martín"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/tesisuc/bio/27030",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.47196/diab.v54i3sup.365",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.47196/diab.v54i3sup.365",
+            "title": "O4 Efecto del INGAP-PP sobre la expresión de genes involucrados en la remodelación de la matriz extracelular y la angiogénesis determinados por un análisis transcriptómico de islotes de ratas",
+            "publicationDate": "2020-11-21",
+            "workType": "journal-article",
+            "authors": [
+              "Bárbara Maiztegui",
+              "Carolina Román",
+              "Agustín Romero",
+              "Ana Carolina Heidenreich",
+              "Juan José Gagliardino",
+              "Luis Emilio Flores",
+              "Santiago Andrés Rodríguez Seguí"
+            ],
+            "source": "Revista de la Sociedad Argentina de Diabetes",
+            "abstract": "Introducción: el INGAP-PP es un péptido derivado de INGAP que, en animales normales y con diabetes, aumenta la masa celular ß, la capacidad angiogénica insular y potencia la secreción de insulina estimulada por glucosa (SIEG) y otros secretagogos. Esto le adjudica un potencial terapéutico que actuaría específicamente en la patogenia celular de la diabetes. Conocer su posible efecto sobre los cambios globales en los perfiles de expresión génica insular facilitaría la comprensión de su mecanismo de acción.Objetivos: conocer, a través de un estudio transcriptómico, el efecto del INGAP-PP sobre la expresión génica de las células insulares y la posible regulación de distintas vías de señalización implicadas.Materiales y métodos: islotes aislados (colagenasa) de rata Wistar normales fueron cultivados 4 días en medio RPMI en ausencia (C) o presencia de INGAP-PP 50 µg/ml (I) y glucosa 11 mM. A su término se utilizaron 100 islotes de cada grupo para estudiar la SIEG en presencia de glucosa 3,3 mMó 16,6 mM (RIA). Del resto de los islotes se extrajo ARN total, una alícuota fue sometida a secuenciación masiva de ARN (RNA-seq) y otra fue retrotranscripta a ADNc para utilizarlo como molde en qPC",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.47196/diab.v54i3sup.365",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.7775/rac.v75i2.2554",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7775/rac.v75i2.2554",
+            "title": "Aspectos fisiopatológicos y moleculares en la remodelación de la matriz extracelular vascular",
+            "publicationDate": "2026-01-06",
+            "workType": "journal-article",
+            "authors": [
+              "Mauricio O. Erijman",
+              "Silvio Litovsky"
+            ],
+            "source": "Revista Argentina de Cardiología",
+            "abstract": "En la remodelación arterial, como en otros tejidos del organismo, la matriz extracelular cumple un papel importante. La complejidad en la constitución de la matriz hace de la remodelación un fenómeno difícil de reproducir experimentalmente. En el caso de las arterias es clave la modificación de la relación músculo liso-matriz que produzca el cambio en el músculo liso del fenotipo contráctil al secretor. Para que ocurran los cambios en la matriz y en el músculo liso es determinante la activación de los genes productores de las proteasas que modificarán las relaciones célula-célula y célula-matriz.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7775/rac.v75i2.2554",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.22592/ode2023nesp1e594",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22592/ode2023nesp1e594",
+            "title": "Análisis de la expresión diferencial de genes implicados en procesos relacionados a la carcinogénesis oral en un microambiente tumoral in vitro",
+            "publicationDate": "2023-09-28",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Odontoestomatología",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22592/ode2023nesp1e594",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Existen mecanismos de activación miometrial compartidos y específicos entre la placentitis crónica, aguda y el preparto normal.",
+        "searchedAt": "2026-12-19T04:36:38.692Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.24275/uami.1v53jx20h",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.1v53jx20h",
+            "title": "La disfunción endotelial y la inflamación crónica como mecanismos en el desarrollo de fibrosis del miocardio durante la enfermedad renal crónica",
+            "publicationDate": "2021-11-25",
+            "workType": "dissertation",
+            "authors": [
+              "Yadira Isabel Amador Martínez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.1v53jx20h",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.8910jt72z",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.8910jt72z",
+            "title": "Mecanismos involucrados en el incremento de la permeabilidad de la barrera hematoencefálica después de la restricción crónica de sueño de movimientos oculares rápidos",
+            "publicationDate": "2021-08-19",
+            "workType": "dissertation",
+            "authors": [
+              "Gabriela Hurtado Alvarado"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.8910jt72z",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.122896",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.122896",
+            "title": "Nuevos mecanismos reguladores de la activación y funciones efectoras de la oncopoteína Vav1 en linfocitos",
+            "publicationDate": "2019-07-24",
+            "workType": "dissertation",
+            "authors": [
+              "María Barreira González"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.122896",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4185/cil2016-102",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4185/cil2016-102",
+            "title": "El nuevo acuerdo entre la Unión Europea y Estados Unidos para la transferencia de datos personales compartidos en redes sociales",
+            "publicationDate": "2016-12-01",
+            "workType": "report",
+            "authors": [
+              "A Chicharro"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4185/cil2016-102",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24197/aefd.0.2021.405-424",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24197/aefd.0.2021.405-424",
+            "title": "Deporte medieval del siglo XV: el fortísimo contraste entre la crónica de Álvaro de Luna y la crónica de Lucas de Iranzo",
+            "publicationDate": "2021-12-27",
+            "workType": "journal-article",
+            "authors": [
+              "Juan Ródríguez-López"
+            ],
+            "source": "Ágora para la Educación Física y el Deporte",
+            "abstract": "Álvaro de Luna y Lucas de Iranzo, fueron objeto de sendas crónicas medievales. La primera trata de acontecimientos de la primera mitad del siglo XV, hasta 1453. La segunda es unas décadas posterior, de 1458 a 1471. Ambas contienen abundante información sobre los juegos de competencia física, pero existe un gran contraste entre el relato deportivo de una y otra.&#x0D; En la de Álvaro de Luna los juegos físicos son más violentos, centrados en justas y torneos y, en segundo lugar, en peligrosos juegos de cañas. Se realizan en fiestas cortesanas sin presencia ni participación del pueblo. Se puede observar que las justas y torneos eran todavía semejantes a las formas de luchar de los \"hombres de armas\" en las batallas reales, tal como aparece en la crónica.&#x0D; En la otra crónica, la de Iranzo, que relata la vida de la ciudad de Jaén y su defensa frente a los nazaríes granadinos durante el mandato de Miguel Lucas, se observa una revolución de los juegos medievales. Revolución que tiene en sus principales notas, la relegación de las formas más violentas del deporte, propias de justas y torneos, el rompimiento de las barreras sociales en el deporte de sus abundantes fiestas y la teatral",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24197/aefd.0.2021.405-424",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "2b903bf33ad2e81e19f0",
+    "slug": "analisis-de-la-activacion-miometrial-en-la-placentitis-ascendente-equina",
+    "title": "Análisis de la activación miometrial en la placentitis ascendente equina",
+    "excerpt": "Un estudio transcriptómico investiga los mecanismos moleculares que vinculan la inflamación placentaria con la pérdida de la quiescencia miometrial en yeguas.",
+    "category": "naturaleza",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-24T18:36:01.478Z",
+    "tags": [
+      "naturaleza",
+      "agricultural-and-biological-sciences",
+      "reproductive-physiology-in-livestock",
+      "preterm-birth-and-chorioamnionitis",
+      "veterinary-equine-medical-research"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Mecanismos de la placentitis y respuesta transcriptómica",
+        "paragraphs": [
+          "La placentitis ascendente se identifica como la causa principal de abortos tardíos y mortalidad perinatal en equinos. El estudio se centra en la pérdida de la quiescencia miometrial como evento crítico en el parto prematuro inducido por esta inflamación. A través de un análisis transcriptómico en casos de placentitis crónica, se detectó la expresión diferencial de genes relacionados con la inflamación, el reclutamiento de leucocitos y la remodelación de la matriz extracelular. También se observó actividad en la señalización de prostaglandinas, calcio y uniones gap, lo que sugiere una respuesta molecular compleja ante la infección."
+        ]
+      },
+      {
+        "heading": "El rol regulador del receptor TLR2",
+        "paragraphs": [
+          "Dentro de la red de señalización identificada, el receptor tipo Toll 2 (TLR2) emerge como un regulador upstream central. El trabajo propone que este receptor coordina la señalización inflamatoria y ejerce una regulación potencial sobre genes asociados a la contracción, tales como PTGS2, PTGER3, MMP1, MMP8 y GJC2. Al comparar la placentitis crónica y aguda con el periodo preparto normal, los investigadores hallaron que las vías de señalización de TLR2 y TGF-beta están sobreexpresadas en todos los grupos, lo que indica una participación constante de estos mecanismos en la activación miometrial."
+        ]
+      },
+      {
+        "heading": "Integración de redes de microRNA y mRNA",
+        "paragraphs": [
+          "La investigación integra datos de mRNA y microRNA para proponer redes regulatorias que involucran procesos de apoptosis, angiogénesis y señalización de calcio. Se identificaron microRNAs conocidos por su papel en la activación miometrial, junto con nuevos microRNAs no caracterizados previamente en caballos. Específicamente, se predice que eca-miR-1248 y una nueva secuencia denominada novel_61 podrían actuar como reguladores de múltiples factores, incluyendo al propio TLR2. Estos hallazgos buscan esclarecer las interacciones moleculares que conducen a la pérdida de la estabilidad gestacional."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio caracteriza la transición de la quiescencia a la activación miometrial mediante la identificación de genes y microRNAs clave. Aunque se proponen redes regulatorias donde TLR2 y ciertos microRNAs actúan como ejes centrales, la investigación se limita a la caracterización de estas vías moleculares y la identificación de posibles interacciones, sin establecer una causalidad definitiva más allá de las predicciones de regulación observadas en el análisis transcriptómico."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Decoding Myometrial Activation in Equine Ascending Placentitis",
+        "url": "https://doi.org/10.13023/etd.2026.512"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
