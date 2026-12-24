@@ -1,0 +1,450 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "2305fb54192e37ec3c7f",
+  "createdAt": "2026-12-24T01:19:34.065Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "plos-computational-biology",
+    "name": "PLOS Computational Biology",
+    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015033",
+    "publishedAt": "2026-12-23T14:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio investiga la capacidad de predecir interacciones de ARN no canónicas a partir de secuencias primarias utilizando el marco de aprendizaje profundo Signal Decoding Transformer (SDT). Los resultados indican que la predictibilidad basada en la secuencia no es universal. Mientras que motivos como k-turns, C-loops y GNRA tetraloops muestran señales débiles, lo que sugiere una dependencia del contexto terciario, el motivo sarcin–ricin presenta una firma predictiva excepcionalmente fuerte. El modelo SDT logró resolver con éxito pares de bases no canónicos y sus geometrías Leontis–Westhof para este motivo específico (F1 = 0.80), demostrando que los determinantes estructurales codificados en la secuencia son altamente localizados y específicos de cada motivo.",
+    "research_questions": [
+      "¿En qué medida las interacciones de ARN no canónicas pueden predecirse directamente a partir de la secuencia primaria?",
+      "¿Existen diferencias significativas en la predictibilidad de la secuencia entre distintos motivos de ARN no canónicos?",
+      "¿Cómo se compara el rendimiento del modelo Signal Decoding Transformer (SDT) frente a los predictores de estructura 2D establecidos?"
+    ],
+    "claims_to_verify": [
+      "La predictibilidad de las interacciones no canónicas no es universal en las secuencias de ARN.",
+      "El motivo sarcin–ricin posee una firma predictiva de secuencia inusualmente fuerte en comparación con otros motivos.",
+      "El modelo SDT puede resolver geometrías Leontis–Westhof exactas a partir de la secuencia para el motivo sarcin–ricin.",
+      "Motivos como k-turns y GNRA tetraloops dependen más del contexto terciario que de la secuencia primaria para su estabilidad."
+    ],
+    "limitations": [
+      "La predictibilidad de ciertos motivos (k-turns, C-loops, GNRA) es débil, lo que limita la generalización del modelo.",
+      "El estudio sugiere que la estructura depende del contexto terciario, el cual no parece estar totalmente capturado por la secuencia primaria.",
+      "Los resultados de alta precisión (F1 = 0.80) están limitados específicamente al motivo sarcin–ricin."
+    ],
+    "suggested_angle": "La especificidad de los motivos de ARN: por qué algunos patrones estructurales son predecibles por secuencia y otros requieren contexto terciario.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-24T01:17:50.275Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "La predictibilidad de las interacciones no canónicas no es universal en las secuencias de ARN.",
+        "searchedAt": "2026-12-24T01:17:35.420Z",
+        "resultCount": 6,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 1
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W937379693",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W937379693",
+            "doi": null,
+            "title": "Ética de la biología sintética",
+            "publicationDate": "2011-01-01",
+            "workType": "article",
+            "authors": [
+              "José M Valderas"
+            ],
+            "source": "Estudios filosóficos",
+            "abstract": "La biología sintética se propone proyectar componentes, mecanismos y sistemas biológicos inéditos, así como rediseñar los naturales ya existentes. En el curso de los últimos diez años, el avance registrado en biología molecular ha posibilitado la recreación de regiones codificadoras de ADN en bacterias, plantas y animales. Con el dominio del genoma podemos inducir, en organismos animales, enfermedades humanas. Pero la biología sintética va más allá. En su horizonte aparecen, a partir de materia inerte, una vuelta al origen de la vida y un replanteamiento de la noción de ésta. Puesto que se trata de creación artificial de vida, ¿no viola el hombre el orden natural? ¿Nos hallamos ante una investigación transgresora? ¿Plantea problemas éticos el diseño de máquinas vivas, que son en parte máquinas y en parte seres vivos?",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W937379693",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "crossref:10.7764/tesisuc/psi/22189",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/tesisuc/psi/22189",
+            "title": "¿Cuál es el rol de la satisfacción de pareja en la relación entre las experiencias de adversidad parental infantil y la calidad de las interacciones tríadicas en padres y madres de niños/as de 1 a 3 años de edad?",
+            "publicationDate": "2023-03-07",
+            "workType": "dissertation",
+            "authors": [
+              "Felipe, autor Agudelo Uribe"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/tesisuc/psi/22189",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.48160/22504001er22.38",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.48160/22504001er22.38",
+            "title": "LAS CARACTERÍSTICAS DE LAS SECUENCIAS DE ACTIVIDADES PARA LA ENSEÑANZA DE LAS CIENCIAS NATURALES EN PLURIGRADO. LA EXPERIENCIA DESARROLLADA EN DOS ESCUELAS RURALES SANTAFESINAS",
+            "publicationDate": "2022-07-14",
+            "workType": "journal-article",
+            "authors": [
+              "Adrián Galfrascoli",
+              "Silvia Veglia"
+            ],
+            "source": "Estudios Rurales",
+            "abstract": "Este trabajo describe el procedimiento seguido en la construcción de secuencias de actividades para la enseñanza de las Ciencias Naturales en escuelas rurales que adoptan el plurigrado como dispositivo pedagógico-didáctico. Las mismas, se elaboraron en el marco de un trabajo de investigación, desarrollado durante el 2016, en dos escuelas rurales santafesinas con plurigrado. La investigación, financiada por el Instituto Nacional de Formación Docente (INFD), vinculó dos Institutos de Educación Superior, de Santa Fe (uno de Reconquista y el otro de Esperanza). El trabajo contempló el diseño, implementación y evaluación de secuencias de actividades para la enseñanza de las Ciencias Naturales combinando dos propuestas metodológicas que gozan de consenso en el campo de la Didáctica de las Ciencias: la modelización y la indagación. Los resultados muestran la potencialidad de estos dispositivos didácticos para generar aprendizajes en el contexto de diversidad áulica que caracteriza las escuelas rurales.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.48160/22504001er22.38",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15366/secuencias2006.24.003",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15366/secuencias2006.24.003",
+            "title": "Buscando a Homer: la influencia de las series de animación en la comedia gamberra",
+            "publicationDate": "2016-04-19",
+            "workType": "journal-article",
+            "authors": [
+              "V. Romero Carmona"
+            ],
+            "source": "Secuencias",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15366/secuencias2006.24.003",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.11144/javeriana.10554.1458",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.11144/javeriana.10554.1458",
+            "title": "Caracterización de las prácticas de enseñanza desde las interacciones maestro-alumno en la población de docentes de la Facultad de Comunicación Social de la Universidad Santo Tomás",
+            "publicationDate": "2023-05-30",
+            "workType": "dissertation",
+            "authors": [
+              "Johemir Pérez Pertuz"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.11144/javeriana.10554.1458",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.dv13zt551",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.dv13zt551",
+            "title": "La naturaleza de las interacciones intermoleculares en el cristal de L-cistina",
+            "publicationDate": "2024-07-04",
+            "workType": "dissertation",
+            "authors": [
+              "Anaid Gabriela Flores Huerta"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.dv13zt551",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El motivo sarcin–ricin posee una firma predictiva de secuencia inusualmente fuerte en comparación con otros motivos.",
+        "searchedAt": "2026-12-24T01:17:41.493Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.32468/blog0311202",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.32468/blog0311202",
+            "title": "La inflación de alimentos en Colombia: una comparación con otros países",
+            "publicationDate": "2022-11-03",
+            "workType": "report",
+            "authors": [],
+            "source": null,
+            "abstract": "Desde el segundo semestre de 2021 los precios de los alimentos en Colombia han crecido en promedio 12 puntos porcentuales más que en los otros países de la OECD y 7 puntos porcentuales más que en el resto de América Latina. En un recuadro del reciente Informe de Política Monetaria, elaborado por Edgar Caicedo, Adolfo Cobo, Margarita Gáfaro y Alejandra Gonzalez, investigadores del Banco de la República, se muestra que esta diferencia en la inflación de alimentos entre Colombia y otros países surge exactamente en mayo de 2021. Este momento coincide precisamente con el inicio de los bloqueos viales por el Paro Nacional, y no se explica por diferencias entre países respecto a la devaluación de las monedas y los excesos o defectos de lluvias, ni por las importaciones de insumos y exportaciones de alimentos en Colombia. En el recuadro también se discute cómo los bloqueos viales durante el paro afectaron la producción agropecuaria en el país, con efectos que aún persisten en algunos sectores.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.32468/blog0311202",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35537/10915/27021",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/27021",
+            "title": "Desarrollo, secuencia de osificación y evolución del esqueleto apendicular de Dasypodidae (Mammalia, Xenarthra), su comparación con otros Theria",
+            "publicationDate": "2019-08-20",
+            "workType": "dissertation",
+            "authors": [
+              "Fernando Carlos Galliari"
+            ],
+            "source": null,
+            "abstract": "Entre los Xenarthra actuales, los más diversos son los Dasypodidae, tanto en número de especies como en abundancia y distribución latitudinal. También ellos son los que tienen el registro paleontológico más antiguo, que comienza en el Paleoceno tardío. Entre esta diversidad de dasipódidos claramente se reconocen dos clados principales muy bien diferenciados al menos desde el Eoceno medio-tardío (ca. 45 Ma), el de los Dasypodinae y el de los Euphractinae. Ellos están especialmente definidos por caracteres provenientes del estudio de los osteodermos que componen sus corazas, y por ciertas características de su arquitectura craneana. Por el contrario, los estudios comparativos referidos al esqueleto apendicular, en particular los autopodios, son escasos. El concepto de heterocronía (el cambio evolutivo en la cronología del desarrollo), es un tema central para completar la unión entre evolución y desarrollo. La heterocronía de secuencias analiza el orden en el que ocurren los eventos del desarrollo, considerándose un evento como cualquier acontecimiento que ocurra en un momento de la ontogenia. Solo recientemente los xenartros han sido estudiados parcialmente en este aspecto. Los mecan",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/27021",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.37536/rpm.2018.32.0.74232",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.37536/rpm.2018.32.0.74232",
+            "title": "Luna Mariscal, Karla Xiomara, El motivo literario en «El Baladro del sabio Merlín» (1498 y 1535). Con un índice de motivos de «El Baladro del sabio Merlín» (Burgos, 1498 y Sevilla, 1535), México, El Colegio de México, 2017",
+            "publicationDate": "2018-12-01",
+            "workType": "journal-article",
+            "authors": [
+              "Fernando Gómez Redondo"
+            ],
+            "source": "Revista de Poética Medieval",
+            "abstract": "Reseña del libro: Luna Mariscal, Karla Xiomara, El motivo literario en «El Baladro del sabio Merlín» (1498 y 1535). Con un índice de motivos de «El Baladro del sabio Merlín» (Burgos, 1498 y Sevilla, 1535), México, El Colegio de México, 2017. 451 pp.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.37536/rpm.2018.32.0.74232",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.22201/fesz.26831422e.2023.5.2.4",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22201/fesz.26831422e.2023.5.2.4",
+            "title": "Eficacia de thiamidol tópico para el tratamiento de melasma en comparación con otros tratamientos. Una revisión sistemática",
+            "publicationDate": "2023-12-30",
+            "workType": "journal-article",
+            "authors": [
+              "Brenda Evelia Sánchez-Bello",
+              "Martha A. Sánchez-Rodríguez"
+            ],
+            "source": "Casos y Revisiones de Salud",
+            "abstract": "Antecedentes. El melasma es una hiperpigmentación adquirida, crónica y recurrente, no existe cura y los tratamientos a menudo son deficientes. En este sentido, recientemente se ha propuesto el uso del thiamidol (THI), un inhibidor de tirosinasa de uso cosmético, aunque la evidencia de su eficacia en melasma es limitada. Objetivo. Presentar una síntesis del conocimiento sobre la eficacia de THI para el tratamiento de melasma en comparación con otros tratamientos tópicos a través de una revisión sistemática. Método. Se llevó a cabo una búsqueda en las siguientes bases de datos: PubMed, Scopus, Web Of Science, Biological Abstracts, ScienceDirect, LILACS, SciELO, TESISUNAM siguiendo los lineamientos PRISMA-2009. Se analizaron estudios publicados hasta el 6 de enero de 2023. Los criterios de inclusión fueron: (i) ensayo controlado aleatorio; (ii) pacientes con melasma; (iii) THI en todas las dosis y frecuencias de aplicación, vía de administración tópica, seguimiento de hasta un año. Comparador otros tratamientos con vía de administración tópica; (iv) eficacia evaluada mediante puntajes clínicos o evaluaciones técnicas y calidad de vida. Se evaluó el efecto a través de la estimación de ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22201/fesz.26831422e.2023.5.2.4",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1515/9783112329283-007",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1515/9783112329283-007",
+            "title": "Tolerancia del Diane®-35 empleado prolongadamente en comparación con otros anticonceptivos orales",
+            "publicationDate": "1990-12-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El tratamiento de la acné vulgar en la mujer",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1515/9783112329283-007",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El modelo SDT puede resolver geometrías Leontis–Westhof exactas a partir de la secuencia para el motivo sarcin–ricin.",
+        "searchedAt": "2026-12-24T01:17:45.335Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.7764/tesisuc/ing/1885",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/tesisuc/ing/1885",
+            "title": "Algoritmo de optimización probabilístico para resolver el problema de selección de modelo.",
+            "publicationDate": "2023-03-13",
+            "workType": "dissertation",
+            "authors": [
+              "Esteban Cortázar Morizon"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/tesisuc/ing/1885",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.nt5hvtpa9",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.nt5hvtpa9",
+            "title": "Cómo resolver el “enigma de Einstein” (que supuestamente solo el 2% de la población puede solucionar)",
+            "publicationDate": "2023-03-27",
+            "workType": "posted-content",
+            "authors": [
+              "José Crespo"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.nt5hvtpa9",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2210/pdb6y0y/pdb",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2210/pdb6y0y/pdb",
+            "title": "Sarcin Ricin Loop, mutant C2666U",
+            "publicationDate": "2020-02-10",
+            "workType": "dataset",
+            "authors": [
+              "E. Ennifar",
+              "E. Westhof"
+            ],
+            "source": "Worldwide Protein Data Bank",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2210/pdb6y0y/pdb",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2210/pdb6y0t/pdb",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2210/pdb6y0t/pdb",
+            "title": "Sarcin Ricin Loop, mutant C2666A U2653G C2667A",
+            "publicationDate": "2020-02-10",
+            "workType": "dataset",
+            "authors": [
+              "E. Ennifar",
+              "E. Westhof"
+            ],
+            "source": "Worldwide Protein Data Bank",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2210/pdb6y0t/pdb",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18234/secuencia.v0i116.2059",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18234/secuencia.v0i116.2059",
+            "title": "El México cardenista, ¿un modelo político para la izquierda francesa?",
+            "publicationDate": "2023-04-26",
+            "workType": "journal-article",
+            "authors": [
+              "Bastien Hégron"
+            ],
+            "source": "Secuencia",
+            "abstract": "El presente artículo se enfoca en analizar cómo la política de Lázaro Cárdenas representó un modelo para la izquierda francesa. Víctima de prejuicios negativos como país violento y “bolchevique”, México también suscitó admiración e interés entre algunos franceses. El México cardenista pareció causar esperanza para una izquierda que se preparaba para gobernar Francia. Sectores insistieron en su política antifascista –por su apoyo a la República española– o presentaron a México como modelo alternativo a la URSS. Además, la expropiación petrolera de 1938 fue percibida como una medida anticapitalista audaz que merecería ser adaptada al escenario francés. Para ello, se procede a una presentación de los elementos de admiración e interés manifestados por la prensa de izquierda francesa. De esta forma es posible considerar que el cardenismo también se ilustró como paradigma para la izquierda francesa.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18234/secuencia.v0i116.2059",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "2305fb54192e37ec3c7f",
+    "slug": "analisis-de-la-predictibilidad-de-interacciones-de-arn-no-canonicas-medi",
+    "title": "Análisis de la predictibilidad de interacciones de ARN no canónicas mediante aprendizaje profundo",
+    "excerpt": "Un estudio evalúa la capacidad del modelo Signal Decoding Transformer para identificar motivos estructurales de ARN a partir de secuencias primarias, revelando una predictibilidad altamente dependiente del motivo específico.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-24T01:20:31.454Z",
+    "tags": [
+      "tecnologia",
+      "biotecnologia",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Marco metodológico y el modelo SDT",
+        "paragraphs": [
+          "El estudio aborda la incertidumbre sobre cómo las secuencias primarias de ARN codifican sus interacciones no canónicas, esenciales para la arquitectura terciaria. Para investigar esto, se desarrolló el Signal Decoding Transformer (SDT), un marco de aprendizaje profundo de tipo par (pairwise). Este modelo se utilizó para evaluar la predictibilidad de los motivos de ARN, empleando como líneas de base metodológicas a los predictores de estructura 2D ya establecidos en la disciplina."
+        ]
+      },
+      {
+        "heading": "Variabilidad en la predictibilidad de motivos",
+        "paragraphs": [
+          "Los resultados indican que la capacidad de predecir interacciones a partir de la secuencia no es una propiedad universal de los motivos de ARN. Arquitecturas recurrentes como los k-turns, C-loops y los tetraloops GNRA mostraron señales débiles derivadas de la secuencia. Este hallazgo sugiere la hipótesis de que sus contactos no canónicos dependen significativamente del contexto terciario más amplio, y no solo de la información contenida en la secuencia lineal inmediata."
+        ]
+      },
+      {
+        "heading": "Excepciones estructurales y precisión del modelo",
+        "paragraphs": [
+          "El motivo sarcin–ricin se identificó como una excepción notable debido a su firma predictiva inusualmente fuerte. En este caso específico, el marco SDT logró resolver de manera única los pares de bases no canónicos y sus geometrías exactas de Leontis–Westhof directamente desde la secuencia, alcanzando un valor F1 de 0.80. Esto demuestra que los determinantes estructurales codificados en la secuencia son altamente localizados y específicos de cada motivo estructural."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio concluye que la predictibilidad de las interacciones de ARN no canónicas mediante secuencias es altamente dependiente del motivo analizado. Mientras que el modelo SDT muestra una alta eficacia en motivos como el sarcin–ricin, la debilidad de las señales en otros motivos sugiere que la secuencia primaria por sí sola es insuficiente para predecir estructuras que dependen del contexto terciario."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sequence-based predictability of non-canonical RNA interactions is highly motif-specific",
+        "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015033"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
