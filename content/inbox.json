@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T10:02:07.615Z",
+  "updatedAt": "2026-12-25T10:08:24.476Z",
   "candidates": [
     {
       "id": "ebf483e09d0479babda8",
@@ -19,7 +19,385 @@
         "ciencia"
       ],
       "status": "new",
-      "priorityScore": 78
+      "priorityScore": 78,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-25T10:03:27.932Z",
+        "research": {
+          "summary": "Este estudio investiga la capacidad de agentes basados en modelos de lenguaje (LLMs) para inferir propiedades de modelos de secuencias biológicas (ADN y proteínas) analizando exclusivamente sus pesos, sin realizar pasadas hacia adelante ni acceder a internet. Utilizando un entorno sandbox de Python, se evaluaron cinco LLMs (dos de frontera y tres de pesos abiertos). Los resultados muestran que Opus 5.5 puede ordenar checkpoints e identificar tipos de edición con éxito. Además, se observó que la precisión en la identificación de clados aumenta significativamente (del 6-50% al 92-100%) cuando se proporciona una referencia etiquetada por clado. Fable 5.2 también demostró capacidad para recuperar el periodo de secuencia en modelos específicos.",
+          "research_questions": [
+            "¿Pueden los agentes de modelos de lenguaje inferir propiedades de redes neuronales biológicas analizando únicamente sus pesos?",
+            "¿Cómo afecta la disponibilidad de referencias etiquetadas a la precisión de los LLMs para identificar clados en modelos de ADN?",
+            "¿Qué capacidades de recuperación de patrones (como el periodo de secuencia) poseen los LLMs en modelos de secuencias biológicas?"
+          ],
+          "claims_to_verify": [
+            "Opus 5.5 puede ordenar checkpoints correctamente basándose solo en los pesos.",
+            "La precisión en la identificación de clados mejora del 6-50% al 92-100% al incluir una referencia etiquetada por clado.",
+            "Fable 5.2 es capaz de recuperar el periodo de secuencia de modelos entrenados con periodos 5 o 7.",
+            "Los agentes pueden identificar el tipo de edición en los pesos de un modelo."
+          ],
+          "limitations": [
+            "El extracto de la información está incompleto (el texto se corta al final).",
+            "No se detallan las especificaciones técnicas de los cinco LLMs evaluados más allá de su categoría.",
+            "La capacidad de identificación de clados es baja cuando no se dispone de referencias etiquetadas."
+          ],
+          "suggested_angle": "La capacidad de los LLMs para realizar ingeniería inversa de modelos biológicos mediante el análisis de pesos sin ejecución de código.",
+          "confidence": "high"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-25T10:07:26.627Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "Opus 5.5 puede ordenar checkpoints correctamente basándose solo en los pesos.",
+            "searchedAt": "2026-12-25T10:06:41.672Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.62659/fa2200319",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.62659/fa2200319",
+                "title": "Ficha 19. ¿Cuándo puede la Policía Judicial ordenar diligencias injerentes en los derechos a la intimidad y al secreto de las comunicaciones?",
+                "publicationDate": "2022",
+                "workType": "book-part",
+                "authors": [
+                  "Javier Hernández García"
+                ],
+                "source": "Tratamiento integral del cibercrimen (2022)",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.62659/fa2200319",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.62659/fa2400317",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.62659/fa2400317",
+                "title": "Ficha 17. ¿Cuándo puede la Policía Judicial ordenar diligencias injerentes en los derechos a la intimidad y al secreto de las comunicaciones?",
+                "publicationDate": "2024",
+                "workType": "book-part",
+                "authors": [
+                  "Javier Hernández García"
+                ],
+                "source": "Tratamiento integral del cibercrimen (2024)",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.62659/fa2400317",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.64628/aao.gktx6hgnh",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.64628/aao.gktx6hgnh",
+                "title": "¿Cómo pueden los maestros educar basándose en evidencias?",
+                "publicationDate": "2024-07-23",
+                "workType": "posted-content",
+                "authors": [
+                  "Diego Martínez",
+                  "Arturo Galán"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.64628/aao.gktx6hgnh",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.64628/aao.nsnyda65d",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.64628/aao.nsnyda65d",
+                "title": "¿Cómo se puede saber la apariencia de los dinosaurios si solo tenemos sus huesos?",
+                "publicationDate": "2025-07-17",
+                "workType": "posted-content",
+                "authors": [
+                  "Xabier Suberbiola"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.64628/aao.nsnyda65d",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.51302/rcyt.2025.24673",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.51302/rcyt.2025.24673",
+                "title": "El funcionamiento de los coeficientes multiplicadores en el impuesto sobre sucesiones y donaciones",
+                "publicationDate": "2025-07-04",
+                "workType": "journal-article",
+                "authors": [
+                  "Fernando Martín Barahona"
+                ],
+                "source": "Revista de Contabilidad y Tributación. CEF",
+                "abstract": "El Tribunal Constitucional ha desestimado el conflicto entre órganos constitucionales que promovió el Gobierno frente al Senado por el acuerdo de la Mesa de la Cámara por el que –en contra del criterio del Ejecutivo– se tomaba en consideración para su tramitación la proposición de Ley por la que se deroga la Ley del impuesto sobre sucesiones y donaciones. El Ejecutivo defendía que el acuerdo de la Mesa del Senado podría suponer una vulneración de los artículos 134.6 de la Constitución y 151 del Reglamento del Senado, en relación con el ejercicio de su facultad de veto presupuestario. Sin embargo, el Constitucional aclara que, cuando la doctrina constitucional ciñe la prerrogativa de veto a los presupuestos «en curso», se refiere a los que «estaban rigiendo al tiempo de presentación de la iniciativa legislativa». La proposición de ley señala que nuestro país soporta una carga tributaria por este impuesto de las más altas de Europa. En concreto, ocuparía la segunda posición por fiscalidad, únicamente siendo superada por Francia (en España puede llegar a tributarse hasta el 34 %, frente al 45 % de Francia). Sin embargo, los autores de la iniciativa se olvidan una vez más de que hay un",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.51302/rcyt.2025.24673",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "La precisión en la identificación de clados mejora del 6-50% al 92-100% al incluir una referencia etiquetada por clado.",
+            "searchedAt": "2026-12-25T10:06:45.485Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.15332/tg.mae.2018.00399",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.15332/tg.mae.2018.00399",
+                "title": "La influencia del periodo de ojo quieto en la precisión de arqueros modalidad novato y experto al disparar a una distancia de 30 metros",
+                "publicationDate": "2018",
+                "workType": "monograph",
+                "authors": [
+                  "Diego Alexis González Archila"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.15332/tg.mae.2018.00399",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.14201/gredos.76437",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.14201/gredos.76437",
+                "title": "Identificación y valoración de variables vinculadas al uso de las TIC´s como estrategia de enseñanza-aprendizaje en la Universidad Autónoma de Querétaro, México. Especial referencia al uso del Blended Learning",
+                "publicationDate": "2019-07-24",
+                "workType": "dissertation",
+                "authors": [
+                  "Miguel Ángel Escamilla Santana"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.14201/gredos.76437",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.37211/tesis.283",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.37211/tesis.283",
+                "title": "El uso del diseño estratégico para generar una mejora dentro de la estrategia de servicio al cliente en redes sociales del juego Audition Latino online de la empresa AXES05",
+                "publicationDate": "2020-02-07",
+                "workType": "dissertation",
+                "authors": [
+                  "Grecia Daneri"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.37211/tesis.283",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.22134/trace.65.2014.49",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.22134/trace.65.2014.49",
+                "title": "Las redes personales de los desplazados internos por la violencia política en Colombia. Una aproximación al caso del Departamento del Atlántico",
+                "publicationDate": "2016-07-11",
+                "workType": "journal-article",
+                "authors": [
+                  "Ignacio Ramos-Vidal",
+                  "Daniel Holgado",
+                  "Isidro Maya-Jariego"
+                ],
+                "source": "REVISTA TRACE",
+                "abstract": "Forced displacement in Colombia is a phenomenon that has changed the socio-demographic structure of the country and that is related to social inequalities (DANE, 2012). In this paper we address the impact of geographical relocation on the configuration of social support networks of the displaced population. Displaced (n = 30) and non-displaced individuals (n = 32) are compared in the Atlantic Department of the Caribbean region in Colombia. Through cluster analysis two types of personal networks were identified: 1) those with an intermediate level of density and moderately high levels of centralization and 2) personal networks with high levels of density and low levels of centralization. Both categories are distributed similarly among the group of displaced people and the rest of the population. The personal networks of displaced people have a higher proportion of individuals residing outside Barranquilla. There is also less availability of social support in denser personal networks and among the displaced individuals are residing less than five years in Barranquilla.",
+                "citedByCount": 4,
+                "url": "https://doi.org/10.22134/trace.65.2014.49",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.14201/gredos.83340",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.14201/gredos.83340",
+                "title": "Identificación de biomarcadores urinarios para la mejora del diagnóstico del daño renal agudo inducido por gentamicina",
+                "publicationDate": "2019-07-24",
+                "workType": "dissertation",
+                "authors": [
+                  "Yaremi Quirós Luis"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.14201/gredos.83340",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "Fable 5.2 es capaz de recuperar el periodo de secuencia de modelos entrenados con periodos 5 o 7.",
+            "searchedAt": "2026-12-25T10:06:50.291Z",
+            "resultCount": 6,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 1
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W2802620138",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2802620138",
+                "doi": null,
+                "title": "Implementación sobre FPGA de un algoritmo de compresión de imágenes hiperespectrales basado en JPEG2000",
+                "publicationDate": "2018-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Daniel Báscones García"
+                ],
+                "source": "Docta Complutense (Universidad Complutense de Madrid)",
+                "abstract": "Las imágenes hiperespectrales son uno de los métodos de análisis disponibles hoy en día para estudios no intrusivos, a distancia, de cualquier elemento. Capturando cientos de longitudes de onda en cada píxel, la información que proporcionan, además de útil y precisa, es pesada. Una sola imagen puede superar el Giga Byte, por lo que la compresión es más una obligación que una opción. Si queremos reducir en una fracción importante el tamaño, debemos ceñirnos a los algoritmos con pérdida. En los últimos años han ido evolucionando, con las técnicas más prometedoras utilizando híbridos entre algoritmos de compresión para imágenes tradicionales, y técnicas que incorporan una decorrelación espectral en cada píxel mediante reductores dimensionales. En este trabajo de fin de máster se ha partido de esa idea, diseñando un compresor con múltiples reductores dimensionales, utilizando como núcleo de la compresión las ideas del estándar JPEG2000, que han sido ampliadas con numerosas opciones. Los resultados muestran niveles de compresión por encima de los obtenidos anteriormente, con la elección de parámetros jugando un papel fundamental en la calidad de las imágenes comprimidas. A partir de ese",
+                "citedByCount": 1,
+                "url": "https://openalex.org/W2802620138",
+                "primaryField": "Computer Science"
+              },
+              {
+                "recordId": "crossref:10.36980/10587.10166",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.36980/10587.10166",
+                "title": "EL SERVICIO DE TELEFONÍA EN GRAN CANARIA Y TENERIFE DURANTE EL PERIODO DE ENTREGUERRAS: MODELOS DISPARES EN EL CAMINO HACIA LAS REDES INSULARES",
+                "publicationDate": "2020-09-25",
+                "workType": "journal-article",
+                "authors": [],
+                "source": "EL SERVICIO DE TELEFONÍA EN GRAN CANARIA Y TENERIFE DURANTE EL PERIODO DE ENTREGUERRAS: MODELOS DISPARES EN EL CAMINO HACIA LAS REDES INSULARES",
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.36980/10587.10166",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.18234/secuencia.v0i48.707",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.18234/secuencia.v0i48.707",
+                "title": "Peter A. Hargous y la TRC en 1852 o de cómo tratar de recuperar una concesión y fracasar en el intento",
+                "publicationDate": "2000-01-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Ana Rosa Suárez Argüello"
+                ],
+                "source": "Secuencia",
+                "abstract": "&lt;p&gt;El artículo presenta a la Tehuantepec Railroad Compan y, empresa estadunidense que quiso construir una via de comunicación interoceánica en el istmo de Tehuantepec; refiere cómo sus propietarios lucharon por conservar la concesión que el Congreso de México había anulado , y revisa Los recursos que se emplearon para hacer ruido , obtener el apoyo del Senado y obligar a la administración de Millard Fillmore a intervenir en su favor&lt;/p&gt;",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.18234/secuencia.v0i48.707",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.36980/10166",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.36980/10166",
+                "title": "EL SERVICIO DE TELEFONÍA EN GRAN CANARIA Y TENERIFE DURANTE EL PERIODO DE ENTREGUERRAS: MODELOS DISPARES EN EL CAMINO HACIA LAS REDES INSULARES",
+                "publicationDate": "2021-01-23",
+                "workType": "journal",
+                "authors": [],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.36980/10166",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.7238/c.n153.2525",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.7238/c.n153.2525",
+                "title": "Ted Chiang: «No es miedo a la IA ‘per se’, sino a lo que el capitalismo es capaz de hacer con estas nuevas tecnologías» (y II)",
+                "publicationDate": "2025-04-04",
+                "workType": "journal-article",
+                "authors": [
+                  "Zarina Kulaeva",
+                  "Ronald Sáenz Leandro"
+                ],
+                "source": "COMeIN",
+                "abstract": "La visita a Barcelona del afamado escritor estadounidense de ciencia ficción Ted Chiang, en el marco la cuarta edición del Festival 42, gozó de buena cobertura mediática a nivel local, no solo por su carácter de autor consagrado en su género, sino por algunas de las afirmaciones que dio tanto a medios de comunicación como en sus dos participaciones en las mesas del festival. Con esta segunda parte se completa la crónica de su visita, iniciada en un artículo previo.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.7238/c.n153.2525",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.15178/va.2005.69.1-9",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.15178/va.2005.69.1-9",
+                "title": "El español es el único pueblo capaz de autodenigrarse",
+                "publicationDate": "2005-10-15",
+                "workType": "journal-article",
+                "authors": [
+                  "José Antonio Martínez Pons"
+                ],
+                "source": "Vivat Academia. Revista de Comunicación",
+                "abstract": "¿Por qué los españoles actuales nos avergonzamos de lo que hicieron los españoles en América y casi, o sin casi, pedimos perdón a los actuales hispanos si, a fin de cuentas, caso de cometerse barbaridades, quienes las cometieron fueron los antepasados de los americanos, no los nuestros que se quedaron en España? La respuesta a esta cuestión se intenta encontrar en este análisis.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.15178/va.2005.69.1-9",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "195eb7b34f7ba70247e8",
@@ -591,7 +969,528 @@
         "humanidad"
       ],
       "status": "new",
-      "priorityScore": 77
+      "priorityScore": 77,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-25T10:03:38.075Z",
+        "research": {
+          "summary": "Este estudio investiga la capacidad de la teoría de bifurcación para predecir el comportamiento de grandes ensamblajes de neuronas mediante el análisis de su límite de campo medio. Los autores analizan redes de neuronas de FitzHugh-Nagumo sujetas a ruido browniano y acopladas por sinapsis eléctricas. Mediante la resolución de la ecuación de Fokker-Planck no lineal, establecen la existencia de soluciones de densidad estacionaria y estudian su estructura de bifurcación. Utilizando reducción de variedad central y teoría de bifurcación de dimensión infinita, el marco proporciona un análisis riguroso de bifurcaciones locales, revelando estructuras dinámicas complejas como órbitas periódicas y bifurcaciones de codimensión uno y dos, demostrando que el modelo de campo medio describe con precisión el comportamiento de la población.",
+          "research_questions": [
+            "¿Puede el límite de campo medio capturar con precisión el comportamiento de poblaciones neuronales de tamaño finito?",
+            "¿Cómo varía la estructura de bifurcación de las soluciones de densidad estacionaria en redes de neuronas de FitzHugh-Nagumo bajo ruido browniano?",
+            "¿Qué tipos de estructuras dinámicas complejas emergen en el análisis de la ecuación de Fokker-Planck asociada a estas redes?"
+          ],
+          "claims_to_verify": [
+            "El límite de campo medio proporciona una descripción precisa del comportamiento de las poblaciones neuronales.",
+            "La ecuación de Fokker-Planck no lineal asociada es bien planteada.",
+            "Existen soluciones de densidad estacionaria para cualquier fuerza de acoplamiento.",
+            "El marco de reducción de variedad central permite un análisis riguroso de las bifurcaciones locales.",
+            "Los diagramas de bifurcación muestran estructuras de codimensión uno y dos, así como órbitas periódicas."
+          ],
+          "limitations": [
+            "El estudio se limita específicamente a modelos de neuronas de FitzHugh-Nagumo.",
+            "El análisis se centra en el límite de campo medio, lo que podría omitir detalles de redes de tamaño finito muy pequeñas.",
+            "El modelo asume acoplamiento exclusivamente a través de sinapsis eléctricas y ruido browniano."
+          ],
+          "suggested_angle": "La eficacia de la teoría de bifurcación y el límite de campo medio para modelar la complejidad dinámica en redes neuronales de gran escala.",
+          "confidence": "high"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-25T10:08:08.957Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "El límite de campo medio proporciona una descripción precisa del comportamiento de las poblaciones neuronales.",
+            "searchedAt": "2026-12-25T10:07:26.627Z",
+            "resultCount": 9,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 4
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.56747/rcq.v2i2.17",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.56747/rcq.v2i2.17",
+                "title": "Efectos de la cultura organizacional en el comportamiento y el medio ambiente en las empresas del sector floricultor de la sabana de Bogotá",
+                "publicationDate": "2022",
+                "workType": "journal-article",
+                "authors": [],
+                "source": "Revista cuántica",
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.56747/rcq.v2i2.17",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.3997/2214-4609-pdb.111.159",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.3997/2214-4609-pdb.111.159",
+                "title": "Propiedades de Escalamiento para las Poblaciones de Fallas Y su Relación con el Avance del Frente de Agua en el Sector sur del Campo Orito, Cuenca de Putumayo, Colombia.",
+                "publicationDate": "2006",
+                "workType": "proceedings-article",
+                "authors": [
+                  "H.R. Caycedo"
+                ],
+                "source": "9th Simposio Bolivariano - Exploracion Petrolera en las Cuencas Subandinas",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.3997/2214-4609-pdb.111.159",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.20868/upm.thesis.333",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.20868/upm.thesis.333",
+                "title": "Un método de elementos finitos para la resolución de las ecuaciones que rigen el comportamiento del flujo de un fluido bifásico en medio poroso",
+                "publicationDate": "2022-09-30",
+                "workType": "dissertation",
+                "authors": [
+                  "Francisco Javier Elorza Tenreiro"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.20868/upm.thesis.333",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.18270/chps.5289",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.18270/chps.5289",
+                "title": "Estudios del comportamiento en el liderazgo: una visión sistémica de la interacción entre lideres dentro de las organizaciones",
+                "publicationDate": "2025-12-30",
+                "workType": "journal-article",
+                "authors": [
+                  "Carolina Panesso-Restrepo",
+                  "Mariantonia Lemos-Hoyos"
+                ],
+                "source": "Cuadernos Hispanoamericanos de Psicología",
+                "abstract": "En un contexto organizacional marcado por la complejidad, se implementó una intervención comportamental para aumentar las interacciones entre líderes alrededor de iniciativas del Direccionamiento Estratégico que representen un beneficio colectivo para el sistema de una compañía aseguradora en Latinoamérica (LATAM). La intervención buscó desarrollar en los líderes la capacidad psicológica, la motivación reflexiva y la oportunidad social. El estudio empleó la Rueda del Cambio del Comportamiento y un diseño cuasi-experimental con pretest y postest, incluyendo grupo de control y experimental (n=55). Se utilizó un sistema de Inteligencia Artificial (embbedings y similaridad de coseno) para medir las interacciones, además de encuestas para captar la percepción propia y de otros sobre el comportamiento, y regresión lineal para analizar relaciones causales entre las variables del estudio. Los resultados mostraron un aumento del 45% en las interacciones del grupo experimental frente a un 22% en el grupo de control, con efectos estadísticamente significativos en dos focos estratégicos del direccionamiento. No se evidenciaron cambios significativos en los resultados de la encuesta, pero sí un",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.18270/chps.5289",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.7764/tesisuc/soc/23695",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.7764/tesisuc/soc/23695",
+                "title": "Configurando el comportamiento pro-ambiental del reciclaje : una construcción desde la actuación de las prácticas de doce jóvenes.",
+                "publicationDate": "2023-03-07",
+                "workType": "dissertation",
+                "authors": [
+                  "Catalina Penagos Casas"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.7764/tesisuc/soc/23695",
+                "primaryField": null
+              },
+              {
+                "recordId": "europepmc:40613407",
+                "provider": "Europe PMC",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.31083/rn38514",
+                "title": "Comunicaciones LX Reunión Anual SENFC Barcelona, 2 a 4 de octubre de 2024.",
+                "publicationDate": "2025-06-01",
+                "workType": null,
+                "authors": [],
+                "source": "Revista de neurologia",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.31083/rn38514",
+                "primaryField": "Biomedicina"
+              },
+              {
+                "recordId": "europepmc:33410315",
+                "provider": "Europe PMC",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.3324/haematol.2020.s3",
+                "title": "LXII Congreso Nacional de la SEHH, XXXVI Congreso Nacional de la SETH Virtual, 26-30 de octubre, 2020.",
+                "publicationDate": "2020-10-23",
+                "workType": null,
+                "authors": [
+                  "The Authors"
+                ],
+                "source": "Haematologica",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.3324/haematol.2020.s3",
+                "primaryField": "Biomedicina"
+              },
+              {
+                "recordId": "europepmc:PMC7538086",
+                "provider": "Europe PMC",
+                "openAlexId": null,
+                "doi": null,
+                "title": "Actualización de la Declaración de consenso en medicina critica para la atención multidisciplinaria del paciente con sospecha o confirmación diagnóstica de COVID-19 Updated Consensus statement on critical medicine for the multidisciplinary care of the patient with a suspected or confirmed diagnosis of COVID-19",
+                "publicationDate": "2020-10-06",
+                "workType": null,
+                "authors": [
+                  "Accini Mendoza J",
+                  "Nieto Estrada V",
+                  "Beltrán López N",
+                  "Ramos Bolaños E",
+                  "Molano Franco D",
+                  "Dueñas Castell C",
+                  "Valencia Moreno A",
+                  "Alarcón Amaya I"
+                ],
+                "source": "Acta Colombiana de Cuidado Intensivo",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://europepmc.org/articles/PMC7538086",
+                "primaryField": "Biomedicina"
+              },
+              {
+                "recordId": "europepmc:PMC4622474",
+                "provider": "Europe PMC",
+                "openAlexId": null,
+                "doi": null,
+                "title": "LVII CONGRESO NACIONAL DE LA SOCIEDAD ESPAÑOLA DE HEMATOLOGÍA Y HEMOTERAPIA, VALENCIA, SPAIN, 22–24 DE OCTUBRE, 2015",
+                "publicationDate": "2015-10-01",
+                "workType": null,
+                "authors": [],
+                "source": "Haematologica",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://europepmc.org/articles/PMC4622474",
+                "primaryField": "Biomedicina"
+              }
+            ]
+          },
+          {
+            "claim": "La ecuación de Fokker-Planck no lineal asociada es bien planteada.",
+            "searchedAt": "2026-12-25T10:07:29.997Z",
+            "resultCount": 10,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W4241648942",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W4241648942",
+                "doi": "https://doi.org/10.24275/uami.zc77sq142",
+                "title": "La validez de la ecuación del telegrafista y la difusión mesoscópica en 2D y 3D",
+                "publicationDate": "1997-12-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Miguel Ángel Olivares-Robles"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24275/uami.zc77sq142",
+                "primaryField": "Mathematics"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W1878514715",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W1878514715",
+                "doi": null,
+                "title": "Estudio de procesos cuánticos disipativos mediante ecuaciones en derivadas parciales en la formulación de Schrödinger",
+                "publicationDate": "2011-09-19",
+                "workType": "dissertation",
+                "authors": [
+                  "Jesús Montejo–Gámez"
+                ],
+                "source": "Institutional Repository of the University of Granada (University of Granada)",
+                "abstract": "El objetivo de la tesis es el estudio de fenomenos disipativos en el ambito de la Mecanica Cuantica mediante modelos basados en Ecuaciones en Derivadas Parciales. Nos centramos en la formulacion de onda adaptada a este tipo de mecanismos, estudiando que terminos no lineales pueden tener cabida en una ecuacion de Schrodinger disipativa y analizando el buen planteamiento del problema de Cauchy asociado a algunas ecuaciones de Schrodinger que contienen dichos terminos. Prestamos especial atencion a los efectos de friccion y difusion, estudiando generalizaciones cuanticas de la ecuacion de Langevin para el movimiento browniano clasico. Este analisis esta estrechamente relacionado con el problema de la existencia de un argumento suficientemente regular para una funcion de onda dada, al que prestamos atencion especifica. El modelado de este tipo de procesos es un campo de gran interes en Fisica y en Ingenieria. A escalas en las que los efectos cuanticos son esenciales, el analisis de fenomenos disipativos constituye una cuestion de interes creciente por su gran aplicabilidad en multiples ramas como dinamica browniana, dispersion de iones pesados, optica cuantica, estudio del efecto tunel",
+                "citedByCount": 1,
+                "url": "https://openalex.org/W1878514715",
+                "primaryField": "Mathematics"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W3017824203",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W3017824203",
+                "doi": null,
+                "title": "Solución del problema de una onda de choque en un medio gaseoso por métodos estocásticos",
+                "publicationDate": "2019-07-02",
+                "workType": "dissertation",
+                "authors": [
+                  "David Millán de la Cruz"
+                ],
+                "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+                "abstract": "El presente documento contiene un trabajo teórico sobre ondas de choque en medios gaseosos, que fue abordado a partir del planteamiento de un modelo estocástico basado en la dinámica de partículas de gas en interacción mutua. Se partió de la formulación de una ecuación de Languevin para luego construir una ecuación de Fokker-Planck para la densidad de partículas y se solucionó dicha ecuación mediante el método de grupos de Lie para ecuaciones diferenciales. Las soluciones analíticas particulares para el espesor o tamaño de la onda se contrastaron con resultados experimentales reportados en un trabajo anterior. Se concluyó que este modelo para la descripción teórica de las ondas de choque en gases promete ser una buena manera de estudiarlas, ya que los resultados obtenidos y contrastados con los experimentos para gas Argón y Nitrógeno así lo muestran para velocidades comprendidas entre 1 y 2,5 Mach.",
+                "citedByCount": 2,
+                "url": "https://openalex.org/W3017824203",
+                "primaryField": "Mathematics"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W180476343",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W180476343",
+                "doi": null,
+                "title": "Invariancia de escala y formación de patrones en la erosión de superficies",
+                "publicationDate": "2007-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Javier Muñoz-García"
+                ],
+                "source": "e-Archivo (Carlos III University of Madrid)",
+                "abstract": "En este trabajo nos centraremos en fenómenos que ocurren fuera del equilibrio, es decir, en sistemas que experimentan de forma espontánea algún tipo de cambio en su estado debido a las condiciones que les impone su entorno y, más concretamente, en el estudio de superficies. El interés en la dinámica de éstas se ha visto incrementado en los últimos años debido a sus múltiples aplicaciones, que se extienden desde la nanotecnología hasta los sistemas biológicos. Además, desde el punto de vista de la Física Estadística, representan ejemplos de fenómenos universales en un amplio rango de escalas que pueden ser estudiados desde una perspectiva general. Para ello, consideraremos el caso particular de una superficie sometida a bombardeo iónico, donde la evolución dinámica de la morfología ocurre a escala submicrométrica, pero que, como veremos en los siguientes capítulos, comparte muchas características con otros fenómenos macroscópicos y fuera del equilibrio como la invariancia de escala, el crecimiento de dominios, las inestabilidades morfológicas o la formación y evolución de patrones, entre otras. Los principales objetivos de esta memoria son: poner de manifiesto los mecanismos físicos",
+                "citedByCount": 2,
+                "url": "https://openalex.org/W180476343",
+                "primaryField": "Materials Science"
+              },
+              {
+                "recordId": "openalex:https://openalex.org/W2994553081",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W2994553081",
+                "doi": null,
+                "title": "Modelo estocástico del crecimiento de células cancerígenas: el caso del cáncer colorrectal y su respuesta a la terapia con anticuerpos monoclonales",
+                "publicationDate": "2019-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Edwin Fernando Muñoz Chipatecua"
+                ],
+                "source": "Americanae (AECID Library)",
+                "abstract": "Según la Sociedad Americana Contra el Cáncer [Society, 2017], el Cáncer Colorrectal es el tercero con mayor cantidad de diagnósticos sobre la población de los Estados Unidos. Para la Organización Mundial de la Salud (OMS), en el año 2012, el cáncer fue la segunda causa de muerte en Colombia siendo los cánceres asociados con el hígado, colon y recto, y estómago los segundos más letales [Tiempo, 2018]. Finalmente, de acuerdo a la Liga Contra el Cáncer, es el cuarto cáncer más frecuente en Colombia, también la cuarta causa de mortalidad por cáncer en nuestro país [LCC, 2016]. Estadísticas que revelan la incidencia de la enfermedad en la población actual y que ponen de manifiesto la necesidad de las ciencias de la salud, apoyadas en modelos matemáticos, de comprender el crecimiento de las células cancerígenas y cómo ser contrarrestada bajo la aplicación de diversas terapias. Por tal razón, en la presente tesis de maestría se realiza una revisión al modelo estocástico propuesto por [Castellanos et al., 2009], donde se estudia la evolución de cualquier tipo de tumor bajo el tratamiento con quimioterapias, haciendo uso de la ecuación de Fokker-Planck, un tipo de ecuación maestra, utilizad",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W2994553081",
+                "primaryField": "Mathematics"
+              },
+              {
+                "recordId": "crossref:10.15381/pes.v2i1.9214",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.15381/pes.v2i1.9214",
+                "title": "SOLUCIÓN GLOBAL PARA UNA CLASE DE ECUACIONES ABSTRACTAS DEGENERADAS ASOCIADA A LA ECUACIÓN NO-LINEAL DE LA VIGA",
+                "publicationDate": "2014-09-16",
+                "workType": "journal-article",
+                "authors": [
+                  "Raúl Moisés Izaguirre Maguíña",
+                  "Eugenio Cabanillas Lapa"
+                ],
+                "source": "Pesquimat",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.15381/pes.v2i1.9214",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.20868/upm.thesis.975",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.20868/upm.thesis.975",
+                "title": "Bifurcaciones de la ecuación de balance no lineal del buque",
+                "publicationDate": "2022-10-10",
+                "workType": "dissertation",
+                "authors": [
+                  "Ricardo Zamora Rodriguez"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.20868/upm.thesis.975",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.15174/au.2013.587",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.15174/au.2013.587",
+                "title": "Local fractional variational iteration method for Fokker-Planck equation on a Cantor set",
+                "publicationDate": "2013-12-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Xiao Jun Yang",
+                  "Dumitru Baleanu"
+                ],
+                "source": "Acta Universitaria",
+                "abstract": "Recently the local fractional operators have started to be considered a useful tool to deal with fractal functions defined on Cantor sets. In this paper, we consider the Fokker-Planck equation on a Cantor set derived from the fractional complex transform method. Additionally, the solution obtained is considered by using the local fractional variational iteration method.",
+                "citedByCount": 13,
+                "url": "https://doi.org/10.15174/au.2013.587",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.35376/10324/12375",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.35376/10324/12375",
+                "title": "Integración numérica exponiencial de la ecuación de Schrödinger no lineal",
+                "publicationDate": "2019-06-13",
+                "workType": "dissertation",
+                "authors": [
+                  "Adolfo González Pachón"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.35376/10324/12375",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.15517/rmta.v23i2.25162",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.15517/rmta.v23i2.25162",
+                "title": "Análisis del método local discontinuo Galerkin para la ecuación de Fokker-Planck",
+                "publicationDate": "2016-08-04",
+                "workType": "journal-article",
+                "authors": [
+                  "Helen Guillén-Oviedo",
+                  "Filander Sequeira"
+                ],
+                "source": "Revista de Matemática: Teoría y Aplicaciones",
+                "abstract": "En este artículo se introduce y se analiza el método “Local Discontinuous Galerkin” (LDG) para la ecuación de Fokker-Planck concondiciones de contorno homogéneas. En particular, se emplea una formulación mixta en la cual las principales incógnitas corresponden al ﬂujo de probabilidad y la función de densidad de probabilidad. Se aplican resultados conocidos provenientes del análisis funcional para establecer que el esquema discreto está bien puesto. Además, se proveen estimaciones de error para el método completamente-discreto, usando la iteración de Euler hacia atrás. Finalmente, se presentan ejemplos numéricos que exhiben el buen comportamiento del esquema propuesto.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.15517/rmta.v23i2.25162",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "Existen soluciones de densidad estacionaria para cualquier fuerza de acoplamiento.",
+            "searchedAt": "2026-12-25T10:07:33.852Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.24275/uami.4t64gn18r",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24275/uami.4t64gn18r",
+                "title": "La ecuación de balance de momento electromagnético y la densidad de fuerza para sólidos",
+                "publicationDate": "2020-04-16",
+                "workType": "dissertation",
+                "authors": [
+                  "Oscar Daniel Nuñez Valencia"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24275/uami.4t64gn18r",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.24275/uami.jm214p19p",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24275/uami.jm214p19p",
+                "title": "Campos de fuerza para el agua y al dinámica de nucleación de iones en soluciones acuosas",
+                "publicationDate": "2021-10-12",
+                "workType": "dissertation",
+                "authors": [
+                  "Raúl Fuentes Azcatl"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24275/uami.jm214p19p",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.31876/revista.v7i19.9548",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.31876/revista.v7i19.9548",
+                "title": "Gestión pública para erradicar la pobreza: Las soluciones existen",
+                "publicationDate": "2011-05-27",
+                "workType": "journal-article",
+                "authors": [
+                  "Michel Azcueta"
+                ],
+                "source": "Revista Venezolana de Gerencia",
+                "abstract": "Este ensayo tiene como propósito analizar la evolución de la pobreza e inequidad en el mundo, su relación con el modelo de desarrollo impulsado durante la globalización y evaluar las respuestas que los gobiernos han intentado para enfrentarla. Se establece la distinción entre programas de emergencia y programas de desarrollo; se precisan los rasgos fundamentales de experiencias concretas exitosas, y las propuestas para erradicar la pobreza. Se concluye con la recomendación de un conjunto de estrategias para el éxito de las propuestas para erradicar la pobreza.",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.31876/revista.v7i19.9548",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.22490/ecbti.6856",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.22490/ecbti.6856",
+                "title": "Diseño de un sistema de acoplamiento por medio de fresadorora CNC para la medición conductividad eléctrica en soluciones acuosas",
+                "publicationDate": "2023-05-31",
+                "workType": "report",
+                "authors": [
+                  "Joan Sebastian Bustos Miranda",
+                  "Jeison Stiven Martinez Gomez"
+                ],
+                "source": null,
+                "abstract": "Este working Paper presenta las simulaciones del diseño y mecanizado por fresadora CNC de un prototipo de celda potenciomérica para la medición de conductividad eléctrica en soluciones acuosas, con aplicación a la agricultura de precisión. El prototipo integra un sensor de conductividad eléctrica, una termocupla y agitador mecánico. Resaltando puntos claves, como la necesidad de realizar dos perforaciones laterales para la limpieza de la celda, indicaciones del grosor del contenedor que permite un empaque como sello, el diseño curvo de las esquinas y la proyección de mejora con aletas de soporte.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.22490/ecbti.6856",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.24275/uama.6741.9750",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24275/uama.6741.9750",
+                "title": "Análisis de la densidad de fuerza para la acción de control de un Tornillo-Magnético-Tuerca",
+                "publicationDate": "2023-06-28",
+                "workType": "dissertation",
+                "authors": [
+                  "Efraín Raúl Eduardo Romano Abarca"
+                ],
+                "source": null,
+                "abstract": "The Magnetic Lead Screw, has become increasingly important in recent years due to its various industrial and research applications. This master’s thesis focuses on analyzing the force of a Magnetic Lead Screw, with primary reference to the work of PhD Jiabin Wang and colleagues. Initially, the three-dimensional Magnetic Lead Screw model, which has a helical arrangement of permanent magnets, was simplified to an axisymmetric model based on rings of permanent magnets. Magnetostatic analysis of the Magnetic Lead Screw was then performed using the Altair Flux® software, the results was a maximum force of F = 195.75N, with validation of the results obtained from PhD Wang’s work, with tolerable errors of 3% and 7% in the analytical and numerical solutions, respectively. Next, magnetodynamic analysis of the Magnetic Lead Screw was performed to study its transient behavior in cosimulation with Matlab/Simulinkformed using the Altair Flux® software. After obtaining satisfactory results, the Magnetic Lead Screw was coupled with a onedegree- of-freedom mechanical system, and subsequently extended to a two-degree-of-freedom mechanical system, to analyze its performance, stability, and force dev",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24275/uama.6741.9750",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "7af4334e26a03bd56d8e",
@@ -10407,7 +11306,449 @@
           "Cancer, Stress, Anesthesia, and Immune Response"
         ]
       },
-      "priorityScore": 76
+      "priorityScore": 76,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-25T10:02:42.214Z",
+        "research": {
+          "summary": "Este estudio investiga los cambios hematológicos en demonios de Tasmania (Sarcophilus harrisii) afectados por el cáncer transmisible DFT1. Al analizar 86 individuos sanos y 55 afectados, los investigadores determinaron que la carga tumoral, la carga de parásitos gastrointestinales y las infecciones secundarias están asociadas con un aumento en los porcentajes de neutrófilos, las concentraciones de plaquetas y las relaciones neutrófilo-linfocito y plaqueta-linfocito. Estos hallazgos sugieren que las alteraciones inmunológicas observadas reflejan una respuesta inflamatoria e innata generalizada vinculada a la carga tumoral y comorbilidades, en lugar de una respuesta inmunitaria adaptativa específica contra el tumor, lo cual ayuda a explicar cómo el DFT1 evade el reconocimiento inmunológico mientras mantiene una activación inmunitaria medible.",
+          "research_questions": [
+            "¿Cómo influyen la carga tumoral, la carga parasitaria y las infecciones secundarias en las variaciones hematológicas de los demonios de Tasmania con DFT1?",
+            "¿Reflejan los cambios hematológicos en individuos con DFT1 una respuesta inmunitaria adaptativa específica contra el tumor o una respuesta inflamatoria generalizada?",
+            "¿Existen diferencias de género en la magnitud de los aumentos de glóbulos blancos y neutrófilos asociados al DFT1?"
+          ],
+          "claims_to_verify": [
+            "La carga tumoral y la carga de parásitos gastrointestinales se asocian consistentemente con mayores porcentajes de neutrófilos y relaciones neutrófilo-linfocito.",
+            "Las infecciones secundarias están asociadas con un aumento en los porcentajes de neutrófilos.",
+            "Los aumentos de glóbulos blancos y neutrófilos asociados al DFT1 son más pronunciados en machos que en hembras.",
+            "Los cambios hematológicos reflejan una respuesta inmunitaria innata y de inflamación amplia en lugar de una respuesta adaptativa específica contra el tumor.",
+            "Las relaciones neutrófilo-linfocito y plaqueta-linfocito tienen potencial como indicadores de estado inflamatorio en la especie."
+          ],
+          "limitations": [
+            "La utilidad de las relaciones hematológicas como marcadores de salud requiere validación adicional.",
+            "El estudio se centra en la asociación entre variables, no establece causalidad directa.",
+            "No se especifica si la muestra es representativa de todas las poblaciones de demonios de Tasmania."
+          ],
+          "suggested_angle": "El impacto de las comorbilidades y la carga tumoral en la respuesta inflamatoria sistémica de los demonios de Tasmania con DFT1.",
+          "confidence": "high"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-25T10:04:13.647Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "La carga tumoral y la carga de parásitos gastrointestinales se asocian consistentemente con mayores porcentajes de neutrófilos y relaciones neutrófilo-linfocito.",
+            "searchedAt": "2026-12-25T10:03:57.083Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.59590/upsjb/fcs.med.vetzoo/tesis/6865",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.59590/upsjb/fcs.med.vetzoo/tesis/6865",
+                "title": "Determinación de la carga larvaria en pastizales y su relación con la infestación por parásitos gastrointestinales en caprinos del distrito de Independencia, provincia de Pisco, Ica.",
+                "publicationDate": "2025-11-20",
+                "workType": "dissertation",
+                "authors": [
+                  "Nallely del Rosario Andia Astorga",
+                  "Belen Mirzabeck Muñoa Becerra"
+                ],
+                "source": null,
+                "abstract": "OBJETIVOS: Determinar la relación entre la carga larvaria en pastizales y la infestación por parásitos gastrointestinales en caprinos del distrito de Independencia, provincia de Pisco. Ica. METODOLOGIA: El estudio descriptivo correlacional se llevó a cabo entre enero y junio de 2024, se recolectaron 376 muestras coprológicas de caprinos y se analizó 20 muestras de pastizales, con la finalidad de describir la presencia lavaría en pastizales y la infestación por parásitos gastrointestinales en caprinos, estableciendo la relación entre ambas variables RESULTADOS: Los datos se analizaron utilizando estadísticas descriptivas y para determinar si existe alguna asociación entre las variables consideradas se usó la prueba estadística Chi-cuadrado usando el software estadístico Rv4.4.1. el cual determinó que la infestación por parásitos gastrointestinales en el distrito de Independencia fue de un 76.6% (288/376) de caprinos positivos, además de registrar infestación por larvas en todos los pastizales analizados con un nivel bajo. La distribución de caprinos infestados varía entre los diferentes pastizales con valores superiores al 70% en todos los pastizales. Considerar que se respetaron la",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.59590/upsjb/fcs.med.vetzoo/tesis/6865",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.37774/9789275726716",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.37774/9789275726716",
+                "title": "Expectativa de vida e carga de doença nas pessoas idosas da Região das Américas",
+                "publicationDate": "2023",
+                "workType": "edited-book",
+                "authors": [],
+                "source": null,
+                "abstract": "O objetivo deste relatório é caracterizar a situação de saúde das pessoas idosas na Região das Américas com base em alguns indicadores, como expectativa de vida, expectativa de vida saudável ao nascer e aos 60 anos, carga de doença e mortalidade, no período de 2000 a 2019, bem como o excesso de mortalidade associado à doença causada pelo coronavírus 2019 (COVID‑19) em pessoas idosas de 2020 a 2021. A análise mostra a importância desses indicadores para a alocação apropriada de recursos e o estabelecimento de prioridades de saúde para a população idosa. É imprescindível que as ações na área do envelhecimento saudável planejem ações para evitar a incapacidade e a consequente dependência. Desse modo, é fundamental estabelecer e fortalecer a coleta de indicadores da habilidade funcional da população idosa para dispor de uma medição mais abrangente em saúde. Isso é importantíssimo no cenário atual da Região, de rápida transição demográfica e pandemia de COVID‑19. Em todas as sub-regiões, o excesso de mortes associadas à pandemia concentrou-se em pessoas acima de 60 anos, o que evidencia a vulnerabilidade das pessoas idosas. Este relatório contém informações essenciais e básicas para a p",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.37774/9789275726716",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.37774/9789275326718",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.37774/9789275326718",
+                "title": "Esperanza de vida y carga de la enfermedad en las personas mayores de la Región de las Américas",
+                "publicationDate": "2023",
+                "workType": "edited-book",
+                "authors": [],
+                "source": null,
+                "abstract": "El propósito de este informe es caracterizar la situación de salud las personas mayores en la Región de las Américas a partir de algunos indicadores, como la esperanza de vida, la esperanza de vida sana al nacer y a los 60 años, la carga de la enfermedad y la mortalidad, del 2000 al 2019, así como del exceso de mortalidad asociado a la enfermedad por coronavirus (COVID-19) en personas mayores del 2020 al 2021. Del análisis se desprende la importancia de estos indicadores para una asignación de recursos adecuada y el establecimiento de prioridades en salud para la población de personas mayores. Es imperante que las acciones en envejecimiento saludable prevean acciones para prevenir la discapacidad y la consecuente dependencia. Por eso es clave establecer y fortalecer la recolección de indicadores de la capacidad funcional de la población de personas mayores para contar con una medición de salud más integral. Esto es extremadamente importante en el actual escenario que vive la Región: una rápida transición demográfica y la pandemia de COVID-19. En todas las subregiones, el exceso de muertes asociadas a la pandemia se concentró en las personas mayores de 60 años, lo que pone de manifi",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.37774/9789275326718",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.24275/uami.8w32r666s",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24275/uami.8w32r666s",
+                "title": "Transferencia de carga en la teoría de funcionales de la densidad con restricciones",
+                "publicationDate": "2026-11-30",
+                "workType": "dissertation",
+                "authors": [
+                  "Eduardo Zúñiga Rivera"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24275/uami.8w32r666s",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.1016/s2667-0496(26)01336-0",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1016/s2667-0496(26)01336-0",
+                "title": "24751. LA CARGA BASAL DE LESIONES MEDULARES Y LA MENOR EDAD SE ASOCIAN CON EL FRACASO TERAPÉUTICO CON CLADRIBINA EN UNA COHORTE DE PACIENTES CON ESCLEROSIS MÚLTIPLE EN CONDICIONES DE PRÁCTICA CLÍNICA REAL",
+                "publicationDate": "2026-11",
+                "workType": "journal-article",
+                "authors": [
+                  "A. Gifreu Fraixinó",
+                  "A. García Sarreón",
+                  "A. Boix Lago",
+                  "J. Gutiérrez Naranjo",
+                  "A. Pardiñas Ramon",
+                  "G. Álvarez Bravo"
+                ],
+                "source": "Neurology Perspectives",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.1016/s2667-0496(26)01336-0",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "Las infecciones secundarias están asociadas con un aumento en los porcentajes de neutrófilos.",
+            "searchedAt": "2026-12-25T10:04:03.672Z",
+            "resultCount": 10,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 5
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.1787/888934073132",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1787/888934073132",
+                "title": "Graphique 5.1. Las estrategias nacionales de los socios para el desarrollo están bastante alineadas con las prioridades nacionales, pero en menor medida con los MRP",
+                "publicationDate": "2019-12-10",
+                "workType": "component",
+                "authors": [],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.1787/888934073132",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctvm2049b.13",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctvm2049b.13",
+                "title": "Aumento en las temperaturas, aumento en los precios de los alimentos",
+                "publicationDate": "2017-09-30",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Un planeta sobrepoblado y platos vacíos: la nueva geopolítica de la escasez de alimentos",
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.2307/j.ctvm2049b.13",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.1016/j.rce.2013.09.004",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1016/j.rce.2013.09.004",
+                "title": "Eficacia de los regímenes de inducción-remisión en las vasculitis asociadas a anticuerpos anticitoplasma de neutrófilos",
+                "publicationDate": "2014-03",
+                "workType": "journal-article",
+                "authors": [
+                  "C. Busca Arenzana"
+                ],
+                "source": "Revista Clínica Española",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.1016/j.rce.2013.09.004",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.5962/bhl.title.123326",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.5962/bhl.title.123326",
+                "title": "Breves apuntes de botánica : de acuerdo con los programas oficiales para uso en las escuelas secundarias, normales y preparatorias /",
+                "publicationDate": "1930",
+                "workType": "monograph",
+                "authors": [
+                  "Maximino Martínez"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5962/bhl.title.123326",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.48102/rlee.2021.51.3.407",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.48102/rlee.2021.51.3.407",
+                "title": "¡ Con los celulares en las aulas! Un desafío para la convivencia en las escuelas secundarias de la Ciudad Autónoma de Buenos Aires",
+                "publicationDate": "2021-09-03",
+                "workType": "journal-article",
+                "authors": [
+                  "Pablo Nahuel Di Napoli",
+                  "Andrea Iglesias"
+                ],
+                "source": "Revista Latinoamericana de Estudios Educativos",
+                "abstract": "Este artículo presenta parte de los resultados de una investigación más amplia que tuvo como objetivo analizar, desde una perspectiva sociopedagógica, la conflictividad y las estrategias de convivencia entre estudiantes y docentes de escuelas secundarias de la Ciudad Autónoma de Buenos Aires. Desde una metodología cualitativa, a través de observaciones de clase y entrevistas a estudiantes y docentes de dos escuelas secundarias, analizamos los sentidos y las prácticas que construyen en torno a distintos usos de los celulares en las aulas. Encontramos sentidos y prácticas ligadas al aburrimiento o desinterés de los estudiantes, negociaciones entre docentes, entre estudiantes y docentes, y modos de regular su uso por parte de estos últimos. Si bien el ingreso de los celulares puede generar situaciones conflictivas y constituir un desafío para gestionar la convivencia en las clases escolares, concluimos que su presencia en las aulas no es necesariamente la causa, sino la expresión de tensiones propias de la dinámica relacional de las escuelas secundarias contemporáneas.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.48102/rlee.2021.51.3.407",
+                "primaryField": null
+              },
+              {
+                "recordId": "europepmc:33410315",
+                "provider": "Europe PMC",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.3324/haematol.2020.s3",
+                "title": "LXII Congreso Nacional de la SEHH, XXXVI Congreso Nacional de la SETH Virtual, 26-30 de octubre, 2020.",
+                "publicationDate": "2020-10-23",
+                "workType": null,
+                "authors": [
+                  "The Authors"
+                ],
+                "source": "Haematologica",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.3324/haematol.2020.s3",
+                "primaryField": "Biomedicina"
+              },
+              {
+                "recordId": "europepmc:PMC6187869",
+                "provider": "Europe PMC",
+                "openAlexId": null,
+                "doi": null,
+                "title": "LX Congreso Nacional de la Sociedad Española de Hematología y Hemoterapia Granada, España, 11-13 de octubre, 2018",
+                "publicationDate": "2018-10-01",
+                "workType": null,
+                "authors": [],
+                "source": "Haematologica",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://europepmc.org/articles/PMC6187869",
+                "primaryField": "Biomedicina"
+              },
+              {
+                "recordId": "europepmc:PMC6592539",
+                "provider": "Europe PMC",
+                "openAlexId": null,
+                "doi": null,
+                "title": "LIX Congreso Nacional de la Sociedad Española de Hematología y Hemoterapia : Málaga, España, 26–28 de octubre, 2017",
+                "publicationDate": "2017-10-01",
+                "workType": null,
+                "authors": [],
+                "source": "Haematologica",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://europepmc.org/articles/PMC6592539",
+                "primaryField": "Biomedicina"
+              },
+              {
+                "recordId": "europepmc:PMC5080843",
+                "provider": "Europe PMC",
+                "openAlexId": null,
+                "doi": null,
+                "title": "LVIII Congreso Nacional de la Sociedad Española de Hematología y Hemoterapia, Santiago de Compostela, Spain, 20–22 de octubre, 2016",
+                "publicationDate": "2016-10-01",
+                "workType": null,
+                "authors": [],
+                "source": "Haematologica",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://europepmc.org/articles/PMC5080843",
+                "primaryField": "Biomedicina"
+              },
+              {
+                "recordId": "europepmc:PMC4622474",
+                "provider": "Europe PMC",
+                "openAlexId": null,
+                "doi": null,
+                "title": "LVII CONGRESO NACIONAL DE LA SOCIEDAD ESPAÑOLA DE HEMATOLOGÍA Y HEMOTERAPIA, VALENCIA, SPAIN, 22–24 DE OCTUBRE, 2015",
+                "publicationDate": "2015-10-01",
+                "workType": null,
+                "authors": [],
+                "source": "Haematologica",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://europepmc.org/articles/PMC4622474",
+                "primaryField": "Biomedicina"
+              }
+            ]
+          },
+          {
+            "claim": "Los aumentos de glóbulos blancos y neutrófilos asociados al DFT1 son más pronunciados en machos que en hembras.",
+            "searchedAt": "2026-12-25T10:04:09.334Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 0
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.64628/aao.kx4jvfkh9",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.64628/aao.kx4jvfkh9",
+                "title": "Wolbachia: el parásito más abundante en la naturaleza favorece a las hembras y perjudica a los machos",
+                "publicationDate": "2023-01-02",
+                "workType": "posted-content",
+                "authors": [
+                  "Ramón Oriol"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.64628/aao.kx4jvfkh9",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.64628/aao.fn6k5n9tm",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.64628/aao.fn6k5n9tm",
+                "title": "Que los glóbulos rojos sean rojos importa más de lo que parece",
+                "publicationDate": "2022-05-25",
+                "workType": "posted-content",
+                "authors": [
+                  "A. Fernández"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.64628/aao.fn6k5n9tm",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.64628/aao.fj5es7n5p",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.64628/aao.fj5es7n5p",
+                "title": "¿Por qué en la mayoría de especies de aves los machos y las hembras tienen diferente tamaño?",
+                "publicationDate": "2024-05-01",
+                "workType": "posted-content",
+                "authors": [
+                  "Luis Sopelana"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.64628/aao.fj5es7n5p",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.64628/aao.rnaajf4c5",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.64628/aao.rnaajf4c5",
+                "title": "Covid-19: los síntomas de larga duración son más raros en los niños que en los adultos",
+                "publicationDate": "2021-08-25",
+                "workType": "posted-content",
+                "authors": [
+                  "Robert Hughes",
+                  "Emma Duncan",
+                  "Sunil Bhopal",
+                  "Michael Absoud"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.64628/aao.rnaajf4c5",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.64628/aao.d665mepsm",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.64628/aao.d665mepsm",
+                "title": "Los niños son los que más leen en España, no los jóvenes",
+                "publicationDate": "2025-03-11",
+                "workType": "posted-content",
+                "authors": [
+                  "Ignacio Viro",
+                  "Eva Ojalvo"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.64628/aao.d665mepsm",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "fd6c33fc166d24e563a6",
@@ -106053,7 +107394,387 @@
           "Effects of Environmental Stressors on Livestock"
         ]
       },
-      "priorityScore": 75
+      "priorityScore": 75,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-25T10:02:54.049Z",
+        "research": {
+          "summary": "Este estudio de caso analiza un problema de cojera en un ganado lechero donde la dermatitis digital es la lesión predominante. La investigación revela que factores ambientales y de gestión, como la sobrepoblación, el acceso limitado a comederos y bebederos, y el confort deficiente de los cubículos, contribuyeron a una alta prevalencia de cojeras (30%) y lesiones (9/16 vacas). El estudio destaca que una gestión inadecuada del edificio aumentó el tiempo de permanencia de pie y degradó la higiene. Se resalta la utilidad de cámaras para identificar comportamientos inesperados y el potencial de herramientas conectadas para la detección en la ganadería de precisión.",
+          "research_questions": [
+            "¿Cómo influye la gestión del entorno y la infraestructura del establo en la prevalencia de la dermatitis digital?",
+            "¿Qué papel juegan los factores de comportamiento y bienestar animal en el desarrollo de cojeras en vacas lecheras?",
+            "¿Cuál es la utilidad de las herramientas de observación visual y tecnológica en el diagnóstico de problemas podales?"
+          ],
+          "claims_to_verify": [
+            "La gestión inadecuada del edificio y la sobrepoblación están relacionadas con el aumento de la prevalencia de cojeras.",
+            "La falta de confort en los cubículos incrementa el tiempo que las vacas pasan de pie en el área de ejercicio.",
+            "La dermatitis digital fue la lesión podal mayoritaria en el caso estudiado.",
+            "El uso de cámaras permite identificar comportamientos animales que no se objetivan durante una visita presencial.",
+            "La mejora en la higiene y el acceso a recursos reduce los factores de riesgo de lesiones podales."
+          ],
+          "limitations": [
+            "Se trata de un estudio de caso clínico, lo que limita la generalización de los resultados a otros entornos.",
+            "El tamaño de la muestra es reducido (16 vacas paradas).",
+            "No se proporcionan datos estadísticos detallados sobre la correlación entre variables específicas."
+          ],
+          "suggested_angle": "La importancia de un enfoque de gestión integral del entorno y el bienestar animal para mitigar la prevalencia de la dermatitis digital en explotaciones lecheras.",
+          "confidence": "high"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-25T10:05:08.726Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "La gestión inadecuada del edificio y la sobrepoblación están relacionadas con el aumento de la prevalencia de cojeras.",
+            "searchedAt": "2026-12-25T10:04:13.647Z",
+            "resultCount": 6,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 1
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "openalex:https://openalex.org/W7198283935",
+                "provider": "OpenAlex",
+                "openAlexId": "https://openalex.org/W7198283935",
+                "doi": null,
+                "title": "Estudio tipológico para la propuesta de espacios de interacción y protección humano-animal en el sector n°29 de Chiclayo",
+                "publicationDate": "2025-01-01",
+                "workType": "dissertation",
+                "authors": [
+                  "Silvana Nicole Romero Castillo"
+                ],
+                "source": "Repositorio Institucional USAT (Universidad Católica Santo Toribio de Mogrovejo)",
+                "abstract": "Esta tesis aborda la creciente problemática social y ambiental generada por la inadecuada interacción de mascotas caninas y felinas en los espacios públicos del sector N°29 del distrito de Chiclayo, situación que impacta negativamente la convivencia y la salud pública. El objetivo principal fue proponer lineamientos de diseño arquitectónico para una tipología de protección e interacción humano-animal que mejore la convivencia urbano-animal y reduzca dichos impactos. La metodología empleada incluyó un diagnóstico exhaustivo de la situación actual en el sector, la evaluación de las condiciones de habitabilidad de los refugios existentes en el distrito de Chiclayo y un análisis de referentes arquitectónicos nacionales e internacionales exitosos en la creación de espacios de interacción humano-animal. Los resultados más importantes revelaron una deficiencia crítica de infraestructura adecuada para el bienestar animal y la gestión de su impacto, así como la necesidad de incorporar principios de diseño que promuevan la tenencia responsable y la interacción positiva. Esto permitió identificar brechas significativas en la infraestructura actual y extraer lecciones clave de los referentes e",
+                "citedByCount": 0,
+                "url": "https://openalex.org/W7198283935",
+                "primaryField": "Engineering"
+              },
+              {
+                "recordId": "crossref:10.4185/cac133",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.4185/cac133",
+                "title": "La crisis del virus del Ébola en España y la gestión de la Información Pública en situaciones extraordinarias relacionadas con la salud",
+                "publicationDate": "2017-10-19",
+                "workType": "report",
+                "authors": [
+                  "A Ibáñez Peiró"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.4185/cac133",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.22490/25394088.8225",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.22490/25394088.8225",
+                "title": "Análisis bibliométrico y literatura de patentes relacionadas con la innovación en la gestión de la cadena de suministro del café, en el marco de la industria 5.0",
+                "publicationDate": "2024-12-09",
+                "workType": "journal-article",
+                "authors": [
+                  "Diego Alberto Marín Idarraga",
+                  "Alexandra Duarte Castillo"
+                ],
+                "source": "Publicaciones e Investigación",
+                "abstract": "El análisis bibliométrico y literatura de patentes en la SCM del café recopila y sintetiza las tendencias o potencialidades en el diseño y construcción de productos de desarrollo tecnológico y el uso de plataformas tecnológicas, al llevar a cabo un proceso de revisión exhaustiva de patentes registradas en bases de datos Google Patent Advanced Search, Espacenet y la Superintendencia de Industria y Comercio de Colombia SIC. Se encontraron en total 71677 patentes relacionadas con café, 100.000 sobre SCM, de las cuales 4836 se encuentran relacionadas de forma específica con la cadena del café, por último, 67 patentes tratan sobre el diseño y construcción de plataformas tecnológicas. Ahora bien, en la Superintendencia de Industria y Comercio de Colombia “SIC” se detectó el registro de 98 patentes, de las cuales 92 incluyen la agrocadena del café, 1 plataforma tecnológica y 5 relacionadas con SCM y su aplicación en diferentes campos. Se concluye que en la actualidad existe un avance significativo en los requerimientos tecnológicos para la gestión de la SCM, al obtener información para la base del diseño conceptual de estos modelos en el contexto de Colombia. Dado que no existe una patent",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.22490/25394088.8225",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/jj.15478384.14",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/jj.15478384.14",
+                "title": "La modernidad como historia del aumento de la sensibilidad a la resonancia",
+                "publicationDate": "2019-11-01",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Resonancia",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/jj.15478384.14",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.14679/2446",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.14679/2446",
+                "title": "Valoración de las penas relacionadas con la corrupción, con especial atención a la pena de prohibición de contratar con el sector público",
+                "publicationDate": "2023-12-31",
+                "workType": "book-chapter",
+                "authors": [
+                  "Borja Mapelli Caffarena"
+                ],
+                "source": "Corrupción privada, transparencia y gestión pública",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.14679/2446",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.32719/25506641.2020.8.3",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.32719/25506641.2020.8.3",
+                "title": "El aprendizaje organizacional y su impacto con el rendimiento empresarial y el mercado: el caso del Ecuador",
+                "publicationDate": "2020-11-30",
+                "workType": "journal-article",
+                "authors": [],
+                "source": "Estudios de la Gestión. Revista Internacional de Administración",
+                "abstract": "",
+                "citedByCount": 5,
+                "url": "https://doi.org/10.32719/25506641.2020.8.3",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "La falta de confort en los cubículos incrementa el tiempo que las vacas pasan de pie en el área de ejercicio.",
+            "searchedAt": "2026-12-25T10:04:19.956Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.4067/s0301-732x2012000100011",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.4067/s0301-732x2012000100011",
+                "title": "Descripción de los cubículos utilizados en granjas lecheras en el sur de Chile y su relación con el confort de las vacas",
+                "publicationDate": "2012",
+                "workType": "journal-article",
+                "authors": [
+                  "JD Córdoba",
+                  "MP Castillo",
+                  "N Ormeño",
+                  "G Acosta",
+                  "N Tadich"
+                ],
+                "source": "Archivos de medicina veterinaria",
+                "abstract": "",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.4067/s0301-732x2012000100011",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.1787/888934202275",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1787/888934202275",
+                "title": "Gráfico 3.14. Tiempo que pasan los alumnoslos estudiantes en Internet en los centros educativos y en el hogar entre semana, países seleccionados de América Latina, 2012 y 2018",
+                "publicationDate": "2020-11-20",
+                "workType": "component",
+                "authors": [],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.1787/888934202275",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.31819/9783964560384-027",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.31819/9783964560384-027",
+                "title": "CAPÍTULO XX. DE LAS COSAS QUE ACAECIERON EN ESTE TIEMPO EN LA CIUDAD IMPERIALY CIUDAD DE VALDIVIA",
+                "publicationDate": "2010-12-31",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Historia de todas las cosas que han acaecido en el Reino de Chile y de los que lo han gobernado",
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.31819/9783964560384-027",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.19083/tesis/650405",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.19083/tesis/650405",
+                "title": "Impacto de la gestión del tiempo en el desempeño de las funciones del personal del área de operaciones de las líneas navieras que actúan en el puerto de apm terminals en el año 2019",
+                "publicationDate": "2020-11-10",
+                "workType": "dissertation",
+                "authors": [
+                  "Ricardo Andrés Bazalar Rojas",
+                  "Eduardo Enrique Sedano Flórez"
+                ],
+                "source": null,
+                "abstract": "El presente informe está dividido en 6 capítulos. El contenido del primer capítulo se centra en explicar conceptos teóricos claves, como el comercio internacional, logística, transporte marítimo y también las características del área de operaciones de una línea naviera: su estructura, funciones y los principales agentes dentro de su cadena de procesos. Por motivos de la investigación se tomaron como referencia cuatro líneas que operan actualmente en APM Terminals: ONE, MSC, HLC & HMM. Además, se tratará el tema de gestión del tiempo, detallando también técnicas y modelos (como la Matriz de Eisenhower) propuestos por expertos en los temas de eficiencia y productividad. En el segundo capítulo presentamos el objetivo principal y específicos que serán la base de nuestra investigación. Dentro de los objetivos secundarios buscamos identificar posibles causas de pérdida de tiempo que puedan afectar al área, en particular cuando se ejecuta su tarea más importante: el proceso de llenado del CAL (Lista de Embarque de Contenedores). En el tercer capítulo se explicará la metodología usada, detallando el tipo de estudio, técnica de muestreo y los métodos de recopilación de datos. En este caso, ",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.19083/tesis/650405",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.5354/0365-7779.1850.1973",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.5354/0365-7779.1850.1973",
+                "title": "Memoria sobre las causas de la falta de solidez que se nota en la mayor parte de los edificios que se construyen en el país",
+                "publicationDate": "2010-08-31",
+                "workType": "journal-article",
+                "authors": [
+                  "José Gandarillas"
+                ],
+                "source": "Anales de la Universidad de Chile",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5354/0365-7779.1850.1973",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "La dermatitis digital fue la lesión podal mayoritaria en el caso estudiado.",
+            "searchedAt": "2026-12-25T10:04:28.868Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.19083/tesis/673802",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.19083/tesis/673802",
+                "title": "La percepción masculina sobre el uso de la publicidad sexista en la era digital: caso Tinbet",
+                "publicationDate": "2024-11-15",
+                "workType": "dissertation",
+                "authors": [
+                  "Anais Zuazo Bartra"
+                ],
+                "source": null,
+                "abstract": "El presente artículo de investigación se enfoca en cómo los jóvenes varones de 18 a 25 años, estudiantes universitarios del distrito de San Borja perciben la publicidad sexista en la era digital, específicamente en la campaña de Tinbet en TikTok. El tema se abordó desde tres categorías: los roles de género, la publicidad sexista y la publicidad digital en redes sociales. La presente investigación concluye que la mayoría de los entrevistados plantean que los roles de género y estereotipos son una manifestación de las diferencias establecidas por la sociedad, pero cada persona tiene una manera diferente de pensar y esto afecta su percepción en cuanto a la publicidad. Por otro lado, los jóvenes perciben que el público objetivo de Tinbet no es homogéneo, ya que las reacciones frente a la campaña son diversas. Para este artículo, se ha propuesto una metodología cualitativa, debido a que se busca analizar la percepción de los consumidores. Por otro lado, las marcas optan por la publicidad digital en redes sociales, como TikTok, porque es una manera rápida de llegar a los jóvenes.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.19083/tesis/673802",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv893j8p.10",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv893j8p.10",
+                "title": "EL CASO DE MARÍA",
+                "publicationDate": "2018-04-17",
+                "workType": "book-chapter",
+                "authors": [
+                  "Emilia Pardo Umaña"
+                ],
+                "source": "María la de El Paraíso",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctv893j8p.10",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.14201/gredos.110538",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.14201/gredos.110538",
+                "title": "La depresión laboral en el sector de la construcción: el caso de la empresa Brique en Brasil y el caso de la empresa Barcon en España",
+                "publicationDate": "2019-07-24",
+                "workType": "dissertation",
+                "authors": [
+                  "Sarah Marques Macêdo"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.14201/gredos.110538",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.24175/sbd.2022.000097",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24175/sbd.2022.000097",
+                "title": "Neuromodulación de la espasticidad en el músculo gastrocnemio en la persona con lesión medular: estudio de un caso",
+                "publicationDate": "2022-06-07",
+                "workType": "journal-article",
+                "authors": [
+                  "Marina Milian Alonso",
+                  "Lía Cascante Gutiérrez",
+                  "Guillermo Gonzalez Gozalo",
+                  "Daniel Ginel Salvador"
+                ],
+                "source": "Scientific Medical Data",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24175/sbd.2022.000097",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.14409/es.v48i1.5104",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.14409/es.v48i1.5104",
+                "title": "LA JUSTICIA EN DEBATE. EL CONSEJO DE LA MAGISTRATURA Y LA DEMOCRACIA MAYORITARIA",
+                "publicationDate": "2015-12-01",
+                "workType": "journal-article",
+                "authors": [
+                  "HUGO QUIROGA"
+                ],
+                "source": "Estudios Sociales",
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.14409/es.v48i1.5104",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "9b8124922c5ebfa4ed2a",
@@ -113776,7 +115497,368 @@
           "Human-Animal Interaction Studies"
         ]
       },
-      "priorityScore": 76
+      "priorityScore": 76,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-25T10:03:56.685Z",
+        "research": {
+          "summary": "Este estudio transversal realizado en Finlandia analiza la relación entre la dieta durante la etapa de cachorro y adolescencia con la presencia de cálculo dental (DC) en perros adultos. Utilizando datos de 5,287 perros para la etapa de cachorro y 3,775 para la adolescencia, los investigadores encontraron que las dietas ricas en carne no procesada (NPMD) y bajas en carbohidratos altamente procesados (HPCD) se asocian con una menor probabilidad de DC en la edad adulta. Específicamente, la alimentación exclusiva con HPCD durante la etapa de cachorro se asoció con un riesgo cinco veces mayor de desarrollar DC en comparación con la dieta NPMD. El estudio destaca que añadir huesos y cartílagos a una dieta HPCD no redujo el riesgo de DC.",
+          "research_questions": [
+            "¿Existe una asociación entre los patrones dietéticos durante la etapa de cachorro y adolescencia y el riesgo de cálculo dental en perros adultos?",
+            "¿Cómo influye el consumo de dietas basadas en carbohidratos altamente procesados (HPCD) frente a dietas de carne no procesada (NPMD) en la salud dental a largo plazo?",
+            "¿Mitiga la adición de huesos y cartílagos el riesgo de cálculo dental en perros alimentados exclusivamente con dietas HPCD?"
+          ],
+          "claims_to_verify": [
+            "Las dietas NPMD durante la etapa de cachorro y adolescencia se asocian con una reducción en la probabilidad de cálculo dental en la edad adulta.",
+            "La alimentación exclusiva con HPCD durante la etapa de cachorro aumenta cinco veces la probabilidad de presentar cálculo dental en la adultez en comparación con la dieta NPMD.",
+            "La adición de huesos y cartílagos a una dieta basada en HPCD durante la etapa de cachorro no reduce la probabilidad de cálculo dental en la edad adulta.",
+            "Los patrones dietéticos de las etapas tempranas de desarrollo están asociados con la salud dental a largo plazo en perros."
+          ],
+          "limitations": [
+            "Estudio de diseño transversal que impide establecer causalidad.",
+            "Uso de datos reportados por los propietarios (owner-reported data) a través de cuestionarios.",
+            "La asociación identificada no implica una relación de causa y efecto.",
+            "Se requiere de estudios longitudinales prospectivos e intervenciones dietéticas para confirmar los hallazgos."
+          ],
+          "suggested_angle": "La importancia de la composición y el procesamiento de la dieta en las etapas tempranas del desarrollo canino como factor asociado a la prevención del cálculo dental en la edad adulta.",
+          "confidence": "high"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-25T10:08:24.476Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "Las dietas NPMD durante la etapa de cachorro y adolescencia se asocian con una reducción en la probabilidad de cálculo dental en la edad adulta.",
+            "searchedAt": "2026-12-25T10:08:08.958Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.21840/siic/147214",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.21840/siic/147214",
+                "title": "Prevalencia de comorbilidades metabólicas en pacientes con obesidad en la edad escolar y la adolescencia",
+                "publicationDate": "2016-08-30",
+                "workType": "report",
+                "authors": [
+                  "Teodoro Durá Travé"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.21840/siic/147214",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.15517/rge.v3i2.10651",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.15517/rge.v3i2.10651",
+                "title": "Gestión de los factores de riesgo vinculados al uso de Internet y las redes sociales en el estudiantado durante la etapa de la adolescencia en las organizaciones educativas",
+                "publicationDate": "2013-07-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Wilbert Porras Quirós"
+                ],
+                "source": "Gestión de la educación",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.15517/rge.v3i2.10651",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.19083/tesis/651634",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.19083/tesis/651634",
+                "title": "Eficacia de la Musicoterapia en la reducción de la ansiedad dental en niños con Necesidades Especiales durante la Atención Odontológica",
+                "publicationDate": "2020-11-29",
+                "workType": "dissertation",
+                "authors": [
+                  "María Antonella Otero Larnia",
+                  "Lizeth Aracely Ramos Guerrero"
+                ],
+                "source": null,
+                "abstract": "Objetivo: Evaluar la eficacia de la musicoterapia en la reducción de los niveles de ansiedad en los niños de 5 a 12 años de edad, con necesidades especiales durante la atención odontológica en el Centro Ann Sullivan del Perú. Materiales y métodos: Estudio cuasi experimental. Se evaluó a 40 pacientes, los cuales fueron divididos aleatoriamente en 2 grupos: grupo de expuestos y no expuestos a musicoterapia. El nivel de ansiedad fue registrado por la escala de imagen facial antes y después de la atención clínica, el comportamiento durante la atención a través de la escala de Frankl y el nivel de ansiedad de los padres a través de la escala modificada de Corah. Asimismo, se registraron los cambios en las funciones vitales de ambos grupos antes y después de dicha atención. Resultados: Se encontraron diferencias estadísticamente significativas en todos los valores de la presión arterial (sístole, p&lt;0.001 y diástole, p=0.007) y frecuencia cardiaca final (p= 0.001) en ambos grupos. Los valores de las funciones vitales finales fueron menores en el grupo expuesto en contraste al grupo no expuesto. Se encontró diferencias estadísticamente significativas entre los niveles de ansiedad final ",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.19083/tesis/651634",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.15581/10171/63222",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.15581/10171/63222",
+                "title": "Estudio de las variables que se asocian con el éxito y con el fracaso matrimonial en la Zona Metropolitana de Guadalajara (ZMG) en el Estado de Jalisco, México",
+                "publicationDate": "2022-03-15",
+                "workType": "dissertation",
+                "authors": [
+                  "María Elena Anaya"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.15581/10171/63222",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.47307/gmc.2025.133.2.21",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.47307/gmc.2025.133.2.21",
+                "title": "Osteoporosis durante la menopausia, y su posible relación con el embarazo en la etapa de la adolescencia",
+                "publicationDate": "2025-06-17",
+                "workType": "journal-article",
+                "authors": [
+                  "Jorge Hoegl"
+                ],
+                "source": "Gaceta Médica de Caracas",
+                "abstract": "Objetivo: Evaluar la posible asociación entre el antecedente de embarazo durante la adolescencia y el riesgo de desarrollar osteoporosis en la menopausia. Métodos: Se realizó un estudio transversal prospectivo en 184 mujeres menopáusicas atendidas en el Hospital General del Este “Dr. Domingo Luciani” entre enero y septiembre de 2013. La variable dependiente fue el diagnóstico de osteoporosis mediante densitometría ósea, y la variable independiente principal fue el antecedente de embarazo en la adolescencia. Se calcularon razones de riesgo (RR) crudas para estimar la fuerza de la asociación, controlando parcialmente factores como hábito tabáquico, uso de anticonceptivos orales y terapia hormonal sustitutiva.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.47307/gmc.2025.133.2.21",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "La alimentación exclusiva con HPCD durante la etapa de cachorro aumenta cinco veces la probabilidad de presentar cálculo dental en la adultez en comparación con la dieta NPMD.",
+            "searchedAt": "2026-12-25T10:08:14.235Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.30827/digibug.56405",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.30827/digibug.56405",
+                "title": "Aspectos técnicos y evaluación de la califad de imagen de la CBCT en radiología dental en comparación con la TC convencional. Revisión bibliográfica",
+                "publicationDate": "2020-12-03",
+                "workType": "dissertation",
+                "authors": [
+                  "Pedro Alexis Cuaspud Mora"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.30827/digibug.56405",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.51987/evidencia.v17i4.6301",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.51987/evidencia.v17i4.6301",
+                "title": "La alimentación orgánica en comparación con la alimentación convencional no tendría beneficios en la salud",
+                "publicationDate": "2015-01-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Giselle Balaciano"
+                ],
+                "source": "Evidencia, actualizacion en la práctica ambulatoria",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.51987/evidencia.v17i4.6301",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.15446/revfacmed.v62n3sup.40740",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.15446/revfacmed.v62n3sup.40740",
+                "title": "Comparación de la ganancia de peso de neonatos prematuros alimentados con lactancia materna exclusiva con énfasis en la fracción emulsión, lactancia mixta y sucedáneos",
+                "publicationDate": "2015-02-05",
+                "workType": "journal-article",
+                "authors": [
+                  "Gloria Velásquez Barahona"
+                ],
+                "source": "Revista de la Facultad de Medicina",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.15446/revfacmed.v62n3sup.40740",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.12873/372lopez",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.12873/372lopez",
+                "title": "Percepción sobre la calidad de la dieta en un colectivo de adultos. Comparación con la calidad real",
+                "publicationDate": "2017",
+                "workType": "journal-article",
+                "authors": [
+                  "Lopez Torres, Leyna Priscila"
+                ],
+                "source": "Nutrición Clínica y Dietética Hospitalaria",
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.12873/372lopez",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.26820/recimundo/2.1.2018.3-25",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.26820/recimundo/2.1.2018.3-25",
+                "title": "Factores socioculturales asociados a la interrupción de la lactancia materna exclusiva en madres con niños menores de 6 meses",
+                "publicationDate": "2018-03-27",
+                "workType": null,
+                "authors": [],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 6,
+                "url": "https://doi.org/10.26820/recimundo/2.1.2018.3-25",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "La adición de huesos y cartílagos a una dieta basada en HPCD durante la etapa de cachorro no reduce la probabilidad de cálculo dental en la edad adulta.",
+            "searchedAt": "2026-12-25T10:08:17.240Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.24275/uam/azc/dcsh/ae/2019v34n86/gomez",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24275/uam/azc/dcsh/ae/2019v34n86/gomez",
+                "title": "El juego de la vida: una interpretación basada en el contagio de la euforia durante la formación de burbujas especulativas",
+                "publicationDate": "2019-05-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Elsy Lizbeth Gómez Ramos"
+                ],
+                "source": "Análisis Económico",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24275/uam/azc/dcsh/ae/2019v34n86/gomez",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.4324/9780429203497-8",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.4324/9780429203497-8",
+                "title": "Drogadicción: traumatismos de la infancia, sus efectos en la edad adulta, una nueva perspectiva",
+                "publicationDate": "2020-12-03",
+                "workType": "book-chapter",
+                "authors": [
+                  "David Rosenfeld"
+                ],
+                "source": "Lo Psicótico",
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.4324/9780429203497-8",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.18002/10612/21466",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.18002/10612/21466",
+                "title": "Efecto de una intervención intensiva basada en el consumo de dieta mediterránea hipocalórica en la sostenibilidad ambiental",
+                "publicationDate": "2024-06-20",
+                "workType": "dissertation",
+                "authors": [
+                  "Laura Álvarez Álvarez"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.18002/10612/21466",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.24275/uami.1544bp316",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24275/uami.1544bp316",
+                "title": "Efecto de la adición de antioxidantes durante la maduración de ovocitos y su repercusión en la fertilización y desarrollo embrionario in vitro en especies de importancia económica: una revisión",
+                "publicationDate": "2021-07-28",
+                "workType": "dissertation",
+                "authors": [
+                  "Jessica Rubí Hernández Hernández"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24275/uami.1544bp316",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.15581/10171/69220",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.15581/10171/69220",
+                "title": "Estudio de la asociación entre la duración de la lactancia materna y la calidad de la dieta en la edad preescolar",
+                "publicationDate": "2024-03-07",
+                "workType": "dissertation",
+                "authors": [
+                  "Asier Oliver"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.15581/10171/69220",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "6ed9439ac65f5adf5df2",
@@ -122478,7 +124560,253 @@
         "futuro"
       ],
       "status": "new",
-      "priorityScore": 65
+      "priorityScore": 65,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-25T10:03:02.101Z",
+        "research": {
+          "summary": "El registro de OpenAlex/RSS presenta una entrada de la NASA para el APOD (Astronomy Picture of the Day) con fecha del 25 de diciembre de 2026. El tema central es la región de formación estelar S106, descrita metafóricamente como 'The Celestial Snow Angel'. El contenido se clasifica bajo los temas de ciencia, tecnología y futuro, aunque el extracto no proporciona detalles técnicos específicos sobre la composición o procesos de la región S106 más allá de su denominación.",
+          "research_questions": [
+            "¿Qué características físicas definen a la región de formación estelar S106?",
+            "¿Cuál es la relevancia astronómica de la estructura visual descrita como 'The Celestial Snow Angel'?",
+            "¿Qué datos científicos específicos se presentan en la publicación completa de la NASA para esta fecha?"
+          ],
+          "claims_to_verify": [
+            "La región S106 es una región de formación estelar.",
+            "La imagen o descripción de la NASA identifica a S106 como 'The Celestial Snow Angel'."
+          ],
+          "limitations": [
+            "El extracto es extremadamente breve y carece de datos científicos detallados.",
+            "No se mencionan autores ni detalles técnicos sobre la observación.",
+            "La fecha de publicación es futura (2026), lo que impide la verificación de hechos actuales.",
+            "Falta de información sobre el instrumento o telescopio utilizado."
+          ],
+          "suggested_angle": "Exploración de las características visuales y procesos de formación estelar en la región S106 según la descripción de la NASA.",
+          "confidence": "low"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-25T10:06:22.402Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "La región S106 es una región de formación estelar.",
+            "searchedAt": "2026-12-25T10:05:08.726Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.35537/10915/2016",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.35537/10915/2016",
+                "title": "Ara OB1: estudio multifrecuencia de una región de formación estelar secuencial",
+                "publicationDate": "2019-08-20",
+                "workType": "dissertation",
+                "authors": [
+                  "Gisela Andrea Romero"
+                ],
+                "source": null,
+                "abstract": "Muchos autores proponen a los distintos grupos estelares que componen la asociación Ara OBI como el ejemplo típico del paradigma de formación estelar secuencia! a escala de asociaciones. Para comprobar la validez de dicha proposición es necesario realizar una búsqueda de indicios de formación estelar reciente y sus posibles agentes precursores. Para ello, es necesario estudiar las características físicas de las distintas componentes que intervienen en el proceso: gas, polvo y estrellas. En este trabajo de Tesis doctoral analicé la distribución del gas molecular, del gas ionizado y del polvo en la región de Ara OBI. Para ello, utilicé observaciones de la emisión de la línea (J = 1 —&gt; 0) de la molécula de monóxido de carbono obtenidas con dos radiotelescopios, imágenes ópticas de banda angosta obtenidas con la cámara Curtis-Schmidt de CTIO y datos e imágenes de cámaras infrarrojas extraídas de la base de datos pública del “Two Micron All Sky Survey” (2MASS) y de los satélites “Midcourse Space Experiment” (MSX) e “InfraRed Astronomical Satellite” (IRAS).",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.35537/10915/2016",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.35537/10915/189671",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.35537/10915/189671",
+                "title": "Estudio óptico e infrarrojo de la región de formación estelar de M8",
+                "publicationDate": "2026-01-28",
+                "workType": "dissertation",
+                "authors": [
+                  "Julia Inés Arias"
+                ],
+                "source": null,
+                "abstract": "La formación estelar es probablemente uno de los aspectos más fundamentales de la Astrofísica. Los procesos a través de los cuales se forman las estrellas no sólo determinan las propiedades del sistema estelar que conforman sino que también afectan críticamente a su medio interestelar. Nuestro entendimiento de tales procesos se ha incrementado en forma notable en las últimas décadas, gracias al número cada vez mayor de observaciones y al continuo mejoramiento de los modelos teóricos. Situada a 1.25 kpc, la nebulosa de la Laguna (M8 ≡ NGC 6523 - NGC 6530) es una de las regiones HII más extendidas y estudiadas de la Vía Láctea. Además de las cuatro estrellas de tipo O responsables de la ionización de la nebulosa, NGC 6530 contiene más de 60 estrellas de tipo B, lo que lo convierte en 3-4 veces más rico en estrellas masivas que el cúmulo de la nebulosa de Orion. El objetivo de este trabajo es estudiar la formación estelar en la nebulosa de la Laguna, a través del análisis de sus componentes estelar e interestelar y de la interrelación entre ambas. Para ello se utilizaron imágenes directas en el infrarrojo cercano de la zona central de M8, la nebulosa del Reloj de Arena (NGC 6523), y e",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.35537/10915/189671",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctvnp0k9b.7",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctvnp0k9b.7",
+                "title": "LA REGIÓN EN UNA “CONSTELACIÓN” DE CONCEPTOS:",
+                "publicationDate": "2019-03-01",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Regional-global",
+                "abstract": "",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.2307/j.ctvnp0k9b.7",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/jj.6047875.37",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/jj.6047875.37",
+                "title": "“La música es una herramienta social”:",
+                "publicationDate": "2022-07-22",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Relatos en clave de región",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/jj.6047875.37",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.15649/cuidarte.v5i2.128",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.15649/cuidarte.v5i2.128",
+                "title": "Formación para la ciencia: una reflexión sobre los desafíos de la investigación en enfermería en la región de Latinoamérica",
+                "publicationDate": "2014-09-18",
+                "workType": "journal-article",
+                "authors": [
+                  "Laura Alberto"
+                ],
+                "source": "Revista CUIDARTE",
+                "abstract": "",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.15649/cuidarte.v5i2.128",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "La imagen o descripción de la NASA identifica a S106 como 'The Celestial Snow Angel'.",
+            "searchedAt": "2026-12-25T10:05:45.701Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "success",
+                "resultCount": 0
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.2307/j.ctvm7bcgx.7",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctvm7bcgx.7",
+                "title": "La imagen del cuerpo como imagen del ser humano.",
+                "publicationDate": "2007-02-01",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Antropología de la imagen",
+                "abstract": "",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.2307/j.ctvm7bcgx.7",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.4000/e-spania.36172",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.4000/e-spania.36172",
+                "title": "La descripción de Samarcanda en la Embajada a Tamorlán: de la imagen visual a la imagen de poder",
+                "publicationDate": "2020",
+                "workType": "journal-article",
+                "authors": [
+                  "Victoria Béguelin-Argimón"
+                ],
+                "source": "e-Spania",
+                "abstract": "Las minuciosas descripciones de la ciudad de Samarcanda en la Embajada a Tamorlán pretenden “dar a ver” tanto la estructura de los jardines y las casas donde residía el emperador mongol como su laberíntico campamento, y buscan igualmente conmover a los destinatarios del texto poniendo ante sus ojos unas construcciones –fijas y móviles– deslumbrantes por su riqueza material y su refinada factura. Se analizan aquí los procedimientos descriptivos utilizados para organizar la información presentada y para exponer las características de estos espacios, creando una imagen visual que produzca en el oyente o el lector el mismo efecto que si estuviera ante el objeto, y que genere a la vez la energeia, la emoción, frente a los cuadros descritos. Las descripciones de Samarcanda, situadas en el clímax del relato, funcionan como reflejo del poder de Tamorlán y dan lustre a la misión de los embajadores a la vez que al promotor de la misma, el propio rey castellano Enrique III.",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.4000/e-spania.36172",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.23924/oi.v17i40.719",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.23924/oi.v17i40.719",
+                "title": "Sobre cómo la Phantasie desbancó a la Imagination. Desde la fantasía como imagen a la imagen como caso de la fantasía en la fenomenología de Edmund Husserl",
+                "publicationDate": "2026-06-26",
+                "workType": "journal-article",
+                "authors": [
+                  "Felipe Guerrero Cordero"
+                ],
+                "source": "Open Insight",
+                "abstract": "El desarrollo del concepto de fantasía puede interpretarse como el tránsito gradual desde su comprensión como imagen, a su entendimiento como experiencia inmediata, neutral e intuitiva. Se distinguen tres momentos clave: primero, donde la noción de imagen predomina sobre la fantasía; segundo, cuando Husserl cuestiona que la fantasía sea una forma de imagen; y finalmente, hacia 1916, cuando surge la idea de fantasía como actitud y de imagen como fantasía perceptiva. Este trabajo busca responder: ¿cómo es posible la transición desde la fantasía entendida como imagen, hacia la experiencia de imagen como caso específico de fantasía?",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.23924/oi.v17i40.719",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.35376/10324/65550",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.35376/10324/65550",
+                "title": "La imagen y la contemplación como formas de revelación",
+                "publicationDate": "2018",
+                "workType": "dataset",
+                "authors": [
+                  "Antonio Bueno García"
+                ],
+                "source": "Datasets",
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.35376/10324/65550",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.12795/rihc.2013.i01.11",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.12795/rihc.2013.i01.11",
+                "title": "Raza, élite y liderazgo. La imagen de Obama como propaganda de Estado",
+                "publicationDate": "2013",
+                "workType": "journal-article",
+                "authors": [
+                  "Amparo Guerra Gómez"
+                ],
+                "source": "RIHC. Revista Internacional de Historia de la Comunicación",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.12795/rihc.2013.i01.11",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "7d306ffc576e5c99a33f",
@@ -149135,7 +151463,145 @@
         "ciencia"
       ],
       "status": "new",
-      "priorityScore": 46
+      "priorityScore": 46,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-25T10:03:17.912Z",
+        "research": {
+          "summary": "El registro indica un estudio publicado en Nature Human Behaviour el 25 de noviembre de 2026, titulado 'Behavioural interventions shift carbon-pricing support only slightly'. El título sugiere que las intervenciones conductuales tienen un impacto limitado en el apoyo a la fijación de precios del carbono. Sin embargo, el resumen y los autores no están disponibles en la evidencia proporcionada.",
+          "research_questions": [
+            "¿Cuál es el grado de impacto de las intervenciones conductuales en el apoyo a la fijación de precios del carbono?",
+            "¿Qué tipo de intervenciones conductuales fueron evaluadas en el estudio?"
+          ],
+          "claims_to_verify": [
+            "Las intervenciones conductuales desplazan el apoyo a la fijación de precios del carbono solo ligeramente."
+          ],
+          "limitations": [
+            "Ausencia de resumen (abstract) en la evidencia proporcionada.",
+            "Ausencia de nombres de autores.",
+            "Falta de detalles sobre la metodología o el tamaño de la muestra."
+          ],
+          "suggested_angle": "Analizar la eficacia limitada de las estrategias de psicología conductual para aumentar la aceptación social de los impuestos al carbono.",
+          "confidence": "low"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-25T10:06:41.672Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "Las intervenciones conductuales desplazan el apoyo a la fijación de precios del carbono solo ligeramente.",
+            "searchedAt": "2026-12-25T10:06:37.284Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.2307/jj.1866746.7",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/jj.1866746.7",
+                "title": "LA INTERVENCIÓN DE LOS PRECIOS DE LOS MEDICAMENTOS.",
+                "publicationDate": "2022-12-30",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Marco legal del acto de dispensación en las oficinas de farmacia en España.",
+                "abstract": "",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.2307/jj.1866746.7",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.14201/gredos.159885",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.14201/gredos.159885",
+                "title": "El impacto de los Apoyos e Intervenciones Conductuales Positivas en los problemas de conducta en la escuela, la percepción del clima escolar y el burnout del profesorado en el contexto educativo de Miami Dade",
+                "publicationDate": "2024-10-03",
+                "workType": "dissertation",
+                "authors": [
+                  "Joanne de la Caridad Cruz García"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.14201/gredos.159885",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.30875/9033fa56-es",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.30875/9033fa56-es",
+                "title": "Estados Unidos - Medidas antidumping que aplican el método de fijación de precios diferenciales a la madera blanda procedente del Canadá",
+                "publicationDate": "2019-04-09",
+                "workType": "report-series",
+                "authors": [],
+                "source": "Informes de Grupos Especiales",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.30875/9033fa56-es",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.1590/scielopreprints.868",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1590/scielopreprints.868",
+                "title": "CONDUCTA Y PROPAGACIÓN DEL COVID-19 EN EL PERÚ: MARCO DE REFERENCIA PARA EL DISEÑO DE INTERVENCIONES CONDUCTUALES DE SALUD PÚBLICA",
+                "publicationDate": "2020-06-30",
+                "workType": "posted-content",
+                "authors": [
+                  "William Cabanillas-Rojas"
+                ],
+                "source": null,
+                "abstract": "La conducta humana influye de manera decisiva en la transmisión del COVID-19 y debe tener un rol protagónico en los esfuerzos nacionales de salud pública. Este artículo analiza variables de intervención psicosocial que han mostrado relación con la realización de conductas de protección en contextos de pandemia. Estas variables se han organizado en función de los siguientes objetivos de intervención: incrementar la percepción de riesgo y la autoeficacia, reducir el sesgo de invulnerabilidad, gestionar la ansiedad y la incertidumbre, promover normas sociales promotoras de salud, promover el capital social, promover conductas prosociales, y generar confianza en las autoridades y la ciencia. Finalmente, se propone un marco de referencia para el diseño e implementación de intervenciones conductuales de salud pública para reducir la propagación del COVID-19 en el Perú.",
+                "citedByCount": 9,
+                "url": "https://doi.org/10.1590/scielopreprints.868",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.16967/23898186.627",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.16967/23898186.627",
+                "title": "Ley Orgánica de Precios Justos y la fijación de precios en las ferreterías del municipio Campo Elías, Estado Mérida, Venezuela",
+                "publicationDate": "2020-03-30",
+                "workType": "journal-article",
+                "authors": [
+                  "Juan Carlos García Contreras",
+                  "Marysela Coromoto Morillo Moreno"
+                ],
+                "source": "Revista Perspectiva Empresarial",
+                "abstract": "Con el propósito de evaluar el efecto de la fijación de precios en la rentabilidad de las ferreterías del municipio Campo Elías del Estado Mérida (Venezuela),en el marco de la vigente Ley Orgánica de Precios Justos, se diseñó un estudio de tipo analítico no experimental ―con base en un censo― para estudiar la totalidad de ferreterías activas al momento de la recolección de datos. Con una tasa de respuesta del 40 % se encontró que los conceptos considerados como costo del producto vendido al momento de fijar los precios son costos según factura de la mercancía comprada, seguido de los impuestos no recuperables o transferibles al consumidor y los costos de transporte, fletes o traslado, omitiendo aranceles y gastos de importación (aduanas). Más del 50 % de los precios de los artículos ofertados no son fijados y marcados o etiquetados por su proveedor, lo cual representa un incumplimiento legal en el marcaje de precios de venta al público; agravado con el riesgo de remoción de precios por parte de los integrantes de la cadena de comercialización. Finalmente se recomiendan mayores actividades de fiscalización por parte de los entes competentes.",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.16967/23898186.627",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "b5e110312a554c58023c",
@@ -158066,7 +160532,363 @@
         "futuro"
       ],
       "status": "new",
-      "priorityScore": 63
+      "priorityScore": 63,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-25T10:03:11.009Z",
+        "research": {
+          "summary": "Observaciones del telescopio James Webb sugieren que siete exoplanetas gigantes adquirieron la mayor parte de sus elementos pesados mediante la ingestión de objetos similares a asteroides. Las atmósferas de estos planetas conservan pistas químicas que permiten reconstruir su formación y sus trayectorias dinámicas a través de sistemas planetarios distantes hace miles de millones de años.",
+          "research_questions": [
+            "¿De qué manera la composición química atmosférica de estos siete exoplanetas confirma la ingestión de objetos tipo asteroide?",
+            "¿Cómo influyeron estos eventos de acreción en la evolución de los sistemas planetarios donde residen estos gigantes gaseosos?",
+            "¿Qué patrones químicos específicos permiten distinguir la formación por acreción de gas de la adquisición de elementos pesados por colisiones?"
+          ],
+          "claims_to_verify": [
+            "Siete exoplanetas gigantes adquirieron la mayoría de sus elementos pesados devorando objetos similares a asteroides.",
+            "Las atmósferas de estos planetas preservan pistas químicas de su formación y trayectorias.",
+            "Las observaciones fueron realizadas por el telescopio James Webb."
+          ],
+          "limitations": [
+            "La evidencia se basa en la probabilidad de la adquisición de elementos pesados, no en una observación directa de la colisión.",
+            "El registro de autores y detalles específicos de la publicación no está disponible en la fuente proporcionada.",
+            "No se especifican los nombres de los exoplanetas analizados."
+          ],
+          "suggested_angle": "El papel de los impactos de asteroides en la composición química y la evolución histórica de los gigantes gaseosos exoplanetarios.",
+          "confidence": "medium"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-25T10:06:37.284Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "Siete exoplanetas gigantes adquirieron la mayoría de sus elementos pesados devorando objetos similares a asteroides.",
+            "searchedAt": "2026-12-25T10:06:22.402Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.1787/888933821741",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1787/888933821741",
+                "title": "Gráfico 2.22. La mayoría no cotizan a un régimen de la seguridad social por la inestabilidad de sus ingresos",
+                "publicationDate": "2018-09-03",
+                "workType": "component",
+                "authors": [],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.1787/888933821741",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.35537/10915/113761",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.35537/10915/113761",
+                "title": "Estudio de formación de elementos pesados con la inclusión de neutrinos masivos",
+                "publicationDate": "2021-03-01",
+                "workType": "dissertation",
+                "authors": [
+                  "María Manuela Sáez"
+                ],
+                "source": null,
+                "abstract": "En este trabajo de Tesis estudiamos los efectos de la incorporación de neutrinos masivos, un sabor estéril y las oscilaciones entre los distintos sabores en el formalismo de la teoría de las reacciones nucleares que conducen a la formación de núcleos pesados en supernovas. La presencia de neutrinos masivos (y los efectos asociados como las oscilaciones entre los autoestados de sabor, la jerarquía de masas y los neutrinos estériles) afecta las velocidades de las reacciones en las que estos participan. Es por ello que resulta interesante contemplar una reformulación de las velocidades de decaimiento β en términos de los parámetros de oscilación de neutrinos y de las simetrías del sector leptónico para explicar diversos fenómenos de interés astrofísico, como por ejemplo, los procesos de nucleosíntesis. En particular, estudiamos los procesos rápidos de captura neutrónica (proceso-r), que suelen asociarse con eventos explosivos como las supernovas originadas por el colapso del núcleo estelar. Primero estudiamos el ambiente y las características del material necesarias para que el proceso-r pueda desarrollarse. En particular, analizamos los efectos de la incorporación de neutrinos masivo",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.35537/10915/113761",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.61437/ugto.9786075802671",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.61437/ugto.9786075802671",
+                "title": "Bajo Juárez, la ciudad devorando a sus hijas",
+                "publicationDate": "2026",
+                "workType": "monograph",
+                "authors": [
+                  "Liliana García Rodríguez",
+                  "Alejandra Sánchez Orozco"
+                ],
+                "source": null,
+                "abstract": "Bajo Juárez, la ciudad devorando a sus hijas. Una investigación documental de Alejandra Sánchez recupera entrevistas inéditas que fueron parte de la creación del documental de Alejandra Sánchez y Juan Antonio Cordero estrenado en 2006: Bajo Juárez, la ciudad devorando a sus hijas, el cual narra la ola de feminicidios ocurrida en Ciudad Juárez durante el cambio de siglo. Este libro, como el documental, reúne las voces de madres y familiares de víctimas, de hombres declarados falsamente culpables, funcionarios que a cada paso justifican sus puestos ante la impunidad, migrantes que llegan a la ciudad en busca de trabajo e investigadores y periodistas comprometidas con la verdad. El libro refleja la manufactura cinematográfica del documental, reconstruye la polifonía narrativa de los múltiples puntos de vista. Las voces muchas veces contrastan entre sí, pero otras veces, cifran una tonalidad que coincide en la exigencia de justicia, el cuidado de las hijas y la memoria. Asimismo, se encuentra una relación de las personas implicadas: políticos, activistas, asociaciones que tienen una mención durante las entrevistas. El libro desea ser una compañía que se suma a la tarea de entender y pe",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.61437/ugto.9786075802671",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.17141/iconos.7.1999.681",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.17141/iconos.7.1999.681",
+                "title": "Los siete primeros meses de Mahuad : del fracaso de la mayoría a la debacle del Estado",
+                "publicationDate": "2013-09-09",
+                "workType": "journal-article",
+                "authors": [
+                  "Felipe Burbano de Lara"
+                ],
+                "source": "Íconos - Revista de Ciencias Sociales",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.17141/iconos.7.1999.681",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.51987/evidencia.v6i1.5208",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.51987/evidencia.v6i1.5208",
+                "title": "Revisión Sistemática: Similares resultados a largo plazo con la mayoría de las estrategias antihipertensivas",
+                "publicationDate": "2003-03-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Gabriel Waisman"
+                ],
+                "source": "Evidencia, actualizacion en la práctica ambulatoria",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.51987/evidencia.v6i1.5208",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "Las atmósferas de estos planetas preservan pistas químicas de su formación y trayectorias.",
+            "searchedAt": "2026-12-25T10:06:29.208Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.35537/10915/2012",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.35537/10915/2012",
+                "title": "Estudio de la región de formación de líneas del Fe II en las atmósferas extendidas de estrellas Be",
+                "publicationDate": "2019-08-20",
+                "workType": "dissertation",
+                "authors": [
+                  "María Laura Arias"
+                ],
+                "source": null,
+                "abstract": "Las estrellas Be son estrellas tempranas que presentan o han presentado alguna vez en sus espectros líneas de hidrógeno de la series de Balmer en emisión. Estas líneas son originadas en el material circunestelar que rodea a la atmósfera de la estrella central. La presencia de una envoltura y los fenómenos que en ella ocurren no sólo se manifiestan a través de las líneas de Balmer en emisión, sino que también se revelan a través de las numerosas características espectroscópicas, fotométricas y polarimétricas que presentan estos objetos. La vasta fenomenología presentada por el fenómeno Be ha sido ampliamente investigada y los estudios que ha inspirado se resumen en numerosos simposios y coloquios (IAU Coll. 92 1987, IAU Symp. 162 1994, IAU Coll. 175 2000). Sin embargo aún no ha podido elarborarse un modelo o teoría que logre explicar de manera consistente todas las observaciones. Los principales temas abiertos referentes a estos objetos apuntan a definir por un lado, la naturaleza de la estrella central y su estado evolutivo, y por el otro, los mecanismos que dan origen a la envoltura y las condiciones físicas, la estructura dinámica y la geometría de la misma. El objetivo principal",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.35537/10915/2012",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.31819/9783968693118-009",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.31819/9783968693118-009",
+                "title": "7. Espacios de la novela de formación hispanoamericana",
+                "publicationDate": "2022-12-31",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Salir al mundo",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.31819/9783968693118-009",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.31819/9783968693118-010",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.31819/9783968693118-010",
+                "title": "8. Tiempos y lecturas alegóricas de la novela de formación",
+                "publicationDate": "2022-12-31",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Salir al mundo",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.31819/9783968693118-010",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.31819/9783968693118-001",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.31819/9783968693118-001",
+                "title": "Agradecimientos",
+                "publicationDate": "2022-12-31",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Salir al mundo",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.31819/9783968693118-001",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.35537/10915/42902",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.35537/10915/42902",
+                "title": "Formación de los planetas gigantes del Sistema Solar",
+                "publicationDate": "2019-08-20",
+                "workType": "dissertation",
+                "authors": [
+                  "Octavio Miguel Guilera"
+                ],
+                "source": null,
+                "abstract": "El estudio de los sistemas planetarios es uno de los temas fundamentales de las ciencias astronómicas. El interés en nuestro Sistema Solar surgió en tiempos remotos. Hace casi dos décadas, Mayor y Queloz (1995) detectaron el primer planeta extrasolar en órbita alrededor de una estrella de tipo solar. Este notable descubrimiento ha hecho surgir desde entonces un enorme interés en el estudio de sistemas planetarios en general. Esta Tesis es una continuación natural de un proyecto de investigación que empezo hace más de diez años en el Grupo de Ciencias Planetarias del cual formo parte. En al año 2005, Benvenuto y Brunini desarrollaron un código para el cálculo de la formación de un planeta gigante basado en los códigos estandar de formación estelar. A partir de este nuevo código, la Dra. Andrea Fortier desarrolló su Tesis de Doctorado, profundizando sobre los fenómenos físicos que dan lugar a la formación de un planeta gigante y mejorando el código. Esta Tesis continúa esta línea de investigación enfocándose principalmente en la formación de los planetas gigantes del Sistema Solar. El objetivo de la misma es intentar contribuir a la comprensión de los procesos que dan lugar a la form",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.35537/10915/42902",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "Las observaciones fueron realizadas por el telescopio James Webb.",
+            "searchedAt": "2026-12-25T10:06:34.131Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.64628/aao.7a9xpeewj",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.64628/aao.7a9xpeewj",
+                "title": "Las sorprendentes imágenes del planeta Neptuno registradas por el telescopio espacial James Webb",
+                "publicationDate": "2022-09-23",
+                "workType": "posted-content",
+                "authors": [
+                  "Óscar Novillo"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.64628/aao.7a9xpeewj",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.64628/aao.6shyvnchw",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.64628/aao.6shyvnchw",
+                "title": "¿Por qué el telescopio James Webb muestra las estrellas con ocho puntas?",
+                "publicationDate": "2022-07-12",
+                "workType": "posted-content",
+                "authors": [
+                  "Óscar Novillo",
+                  "Francisco Gómez"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.64628/aao.6shyvnchw",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.64628/aao.gwffcfgq5",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.64628/aao.gwffcfgq5",
+                "title": "Los puntitos rojos descubiertos por el telescopio James Webb y el origen de los agujeros negros supermasivos",
+                "publicationDate": "2026-09-03",
+                "workType": "posted-content",
+                "authors": [
+                  "Jordi Miralda",
+                  "Kazushi Iwasawa"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.64628/aao.gwffcfgq5",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.64628/aao.pfc9pwxsu",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.64628/aao.pfc9pwxsu",
+                "title": "Los puntitos rojos descubiertos por el telescopio James Webb y el origen de los agujeros negros supermasivos",
+                "publicationDate": "2026-08-31",
+                "workType": "posted-content",
+                "authors": [
+                  "Jordi Miralda",
+                  "Kazushi Iwasawa"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.64628/aao.pfc9pwxsu",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.64628/aao.3eqwt69xd",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.64628/aao.3eqwt69xd",
+                "title": "Lo que se juega la NASA con las primeras imágenes del telescopio James Webb",
+                "publicationDate": "2022-07-11",
+                "workType": "posted-content",
+                "authors": [
+                  "Ruth Lazkoz"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.64628/aao.3eqwt69xd",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "a02b7544979ba5c55b2c",

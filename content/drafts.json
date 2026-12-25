@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T01:15:41.783Z",
+  "updatedAt": "2026-12-25T10:09:38.769Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -10425,40 +10425,40 @@
     {
       "id": "a822b26aca6afb40762f",
       "candidateTitle": "Charting a new path for inhalation NAMs: integrating single-cell biology, legacy data, and human-relevant models",
-      "generatedAt": "2026-12-25T01:15:24.430Z",
+      "generatedAt": "2026-12-25T10:08:53.254Z",
       "model": "@cf/google/gemma-4-26b-a4b-it",
-      "status": "rejected_insufficient_relevant_evidence",
+      "status": "draft_pending_editorial_review",
       "sourceMode": "multi_source_analysis",
       "draft": {
-        "title": "Hacia un nuevo paradigma en la toxicología por inhalación: integración de biología de célula única y modelos humanos",
-        "dek": "Propuesta de un marco metodológico basado en scRNA-seq y deconvolución computacional para superar las limitaciones de los modelos actuales en la evaluación de nanomateriales.",
-        "summary": "El desarrollo de Metodologías de Nuevo Enfoque (NAMs) busca reducir la experimentación animal en toxicología respiratoria. Sin embargo, los modelos in vitro actuales presentan dificultades para replicar la complejidad celular pulmonar y los mecanismos biológicos subyacentes, especialmente ante nanomateriales de carbono. Se propone un marco que integre la secuenciación de ARN de célula única (scRNA-seq) y datos transcriptómicos históricos para establecer un atlas toxicológico basado en mecanismos.",
+        "title": "Hacia un nuevo paradigma en toxicología por inhalación: integración de biología de célula única y datos históricos",
+        "dek": "Propuesta de un marco metodológico para mejorar la relevancia humana de las NAMs mediante la deconvolución computacional y el análisis de estados celulares in vivo.",
+        "summary": "El desarrollo de Metodologías de Nuevo Enfoque (NAMs) busca reducir la experimentación animal en toxicología respiratoria. Sin embargo, los modelos actuales presentan dificultades para replicar la complejidad celular y los mecanismos biológicos subyacentes, especialmente ante nanomateriales de carbono. Se propone un marco que integra la secuenciación de ARN de célula única (scRNA-seq) y la deconvolución de datos transcriptómicos heredados para establecer atlas toxicológicos con mayor capacidad predictiva.",
         "category": "biotecnologia",
         "sections": [
           {
-            "heading": "Desafíos en la evaluación de la toxicidad por inhalación",
-            "paragraph": "La toxicología por inhalación enfrenta obstáculos críticos para lograr una evaluación de seguridad con relevancia humana. Según la fuente principal, los modelos actuales de NAMs suelen reproducir resultados fenotípicos sin capturar los mecanismos biológicos que impulsan los efectos adversos. Esta limitación es notable en el estudio de nanomateriales basados en carbono (CBNs), donde las interacciones entre propiedades fisicoquímicas y respuestas pulmonares regionales son aún complejas de modelar de forma precisa.",
+            "heading": "Limitaciones de los modelos actuales en toxicología respiratoria",
+            "paragraph": "La toxicología por inhalación enfrenta desafíos críticos para lograr una evaluación de seguridad con relevancia humana. Según la fuente principal, los modelos in vitro actuales suelen reproducir resultados fenotípicos aislados sin capturar los mecanismos biológicos que impulsan los efectos adversos. Esta deficiencia es notable en el estudio de nanomateriales basados en carbono (CBNs), donde las interacciones entre propiedades fisicoquímicas y respuestas pulmonares regionales son aún inciertas. La falta de marcos de validación fundamentados mecánicamente limita la capacidad de las NAMs para predecir riesgos de manera precisa.",
             "source_ids": [
               "openalex:https://openalex.org/W7254146417"
             ]
           },
           {
-            "heading": "Integración de datos de célula única y herramientas computacionales",
-            "paragraph": "Para mitigar estas deficiencias, se propone utilizar la secuenciación de ARN de célula única (scRNA-seq) para identificar estados celulares dinámicos en poblaciones epiteliales, inmunes y mesenquimales. La literatura técnica sugiere que la integración de datos de distintas modalidades, como scRNA-seq y scATAC-seq, requiere marcos de aprendizaje profundo para preservar las trayectorias celulares. Asimismo, el uso de paquetes de software para la construcción de espacios latentes basados en PCA es fundamental para el análisis de tejidos complejos.",
+            "heading": "Integración de scRNA-seq y análisis computacional",
+            "paragraph": "Para superar estas barreras, se propone utilizar la secuenciación de ARN de célula única (scRNA-seq) para identificar estados celulares dinámicos. La literatura técnica sugiere que la integración de datos de distintas modalidades, como scRNA-seq y scATAC-seq, requiere marcos de aprendizaje profundo para preservar las trayectorias celulares. Asimismo, herramientas de análisis mediante espacios latentes basados en PCA permiten abordar la naturaleza ruidosa y de alta dimensionalidad de estos datos. Estas capacidades computacionales son esenciales para transformar la información transcriptómica en modelos predictivos robustos.",
             "source_ids": [
               "crossref:10.1101/2021.04.16.440230",
               "crossref:10.1101/2020.06.08.140673"
             ]
           },
           {
-            "heading": "Propuesta de un atlas toxicológico mecanístico",
-            "paragraph": "El objetivo final es la creación de un atlas toxicológico anclado en mecanismos in vivo mediante la deconvolución de conjuntos de datos transcriptómicos heredados. Al integrar estas firmas con marcos de rutas de resultados adversos (AOP), se busca facilitar estrategias de agrupación de materiales y lectura cruzada (read-across). Este enfoque pretende maximizar el valor de los datos históricos bajo los principios de las 3R, transformando la información de estados celulares en puntos de referencia para la validación de nuevas metodologías.",
+            "heading": "Propuesta de un atlas toxicológico basado en mecanismos",
+            "paragraph": "El marco propuesto sugiere que los estados celulares definidos in vivo deben servir como objetivos de diseño para las próximas generaciones de NAMs. Al emplear la deconvolución computacional de conjuntos de datos transcriptómicos históricos y vincularlos con rutas de resultados adversos (AOP), es posible construir un atlas toxicológico anclado mecánicamente. Este recurso facilitaría estrategias de agrupación de materiales y lectura cruzada (read-across), maximizando el valor de los datos existentes bajo los principios de las 3R, aunque su implementación efectiva depende de la precisión de la integración de datos.",
             "source_ids": [
               "openalex:https://openalex.org/W7254146417"
             ]
           }
         ],
-        "conclusion": "La propuesta busca transicionar de modelos fenotípicos hacia un enfoque mecanístico mediante la integración de scRNA-seq y datos históricos. Si bien la integración de datos de célula única ofrece un camino para entender la comunicación intercelular, la eficacia de este marco depende de la capacidad de los modelos para replicar la complejidad pulmonar real y la precisión de las herramientas de deconvolución computacional."
+        "conclusion": "La transición hacia NAMs más precisas requiere integrar la complejidad de la comunicación intercelular con herramientas de deconvolución de datos históricos. Si bien la propuesta de utilizar estados celulares in vivo como estándares de validación ofrece una ruta hacia la reducción de pruebas animales, la eficacia del modelo depende de la capacidad de capturar interacciones entre poblaciones epiteliales, inmunes y mesenquimales. La investigación subraya que la integración de datos de célula única es una hipótesis prometedora para superar las limitaciones de los modelos fenotípicos actuales."
       },
       "references": [
         {
@@ -10517,10 +10517,14 @@
           "primaryField": null
         }
       ],
-      "editorialRejection": {
-        "rejectedAt": "2026-12-25T01:15:41.582Z",
-        "reason": "Las referencias externas no superaron el filtro de coincidencia temática entre el tema del candidato y los títulos/resúmenes bibliográficos."
-      }
+      "attemptHistory": [
+        {
+          "status": "rejected_insufficient_relevant_evidence",
+          "generatedAt": "2026-12-25T01:15:24.430Z",
+          "rejectedAt": "2026-12-25T01:15:41.582Z",
+          "reason": "Las referencias externas no superaron el filtro de coincidencia temática entre el tema del candidato y los títulos/resúmenes bibliográficos."
+        }
+      ]
     },
     {
       "id": "c15a631aad3686bdbe1f",
@@ -10573,6 +10577,156 @@
       ],
       "proposalPath": "editorial/proposals/c15a631aad3686bdbe1f.json",
       "proposalCommittedAt": "2026-12-25T01:15:41.783Z"
+    },
+    {
+      "id": "9d56e3f2e6ddd17e1497",
+      "candidateTitle": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+      "generatedAt": "2026-12-25T10:09:10.398Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Avances en el ensamblaje de la misión Dragonfly para la exploración de Titán",
+        "dek": "El rotorcraft de la NASA integra nuevos instrumentos científicos en el Laboratorio de Física Aplicada de Johns Hopkins para su futura misión a la luna de Saturno.",
+        "summary": "La misión Dragonfly avanza en su fase de integración de instrumentos científicos en el APL. Recientemente se incorporó el espectrómetro DraGNS, con el objetivo de analizar la composición elemental de Titán durante su trayectoria programada para julio.",
+        "category": "futuro",
+        "sections": [
+          {
+            "heading": "Estado actual del ensamblaje en el APL",
+            "paragraph": "La misión Dragonfly se encuentra actualmente en una fase crítica de ensamblaje en las instalaciones del Laboratorio de Física Aplicada de Johns Hopkins (APL). El proceso consiste en la integración progresiva de diversos instrumentos científicos esenciales para el funcionamiento del rotorcraft. Según los informes de la misión, estos componentes están llegando de manera continua para permitir la construcción de la nave que viajará hacia Titán, la luna de Saturno, la cual se caracteriza por estar cubierta por una densa capa de bruma.",
+            "source_ids": [
+              "primary:9d56e3f2e6ddd17e1497"
+            ]
+          },
+          {
+            "heading": "Integración del espectrómetro DraGNS",
+            "paragraph": "Un hito reciente en el desarrollo técnico de la nave fue la integración del espectrómetro de rayos gamma y neutrones, denominado DraGNS. Este instrumento fue incorporado a la estructura del rotorcraft a finales de noviembre. La incorporación de este equipo especializado sugiere un enfoque orientado al análisis elemental de la superficie de Titán, aunque el documento no detalla la metodología específica de interacción entre el DraGNS y otros sistemas de la nave durante la fase de vuelo o aterrizaje.",
+            "source_ids": [
+              "primary:9d56e3f2e6ddd17e1497"
+            ]
+          },
+          {
+            "heading": "Cronograma y objetivos de la misión",
+            "paragraph": "El cronograma operativo establece que el lanzamiento de la misión Dragonfly está programado para el mes de julio. El objetivo principal de este rotorcraft es realizar una exploración detallada de la luna saturniana. Si bien la llegada de los instrumentos permite avanzar en la preparación técnica, la información disponible se limita a la fase de ensamblaje y no proporciona datos sobre los posibles desafíos logísticos o las condiciones ambientales exactas que enfrentará la nave al llegar a su destino.",
+            "source_ids": [
+              "primary:9d56e3f2e6ddd17e1497"
+            ]
+          }
+        ],
+        "conclusion": "La misión Dragonfly progresa en su fase de integración de instrumentos en el APL, destacando la reciente incorporación del espectrómetro DraGNS. El éxito de la exploración de Titán dependerá de la correcta funcionalidad de estos componentes tras el lanzamiento programado para julio, aunque la información actual se centra estrictamente en el progreso del ensamblaje y no en los resultados científicos finales."
+      },
+      "references": [
+        {
+          "recordId": "primary:9d56e3f2e6ddd17e1497",
+          "provider": "Fuente primaria",
+          "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+          "abstract": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]",
+          "publicationDate": "2026-12-18T16:56:28.000Z",
+          "source": "NASA Breaking News",
+          "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "26b183b3b40a48557ee0",
+      "candidateTitle": "Establishing snakes and lizards as laboratory research models",
+      "generatedAt": "2026-12-25T10:09:25.965Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Hacia la formalización de serpientes y lagartos como modelos de investigación de laboratorio",
+        "dek": "Un análisis sobre la propuesta de establecer protocolos estandarizados y entornos controlados para el uso de reptiles en estudios de medicina traslacional y genómica.",
+        "summary": "El documento examina la necesidad de transicionar desde el uso de reptiles capturados o del mercado de mascotas hacia modelos de laboratorio estandarizados. Se identifican deficiencias críticas en la reproducibilidad científica debido a la falta de instalaciones controladas de patógenos y la ausencia de marcos regulatorios basados en la biología específica de las especies.",
+        "category": "naturaleza",
+        "sections": [
+          {
+            "heading": "Desafíos en la reproducibilidad científica con reptiles",
+            "paragraph": "La investigación actual con reptiles enfrenta obstáculos significativos que comprometen el rigor científico. El texto señala que la mayoría de los estudios dependen de animales provenientes de poblaciones silvestres o del mercado de mascotas exóticas, lo que genera un desconocimiento sobre su estado de salud y trasfondo genético. Esta falta de control representa una barrera para la reproducibilidad, dado que no existen actualmente instalaciones de cría que garanticen un control estricto de patógenos para estas especies.",
+            "source_ids": [
+              "primary:26b183b3b40a48557ee0"
+            ]
+          },
+          {
+            "heading": "Propuesta de guías prácticas y protocolos experimentales",
+            "paragraph": "Para mitigar estas carencias, el trabajo ofrece una guía técnica basada en dos décadas de experiencia, cubriendo el manejo de dos especies de serpientes y siete de lagartos. La propuesta abarca desde la cuarentena, el monitoreo de salud y los requisitos ambientales, hasta procedimientos experimentales avanzados. Se incluyen protocolos para estudios genómicos, transcriptómicos y la aplicación de edición genética mediante CRISPR-Cas9, buscando equilibrar las necesidades biológicas de los reptiles con la estandarización necesaria.",
+            "source_ids": [
+              "primary:26b183b3b40a48557ee0"
+            ]
+          },
+          {
+            "heading": "Hacia un marco regulatorio basado en la biología",
+            "paragraph": "El autor aboga por un cambio en la gestión de los modelos de investigación, sugiriendo la creación de instalaciones de cría dedicadas y controladas. Se propone que el marco regulatorio de bienestar y manejo no se base en convenciones taxonómicas, sino en la biología específica de cada especie, considerando factores como la termorregulación y los ciclos de cría estacionales. El objetivo final es consolidar a los reptiles como modelos robustos y conformes a las normativas de bienestar animal.",
+            "source_ids": [
+              "primary:26b183b3b40a48557ee0"
+            ]
+          }
+        ],
+        "conclusion": "El documento plantea que la transición de reptiles hacia modelos de laboratorio robustos requiere superar la dependencia de ejemplares no controlados. Si bien se proponen guías detalladas para el manejo y la edición genética, la efectividad de esta propuesta depende de la implementación de instalaciones especializadas y de un cambio hacia regulaciones basadas en la biología de cada especie."
+      },
+      "references": [
+        {
+          "recordId": "primary:26b183b3b40a48557ee0",
+          "provider": "Fuente primaria",
+          "title": "Establishing snakes and lizards as laboratory research models",
+          "abstract": "BACKGROUND: Reptiles are increasingly recognized as valuable research models, offering unique opportunities in translational medicine, developmental biology, comparative genomics, and species conservation. Their remarkable diversity - encompassing over 12,500 species - provides access to spectacular phenotypes and physiological adaptations that cannot be studied in traditional mammalian or invertebrate models. Yet, despite growing scientific interest, well-established laboratory reptile models are lacking, and there are currently no pathogen-controlled breeding facilities for these species. Most studies still rely on animals sourced from the exotic pet market or wild populations, with limited knowledge of their genetic background or health status. This gap represents a major obstacle to the reproducibility and scientific rigor of reptile-based research. RESULTS: Here, we provide comprehensive practical guidance on housing, maintaining, and using two snake and seven lizard species in laboratory facilities. Drawing on over two decades of experience, we address essential aspects including acquisition and transport regulations, quarantine, health monitoring, environmental requirements, sanitation and hygiene, feeding, seasonal management, colony management, and breeding strategies. We further discuss experimental procedures, including sampling for developmental, genomic, and transcriptomic studies, as well as effective CRISPR-Cas9 gene editing protocols adapted to snakes and lizards. Throughout, we emphasize the balance between meeting species-specific biological needs - such as thermoregulation, seasonal breeding cycles, and late sexual maturity - and achieving the standardized conditions necessary for reproducible experimentation. Collectively, the recommendations presented constitute a welfare framework tailored to snakes and lizards in a research context. CONCLUSIONS: We advocate for the establishment of dedicated pathogen-controlled reptile breeding facilities and for an evidence-based regulatory framework that evaluates husbandry standards based on species-specific biology rather than taxonomic convention. This work aims to support the development of reptiles as robust, welfare-compliant laboratory models.",
+          "publicationDate": "2026-12-15T00:00:00.000Z",
+          "source": "OpenAlex — Veterinary",
+          "url": "https://doi.org/10.1186/s42826-026-00306-5",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "6608b62d487de61958b7",
+      "candidateTitle": "Eating more fiber helps lower blood pressure, and we may finally know why",
+      "generatedAt": "2026-12-25T10:09:38.769Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Mecanismo biológico de la fibra en la regulación de la presión arterial",
+        "dek": "Un nuevo hallazgo identifica la relación entre la acidez intestinal, la respuesta inmunitaria y la reducción de la inflamación como vía para controlar la hipertensión.",
+        "summary": "Investigadores han propuesto un mecanismo mediante el cual la fibra alimentaria influye en la presión arterial a través de la microbiota intestinal y la modulación de la respuesta inflamatoria.",
+        "category": "ciencia",
+        "sections": [
+          {
+            "heading": "El papel de la microbiota y la acidez intestinal",
+            "paragraph": "El estudio describe un proceso biológico en el que la ingesta de fibra actúa como sustrato para las bacterias presentes en el intestino. Según la investigación, este proceso de alimentación bacteriana provoca un incremento en la acidez del entorno intestinal. Este cambio en el pH no es un evento aislado, sino el primer paso de una cascada de señales que conecta la actividad metabólica de la microbiota con otros sistemas fisiológicos del organismo.",
+            "source_ids": [
+              "primary:6608b62d487de61958b7"
+            ]
+          },
+          {
+            "heading": "Modulación inmunitaria y control de la inflamación",
+            "paragraph": "El aumento de la acidez intestinal funciona como un estímulo que envía señales específicas a las células del sistema inmunitario. El mecanismo identificado sugiere que estas señales inducen una supresión de la inflamación, un factor que se asocia directamente con el incremento de la presión arterial. De este modo, la fibra no actúa de forma directa sobre los vasos sanguíneos, sino a través de la regulación de la respuesta inflamatoria mediada por el sistema inmune.",
+            "source_ids": [
+              "primary:6608b62d487de61958b7"
+            ]
+          },
+          {
+            "heading": "Implicaciones para el tratamiento de la hipertensión",
+            "paragraph": "La identificación de este mecanismo inesperado plantea la posibilidad de desarrollar nuevas estrategias para la prevención y el tratamiento de la hipertensión arterial. Aunque el hallazgo ofrece una base para futuras intervenciones terapéuticas, el documento se centra en la descripción del proceso biológico observado. La transición de este mecanismo hacia aplicaciones clínicas concretas requeriría de estudios adicionales que validen su eficacia en diversos contextos de salud.",
+            "source_ids": [
+              "primary:6608b62d487de61958b7"
+            ]
+          }
+        ],
+        "conclusion": "El trabajo identifica una conexión entre la fibra, la acidez intestinal y la supresión de la inflamación inmunitaria como vía para reducir la presión arterial. Si bien el mecanismo ofrece una perspectiva novedosa para abordar la hipertensión, su aplicación clínica sigue siendo una posibilidad teórica derivada de este proceso biológico."
+      },
+      "references": [
+        {
+          "recordId": "primary:6608b62d487de61958b7",
+          "provider": "Fuente primaria",
+          "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
+          "abstract": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological mechanism could unlock new ways to prevent and treat hypertension.",
+          "publicationDate": "2026-12-24T14:22:59.000Z",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
