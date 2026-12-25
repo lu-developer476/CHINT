@@ -1,0 +1,482 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "b827007535717b3780e0",
+  "createdAt": "2026-12-25T01:15:07.811Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "plos-computational-biology",
+    "name": "PLOS Computational Biology",
+    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015032",
+    "publishedAt": "2026-12-23T14:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio investiga cómo los sistemas neuromoduladores ascendentes, como el sistema noradrenérgico del locus coeruleus, moldean la propagación de ondas corticales sin alterar la estructura anatómica fija. Utilizando un modelo de campo neural corticotalámico que incorpora proyecciones moduladoras difusas y proyecciones no locales de conducción rápida (FNPs), los autores comparan la modulación fásica (transitoria) con la tónica (sostenida). Los resultados preliminares sugieren que la modulación transitoria produce ondas de actividad cortical con propagación espaciotemporal sostenida, mientras que la modulación sostenida produce un comportamiento distinto, aunque el extracto se interrumpe antes de detallar el resultado completo de este último régimen.",
+    "research_questions": [
+      "¿Cómo influyen los sistemas neuromoduladores en la transición entre respuestas corticales localizadas y ondas viajeras?",
+      "¿Qué diferencias existen en la propagación de la actividad cortical bajo modulación fásica frente a la modulación tónica?",
+      "¿Puede un sistema de entrada modulador (cambio de ganancia) alterar la dinámica espaciotemporal sin modificar la conectividad anatómica subyacente?"
+    ],
+    "claims_to_verify": [
+      "La modulación transitoria (fásica) produce ondas de actividad cortical con propagación espaciotemporal sostenida.",
+      "Los sistemas neuromoduladores actúan como mecanismos de control de ganancia en lugar de entradas conductoras directas.",
+      "La estructura anatómica fija permite diferentes regímenes de propagación mediante el gating neuromodulador."
+    ],
+    "limitations": [
+      "El extracto está incompleto, omitiendo los resultados detallados de la modulación sostenida.",
+      "El estudio se basa en un modelo computacional (modelo de campo neural) y no en evidencia experimental directa en este fragmento.",
+      "El modelo se parametriza específicamente en el sistema noradrenérgico, lo que podría limitar la generalización a otros neuromoduladores."
+    ],
+    "suggested_angle": "El papel de la modulación fásica y tónica como interruptores dinámicos de la propagación de ondas en la arquitectura cortical estática.",
+    "confidence": "medium"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-24T18:32:47.793Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "La modulación transitoria (fásica) produce ondas de actividad cortical con propagación espaciotemporal sostenida.",
+        "searchedAt": "2026-12-24T18:32:27.524Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.20868/upm.thesis.2912",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.2912",
+            "title": "Propagación de ondas en sistemas con geometrías complejas",
+            "publicationDate": "2022-10-10",
+            "workType": "dissertation",
+            "authors": [
+              "Antonio Bazán Sulzberger"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.2912",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.44558d420",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.44558d420",
+            "title": "Propagación de ondas electromagnéticas en medios con índice de refracción estratificado, la representación de amplitud y fase",
+            "publicationDate": "2021-04-13",
+            "workType": "dissertation",
+            "authors": [
+              "Ruth Diamant Adler"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.24275/uami.44558d420",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.71735",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.71735",
+            "title": "Modulación de la actividad oscilatoria cerebral tras estimulación magnética transcraneal de baja intensidad en pacientes con fibromialgia",
+            "publicationDate": "2022-09-20",
+            "workType": "dissertation",
+            "authors": [
+              "José María Gómez Argüelles"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.71735",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.29393/tmudec-92bf1ef92",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.29393/tmudec-92bf1ef92",
+            "title": "Efecto Faraday-Cartan y propagación anómala de la polarización de ondas gravitacionales con torsión.",
+            "publicationDate": "2025-11-14",
+            "workType": "dissertation",
+            "authors": [
+              "Francisco Gabriel Barriga Delgadillo"
+            ],
+            "source": null,
+            "abstract": "En el año 2016, comenzó la medición sistemática de ondas gravitacionales con una precisión tal que su existencia se convirtió en un hecho irrefutable. En 2017, se registró por primera vez la radiación gravitacional proveniente de un sistema binario de estrellas de neutrones (GW170817), simultáneamente con su contraparte electromagnética (GRB170817A). Esta medición impone restricciones significativas en familias de teorías torsionales, refutando aquellas que predijeron una velocidad y relación de dispersión diferentes a las de la luz. En este sentido, la teoría Einstein-Cartan-Sciama-Kibble (ECSK) ha demostrado ser consistente con las observaciones actuales. Al estudiar la generalización de los operadores de onda de De Rahm y Beltrami sobre una geometría de Riemann-Cartan, encontramos que en el orden dominante de la expansión eikonal, la relación de dispersión coincide con los datos observacionales. Sin embargo, en el límite subdominante, predice una propagación anómala en la amplitud y polarización con respecto a la relatividad general. La influencia de la torsión en la amplitud ha sido calculada, descartando su medición en el futuro próximo. En esta tesis, calculamos la propagació",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.29393/tmudec-92bf1ef92",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4067/s0718-13372005000300010",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4067/s0718-13372005000300010",
+            "title": "EFECTOS DE LA MODULACIÓN DE FASE CRUZADA SOBRE LA PROPAGACIÓN DE ONDAS EN FIBRA ÓPTICA",
+            "publicationDate": "2005-12",
+            "workType": "journal-article",
+            "authors": [
+              "Fideromo Saavedra G",
+              "Álvaro Lamas N",
+              "Marco Fernández B",
+              "Yonatan Cepeda P"
+            ],
+            "source": "Revista Facultad de Ingeniería - Universidad de Tarapacá",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4067/s0718-13372005000300010",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Los sistemas neuromoduladores actúan como mecanismos de control de ganancia en lugar de entradas conductoras directas.",
+        "searchedAt": "2026-12-24T18:32:31.320Z",
+        "resultCount": 7,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 2
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1497017323",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1497017323",
+            "doi": null,
+            "title": "Aplicación de termoterapia en el periné durante el período expulsivo de parto normal en relación al cuidado habitual",
+            "publicationDate": "2013-06-19",
+            "workType": "dissertation",
+            "authors": [
+              "Carmen Terré Rull"
+            ],
+            "source": "Library Open Repository (Universidad Complutense Madrid)",
+            "abstract": "El objetivo del estudio fue evaluar la eficacia de la aplicación de termoterapia en el periné durante el periodo expulsivo de parto normal para disminuir el dolor perineal y el número de lesiones que necesitan sutura posparto. Método: Ensayo clínico multicéntrico, abierto, con asignación aleatoria al grupo de estudio: aplicación de calor húmedo (GCH), calor seco (GCS) y grupo control (GC). Se dirigió desde la Escuela de Enfermería de la Universidad de Barcelona y se realizó en 5 hospitales adheridos al protocolo para la asistencia natural al parto normal del Departament de Salut de la Generalitat de Catalunya durante los años 2009 y 2010. La muestra fue de 198 gestantes; a todas se les aplicó el protocolo de parto natural y se asistió el expulsivo utilizando el cuidado habitual. Además en el GCH se aplicó en el periné calor húmedo mediante compresas mojadas con agua caliente y en el GCS mediante compresas colt-hot (nexcare®) calientes envueltas en una compresa seca. En el GC no se aplicó calor. Durante el expulsivo se valoró el dolor en la zona perineal, mediante la escala de valoración numérica (EVN de 0 a 10). Después del parto se valoró el estado del periné. Se realizaron prueba",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W1497017323",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2793574957",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2793574957",
+            "doi": null,
+            "title": "Proyecto de Guía de Práctica Clínica en el tratamiento del dolor y terapias complementarias alternativas",
+            "publicationDate": "2017-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Maria Díaz Ortega"
+            ],
+            "source": "EUG Institutional Repository",
+            "abstract": "El aumento de la demanda de las Terapias Complementarias y Alternativas (TCA) por parte de la población española en nuestros centros de salud es nueva realidad. Cada vez es más frecuente que la población utilice las TCA para controlar y/o aliviar el dolor, para mejorar la calidad de vida en procesos crónicos y disminuir el uso de analgesia. Estas terapias son intervenciones no farmacológicas que contemplan la enfermedad desde un enfoque holístico bajo la filosofía de la relación cuerpo, mente y espíritu. Aunque las terapias naturales no forman parte del Sistema Nacional de Salud (SNS), la literatura afirma que si estas terapias son utilizadas de manera complementaria a los tratamientos convencionales, se potencian sus beneficios. Además TCA suponen una oportunidad para promover un cambio en los cuidados de enfermería, proporcionando diferentes opciones terapéuticas a las personas en situación de dolor agudo, crónico u oncológico. El objetivo de este proyecto Guía de Práctica Clínica (GPC) es unificar las TCA de evidencia científica de alta calidad, en situación de dolor y otros síntomas asociados. La elaboración del diseño de la GPC sobre las terapias alternativas y complementaria ",
+            "citedByCount": 3,
+            "url": "https://openalex.org/W2793574957",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "crossref:10.4060/cd9237es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4060/cd9237es",
+            "title": "Innovaciones en mecanismos de financiamiento para la transformación de los sistemas agroalimentarios",
+            "publicationDate": "2026-07-14",
+            "workType": "edited-book",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4060/cd9237es",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/j.recesp.2014.11.004",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/j.recesp.2014.11.004",
+            "title": "Corrección en el artículo «Diferencias en los mecanismos de acción de los nuevos antiagregantes: ¿cómo actúan?», Rev Esp Cardiol Supl. 2014;14(A):3-9",
+            "publicationDate": "2015-02",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Revista Española de Cardiología",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/j.recesp.2014.11.004",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/s1131-3587(14)70098-6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/s1131-3587(14)70098-6",
+            "title": "Diferencias en los mecanismos de acción de los nuevos antiagregantes: ¿cómo actúan?",
+            "publicationDate": "2014",
+            "workType": "journal-article",
+            "authors": [
+              "Lina Badimon",
+              "Guiomar Mendieta",
+              "Gemma Vilahur"
+            ],
+            "source": "Revista Española de Cardiología Suplementos",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.1016/s1131-3587(14)70098-6",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.129389",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.129389",
+            "title": "Mecanismos de acción implicados en la bioactividad de flavonoides. Caenorhabditis elegans y líneas celulares como sistemas modelo",
+            "publicationDate": "2019-07-24",
+            "workType": "dissertation",
+            "authors": [
+              "Laura Delgado Ciruelo"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.129389",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/s0213-9111(04)71846-4",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/s0213-9111(04)71846-4",
+            "title": "Los sistemas de autorregulación como mecanismos de control de la publicidad de tabaco: evaluación mediante análisis empírico",
+            "publicationDate": "2004",
+            "workType": "journal-article",
+            "authors": [
+              "Marta Martín",
+              "M. del Carmen Quiles",
+              "Carmen López"
+            ],
+            "source": "Gaceta Sanitaria",
+            "abstract": "",
+            "citedByCount": 7,
+            "url": "https://doi.org/10.1016/s0213-9111(04)71846-4",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La estructura anatómica fija permite diferentes regímenes de propagación mediante el gating neuromodulador.",
+        "searchedAt": "2026-12-24T18:32:42.178Z",
+        "resultCount": 6,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 1
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1923188366",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1923188366",
+            "doi": null,
+            "title": "Las células intersticiales de Cajal como mediadoras de la neurotransmisión uretral",
+            "publicationDate": "2013-06-14",
+            "workType": "dissertation",
+            "authors": [
+              "María Sancho González"
+            ],
+            "source": "Library Open Repository (Universidad Complutense Madrid)",
+            "abstract": "Bueno, pensé que este momento no llegaría nunca, pero sí, aquí estoy frente al ordenador escribiendo las últimas páginas de mi tesis, y no por ello menos importantes. Si me paro a pensar en todas las cosas he hecho y aprendido durante todo este tiempo, y a quien tengo que agradecer que esta tesis haya salido adelante, son muchos los recuerdos y caras que me vienen a la mente, pero a la vez me da la sensación de que esta etapa se haya pasado volando, y quizás haya sido una de las que más he disfrutado. Esto es en parte gracias a mis directores de tesis, Ángeles y Domingo. Muchas gracias por confiar en mí desde el primer momento en que os conocí, por enseñarme a cómo crear ciencia, por apoyarme en los malos momentos y ayudarme a conseguir aquella beca que parecía inalcanzable, por vuestras horas de dedicación y esfuerzo, y sobre todo por estar siempre ahí para darme el último \"empujoncito\" que siempre he necesitado. Una de las personas imprescindibles para mí en el departamento ha sido Gonzalo. Muchas gracias por tu incondicional ayuda para todo, por todas las horas que hemos pasado en los baños de órganos codo con codo, por todas las veces que me has hecho reír, por nuestras discusi",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W1923188366",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv1rcf1nm.11",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv1rcf1nm.11",
+            "title": "¿EL DISEÑO DE LA ESTRUCTURA DE COTIZACIONES IMPACTA LA IGUALDAD?",
+            "publicationDate": "2020-03-25",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El principio de igualdad en la configuración de los regímenes pensionales",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv1rcf1nm.11",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv1rcf1nm.12",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv1rcf1nm.12",
+            "title": "¿EL DISEÑO DE LA ESTRUCTURA DE LIQUIDACIÓN IMPACTA LA IGUALDAD?",
+            "publicationDate": "2020-03-25",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El principio de igualdad en la configuración de los regímenes pensionales",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv1rcf1nm.12",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/j.recesp.2018.10.012",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/j.recesp.2018.10.012",
+            "title": "Correlación anatómica de la estructura helicoidal del miocardio ventricular mediante ecocardiografía",
+            "publicationDate": "2020-02",
+            "workType": "journal-article",
+            "authors": [
+              "Omar Yassef Antúnez Montes"
+            ],
+            "source": "Revista Española de Cardiología",
+            "abstract": "",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.1016/j.recesp.2018.10.012",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35537/10915/2453",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/2453",
+            "title": "Determinación de la estructura isomérica de colorantes fotoisomerisables mediante el estudio de polarización de la fluorescencia",
+            "publicationDate": "2019-10-30",
+            "workType": "dissertation",
+            "authors": [
+              "Roberto Emir Di Paolo"
+            ],
+            "source": null,
+            "abstract": "Determinar la estructura isomérica de un colorante en una solución líquida puede ser una tarea abordable mediante el estudio de la anisotropía de su emisión luminiscente. El cambio en la polarización de la luminiscencia tiene su origen en los movimientos rotacionales que experimenta la molécula de colorante en el seno del líquido. En la despolarización de su emisión está contenida la información referida a la forma estructural de la misma. Debido a que la difusión rotacional no sólo depende de esta característica de la molécula estudiada, sino también de factores tales como su volumen efectivo, la viscosidad del solvente o el tiempo de vida mismo del compuesto en su estado excitado, distinguir el efecto real de cada uno de ellos sobre el comportamiento observado requiere de un análisis detallado. Los procesos fotofisicos de las cianinas estudiadas en esta tesis, colorantes polimetínicos que presentan fotoisomerización reversible, han sido analizados mediante el empleo de diversas técnicas. Dilucidar la estructura isomérica, tanto de las especies estables de estos compuestos como así también de aquellas especies que se generan bajo excitación luminosa (fotoisómeros), resulta ser por",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/2453",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18294/rdi.2024.173199",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18294/rdi.2024.173199",
+            "title": "La estructura, el diseño y el contenido de RDA : la pugna entre diferentes configuraciones y ordenamientos",
+            "publicationDate": "2014-12-09",
+            "workType": "monograph",
+            "authors": [
+              "Gerardo Salta"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18294/rdi.2024.173199",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "b827007535717b3780e0",
+    "slug": "analisis-de-la-modulacion-neuromodulatoria-en-la-propagacion-de-ondas-co",
+    "title": "Análisis de la modulación neuromodulatoria en la propagación de ondas corticales",
+    "excerpt": "Un estudio computacional explora cómo los sistemas de ganancia, como el noradrenérgico, podrían dirigir la actividad cortical sobre una estructura anatómica fija.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-25T01:15:41.581Z",
+    "tags": [
+      "tecnologia",
+      "biotecnologia",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Hipótesis de la modulación de ganancia",
+        "paragraphs": [
+          "La investigación parte de la observación de que las respuestas corticales varían desde activaciones localizadas hasta ondas viajeras extendidas. Los autores plantean la hipótesis de que los sistemas neuromoduladores ascendentes no actúan como impulsos conductores, sino como moduladores de ganancia que configuran la propagación espaciotemporal de la actividad sobre un armazón anatómico estático. Este enfoque busca explicar la flexibilidad de los regímenes de respuesta cortical sin recurrir a cambios en la estructura física de las conexiones."
+        ]
+      },
+      {
+        "heading": "Metodología del modelo de campo neural",
+        "paragraphs": [
+          "Para evaluar esta propuesta, se utiliza un modelo de campo neural corticotalámico basado en evidencia empírica. El modelo integra una población moduladora de proyección difusa, parametrizada según el sistema de alerta noradrenérgico del locus coeruleus. La arquitectura del modelo considera una conectividad dependiente de la distancia junto con proyecciones no locales de conducción rápida (FNPs), permitiendo simular cómo la geometría de la red interactúa con las señales moduladoras en diferentes escenarios de estimulación."
+        ]
+      },
+      {
+        "heading": "Dinámicas de modulación fásica y tónica",
+        "paragraphs": [
+          "El estudio diferencia entre la modulación fásica (transitoria y vinculada al estímulo) y la modulación tónica (sostenida). Según los datos presentados, la modulación transitoria genera ondas de actividad cortical con una propagación espaciotemporal sostenida. No obstante, el alcance de las conclusiones sobre la modulación sostenida es limitado en el documento actual, ya que el registro se interrumpe antes de detallar completamente el comportamiento resultante de este segundo régimen de activación."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio propone un mecanismo donde la neuromodulación dirige la actividad cortical mediante el control de la ganancia sobre una estructura fija. Si bien se identifica que la modulación fásica produce ondas viajeras sostenidas, la caracterización completa de la modulación tónica permanece pendiente de una descripción detallada en la fuente analizada."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Dynamic routing on a static structure: Neuromodulatory gating of cortical wave propagation",
+        "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015032"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
