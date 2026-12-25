@@ -1,0 +1,594 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "800776653b5a5f1fa928",
+  "createdAt": "2026-12-25T18:37:02.185Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-neuro",
+    "name": "arXiv — Neuroscience",
+    "url": "https://arxiv.org/abs/2612.39891",
+    "publishedAt": "2026-12-25T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio investiga la capacidad de la teoría de bifurcación para predecir el comportamiento de grandes ensamblajes de neuronas mediante el análisis de su límite de campo medio. Los autores analizan redes de neuronas de FitzHugh-Nagumo sujetas a ruido browniano y acopladas por sinapsis eléctricas. Mediante la resolución de la ecuación de Fokker-Planck no lineal, establecen la existencia de soluciones de densidad estacionaria y estudian su estructura de bifurcación. Utilizando reducción de variedad central y teoría de bifurcación de dimensión infinita, el marco proporciona un análisis riguroso de bifurcaciones locales, revelando estructuras dinámicas complejas como órbitas periódicas y bifurcaciones de codimensión uno y dos, demostrando que el modelo de campo medio describe con precisión el comportamiento de la población.",
+    "research_questions": [
+      "¿Puede el límite de campo medio capturar con precisión el comportamiento de poblaciones neuronales de tamaño finito?",
+      "¿Cómo varía la estructura de bifurcación de las soluciones de densidad estacionaria en redes de neuronas de FitzHugh-Nagumo bajo ruido browniano?",
+      "¿Qué tipos de estructuras dinámicas complejas emergen en el análisis de la ecuación de Fokker-Planck asociada a estas redes?"
+    ],
+    "claims_to_verify": [
+      "El límite de campo medio proporciona una descripción precisa del comportamiento de las poblaciones neuronales.",
+      "La ecuación de Fokker-Planck no lineal asociada es bien planteada.",
+      "Existen soluciones de densidad estacionaria para cualquier fuerza de acoplamiento.",
+      "El marco de reducción de variedad central permite un análisis riguroso de las bifurcaciones locales.",
+      "Los diagramas de bifurcación muestran estructuras de codimensión uno y dos, así como órbitas periódicas."
+    ],
+    "limitations": [
+      "El estudio se limita específicamente a modelos de neuronas de FitzHugh-Nagumo.",
+      "El análisis se centra en el límite de campo medio, lo que podría omitir detalles de redes de tamaño finito muy pequeñas.",
+      "El modelo asume acoplamiento exclusivamente a través de sinapsis eléctricas y ruido browniano."
+    ],
+    "suggested_angle": "La eficacia de la teoría de bifurcación y el límite de campo medio para modelar la complejidad dinámica en redes neuronales de gran escala.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-25T10:08:08.957Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "El límite de campo medio proporciona una descripción precisa del comportamiento de las poblaciones neuronales.",
+        "searchedAt": "2026-12-25T10:07:26.627Z",
+        "resultCount": 9,
+        "providers": {
+          "OpenAlex": {
+            "status": "error",
+            "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 4
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.56747/rcq.v2i2.17",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.56747/rcq.v2i2.17",
+            "title": "Efectos de la cultura organizacional en el comportamiento y el medio ambiente en las empresas del sector floricultor de la sabana de Bogotá",
+            "publicationDate": "2022",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Revista cuántica",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.56747/rcq.v2i2.17",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.3997/2214-4609-pdb.111.159",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3997/2214-4609-pdb.111.159",
+            "title": "Propiedades de Escalamiento para las Poblaciones de Fallas Y su Relación con el Avance del Frente de Agua en el Sector sur del Campo Orito, Cuenca de Putumayo, Colombia.",
+            "publicationDate": "2006",
+            "workType": "proceedings-article",
+            "authors": [
+              "H.R. Caycedo"
+            ],
+            "source": "9th Simposio Bolivariano - Exploracion Petrolera en las Cuencas Subandinas",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3997/2214-4609-pdb.111.159",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.333",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.333",
+            "title": "Un método de elementos finitos para la resolución de las ecuaciones que rigen el comportamiento del flujo de un fluido bifásico en medio poroso",
+            "publicationDate": "2022-09-30",
+            "workType": "dissertation",
+            "authors": [
+              "Francisco Javier Elorza Tenreiro"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.20868/upm.thesis.333",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18270/chps.5289",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18270/chps.5289",
+            "title": "Estudios del comportamiento en el liderazgo: una visión sistémica de la interacción entre lideres dentro de las organizaciones",
+            "publicationDate": "2025-12-30",
+            "workType": "journal-article",
+            "authors": [
+              "Carolina Panesso-Restrepo",
+              "Mariantonia Lemos-Hoyos"
+            ],
+            "source": "Cuadernos Hispanoamericanos de Psicología",
+            "abstract": "En un contexto organizacional marcado por la complejidad, se implementó una intervención comportamental para aumentar las interacciones entre líderes alrededor de iniciativas del Direccionamiento Estratégico que representen un beneficio colectivo para el sistema de una compañía aseguradora en Latinoamérica (LATAM). La intervención buscó desarrollar en los líderes la capacidad psicológica, la motivación reflexiva y la oportunidad social. El estudio empleó la Rueda del Cambio del Comportamiento y un diseño cuasi-experimental con pretest y postest, incluyendo grupo de control y experimental (n=55). Se utilizó un sistema de Inteligencia Artificial (embbedings y similaridad de coseno) para medir las interacciones, además de encuestas para captar la percepción propia y de otros sobre el comportamiento, y regresión lineal para analizar relaciones causales entre las variables del estudio. Los resultados mostraron un aumento del 45% en las interacciones del grupo experimental frente a un 22% en el grupo de control, con efectos estadísticamente significativos en dos focos estratégicos del direccionamiento. No se evidenciaron cambios significativos en los resultados de la encuesta, pero sí un",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18270/chps.5289",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.7764/tesisuc/soc/23695",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/tesisuc/soc/23695",
+            "title": "Configurando el comportamiento pro-ambiental del reciclaje : una construcción desde la actuación de las prácticas de doce jóvenes.",
+            "publicationDate": "2023-03-07",
+            "workType": "dissertation",
+            "authors": [
+              "Catalina Penagos Casas"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/tesisuc/soc/23695",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:40613407",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31083/rn38514",
+            "title": "Comunicaciones LX Reunión Anual SENFC Barcelona, 2 a 4 de octubre de 2024.",
+            "publicationDate": "2025-06-01",
+            "workType": null,
+            "authors": [],
+            "source": "Revista de neurologia",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31083/rn38514",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:33410315",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3324/haematol.2020.s3",
+            "title": "LXII Congreso Nacional de la SEHH, XXXVI Congreso Nacional de la SETH Virtual, 26-30 de octubre, 2020.",
+            "publicationDate": "2020-10-23",
+            "workType": null,
+            "authors": [
+              "The Authors"
+            ],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3324/haematol.2020.s3",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC7538086",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "Actualización de la Declaración de consenso en medicina critica para la atención multidisciplinaria del paciente con sospecha o confirmación diagnóstica de COVID-19 Updated Consensus statement on critical medicine for the multidisciplinary care of the patient with a suspected or confirmed diagnosis of COVID-19",
+            "publicationDate": "2020-10-06",
+            "workType": null,
+            "authors": [
+              "Accini Mendoza J",
+              "Nieto Estrada V",
+              "Beltrán López N",
+              "Ramos Bolaños E",
+              "Molano Franco D",
+              "Dueñas Castell C",
+              "Valencia Moreno A",
+              "Alarcón Amaya I"
+            ],
+            "source": "Acta Colombiana de Cuidado Intensivo",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC7538086",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC4622474",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LVII CONGRESO NACIONAL DE LA SOCIEDAD ESPAÑOLA DE HEMATOLOGÍA Y HEMOTERAPIA, VALENCIA, SPAIN, 22–24 DE OCTUBRE, 2015",
+            "publicationDate": "2015-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC4622474",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      },
+      {
+        "claim": "La ecuación de Fokker-Planck no lineal asociada es bien planteada.",
+        "searchedAt": "2026-12-25T10:07:29.997Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4241648942",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4241648942",
+            "doi": "https://doi.org/10.24275/uami.zc77sq142",
+            "title": "La validez de la ecuación del telegrafista y la difusión mesoscópica en 2D y 3D",
+            "publicationDate": "1997-12-01",
+            "workType": "dissertation",
+            "authors": [
+              "Miguel Ángel Olivares-Robles"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.zc77sq142",
+            "primaryField": "Mathematics"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1878514715",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1878514715",
+            "doi": null,
+            "title": "Estudio de procesos cuánticos disipativos mediante ecuaciones en derivadas parciales en la formulación de Schrödinger",
+            "publicationDate": "2011-09-19",
+            "workType": "dissertation",
+            "authors": [
+              "Jesús Montejo–Gámez"
+            ],
+            "source": "Institutional Repository of the University of Granada (University of Granada)",
+            "abstract": "El objetivo de la tesis es el estudio de fenomenos disipativos en el ambito de la Mecanica Cuantica mediante modelos basados en Ecuaciones en Derivadas Parciales. Nos centramos en la formulacion de onda adaptada a este tipo de mecanismos, estudiando que terminos no lineales pueden tener cabida en una ecuacion de Schrodinger disipativa y analizando el buen planteamiento del problema de Cauchy asociado a algunas ecuaciones de Schrodinger que contienen dichos terminos. Prestamos especial atencion a los efectos de friccion y difusion, estudiando generalizaciones cuanticas de la ecuacion de Langevin para el movimiento browniano clasico. Este analisis esta estrechamente relacionado con el problema de la existencia de un argumento suficientemente regular para una funcion de onda dada, al que prestamos atencion especifica. El modelado de este tipo de procesos es un campo de gran interes en Fisica y en Ingenieria. A escalas en las que los efectos cuanticos son esenciales, el analisis de fenomenos disipativos constituye una cuestion de interes creciente por su gran aplicabilidad en multiples ramas como dinamica browniana, dispersion de iones pesados, optica cuantica, estudio del efecto tunel",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W1878514715",
+            "primaryField": "Mathematics"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3017824203",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3017824203",
+            "doi": null,
+            "title": "Solución del problema de una onda de choque en un medio gaseoso por métodos estocásticos",
+            "publicationDate": "2019-07-02",
+            "workType": "dissertation",
+            "authors": [
+              "David Millán de la Cruz"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "El presente documento contiene un trabajo teórico sobre ondas de choque en medios gaseosos, que fue abordado a partir del planteamiento de un modelo estocástico basado en la dinámica de partículas de gas en interacción mutua. Se partió de la formulación de una ecuación de Languevin para luego construir una ecuación de Fokker-Planck para la densidad de partículas y se solucionó dicha ecuación mediante el método de grupos de Lie para ecuaciones diferenciales. Las soluciones analíticas particulares para el espesor o tamaño de la onda se contrastaron con resultados experimentales reportados en un trabajo anterior. Se concluyó que este modelo para la descripción teórica de las ondas de choque en gases promete ser una buena manera de estudiarlas, ya que los resultados obtenidos y contrastados con los experimentos para gas Argón y Nitrógeno así lo muestran para velocidades comprendidas entre 1 y 2,5 Mach.",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W3017824203",
+            "primaryField": "Mathematics"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W180476343",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W180476343",
+            "doi": null,
+            "title": "Invariancia de escala y formación de patrones en la erosión de superficies",
+            "publicationDate": "2007-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Javier Muñoz-García"
+            ],
+            "source": "e-Archivo (Carlos III University of Madrid)",
+            "abstract": "En este trabajo nos centraremos en fenómenos que ocurren fuera del equilibrio, es decir, en sistemas que experimentan de forma espontánea algún tipo de cambio en su estado debido a las condiciones que les impone su entorno y, más concretamente, en el estudio de superficies. El interés en la dinámica de éstas se ha visto incrementado en los últimos años debido a sus múltiples aplicaciones, que se extienden desde la nanotecnología hasta los sistemas biológicos. Además, desde el punto de vista de la Física Estadística, representan ejemplos de fenómenos universales en un amplio rango de escalas que pueden ser estudiados desde una perspectiva general. Para ello, consideraremos el caso particular de una superficie sometida a bombardeo iónico, donde la evolución dinámica de la morfología ocurre a escala submicrométrica, pero que, como veremos en los siguientes capítulos, comparte muchas características con otros fenómenos macroscópicos y fuera del equilibrio como la invariancia de escala, el crecimiento de dominios, las inestabilidades morfológicas o la formación y evolución de patrones, entre otras. Los principales objetivos de esta memoria son: poner de manifiesto los mecanismos físicos",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W180476343",
+            "primaryField": "Materials Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2994553081",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2994553081",
+            "doi": null,
+            "title": "Modelo estocástico del crecimiento de células cancerígenas: el caso del cáncer colorrectal y su respuesta a la terapia con anticuerpos monoclonales",
+            "publicationDate": "2019-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Edwin Fernando Muñoz Chipatecua"
+            ],
+            "source": "Americanae (AECID Library)",
+            "abstract": "Según la Sociedad Americana Contra el Cáncer [Society, 2017], el Cáncer Colorrectal es el tercero con mayor cantidad de diagnósticos sobre la población de los Estados Unidos. Para la Organización Mundial de la Salud (OMS), en el año 2012, el cáncer fue la segunda causa de muerte en Colombia siendo los cánceres asociados con el hígado, colon y recto, y estómago los segundos más letales [Tiempo, 2018]. Finalmente, de acuerdo a la Liga Contra el Cáncer, es el cuarto cáncer más frecuente en Colombia, también la cuarta causa de mortalidad por cáncer en nuestro país [LCC, 2016]. Estadísticas que revelan la incidencia de la enfermedad en la población actual y que ponen de manifiesto la necesidad de las ciencias de la salud, apoyadas en modelos matemáticos, de comprender el crecimiento de las células cancerígenas y cómo ser contrarrestada bajo la aplicación de diversas terapias. Por tal razón, en la presente tesis de maestría se realiza una revisión al modelo estocástico propuesto por [Castellanos et al., 2009], donde se estudia la evolución de cualquier tipo de tumor bajo el tratamiento con quimioterapias, haciendo uso de la ecuación de Fokker-Planck, un tipo de ecuación maestra, utilizad",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2994553081",
+            "primaryField": "Mathematics"
+          },
+          {
+            "recordId": "crossref:10.15381/pes.v2i1.9214",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15381/pes.v2i1.9214",
+            "title": "SOLUCIÓN GLOBAL PARA UNA CLASE DE ECUACIONES ABSTRACTAS DEGENERADAS ASOCIADA A LA ECUACIÓN NO-LINEAL DE LA VIGA",
+            "publicationDate": "2014-09-16",
+            "workType": "journal-article",
+            "authors": [
+              "Raúl Moisés Izaguirre Maguíña",
+              "Eugenio Cabanillas Lapa"
+            ],
+            "source": "Pesquimat",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15381/pes.v2i1.9214",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.975",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.975",
+            "title": "Bifurcaciones de la ecuación de balance no lineal del buque",
+            "publicationDate": "2022-10-10",
+            "workType": "dissertation",
+            "authors": [
+              "Ricardo Zamora Rodriguez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.975",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15174/au.2013.587",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15174/au.2013.587",
+            "title": "Local fractional variational iteration method for Fokker-Planck equation on a Cantor set",
+            "publicationDate": "2013-12-01",
+            "workType": "journal-article",
+            "authors": [
+              "Xiao Jun Yang",
+              "Dumitru Baleanu"
+            ],
+            "source": "Acta Universitaria",
+            "abstract": "Recently the local fractional operators have started to be considered a useful tool to deal with fractal functions defined on Cantor sets. In this paper, we consider the Fokker-Planck equation on a Cantor set derived from the fractional complex transform method. Additionally, the solution obtained is considered by using the local fractional variational iteration method.",
+            "citedByCount": 13,
+            "url": "https://doi.org/10.15174/au.2013.587",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35376/10324/12375",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35376/10324/12375",
+            "title": "Integración numérica exponiencial de la ecuación de Schrödinger no lineal",
+            "publicationDate": "2019-06-13",
+            "workType": "dissertation",
+            "authors": [
+              "Adolfo González Pachón"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35376/10324/12375",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15517/rmta.v23i2.25162",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15517/rmta.v23i2.25162",
+            "title": "Análisis del método local discontinuo Galerkin para la ecuación de Fokker-Planck",
+            "publicationDate": "2016-08-04",
+            "workType": "journal-article",
+            "authors": [
+              "Helen Guillén-Oviedo",
+              "Filander Sequeira"
+            ],
+            "source": "Revista de Matemática: Teoría y Aplicaciones",
+            "abstract": "En este artículo se introduce y se analiza el método “Local Discontinuous Galerkin” (LDG) para la ecuación de Fokker-Planck concondiciones de contorno homogéneas. En particular, se emplea una formulación mixta en la cual las principales incógnitas corresponden al ﬂujo de probabilidad y la función de densidad de probabilidad. Se aplican resultados conocidos provenientes del análisis funcional para establecer que el esquema discreto está bien puesto. Además, se proveen estimaciones de error para el método completamente-discreto, usando la iteración de Euler hacia atrás. Finalmente, se presentan ejemplos numéricos que exhiben el buen comportamiento del esquema propuesto.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15517/rmta.v23i2.25162",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Existen soluciones de densidad estacionaria para cualquier fuerza de acoplamiento.",
+        "searchedAt": "2026-12-25T10:07:33.852Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "error",
+            "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.24275/uami.4t64gn18r",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.4t64gn18r",
+            "title": "La ecuación de balance de momento electromagnético y la densidad de fuerza para sólidos",
+            "publicationDate": "2020-04-16",
+            "workType": "dissertation",
+            "authors": [
+              "Oscar Daniel Nuñez Valencia"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.4t64gn18r",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.jm214p19p",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.jm214p19p",
+            "title": "Campos de fuerza para el agua y al dinámica de nucleación de iones en soluciones acuosas",
+            "publicationDate": "2021-10-12",
+            "workType": "dissertation",
+            "authors": [
+              "Raúl Fuentes Azcatl"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.jm214p19p",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31876/revista.v7i19.9548",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31876/revista.v7i19.9548",
+            "title": "Gestión pública para erradicar la pobreza: Las soluciones existen",
+            "publicationDate": "2011-05-27",
+            "workType": "journal-article",
+            "authors": [
+              "Michel Azcueta"
+            ],
+            "source": "Revista Venezolana de Gerencia",
+            "abstract": "Este ensayo tiene como propósito analizar la evolución de la pobreza e inequidad en el mundo, su relación con el modelo de desarrollo impulsado durante la globalización y evaluar las respuestas que los gobiernos han intentado para enfrentarla. Se establece la distinción entre programas de emergencia y programas de desarrollo; se precisan los rasgos fundamentales de experiencias concretas exitosas, y las propuestas para erradicar la pobreza. Se concluye con la recomendación de un conjunto de estrategias para el éxito de las propuestas para erradicar la pobreza.",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.31876/revista.v7i19.9548",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.22490/ecbti.6856",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22490/ecbti.6856",
+            "title": "Diseño de un sistema de acoplamiento por medio de fresadorora CNC para la medición conductividad eléctrica en soluciones acuosas",
+            "publicationDate": "2023-05-31",
+            "workType": "report",
+            "authors": [
+              "Joan Sebastian Bustos Miranda",
+              "Jeison Stiven Martinez Gomez"
+            ],
+            "source": null,
+            "abstract": "Este working Paper presenta las simulaciones del diseño y mecanizado por fresadora CNC de un prototipo de celda potenciomérica para la medición de conductividad eléctrica en soluciones acuosas, con aplicación a la agricultura de precisión. El prototipo integra un sensor de conductividad eléctrica, una termocupla y agitador mecánico. Resaltando puntos claves, como la necesidad de realizar dos perforaciones laterales para la limpieza de la celda, indicaciones del grosor del contenedor que permite un empaque como sello, el diseño curvo de las esquinas y la proyección de mejora con aletas de soporte.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22490/ecbti.6856",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uama.6741.9750",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uama.6741.9750",
+            "title": "Análisis de la densidad de fuerza para la acción de control de un Tornillo-Magnético-Tuerca",
+            "publicationDate": "2023-06-28",
+            "workType": "dissertation",
+            "authors": [
+              "Efraín Raúl Eduardo Romano Abarca"
+            ],
+            "source": null,
+            "abstract": "The Magnetic Lead Screw, has become increasingly important in recent years due to its various industrial and research applications. This master’s thesis focuses on analyzing the force of a Magnetic Lead Screw, with primary reference to the work of PhD Jiabin Wang and colleagues. Initially, the three-dimensional Magnetic Lead Screw model, which has a helical arrangement of permanent magnets, was simplified to an axisymmetric model based on rings of permanent magnets. Magnetostatic analysis of the Magnetic Lead Screw was then performed using the Altair Flux® software, the results was a maximum force of F = 195.75N, with validation of the results obtained from PhD Wang’s work, with tolerable errors of 3% and 7% in the analytical and numerical solutions, respectively. Next, magnetodynamic analysis of the Magnetic Lead Screw was performed to study its transient behavior in cosimulation with Matlab/Simulinkformed using the Altair Flux® software. After obtaining satisfactory results, the Magnetic Lead Screw was coupled with a onedegree- of-freedom mechanical system, and subsequently extended to a two-degree-of-freedom mechanical system, to analyze its performance, stability, and force dev",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uama.6741.9750",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "800776653b5a5f1fa928",
+    "slug": "analisis-de-la-teoria-de-bifurcacion-en-el-modelado-de-redes-neuronales",
+    "title": "Análisis de la teoría de bifurcación en el modelado de redes neuronales de gran escala",
+    "excerpt": "Un estudio matemático explora el uso del límite de campo medio y la ecuación de Fokker-Planck para describir la dinámica de poblaciones de neuronas FitzHugh-Nagumo.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-25T18:37:40.173Z",
+    "tags": [
+      "tecnologia",
+      "biotecnologia",
+      "ciencia",
+      "humanidad"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Marco matemático y modelado de redes",
+        "paragraphs": [
+          "La investigación aborda la complejidad matemática inherente al análisis de grandes redes neuronales mediante el estudio de su límite de campo medio. El modelo se centra específicamente en redes de neuronas de FitzHugh-Nagumo que presentan acoplamiento a través de sinapsis eléctricas y están sujetas a ruido browniano. Los autores establecen la buena formulación de la ecuación de Fokker-Planck no lineal asociada, lo que permite investigar la estructura de bifurcación y la existencia de soluciones de densidad estacionaria para distintos niveles de fuerza de acoplamiento."
+        ]
+      },
+      {
+        "heading": "Análisis de estabilidad y bifurcaciones",
+        "paragraphs": [
+          "Para profundizar en la dinámica del sistema, el estudio emplea la reducción de variedad central y la teoría de bifurcación de dimensión infinita. Este enfoque proporciona un marco riguroso para el análisis de bifurcaciones locales, permitiendo identificar cómo cambian los equilibrios a medida que varían los parámetros del modelo. El análisis revela una estructura dinámica compleja en los diagramas de bifurcación, la cual incluye órbitas periódicas, así como bifurcaciones de codimensión uno y de codimensión dos, además de bifurcaciones secundarias."
+        ]
+      },
+      {
+        "heading": "Aplicabilidad del límite de campo medio",
+        "paragraphs": [
+          "Un objetivo central del trabajo es determinar si la estructura de bifurcación obtenida mediante las ecuaciones de campo medio ofrece una descripción precisa del comportamiento colectivo de la población. El estudio propone un principio de estabilidad linealizada para los equilibrios encontrados. Aunque el enfoque busca validar la representatividad del modelo de campo medio frente a poblaciones de tamaño finito, el análisis se circunscribe a las propiedades dinámicas y estructurales derivadas de la ecuación de Fokker-Planck en el contexto de las neuronas estudiadas."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio demuestra que la teoría de bifurcación aplicada al límite de campo medio permite identificar estructuras dinámicas ricas y complejas en redes de neuronas FitzHugh-Nagumo. No obstante, la validez de este marco depende de la capacidad de las ecuaciones de campo medio para representar fielmente a las poblaciones de tamaño finito, un aspecto que el trabajo aborda mediante el análisis de la estabilidad y las bifurcaciones locales."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bifurcation theory can predict behaviours of large assemblies of neurons",
+        "url": "https://arxiv.org/abs/2612.39891"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

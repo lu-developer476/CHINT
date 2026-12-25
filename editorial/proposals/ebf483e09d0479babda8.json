@@ -1,0 +1,449 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "ebf483e09d0479babda8",
+  "createdAt": "2026-12-25T18:36:48.069Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.39780",
+    "publishedAt": "2026-12-25T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio investiga la capacidad de agentes basados en modelos de lenguaje (LLMs) para inferir propiedades de modelos de secuencias biológicas (ADN y proteínas) analizando exclusivamente sus pesos, sin realizar pasadas hacia adelante ni acceder a internet. Utilizando un entorno sandbox de Python, se evaluaron cinco LLMs (dos de frontera y tres de pesos abiertos). Los resultados muestran que Opus 5.5 puede ordenar checkpoints e identificar tipos de edición con éxito. Además, se observó que la precisión en la identificación de clados aumenta significativamente (del 6-50% al 92-100%) cuando se proporciona una referencia etiquetada por clado. Fable 5.2 también demostró capacidad para recuperar el periodo de secuencia en modelos específicos.",
+    "research_questions": [
+      "¿Pueden los agentes de modelos de lenguaje inferir propiedades de redes neuronales biológicas analizando únicamente sus pesos?",
+      "¿Cómo afecta la disponibilidad de referencias etiquetadas a la precisión de los LLMs para identificar clados en modelos de ADN?",
+      "¿Qué capacidades de recuperación de patrones (como el periodo de secuencia) poseen los LLMs en modelos de secuencias biológicas?"
+    ],
+    "claims_to_verify": [
+      "Opus 5.5 puede ordenar checkpoints correctamente basándose solo en los pesos.",
+      "La precisión en la identificación de clados mejora del 6-50% al 92-100% al incluir una referencia etiquetada por clado.",
+      "Fable 5.2 es capaz de recuperar el periodo de secuencia de modelos entrenados con periodos 5 o 7.",
+      "Los agentes pueden identificar el tipo de edición en los pesos de un modelo."
+    ],
+    "limitations": [
+      "El extracto de la información está incompleto (el texto se corta al final).",
+      "No se detallan las especificaciones técnicas de los cinco LLMs evaluados más allá de su categoría.",
+      "La capacidad de identificación de clados es baja cuando no se dispone de referencias etiquetadas."
+    ],
+    "suggested_angle": "La capacidad de los LLMs para realizar ingeniería inversa de modelos biológicos mediante el análisis de pesos sin ejecución de código.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-25T10:07:26.627Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "Opus 5.5 puede ordenar checkpoints correctamente basándose solo en los pesos.",
+        "searchedAt": "2026-12-25T10:06:41.672Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "error",
+            "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.62659/fa2200319",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.62659/fa2200319",
+            "title": "Ficha 19. ¿Cuándo puede la Policía Judicial ordenar diligencias injerentes en los derechos a la intimidad y al secreto de las comunicaciones?",
+            "publicationDate": "2022",
+            "workType": "book-part",
+            "authors": [
+              "Javier Hernández García"
+            ],
+            "source": "Tratamiento integral del cibercrimen (2022)",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.62659/fa2200319",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.62659/fa2400317",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.62659/fa2400317",
+            "title": "Ficha 17. ¿Cuándo puede la Policía Judicial ordenar diligencias injerentes en los derechos a la intimidad y al secreto de las comunicaciones?",
+            "publicationDate": "2024",
+            "workType": "book-part",
+            "authors": [
+              "Javier Hernández García"
+            ],
+            "source": "Tratamiento integral del cibercrimen (2024)",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.62659/fa2400317",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.gktx6hgnh",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.gktx6hgnh",
+            "title": "¿Cómo pueden los maestros educar basándose en evidencias?",
+            "publicationDate": "2024-07-23",
+            "workType": "posted-content",
+            "authors": [
+              "Diego Martínez",
+              "Arturo Galán"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.gktx6hgnh",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.nsnyda65d",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.nsnyda65d",
+            "title": "¿Cómo se puede saber la apariencia de los dinosaurios si solo tenemos sus huesos?",
+            "publicationDate": "2025-07-17",
+            "workType": "posted-content",
+            "authors": [
+              "Xabier Suberbiola"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.nsnyda65d",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.51302/rcyt.2025.24673",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.51302/rcyt.2025.24673",
+            "title": "El funcionamiento de los coeficientes multiplicadores en el impuesto sobre sucesiones y donaciones",
+            "publicationDate": "2025-07-04",
+            "workType": "journal-article",
+            "authors": [
+              "Fernando Martín Barahona"
+            ],
+            "source": "Revista de Contabilidad y Tributación. CEF",
+            "abstract": "El Tribunal Constitucional ha desestimado el conflicto entre órganos constitucionales que promovió el Gobierno frente al Senado por el acuerdo de la Mesa de la Cámara por el que –en contra del criterio del Ejecutivo– se tomaba en consideración para su tramitación la proposición de Ley por la que se deroga la Ley del impuesto sobre sucesiones y donaciones. El Ejecutivo defendía que el acuerdo de la Mesa del Senado podría suponer una vulneración de los artículos 134.6 de la Constitución y 151 del Reglamento del Senado, en relación con el ejercicio de su facultad de veto presupuestario. Sin embargo, el Constitucional aclara que, cuando la doctrina constitucional ciñe la prerrogativa de veto a los presupuestos «en curso», se refiere a los que «estaban rigiendo al tiempo de presentación de la iniciativa legislativa». La proposición de ley señala que nuestro país soporta una carga tributaria por este impuesto de las más altas de Europa. En concreto, ocuparía la segunda posición por fiscalidad, únicamente siendo superada por Francia (en España puede llegar a tributarse hasta el 34 %, frente al 45 % de Francia). Sin embargo, los autores de la iniciativa se olvidan una vez más de que hay un",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.51302/rcyt.2025.24673",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La precisión en la identificación de clados mejora del 6-50% al 92-100% al incluir una referencia etiquetada por clado.",
+        "searchedAt": "2026-12-25T10:06:45.485Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "error",
+            "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.15332/tg.mae.2018.00399",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15332/tg.mae.2018.00399",
+            "title": "La influencia del periodo de ojo quieto en la precisión de arqueros modalidad novato y experto al disparar a una distancia de 30 metros",
+            "publicationDate": "2018",
+            "workType": "monograph",
+            "authors": [
+              "Diego Alexis González Archila"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15332/tg.mae.2018.00399",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.76437",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.76437",
+            "title": "Identificación y valoración de variables vinculadas al uso de las TIC´s como estrategia de enseñanza-aprendizaje en la Universidad Autónoma de Querétaro, México. Especial referencia al uso del Blended Learning",
+            "publicationDate": "2019-07-24",
+            "workType": "dissertation",
+            "authors": [
+              "Miguel Ángel Escamilla Santana"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.76437",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.37211/tesis.283",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.37211/tesis.283",
+            "title": "El uso del diseño estratégico para generar una mejora dentro de la estrategia de servicio al cliente en redes sociales del juego Audition Latino online de la empresa AXES05",
+            "publicationDate": "2020-02-07",
+            "workType": "dissertation",
+            "authors": [
+              "Grecia Daneri"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.37211/tesis.283",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.22134/trace.65.2014.49",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22134/trace.65.2014.49",
+            "title": "Las redes personales de los desplazados internos por la violencia política en Colombia. Una aproximación al caso del Departamento del Atlántico",
+            "publicationDate": "2016-07-11",
+            "workType": "journal-article",
+            "authors": [
+              "Ignacio Ramos-Vidal",
+              "Daniel Holgado",
+              "Isidro Maya-Jariego"
+            ],
+            "source": "REVISTA TRACE",
+            "abstract": "Forced displacement in Colombia is a phenomenon that has changed the socio-demographic structure of the country and that is related to social inequalities (DANE, 2012). In this paper we address the impact of geographical relocation on the configuration of social support networks of the displaced population. Displaced (n = 30) and non-displaced individuals (n = 32) are compared in the Atlantic Department of the Caribbean region in Colombia. Through cluster analysis two types of personal networks were identified: 1) those with an intermediate level of density and moderately high levels of centralization and 2) personal networks with high levels of density and low levels of centralization. Both categories are distributed similarly among the group of displaced people and the rest of the population. The personal networks of displaced people have a higher proportion of individuals residing outside Barranquilla. There is also less availability of social support in denser personal networks and among the displaced individuals are residing less than five years in Barranquilla.",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.22134/trace.65.2014.49",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.83340",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.83340",
+            "title": "Identificación de biomarcadores urinarios para la mejora del diagnóstico del daño renal agudo inducido por gentamicina",
+            "publicationDate": "2019-07-24",
+            "workType": "dissertation",
+            "authors": [
+              "Yaremi Quirós Luis"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.83340",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Fable 5.2 es capaz de recuperar el periodo de secuencia de modelos entrenados con periodos 5 o 7.",
+        "searchedAt": "2026-12-25T10:06:50.291Z",
+        "resultCount": 6,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 1
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2802620138",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2802620138",
+            "doi": null,
+            "title": "Implementación sobre FPGA de un algoritmo de compresión de imágenes hiperespectrales basado en JPEG2000",
+            "publicationDate": "2018-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Daniel Báscones García"
+            ],
+            "source": "Docta Complutense (Universidad Complutense de Madrid)",
+            "abstract": "Las imágenes hiperespectrales son uno de los métodos de análisis disponibles hoy en día para estudios no intrusivos, a distancia, de cualquier elemento. Capturando cientos de longitudes de onda en cada píxel, la información que proporcionan, además de útil y precisa, es pesada. Una sola imagen puede superar el Giga Byte, por lo que la compresión es más una obligación que una opción. Si queremos reducir en una fracción importante el tamaño, debemos ceñirnos a los algoritmos con pérdida. En los últimos años han ido evolucionando, con las técnicas más prometedoras utilizando híbridos entre algoritmos de compresión para imágenes tradicionales, y técnicas que incorporan una decorrelación espectral en cada píxel mediante reductores dimensionales. En este trabajo de fin de máster se ha partido de esa idea, diseñando un compresor con múltiples reductores dimensionales, utilizando como núcleo de la compresión las ideas del estándar JPEG2000, que han sido ampliadas con numerosas opciones. Los resultados muestran niveles de compresión por encima de los obtenidos anteriormente, con la elección de parámetros jugando un papel fundamental en la calidad de las imágenes comprimidas. A partir de ese",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2802620138",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "crossref:10.36980/10587.10166",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36980/10587.10166",
+            "title": "EL SERVICIO DE TELEFONÍA EN GRAN CANARIA Y TENERIFE DURANTE EL PERIODO DE ENTREGUERRAS: MODELOS DISPARES EN EL CAMINO HACIA LAS REDES INSULARES",
+            "publicationDate": "2020-09-25",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "EL SERVICIO DE TELEFONÍA EN GRAN CANARIA Y TENERIFE DURANTE EL PERIODO DE ENTREGUERRAS: MODELOS DISPARES EN EL CAMINO HACIA LAS REDES INSULARES",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.36980/10587.10166",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18234/secuencia.v0i48.707",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18234/secuencia.v0i48.707",
+            "title": "Peter A. Hargous y la TRC en 1852 o de cómo tratar de recuperar una concesión y fracasar en el intento",
+            "publicationDate": "2000-01-01",
+            "workType": "journal-article",
+            "authors": [
+              "Ana Rosa Suárez Argüello"
+            ],
+            "source": "Secuencia",
+            "abstract": "&lt;p&gt;El artículo presenta a la Tehuantepec Railroad Compan y, empresa estadunidense que quiso construir una via de comunicación interoceánica en el istmo de Tehuantepec; refiere cómo sus propietarios lucharon por conservar la concesión que el Congreso de México había anulado , y revisa Los recursos que se emplearon para hacer ruido , obtener el apoyo del Senado y obligar a la administración de Millard Fillmore a intervenir en su favor&lt;/p&gt;",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18234/secuencia.v0i48.707",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.36980/10166",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36980/10166",
+            "title": "EL SERVICIO DE TELEFONÍA EN GRAN CANARIA Y TENERIFE DURANTE EL PERIODO DE ENTREGUERRAS: MODELOS DISPARES EN EL CAMINO HACIA LAS REDES INSULARES",
+            "publicationDate": "2021-01-23",
+            "workType": "journal",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.36980/10166",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.7238/c.n153.2525",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7238/c.n153.2525",
+            "title": "Ted Chiang: «No es miedo a la IA ‘per se’, sino a lo que el capitalismo es capaz de hacer con estas nuevas tecnologías» (y II)",
+            "publicationDate": "2025-04-04",
+            "workType": "journal-article",
+            "authors": [
+              "Zarina Kulaeva",
+              "Ronald Sáenz Leandro"
+            ],
+            "source": "COMeIN",
+            "abstract": "La visita a Barcelona del afamado escritor estadounidense de ciencia ficción Ted Chiang, en el marco la cuarta edición del Festival 42, gozó de buena cobertura mediática a nivel local, no solo por su carácter de autor consagrado en su género, sino por algunas de las afirmaciones que dio tanto a medios de comunicación como en sus dos participaciones en las mesas del festival. Con esta segunda parte se completa la crónica de su visita, iniciada en un artículo previo.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7238/c.n153.2525",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15178/va.2005.69.1-9",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15178/va.2005.69.1-9",
+            "title": "El español es el único pueblo capaz de autodenigrarse",
+            "publicationDate": "2005-10-15",
+            "workType": "journal-article",
+            "authors": [
+              "José Antonio Martínez Pons"
+            ],
+            "source": "Vivat Academia. Revista de Comunicación",
+            "abstract": "¿Por qué los españoles actuales nos avergonzamos de lo que hicieron los españoles en América y casi, o sin casi, pedimos perdón a los actuales hispanos si, a fin de cuentas, caso de cometerse barbaridades, quienes las cometieron fueron los antepasados de los americanos, no los nuestros que se quedaron en España? La respuesta a esta cuestión se intenta encontrar en este análisis.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15178/va.2005.69.1-9",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "ebf483e09d0479babda8",
+    "slug": "capacidad-de-inferencia-de-agentes-de-lenguaje-sobre-pesos-de-modelos-bi",
+    "title": "Capacidad de inferencia de agentes de lenguaje sobre pesos de modelos biológicos",
+    "excerpt": "Un estudio analiza si los modelos de lenguaje pueden extraer información sobre el entrenamiento de redes neuronales de ADN y proteínas examinando únicamente sus parámetros internos.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-25T18:37:40.172Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Metodología de análisis de pesos en entornos aislados",
+        "paragraphs": [
+          "El estudio investiga si los agentes de lenguaje pueden inferir qué aprendió un modelo de secuencias biológicas, como el origen de los organismos o los motivos reconocidos, analizando directamente sus pesos. Para ello, se empleó un entorno sandbox de Python que restringía estrictamente el acceso a internet y prohibía las pasadas hacia adelante (forward passes). Se evaluaron cinco LLMs, incluyendo modelos de frontera y de pesos abiertos, utilizando una técnica de desorden de pesos que no alteraba la función original del modelo objetivo para probar la capacidad de detección de cambios."
+        ]
+      },
+      {
+        "heading": "Resultados de identificación y ordenamiento",
+        "paragraphs": [
+          "Los experimentos muestran capacidades diferenciadas entre los modelos evaluados. El modelo Opus 5.5 logró ordenar checkpoints correctamente en la totalidad de los 54 intentos y detectó el tipo de edición en 69 de 72 ocasiones basándose solo en los pesos. Por otro lado, Fable 5.2 demostró capacidad para recuperar el periodo de secuencia en diez modelos entrenados con periodos de 5 o 7. Estos hallazgos sugieren que ciertos agentes pueden extraer metadatos estructurales de la configuración de los parámetros sin necesidad de procesar los datos de entrada originales."
+        ]
+      },
+      {
+        "heading": "Limitaciones en la clasificación de clados",
+        "paragraphs": [
+          "A pesar de los éxitos en otras áreas, la identificación precisa de clados presenta desafíos significativos. Al utilizar ocho referencias sin etiquetar, Opus 5.5 y Fable 5.2 localizaron los modelos de ADN del clado objetivo, pero fallaron frecuentemente al nombrar el clado correctamente. La precisión en esta tarea fue baja inicialmente, oscilando entre el 6% y el 50% usando solo bloques de transformadores, aunque se observó que la exactitud ascendía al rango del 92-100% cuando se proporcionaba al menos una referencia etiquetada por clado a los modelos."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El trabajo demuestra que los agentes de lenguaje poseen una capacidad latente para inferir propiedades de modelos biológicos a partir de sus pesos, especialmente en tareas de ordenamiento y detección de periodos. No obstante, la capacidad de clasificación taxonómica es altamente dependiente de la disponibilidad de referencias etiquetadas, evidenciando una limitación en la inferencia autónoma de categorías biológicas complejas."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+        "url": "https://arxiv.org/abs/2612.39780"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
