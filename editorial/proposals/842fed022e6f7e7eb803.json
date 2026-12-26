@@ -1,0 +1,507 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "842fed022e6f7e7eb803",
+  "createdAt": "2026-12-26T17:35:14.924Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-neuro",
+    "name": "arXiv — Neuroscience",
+    "url": "https://arxiv.org/abs/2612.40120",
+    "publishedAt": "2026-12-25T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio investiga la función de las oscilaciones neuronales en la computación de redes recurrentes, específicamente en tareas de memoria de trabajo secuencial. Los autores analizan si estas dinámicas son descubiertas por las redes de forma espontánea durante el entrenamiento en tareas combinatorias complejas, más allá de ser impuestas por priors oscilatorios. Los resultados preliminares sugieren que las dinámicas oscilatorias permiten un mantenimiento de memorandos generalizable y escalable, actuando potencialmente como un código de fase para la memoria secuencial.",
+    "research_questions": [
+      "¿Son las dinámicas oscilatorias descubiertas por las redes recurrentes en ausencia de un prior oscilatorio durante el entrenamiento?",
+      "¿Qué ventajas computacionales ofrecen las oscilaciones frente a las dinámicas no oscilatorias en tareas de memoria de trabajo?",
+      "¿Cómo contribuyen las oscilaciones al mantenimiento generalizable y escalable de memorandos en tareas secuenciales?"
+    ],
+    "claims_to_verify": [
+      "Las redes entrenadas en tareas de memoria de trabajo combinatoria encuentran las dinámicas oscilatorias como una solución preferida.",
+      "Las dinámicas oscilatorias permiten un mantenimiento de memorandos que es tanto generalizable como escalable.",
+      "Las oscilaciones funcionan como un código de fase para la memoria secuencial en redes recurrentes."
+    ],
+    "limitations": [
+      "El texto del abstract está incompleto (se corta al final de la descripción de los principios matemáticos).",
+      "No se detallan los resultados específicos de la comparación con dinámicas no oscilatorias.",
+      "La evidencia se limita a modelos teóricos y análisis de redes, sin mencionar validación biológica in vivo."
+    ],
+    "suggested_angle": "El papel de las oscilaciones neuronales como una solución emergente y eficiente para la computación de memoria secuencial en redes recurrentes.",
+    "confidence": "medium"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-26T17:33:53.926Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "Las redes entrenadas en tareas de memoria de trabajo combinatoria encuentran las dinámicas oscilatorias como una solución preferida.",
+        "searchedAt": "2026-12-26T17:33:38.476Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.31819/9783968691725-009",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31819/9783968691725-009",
+            "title": "CAPÍTULO 7 La memoria cultural en las letras flamencas de autor",
+            "publicationDate": "2022-12-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Cante flamenco y memoria cultural",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31819/9783968691725-009",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31819/9783968691725",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31819/9783968691725",
+            "title": "Cante flamenco y memoria cultural",
+            "publicationDate": "2022-01-19",
+            "workType": "edited-book",
+            "authors": [
+              "Florian Homann"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.31819/9783968691725",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31819/9783968691725-012",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31819/9783968691725-012",
+            "title": "Anexos",
+            "publicationDate": "2022-12-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Cante flamenco y memoria cultural",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31819/9783968691725-012",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31819/9783968691725-toc",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31819/9783968691725-toc",
+            "title": "Índice",
+            "publicationDate": "2022-12-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Cante flamenco y memoria cultural",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31819/9783968691725-toc",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31819/9783968691725-013",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31819/9783968691725-013",
+            "title": "Índices",
+            "publicationDate": "2022-12-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Cante flamenco y memoria cultural",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31819/9783968691725-013",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Las dinámicas oscilatorias permiten un mantenimiento de memorandos que es tanto generalizable como escalable.",
+        "searchedAt": "2026-12-26T17:33:46.121Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.2307/j.ctvc5pcgw.5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvc5pcgw.5",
+            "title": "El diseñador gráfico es como un co-autor en tanto que es intérprete",
+            "publicationDate": "2017-08-14",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Desde el taller",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctvc5pcgw.5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.36576/summa.30320",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36576/summa.30320",
+            "title": "Adversum Paedagogos [... la predicción de un acontecimiento es una inferencia que, a partir de un conjunto de enunciados teóricos y de enunciados empíricos que describen las condiciones que se darán en el momento t, deduce un enunciado que describe el acontecimiento que se producirá en el momento t’ 2] Es decir, la misma explicación, en las ciencia",
+            "publicationDate": "2002-01-01",
+            "workType": "journal-article",
+            "authors": [
+              "Antonio García Madrid"
+            ],
+            "source": "Papeles Salmantinos de Educación",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.36576/summa.30320",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.ktgjny6u6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.ktgjny6u6",
+            "title": "Por qué es preocupante que los niños no jueguen tanto como antes",
+            "publicationDate": "2023-03-29",
+            "workType": "posted-content",
+            "authors": [
+              "Ángeles Rodríguez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.ktgjny6u6",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.rpej4m65c",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.rpej4m65c",
+            "title": "Por qué es importante que haya tanto maestros y enfermeros como ingenieras",
+            "publicationDate": "2023-02-09",
+            "workType": "posted-content",
+            "authors": [
+              "Matilde Rodríguez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.rpej4m65c",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.22456/1983-201x.38435",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22456/1983-201x.38435",
+            "title": "Las redes intelectuales como mecanismos que permiten la constitución de la teoría y crítica literaria",
+            "publicationDate": "2013-05-02",
+            "workType": "journal-article",
+            "authors": [
+              "Amor Hernandez Peñaloza"
+            ],
+            "source": "Anos 90",
+            "abstract": "El artículo reflexiona sobre las redes intelectuales como mecanismos que permiten la constitución de la teoría y crítica literaria, tomando la noción de red en la cual se entrelazan los académicos con un importante medio de circulación de ideas: Los encuentros o reuniones académicas (congresos, jornadas, seminarios, coloquios, etc.), espacios donde se permite conocer nuevos conceptos, informar de nuevos métodos de trabajo, intercambiar experiencias de investigación, estableciendo una red activa de intelectuales que promueve y consolida el conocimiento sobre un tema específico. Se indica que estas redes conectadas con los estudios literarios, forman parte de un sistema de ideas históricamente articuladas, por el “interés que estas lógicas de enlaces poseen en la formación de imaginarios colectivos dentro de la cultura”, como afirma Maíz",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22456/1983-201x.38435",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Las oscilaciones funcionan como un código de fase para la memoria secuencial en redes recurrentes.",
+        "searchedAt": "2026-12-26T17:33:49.093Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1532347182",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1532347182",
+            "doi": "https://doi.org/10.5821/dissertation-2117-93248",
+            "title": "Diseño de un controlador avanzado basado en redes neuronales para la gestión de la mezcla aire-gasolina en un motor alternativo",
+            "publicationDate": "2000-03-17",
+            "workType": "dissertation",
+            "authors": [
+              "Javier Nevot Cercós"
+            ],
+            "source": "UPCommons institutional repository (Universitat Politècnica de Catalunya)",
+            "abstract": "En la presente tesis se desarrolla un sistema de control de la mezcla de aire y gasolina en un motor alternativo de cuatro tiempos, basado en redes neuronales. Para que el catalizador logre un grado de depuración aceptable con todos los gases contaminantes simultáneamente, debe mantenerse la proporción de aire y combustible, dentro de una banda muy estrecha. En estado estacionario, este objetivo se cumple sin demasiados problemas, pero el funcionamiento habitual de un vehículo es en régimen muy transitorio, donde los sistemas convencionales no logran evitar desviaciones importantes del punto de consigna. Estos se basan además en una gran cantidad de tablas estáticas, que deben calibrarse de forma experimental, lo cual es bastante costoso tanto en tiempo como en dinero. Para evitar estos problemas se ha diseñado un modelo matemático de un motor, que comprende todo el proceso de formación de la mezcla, sensores, la generación del par motor y la dinámica del vehículo. La realización final se ha realizado en el lenguaje de simulación MatLab/Simulink®. Los datos requeridos son fácilmente obtenibles bien por metrología, bien de forma experimental. Se ha validado con un motor SEAT de 1,6 ",
+            "citedByCount": 12,
+            "url": "https://doi.org/10.5821/dissertation-2117-93248",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7219440701",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7219440701",
+            "doi": null,
+            "title": "Desarrollo de un modelo predictivo basado en machine learning para la detección temprana de fallas en bombas electrosumergibles en un campo petrolero de Ecuador : desarrollo de un modelo predictivo basado en machine learning utilizando el lenguaje de programación python para la detección temprana de fallas en bombas electrosumergibles en un campo p",
+            "publicationDate": "2026-05-18",
+            "workType": "dissertation",
+            "authors": [
+              "Alex Fabian Espinosa Gallardo"
+            ],
+            "source": "Repositorio Digital (Escuela Politécnica Nacional)",
+            "abstract": "En este trabajo se diseñó e implementó un sistema predictivo basado en aprendizaje supervisado para la detección temprana de fallas en Bombas Electrosumergibles (BES), empleando datos reales provenientes de sistemas SCADA de campos petroleros en Ecuador. La solución combina un preprocesamiento robusto, técnicas de ingeniería de características y modelos de machine learning para reconocer patrones de deterioro asociados a etapas previas a la falla (near‑failure). La metodología desarrollada se organizó en dos etapas principales: entrenamiento y operación. En la fase de entrenamiento se utilizaron datos históricos de variables de operación y registros de fallas confirmadas para construir un dataset supervisado. Para ello se aplicaron ventanas temporales near‑failure, estadísticas robustas y características derivadas como promedios móviles, desviaciones estándar y pendientes. El modelo seleccionado Random Forest fue evaluado mediante métricas como ROC‑AUC, PR‑AUC, Precision, Recall y F1‑score, mostrando un desempeño sólido aún bajo un marcado desbalance entre clases. En la fase operativa, el modelo entrenado se empleó para generar probabilidades de falla de 2 pozos en producción. A es",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7219440701",
+            "primaryField": "Energy"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4303969166",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4303969166",
+            "doi": "https://doi.org/10.20868/upm.thesis.1070",
+            "title": "Redes de neuronas recurrentes para el reconocimiento de patrones temporales",
+            "publicationDate": "1992-02-01",
+            "workType": "dissertation",
+            "authors": [
+              "Francisco Javier Segovia Pérez"
+            ],
+            "source": null,
+            "abstract": "The main purpose of this thesis is the study of the recuirent neural networks applied to temporal pattem recognition. Through a review of the knowledge existing on recurrent nets, basic conclusions on their capacity and limitations will be obteined. In order to improve this capacity, a series of theoretical studies wiU be carried out which will provide basic knowledge on the behaviour of recurrent nets which has not been available until now. This knowledge, and the introduction of new ideas on archuectural design, will créate a theoretical and practical basis for the recurrent networks design which solve problems in the temporal domain which could not be solved until now.",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.20868/upm.thesis.1070",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7139330953",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7139330953",
+            "doi": null,
+            "title": "La construcción del caso en el trabajo en red. Teoría y práctica",
+            "publicationDate": "2012-11-01",
+            "workType": "book",
+            "authors": [
+              "José Ramón Ubieto Pardo"
+            ],
+            "source": "O2 - Repositori Institucional (Universitat Oberta de Catalunya)",
+            "abstract": "Los casos no existen per se, existen los expedientes que recogen las informaciones sobre el sujeto y su familia, la cronología de las actuaciones, pero eso no basta para captar la lógica del caso. Necesitamos construir el caso a partir de un saber que ponga el foco en esa lógica, partiendo de la formulación de hipótesis interpretativas de los fenómenos observados y de las posiciones subjetivas, las de los diversos miembros de la familia y las nuestras mismas, como profesionales que interactuamos con ellos. Para encontrar ese hilo conductor hay que aceptar que cada caso es único, singular, a pesar de todos los rasgos comunes que pueda tener con otros. El método de la construcción del caso, que hemos puesto a prueba en los casos presentados propone una serie de casos como forma evaluativa del trabajo en red, proceso más acorde con la naturaleza de nuestra tarea ya que parte del propio sujeto como el primero que construye su caso como una defensa frente a ese real que le desborda (violencia, ruptura, fracaso, exclusión). Esa construcción original, que tomamos como su invención, es nuestro punto de partida, no para asumirla acríticamente, sino para confrontar a ese sujeto con sus dicho",
+            "citedByCount": 43,
+            "url": "https://openalex.org/W7139330953",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7166272311",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7166272311",
+            "doi": null,
+            "title": "Inteligencia Artificial en el Diseño de las Estructuras",
+            "publicationDate": "2026-06-01",
+            "workType": "dissertation",
+            "authors": [
+              "Krystof James Stepanek"
+            ],
+            "source": "Archivo Digital UPM (Universidad Politécnica de Madrid)",
+            "abstract": "Este Trabajo de Fin de Grado investiga cómo la Inteligencia Artificial puede transformar el diseño arquitectónico, resolviendo la tradicional separación entre la forma del edificio y su estructura. El proyecto desarrolla un sistema que interpreta planos arquitectónicos para sugerir automáticamente la ubicación óptima de pilares en forjados de hormigón. A diferencia de las herramientas actuales, que solo optimizan soluciones ya definidas, esta propuesta busca generar hipótesis estructurales iniciales de forma autónoma, ahorrando tiempo al proyectista. Para ello, se entrena una red neuronal con ejemplos de planos y estructuras reales, enseñándole a reconocer patrones como la relación entre muros y huecos. Los resultados confirman que la IA es capaz de comprender conceptos estructurales básicos y proponer distribuciones coherentes. Sin embargo, debido a la complejidad del cálculo exacto, las propuestas aún requieren revisión humana para garantizar la precisión técnica y el cumplimiento normativo. En conclusión, la IA no reemplaza al estructurista, sino que se consolida como una herramienta de apoyo invaluable en la fase conceptual, agilizando el proceso de diseño y fomentando una cola",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7166272311",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "crossref:10.55813/gaea/ccri/v6/n2/1232",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.55813/gaea/ccri/v6/n2/1232",
+            "title": "Algoritmo de predicción con Redes Neuronales Recurrentes LSTM para crisis epiléptica basado en un brazalete inteligente",
+            "publicationDate": "2025-12-31",
+            "workType": "journal-article",
+            "authors": [
+              "Nancy Zulay Anguaya-Otavalo",
+              "Lorena Molina-Valdiviezo"
+            ],
+            "source": "Código Científico Revista de Investigación",
+            "abstract": "Debido a la naturaleza impredecible de estas crisis neurológicas, si se detectan tardíamente las crisis epilépticas en ambientes no controlados, supone un peligro significativo para la integridad física de los pacientes. Los sistemas de monitoreo ambulatorio actuales, a pesar de los progresos realizados, no poseen la precisión requerida para diferenciar patrones complejos electroencefalográficos en tiempo real. Este análisis buscó determinar si una Red Neuronal Recurrente (RNN) de arquitectura Long Short-Term Memory (LSTM) tenía la capacidad de anticipar crisis epilépticas basándose en señales electroencefalográficas (EEG), con el propósito de respaldar sistemas de vigilancia ambulatoria y alerta temprana. La metodología empleada fue un enfoque de aprendizaje profundo aplicado a series temporales, a partir de un conjunto de datos públicos disponibles en la plataforma Kaggle para identificar crisis epilépticas. Se entrenó y validó un modelo de clasificación binaria usando 11,500 segmentos de señales EEG procesados. El preprocesamiento abarcó la división de las señales y la disposición de los datos en secuencias temporales que fueran apropiadas para la arquitectura de la red neuronal",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.55813/gaea/ccri/v6/n2/1232",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.3145/epi.2013.ene.06",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3145/epi.2013.ene.06",
+            "title": "Indicaciones recurrentes en las normativas para el uso periodístico de las redes sociales",
+            "publicationDate": "2013-01-01",
+            "workType": "journal-article",
+            "authors": [
+              "Susana Herrera-Damas"
+            ],
+            "source": "El Profesional de la Informacion",
+            "abstract": "",
+            "citedByCount": 5,
+            "url": "https://doi.org/10.3145/epi.2013.ene.06",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.47380/upnmx.libripo000100",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.47380/upnmx.libripo000100",
+            "title": "La Documentación narrativa en la memoria pedagógica : las redes de docentes como sujetos de saber y de política",
+            "publicationDate": "2021",
+            "workType": "book",
+            "authors": [
+              "Roberto Isidro Pulido Ochoa"
+            ],
+            "source": null,
+            "abstract": "La participación colectiva de un grupo de maestros en relación a las reformas educativas de cada sexenio da lugar al desarrollo de propuestas pedagógicas alternativas, y por medio de talleres se inició la construcción de distintos proyectos, haciendo visible la problemática que enfrentan maestros y alumnos. Las dificultades encontradas en los talleres ayudaron a definir el rumbo del proyecto y la posición político-pedagógica adecuada para enfrentarla. Se recuperan elementos teóricos de la investigación acción participativa y la epistemología del sur, teniendo como eje la crítica a las políticas educativas impuestas por los organismos internacionales y la exclusión de las propuestas pedagógicas construidas desde los docentes organizados en colectivos y redes autónomas. La participación de los maestros permitió la identidad de un programa de formación docente que se planteaba la transformación educativa. Se aborda la participación activa de los docentes de México en la construcción de dos redes internacionales con el propósito de abonar hacia el fortalecimiento de un movimiento pedagógico internacional. Es poner a los maestros como protagonistas. promoviendo la documentación narrativ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.47380/upnmx.libripo000100",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvdmx0cp.6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvdmx0cp.6",
+            "title": "La ley de los pares en la cibercultura",
+            "publicationDate": "2017-10-10",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La Internet y la calle",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctvdmx0cp.6",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.13286080.11",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.13286080.11",
+            "title": "La Inteligencia Emocional y la Autoestima como herramientas esenciales para un uso adaptativo de las Redes Sociales.",
+            "publicationDate": "2024-02-26",
+            "workType": "book-chapter",
+            "authors": [
+              "Rubén Hernández Ruiz"
+            ],
+            "source": "Propuestas de investigación educativa.",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.13286080.11",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "842fed022e6f7e7eb803",
+    "slug": "analisis-de-la-emergencia-de-oscilaciones-en-redes-recurrentes-para-la-m",
+    "title": "Análisis de la emergencia de oscilaciones en redes recurrentes para la memoria secuencial",
+    "excerpt": "Un estudio teórico investiga si las oscilaciones neuronales surgen de forma espontánea en redes recurrentes para optimizar la memoria de trabajo combinatoria.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-26T17:35:56.154Z",
+    "tags": [
+      "tecnologia",
+      "biotecnologia",
+      "ciencia",
+      "humanidad"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "El problema de la función de las oscilaciones",
+        "paragraphs": [
+          "Las oscilaciones son un componente ubicuo en la actividad neural, manifestándose tanto en estado de reposo como durante tareas cognitivas sin estructuras periódicas evidentes. Aunque los mecanismos biofísicos que las generan están documentados, su propósito funcional en la computación neuronal sigue siendo objeto de debate. El estudio aborda si estas dinámicas ofrecen ventajas específicas frente a modelos no oscilatorios, cuestionando si su presencia es una necesidad computacional o una consecuencia de condiciones iniciales impuestas."
+        ]
+      },
+      {
+        "heading": "Modelado de memoria de trabajo secuencial",
+        "paragraphs": [
+          "A través de un enfoque de modelado top-down, la investigación examina redes recurrentes entrenadas en tareas complejas de memoria de trabajo combinatoria. El objetivo es determinar si las redes descubren dinámicas oscilatorias de manera autónoma en ausencia de un 'prior' oscilatorio. Los autores proponen que, en el dominio de la memoria secuencial, estas oscilaciones permiten un mantenimiento de memorandos que es tanto generalizable como escalable, actuando potencialmente como un código de fase para la información."
+        ]
+      },
+      {
+        "heading": "Hallazgos sobre la preferencia de soluciones dinámicas",
+        "paragraphs": [
+          "Los resultados preliminares indican que las redes entrenadas en tareas de memoria de trabajo tienden a adoptar dinámicas oscilatorias como su solución preferida. El trabajo busca elucidar los principios matemáticos que sustentan este fenómeno, sugiriendo que la estructura oscilatoria facilita la gestión de secuencias. No obstante, el extracto se limita a establecer la existencia de esta preferencia y la capacidad de escalabilidad, sin detallar aún la totalidad de los principios matemáticos que rigen dicha transición."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio sugiere que las oscilaciones no son solo un subproducto biológico, sino una solución emergente y eficiente para la memoria secuencial en redes recurrentes. Sin embargo, la investigación se centra en la capacidad de estas redes para encontrar dichas dinámicas de forma espontánea, dejando abierta la necesidad de profundizar en los principios matemáticos exactos que validan su superioridad sobre modelos no oscilatorios."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Emergent oscillations as a phase code for sequential memory in recurrent networks",
+        "url": "https://arxiv.org/abs/2612.40120"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
