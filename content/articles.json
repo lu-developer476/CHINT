@@ -8045,7 +8045,76 @@
         "editorialScore": 100,
         "approvalMethod": "manual_workflow_dispatch"
       }
+    },
+    {
+      "id": "0058352346aaa50a10a1",
+      "slug": "analisis-del-diseno-y-evaluacion-de-modelos-de-lenguaje-medicos-de-escal",
+      "title": "Análisis del diseño y evaluación de modelos de lenguaje médicos de escala nano",
+      "excerpt": "Un estudio propone un flujo de trabajo para la creación de modelos de lenguaje de menos de 100 millones de parámetros optimizados para tareas de respuesta médica.",
+      "category": "inteligencia-artificial",
+      "status": "published",
+      "editorialScore": 100,
+      "publishedAt": "2026-12-26T23:09:09.538Z",
+      "tags": [
+        "inteligencia-artificial",
+        "ciencia"
+      ],
+      "readingMinutes": 2,
+      "sections": [
+        {
+          "heading": "Metodología de diseño y generación de datos",
+          "paragraphs": [
+            "La investigación establece un flujo de trabajo reproducible centrado en la creación de modelos de lenguaje con menos de 100 millones de parámetros. El proceso integra la generación de datos sintéticos, el ajuste de hiperparámetros arquitectónicos y un sistema de evaluación de tres niveles. Para la formación, se utilizó un conjunto de datos sintéticos de aproximadamente 318,000 muestras, las cuales fueron generadas empleando el modelo Qwen3-14B en calidad de modelo instructor para este propósito específico."
+          ]
+        },
+        {
+          "heading": "Resultados de rendimiento y comparativa",
+          "paragraphs": [
+            "El modelo resultante, con una arquitectura de 51.5 millones de parámetros, fue evaluado frente a un conjunto de datos estándar utilizando ChatGPT-5. Los resultados indican una tasa de respuestas correctas del 38%, cifra que supera el 13% obtenido por BioGPT, un modelo de 347 millones de parámetros. Además, el estudio reporta que la fluidez en inglés y la corrección gramatical del modelo propuesto se mantuvieron consistentemente por encima del 90% en todos los niveles de capacidad evaluados."
+          ]
+        },
+        {
+          "heading": "Implementación en entornos de bajos recursos",
+          "paragraphs": [
+            "Con el objetivo de demostrar la utilidad práctica para la inferencia local en dispositivos con recursos limitados, los autores realizaron un despliegue del modelo en un robot humanoide ROBOTIS OP3. Esta implementación permitió ejecutar tareas de preguntas y respuestas médicas directamente en el dispositivo. El enfoque busca validar si la reducción de la escala del modelo permite mantener la funcionalidad necesaria para aplicaciones robóticas sin depender de infraestructuras de computación masivas."
+          ]
+        },
+        {
+          "heading": "Conclusión",
+          "paragraphs": [
+            "El estudio demuestra que un modelo pequeño y especializado puede superar en precisión a modelos de mayor escala en el dominio médico. No obstante, los hallazgos se basan en un flujo de trabajo que depende de datos sintéticos y una evaluación específica, lo que define el alcance de su efectividad en tareas de respuesta médica local."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Design and Analysis of Nano Medical Foundation Models",
+          "url": "https://arxiv.org/abs/2612.39824"
+        }
+      ],
+      "editorialChecks": {
+        "criticalFailure": false,
+        "automatedScreening": {
+          "sourceEnabled": true,
+          "recentWithinThirtyDays": true,
+          "noFuturePublicationDate": true,
+          "sourceMode": "primary_source_explainer",
+          "primarySourceOnly": true,
+          "bibliographicProviders": [
+            "OpenAlex",
+            "Crossref",
+            "Europe PMC"
+          ],
+          "independentEvidenceProviders": []
+        }
+      },
+      "editorialApproval": {
+        "approvedBy": "lu-developer476",
+        "approvedAt": "2026-12-26T23:09:09.538Z",
+        "editorialScore": 100,
+        "approvalMethod": "manual_workflow_dispatch"
+      }
     }
   ],
-  "updatedAt": "2026-12-26T17:38:53.864Z"
+  "updatedAt": "2026-12-26T23:09:09.538Z"
 }
