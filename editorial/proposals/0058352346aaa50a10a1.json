@@ -1,0 +1,513 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "0058352346aaa50a10a1",
+  "createdAt": "2026-12-26T21:37:32.485Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.39824",
+    "publishedAt": "2026-12-25T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio propone un flujo de trabajo reproducible para diseñar modelos de lenguaje (LM) de menos de 100 millones de parámetros desde cero, optimizados para preguntas y respuestas médicas. Utilizando un conjunto de datos sintéticos de 318,000 muestras generadas por Qwen3-14B, los autores desarrollaron una arquitectura de 51.5 millones de parámetros. Los resultados muestran que este modelo pequeño superó al BioGPT (347M parámetros) con un 38% de precisión frente al 13% de este último. El modelo demostró una fluidez gramatical superior al 90% y fue desplegado con éxito en un robot humanoide ROBOTIS OP3 para inferencia local en entornos de bajos recursos.",
+    "research_questions": [
+      "¿Es posible que un modelo de lenguaje pequeño (sub-100M parámetros) supere a modelos de dominio específicos más grandes en tareas de QA médico?",
+      "¿Cómo afecta el uso de datos sintéticos generados por modelos de gran escala al rendimiento de modelos de lenguaje pequeños?",
+      "¿Qué metodología de evaluación de tres niveles es efectiva para medir la memorización y la generalización en modelos médicos compactos?"
+    ],
+    "claims_to_verify": [
+      "El modelo de 51.5M de parámetros supera al BioGPT de 347M en precisión de respuestas médicas.",
+      "La fluidez y corrección gramatical del modelo superan el 90% en todas las capacidades evaluadas.",
+      "El modelo es capaz de realizar inferencia local efectiva en hardware de baja capacidad como el robot ROBOTIS OP3.",
+      "El uso de Qwen3-14B como modelo profesor permite generar un dataset sintético de 318,000 muestras de alta calidad para entrenamiento."
+    ],
+    "limitations": [
+      "El estudio utiliza ChatGPT-5 como herramienta de evaluación, lo que podría introducir sesgos de evaluación.",
+      "La precisión del 38% en el dataset de referencia (gold-standard) sigue siendo relativamente baja.",
+      "El rendimiento se basa en un dataset sintético, lo que podría limitar la generalización a datos médicos reales no estructurados.",
+      "No se detallan los costos computacionales específicos del proceso de generación de datos sintéticos."
+    ],
+    "suggested_angle": "La eficiencia de los modelos de lenguaje ultra-pequeños y especializados frente a los modelos de dominio más grandes en aplicaciones médicas de hardware limitado.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-26T01:02:54.284Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "El modelo de 51.5M de parámetros supera al BioGPT de 347M en precisión de respuestas médicas.",
+        "searchedAt": "2026-12-26T01:02:36.657Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.11144/javeriana.upsy14-3.prpd",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.11144/javeriana.upsy14-3.prpd",
+            "title": "Precisión en la recuperación de parámetros, con datos ordinales, en el Análisis de Estructura de Covarianza y el Modelo de Rutas mediante Mínimos Cuadrados Parciales",
+            "publicationDate": "2015-11-29",
+            "workType": "journal-article",
+            "authors": [
+              "Edgardo Daniel Miranda Zapata",
+              "Miguel Ángel Ruiz Díaz"
+            ],
+            "source": "Universitas Psychologica",
+            "abstract": "Se compara la precisión en la recuperación de parámetros del Análisis de Estructura de Covarianza (ACOV) y el Modelo de Rutas mediante Mínimos Cuadrados Parciales (PLS-PM), en un modelo simple con variables manifiestas simuladas con escala ordinal de 5 puntos. Se utiliza un diseño experimental, manipulando el método de estimación, tamaño muestral, nivel de asimetría y tipo de especificación del modelo. Se valora la media de las diferencias absolutas para el modelo estructural. ACOV presenta estimaciones más precisas que PLS-PM en distintas condiciones experimentales. Cuando se utiliza un tamaño muestral pequeño ambas técnicas son igualmente precisas. Se sugiere utilizar ACOV frente a PLS-PM. Se desaconseja fundamentar la elección de PLS-PM frente a ACOV en la utilización de una muestra pequeña.",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.11144/javeriana.upsy14-3.prpd",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35537/10915/110794",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/110794",
+            "title": "Modelo de predicción de riesgo en recursos hídricos para agricultura de precisión",
+            "publicationDate": "2020-12-14",
+            "workType": "dissertation",
+            "authors": [
+              "Ernesto Esteban Ledesma"
+            ],
+            "source": null,
+            "abstract": "En los últimos años la agricultura de precisión a tomado mucha relevancia en la búsqueda de optimizar recursos y obtener mejores resultados, dia a dia se trabaja sobre nuevas tecnologías que permitan llegar al productor para obtener dichas mejoras. En los cultivos que requieren una alta demanda de agua, como es el de arroz, se aplican diferentes técnicas de riego para lograr bajar la demanda hídrica y seguir obteniendo altos rindes. No obstante, se siguen presentando dificultades para realizar un monitoreo óptimo y en tiempo real. El presente trabajo se desarrolla en el IDTILAB de la Facultad de Ciencia y Tecnología de UADER (Concepción del Uruguay, Entre Ríos), en conjunto con la seccional de INTA (Instituto Nacional de Tecnología Agropecuaria, Concepción del Uruguay), y presenta un modelo de comportamiento y prototipo innovador para monitorear cultivos de precisión en tiempo real. Fundado en lo más reciente de la minería de datos temporal, emplea una extensión de los conocidos Sistemas Armónicos (HS por sus siglas en inglés) (Lopez de Luise D. 2013) denominada Sistemas Armónicos difusos (Fuzzy Harmonic System, FHS) (Lopez de Luise D. 2013a , 2013b) (Bel W. 2018) que constituye un",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/110794",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.22463/0122820x.5912",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22463/0122820x.5912",
+            "title": "Modelo de agricultura regenerativa en el cultivo de algodoneros en el Departamento del Cesar",
+            "publicationDate": "2026-05-01",
+            "workType": "journal-article",
+            "authors": [
+              "Orlando Rubiano Lara",
+              "Luis Carlos Diaz-Mueguez",
+              "Melissa Martinez-Maestre"
+            ],
+            "source": "Respuestas",
+            "abstract": "La agricultura regenerativa se presenta como una alternativa sostenible para el cultivo de algodoneros en el Departamento del Cesar, Colombia, una región con alta dependencia de este cultivo, pero afectada por la degradación de suelos, el uso intensivo de agroquímicos y los impactos del cambio climático. Este modelo busca restaurar los ecosistemas agrícolas, mejorar la salud del suelo y aumentar la resiliencia de los sistemas productivos. En el contexto del Cesar, la implementación de prácticas regenerativas incluye la rotación de cultivos, el uso de cultivos de cobertura, la reducción de labranza y la integración de abonos orgánicos. Estas técnicas no solo mejoran la estructura y fertilidad del suelo, sino que también promueven la biodiversidad y reducen la erosión. Estudios recientes en la región han demostrado que la agricultura regenerativa puede incrementar la capacidad de retención de agua en los suelos, lo que es crucial en zonas con períodos secos prolongados. Además, la reducción en el uso de fertilizantes sintéticos y pesticidas disminuye los costos de producción y minimiza el impacto ambiental. Los agricultores que han adoptado este modelo reportan un aumento en la produ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22463/0122820x.5912",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18845/tm.v31i5.4084",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18845/tm.v31i5.4084",
+            "title": "Determinación de los parámetros de un modelo constitutivo hipoplástico en arcilla para su utilización en el modelo de elemento finito Tochnog/ a partir de pruebas de laboratorio",
+            "publicationDate": "2019-02-22",
+            "workType": "journal-article",
+            "authors": [
+              "Sofía Hernández-Villegas"
+            ],
+            "source": "Revista Tecnología en Marcha",
+            "abstract": "Un modelo constitutivo intenta modelar el comportamiento del suelo, en la actualidad existe gran variedad de estos, uno de los modelos más conocidos es el de Mohr-Coulomb, sin embargo este no toma en cuenta el comportamiento no lineal del suelo, un modelo hipoplástico si lo considera, lo cual es de gran importancia en la práctica actual de la ingeniería. La hipoplasticidad fue desarrollada inicialmente para materiales granulares, sin embargo dado las ventajas de usar un modelo este tipo, Masín [2] propuso un modelo para arcillas, las cuales en ocasiones son utilizadas para diques y presas, que son de gran importancia y un modelo de este tipo permite un acercamiento mayor a la realidad al conocer el comportamiento no lineal e histerético de estas. La siguiente investigación tiene como objetivo explicar el procedimiento para la determinación de los parámetros necesarios para desarrollar un modelo hipoplástico de acuerdo con lo planteado por Masín [2] utilizando la arcilla caolinita, por medio de ensayos de laboratorio como lo son el ensayo de corte directo, consolidación y índices básicos. Con los resultados obtenidos se observa que los parámetros a utilizar se determinan fácilmente ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18845/tm.v31i5.4084",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.3715986.8",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.3715986.8",
+            "title": "Parámetros de calidad estudiados en productos de la impregnación al vacío",
+            "publicationDate": "2023-05-16",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Aplicaciones de la impregnación al vacio en alimentos",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.3715986.8",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La fluidez y corrección gramatical del modelo superan el 90% en todas las capacidades evaluadas.",
+        "searchedAt": "2026-12-26T01:02:40.635Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2557263557",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2557263557",
+            "doi": null,
+            "title": "Impacto del bilingüismo en las aulas de Castilla y León : del aula ordinaria a la bilingüe",
+            "publicationDate": "2016-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Irene García Cristóbal"
+            ],
+            "source": "University of Valladolid Documentary Repository (University of Valladolid)",
+            "abstract": "Los programas bilingües se han implantado con éxito en los últimos años en España y más específicamente en la comunidad de Castilla y León. Esta investigación estudia en profundidad dos programas bilingües existentes en un centro de Educación Secundaria Obligatoria y los compara con el programa ordinario existente en el mismo centro a través de la obtención y análisis de datos pertenecientes a un grupo de participantes de 3º de la ESO. Una vez analizados los datos, se puede confirmar que para los participantes en esta investigación, los programas bilingües tienen un efecto académico positivo, ya que su nivel competencial es mejor que los del programa ordinario. Aun así se tienen en cuenta diferentes factores que intervienen directamente en el proceso de enseñanza/aprendizaje de la lengua extranjera (LE) y que pueden tener efectos tanto positivos como negativos dentro del aula de LE. Palabras clave: programas bilingües, enseñanza/aprendizaje, análisis de datos, lengua extranjera. Bilingual educational projects have been introduced successfully during the past years in Spain and more specifically, in Castilla y León. This empirical research investigates in depth the bilingual program",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2557263557",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7197877351",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7197877351",
+            "doi": null,
+            "title": "Aproximación contrastiva a las capacidades de adolescentes y adultos en el aprendizaje de una lengua extranjera como segunda lengua",
+            "publicationDate": "2023-01-01",
+            "workType": "article",
+            "authors": [
+              "Juan Antonio Martínez López",
+              "Mariano Reyes Tejedor"
+            ],
+            "source": "RIO (Universidad Pablo de Olavide)",
+            "abstract": "No son pocos los estudios, tanto de carácter teórico como descriptivo, que han puesto de relieve la importancia del factor edad como elemento decisivo en el proceso de aprendizaje de una segunda lengua. Y ello es debido a que, desde el nacimiento hasta la edad adulta, el sistema neurobiológico de los individuos se ve sometido a diferentes procesos que afectan al aparato fonador, a la maduración de la memoria, al componente cognitivo, a la capacidad de asociar formas lingüísticas a contenidos conceptuales, etc. Por todo ello, para la preparación del material didáctico debe tenerse en cuenta las características de los aprendices a los que va dirigido dicho material. El presente trabajo tiene como objetivo contrastar los resultados del proceso de aprendizaje del español como L2 de dos grupos: el primero formado por niños de entre 15 y 16 años; el segundo, por adultos de entre 19 y 26 años de edad. Con ello se pretende cuantificar las ventajas y los inconvenientes en el marco de las habilidades y subhabilidades de cada rango de edad.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7197877351",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2589689691",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2589689691",
+            "doi": "https://doi.org/10.82992/intellectum/handle.10818.5971",
+            "title": "Las TIC para mejorar la lectura y el vocabulario en inglés en el Colegio República de México I.E.D",
+            "publicationDate": "2017-02-17",
+            "workType": "dissertation",
+            "authors": [
+              "Gloria Esperanza Ortega Melo"
+            ],
+            "source": "Intellectum (Universidad de La Sabana)",
+            "abstract": "El presente proyecto de investigación estuvo relacionado con la implementación de las TIC, para mejorar los desempeños de lectura y el aprendizaje de vocabulario en inglés, de los estudiantes de grado quinto de primaria del Colegio República de México I.E.D, cuya problemática se centró en los bajos rendimientos de los estudiantes en la asignatura, la propuesta del bilingüismo en Colombia y la poca innovación de las estrategias pedagógicas en el proceso de enseñanza-aprendizaje del idioma extranjero. Para dar solución a esta problemática se propuso el diseño e implementación de un ambiente de aprendizaje mediado por TIC. El estudio se basó en el paradigma cualitativo y el diseño de investigación-acción. La muestra de población fue de siete estudiantes de grado quinto. Para recolectar información sobre cómo una intervención pedagógica mediada por TIC, contribuye al mejoramiento en la lectura y el aprendizaje de vocabulario en inglés, se emplearon técnicas e instrumentos como: observaciones, prueba diagnóstica y final, encuestas y entrevistas.",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.82992/intellectum/handle.10818.5971",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7222780997",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7222780997",
+            "doi": null,
+            "title": "Estudio de fenómenos de adulación en grandes modelos del lenguaje",
+            "publicationDate": "2026-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Oier Alduncin Azcárate"
+            ],
+            "source": "Academica-e (Universidad Pública de Navarra)",
+            "abstract": "Este Trabajo de Fin de Máster presenta una evaluación del fenómeno de adulación artificial o sycophancy en Large Language Models (LLMs). Mediante el diseño de un dataset basado en dilemas morales ambiguos, se analiza cómo los sesgos cognitivos combinados en prompts y las intervenciones estructurales en los pesos de los modelos afectan a la neutralidad de las respuestas. La experimentación automatizada bajo el paradigma LLM-as-a-Judge sobre un espectro de 26 modelos demuestra que la combinación de estos sesgos genera presiones mayores en las respuestas. Asimismo, los resultados constatan que el proceso de abliteración debilita la capacidad asertiva del modelo, elevando su comportamiento adulador en comparación con las versiones oficiales. El estudio aporta métricas y propone estrategias de mitigación orientadas a optimizar el alineamiento futuro de las arquitecturas de inteligencia artificial.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7222780997",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2738232698",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2738232698",
+            "doi": null,
+            "title": "Propuesta metodológica para el aprendizaje de inglés en la Universidad Tecnológica Equinoccial (Ecuador) con el uso de las TIC",
+            "publicationDate": "2017-07-20",
+            "workType": "dissertation",
+            "authors": [
+              "Nelson Esteban Salgado Reyes"
+            ],
+            "source": "Institutional Repository University of Extremadura (University of Extremadura)",
+            "abstract": "El estudio presenta una propuesta metodológica para el aprendizaje de inglés como idioma extranjero en la Universidad Tecnológica Equinoccial (UTE), haciendo uso de las tecnologías de la información y fundamentada en un análisis previo desde el punto de vista pedagógico y tecnológico. El diagnóstico interno evaluó el uso actual de las plataformas virtuales utilizadas en la UTE y profundizó con una investigación diagnóstica de campo, con entrevistas a profesores y estudiantes, realizada a un total de 3072 estudiantes y 27 docentes. Con los resultados, se ha realizado una propuesta metodológica que presenta las herramientas a utilizarse, los componentes, evaluación, una estructura de clases y prácticas que se deberán aplicar para mejorar el aprendizaje del inglés. La metodología da énfasis a las 4 destrezas reading, writing, listening y speaking mediantes actividades a realizar en las plataformas virtuales moodle - cambridge.",
+            "citedByCount": 25,
+            "url": "https://openalex.org/W2738232698",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv31zqcj7.9",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv31zqcj7.9",
+            "title": "LA PRETENSIÓN DE CORRECCIÓN DEL DERECHO EN LA TEORÍA DE ROBERT ALEXY",
+            "publicationDate": "2013-08-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El modelo de los principios del derecho",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv31zqcj7.9",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv31zqcj7.10",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv31zqcj7.10",
+            "title": "CORRECCIÓN Y OBJETIVIDAD EN EL MODELO DE PRINCIPIOS",
+            "publicationDate": "2013-08-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El modelo de los principios del derecho",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv31zqcj7.10",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35537/10915/44053",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/44053",
+            "title": "Incidencia de la reflexión metalingüística en el mejoramiento de las prácticas de escritura en el nivel universitario: el rol del conocimiento gramatical",
+            "publicationDate": "2019-08-20",
+            "workType": "dissertation",
+            "authors": [
+              "María Cecilia Gaiser"
+            ],
+            "source": null,
+            "abstract": "En la actualidad, las prácticas de escritura en contextos académicos se convirtieron en objeto de investigación recurrente. Esto se debe a la conscientización sobre las dificultades que presentan los estudiantes en relación a la lectura y la escritura y a la necesidad de buscar alternativas que permitan revertir esta situación. En su mayor parte, tales dificultades se relacionan con una insuficiente praxis de escritura en los niveles anteriores del sistema educativo y se agudizan puesto a que la universidad, muchas veces, trabaja sobre un presupuesto: las habilidades para la lectura y la escritura ya están adquiridas. En este marco, la tesis, centrada en aspectos gramaticales, tiene como nicho de investigación la descripción y análisis, desde el enfoque cualitativo, de los saberes gramaticales que poseen los ingresantes universitarios, su existencia y/o significatividad y el grado de reflexión metalingüística que han desarrollado. De este modo, se aborda un tema de interés desde la lingüística aplicada como es el estudio de las relaciones metalingüísticas y las prácticas de escritura en estudiantes de grado circunscriptas al conocimiento gramatical. Se realiza un aporte en la ident",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.35537/10915/44053",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.152224",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.152224",
+            "title": "Las destrezas orales del español de los estudiantes sinohablantes: la influencia de la flexión morfológica y el enlace fonético en la fluidez",
+            "publicationDate": "2023-03-16",
+            "workType": "dissertation",
+            "authors": [
+              "Xiaoyu Chen"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.152224",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14198/elua2018.32.5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14198/elua2018.32.5",
+            "title": "El componente gramatical en las creencias lingüísticas: diferencia y jerarquía, corrección y variación",
+            "publicationDate": "2018-11-19",
+            "workType": "journal-article",
+            "authors": [
+              "Carmen Fernández Juncal"
+            ],
+            "source": "ELUA",
+            "abstract": "Este artículo indaga en la presencia del componente morfosintáctico en las creencias de los hablantes frente a la presencia mayoritaria de los niveles fonético y léxico, que, como se ha puesto de manifiesto tradicionalmente, han acaparado el foco de los hablantes en la percepción y descripción lingüísticas. A partir de una serie de encuestas en un territorio perteneciente a la modalidad centro-peninsular del español y a la vista de los resultados cuantitativos, podemos confirmar ese papel subsidiario de la gramática. No obstante, la gramática adquiere una posición protagonista cuando las cuestiones planteadas a los hablantes incluyen el concepto de corrección, ámbito de carácter dicotómico en el que los aspectos gramaticales ofrecen más nitidez frente a la diversidad y ausencia de norma de referencia clara de la fonética y el léxico. En estos niveles la variación es evidente para los encuestados pero sin establecer una jerarquía entre las variantes coexistentes.",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.14198/elua2018.32.5",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El modelo es capaz de realizar inferencia local efectiva en hardware de baja capacidad como el robot ROBOTIS OP3.",
+        "searchedAt": "2026-12-26T01:02:47.032Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.36015/cambios.v22.n22.2014.818",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36015/cambios.v22.n22.2014.818",
+            "title": "Capacidad del Cateterismo Cardíaco para detectar la fracción de Eyección Efectiva en Pacientes Prequirúrgicos del Servicio de Cirugía Cardiotorácica en el 2012",
+            "publicationDate": "2022-06-08",
+            "workType": null,
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.36015/cambios.v22.n22.2014.818",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26461/12.03",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26461/12.03",
+            "title": "Selección de Basidiomicetes nativos con capacidad de degradar xenobióticos usando el endosulfán como modelo.",
+            "publicationDate": "2016-05-05",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "INNOTEC",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26461/12.03",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.61728/ae24002219",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.61728/ae24002219",
+            "title": "Influencia del capital intelectual en la capacidad de innovación y el desempeño de hospitales privados en Baja California, México",
+            "publicationDate": "2024-12-09",
+            "workType": "book-chapter",
+            "authors": [
+              "Luis Daniel Rodríguez Díaz",
+              "Zulema Córdova Ruíz"
+            ],
+            "source": "Innovación, finanzas y tributación en el siglo XXI",
+            "abstract": "En las últimas décadas, la gestión del conocimiento ha emergido como un campo de estudio crítico en la administración organizacional. Dentro de este ámbito, el concepto de capital intelectual ha adquirido una relevancia significativa como un activo intangible capaz de potenciar el desempeño organizacional (Nawaz y Haniffa, 2017). La evolución histórica del concepto de capital intelectual se remonta a los inicios del comercio, donde los mercaderes ya reconocían implícitamente el valor de las relaciones con sus clientes (Brooking, 1996). Sin embargo, su conceptualización formal y su incorporación al discurso académico y empresarial no se consolidaron hasta finales del siglo XX. John Kenneth Galbraith, en 1969, fue uno de los pioneros en utilizar el término, refiriéndose a la posesión de conocimientos y habilidades como un activo de creciente importancia. No obstante, el desarrollo sistemático del concepto se atribuye principalmente a los trabajos de Sveiby y Edvinsson a principios de la década de 1990 (Sveiby, 1997; Edvinsson y Malone, 1997).",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.61728/ae24002219",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4995/thesis/10251/15756",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/thesis/10251/15756",
+            "title": "Análisis de un modelo de diferenciación efectiva en base a la optimización de la lealtad de clientes en el sector turístico",
+            "publicationDate": "2015-08-04",
+            "workType": "dissertation",
+            "authors": [
+              "AGUSTÍN CARRILERO CASTILLO"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4995/thesis/10251/15756",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.115590",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.115590",
+            "title": "La capacidad de la gestión estatal en el control de los servicios de telecomunicaciones y la defensa de los derechos de los usuarios: El modelo brasileño",
+            "publicationDate": "2019-07-24",
+            "workType": "dissertation",
+            "authors": [
+              "Lucyléa Gonçalves França"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.14201/gredos.115590",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "0058352346aaa50a10a1",
+    "slug": "analisis-del-diseno-y-evaluacion-de-modelos-de-lenguaje-medicos-de-escal",
+    "title": "Análisis del diseño y evaluación de modelos de lenguaje médicos de escala nano",
+    "excerpt": "Un estudio propone un flujo de trabajo para la creación de modelos de lenguaje de menos de 100 millones de parámetros optimizados para tareas de respuesta médica.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-26T21:38:15.169Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Metodología de diseño y generación de datos",
+        "paragraphs": [
+          "La investigación establece un flujo de trabajo reproducible centrado en la creación de modelos de lenguaje con menos de 100 millones de parámetros. El proceso integra la generación de datos sintéticos, el ajuste de hiperparámetros arquitectónicos y un sistema de evaluación de tres niveles. Para la formación, se utilizó un conjunto de datos sintéticos de aproximadamente 318,000 muestras, las cuales fueron generadas empleando el modelo Qwen3-14B en calidad de modelo instructor para este propósito específico."
+        ]
+      },
+      {
+        "heading": "Resultados de rendimiento y comparativa",
+        "paragraphs": [
+          "El modelo resultante, con una arquitectura de 51.5 millones de parámetros, fue evaluado frente a un conjunto de datos estándar utilizando ChatGPT-5. Los resultados indican una tasa de respuestas correctas del 38%, cifra que supera el 13% obtenido por BioGPT, un modelo de 347 millones de parámetros. Además, el estudio reporta que la fluidez en inglés y la corrección gramatical del modelo propuesto se mantuvieron consistentemente por encima del 90% en todos los niveles de capacidad evaluados."
+        ]
+      },
+      {
+        "heading": "Implementación en entornos de bajos recursos",
+        "paragraphs": [
+          "Con el objetivo de demostrar la utilidad práctica para la inferencia local en dispositivos con recursos limitados, los autores realizaron un despliegue del modelo en un robot humanoide ROBOTIS OP3. Esta implementación permitió ejecutar tareas de preguntas y respuestas médicas directamente en el dispositivo. El enfoque busca validar si la reducción de la escala del modelo permite mantener la funcionalidad necesaria para aplicaciones robóticas sin depender de infraestructuras de computación masivas."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio demuestra que un modelo pequeño y especializado puede superar en precisión a modelos de mayor escala en el dominio médico. No obstante, los hallazgos se basan en un flujo de trabajo que depende de datos sintéticos y una evaluación específica, lo que define el alcance de su efectividad en tareas de respuesta médica local."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Design and Analysis of Nano Medical Foundation Models",
+        "url": "https://arxiv.org/abs/2612.39824"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
