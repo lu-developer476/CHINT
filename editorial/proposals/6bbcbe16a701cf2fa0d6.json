@@ -1,0 +1,1075 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "6bbcbe16a701cf2fa0d6",
+  "createdAt": "2026-12-26T09:41:48.764Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "openalex-field-https://openalex.org/fields/34",
+    "name": "OpenAlex — Veterinary",
+    "url": "https://doi.org/10.1136/jitc-2026-016533",
+    "publishedAt": "2026-12-25T00:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "This review by the IMMUNO-model EU COST Action addresses the inconsistent translation of preclinical cancer immunotherapy findings into clinical benefits. The authors identify a lack of consistency in the selection, implementation, and reporting of in vivo models as a primary contributor to this gap. To mitigate this, the interdisciplinary network proposes a community-derived roadmap featuring consensus recommendations for model selection, experimental design, standardized reporting, data sharing, and quality control. The review explores biological and methodological factors causing discordance between preclinical and clinical outcomes and highlights emerging opportunities in humanized models, spatial biology, and computational modeling to improve translational predictability and reproducibility.",
+    "research_questions": [
+      "How does the lack of consistency in in vivo model selection and reporting contribute to the failure of translating preclinical immunotherapy to clinical success?",
+      "What standardized methodologies and community recommendations can improve the reproducibility and translational value of immuno-oncology research?",
+      "How can emerging technologies like humanized models and spatial biology enhance the predictive accuracy of preclinical studies?"
+    ],
+    "claims_to_verify": [
+      "Inconsistency in in vivo model selection and implementation is a key factor in the gap between preclinical findings and clinical benefits.",
+      "Standardized reporting and data sharing protocols can improve the translational value of immunotherapy research.",
+      "Biological and methodological factors contribute to the discordance between preclinical and clinical outcomes.",
+      "Advances in humanized models, spatial biology, and computational modeling offer opportunities to improve translational relevance."
+    ],
+    "limitations": [
+      "The text provides a roadmap and consensus recommendations rather than presenting new experimental data or specific clinical trial results.",
+      "The review focuses on identifying factors for discordance rather than providing a definitive causal list of all biological variables.",
+      "Specific details on the 'New Approach Methodologies' mentioned are not elaborated upon in the abstract."
+    ],
+    "suggested_angle": "Standardizing preclinical in vivo models through community-driven consensus to bridge the translational gap in cancer immunotherapy.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-26T09:38:54.641Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "Inconsistency in in vivo model selection and implementation is a key factor in the gap between preclinical findings and clinical benefits.",
+        "searchedAt": "2026-12-26T09:38:26.146Z",
+        "resultCount": 15,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 5
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4414523626",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4414523626",
+            "doi": "https://doi.org/10.70593/978-93-7185-149-7_9",
+            "title": "Preclinical Evaluation of Nanocarriers: In Vitro, Ex vivo, and In vivo Models",
+            "publicationDate": "2025-09-25",
+            "workType": "book-chapter",
+            "authors": [
+              "Km. Pinki",
+              "Jatin Agarwal",
+              "Prashant Kumar Gupta",
+              "Nikhil Singh Chauhan",
+              "Kavita Srivastava",
+              "Ayush Kumar Gupta"
+            ],
+            "source": null,
+            "abstract": "The preclinical assessment of nanocarriers represents a vital stage in the creation of innovative drug delivery systems, ensuring their safety, effectiveness, and potential for translation into human clinical trials. This chapter explores the three main preclinical testing methods: in vitro, ex vivo, and in vivo, each providing unique benefits for evaluating the pharmacokinetic and pharmacodynamic properties of nanocarrier formulations. In vitro models, which include 2D cell cultures, co-culture systems, and sophisticated 3D spheroids or organoids, offer controlled settings for examining cytotoxicity, cellular uptake, and drug release kinetics. Ex vivo models, such as isolated perfused organs, excised tissues, and organ-on-chip platforms, serve as a link between cell culture and whole-animal studies by maintaining physiological structure and function, facilitating localized toxicity and penetration assessments. In vivo models, which involve both rodent and non-rodent species, allow for a thorough evaluation of biodistribution, metabolism, immunogenicity, and therapeutic effectiveness within a systemic framework. Particular attention is given to the selection of animal models based ",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.70593/978-93-7185-149-7_9",
+            "primaryField": "Materials Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4416510011",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4416510011",
+            "doi": "https://doi.org/10.26685/urncst.955",
+            "title": "Bridging the Translational Gap in Cancer Nanomedicine: A Systematic Review of Preclinical Benefits and Clinical Challenges",
+            "publicationDate": "2025-11-20",
+            "workType": "review",
+            "authors": [
+              "Uliana Solntseva"
+            ],
+            "source": "Undergraduate Research in Natural and Clinical Science and Technology (URNCST) Journal",
+            "abstract": "Introduction: Despite notable advancements in cancer therapy, conventional treatments continue to face significant limitations, including nonspecific distribution, systemic toxicity, and frequent therapeutic failure due to drug resistance. Nanomedicine has emerged as a promising alternative by enabling targeted delivery of chemotherapeutics through engineered nanoscale carriers that improve drug solubility, stability, and selective accumulation in tumors. Although numerous preclinical studies report enhanced efficacy and reduced toxicity using nanoparticles in animal models, only a small number of these systems have succeeded in clinical translation. Methods: This systematic review assessed the therapeutic efficacy of nanoparticle-based cancer treatments in animal models and examined the translational challenges preventing their successful implementation in humans. Forty peer-reviewed studies published between 2004 and 2025 were selected from academic databases including PubMed, Scopus, ScienceDirect, Nature, SpringerLink, and Frontiers. Studies were included based on the use of nanoparticles in preclinical cancer models with reported outcomes on efficacy, toxicity, or clinical dev",
+            "citedByCount": 7,
+            "url": "https://doi.org/10.26685/urncst.955",
+            "primaryField": "Materials Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4315700187",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4315700187",
+            "doi": "https://doi.org/10.1111/head.14441",
+            "title": "Bridging the gap between preclinical scientists, clinical researchers, and clinicians: From animal research to clinical practice",
+            "publicationDate": "2023-01-12",
+            "workType": "review",
+            "authors": [
+              "Olivia Begasse de Dhaem",
+              "Anne‐Sophie Wattiez",
+              "Irene de Boer",
+              "Sara Pavitt",
+              "Scott W. Powers",
+              "Amynah A. A. Pradhan",
+              "Amy A. Gelfand",
+              "Hadas Nahman‐Averbuch"
+            ],
+            "source": "Headache: The Journal of Head and Face Pain",
+            "abstract": "BACKGROUND: Collaborations amongst researchers and clinicians with complementary areas of expertise enhance knowledge for everyone and can lead to new discoveries. To facilitate these interactions, shared language and a general understanding of how colleagues in different subfields of headache and headache research approach their work are needed. METHODS: This narrative review focuses on research methods applied in animal studies, human studies including clinical trials, and provides an overview of clinical practice. RESULTS: For animal studies, we describe concepts needed to evaluate the quality and relevance of preclinical studies. For human research, fundamental concepts of neuroimaging, quantitative sensory testing, genetic and epidemiological research methods, and clinical research methodology that are commonly used in headache research are summarized. In addition, we provide an understanding of what guides headache clinicians, and summarize the practical approach to migraine management in adults and children. CONCLUSIONS: It is hoped that this review facilitates further dialogue between clinicians and researchers that will help guide future research efforts and implementation",
+            "citedByCount": 19,
+            "url": "https://doi.org/10.1111/head.14441",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2162755712",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2162755712",
+            "doi": "https://doi.org/10.1016/j.cell.2015.08.068",
+            "title": "Preclinical Mouse Cancer Models: A Maze of Opportunities and Challenges",
+            "publicationDate": "2015-09-01",
+            "workType": "review",
+            "authors": [
+              "Chi‐Ping Day",
+              "Glenn T Merlino",
+              "Terry Van Dyke"
+            ],
+            "source": "Cell",
+            "abstract": "",
+            "citedByCount": 781,
+            "url": "https://doi.org/10.1016/j.cell.2015.08.068",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4405003270",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4405003270",
+            "doi": "https://doi.org/10.1177/10732748241302902",
+            "title": "Phytochemicals in Cancer Chemoprevention: Preclinical and Clinical Studies",
+            "publicationDate": "2024-01-01",
+            "workType": "review",
+            "authors": [
+              "Nitish Lekhak",
+              "Hitesh Kumar Bhattarai"
+            ],
+            "source": "Cancer Control",
+            "abstract": "Phytochemicals, chemicals from plants, have garnered huge attention for their potential ability to prevent cancer. In vivo and preclinical models show that they do so often by affecting the hallmarks of cancer. Phytochemicals affect key pathways involved in the survival, genome maintenance, proliferation, senescence, and transendothelial migration of cancer cells. Some phytochemicals, namely antioxidants, can scavenge and quench reactive oxygen species (ROS) to prevent lipid peroxidation and DNA damage. They also trigger apoptosis by stopping the cell cycle at checkpoints to initiate the DNA damage response. Numerous in vitro and in vivo studies suggest that phytochemicals hinder cancer onset and progression by modifying major cell signaling pathways such as JAK/STAT, PI3K/Akt, Wnt, NF-kB, TGF-β, and MAPK. It is a well-known fact that the occurrence of cancer is in itself a very intricate process involving multiple mechanisms concurrently. Cancer prevention using phytochemicals is also an equally complex process that requires investigation and understanding of a myriad of processes going on in the cells and tissues. While many in vitro and preclinical studies have established that ",
+            "citedByCount": 54,
+            "url": "https://doi.org/10.1177/10732748241302902",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "crossref:10.5353/th_b5153672",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5353/th_b5153672",
+            "title": "New algorithms in factor analysis : applications, model selection and findings in bioinformatics",
+            "publicationDate": "2015-05-10",
+            "workType": "dissertation",
+            "authors": [
+              "Ho-chun Wu"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5353/th_b5153672",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1007/s002130050206",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1007/s002130050206",
+            "title": "Bridging the information gap: assimilating preclinical and clinical findings",
+            "publicationDate": "1997-03-06",
+            "workType": "journal-article",
+            "authors": [
+              "K. Preston",
+              "Harriet de Wit"
+            ],
+            "source": "Psychopharmacology",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1007/s002130050206",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18609/ioi.2021.030",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18609/ioi.2021.030",
+            "title": "Enhancing preclinical predictivity: what is going wrong between preclinical in vitro/in vivo and clinical in vivo settings?",
+            "publicationDate": "2021-07-12",
+            "workType": "journal-article",
+            "authors": [
+              "Christian Schmees"
+            ],
+            "source": "Immuno Oncology Insights",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18609/ioi.2021.030",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.32614/cran.package.ssifs",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.32614/cran.package.ssifs",
+            "title": "ssifs: Stochastic Search Inconsistency Factor Selection",
+            "publicationDate": "2023-05-05",
+            "workType": "dataset",
+            "authors": [
+              "Georgios Seitidis",
+              "Stavros Nikolakopoulos",
+              "Ioannis Ntzoufras",
+              "Dimitris Mavridis"
+            ],
+            "source": "CRAN: Contributed Packages",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.32614/cran.package.ssifs",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.17305/bjbms.2019.4378",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.17305/bjbms.2019.4378",
+            "title": "In vitro toxicity model: Upgrades to bridge the gap between preclinical and clinical research",
+            "publicationDate": "2020-05-01",
+            "workType": "journal-article",
+            "authors": [
+              "Eneko Madorran",
+              "Andraž Stožer",
+              "Sebastjan Bevc",
+              "Uroš Maver"
+            ],
+            "source": "Biomolecules and Biomedicine",
+            "abstract": "The Centers for Disease Control and Prevention (CDC) provides extensive data that indicate our need for drugs to maintain human population health. Despite the substantial availability of drugs on the market, many patients lack specific drugs. New drugs are required to tackle this issue. Moreover, we need more reliable models for testing drug toxicity, as too many drug approval failures occur with the current models. This article briefly describes various approaches of the currently used models for toxicity screening, to justify the selection of in vitro cell-based models. Cell-based toxicity models have the best potential to reliably predict drug toxicity in humans, as they are developed using the cells of the target organism. However, currently, a large gap exists between in vitro cell-based approach to toxicity testing and the clinical approach, which may be contributing to drug approval failures. We propose improvements to in vitro cell-based toxicity models, which is often an insight approach, to better match this approach with the clinical homeostatic approach. This should enable a more accurate comparison of data between the preclinical as well as clinical models and provide ",
+            "citedByCount": 33,
+            "url": "https://doi.org/10.17305/bjbms.2019.4378",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:43219503",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/j.mtbio.2026.103907",
+            "title": "Precision therapy for periodontitis: Core value of smart responsive biomaterials under a unified clinical translation framework.",
+            "publicationDate": "2026-12-02",
+            "workType": null,
+            "authors": [
+              "Cheng Y",
+              "Li Y",
+              "Yu J",
+              "Pi Y",
+              "Guo L"
+            ],
+            "source": "Materials today. Bio",
+            "abstract": "Periodontitis is a highly prevalent chronic infectious disorder characterized by a pathological microenvironment encompassing acidic pH, overexpressed matrix metalloproteinases, and excessive reactive oxygen species, with close etiological links to systemic comorbidities. Conventional interventions relying on mechanical debridement and broad-spectrum anti-inflammatory agents frequently yield incomplete pathogen eradication, inefficient drug delivery, and monofunctional bone repair. This review transcends simplistic literature summarization and establishes a unified, clinically oriented conceptual framework for periodontitis precision therapy: pathological stage → conceptual signal range → material response → sequential therapy → three-level assessment. Grounded in our team's original three-dimensional adaptation theory, we synthesize advances along the chain of microenvironment matching-sequential treatment-clinical translation, rather than exclusive material classification. This work builds a disease-driven closed-loop logic that directly couples theoretical microenvironmental signal ranges of distinct periodontitis pathological stages with material-response thresholds and sequent",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/j.mtbio.2026.103907",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:42939773",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3390/biom16101519",
+            "title": "Updates on the Translational Value of Idiopathic Pulmonary Fibrosis Models Across Species: Deeper Insights Through Comparative Pathology.",
+            "publicationDate": "2026-10-19",
+            "workType": null,
+            "authors": [
+              "Gargiulo S",
+              "Gramanzini M",
+              "Bonente D",
+              "Barone V"
+            ],
+            "source": "Biomolecules",
+            "abstract": "Over the past few decades, advances in comparative pathology have strengthened the potential translational value of animal models of Idiopathic Pulmonary Fibrosis (IPF). The integration of human-relevant diagnostic biomarkers into preclinical studies, such as advanced imaging techniques and standardized histopathological methods, has improved the comparability of experimental findings with human disease. Naturally occurring fibrotic lung diseases in some breeds of companion dogs and cats and induced disease models in laboratory rodents show varying degrees of similarity to human IPF. They represent valuable comparative medicine tools to better understand disease mechanisms and test new therapies, each with advantages and limitations. Critically evaluating their complementarity is essential for gaining reliable insights into disease processes through preclinical animal studies and for developing effective treatments. This comprehensive review aims to update current knowledge of these animal models of IPF, focusing on comparative pathology, imaging, and histological features and evaluating their respective strengths, limitations, and translational relevance within the conceptual fram",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3390/biom16101519",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:42827784",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3389/fbioe.2026.1921612",
+            "title": "Photobiomodulation for skeletal muscle regeneration: mechanisms, dosimetry, and translational challenges.",
+            "publicationDate": "2026-09-18",
+            "workType": null,
+            "authors": [
+              "Ahmed R",
+              "Zhang KL",
+              "Hamzah R",
+              "Artan NS",
+              "Alghazali K"
+            ],
+            "source": "Frontiers in bioengineering and biotechnology",
+            "abstract": "Photobiomodulation (PBM) has gained increasing attention as a non-invasive modality for enhancing skeletal muscle recovery; however, its clinical translation remains limited by inconsistencies in dosimetry, methodology, and reporting across studies. This review synthesizes over two decades of preclinical and clinical research to evaluate how key parameters such as wavelength, irradiance, fluence, pulse structure, and timing affect muscle regeneration. Evidence indicates that red and near-infrared light modulate mitochondrial cytochrome c oxidase activity, promoting nitric oxide dissociation, increasing ATP production, and inducing controlled reactive oxygen species (ROS) signaling that supports satellite cell activation, angiogenesis, and anti-inflammatory responses. These effects follow a biphasic dose-response relationship and are strongly influenced by tissue optical properties, which differ significantly between animal models and humans, contributing to variability in clinical outcomes. This review highlights critical challenges, including uncertainties in light delivery and tissue-level dose deposition. This review outlines recommendations to improve reproducibility, including",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3389/fbioe.2026.1921612",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:42959508",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3389/fphar.2026.1925933",
+            "title": "Progress in research on RAAS inhibitors regulating inflammatory responses and oxidative stress: from molecular mechanisms to clinical evidence.",
+            "publicationDate": "2026-10-15",
+            "workType": null,
+            "authors": [
+              "Yin H",
+              "Yang M",
+              "Zhang S",
+              "Li Q",
+              "Zhen D",
+              "Tang X"
+            ],
+            "source": "Frontiers in pharmacology",
+            "abstract": "The renin-angiotensin-aldosterone system (RAAS) inhibitors serve as cornerstone pharmacotherapies for chronic conditions including hypertension, heart failure, and chronic kidney disease. Accumulating evidence over recent years has demonstrated that their target organ-protective effects cannot be fully attributed to blood pressure-lowering actions alone; instead, the modulation of inflammatory responses and oxidative stress emerges as a core mechanism underpinning their extra-antihypertensive benefits. However, systematic comparisons of such effects across distinct classes of RAAS inhibitors and integration of the latest evidence remain lacking. This review focuses on the molecular regulatory network of the dual RAAS axes, systematically dissecting the specific molecular mechanisms by which the canonical ACE-AngII-AT1R axis mediates tissue injury-via activation of the NLRP3 inflammasome, NADPH oxidase, and NF-κB signaling pathways-while the protective ACE2-Ang(1-7)-MasR axis exerts anti-inflammatory and antioxidant effects. A cross-class comparison is conducted to evaluate the divergent effects of five clinically prevalent RAAS inhibitor classes (ACE inhibitors [ACEI], angiotensin ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3389/fphar.2026.1925933",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC13865959",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "Precision nutrition and dietary interventions in the management of metabolic dysfunction-associated steatotic liver disease: current evidence, weight-independent mechanisms, and stratified nutritional strategies",
+            "publicationDate": "2026-12-15",
+            "workType": null,
+            "authors": [
+              "Yang W",
+              "Zhou C",
+              "Qi T",
+              "Xiao D",
+              "Wu C"
+            ],
+            "source": "Frontiers in nutrition",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC13865959",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      },
+      {
+        "claim": "Standardized reporting and data sharing protocols can improve the translational value of immunotherapy research.",
+        "searchedAt": "2026-12-26T09:38:38.916Z",
+        "resultCount": 15,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 5
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4294636450",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4294636450",
+            "doi": "https://doi.org/10.1038/s41568-022-00502-0",
+            "title": "Big data in basic and translational cancer research",
+            "publicationDate": "2022-09-05",
+            "workType": "review",
+            "authors": [
+              "Peng Jiang",
+              "Sanju Sinha",
+              "Kenneth D. Aldape",
+              "Sridhar S. Hannenhalli",
+              "S. Cenk Şahinalp",
+              "Eytan Ruppin"
+            ],
+            "source": "Nature reviews. Cancer",
+            "abstract": "",
+            "citedByCount": 285,
+            "url": "https://doi.org/10.1038/s41568-022-00502-0",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2137999759",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2137999759",
+            "doi": "https://doi.org/10.1186/1471-2105-8-s3-s2",
+            "title": "Advancing translational research with the Semantic Web",
+            "publicationDate": "2007-05-09",
+            "workType": "review",
+            "authors": [
+              "Alan Ruttenberg",
+              "Tim W. Clark",
+              "William Bug",
+              "Matthias Samwald",
+              "Olivier Bodenreider",
+              "Helen Chen",
+              "Donald W. Doherty",
+              "Kerstin Forsberg"
+            ],
+            "source": "BMC Bioinformatics",
+            "abstract": "BACKGROUND: A fundamental goal of the U.S. National Institute of Health (NIH) \"Roadmap\" is to strengthen Translational Research, defined as the movement of discoveries in basic research to application at the clinical level. A significant barrier to translational research is the lack of uniformly structured data across related biomedical domains. The Semantic Web is an extension of the current Web that enables navigation and meaningful use of digital resources by automatic processes. It is based on common formats that support aggregation and integration of data drawn from diverse sources. A variety of technologies have been built on this foundation that, together, support identifying, representing, and reasoning across a wide range of biomedical data. The Semantic Web Health Care and Life Sciences Interest Group (HCLSIG), set up within the framework of the World Wide Web Consortium, was launched to explore the application of these technologies in a variety of areas. Subgroups focus on making biomedical data available in RDF, working with biomedical ontologies, prototyping clinical decision support systems, working on drug safety and efficacy communication, and supporting disease res",
+            "citedByCount": 332,
+            "url": "https://doi.org/10.1186/1471-2105-8-s3-s2",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7238764308",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7238764308",
+            "doi": "https://doi.org/10.3390/biomedicines14122709",
+            "title": "Engineered Immunotherapies Across Oncology and Autoimmunity: Shared Targets, Platforms, and Translational Opportunities",
+            "publicationDate": "2026-11-21",
+            "workType": "article",
+            "authors": [
+              "Bogdan Borlea",
+              "Alin-Ștefan Vizitiu",
+              "Roxana-Corina Briciu",
+              "Chloe Basile-Grall",
+              "Oana-Maria Popescu",
+              "Cristina Andreea Moghioroș",
+              "Anna Brașoveanu",
+              "Marta-Adriana Gavra"
+            ],
+            "source": "Biomedicines",
+            "abstract": "Engineered immunotherapies have emerged in the last few decades as a major breakthrough in refractory cancer treatment, particularly in hematologic neoplasms. Among these therapies, chimeric antigen receptor T-cell (CAR-T) therapy has achieved remarkable clinical success, encouraging the development of other forms of engineered immunotherapies and expanding research into antigen recognition, genetic engineering, and the regulation of immune responses. While these therapies have been extensively studied in oncology, their use in autoimmune diseases is a much more recent development. The rationale for this transition is that the mechanisms used to eliminate malignant cells may also be directed against autoreactive immune cells or used to induce localized, antigen-specific immunosuppression. This narrative review summarizes the development of engineered immunotherapies and examines how the clinical safety experience accumulated in oncology informs—but does not by itself justify—translation to autoimmune disorders. Particular attention is given to the limitations of the current evidence base, and to the unresolved questions of durability, long-term safety, patient selection, antigen di",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3390/biomedicines14122709",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2726334380",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2726334380",
+            "doi": "https://doi.org/10.1155/2017/4346576",
+            "title": "Immunotherapy in Gastrointestinal Cancers",
+            "publicationDate": "2017-01-01",
+            "workType": "review",
+            "authors": [
+              "Letizia Procaccio",
+              "Marta Schirripa",
+              "Matteo Fassan",
+              "Loredana Vecchione",
+              "Francesca Bergamo",
+              "Alessandra Anna Prete",
+              "Rossana Intini",
+              "Chiara Manai"
+            ],
+            "source": "BioMed Research International",
+            "abstract": "Gastrointestinal cancers represent a major public health problem worldwide. Immunotherapeutic strategies are currently under investigation in this setting and preliminary results of ongoing trials adopting checkpoint inhibitors are striking. Indeed, although a poor immunogenicity for GI has been reported, a strong biological rationale supports the development of immunotherapy in this field. The clinical and translational research on immunotherapy for the treatment of GI cancers started firstly with the identification of immune-related mechanisms possibly relevant to GI tumours and secondly with the development of immunotherapy-based agents in clinical trials. In the present review a general overview is firstly provided followed by a focus on major findings on gastric, colorectal, and hepatocellular carcinomas. Finally, pathological and molecular perspectives are provided since many efforts are ongoing in order to identify possible predictive biomarkers and to improve patients' selection. Many issues are still unsolved in this field; however, we strongly believe that immunotherapy might positively affect the natural history of a subgroup of GI cancer patients improving outcome and t",
+            "citedByCount": 78,
+            "url": "https://doi.org/10.1155/2017/4346576",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4221114856",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4221114856",
+            "doi": "https://doi.org/10.1038/s41392-022-00960-w",
+            "title": "Clinical and translational values of spatial transcriptomics",
+            "publicationDate": "2022-04-01",
+            "workType": "review",
+            "authors": [
+              "Linlin Zhang",
+              "Dongsheng Chen",
+              "Dongli Song",
+              "Xiaoxia Liu",
+              "Yanan Zhang",
+              "Xun Xu",
+              "Xiangdong Wang"
+            ],
+            "source": "Signal Transduction and Targeted Therapy",
+            "abstract": "The combination of spatial transcriptomics (ST) and single cell RNA sequencing (scRNA-seq) acts as a pivotal component to bridge the pathological phenomes of human tissues with molecular alterations, defining in situ intercellular molecular communications and knowledge on spatiotemporal molecular medicine. The present article overviews the development of ST and aims to evaluate clinical and translational values for understanding molecular pathogenesis and uncovering disease-specific biomarkers. We compare the advantages and disadvantages of sequencing- and imaging-based technologies and highlight opportunities and challenges of ST. We also describe the bioinformatics tools necessary on dissecting spatial patterns of gene expression and cellular interactions and the potential applications of ST in human diseases for clinical practice as one of important issues in clinical and translational medicine, including neurology, embryo development, oncology, and inflammation. Thus, clear clinical objectives, designs, optimizations of sampling procedure and protocol, repeatability of ST, as well as simplifications of analysis and interpretation are the key to translate ST from bench to clinic",
+            "citedByCount": 247,
+            "url": "https://doi.org/10.1038/s41392-022-00960-w",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "crossref:10.3390/en14206575",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3390/en14206575",
+            "title": "Standardized Reporting Needed to Improve Accuracy of Flaring Data",
+            "publicationDate": "2021-10-13",
+            "workType": "journal-article",
+            "authors": [
+              "Gunnar W. Schade"
+            ],
+            "source": "Energies",
+            "abstract": "Gas flaring represents a large waste of a natural resource for energy production and is a significant source of greenhouses gases to the atmosphere. The World Bank estimates annual flared gas volumes of 150 billion cubic meters, based upon a conversion of remotely sensed radiant heat data from the NOAA’s VIIRS (Visible Infrared Imaging Radiometer Suite) instrument onboard the polar-orbiting Suomi NPP satellite. However, the conversion of the remotely sensed radiant heat measurements into flared gas volumes currently depends on flare operator reported volumes, which can be biased in various ways due to inconsistent reporting requirements. Here, I discuss both known and unknown biases in the datasets, using them to illustrate the current lack of accuracy in the widely discussed flaring numbers. While volume trends over time could be derived directly from the radiant heat data, absolute amounts remain questionable. Standardizing how flared gas volumes are measured and reported could dramatically improve accuracy. In addition, I suggest expanding satellite measurements of individual flares burning under controlled conditions as a major improvement to daily monitoring, alongside the pot",
+            "citedByCount": 13,
+            "url": "https://doi.org/10.3390/en14206575",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1037/13744-005",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1037/13744-005",
+            "title": "Pursuing and sharing knowledge to inform practice and policy: The value of qualitative research in translational research.",
+            "publicationDate": "2012",
+            "workType": "book-chapter",
+            "authors": [
+              "Jean M. Ispa"
+            ],
+            "source": "Research for the public good: Applying the methods of translational research to improve human health and well-being.",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.1037/13744-005",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1377/forefront.20210223.611803",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1377/forefront.20210223.611803",
+            "title": "How President Biden Can Improve Health Data Sharing For COVID-19 And Beyond",
+            "publicationDate": "2021-03-01",
+            "workType": "dataset",
+            "authors": [],
+            "source": "Forefront Group",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1377/forefront.20210223.611803",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/j.trsl.2012.07.004",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/j.trsl.2012.07.004",
+            "title": "The need for standardized protocols for future clinical trials of cell therapy",
+            "publicationDate": "2012-12",
+            "workType": "journal-article",
+            "authors": [
+              "Jason M. Duran",
+              "Sharven Taghavi",
+              "Jon C. George"
+            ],
+            "source": "Translational Research",
+            "abstract": "",
+            "citedByCount": 5,
+            "url": "https://doi.org/10.1016/j.trsl.2012.07.004",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5334/dsj-2020-037",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5334/dsj-2020-037",
+            "title": "Earth Science and Biodiversity Journals can Improve Support for Data Sharing",
+            "publicationDate": "2020",
+            "workType": "journal-article",
+            "authors": [
+              "Andreas Hübner"
+            ],
+            "source": "Data Science Journal",
+            "abstract": "",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.5334/dsj-2020-037",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:41452757",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1093/jnci/djaf379",
+            "title": "Making human derived data FAIR: feedback from NCI office of data sharing workshop.",
+            "publicationDate": "2026-11-01",
+            "workType": null,
+            "authors": [
+              "Ghosh M",
+              "Huang Y",
+              "Basehore HK",
+              "Boyd NH",
+              "Flores-Toro JA",
+              "Jagu S",
+              "Pruitt F",
+              "Wright BJ"
+            ],
+            "source": "Journal of the National Cancer Institute",
+            "abstract": "The US federal government is committed to maximizing its return on biomedical research investment. This tenet is exemplified by policies that promote broad, responsible sharing of research products generated with public funds, including the recent National Institutes of Health (NIH) Final Data Management and Sharing Policy and the NIH Updated Public Access Policy. Scientific data management and sharing must occur in a FAIR (findable, accessible, interoperable, and reusable) manner for it to be broadly usable and thereby most impactful. The National Cancer Institute (NCI) Office of Data Sharing conducted a series of workshops to identify clinical features and profiles derived from patients and study participants that inform these respective basic, translational, clinical, and populational science research analyses. The workshop outputs lay the groundwork for developing best practice recommendations on high-value, impactful clinical data features to collect and share with the wider research community. The workshop also highlighted additional data types and methodologies represented across the NCI-funded research portfolio that need structured outputs to be better defined to similarly",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.1093/jnci/djaf379",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:42776062",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1158/1078-0432.ccr-26-0275",
+            "title": "The Next Frontier in Quantitative Co-clinical Imaging to Advance Functional Precision Oncology.",
+            "publicationDate": "2026-12-01",
+            "workType": null,
+            "authors": [
+              "Shoghi KI",
+              "Badea CT",
+              "Peehl DM",
+              "Chenevert TL",
+              "Daldrup-Link HE",
+              "Hawkins DS",
+              "Houghton AM",
+              "Kinahan PE"
+            ],
+            "source": "Clinical cancer research : an official journal of the American Association for Cancer Research",
+            "abstract": "Precision oncology seeks to transform cancer treatment into one tailored for individual patients. Genomic alterations have been the dominant drivers of patient-specific therapeutic strategies. Although genomic insights can guide treatment planning, genotype-directed therapies do not guarantee response to therapy. Functional confirmation of target expression, target engagement, and downstream biological effects is essential to defining therapeutic endpoints. Translational imaging can play a central role in closing the loop between genome and function to operationalize functional precision medicine (FPM). Quantitative co-clinical imaging provides a powerful framework to link genotype with function by confirming drug delivery, target engagement, pharmacodynamic effects, and tumor function and heterogeneity across animal models and patients to advance FPM. Over the past decade, the Co-Clinical Imaging Research Resource Program of the NCI has made considerable progress in advancing quantitative imaging biomarker development. However, critical gaps remain in the integration and standardization of co-clinical imaging biomarkers. The next frontier requires moving beyond quantitative endpoi",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1158/1078-0432.ccr-26-0275",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:42936163",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2147/jhc.s636212",
+            "title": "Multimodal AI in Hepatocellular Carcinoma: Bridging Diagnosis, Therapy and Prognosis Toward Precision Oncology.",
+            "publicationDate": "2026-10-22",
+            "workType": null,
+            "authors": [
+              "Chen X",
+              "Li F",
+              "Xu Y",
+              "Hu Z",
+              "Sun B",
+              "Pei D"
+            ],
+            "source": "Journal of hepatocellular carcinoma",
+            "abstract": "Background This narrative review summarizes recent advances in multimodal AI for hepatocellular carcinoma (HCC), a highly heterogeneous malignancy. Traditional singlemodal data (eg imaging, serology, pathology) are insufficient for accurate diagnosis and personalized treatment. Multimodal technology, which integrates four categories of data (imaging, pathology, molecular, and clinical) through artificial intelligence (AI), has emerged as a promising solution. This review aims to summarize the sources, characteristics, and standardization of multimodal data in HCC, and to comprehensively update its clinical applications in diagnosis, treatment decision-making, and prognosis prediction. Methods We searched the literature in PubMed, Web of Science, Cochrane Library, and China National Knowledge Infrastructure (CNKI) for articles on multimodal AI applications in HCC published up to 2025. We also critically appraised the included studies based on study design (retrospective vs prospective), validation strategies (internal vs external), sample size, multicenter status, and risk of bias (eg data leakage, overfitting, class imbalance). Results Multimodal models have shown promising perform",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2147/jhc.s636212",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:43005086",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3389/fonc.2026.1908349",
+            "title": "Machine learning-based assessment of tumor-infiltrating lymphocytes in breast cancer histopathology: a systematic review and evidence-gap analysis of translational readiness.",
+            "publicationDate": "2026-10-26",
+            "workType": null,
+            "authors": [
+              "Dunenova G",
+              "Sarsembayev A",
+              "Oshibayeva A",
+              "Kyrykbayeva S",
+              "Abdrakhmanova Z",
+              "Omarova B",
+              "Ivankov A",
+              "Ualiyeva A"
+            ],
+            "source": "Frontiers in oncology",
+            "abstract": "Background Machine learning-based assessment of tumor-infiltrating lymphocytes (TILs) has been proposed to improve the reproducibility and clinical utility of immune-contexture evaluation in breast cancer histopathology. However, existing studies differ substantially in task definition, annotation strategy, model architecture, validation design, and clinical endpoint. This systematic review and evidence-gap analysis aimed to map the translational readiness of TIL-related machine learning studies in breast cancer histopathology and to identify cluster-specific methodological gaps. Methods A systematic search of PubMed, Web of Science, Scopus, ScienceDirect, and Google Scholar was conducted up to 20 April 2026, supplemented by backward citation tracing and a targeted Google search of the 30 most relevant additional results. Eligible studies included breast cancer histopathology-based machine learning, deep learning, artificial intelligence, or computational image-analysis studies evaluating TILs or TIL-related immune-cell features. Studies were grouped by principal application into detection/classification, outcome prognostication, and treatment-response prediction. Extracted variabl",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3389/fonc.2026.1908349",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:43098974",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1002/cam4.72529",
+            "title": "Tumor Organoid-Immune Co-Culture Guided Personalized and Precision Immunotherapy.",
+            "publicationDate": "2026-12-01",
+            "workType": null,
+            "authors": [
+              "Yue M",
+              "Yu J",
+              "Dong X",
+              "Zheng Z",
+              "Liu J"
+            ],
+            "source": "Cancer medicine",
+            "abstract": "Background Traditional biomarkers (e.g., programmed death-ligand 1 (PD-L1), tumor mutational burden (TMB), deficient mismatch repair (dMMR), and microsatellite instability (MSI)) are limited by spatiotemporal heterogeneity and insufficient tumor-immune interactions, leading to suboptimal treatment efficacy prediction. Patient-derived tumor organoids (PDTOs) and immune co-culture models partially mitigated these limitations by mimicking tumor biology. Methods This review systematically summarizes the construction strategies of PDTOs and the advantages and limitations of different tumor organoid-immune co-culture models. It further explores the applications of microfluidic technology, 3D bioprinting technology, and organ-on-a-chip technology in constructing a more biomimetic tumor organoid-immune co-culture system. In addition, the review outlines the systematic evaluation scheme for tumor organoid-immune co-cultures. Meanwhile, the review evaluates the performance of tumor organoid-immune co-culture models in drug sensitivity testing, prediction of immunotherapy responses, and evaluation of cell therapies. Results Cell/tissue source heterogeneity impacts model success rates. Native ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1002/cam4.72529",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      },
+      {
+        "claim": "Biological and methodological factors contribute to the discordance between preclinical and clinical outcomes.",
+        "searchedAt": "2026-12-26T09:38:46.346Z",
+        "resultCount": 14,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 5
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4403705369",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4403705369",
+            "doi": "https://doi.org/10.1097/j.pain.0000000000003425",
+            "title": "Discordance between preclinical and clinical testing of NaV1.7-selective inhibitors for pain",
+            "publicationDate": "2024-10-23",
+            "workType": "article",
+            "authors": [
+              "Jane Yang",
+              "Yu‐Feng Xie",
+              "Russell Smith",
+              "Stéphanie Ratté",
+              "Steven A. Prescott"
+            ],
+            "source": "Pain",
+            "abstract": "ABSTRACT: The voltage-gated sodium channel NaV1.7 plays an important role in pain processing according to genetic data. Those data made NaV1.7 a popular drug target, especially since its relatively selective expression in nociceptors promised pain relief without the adverse effects associated with broader sodium channel blockade. Despite encouraging preclinical data in rodents, NaV1.7-selective inhibitors have not yet proven effective in clinical trials. Discrepancies between preclinical and clinical results should raise alarms. We reviewed preclinical and clinical reports on the analgesic efficacy of NaV1.7-selective inhibitors and found critical differences in several factors. Putting aside species differences, most preclinical studies tested young male rodents with limited genetic variability, inconsistent with the clinical population. Inflammatory pain was the most common preclinical chronic pain model whereas nearly all clinical trials focused on neuropathic pain despite some evidence suggesting NaV1.7 channels are not essential for neuropathic pain. Preclinical studies almost exclusively measured evoked pain whereas most clinical trials assessed average pain intensity without",
+            "citedByCount": 44,
+            "url": "https://doi.org/10.1097/j.pain.0000000000003425",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7161818009",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7161818009",
+            "doi": "https://doi.org/10.1186/s13195-026-02083-8",
+            "title": "A clinically feasible framework to estimate tau pathology and clinical–biological discordance in the Alzheimer’s disease spectrum",
+            "publicationDate": "2026-05-20",
+            "workType": "article",
+            "authors": [
+              "JF Hsu",
+              "Shao-Yi Huang",
+              "Hsiu-Chuan Wu",
+              "Kun‐Ju Lin",
+              "Kuo‐Lun Huang",
+              "Chin-Chang Huang",
+              "SangYun Kim",
+              "Ing‐Tsung Hsiao"
+            ],
+            "source": "Alzheimer's Research & Therapy",
+            "abstract": "BACKGROUND: Tau positron emission tomography (PET) is critical for biological staging and treatment stratification in Alzheimer's disease (AD), particularly in the era of anti-amyloid therapies where lower tau burden predicts greater clinical benefit. However, tau PET remains costly and inaccessible in many clinical settings. We aimed to develop and validate a clinically feasible framework to estimate global and regional tau burden using routinely available amyloid PET and clinical measures, aligned with the 2024 Alzheimer's Association (AA-2024) diagnostic framework, and to characterize clinical-biological discordance across the AD continuum. METHODS: We conducted a cross-sectional study of 229 individuals spanning cognitively unimpaired, mild cognitive impairment, and dementia stages who underwent [18F]florbetapir amyloid PET, [18F]florzolotau tau PET, structural MRI, and cognitive assessment. Amyloid burden was quantified using the Centiloid (CL) scale (A+ defined as CL > 20). Tracer-specific tau thresholds for global and Braak-stage volumes were derived using two-component Gaussian mixture modeling. Logistic regression models incorporating CL, age, Mini-Mental State Examination",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1186/s13195-026-02083-8",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W170267546",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W170267546",
+            "doi": "https://doi.org/10.14573/altex.2013.3.275",
+            "title": "Look back in anger – what clinical studies tell us about preclinical work",
+            "publicationDate": "2013-01-01",
+            "workType": "article",
+            "authors": [
+              "Thomas Härtung"
+            ],
+            "source": "ALTEX",
+            "abstract": "UNLABELLED: Misled by animal studies and basic research? Whenever we take a closer look at the outcome of clinical trials in a field such as, most recently, stroke or septic shock, we see how limited the value of our preclinical models was. For all indications, 95% of drugs that enter clinical trials do not make it to the market, despite all promise of the (animal) models used to develop them. Drug development has started already to decrease its reliance on animal models: In Europe, for example, despite increasing R&D expenditure, animal use by pharmaceutical companies dropped by more than 25% from 2005 to 2008. In vitro studies are likewise limited: questionable cell authenticity, over-passaging, mycoplasma infections, and lack of differentiation as well as non-homeostatic and non-physiologic culture conditions endanger the relevance of these models. The standards of statistics and reporting often are poor, further impairing reliability. Alarming studies from industry show miserable reproducibility of landmark studies. This paper discusses factors contributing to the lack of reproducibility and relevance of pre-clinical research. THE CONCLUSION: Publish less but of better quality ",
+            "citedByCount": 240,
+            "url": "https://doi.org/10.14573/altex.2013.3.275",
+            "primaryField": "Veterinary"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2983879675",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2983879675",
+            "doi": "https://doi.org/10.1186/s41231-019-0050-7",
+            "title": "Lost in translation: the valley of death across preclinical and clinical divide – identification of problems and overcoming obstacles",
+            "publicationDate": "2019-11-18",
+            "workType": "article",
+            "authors": [
+              "Attila A. Seyhan"
+            ],
+            "source": "Translational Medicine Communications",
+            "abstract": "A rift that has opened up between basic research (bench) and clinical research and patients (bed) who need their new treatments, diagnostics and prevention, and this rift is widening and getting deeper. The crisis involving the “translation” of basic scientific findings in a laboratory setting into human applications and potential treatments or biomarkers for a disease is widely recognized both in academia and industry. Despite the attempts that have been made both in academic and industry settings to mitigate this problem, the high attrition rates of drug development and the problem with reproducibility and translatability of preclinical findings to human applications remain a fact and the return on the investment has been limited in terms of clinical impact. Here I provide an overview of the challenges facing the drug development, and translational discordance with specific focus on a number of “culprits” in translational research including poor hypothesis, irreproducible data, ambiguous preclinical models, statistical errors, the influence of organizational structures, lack of incentives in the academic setting, governmental funding mechanisms, the clinical relevance of basic re",
+            "citedByCount": 926,
+            "url": "https://doi.org/10.1186/s41231-019-0050-7",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7254490841",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7254490841",
+            "doi": "https://doi.org/10.1136/jitc-2026-016533",
+            "title": "Harmonizing in vivo models for cancer immunotherapy: community standards, consensus, and methodology",
+            "publicationDate": "2026-12-25",
+            "workType": "article",
+            "authors": [
+              "Doreen Lau",
+              "Andreia Peixoto",
+              "Eleni K. Douni",
+              "Nikolas Dietis",
+              "Güneş Esendağlı",
+              "Renata Stripecke",
+              "Natalia Maria Marek-Trzonkowska",
+              "Nilgün Yakuboğulları"
+            ],
+            "source": "Journal for ImmunoTherapy of Cancer",
+            "abstract": "Cancer immunotherapy has transformed the treatment of multiple malignancies, yet the translation of promising preclinical findings into clinical benefit remains inconsistent. One important contributor to this gap is the lack of consistency in the selection, implementation, and reporting of in vivo models used to evaluate immunotherapeutic strategies. In this review, members of the IMMUNO-model EU COST Action, an interdisciplinary network of academic, clinical, and industry experts, present a community-derived roadmap and consensus recommendations aimed at improving the translational value of preclinical immunotherapy research. We compare the principal in vivo models used in immuno-oncology and evaluate their suitability for different therapeutic modalities and biological questions. We propose practical recommendations for model selection, experimental design, standardized reporting, data sharing, and quality control, supported by collaborative community resources and protocol repositories. We also examine the biological and methodological factors that contribute to discordance between preclinical and clinical outcomes, and discuss strategies to improve reproducibility and translati",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1136/jitc-2026-016533",
+            "primaryField": "Veterinary"
+          },
+          {
+            "recordId": "crossref:10.21203/rs.3.rs-11178844/v1",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.21203/rs.3.rs-11178844/v1",
+            "title": "A Narrative Methodological Review of Discordance Between Statistical and Clinical Significance in Research on Digital Interventions for Adolescent Depression",
+            "publicationDate": "2026-11-02",
+            "workType": "posted-content",
+            "authors": [
+              "Melika Mirzabeygi",
+              "Fatemeh Khosravi Shadmani"
+            ],
+            "source": null,
+            "abstract": "Abstract Background and Objective : Across trials of digital intervention for adolescent depression, statistically significant findings often coexist with only marginal clinical improvement whereas underpowered studies may fail to detect clinically meaningful benefits. This study aimed to apply the Multidimensional Clinical Interpretation Framework (MCIF), a seven-domain sequential framework for evaluate the clinical relevance of evidence from adolescent's Digital depression interventions trials. Methods : A narrative methodological review with conceptual framework development was conducted. PubMed, PsycINFO, Scopus and Web of science were searched from January 2005 to March 2026, with targeted citation tracking of key methodological publications. Two independent reviewers screened titles and abstracts, with disagreements resolved by consensus. Of 3,847 identified records, 42 studies met eligibility criteria. Results: Review of the 42 included trials showed that clinically meaningful outcomes were inconsistently reported with statistical significance frequently prioritized over interpretable effect magnitudes. To address these shortcomings, the Multidimensional Clinical Interpretat",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.21203/rs.3.rs-11178844/v1",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20944/preprints202609.2481.v1",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20944/preprints202609.2481.v1",
+            "title": "When Satisfaction and Recovery Disagree: Understanding Discordance Between Patient Experience and Clinical Outcomes in Psychiatric Care",
+            "publicationDate": "2026-09-29",
+            "workType": "posted-content",
+            "authors": [
+              "Sushil Kumar Sompur Vasanthkumar"
+            ],
+            "source": null,
+            "abstract": "Background: Psychiatric care is judged by two verdicts: clinical outcomes, defined by symptom-based remission and clinician-rated scales, and patient experience, encompassing satisfaction, subjective quality of life and personal recovery. These verdicts frequently disagree, yet the discordance is seldom measured or addressed in routine practice. Objective: To synthesise evidence on the direction, mechanisms and consequences of discordance between patient experience and clinical outcomes in psychiatry, and on strategies to bridge it. Methods: A narrative review, guided by SANRA criteria, of consultation and satisfaction studies, patient-reported outcome research, consensus remission criteria, recovery frameworks, meta-analyses of communication and adherence, and trials of shared decision-making and patient-preparation interventions. Results: Discordance runs in both directions: symptoms improve in many patients who remain dissatisfied, and nearly one-third of remitted patients with depression report reduced quality of life. Clinician and patient judgements diverge systematically, and unmet, often unvoiced, expectations are among the strongest correlates of dissatisfaction. Mechanism",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20944/preprints202609.2481.v1",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1515/med-2026-1567",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1515/med-2026-1567",
+            "title": "Clinical factors associated with birth weight discordance and neonatal outcomes among twin pregnancies: a retrospective cohort study",
+            "publicationDate": "2026-01-01",
+            "workType": "journal-article",
+            "authors": [
+              "Xiu-Xia Zhang",
+              "Ling Lu"
+            ],
+            "source": "Open Medicine",
+            "abstract": "Abstract Objectives This study aimed to identify routinely available clinical factors associated with birth weight discordance (BWD) and to evaluate the association between BWD and neonatal outcomes in twin pregnancies. Methods This retrospective cohort study included 175 twin pregnancies delivered at a single tertiary care center between January 2019 and May 2025. BWD was defined as a relative birth weight difference between twins of ≥15 %. Multivariable logistic regression was performed to identify factors associated with BWD. Neonatal outcomes were evaluated using generalized estimating equation (GEE) logistic regression models to account for within-pregnancy correlation between twins, with adjustment for gestational age at delivery, neonatal sex, and chorionicity. Results Among 175 twin pregnancies, 41 (23.4 %) met the criteria for BWD. In the multivariable logistic regression model, prenatally identified placental abnormalities (OR=4.03, 95 % CI: 1.15–14.10) and gestational diabetes mellitus (GDM) (OR=4.05, 95 % CI: 1.43–11.50) were independently associated with higher odds of BWD. In GEE analyses, BWD was associated with higher odds of small-for-gestational-age (SGA) (adjuste",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1515/med-2026-1567",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/j.addbeh.2018.04.005",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/j.addbeh.2018.04.005",
+            "title": "Methodological factors as a potential source of discordance between self-report and behavioral measures of impulsivity and related constructs",
+            "publicationDate": "2018-09",
+            "workType": "journal-article",
+            "authors": [
+              "Jarrod M. Ellingson",
+              "Marc N. Potenza",
+              "Godfrey D. Pearlson"
+            ],
+            "source": "Addictive Behaviors",
+            "abstract": "",
+            "citedByCount": 18,
+            "url": "https://doi.org/10.1016/j.addbeh.2018.04.005",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:43214290",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5662/wjm.120850",
+            "title": "Beyond hormones, cholesterol metabolism as a modulator of estrogen receptor-positive luminal breast cancer.",
+            "publicationDate": "2026-12-20",
+            "workType": null,
+            "authors": [
+              "Marneri AG",
+              "Pavlidis ET",
+              "Stavrati KE",
+              "Mouratidou C",
+              "Kofinas A",
+              "Pavlidis TE"
+            ],
+            "source": "World journal of methodology",
+            "abstract": "Breast cancer is the most prevalent cancer among women; genetic alterations play a significant role and have garnered attention in current research. Breast cancers are categorized into subtypes based on molecular features, including hormone receptor [estrogen receptor (ER) and progesterone receptor] activation, HER2 gene mutations, and BRCA gene mutations. Mutations in the ARID1A gene are the most common alterations in the switch/sucrose non-fermentable complex in ER-positive (ER+) breast cancer, and AT-rich interaction domain 1A inactivation is a key mechanism driving endocrine resistance. Targeting AT-rich interaction domain 1A and regulating this gene may have therapeutic benefits. ER+ luminal breast cancer is characterized by a strong dependence on hormonal signaling and is the most prevalent molecular subtype of the disease. Cholesterol metabolism plays crucial roles in tumor behavior, including its microenvironment, immune function, metastasis, and endocrine resistance. Statins, which reduce cholesterol levels, may decrease 27-hydroxycholesterol levels and thus reduce ER activation. However, cholesterol metabolism is not the only mechanism involved in ER+ breast cancer; it al",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5662/wjm.120850",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:43082746",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3390/cells15222088",
+            "title": "Beyond Inflammation: Mapping the Neuroimmune, Nociplastic, and Reward-System Dimensions of Persistent Pain in Inflammatory Rheumatic Disease-A Scoping Review.",
+            "publicationDate": "2026-11-15",
+            "workType": null,
+            "authors": [
+              "Nicolas J",
+              "Pham PV",
+              "Tran YV",
+              "Alwany AAA",
+              "Myrcik D",
+              "Farì G",
+              "Leoni MLG",
+              "Varrassi G"
+            ],
+            "source": "Cells",
+            "abstract": "Pain frequently persists in rheumatoid arthritis (RA), psoriatic arthritis (PsA), and axial spondyloarthritis (axSpA) despite effective control of inflammation. This scoping review mapped evidence linking peripheral inflammation to altered nociceptive processing, neuroimmune signaling, endogenous opioid and stress systems, and reward circuitry, distinguishing direct disease-specific evidence from indirect or preclinical data. Following Joanna Briggs Institute methodology and the Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews (PRISMA-ScR), we searched six databases from inception to 29 August 2026. We charted 303 disease-specific human studies and 135 indirect human studies across seven mechanistic bridges, classified by translational proximity. Pain-inflammation discordance had the most consistent direct evidence, followed by widespread hypersensitivity in quantitative sensory testing, mainly from RA. Impaired endogenous pain inhibition was moderately supported and pain-depression associations were well replicated, whereas glial and endogenous-opioid mechanisms had limited disease-specific evidence. Mesolimbic reward, dynorphin-kapp",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3390/cells15222088",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:42940078",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3390/biomedicines14102273",
+            "title": "Natural Products in Hashimoto's Thyroiditis: Therapeutic and Thyroid-Disrupting Effects-A Critical Narrative Review.",
+            "publicationDate": "2026-10-08",
+            "workType": null,
+            "authors": [
+              "Szydlarska D",
+              "Ciechomska MZ",
+              "Banaszkiewicz Z",
+              "Brytan M",
+              "Chałdaś-Majdańska J",
+              "Brzozowska M",
+              "Śliwczyński A"
+            ],
+            "source": "Biomedicines",
+            "abstract": "Hashimoto's thyroiditis (HT) is a chronic autoimmune thyroid disease in which natural product-derived compounds may influence both immune-mediated injury and thyroid-specific physiology. This critical narrative review integrated molecular, cellular, animal, and human evidence using a dual-axis framework: H1, covering anti-inflammatory, immunomodulatory, antioxidant, and cytoprotective effects; and H2, covering direct effects on thyroid peroxidase, sodium-iodide symporter activity, thyroglobulin, thyroid-specific gene expression, and hormone synthesis. PubMed/MEDLINE, Scopus, and Web of Science searches identified 687 records; after deduplication, 356 unique publications were screened and 79 were retained for final synthesis. Human evidence was limited to three independent HT trials evaluating curcumin, Nigella sativa, and genistein. These studies reported preliminary immunological and/or biochemical thyroid-function signals, including changes in thyroid autoantibodies, inflammatory markers, TSH, or thyroid hormones. Reductions in TPOAb or TgAb are surrogate immunological outcomes and should not be interpreted as evidence of disease modification. None of the available trials establi",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3390/biomedicines14102273",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:43087809",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3390/biomedicines14112553",
+            "title": "Immunotherapy Heterogeneity in Pulmonary Arterial Hypertension: Cross-Species Determinants and Sex-Stratified Response Mechanisms.",
+            "publicationDate": "2026-11-05",
+            "workType": null,
+            "authors": [
+              "Ma Q",
+              "Lei Z",
+              "Zhou Z"
+            ],
+            "source": "Biomedicines",
+            "abstract": "Pulmonary arterial hypertension (PAH) exhibits substantial biological heterogeneity that may contribute to variable therapeutic responses and complicate the translation of immunotherapies from experimental models to patients. This Review examines how cross-species variation and biological sex may modify PAH immunotherapeutic responses, with particular attention to differences between target-directed biologics and active immunization. Species-related variation in model fidelity, target conservation, and immune biology, together with sex-associated differences in vascular and immune phenotypes, may contribute to heterogeneous therapeutic responses. These effects may be particularly relevant to active immunization because vaccine efficacy depends on multiple host-dependent immune processes. However, direct evidence for species- and sex-associated differences in PAH vaccine efficacy remains limited, and PAH-specific mechanistic evidence should be distinguished from extrapolation based on broader immunology. We therefore discuss a translational strategy integrating mechanism-guided model selection, cross-species validation, sex-stratified study design, human-relevant experimental system",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3390/biomedicines14112553",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:43105408",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3389/fmed.2026.1943776",
+            "title": "Research progress on the treatment of infertility resulting from a thin endometrium using menstrual blood-derived mesenchymal stem cells: from regenerative potential to challenges in clinical translation.",
+            "publicationDate": "2026-11-13",
+            "workType": null,
+            "authors": [
+              "Zheng N",
+              "Li M"
+            ],
+            "source": "Frontiers in medicine",
+            "abstract": "Background A thin endometrium (TE) importantly influences female fertility and the outcomes of assisted reproductive methods. Its pathogenesis involves multiple processes, including basal layer injury, impaired angiogenesis, stromal fibrosis, and reduced regenerative capacity. Menstrual blood-derived mesenchymal stem cells (MenSCs) have attracted increasing attention in endometrial regenerative medicine because of their proliferative and paracrine properties. However, evidence regarding their use in TE remains fragmented, with relatively limited data from TE-specific models and clinical studies. Objective This review summarizes the biological characteristics, potential therapeutic mechanisms, experimental and clinical evidence, and translational challenges of MenSCs for TE treatment. Methods PubMed was searched for studies published through June 2026 on MenSCs in TE and related endometrial disorders. Basic research, animal studies, clinical investigations, and relevant reviews were included. When direct evidence from TE studies was unavailable, mechanistic findings from related models, including intrauterine adhesions (IUAs), Asherman syndrome (AS), endometrial injury, and fibrosis",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3389/fmed.2026.1943776",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "6bbcbe16a701cf2fa0d6",
+    "slug": "propuesta-de-estandarizacion-para-modelos-in-vivo-en-inmunoterapia-contr",
+    "title": "Propuesta de estandarización para modelos in vivo en inmunoterapia contra el cáncer",
+    "excerpt": "Un análisis sobre la hoja de ruta propuesta por la red IMMUNO-model para mitigar la inconsistencia en la traslación de hallazgos preclínicos a la práctica clínica.",
+    "category": "biotecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-26T09:42:12.227Z",
+    "tags": [
+      "biotecnologia",
+      "veterinary",
+      "animal-testing-and-alternatives",
+      "cancer-immunotherapy-and-biomarkers",
+      "immunotherapy-and-immune-responses"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "El problema de la traslación preclínica",
+        "paragraphs": [
+          "La inmunoterapia ha transformado el tratamiento de diversas neoplasias, sin embargo, la transición de resultados prometedores en fases preclínicas hacia beneficios clínicos reales sigue siendo inconsistente. Según el análisis de la red IMMUNO-model, esta brecha se atribuye significativamente a la carencia de consistencia en la selección, implementación y reporte de los modelos in vivo empleados para evaluar estrategias inmunoterapéuticas. Esta falta de uniformidad metodológica dificulta la predictibilidad de los resultados en humanos."
+        ]
+      },
+      {
+        "heading": "Propuesta de estandarización y metodología",
+        "paragraphs": [
+          "Para abordar estas deficiencias, expertos académicos, clínicos e industriales proponen una hoja de ruta basada en el consenso comunitario. El enfoque incluye recomendaciones prácticas para la selección de modelos, el diseño experimental, el intercambio de datos y el control de calidad. El trabajo busca comparar los principales modelos in vivo utilizados en inmuno-oncología, evaluando su idoneidad según la modalidad terapéutica y la pregunta biológica específica, apoyándose en repositorios de protocolos."
+        ]
+      },
+      {
+        "heading": "Factores de discordancia y nuevas metodologías",
+        "paragraphs": [
+          "El estudio examina los factores biológicos y metodológicos que contribuyen a la discordancia entre los resultados preclínicos y clínicos. Se plantea que la mejora de la reproducibilidad requiere considerar el contexto de las discusiones internacionales sobre investigación animal y la emergencia de Nuevas Metodologías de Enfoque (NAM). Se identifican oportunidades de mejora mediante el avance en modelos humanizados, biología espacial y modelado computacional para aumentar la relevancia traslacional."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El documento establece que la estandarización de procesos es esencial para reducir la brecha traslacional en inmunoterapia. No obstante, la efectividad de estas recomendaciones depende de la integración de nuevas tecnologías como la biología espacial y el modelado computacional, así como de la resolución de las causas biológicas que generan la discordancia entre modelos animales y la respuesta clínica humana."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Harmonizing in vivo models for cancer immunotherapy: community standards, consensus, and methodology",
+        "url": "https://doi.org/10.1136/jitc-2026-016533"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

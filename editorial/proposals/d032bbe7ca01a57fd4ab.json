@@ -1,0 +1,641 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "d032bbe7ca01a57fd4ab",
+  "createdAt": "2026-12-26T09:41:23.399Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "openalex-field-https://openalex.org/fields/34",
+    "name": "OpenAlex — Veterinary",
+    "url": "https://doi.org/10.52578/3134-8572-2026-4-148-162",
+    "publishedAt": "2026-12-25T00:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio presenta un análisis de asociación de genoma completo (GWAS) para identificar marcadores de polimorfismo de nucleótido único (SNP) relacionados con rasgos económicos clave en 256 yeguas de la raza Kushum en la región de Kazajistán Occidental. Utilizando el array Equine80k, la investigación analizó 83,869 sitios polimórficos. Se identificaron múltiples SNPs asociados con el peso vivo, la longitud corporal oblicua, la alzada, el perímetro torácico y la circunferencia del metacarpo. Los resultados subrayan la naturaleza poligénica de estos rasgos de conformación y productividad, destacando marcadores específicos como BIEC2_576849 para la longitud corporal.",
+    "research_questions": [
+      "¿Qué marcadores SNP están asociados con los principales rasgos económicos de la raza de caballos Kushum?",
+      "¿Cuál es la contribución de marcadores específicos como BIEC2_576849 a la variabilidad de la longitud corporal oblicua?",
+      "¿Cómo se distribuyen los efectos (positivos o negativos) de los SNPs identificados en rasgos como el peso vivo y la alzada?"
+    ],
+    "claims_to_verify": [
+      "La identificación de 11 SNPs asociados con el peso vivo.",
+      "La asociación de 13 SNPs altamente significativos con la longitud corporal oblicua, todos con coeficientes de regresión negativos.",
+      "El marcador BIEC2_576849 tiene un coeficiente de determinación R² = 0.753 para la longitud corporal oblicua.",
+      "La detección de 26 SNPs asociados con la alzada (height at the withers).",
+      "La naturaleza de los rasgos estudiados es compleja y poligénica."
+    ],
+    "limitations": [
+      "El estudio se limitó exclusivamente a yeguas (256 ejemplares).",
+      "La muestra se concentró únicamente en una región geográfica (Kazajistán Occidental).",
+      "No se especifica la diversidad de edades más allá del rango 5–9 años."
+    ],
+    "suggested_angle": "Identificación de marcadores genéticos clave para la selección de rasgos de conformación en la raza de caballos Kushum mediante GWAS.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-26T09:37:49.329Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "La identificación de 11 SNPs asociados con el peso vivo.",
+        "searchedAt": "2026-12-26T09:37:28.786Z",
+        "resultCount": 14,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 5
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4280545880",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4280545880",
+            "doi": "https://doi.org/10.24275/uami.6q182k38n",
+            "title": "Identificación de SNPs en genes involucrados en la respuesta inmune e inflamatoria asociados a asma infantil",
+            "publicationDate": "2009-12-01",
+            "workType": "dissertation",
+            "authors": [
+              "Silvia Jiménez Morales"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.6q182k38n",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4287655077",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4287655077",
+            "doi": "https://doi.org/10.11144/javeriana.10554.17005",
+            "title": "Posibles genes asociados a la obesidad y la apnea del sueño mediante el rastreo de snps a nivel de exoma",
+            "publicationDate": "2020-04-16",
+            "workType": "dissertation",
+            "authors": [
+              "Liseth Yamile Wilches Buitrago"
+            ],
+            "source": "Repositorio Institucional (Pontificia Universidad Javeriana)",
+            "abstract": "La obesidad actúa como factor de riesgo para la Apnea del Sueño, estas dos patologías severas, altamente prevalentes, no son diagnosticadas ni tratadas adecuadamente. Así mismo, no existe información acerca de las bases genéticas de la obesidad y Apnea del Sueño en Colombia. Este trabajo tiene como objetivo, identificar posibles SNPs asociados a obesidad y Apnea del Sueño, localizados en la región codificante para proteína del genoma de una cohorte de individuos colombianos. La asociación genética, se determinó realizando secuenciación exómica a una muestra constituida por 334 sujetos, diagnosticados previamente para obesidad, y Apnea del Sueño por medio de polisomnografía. Aunque el análisis de secuenciación exómica identificó variantes en regiones cromosómicas, asociadas significativamente con obesidad y Apnea del Sueño, no se evidenció ningún gen en común. Esta interrelación se determinó prediciendo la función conjunta de los genes asociados con las dos entidades, a través de un algoritmo web, encontrando posibles vías de señalización entre los genes asociados con las dos entidades, relacionadas principalmente con procesos oxidativos. Los resultados obtenidos, abren paso al cono",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.11144/javeriana.10554.17005",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2517442863",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2517442863",
+            "doi": null,
+            "title": "Estudio de SNPs asociados con susceptibilidad a cáncer de mama en pacientes con cáncer de ovario",
+            "publicationDate": "2016-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Raquel García Toste"
+            ],
+            "source": "RIULL (Universidad de La Laguna)",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2517442863",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3109632048",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3109632048",
+            "doi": "https://doi.org/10.21897/rmvz.1995",
+            "title": "El Efecto de la suplementación con maíz sobre la expresión de genes asociados a grasa intramuscular",
+            "publicationDate": "2020-11-25",
+            "workType": "article",
+            "authors": [
+              "María Sumampa Coria",
+              "Milagros A. Álvarez-Gutiérrez",
+              "Pablo Sebastián Reineri",
+              "Gustavo Adolfo Palma"
+            ],
+            "source": "Revista Mvz Córdoba",
+            "abstract": "Objetivo. Determinar el efecto de la suplementación con silo de maíz en la expresión de genes asociados al contenido de grasa intramuscular en el músculo longissimus dorsi de novillos Braford. Materiales y Métodos. Se utilizaron 30 novillos Braford. Durante 120 días 15 animales fueron suplementados con silo de maíz al 1% de su peso vivo (Supl), y 15 animales fueron alimentados solamente en pastura tropical (Cont). La faena se realizó a los 26 meses de edad con 464±17 Kg. Mediante la reacción en cadena de la polimerasa en tiempo real (RT-qPCR), se determinó la expresión de los genes transportador de glucosa 4 (glut4), factor de crecimiento tipo insulínico 1 (igf1) y miostatina. La expresión de genes fue asociada con parámetros de calidad de la canal y de la carne. Resultados. La suplementación con silo de maíz produjo mayor expresión de los genes glut4 e igf1. La expresión de los genes estudiados fue correlacionada con el peso de la carcasa caliente, el engrasamiento de la canal y el contenido de grasa de la carne. Conclusiones. Estos resultados sugieren interacción expresión genética-dieta en los genes glut4 y igf1, la cual impactan en el engrasamiento de la canal y el contenido de",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.21897/rmvz.1995",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3010891495",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3010891495",
+            "doi": null,
+            "title": "Identificación de marcadores moleculares en cerdas resistentes a la infección con el virus PRRS",
+            "publicationDate": "2019-07-01",
+            "workType": "dissertation",
+            "authors": [
+              "Marta Deu Banegas"
+            ],
+            "source": "Repositori ObertUDL (University of Lleida)",
+            "abstract": "El PRRS és actualment la patologia més important econòmicament en la producció porcina. El virus per diverses vies, entre elles la transplacentària, provocant símptomes greus en les ventrades. Fins al moment la vacunació és l'estratègia de control més utilitzada, encara que té poc èxit en el camp. En aquest estudi es van pretendre identificar gens i biomarcadors associats a caràcters de resistència a aquesta infecció. Es va realitzar una recerca bibliogràfica per determinar les regions del genoma porcí més rellevants pel que fa a característiques reproductives i immunitàries, i es van localitzar gens candidats per aquests caràcters (SGK1 i TAP1). Es va seqüenciar la regió codificant d'aquests gens en un subgrup de 32 truges. Es van identificar diferents polimorfismes i es van dissenyar primers específics per a aquestes regions; finalment es van seleccionar dos marcadors: SGK1_M6 i TAP1_M3. Es van genotipar els polimorfismes trobats mitjançant la tècnica qPCR-HRM. El genotip AA per al marcador SGK1_M6 del gen SGK1 es va relacionar amb una disminució del nombre total de garrins nascuts per part així com en el nombre del nombre de garrins nascuts i en el nombre de garrins vius (p <0,0",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W3010891495",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "crossref:10.35376/10324/76138",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35376/10324/76138",
+            "title": "Evidencia de la contribución de la microbiota intestinal en enfermedades inflamatorias crónicas: interacciones con el exceso de peso y procesos fisiopatológicos asociados.",
+            "publicationDate": "2025-06-28",
+            "workType": "dissertation",
+            "authors": [
+              "Lourdes Mariell Chero Sandoval"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35376/10324/76138",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.59590/upsjb/fcs.med.hum/tesis/4067",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.59590/upsjb/fcs.med.hum/tesis/4067",
+            "title": "Factores maternos asociados con el bajo peso de recién nacidos en el Hospital Carlos Monge Medrano Juliaca, 2021",
+            "publicationDate": "2023-08-22",
+            "workType": "dissertation",
+            "authors": [
+              "Jhon Jesus Chipana Choque"
+            ],
+            "source": null,
+            "abstract": "La presente tesis tuvo como objetivo: determinar los factores materno asociados con el bajo peso de los recién nacidos en el Hospital Carlos Monge Medrano - Juliaca, estudiados entre los meses de agosto a noviembre del 2021. Metodológicamente se caracterizó por tener un foque cuantitativa, transversal y correlacional, para evaluar los resultados se utilizó tablas de contingencia, donde se utilizó el estadístico del chi cuadrado. La muestra estuvo conformada por 159 recién nacidos en el Hospital Carlos Monge Medrano – Juliaca. Los resultados muestran que los recién nacidos con bajo peso o peso insuficiente representaron el 31,4%. Entre los factores sociodemográficos relevantes se tuvo que la edad de la madre más frecuente fue entre 20 a 34 años (70,4%), el grado de instrucción primaria (42,1%), ser conviviente (73,0%) y no trabaja (78,0%). Entre los factores patológicos notables de la madre fueron el Índice de masa corporal normal (44,0%), periodo intergenésico largo (40,3%), ser nulípara (61,0%), tener de seis a más controles prenatales (45,9%), sin presencia de anemia (71,1%), ausencia de infección urinaria (75,5%), normotensión (94,3%), no tener antecedente de hijos con bajo peso",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.59590/upsjb/fcs.med.hum/tesis/4067",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvm7bb54.7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvm7bb54.7",
+            "title": "Ventajas de la medición",
+            "publicationDate": "2013-05-18",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Medición y evaluación de desórdenes musculoesqueléticos (DME) asociados al con el trabajo",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctvm7bb54.7",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.32776/revbiomed.v14i3.351",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.32776/revbiomed.v14i3.351",
+            "title": "Identificación de factores de riesgo asociados con el manejo de residuos peligrosos biológicos infecciosos en trabajadores de hospitales de nivel III en la ciudad de México",
+            "publicationDate": "2003-06-01",
+            "workType": "journal-article",
+            "authors": [
+              "Gustavo R Valdovinos-Núñez"
+            ],
+            "source": "REVISTA BIOMÉDICA",
+            "abstract": "Introducción. El objetivo de este estudio fue identificar el origen de los riesgos de trabajo del personal que maneja los residuos peligrosos biológicos infecciosos (RPBI) generados en tres departamentos, de unidades médicas de Nivel III del sector salud en la ciudad de México. Material y Métodos. Se aplicaron encuestas a una muestra de trabajadores de cada uno de los siguientes departamentos: patología, laboratorio de análisis clínicos y laboratorio de banco de sangre. Se evaluó la compatibilidad entre: 1) el conocimiento de la norma NOM-087-ECOL-SSA1-2002 y 2) el apropiado desempeño de la tarea por parte del personal, asignando a los encuestados en cuatro categorías de riesgo. Para identificar diferencias entre los grupos de riesgo se aplicó la prueba ji cuadrada de bondad de ajuste para más de dos categorías corregida por continuidad de Yates, para identificar diferencias entre los grupos estudiados. Resultados. El mayor porcentaje de trabajadores fue asignado al grupo de trabajadores en riesgo así como a su departamento. Esto destaca la falta de congruencia entre el conocimiento de la normatividad y la tarea correspondiente al proceso de trabajo, por los cual existe una diverge",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.32776/revbiomed.v14i3.351",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:33410315",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3324/haematol.2020.s3",
+            "title": "LXII Congreso Nacional de la SEHH, XXXVI Congreso Nacional de la SETH Virtual, 26-30 de octubre, 2020.",
+            "publicationDate": "2020-10-23",
+            "workType": null,
+            "authors": [
+              "The Authors"
+            ],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3324/haematol.2020.s3",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC6187869",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LX Congreso Nacional de la Sociedad Española de Hematología y Hemoterapia Granada, España, 11-13 de octubre, 2018",
+            "publicationDate": "2018-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC6187869",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC6592539",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LIX Congreso Nacional de la Sociedad Española de Hematología y Hemoterapia : Málaga, España, 26–28 de octubre, 2017",
+            "publicationDate": "2017-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC6592539",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC5080843",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LVIII Congreso Nacional de la Sociedad Española de Hematología y Hemoterapia, Santiago de Compostela, Spain, 20–22 de octubre, 2016",
+            "publicationDate": "2016-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC5080843",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC4622474",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LVII CONGRESO NACIONAL DE LA SOCIEDAD ESPAÑOLA DE HEMATOLOGÍA Y HEMOTERAPIA, VALENCIA, SPAIN, 22–24 DE OCTUBRE, 2015",
+            "publicationDate": "2015-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC4622474",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      },
+      {
+        "claim": "La asociación de 13 SNPs altamente significativos con la longitud corporal oblicua, todos con coeficientes de regresión negativos.",
+        "searchedAt": "2026-12-26T09:37:33.709Z",
+        "resultCount": 8,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 3
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1498948924",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1498948924",
+            "doi": null,
+            "title": "Aplicación de nuevas tecnologías al análisis de la composición corporal: contraste metodológico y utilidad en el diagnóstico de la condición nutricional",
+            "publicationDate": "2011-10-20",
+            "workType": "dissertation",
+            "authors": [
+              "Ma Gloria Santos Beneit"
+            ],
+            "source": "Library Open Repository (Universidad Complutense Madrid)",
+            "abstract": "Esta tesis aporta información para la aplicación de nuevas tecnologías que actualmente se utilizan con frecuencia en el ámbito deportivo, clínico y doméstico: bioimpedancia (BIA) e interactancia de infrarrojos (NIRI). La muestra es de universitarios (233 mujeres y 138 varones) entre 18 y 29 años de edad. La estimación de la adiposidad relativa se ha obtenido por BIA (monitor Omron BF-300, báscula Sohenle Volga, Bodystat 1500, ecuación de Deurenberg et al. 1991) y NIRI (FUTREX 5500 A/WL), y con la antropometría como método de referencia (Durnin y Womersley 1974, Siri 1961). Los análisis de correlación y concordancia entre métodos muestran valores aceptables, los menores se obtienen con Deurenberg et al. (1991) y NIRI, y en las mujeres además con la báscula BIA. La sensibilidad y especificidad para determinar exceso de adiposidad varía en función de la técnica empleada y del sexo. La sensibilidad es siempre mayor en los varones, y por lo general son valores aceptables exceptuando los obtenidos para la báscula de BIA en las mujeres. Con el monitor bipolar se obtienen las medidas más exactas y es el más sencillo. La báscula de BIA ha resultado ser la menos fiable, especialmente para la",
+            "citedByCount": 11,
+            "url": "https://openalex.org/W1498948924",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2785294926",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2785294926",
+            "doi": null,
+            "title": "Análisis de los principales factores que afectan a la productividad en la raza Parda de Montaña: nuevas propuestas para el esquema de mejora genética",
+            "publicationDate": "2017-06-15",
+            "workType": "dissertation",
+            "authors": [
+              "Xavier Cortés Lacruz"
+            ],
+            "source": "RECERCAT (Consorci de Serveis Universitaris de Catalunya)",
+            "abstract": "La raça Parda de Montaña és una raça d'aptitud càrnica amb molt bona capacitat maternal fortament adaptada a les condicions extremes dels sistemes muntanyosos. Les dades utilitzades en els anàlisis d'aquesta tesi es van obtenir de les bases de dades de la associació ARAPARDA i de la finca experimental \"La Garcipollera\". En el capítol I s'analitza la component genètica i ambiental del caràcter facilitat de part utilitzant un model normal i un model llindar. En el capítol II s'analitza la component genètica i ambiental dels caràcters pes al naixement, pes als 90 dies, pes al deslletament, pes adult i producció de llet. En el capítol III s'estudia la relació entre els efectes de maneig: època de naixement, taxa de maduresa de la vaca a la primera cobrició, edat al primer part i raça, amb la productivitat i la longevitat de la vaca. En el capítol IV es relaciona la productivitat i longevitat obtinguda en el capítol anterior amb els valors genètics de les vaques segons el seu tipus genètic.",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W2785294926",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2271289989",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2271289989",
+            "doi": null,
+            "title": "El papel del ejercicio físico en la inducción de BDNF y sus vías de señalización en el sistema nervioso central. Aplicación neurobiológica en modelos sanos y terapéutica en la enfermedad de Alzheimer",
+            "publicationDate": "2014-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Hélios Pareja-Galeano"
+            ],
+            "source": "Repository of Digital Objects for Teaching Research and Culture (University of Valencia)",
+            "abstract": "La actividad física previene numerosas patologías y mejora muchos rasgos fisiopatológicos en diferentes enfermedades. El ejercicio ha sido asociado clásicamente con beneficios en desórdenes musculares y metabólicos. Sin embargo, los efectos del ejercicio en la función cerebral, especialidad conocida como “Neurobiología del ejercicio”, han cobrado gran importancia en los últimos años. Los efectos beneficiosos del ejercicio físico han sido establecidos en muchas enfermedades tales como la enfermedad de Alzheimer, el Parkinson, la esclerosis lateral amiotrófica, la esquizofrenia, el trastorno bipolar y los trastornos depresivos, entre otros. Estos hallazgos han llevado a utilizar el ejercicio físico como una estrategia terapéutica coadyuvante, no sólo en el campo de la investigación sino también en la práctica clínica. De acuerdo con una gran cantidad de evidencias, el ejercicio no sólo restaura las alteraciones fisiológicas de numerosas enfermedades neuropsiquiátricas sino que también mejora la función cerebral, la cognición y el estado psicológico de personas sanas a lo largo de la vida. El ejercicio físico ejerce su acción en el cerebro a través de diferentes vías moleculares y mec",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W2271289989",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "crossref:10.12706/itea.2018.009",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.12706/itea.2018.009",
+            "title": "Nota técnica: El área corporal en bovino de engorde está más correlacionada con la longitud corporal que con el peso corporal",
+            "publicationDate": "2018-06",
+            "workType": "journal-article",
+            "authors": [
+              "Pere M. Parés-Casanova"
+            ],
+            "source": "Informacion Tecnica Economica Agraria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.12706/itea.2018.009",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.25009/uvserva.v0i0.2657",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.25009/uvserva.v0i0.2657",
+            "title": "Asociación de conductas alimentarias de riesgo con la percepción de la imagen corporal y composición",
+            "publicationDate": "2019-10-30",
+            "workType": "journal-article",
+            "authors": [
+              "Elvia Vianey Guerrero Alcocer"
+            ],
+            "source": "UVserva",
+            "abstract": "La presencia de conductas alimentarias de riesgo (CAR), como realizar ayunos prolongados o tomar pastillas, han aumentado su prevalencia entre la población adulta joven. Se reconoce que estas prácticas alimentarias están asociadas a la percepción de la imagen corporal (PIC), composición corporal (CC), así como la carrera profesional. Objetivo: se asoció un tamizaje de CAR con PIC, CC y formación de licenciatura. Materiales y métodos: estudio transversal donde se midió peso, talla, CC, PIC y se aplicó un tamizaje de CAR. Resultados: La muestra fue conformada por 91 estudiantes de diferentes licenciaturas de nuevo ingreso, el 65% fueron mujeres. El 9.3 y 5% de mujeres y hombres respectivamente presentaron CAR. Al aplicar la prueba de percepción corporal, 25.2 de los sujetos presentaron una percepción errónea de su imagen corporal, sin asociarse al porcentaje de masa grasa o CAR. Conclusiones: no hubo diferencias en la prevalencia de CAR por licenciatura.Palabras clave: composición corporal; percepción de la imagen corporal; conductas alimentarias de riesgo; universidad; nutrición AbstractThe presence of risk eating behaviors (REB) such as fasting or taking pills has increased its pre",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.25009/uvserva.v0i0.2657",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.25009/uvs.v0i0.2657",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.25009/uvs.v0i0.2657",
+            "title": "Asociación de conductas alimentarias de riesgo con la percepción de la imagen corporal y composición",
+            "publicationDate": "2019-10-30",
+            "workType": "journal-article",
+            "authors": [
+              "Elvia Vianey Guerrero Alcocer"
+            ],
+            "source": "UVserva",
+            "abstract": "La presencia de conductas alimentarias de riesgo (CAR), como realizar ayunos prolongados o tomar pastillas, han aumentado su prevalencia entre la población adulta joven. Se reconoce que estas prácticas alimentarias están asociadas a la percepción de la imagen corporal (PIC), composición corporal (CC), así como la carrera profesional. Objetivo: se asoció un tamizaje de CAR con PIC, CC y formación de licenciatura. Materiales y métodos: estudio transversal donde se midió peso, talla, CC, PIC y se aplicó un tamizaje de CAR. Resultados: La muestra fue conformada por 91 estudiantes de diferentes licenciaturas de nuevo ingreso, el 65% fueron mujeres. El 9.3 y 5% de mujeres y hombres respectivamente presentaron CAR. Al aplicar la prueba de percepción corporal, 25.2 de los sujetos presentaron una percepción errónea de su imagen corporal, sin asociarse al porcentaje de masa grasa o CAR. Conclusiones: no hubo diferencias en la prevalencia de CAR por licenciatura.Palabras clave: composición corporal; percepción de la imagen corporal; conductas alimentarias de riesgo; universidad; nutrición AbstractThe presence of risk eating behaviors (REB) such as fasting or taking pills has increased its pre",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.25009/uvs.v0i0.2657",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.37527/2007.57.2.004",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.37527/2007.57.2.004",
+            "title": "Asociación de la longitud de segmentos corporales y de la composición corporal con la presión arterial en adultos jóvenes",
+            "publicationDate": "2026-05-30",
+            "workType": "journal-article",
+            "authors": [
+              "Martha Kaufer-Horwitz",
+              "Diana Vélez-Moreno",
+              "Maribel Pérez-Raygoza",
+              "Elizabeth García-Espíndola",
+              "Luz Ma. Goti-Rodríguez",
+              "Héctor Ávila-Rosas"
+            ],
+            "source": "Archivos Latinoamericanos de Nutrición",
+            "abstract": "La estructura ósea y la composición corporal pueden alterarse ante agresiones en períodos críticos del crecimiento ocasionando propensión para efectos adversos posteriores. El estudio exploró la asociación de la longitud de segmentos corporales y la composición corporal con la presión arterial sistólica (PAS) y diastólica (PAD) en adultos jóvenes. Se estudiaron 166 hombres y 246 mujeres de 20-34 años. Se evaluó PAS y PAD, peso, estatura, talla sentado, perímetros (cintura, cadera), anchuras (biacromial, bicrestal) y panículos (bicipital, tricipital, subescapular, suprailíaco). Se calcularon índices de masa corporal (IMC), cintura-cadera (ICC), córmico, cintura-estatura y la sumatoria panículos-estatura. Se estimaron correlaciones de Pearson y modelos de regresión lineal por sexo para PAS y PAD. La mayoría de las correlaciones con PAS y PAD fueron significativas. La PAS y PAD se explicaron por variables de masa (peso e IMC) y óseas (anchura bicrestal) en mujeres (15.4 y el 10.8% de la varianza). En hombres, PAS y PAD se explicaron por indicadores de masa (peso), adiposidad (sumatoria de panículos) y distribución de grasa (ICC) (20% de la varianza). No se encontró asociación de indic",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.37527/2007.57.2.004",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20960/nh.265",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20960/nh.265",
+            "title": "La asociación de la vaspina con la resistencia a la insulina está relacionada con la actividad física y la grasa corporal en adolescentes brasileños. Un estudio transversal",
+            "publicationDate": "2016-06-30",
+            "workType": "journal-article",
+            "authors": [
+              "Daniela Pala"
+            ],
+            "source": "Nutrición Hospitalaria",
+            "abstract": "Introducción: la vaspina es una adipocitoquina recientemente identifi cada que confi ere resistencia a la insulina (IR).Objetivo: el objetivo de este estudio fue investigar la correlación entre las concentraciones plasmáticas de vaspina y la IR para determinar siesta asociación se ve afectada por la composición corporal, la actividad física y la etapa de la pubertad en los adolescentes.Métodos: fueron analizados las medidas antropométricas, clínicas, bioquímicas y el estilo de vida de 484 adolescentes brasileños de entre 10y 14 años. Se evaluó la correlación entre los factores de riesgo para vaspina e IR en los adolescentes con porcentaje de grasa corporal normaly alto (%CG) e hicimos una regresión logística para calcular el cociente de probabilidad del IR de acuerdo con los cuartiles de vaspina para lamuestra, con respecto al sexo.Resultados: la vaspina se correlacionó positivamente con IR en adolescentes con alto %CG (r = 0,23; p = 0,003). El análisis de regresión logísticaajustada por sexo, edad, índice de masa corporal y etapa puberal mostró que los adolescentes en el segundo (OR = 0,43; IC del 95% = desde0,23 hasta 0,80, p = 0,008) y tercer (OR = 0,46; IC del 95% = 0,25-0,85, ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20960/nh.265",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El marcador BIEC2_576849 tiene un coeficiente de determinación R² = 0.753 para la longitud corporal oblicua.",
+        "searchedAt": "2026-12-26T09:37:43.090Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.3989/aeamer.2016.2.09",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3989/aeamer.2016.2.09",
+            "title": "La medición de un imperio: reconstrucción de los instrumentos utilizados en el proyecto de López de Velasco para la determinación de la longitud",
+            "publicationDate": "2016-12-30",
+            "workType": "journal-article",
+            "authors": [
+              "Manuel Morato-Moreno"
+            ],
+            "source": "Anuario de Estudios Americanos",
+            "abstract": "El artículo aborda la reconstrucción gráfica de los instrumentos descritos en la Instrucción de Juan López de Velasco para determinar la longitud mediante la observación de los eclipses de Luna. Al final se formula una propuesta teórica: aunque el método para la determinación de las longitudes descrito en el cuestionario de los eclipses, ha sido atribuido en diversas ocasiones a López de Velasco, la invención de los instrumentos es poco probable que se deba al cosmógrafo real, existiendo indicios que apuntan hacia la intervención de Juan de Herrera, arquitecto de Felipe II.",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.3989/aeamer.2016.2.09",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.30972/rfo.511713",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.30972/rfo.511713",
+            "title": "Determinación de ¡a longitud del surco presente en la Apófisis Oblicua del Primer Molar Superior Permanente",
+            "publicationDate": "2012-02-18",
+            "workType": "journal-article",
+            "authors": [
+              "M. S. Discacciati de Lértora",
+              "M. G. Pared",
+              "G. G. Bessone"
+            ],
+            "source": "Revista de la Facultad de Odontología",
+            "abstract": "&lt;p class=\"Default\"&gt;&lt;span&gt;El Primer Molar Superior Permanente (PMSP) presenta la Apófisis Oblicua (AO) que lo diferencia e identifica, reportándose la presencia de un surco que la atraviesa. El propósito de este estudio fue determinar la longitud del surco para su identificación definitiva. Se evaluaron superficies oclusales sanas, sin restauraciones ni anomalías, de 49 PMSP: 19 inertes y 30 presentes en boca de niños/as de 6 - 12 años, concurrentes a la Clínica de Odontopediatría. FOUNNE. Previo consentimiento informado, se realizó limpieza - secado de las superficies oclusales, observación directa e indirecta (modelos) y medición del surco con compás de punta seca y regla milimetrada, registrando según parámetros: Surco Corto (SC) hasta I mm; Surco Medio (SM) I - 2 mm y Surco Largo (SL) &gt; 2 mm. Resultados: La longitud promedio en los PMSP inertes fue 1.7 mm, predominando los SM (47.3%) en tanto en los PMSP de niños/as fue 3.3 mm, ostentando SL (100%), siendo la longitud diferencial 1.6 mm, mayor en los PMSP recién erupcionados. Conclusiones: En los PMSP el surco que atraviesa la AO presenta una longitud promedio de 2.5 mm, siendo tipificado como Surco Largo (SL), ob",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.30972/rfo.511713",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.46661/rev.metodoscuant.econ.empresa.8541",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.46661/rev.metodoscuant.econ.empresa.8541",
+            "title": "Determinación de procesos estocásticos mediante el coeficiente de Husrt para commodities en el mercado internacional",
+            "publicationDate": "2024-12-03",
+            "workType": "journal-article",
+            "authors": [
+              "Genjis Alberto Ossa Gonzalez",
+              "Miriam Rojas Domínguez"
+            ],
+            "source": "Revista de Métodos Cuantitativos para la Economía y la Empresa",
+            "abstract": "En este estudio, se investigó la potencial relación entre los valores de las materias primas durante el periodo de 2019 a 2023, utilizando el coeficiente de Hurst como una métrica estadística. Los resultados señalaron que, en términos generales, los registros de precios exhibieron una persistencia con un coeficiente de 0,63, pero también revelaron cierto grado de aleatoriedad. En consecuencia, se empleó un proceso estocástico de tipo browniano geométrico junto con simulación de Montecarlo para anticipar los precios en un horizonte de un año en el mercado bursátil y, de esta manera, identificar las fluctuaciones impredecibles de cada conjunto de datos. En líneas generales, los resultados de la simulación demostraron una tendencia media estable a pesar de la naturaleza aleatoria del proceso, con notables incrementos en los precios del petróleo brent, el cobre del Reino Unido y los Estados Unidos, así como en el acero en barra. Por otro lado, los precios del acero HRC permanecieron constantes, mientras se anticipó una disminución significativa en los precios del gas natural en comparación con sus valores históricos promedio.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.46661/rev.metodoscuant.econ.empresa.8541",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5817/erb2022-2-11",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5817/erb2022-2-11",
+            "title": "De aquella manera tiene su aquel : emergencia de un \"marcador aproximativo\" en el español del siglo XXI",
+            "publicationDate": "2022",
+            "workType": "journal-article",
+            "authors": [
+              "Florencio del Barrio de la Rosa"
+            ],
+            "source": "Études romanes de Brno",
+            "abstract": "El presente trabajo analiza la locución adverbial de aquella manera como \"marcador aproximativo\" en el español del siglo XXI. El desarrollo de esta locución se amolda a los subprocesos de la gramaticalización tradicional, pero plantea, al mismo tiempo, una serie de problemas teóricos concernientes el punto de partida del cambio. El principal de ellos consiste en la transformación de un elemento gramatical (el demostrativo aquel) en (una parte de) una pieza léxica, con lo que su estudio permitirá indagar en la incidencia de un fenómeno como la deixis en los procesos de gramaticalización. Los datos se obtienen de corpus del español del tercer milenio de ámbito escrito y oral. El trabajo, por lo tanto, ha de considerarse una primera descripción de un elemento candidato a formar parte del catálogo de rasgos definitorios del español del tercer milenio.",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.5817/erb2022-2-11",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.12706/itea.2018.009",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.12706/itea.2018.009",
+            "title": "Nota técnica: El área corporal en bovino de engorde está más correlacionada con la longitud corporal que con el peso corporal",
+            "publicationDate": "2018-06",
+            "workType": "journal-article",
+            "authors": [
+              "Pere M. Parés-Casanova"
+            ],
+            "source": "Informacion Tecnica Economica Agraria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.12706/itea.2018.009",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "d032bbe7ca01a57fd4ab",
+    "slug": "analisis-de-asociacion-genomica-de-rasgos-productivos-en-la-raza-equina",
+    "title": "Análisis de asociación genómica de rasgos productivos en la raza equina Kushum",
+    "excerpt": "Un estudio de asociación de genoma completo (GWAS) identifica marcadores SNP vinculados a características morfológicas y de peso en yeguas de la región de Kazajistán Occidental.",
+    "category": "biotecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-26T09:42:12.226Z",
+    "tags": [
+      "biotecnologia",
+      "biochemistry-genetics-and-molecular-biology",
+      "genetic-and-phenotypic-traits-in-livestock",
+      "genetic-mapping-and-diversity-in-plants-and-animals",
+      "veterinary-equine-medical-research"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Metodología y muestreo genómico",
+        "paragraphs": [
+          "El estudio se centró en la identificación de polimorfismos de nucleótido único (SNP) asociados a rasgos de importancia económica en la raza Kushum. Para ello, se utilizaron muestras de folículos pilosos obtenidas de 256 yeguas de entre 5 y 9 años de edad, criadas bajo condiciones uniformes en la región de Kazajistán Occidental. El proceso incluyó la extracción de ADN mediante el kit DNA-Extran-2 y el genotipado con el array Equine80k en el sistema Illumina iScan. Tras aplicar filtros de control de calidad, como la frecuencia de alelos menores y el equilibrio de Hardy-Weinberg, se seleccionaron 83,869 sitios polimórficos para el análisis mediante modelos de regresión lineal en PLINK."
+        ]
+      },
+      {
+        "heading": "Hallazgos de marcadores asociados a rasgos físicos",
+        "paragraphs": [
+          "Los resultados del análisis GWAS muestran asociaciones específicas para diversas variables de conformación. Se identificaron once SNPs con efectos positivos y negativos para el peso vivo, mientras que para la longitud corporal oblicua se detectaron trece SNPs altamente significativos, todos con coeficientes de regresión negativos. Destaca el marcador BIEC2_576849 por su contribución a la variabilidad de la longitud corporal (R² = 0.753). Asimismo, se hallaron veintiséis SNPs asociados a la alzada, con efectos positivos notables en los marcadores BIEC2_416609 y BIEC2_925525, además de marcadores para el perímetro torácico y la circunferencia del metacarpo."
+        ]
+      },
+      {
+        "heading": "Interpretación de la arquitectura genética",
+        "paragraphs": [
+          "La investigación concluye que los rasgos de productividad y conformación estudiados poseen una naturaleza poligénica compleja. La detección de múltiples SNPs con efectos multidireccionales, especialmente en la circunferencia del metacarpo, sugiere que estas características no dependen de un único locus, sino de la interacción de diversos marcadores genéticos. El uso de pruebas de Wald y gráficos de Manhattan permitió evaluar la significancia estadística de estas asociaciones, aunque el estudio se limita a la identificación de marcadores en una población específica de yeguas, lo que define el alcance de las conclusiones sobre la variabilidad genética observada."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio logra identificar marcadores SNP clave para rasgos económicos en la raza Kushum, destacando la complejidad poligénica de la conformación equina. No obstante, los hallazgos se circunscriben a la población de 256 yeguas analizadas y a los rasgos específicos evaluados mediante el array Equine80k."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "ПОЛНОГЕНОМНЫЙ ПОИСК АССОЦИАЦИЙ (GWAS) ХОЗЯЙСТВЕННО-ПОЛЕЗНЫХ ПРИЗНАКОВ У ЛОШАДЕЙ КУШУМСКОЙ ПОРОДЫ",
+        "url": "https://doi.org/10.52578/3134-8572-2026-4-148-162"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
