@@ -1,6 +1,6 @@
 # Propuesta de estandarización para modelos in vivo en inmunoterapia contra el cáncer
 
-> Propuesta editorial pendiente de aprobación humana. No está publicada.
+> Artículo publicado tras aprobación editorial manual.
 
 Un análisis sobre la hoja de ruta propuesta por la red IMMUNO-model para mitigar la inconsistencia en la traslación de hallazgos preclínicos a la práctica clínica.
 
