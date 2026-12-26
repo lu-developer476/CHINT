@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T18:37:40.381Z",
+  "updatedAt": "2026-12-26T01:04:58.105Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -10425,41 +10425,40 @@
     {
       "id": "a822b26aca6afb40762f",
       "candidateTitle": "Charting a new path for inhalation NAMs: integrating single-cell biology, legacy data, and human-relevant models",
-      "generatedAt": "2026-12-25T18:37:22.182Z",
+      "generatedAt": "2026-12-26T01:04:15.945Z",
       "model": "@cf/google/gemma-4-26b-a4b-it",
-      "status": "rejected_insufficient_relevant_evidence",
+      "status": "draft_pending_editorial_review",
       "sourceMode": "multi_source_analysis",
       "draft": {
         "title": "Hacia un nuevo paradigma en la toxicología por inhalación: integración de biología de célula única y datos históricos",
         "dek": "Propuesta de un marco metodológico basado en scRNA-seq y deconvolución computacional para mejorar la relevancia humana de los modelos de evaluación de seguridad respiratoria.",
-        "summary": "El desarrollo de Metodologías de Nuevo Enfoque (NAMs) busca reducir la experimentación animal en toxicología respiratoria. Sin embargo, los modelos actuales presentan dificultades para replicar la complejidad celular pulmonar y los mecanismos biológicos subyacentes, especialmente ante nanomateriales de carbono. Se propone un marco que integre la secuenciación de ARN de célula única (scRNA-seq) y la deconvolución de datos transcriptómicos heredados para crear un atlas toxicológico con base mecánica.",
+        "summary": "El desarrollo de Metodologías de Nuevo Enfoque (NAMs) busca reducir la experimentación animal en toxicología respiratoria. Sin embargo, los modelos actuales presentan dificultades para replicar la complejidad celular pulmonar y los mecanismos biológicos subyacentes, especialmente ante nanomateriales de carbono. Se propone un marco que integra la secuenciación de ARN de célula única (scRNA-seq) y la deconvolución de datos transcriptómicos heredados para establecer un atlas toxicológico con base mecánica.",
         "category": "biotecnologia",
         "sections": [
           {
             "heading": "Limitaciones de los modelos actuales en toxicología respiratoria",
-            "paragraph": "La toxicología por inhalación enfrenta desafíos críticos para lograr una evaluación de seguridad con relevancia humana real. Según la fuente principal, los modelos in vitro actuales suelen reproducir resultados fenotípicos aislados sin capturar los mecanismos biológicos que impulsan los efectos adversos. Esta deficiencia es notable en el estudio de nanomateriales basados en carbono (CBNs), donde las interacciones entre propiedades fisicoquímicas y respuestas pulmonares regionales son aún insuficientes para establecer marcos de validación mecánicamente fundamentados.",
+            "paragraph": "La toxicología por inhalación enfrenta desafíos críticos para lograr una evaluación de seguridad con alta relevancia humana. Según la fuente principal, los modelos in vitro actuales suelen reproducir resultados fenotípicos aislados sin capturar los mecanismos biológicos que impulsan los efectos adversos. Esta deficiencia es notable en el estudio de nanomateriales basados en carbono (CBNs), donde las interacciones entre propiedades fisicoquímicas y respuestas pulmonares regionales son aún complejas y difíciles de modelar con precisión mediante métodos convencionales.",
             "source_ids": [
               "openalex:https://openalex.org/W7254146417"
             ]
           },
           {
-            "heading": "La biología de célula única como eje de validación",
-            "paragraph": "La integración de la tecnología scRNA-seq permite identificar que las respuestas pulmonares a nanomateriales son orquestadas por interacciones dinámicas entre poblaciones epiteliales, inmunes y mesenquimales. Se plantea que los estados celulares definidos in vivo deben servir como objetivos de diseño para las próximas NAMs. En este contexto, herramientas de análisis de datos de célula única, como el paquete Monet para la construcción de espacios latentes basados en PCA, representan avances en la gestión de la alta dimensionalidad de estos datos complejos.",
+            "heading": "Integración de scRNA-seq y herramientas computacionales",
+            "paragraph": "Para superar estas barreras, se propone utilizar la secuenciación de ARN de célula única (scRNA-seq) para identificar estados celulares dinámicos en poblaciones epiteliales, inmunes y mesenquimales. La literatura técnica sugiere que la integración de datos de diversas modalidades es un reto complejo; por ejemplo, el uso de modelos de aprendizaje profundo como scDART busca aprender relaciones entre scRNA-seq y scATAC-seq. Asimismo, herramientas como Monet permiten abordar la alta dimensionalidad y el ruido inherente a estos datos mediante espacios latentes basados en PCA, facilitando la integración de múltiples conjuntos de datos.",
             "source_ids": [
-              "openalex:https://openalex.org/W7254146417",
+              "crossref:10.1101/2021.04.16.440230",
               "crossref:10.1101/2020.06.08.140673"
             ]
           },
           {
-            "heading": "Integración de datos y modelos predictivos",
-            "paragraph": "El marco propuesto sugiere utilizar la deconvolución computacional de conjuntos de datos transcriptómicos históricos para extraer información de estados celulares. Al integrar estas firmas con los marcos de Rutas de Resultados Adversos (AOP), se busca establecer un atlas toxicológico anclado en mecanismos in vivo. La capacidad de integrar diferentes modalidades de datos, como se explora en modelos de aprendizaje profundo para relacionar scRNA-seq y scATAC-seq, podría ser fundamental para fortalecer la capacidad predictiva de estas nuevas metodologías.",
+            "heading": "Propuesta de un atlas toxicológico basado en mecanismos",
+            "paragraph": "El objetivo final es construir un atlas toxicológico anclado en mecanismos in vivo mediante la deconvolución computacional de conjuntos de datos transcriptómicos históricos. Al integrar estas firmas con marcos de Vías de Resultados Adversos (AOP), se busca que los estados celulares definidos sirvan como estándares de validación para las próximas generaciones de NAMs. Este enfoque permitiría estrategias de agrupación de materiales y lectura cruzada (read-across), maximizando el valor de los datos existentes bajo los principios de las 3R para reducir el uso de animales.",
             "source_ids": [
-              "openalex:https://openalex.org/W7254146417",
-              "crossref:10.1101/2021.04.16.440230"
+              "openalex:https://openalex.org/W7254146417"
             ]
           }
         ],
-        "conclusion": "La propuesta busca transicionar hacia modelos de toxicología sin animales mediante el uso de estados celulares de alta resolución y datos históricos. Si bien la integración de scRNA-seq y deconvolución computacional ofrece una ruta para crear atlas mecánicos, la eficacia de este marco depende de la capacidad de capturar fielmente la complejidad de las interacciones celulares y la precisión de las herramientas de integración de datos multidimensionales."
+        "conclusion": "La propuesta busca transicionar de modelos fenotípicos hacia modelos mecanísticos mediante la integración de biología de célula única y datos históricos. Si bien las herramientas computacionales para la integración de datos (como scDART o Monet) existen, la eficacia de este nuevo marco para predecir respuestas a nanomateriales de carbono depende de la capacidad de establecer estados celulares in vivo como referentes válidos. La investigación subraya la necesidad de conectar la complejidad celular con la toxicología predictiva."
       },
       "references": [
         {
@@ -10530,12 +10529,14 @@
           "generatedAt": "2026-12-25T10:08:53.254Z",
           "rejectedAt": "2026-12-25T10:09:42.865Z",
           "reason": "Las referencias externas no superaron el filtro de coincidencia temática entre el tema del candidato y los títulos/resúmenes bibliográficos."
+        },
+        {
+          "status": "rejected_insufficient_relevant_evidence",
+          "generatedAt": "2026-12-25T18:37:22.182Z",
+          "rejectedAt": "2026-12-25T18:37:40.172Z",
+          "reason": "Las referencias externas no superaron el filtro de coincidencia temática entre el tema del candidato y los títulos/resúmenes bibliográficos."
         }
-      ],
-      "editorialRejection": {
-        "rejectedAt": "2026-12-25T18:37:40.172Z",
-        "reason": "Las referencias externas no superaron el filtro de coincidencia temática entre el tema del candidato y los títulos/resúmenes bibliográficos."
-      }
+      ]
     },
     {
       "id": "c15a631aad3686bdbe1f",
@@ -10900,6 +10901,156 @@
       ],
       "proposalPath": "editorial/proposals/0586026ff2fcd96e1b81.json",
       "proposalCommittedAt": "2026-12-25T18:37:40.381Z"
+    },
+    {
+      "id": "4ec8539c8a4a6e3cb527",
+      "candidateTitle": "Ozempic may become less effective every time you stop and restart it",
+      "generatedAt": "2026-12-26T01:03:53.808Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la eficacia intermitente de los fármacos Ozempic y Wegovy",
+        "dek": "Un estudio experimental en modelos murinos sugiere que la interrupción recurrente del tratamiento podría comprometer los beneficios de la pérdida de peso mediante mecanismos biológicos de protección muscular.",
+        "summary": "Investigación preliminar indica que el patrón de administración intermitente de fármacos como Ozempic o Wegovy podría reducir su efectividad comparado con el uso continuo, según resultados observados en ratones.",
+        "category": "ciencia",
+        "sections": [
+          {
+            "heading": "Observaciones sobre el patrón de administración",
+            "paragraph": "El estudio analizado examina cómo la interrupción y el reinicio sucesivo de tratamientos con Ozempic o Wegovy afectan los resultados de la pérdida de peso. La investigación se centra en la hipótesis de que este patrón de uso intermitente podría socavar los beneficios terapéuticos esperados. Los datos obtenidos en el modelo experimental sugieren que la continuidad en la administración es un factor determinante para la eficacia del fármaco en el control del peso corporal.",
+            "source_ids": [
+              "primary:4ec8539c8a4a6e3cb527"
+            ]
+          },
+          {
+            "heading": "Mecanismos biológicos y resultados cuantitativos",
+            "paragraph": "Los investigadores proponen que la intermitencia en el tratamiento podría activar un mecanismo biológico oculto cuya función es la protección de la masa muscular. En términos cuantitativos, el estudio reporta que, tras dos meses de retomar un tratamiento constante, los ratones que habían recibido dosis intermitentes previamente pesaban un 20% más que aquellos sujetos a un tratamiento continuo. Este hallazgo apunta a una respuesta adaptativa del organismo ante la discontinuidad.",
+            "source_ids": [
+              "primary:4ec8539c8a4a6e3cb527"
+            ]
+          },
+          {
+            "heading": "Alcance y limitaciones del estudio",
+            "paragraph": "Es fundamental señalar que los resultados presentados se derivan exclusivamente de un estudio realizado en ratones, lo que limita la extrapolación directa de estas conclusiones a la fisiología humana. Aunque la hipótesis sobre la protección de la masa muscular ofrece una explicación para la menor eficacia observada, la investigación actual no establece una causalidad definitiva en humanos ni detalla la naturaleza exacta de dicho mecanismo biológico.",
+            "source_ids": [
+              "primary:4ec8539c8a4a6e3cb527"
+            ]
+          }
+        ],
+        "conclusion": "El estudio sugiere que la intermitencia en el uso de Ozempic o Wegovy podría reducir su eficacia para la pérdida de peso, posiblemente debido a mecanismos de protección muscular. No obstante, los hallazgos se limitan a modelos murinos y requieren validación en otros contextos biológicos."
+      },
+      "references": [
+        {
+          "recordId": "primary:4ec8539c8a4a6e3cb527",
+          "provider": "Fuente primaria",
+          "title": "Ozempic may become less effective every time you stop and restart it",
+          "abstract": "A new study in mice suggests that repeatedly stopping and restarting Ozempic or Wegovy could undermine their weight-loss benefits, potentially by triggering a hidden biological mechanism that protects muscle mass. Even after two months of resumed consistent treatment, mice previously given the drug intermittently remained 20% heavier than those treated continuously.",
+          "publicationDate": "2026-12-25T08:56:25.000Z",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "ac333d5bead81aa5f2dc",
+      "candidateTitle": "Beyond immune escape: tumour burden and comorbidities shape immune profiles in Tasmanian Devils with transmissible cancer",
+      "generatedAt": "2026-12-26T01:04:36.375Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la respuesta inmunitaria y hematológica ante el cáncer transmisible en el demonio de Tasmania",
+        "dek": "Un estudio sobre el DFT1 investiga cómo la carga tumoral y las comorbilidades, como la parasitosis, influyen en los perfiles hematológicos de Sarcophilus harrisii.",
+        "summary": "La investigación analiza la relación entre el cáncer facial del demonio de Tasmania (DFT1) y las alteraciones en la sangre. El estudio sugiere que los cambios observados no son una respuesta adaptativa específica contra el tumor, sino una respuesta inflamatoria innata vinculada al volumen tumoral, la carga de parásitos y las infecciones secundarias.",
+        "category": "biotecnologia",
+        "sections": [
+          {
+            "heading": "Contexto del cáncer clonal DFT1",
+            "paragraph": "El DFT1 es un cáncer clonal infeccioso que ha provocado descensos poblacionales críticos en los demonios de Tasmania. Aunque se sabe que este tumor evade el reconocimiento del sistema inmunitario adaptativo mediante la regulación a la baja de las moléculas del complejo mayor de histocompatibilidad clase I, los individuos afectados presentan cambios hematológicos notables. El estudio busca determinar si estas variaciones son una respuesta directa al tumor o el resultado de procesos patológicos más amplios asociados a la enfermedad.",
+            "source_ids": [
+              "primary:ac333d5bead81aa5f2dc"
+            ]
+          },
+          {
+            "heading": "Variables hematológicas y comorbilidades",
+            "paragraph": "Mediante el análisis de muestras de sangre de 86 individuos sanos y 55 afectados, se identificó que el volumen tumoral y la carga de parásitos gastrointestinales se asocian con mayores porcentajes de neutrófilos, concentraciones de plaquetas y relaciones neutrófilo-linfocito y plaqueta-linfocito. Asimismo, se observaron menores porcentajes de linfocitos y eosinófilos. Las infecciones secundarias también se vincularon con un incremento en los neutrófilos, evidenciando una respuesta inmunitaria innata y generalizada.",
+            "source_ids": [
+              "primary:ac333d5bead81aa5f2dc"
+            ]
+          },
+          {
+            "heading": "Interpretación de la respuesta inmunitaria",
+            "paragraph": "Los hallazgos indican que las alteraciones hematológicas reflejan una respuesta inflamatoria e innata vinculada al aumento de la carga tumoral y las comorbilidades, en lugar de una respuesta inmunitaria adaptativa eficaz contra el tumor. El estudio propone que las relaciones neutrófilo-linfocito y plaqueta-linfocito podrían servir como indicadores del estado inflamatorio, aunque los autores señalan que su utilidad como marcadores de salud requiere de una validación adicional para ser confirmada.",
+            "source_ids": [
+              "primary:ac333d5bead81aa5f2dc"
+            ]
+          }
+        ],
+        "conclusion": "El estudio logra diferenciar los efectos de la carga tumoral y las comorbilidades en el perfil hematológico del demonio de Tasmania, explicando la coexistencia de la evasión inmunitaria con la activación inmunitaria medible. No obstante, la eficacia de los ratios hematológicos como marcadores diagnósticos permanece como una hipótesis que requiere mayor validación científica."
+      },
+      "references": [
+        {
+          "recordId": "primary:ac333d5bead81aa5f2dc",
+          "provider": "Fuente primaria",
+          "title": "Beyond immune escape: tumour burden and comorbidities shape immune profiles in Tasmanian Devils with transmissible cancer",
+          "abstract": "Devil facial tumour disease 1 (DFT1) is an infectious clonal cancer that has caused severe population declines in Tasmanian Devils Sarcophilus harrisii. Although DFT1 evades adaptive immune recognition by downregulating major histocompatibility complex class I molecules, affected Tasmanian Devils show marked haemotological changes. The drivers of these changes, and whether they reflect responses to the tumour itself or broader disease-associated processes, remain unclear. We investigated the effects of tumour burden, parasite load, and secondary infection on haematological variation in wild Tasmanian Devils, extending previous work that largely compared healthy and diseased individuals. Whole-blood samples from healthy (N = 86) and DFT1-affected (N = 55) individuals were analysed. Tumour volume and gastrointestinal parasite burden were consistently associated with higher neutrophil percentages, neutrophil-to-lymphocyte and platelet-to-lymphocyte ratios, and platelet concentrations, alongside lower lymphocyte and eosinophil percentages. Secondary infection was also associated with increased neutrophil percentages. Several haematological measures varied with age, and DFT1-associated increases in white blood cell and neutrophil counts were more pronounced in males than females. These findings indicate that the haematological changes in DFT1-affected animals reflect a broad inflammatory and innate immune response associated with increasing tumour burden, parasitism, and secondary infection, rather than an effective tumour-specific adaptive immune response. By separating the effects of tumour burden and associated comorbidities, this study helps reconcile previous evidence of DFT1 immune escape with the measurable immune activation observed in diseased animals. Neutrophil-to-lymphocyte and platelet-to-lymphocyte ratios may have potential as indicators of inflammatory status and disease progression in wild Tasmanian Devils, although their utility as health markers requires further validation.",
+          "publicationDate": "2026-12-24T00:00:00.000Z",
+          "source": "OpenAlex — Veterinary",
+          "url": "https://doi.org/10.1071/az26066",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "2a7bf01a91181cf416b9",
+      "candidateTitle": "Are there differences in behavioural sensitivity among aquatic animal groups? An approach through sensitivity distribution models",
+      "generatedAt": "2026-12-26T01:04:58.104Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la sensibilidad conductual en grupos de animales acuáticos mediante modelos de distribución",
+        "dek": "Un estudio basado en la base de datos USEPA Ecotox examina las variaciones en la respuesta conductual de crustáceos, peces y moluscos ante la exposición química, identificando diferencias en la sensibilidad y sesgos taxonómicos.",
+        "summary": "La investigación utiliza modelos de distribución de toxicidad química (CTD) para comparar cómo distintos grupos de fauna acuática responden conductualmente a diversos compuestos. Los resultados sugieren que los crustáceos presentan una mayor sensibilidad en comparación con peces y moluscos, aunque el análisis advierte sobre una marcada dependencia de unas pocas especies representativas en la literatura actual.",
+        "category": "naturaleza",
+        "sections": [
+          {
+            "heading": "Metodología y enfoque de la investigación",
+            "paragraph": "El estudio emplea un enfoque comparativo para evaluar la sensibilidad conductual de crustáceos, peces y moluscos frente a un espectro de compuestos químicos. Mediante la consulta de la base de datos USEPA Ecotox, se seleccionaron los valores EC50 y LOEC como indicadores de efectos adversos. La investigación utiliza modelos de distribución de toxicidad química (CTD) para modelar dicha sensibilidad, buscando abordar el desafío que supone la diversidad de respuestas conductuales en los bioensayos ecotoxicológicos actuales.",
+            "source_ids": [
+              "primary:2a7bf01a91181cf416b9"
+            ]
+          },
+          {
+            "heading": "Diferencias en sensibilidad y patrones de comportamiento",
+            "paragraph": "Los datos indican que los crustáceos muestran la menor concentración de peligro (HC50) con 0.029 mg/L, cifra que representa casi la mitad de la concentración observada en peces. Se observaron patrones distintos según el grupo: el consumo de alimento fue el comportamiento predominante en crustáceos (48.5%), la natación en peces (23.7%) y la tasa de filtración en moluscos (23.2%). Además, se detectó que los metales y compuestos organometálicos tienen mayor presencia en moluscos y crustáceos, a diferencia de los peces.",
+            "source_ids": [
+              "primary:2a7bf01a91181cf416b9"
+            ]
+          },
+          {
+            "heading": "Limitaciones y sesgos taxonómicos identificados",
+            "paragraph": "El análisis revela un sesgo taxonómico significativo en los estudios de comportamiento. Tres especies concentran la mitad de todos los estudios realizados: Danio rerio y Pimephales promelas en peces (62.6% de sus casos), Daphnia magna en crustáceos (41.2%) y Dreissena polymorpha en moluscos (17%). Esta concentración de datos en un número reducido de organismos limita la representatividad de los hallazgos, lo que lleva a los autores a recomendar una expansión en la diversidad de especies evaluadas en la ecotoxicología conductual.",
+            "source_ids": [
+              "primary:2a7bf01a91181cf416b9"
+            ]
+          }
+        ],
+        "conclusion": "El estudio establece que los crustáceos poseen una mayor sensibilidad conductual ante químicos que los peces y moluscos, basándose en modelos CTD. No obstante, la validez de estas generalizaciones está condicionada por un fuerte sesgo hacia especies específicas, lo que sugiere que los resultados actuales reflejan más la respuesta de organismos modelo que la diversidad biológica total de los ecosistemas acuáticos."
+      },
+      "references": [
+        {
+          "recordId": "primary:2a7bf01a91181cf416b9",
+          "provider": "Fuente primaria",
+          "title": "Are there differences in behavioural sensitivity among aquatic animal groups? An approach through sensitivity distribution models",
+          "abstract": "Behaviour acts as an early warning signal of chemical exposure, manifesting across a wide range of animal groups. However, the wide diversity of behavioural responses across animal groups poses a significant challenge for the selection of suitable species and endpoints in ecotoxicological bioassays. This study aims to compare the behavioural sensitivity of animal groups across a broad spectrum of chemical compounds and aquatic species. The USEPA Ecotox database was queried to identify studies assessing behaviours. EC50 and LOEC values were selected as endpoints indicative of adverse effects. Behavioural sensitivity was modelled using Chemical Toxicity Distributions (CTDs) for crustaceans, fish and molluscs. In fish, two species (Danio rerio and Pimephales promelas) represented 62.6% of the fish cases, in crustaceans Daphnia magna 41.2%, and in molluscs Dreissena polymorpha 17%. Behaviours related to food consumption were the most prevalent in crustaceans (48.5%), swimming-related behaviours in fishes (23.7%), and filtration rate behaviours in molluscs (23.2%). Crustaceans showed the lowest hazardous concentration (HC50) among the three groups (0.029 mg/L), corresponding to nearly half the concentration for fish. Crustaceans also exhibited the lowest mean study duration (6.85 days). Metals and organometallic compounds accounted for a higher proportion than organic compounds in molluscs and crustaceans. The opposite pattern was found in fish. This study revealed higher behavioural sensitivity in crustaceans, with a strong bias toward the cladoceran Daphnia magna. Overall, three species accounted for half of all behavioural studies, reflecting a pronounced taxonomic bias. Therefore, it is recommended to expand the range of species tested in behavioural ecotoxicology.",
+          "publicationDate": "2026-12-15T00:00:00.000Z",
+          "source": "OpenAlex — Veterinary",
+          "url": "https://doi.org/10.21203/rs.3.rs-11537624/v1",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
