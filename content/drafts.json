@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T17:35:56.289Z",
+  "updatedAt": "2026-12-26T21:38:10.463Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -11477,6 +11477,206 @@
       ],
       "proposalPath": "editorial/proposals/f3fbf924d9e28dbd9172.json",
       "proposalCommittedAt": "2026-12-26T17:35:56.289Z"
+    },
+    {
+      "id": "0058352346aaa50a10a1",
+      "candidateTitle": "Design and Analysis of Nano Medical Foundation Models",
+      "generatedAt": "2026-12-26T21:37:32.485Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis del diseño y evaluación de modelos de lenguaje médicos de escala nano",
+        "dek": "Un estudio propone un flujo de trabajo para la creación de modelos de lenguaje de menos de 100 millones de parámetros optimizados para tareas de respuesta médica.",
+        "summary": "El documento presenta una metodología para diseñar modelos de lenguaje (LM) de arquitectura decoder-only desde cero, enfocados en el ámbito médico. Mediante el uso de datos sintéticos y un ajuste de hiperparámetros, se desarrolló un modelo de 51.5 millones de parámetros que busca eficiencia en entornos de bajos recursos.",
+        "category": "inteligencia-artificial",
+        "sections": [
+          {
+            "heading": "Metodología de diseño y generación de datos",
+            "paragraph": "La investigación establece un flujo de trabajo reproducible centrado en la creación de modelos de lenguaje con menos de 100 millones de parámetros. El proceso integra la generación de datos sintéticos, el ajuste de hiperparámetros arquitectónicos y un sistema de evaluación de tres niveles. Para la formación, se utilizó un conjunto de datos sintéticos de aproximadamente 318,000 muestras, las cuales fueron generadas empleando el modelo Qwen3-14B en calidad de modelo instructor para este propósito específico.",
+            "source_ids": [
+              "primary:0058352346aaa50a10a1"
+            ]
+          },
+          {
+            "heading": "Resultados de rendimiento y comparativa",
+            "paragraph": "El modelo resultante, con una arquitectura de 51.5 millones de parámetros, fue evaluado frente a un conjunto de datos estándar utilizando ChatGPT-5. Los resultados indican una tasa de respuestas correctas del 38%, cifra que supera el 13% obtenido por BioGPT, un modelo de 347 millones de parámetros. Además, el estudio reporta que la fluidez en inglés y la corrección gramatical del modelo propuesto se mantuvieron consistentemente por encima del 90% en todos los niveles de capacidad evaluados.",
+            "source_ids": [
+              "primary:0058352346aaa50a10a1"
+            ]
+          },
+          {
+            "heading": "Implementación en entornos de bajos recursos",
+            "paragraph": "Con el objetivo de demostrar la utilidad práctica para la inferencia local en dispositivos con recursos limitados, los autores realizaron un despliegue del modelo en un robot humanoide ROBOTIS OP3. Esta implementación permitió ejecutar tareas de preguntas y respuestas médicas directamente en el dispositivo. El enfoque busca validar si la reducción de la escala del modelo permite mantener la funcionalidad necesaria para aplicaciones robóticas sin depender de infraestructuras de computación masivas.",
+            "source_ids": [
+              "primary:0058352346aaa50a10a1"
+            ]
+          }
+        ],
+        "conclusion": "El estudio demuestra que un modelo pequeño y especializado puede superar en precisión a modelos de mayor escala en el dominio médico. No obstante, los hallazgos se basan en un flujo de trabajo que depende de datos sintéticos y una evaluación específica, lo que define el alcance de su efectividad en tareas de respuesta médica local."
+      },
+      "references": [
+        {
+          "recordId": "primary:0058352346aaa50a10a1",
+          "provider": "Fuente primaria",
+          "title": "Design and Analysis of Nano Medical Foundation Models",
+          "abstract": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyperparameter tuning, and a three-level evaluation methodology measuring training-set memorization, paraphrase generalization, and knowledge-based generalization. A synthetic dataset of approximately 318,000 samples was generated using Qwen3-14B as the teacher model, and hyperparameter tuning led to the selection of a 51.5-million-parameter architecture. Evaluated on a gold-standard dataset using ChatGPT-5, the proposed model correctly answered 38% of questions, compared to 13% achieved by BioGPT (347M parameters), demonstrating that a tailored small model can outperform a domain-specific model nearly seven times its size. Across all capability levels, English fluency and grammatical correctness consistently exceeded 90%. To demonstrate practical utility for local, low-resource inference, the model was deployed onto a ROBOTIS OP3 humanoid robot for on-device medical QA. Overall, the propose",
+          "publicationDate": "2026-12-25T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.39824",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "866bd2b12c2a91e821a6",
+      "candidateTitle": "In Vitro Antibacterial Activity of Alpinia galanga Rhizome Essential Oil Against Escherichia coli and Salmonella: Chemical Profiling, Granule Formulation, and Preliminary Evaluation in Nursery Pigs",
+      "generatedAt": "2026-12-26T21:37:49.524Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Evaluación del aceite esencial de Alpinia galanga como ingrediente fitogénico en la producción porcina",
+        "dek": "Un estudio analiza la composición química y la actividad antibacteriana del aceite de Alpinia galanga, reportando resultados preliminares en cerdos de destete.",
+        "summary": "La investigación examina el potencial del aceite esencial del rizoma de Alpinia galanga para reducir el uso de antimicrobianos en la industria porcina. El estudio abarca desde el perfil químico mediante GC-MS hasta ensayos in vitro contra E. coli y Salmonella, concluyendo con una prueba de alimentación descriptiva en cerdos.",
+        "category": "naturaleza",
+        "sections": [
+          {
+            "heading": "Perfil químico y actividad antibacteriana in vitro",
+            "paragraph": "El análisis químico mediante GC-MS identificó siete constituyentes, destacando el 1,8-cineol (36.33%) y el acetato de 4-alilfenilo (32.14%) como los componentes con mayor área de pico relativa. En pruebas in vitro, el aceite mostró concentraciones inhibitorias y bactericidas mínimas contra aislados de Escherichia coli y Salmonella derivados de cerdos, situándose entre 2 y 16 mg/mL. Los ensayos de reducción temporal indicaron una disminución rápida de los recuentos bacterianos, sin detectar colonias de E. coli ATCC 25922 tras 10 minutos de exposición.",
+            "source_ids": [
+              "primary:866bd2b12c2a91e821a6"
+            ]
+          },
+          {
+            "heading": "Observaciones morfológicas y limitaciones técnicas",
+            "paragraph": "Mediante microscopía electrónica de barrido (SEM), se observaron alteraciones morfológicas asociadas a la exposición bacteriana. No obstante, el estudio señala una limitación metodológica importante: debido a la falta de controles SEM disponibles, no fue posible establecer la contribución específica del aceite esencial en dichas alteraciones. Este factor impide atribuir con certeza los cambios estructurales observados únicamente a la acción del compuesto estudiado, manteniendo la observación en un plano descriptivo.",
+            "source_ids": [
+              "primary:866bd2b12c2a91e821a6"
+            ]
+          },
+          {
+            "heading": "Evaluación preliminar en cerdos de destete",
+            "paragraph": "En un ensayo de alimentación de 35 días con 72 cerdos, la suplementación con gránulos de aceite esencial (2 kg/tonelada) mostró valores numéricamente superiores en peso corporal final, ganancia diaria promedio y altura de vellosidades intestinales frente al grupo control. Asimismo, se registraron observaciones descriptivas de menor incidencia de diarrea y menores recuentos de E. coli en heces. Sin embargo, la ausencia de datos originales de alimentación y de salidas estadísticas detalladas impide establecer la eficacia dietética de forma concluyente.",
+            "source_ids": [
+              "primary:866bd2b12c2a91e821a6"
+            ]
+          }
+        ],
+        "conclusion": "El estudio identifica componentes clave en el aceite de Alpinia galanga con actividad antibacteriana in vitro. Aunque los resultados en cerdos muestran tendencias numéricas positivas en crecimiento y salud intestinal, la investigación se limita a observaciones descriptivas debido a la falta de datos estadísticos originales, lo que requiere investigaciones adicionales para validar su eficacia como ingrediente fitogénico."
+      },
+      "references": [
+        {
+          "recordId": "primary:866bd2b12c2a91e821a6",
+          "provider": "Fuente primaria",
+          "title": "In Vitro Antibacterial Activity of Alpinia galanga Rhizome Essential Oil Against Escherichia coli and Salmonella: Chemical Profiling, Granule Formulation, and Preliminary Evaluation in Nursery Pigs",
+          "abstract": "The need to reduce antimicrobial use in swine production has encouraged the development of phytogenic feed ingredients. This study investigated the chemical composition, antibacterial activity, granule formulation, and preliminary application of Alpinia galanga essential oil in nursery pigs. Partial GC-MS chemical profiling indicated that 1,8-cineole (36.33%) and 4-allylphenyl acetate (32.14%) had the largest relative peak areas among the seven tentatively identified and reported constituents. The minimum inhibitory and bactericidal concentrations against swine-derived Escherichia coli and Salmonella isolates ranged from 2 to 16 mg/mL. Time-kill assays showed rapid reductions in recoverable bacterial counts, with no E. coli ATCC 25922 colonies detected after 10 min. SEM revealed exposure-associated morphological alterations, although the specific contribution of the essential oil could not be established because of limitations in the available SEM controls. In a preliminary 35-day feeding trial involving 72 nursery pigs, the pigs receiving essential-oil granules at 2 kg/metric ton of feed had numerically higher final body weight (32.13 vs. 28.19 kg), average daily gain (700.00 vs. 590.00 g/day), and intestinal villus height than the unsupplemented pigs. Descriptive observations also indicated numerically lower diarrhea occurrence and a lower percentage of fecal samples with E. coli counts exceeding 107 CFU/g at the end of the feeding trial compared with the control group. Because the original raw feeding-trial data and detailed statistical outputs were no longer available, the feeding-trial findings are presented solely as preliminary descriptive observations and do not establish dietary treatment efficacy. These results support further investigation of standardized A. galanga essential-oil formulations as potential phytogenic feed ingredients for nursery pigs.",
+          "publicationDate": "2026-12-25T00:00:00.000Z",
+          "source": "OpenAlex — Veterinary",
+          "url": "https://doi.org/10.3390/biology0004721559",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "14ec0f00bc1e80783f3b",
+      "candidateTitle": "Scientists discover a surprisingly human trait in baboons",
+      "generatedAt": "2026-12-26T21:37:55.252Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la motivación intrínseca en el aprendizaje de babuinos",
+        "dek": "Un estudio observa cómo ciertos individuos primates priorizan la resolución de tareas complejas sobre recompensas alimentarias inmediatas.",
+        "summary": "Investigadores han documentado un comportamiento en babuinos donde se opta por desafíos cognitivos en lugar de alimento fácil, sugiriendo una posible curiosidad inherente.",
+        "category": "humanidad",
+        "sections": [
+          {
+            "heading": "Observación del comportamiento de elección",
+            "paragraph": "El estudio reporta un fenómeno conductual inusual en el que dos ejemplares de babuino optaron de manera repetida por realizar tareas de mayor dificultad técnica. En lugar de aceptar recompensas alimentarias de fácil obtención, los sujetos seleccionaron desafíos que requerían un mayor esfuerzo cognitivo. Este patrón de elección sugiere que el proceso de resolución de problemas podría estar operando bajo una lógica distinta a la simple búsqueda de sustento inmediato.",
+            "source_ids": [
+              "primary:14ec0f00bc1e80783f3b"
+            ]
+          },
+          {
+            "heading": "Implicaciones sobre la curiosidad animal",
+            "paragraph": "La disposición de los primates hacia tareas complejas plantea la hipótesis de que el aprendizaje podría ser intrínsecamente gratificante para algunas especies. Según los datos presentados, este comportamiento podría ser un indicador de una forma de curiosidad animal más profunda de lo que se había postulado anteriormente en la literatura científica. No obstante, el hallazgo se limita a la observación de estos individuos específicos en un contexto controlado.",
+            "source_ids": [
+              "primary:14ec0f00bc1e80783f3b"
+            ]
+          },
+          {
+            "heading": "Alcance y naturaleza del hallazgo",
+            "paragraph": "Es fundamental precisar que la observación de este rasgo, comparado con capacidades humanas, se basa en la preferencia por el desafío sobre el alimento. El documento sugiere que este descubrimiento revela una dimensión de la cognición primate que merece mayor estudio. Sin embargo, la evidencia se centra en la acción de renunciar a recompensas fáciles, lo que permite proponer la existencia de motivación intrínseca sin establecer leyes universales sobre la inteligencia de la especie.",
+            "source_ids": [
+              "primary:14ec0f00bc1e80783f3b"
+            ]
+          }
+        ],
+        "conclusion": "El estudio identifica una tendencia en dos babuinos a preferir tareas complejas sobre comida fácil, lo que sugiere una posible motivación por el aprendizaje. Aunque esto apunta a una curiosidad profunda, los resultados se limitan a la observación de este comportamiento específico y no permiten generalizar la naturaleza de la cognición en todos los primates."
+      },
+      "references": [
+        {
+          "recordId": "primary:14ec0f00bc1e80783f3b",
+          "provider": "Fuente primaria",
+          "title": "Scientists discover a surprisingly human trait in baboons",
+          "abstract": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
+          "publicationDate": "2026-12-24T10:24:55.000Z",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "9cb17b74f66fd2da46e9",
+      "candidateTitle": "A common dietary fat may be fueling chronic itching",
+      "generatedAt": "2026-12-26T21:38:10.463Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Identificación de un posible desencadenante metabólico del picor crónico",
+        "dek": "Un producto de degradación de una grasa dietética común podría estar vinculado a la activación de receptores sensoriales en condiciones como la psoriasis y el eccema.",
+        "summary": "Investigadores han propuesto que un compuesto derivado de la degradación de una grasa presente en la dieta actúa como un activador de nervios sensoriales, lo que podría explicar parte del picor crónico en ciertas afecciones dermatológicas.",
+        "category": "ciencia",
+        "sections": [
+          {
+            "heading": "Mecanismo de activación sensorial",
+            "paragraph": "El estudio identifica que un producto resultante de la descomposición de una grasa dietética común actúa como un posible desencadenante del picor crónico. Según la investigación, esta molécula específica tiene la capacidad de activar un receptor situado en los nervios sensoriales. Esta activación desencadena una reacción en cadena biológica que culmina en la percepción de la sensación de picor, lo cual podría tener relevancia en cuadros clínicos de psoriasis y eccema.",
+            "source_ids": [
+              "primary:9cb17b74f66fd2da46e9"
+            ]
+          },
+          {
+            "heading": "Evidencia experimental en modelos animales",
+            "paragraph": "Para validar la hipótesis sobre esta vía biológica, los científicos realizaron experimentos utilizando modelos de ratones. Los resultados obtenidos en estos sujetos mostraron que, al interrumpir la vía de señalización identificada, se produjo una reducción significativa en la intensidad del picor. Este hallazgo sugiere que la interacción entre el producto de la grasa y el receptor sensorial es un componente clave en el proceso de generación de la sensación.",
+            "source_ids": [
+              "primary:9cb17b74f66fd2da46e9"
+            ]
+          },
+          {
+            "heading": "Alcance y limitaciones del hallazgo",
+            "paragraph": "Es importante señalar que la evidencia presentada se basa en la observación de una molécula derivada de grasas y su efecto en modelos animales. Aunque los resultados en ratones son prometedores para entender la fisiopatología del picor en la psoriasis y el eccema, el estudio se centra en la identificación de este mecanismo específico. La investigación plantea una hipótesis sobre la conexión entre la dieta y la respuesta sensorial que requiere mayor exploración.",
+            "source_ids": [
+              "primary:9cb17b74f66fd2da46e9"
+            ]
+          }
+        ],
+        "conclusion": "La investigación propone que un derivado de una grasa dietética activa receptores en los nervios sensoriales, provocando picor. Si bien la interrupción de esta vía redujo el síntoma en ratones, los resultados deben interpretarse con cautela al ser un modelo experimental que busca explicar procesos en condiciones como la psoriasis y el eccema."
+      },
+      "references": [
+        {
+          "recordId": "primary:9cb17b74f66fd2da46e9",
+          "provider": "Fuente primaria",
+          "title": "A common dietary fat may be fueling chronic itching",
+          "abstract": "A breakdown product of a common dietary fat may be a hidden trigger behind chronic itching in psoriasis and eczema. Scientists discovered that the molecule activates a receptor on sensory nerves, setting off a chain reaction that produces itch. Disrupting this pathway significantly reduced itching in mice.",
+          "publicationDate": "2026-12-25T03:27:26.000Z",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214215235.htm",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
