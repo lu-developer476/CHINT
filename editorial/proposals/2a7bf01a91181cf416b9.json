@@ -1,0 +1,684 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "2a7bf01a91181cf416b9",
+  "createdAt": "2026-12-26T01:04:58.104Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "openalex-field-https://openalex.org/fields/34",
+    "name": "OpenAlex — Veterinary",
+    "url": "https://doi.org/10.21203/rs.3.rs-11537624/v1",
+    "publishedAt": "2026-12-15T00:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio compara la sensibilidad conductual de crustáceos, peces y moluscos ante diversos compuestos químicos utilizando modelos de distribución de toxicidad química (CTD). Basado en datos de la base de datos USEPA Ecotox, la investigación revela que los crustáceos presentan la mayor sensibilidad conductual, con una concentración de peligro (HC50) de 0.029 mg/L, aproximadamente la mitad de la observada en peces. Se identificó un sesgo taxonómico significativo, donde solo tres especies representan la mitad de todos los estudios conductuales. Además, los tipos de comportamiento predominantes varían según el grupo: consumo de alimento en crustáceos, natación en peces y tasa de filtración en moluscos. El estudio sugiere la necesidad de ampliar la diversidad de especies en la ecotoxicología conductual.",
+    "research_questions": [
+      "¿Existen diferencias significativas en la sensibilidad conductual entre los grupos de crustáceos, peces y moluscos ante la exposición química?",
+      "¿Cómo varía la prevalencia de los tipos de comportamiento evaluados según el grupo taxonómico de los animales acuáticos?",
+      "¿Existe un sesgo taxonómico en la selección de especies para estudios de ecotoxicología conductual?"
+    ],
+    "claims_to_verify": [
+      "Los crustáceos muestran una sensibilidad conductual (HC50) mayor que los peces y moluscos.",
+      "Tres especies específicas representan el 50% de todos los estudios de comportamiento analizados.",
+      "El comportamiento relacionado con el consumo de alimento es el más prevalente en crustáceos.",
+      "Los metales y compuestos organometálicos tienen una mayor proporción de incidencia en moluscos y crustáceos que en peces.",
+      "Daphnia magna representa el 41.2% de los casos estudiados en crustáceos."
+    ],
+    "limitations": [
+      "Existe un marcado sesgo taxonómico en los datos, con una alta concentración de estudios en pocas especies.",
+      "Los resultados en peces están fuertemente representados por solo dos especies (Danio rerio y Pimephales promelas).",
+      "El estudio es un preprint y no ha pasado por revisión por pares.",
+      "La representatividad de los resultados puede estar limitada por la dependencia de la base de datos USEPA Ecotox."
+    ],
+    "suggested_angle": "La necesidad de diversificar las especies de prueba en ecotoxicología para mitigar el sesgo taxonómico y comprender mejor la sensibilidad conductual acuática.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-20T04:23:51.120Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "Los crustáceos muestran una sensibilidad conductual (HC50) mayor que los peces y moluscos.",
+        "searchedAt": "2026-12-20T04:23:46.854Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.1787/888934073379",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888934073379",
+            "title": "Graphique 5.18. Los países de renta media-baja muestran un mayor uso de los sistemas nacionales",
+            "publicationDate": "2019-12-10",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/888934073379",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctt21kk2dt.9",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctt21kk2dt.9",
+            "title": "LOS PECES QUE AMABAN A LOS HOMBRES",
+            "publicationDate": "2018-03-18",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Historias perversas para contarte",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctt21kk2dt.9",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18235/0001262",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18235/0001262",
+            "title": "Estudio de identificación de los bloques económicos, así como los sectores productivos en los que México tendría una mayor oportunidad de integración comercial: Parte II",
+            "publicationDate": "2018-06-30",
+            "workType": "report",
+            "authors": [],
+            "source": null,
+            "abstract": "México es un país con políticas y apertura comercial reconocida. Incluso ante escenarios donde TLCAN transita hacia una realidad de menor apertura, existen segmentos productivos en el país que pueden ser competitivos en distintos mercados mundiales. Este estudio en su segunda parte hace un recuento de los sectores ganadores y perdedores ante escenarios de proteccionismo de Estados Unidos. Posteriormente, se identifican productos y regiones con mayor oportunidad de diversificación geográfica. Finalmente, se presenta un mapa de oportunidades de diversificación geográfica.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18235/0001262",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/j.rmclc.2015.07.009",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/j.rmclc.2015.07.009",
+            "title": "En ausencia de diferencias en gravedad, coste o efectividad de los tratamientos, los noruegos no muestran una mayor disponibilidad a pagar en las enfermedades raras",
+            "publicationDate": "2015-07",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Revista Médica Clínica Las Condes",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/j.rmclc.2015.07.009",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18235/0001263",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18235/0001263",
+            "title": "Estudio de identificación de los bloques económicos, así como los sectores productivos en los que México tendría una mayor oportunidad de integración comercial: Parte I",
+            "publicationDate": "2018-06-30",
+            "workType": "report",
+            "authors": [],
+            "source": null,
+            "abstract": "México es un país con políticas y apertura comercial reconocida. Incluso ante escenarios donde TLCAN transita hacia una realidad de menor apertura, existen segmentos productivos en el país que pueden ser competitivos en distintos mercados mundiales. Este estudio en su primera parte hace un recuento de la inserción actual de México en los distintos mercados de bienes. Posteriormente, presenta un análisis granular de aquellos mercados en donde existe un TLC y donde no y como los productos Mexicanos pueden ocupar espacios. Finalmente, se reflexiona sobre las negociaciones pertinentes para cada caso.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18235/0001263",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Tres especies específicas representan el 50% de todos los estudios de comportamiento analizados.",
+        "searchedAt": "2026-12-20T04:23:47.988Z",
+        "resultCount": 15,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 5
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W102376168",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W102376168",
+            "doi": "https://doi.org/10.31939/vieraea.2005.33.15",
+            "title": "La utilidad del estudio del comportamiento en la conservación de especies",
+            "publicationDate": "2005-01-01",
+            "workType": "article",
+            "authors": [
+              "Miguel Molina Borja"
+            ],
+            "source": "Vieraea Folia scientiarum biologicarum canariensium",
+            "abstract": "Se revisa la importancia de los conocimientos de comportamiento en los programas de conservación de especies animales. Se considera inicialmente la diversidad de agentes y materias implicados en el manejo de la conservación y, posteriormente, se resumen las aportaciones principales que pueden suministrar los conocimientos etológicos en dichos programas. Por ejemplo, conocer el tipo de uso del espacio y de la alimentación de cada población o especie puede contribuir a realizar un manejo adecuado de individuos en poblaciones naturales, estén o no en peligro de extinción. Por otra parte, es muy importante para mejorar el bienestar de los animales que tengan que ser mantenidos en cautividad para diversos fines, como la reproducción. Este aspecto es fundamental para la obtención de crías saludables que, posteriormente, serán los ejemplares a utilizar en programas de recuperación de especies. Además, conocer las peculiaridades del sistema de apareamiento de cada especie o población puede ayudar en la elección del tipo y número de individuos a usar en la reproducción en cautividad o en la suelta de ejemplares al medio natural. El conocimiento de que las hembras de muchas especies eligen i",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.31939/vieraea.2005.33.15",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1643555184",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1643555184",
+            "doi": null,
+            "title": "Los últimos 30 años de estudios de la familia de lagartijas más diversa de Argentina",
+            "publicationDate": "2014-01-01",
+            "workType": "article",
+            "authors": [
+              "Cristian Simón Abdala",
+              "Andrés Sebastián Quinteros"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "La Familia Liolaemidae, integrada por los géneros Ctenoblepharys, Liolaemus y Phymaturus, es la familia más diversa del sector sur de Sudamérica, y ha experimentado un crecimiento imponente en los últimos 30 años. Numerosos estudios relacionados a las diferentes ramas de la Biología se han realizado con los géneros y especies que integran Liolaemidae. Sin embargo los avances taxonómicos y filogenéticos son los más evidentes. El género Liolaemus, es el segundo género más diverso dentro de Iguania y su número de taxa aumenta considerablemente año tras año. El género Phymaturus presenta una diversidad intermedia dentro de la familia, pero en la última década ha casi triplicado su diversidad específica. Debido a la gran diversidad que presenta la familia, desde sus comienzos los arreglos taxonómicos y propuestas filogenéticas han sido cuantiosas, multiplicándose en los últimos años. Es indudable que la creación de la Asociación Herpetológica Argentina en 1983 produjo un avance fundamental en el estudio y conocimiento de la Herpetofauna Argentina, y esto se ve reflejado claramente en la familia Liolaemidae. En este trabajo se realiza una síntesis y actualización taxonómica y filogenétic",
+            "citedByCount": 81,
+            "url": "https://openalex.org/W1643555184",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4288040834",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4288040834",
+            "doi": "https://doi.org/10.11144/javeriana.10554.1268",
+            "title": "Herramientas conceptuales para el estudio del proceso de evaporación acoplado con el comportamiento mecánico de los suelos",
+            "publicationDate": "2020-04-16",
+            "workType": "dissertation",
+            "authors": [
+              "Oscar Alberto Mora González"
+            ],
+            "source": "Repositorio Institucional (Pontificia Universidad Javeriana)",
+            "abstract": "La evapotranspiración y los efectos climáticos crean variaciones en la distribución de humedad de la zona no saturada. Estos, a su vez pueden generar variaciones en la succión y en el comportamiento mecánico de los suelos no saturados, y en ocasiones pueden causar condiciones no deseadas en las estructuras circundantes e incluso su falla. El estudio de los suelos parcialmente saturados ha permitido avances en la comprensión de los efectos de los cambios de succión en la relación esfuerzo deformación del material térreo, así como su relación con los cambios de humedad del suelo Schrefler (2002)| A. Gens (2010). Del mismo modo se han realizado avances en la modelación de procesos acoplados, entre otros en modelación física en centrífuga de la interacción suelo atmósfera Tristancho y Caicedo (2008), modelos analíticos y numéricos de estrés hídrico de las plantas Rodriguez-Iturbe, et al. (2001). Sin embargo en dichos avances los procesos se han estudiado y desarrollado a diferentes escalas (según el tipo de proceso modelado) generando alta incertidumbre frente a las leyes de escalamiento a utilizar en la modelación de procesos acoplados. De igual forma cuentan con conceptos, parámetros",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.11144/javeriana.10554.1268",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7132917837",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7132917837",
+            "doi": null,
+            "title": "Estudio cromosómico de cuatro especies de ñame (dioscorea Spp)",
+            "publicationDate": "2008-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Vivian Lorena Espinosa Voza",
+              "Hernando Rubén Franco Hernández"
+            ],
+            "source": "Repositorio Institucional Universidad de Sucre",
+            "abstract": "El género Dioscorea comprende alrededor de 650 especies distribuidas ampliamente en las regiones tropicales del mundo, en donde constituye la base fundamental de la alimentación y la economía; son plantas dioicas, con floración irregular y asincrónica y poco desarrollo de semilla sexual, por lo que son propagadas vegetativamente, este hecho ha generado poca variabilidad genética entre las especies de ñame, y consecuentemente muchos genotipos han sido reportados como susceptibles a plagas y enfermedades. Se hace necesario entonces la búsqueda de genotipos élites con adaptación ecológica y resistentes a patógenos, para lo cual es importante investigar el rango de diversidad existente, desafortunadamente, en Colombia a diferencia de África, los cultivares tradicionales no han sido recolectados, caracterizados y analizados adecuadamente y se desconocen varios aspectos fundamentales como los niveles de ploidía de la mayoría de las especies, característica relacionada con procesos como la esterilidad, tolerancia a condiciones de estrés y resistencia al ataque de patógenos. A raíz de lo anterior se hizo necesaria la estandarización de un protocolo para el estudio de los niveles de ploidía",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7132917837",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1576179669",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1576179669",
+            "doi": null,
+            "title": "Estudio histomorfométrico sobre el comportamiento de la melatonina en los procesos de osteointegración implantológica",
+            "publicationDate": "2008-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Javier Guardia Muñoz"
+            ],
+            "source": "Institutional Repository of the University of Granada (University of Granada)",
+            "abstract": "INTRODUCCION. La melatonina es una hormona secretada fundamentalmente por la glandula pineal. A parte del control de los periodos de sueno y vigilia; la melatonina tiene capacidad inmunomoduladora, neutraliza radicales libres e interviene en la formacion osea. Esta tesis esta basada en la funcion que ejerce la melatonina en la formacion osea maxilar tras la colocacion de implantes dentales. OBJETIVOS Nos propusimos evaluar el efecto que tiene la melatonina en los procesos de osteointegracion de los implantes dentales a las cinco y ocho semanas de su colocacion en perros macho de la raza Beagle y valorar su posible aplicacion clinica. MATERIAL Y METODOS. Para la elaboracion de esta tesis, se emplearon perros machos de la raza Beagle, a los que se les exodonciaron molares y premolares superiores e inferiores. Tras dos meses de espera, se les colocaron los implantes (3,25 mm de diametro y 10 mm de longitud); 4 por cada hemimandibula asignados aleatoriamente; los lechos mandibulares de los implantes control, no recibieron ningun tratamiento topico mientras que los lechos de los implantes estudio, recibieron 2 mg de melatonina en polvo. Cinco y ocho semanas despues de la colocacion, se ",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W1576179669",
+            "primaryField": "Dentistry"
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.140569",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.140569",
+            "title": "Las especies reactivas de oxígeno mitocondriales de los astrocitos regulan el metabolismo cerebral y el comportamiento en ratón",
+            "publicationDate": "2020-01-22",
+            "workType": "dissertation",
+            "authors": [
+              "Carlos Vicente Gutiérrez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.140569",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.14530",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.14530",
+            "title": "Comportamiento mecánico de las conexiones en los elementos de bambú para estructuras ligeras : el caso de las especies del trópico de Veracruz",
+            "publicationDate": "2022-05-11",
+            "workType": "dissertation",
+            "authors": [
+              "Enrique Roberto Álvarez Castilla"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.14530",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/888934308789",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888934308789",
+            "title": "Gráfico 3.3 Variación de la movilidad de las personas (promedio mensual por rubro para todos los países analizados, en términos porcentuales)",
+            "publicationDate": "2022-03-25",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/888934308789",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26820/reciamuc/2.2.2018.391-420",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26820/reciamuc/2.2.2018.391-420",
+            "title": "Efecto de tres láminas de inundación sobre el comportamiento agronómico de tres variedades de arroz (Oryza sativa, L.)",
+            "publicationDate": "2018-07-13",
+            "workType": null,
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26820/reciamuc/2.2.2018.391-420",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15366/didacticas2016.15.002",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15366/didacticas2016.15.002",
+            "title": "LOS CONOCIMIENTOS PREVIOS EN EL PROCESO DE APRENDIZAJE DE CONTENIDOS HISTÓRICOS EN EL CONTEXTO ESCOLAR",
+            "publicationDate": "2016-12-31",
+            "workType": "journal-article",
+            "authors": [
+              "Liliana Alicia Cohen"
+            ],
+            "source": "Didácticas Específicas",
+            "abstract": "Es de interés psicológico y didáctico estudiar la actividad cognoscitiva de los niños involucrada en el proceso de adquisición de conocimientos específicos en el contexto escolar. A partir de los presupuestos epistemológicos del constructivismo genético, de la concepción interaccionista del proceso lector y de una aproximación a la complejidad disciplinar dela Historiase abordan los procesos de interpretación de conocimientos históricos en la lectura de un texto enseñado en clase. El análisis cualitativo puso en evidencia el dinamismo de la actividad cognoscitiva en el proceso de establecimiento de relaciones de significado a partir de los conocimientos previos infantiles de la información textual. En función de ello se caracterizó su originalidad y cierto grado de organización y sistematicidad en su funcionamiento.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15366/didacticas2016.15.002",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:32220171",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7705/biomedica.4723",
+            "title": "Quantitative analysis of the expression of fluconazole-resistant genes in strains of Candida albicans isolated from elderly people at their admission in an intensive care unit in Manizales, Colombia",
+            "publicationDate": "2020-03-01",
+            "workType": null,
+            "authors": [
+              "Rojas AE",
+              "Pérez JE",
+              "Hernández JS",
+              "Zapata Y"
+            ],
+            "source": "Biomedica : revista del Instituto Nacional de Salud",
+            "abstract": "Introducción. Las infecciones oportunistas asociadas con Candida albicans han tenido gran repercusión en la salud pública por la mortalidad que generan en determinados grupos poblacionales. Aunque existen tratamientos farmacológicos disponibles, es evidente el aumento de la resistencia desarrollada por el agente patógeno, por lo que la determinación de los mecanismos de resistencia de las cepas presentes en las áreas hospitalarias es importante, ya que permitiría plantear mejores esquemas de tratamiento. Objetivo. Analizar la expresión de los genes ERG11, CDR1 y MDR1 en cepas de C. albicans aisladas de adultos mayores a su ingreso en la unidad de cuidados intensivos del Hospital Santa Sofía de Manizales, Colombia. Materiales y métodos. Se seleccionaron 29 muestras (21 resistentes y 8 sensibles) y se conformaron dos grupos de trabajo, uno de muestras con exposición al fluconazol y el otro sin esta. El ARN extraído se cuantificó mediante reacción en cadena de la polimerasa con transcriptasa inversa en tiempo real (RT-qPCR). Resultados. Se encontraron diferencias significativas en la expresión del gen MDR1 en el grupo de cepas de C. albicans resistentes. Dos de las cepas resistentes (",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.7705/biomedica.4723",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC10548480",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "Citicolina: revisión farmacológica y clínica, actualización 2022 Citicoline: pharmacological and clinical review, 2022 update",
+            "publicationDate": "2022-01-01",
+            "workType": null,
+            "authors": [
+              "Secades J",
+              "Gareri P"
+            ],
+            "source": "Revista de neurologia",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC10548480",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:32308527",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/s1245-1789(19)42593-6",
+            "title": "Conducta práctica ante un niño febril al regresar de un viaje.",
+            "publicationDate": "2019-08-26",
+            "workType": null,
+            "authors": [
+              "Minodier P",
+              "Imbert P"
+            ],
+            "source": "EMC. Pediatria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/s1245-1789(19)42593-6",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:33410315",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3324/haematol.2020.s3",
+            "title": "LXII Congreso Nacional de la SEHH, XXXVI Congreso Nacional de la SETH Virtual, 26-30 de octubre, 2020.",
+            "publicationDate": "2020-10-23",
+            "workType": null,
+            "authors": [
+              "The Authors"
+            ],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3324/haematol.2020.s3",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC6187869",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LX Congreso Nacional de la Sociedad Española de Hematología y Hemoterapia Granada, España, 11-13 de octubre, 2018",
+            "publicationDate": "2018-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC6187869",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      },
+      {
+        "claim": "El comportamiento relacionado con el consumo de alimento es el más prevalente en crustáceos.",
+        "searchedAt": "2026-12-20T04:23:50.334Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4293214288",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4293214288",
+            "doi": "https://doi.org/10.35366/105593",
+            "title": "Anafilaxia perioperatoria en el paciente pediátrico",
+            "publicationDate": "2022-01-01",
+            "workType": "article",
+            "authors": [
+              "Josefina Colín-Hernández",
+              "Lizbeth Yareli Torres-Mata"
+            ],
+            "source": "Revista Mexicana de Anestesiología",
+            "abstract": "Debido a la naturaleza de las reacciones alérgicas y a las dificultades en su diagnóstico en el entorno quirúrgico, hay pocas publicaciones sobre anafilaxia en la infancia y pese a ser adecuadamente investigadas, sólo una pequeña parte puede ser confirmada. Los agentes etiológicos principalmente relacionados con esta entidad en el período perioperatorio son los bloqueadores neuromusculares, el látex y los antibióticos. El diagnóstico puede ser complicado y si no se reconoce a tiempo, el tratamiento se retrasa o no se administra de manera adecuada, con consecuencias fatales. A continuación se hace una revisión de la literatura de la anafilaxia perioperatoria, entidad que permanece subestimada, poco reportada y con ello, también su diagnóstico y oportuno tratamiento. INTRODUCCIóN Los casos de alergias durante la infancia son subdiagnosticados y poco reportados. Las reacciones anafilácticas son reacciones de hipersensibilidad inmediata y pueden corresponder a un mecanismo inmunológico (alérgico) o no inmunológico (no alérgico) ( 1 ) . La anafilaxia durante el período perioperatorio es poco común, ya que en promedio un anestesiólogo verá un caso de anafilaxia cada 7.25 años ( 2 ) . Est",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.35366/105593",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2557720096",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2557720096",
+            "doi": null,
+            "title": "Nuevas fronteras en el tratamiento de las enfermedades alérgicas respiratorias",
+            "publicationDate": "2016-11-25",
+            "workType": "book",
+            "authors": [
+              "Manuel Alcántara Villar"
+            ],
+            "source": "Repositorio Abierto (Universidad Internacional de Andalucía)",
+            "abstract": "Esta obra cuenta con la financiación de GSK (GlaxoSmithKline). La frecuencia de las enfermedades alérgicas se ha incrementado exponencialmente en las últimas décadas en países desarrollados. Actualmente la alergia afecta aproximadamente al 30% de la población mundial, siendo las enfermedades alérgicas respiratorias (rinitis y asma alérgica) sus principales manifestaciones clínicas. El desconocimiento de un adecuado diagnóstico y tratamiento adecuados conduce a una clara disminución de la calidad de vida de los pacientes que las padecen, al aumento de las complicaciones y mortalidad, y a un incremento considerable en los costes sanitarios. Por todo ello, los Médicos debemos profundizar en el conocimiento y difusión de los avances en el diagnóstico y tratamiento de las enfermedades alérgicas respiratorias. Con esta obra queremos contribuir a mostrar, los avances más recientes y las perspectivas de futuro en el diagnóstico, tratamiento y seguimiento de las enfermedades alérgicas respiratorias. A lo largo de sus dieciséis capítulos, se describe desde una perspectiva práctica, cómo se diagnostica, cómo se trata y cómo se previenen estas enfermedades, profundizando además en el manejo de",
+            "citedByCount": 5,
+            "url": "https://openalex.org/W2557720096",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2582486316",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2582486316",
+            "doi": null,
+            "title": "Analizando el pasado para entender el futuro",
+            "publicationDate": "2015-12-01",
+            "workType": "article",
+            "authors": [
+              "Virginia Iglesias",
+              "Cathy L. Whitlock",
+              "María Martha Bianchi",
+              "Valeria Outes",
+              "Gustavo Villarosa"
+            ],
+            "source": "Conicet",
+            "abstract": "El clima se encuentra en permanente estado de cambio. A través del análisis de registros geológicos es posible inferir la magnitud de dichos cambios y sus consecuencias ambientales. La información sobre la dinámica clima-vegetación del pasado provee un marco de referencia para evaluar la respuesta de los ecosistemas modernos al reciente cambio climático y el uso del suelo. Quince años de estudio de registros de sedimentos lacustres nos han permitido reconstruir las tendencias del clima, los incendios y la vegetación, e identificar eventos volcánicos en el noroeste de la Patagonia. El análisis de sedimentos de la laguna Huala Hué revela que, hace 20.000 años, grandes glaciares cubrían los Andes y extensas estepas dominaban los fríos, secos y ventosos ecosistemas. Aumentos en la temperatura fomentaron un pronunciado retroceso glaciar que dio origen a numerosos lagos hasta culminar, hace aproximadamente 10.000 años, con el establecimiento de matorrales en ambientes previamente cubiertos por hielo. Los bosques mixtos de Nothofagus sp. y Austrocedrus chilensis se expandieron 5.000 años atrás, cuando condiciones más húmedas favorecieron la regeneración de árboles. Hace 3.500 años, los po",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2582486316",
+            "primaryField": "Earth and Planetary Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7217766817",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7217766817",
+            "doi": null,
+            "title": "Sesgos en el contexto de la epidemiología nutricional del cáncer: enfoque integral de su cuantificación en el marco de los estudios caso-control en Córdoba",
+            "publicationDate": "2017-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Julia Becaría Coquet"
+            ],
+            "source": "Repositorio Digital de la UNC (National University of Cordoba)",
+            "abstract": "Diet plays a recognized role in population’s health, like other modifiable habits. To identify risk factors associated with long induction period diseases like cancer, case-control studies are one of the most used worldwide and in Argentina. These require an adequate planning to avoid bias and to obtain valid and generalizable risk estimates of the effect of the dietary consumption of the population on the occurrence of diseases. The objective of this thesis was to construct a methodological framework to quantitatively asses systematic errors in case-control epidemiologic studies of breast and colorectal cancer, carried out in adult population of Córdoba province in 2008-2016 period. Two case-control studies and a cohort study were conducted by the Group of Environmental cancer and other chronic diseases in Córdoba (GEACC, Faculty of Medical Sciences, National University of Córdoba). The former corresponded to breast cancer (BC; n= 844, 318/526 cases/controls, 2008-2015) and colorectal (CRC, n=490, 161/329 cases/controls, 2010-2016). Confounding was analyzed applying the regression models approach for observed and unobserved variables, meaning there were not registered and previous",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W7217766817",
+            "primaryField": "Mathematics"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2342184201",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2342184201",
+            "doi": null,
+            "title": "Alteraciones en el contenido mineral dentario: ensayo en modelo experimental de rata",
+            "publicationDate": "2016-01-22",
+            "workType": "dissertation",
+            "authors": [
+              "Estefanía Moreno Sinovas"
+            ],
+            "source": "Library Open Repository (Universidad Complutense Madrid)",
+            "abstract": "Diversos estudios han puesto de manifiesto la repercusión que la deficiencia en magnesio (Mg) provoca en la biodisponibilidad de otros elementos como el calcio (Ca), fósforo (P), hierro (Fe), zinc (Zn), cobre (Cu) y manganeso (Mn). Estudios epidemiológicos, muestran que la ingesta de Mg en países industrializados, está por debajo del 30 por ciento de las Cantidades Diarias Recomendadas. El bajo consumo de estos minerales se relaciona con osteroporosis, fracturas óseas y alteraciones cardiovasculares. Estos problemas a nivel de la cavidad oral podrían dar lugar a disminución de hueso en la cresta alveolar y pérdida de altura, pérdida dentaria, acompañado de una estimulación pro-inflamatoria de las citokinas. A pesar que el contenido en Mg en el tejido dentario es muy pequeño, hay que tener presente la relación que los niveles de Mg guardan con el resto de minerales... NOTA 520 8 Several studies have shown the impact that a deficiency in magnesium (Mg) causes in the bioavailability of other elements such as calcium (Ca), phosphorus (P), iron (Fe), zinc (Zn), copper (Cu) and manganese (Mn). Epidemiological studies have shown the mean dietary intake of magnesium to be below recommended",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2342184201",
+            "primaryField": "Nursing"
+          },
+          {
+            "recordId": "crossref:10.69850/rimi.vi.30",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.69850/rimi.vi.30",
+            "title": "EL CICLO DE VIDA DEL PRODUCTO EN EL CONSUMO RESPONSABLE RELACIONADO CON CAMBIO CLIMÁTICO",
+            "publicationDate": "2023-08-01",
+            "workType": "journal-article",
+            "authors": [
+              "Aida Sanes Orrego"
+            ],
+            "source": "Revista de investigación multidisiplinaria, Iberoamericana",
+            "abstract": "En medio de una crisis climática agudizada por una crisis energética que pone encuestionamiento si realmente se podrá dejar el uso de los combustibles fósiles, lasdecisiones personales toman más relevancia en la lucha contra el cambio climático. La revisión de los productos a partir de su ciclo de vida por parte de los consumidores es devital importancia para cumplir el objetivo de desarrollo sostenible número doce, que planteala estrecha relación entre la producción y el consumo, y la búsqueda de mejores prácticas encada lado de esa balanza para ser más sostenibles.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.69850/rimi.vi.30",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/888933587376",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888933587376",
+            "title": "Figura 3.6.4 Porcentaje de importaciones en el consumo de pescado para alimento",
+            "publicationDate": "2017-09-12",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/888933587376",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.19083/tesis/667167",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.19083/tesis/667167",
+            "title": "La digitalización y su relación con el comportamiento de compra omnicanal de los millennials de Lima moderna respecto a su consumo en tiendas por departamento en el 2021",
+            "publicationDate": "2023-09-21",
+            "workType": "dissertation",
+            "authors": [
+              "Gabriela Bresia Oliva Chavez"
+            ],
+            "source": null,
+            "abstract": "Tras el inicio de la pandemia la digitalización se vuelve una necesidad para los negocios y las personas. Esto es un punto de inflexión, ya que las empresas priorizan la digitalización para poder seguir con sus operaciones. Por otro lado, en los clientes surge la necesidad de utilizar herramientas digitales con el fin de poder llevar a cabo las actividades que realizaban de forma tradicional antes de la pandemia. Por estas razones la omnicanalidad cobró mucha fuerza durante el último año, ya que se volvió una importante gestión que busca mantener el vínculo con sus clientes. La presente investigación se realizó con el objetivo de saber si la digitalización se relaciona con el comportamiento de compra omnicanal en los millennials. La investigación se enfocó en los jóvenes que viven en Lima Moderna y han realizado consumos en tiendas por departamento durante el 2021. La metodología incluyó una investigación de tipo cuantitativa, con un muestreo no probabilístico. El primer paso fue definir el tema en cuestión y luego se procedió con la búsqueda de fuentes e información que nos dé una mayor luz sobre el tema en cuestión. Una vez deslindado el tema se procedió a realizar encuestas como",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.19083/tesis/667167",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1590/s0104-59702021000400015",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1590/s0104-59702021000400015",
+            "title": "El alimento más completo: debates y prácticas sobre el consumo de leche en México",
+            "publicationDate": "2021-12",
+            "workType": "journal-article",
+            "authors": [
+              "Sandra Aguilar Rodríguez"
+            ],
+            "source": "História, Ciências, Saúde-Manguinhos",
+            "abstract": "Resumen El presente texto explora el consumo de leche en la Ciudad de México entre 1930-1960 a partir de la implementación de políticas públicas y prácticas cotidianas. El texto da cuenta de las estrategias del estado mexicano para incrementar el consumo de leche mediante la importación de leche en polvo, su rehidratación y distribución a precios subsidiados. Médicos, nutriólogos y la industria lechera reprodujeron un discurso de superioridad de la leche, negando o cuestionando el valor nutricional de las dietas bajas en lácteos. Las historias de vida muestran la perspectiva de las mujeres y las dificultades en implementar los ideales de clase media en hogares campesinos y de clase trabajadora.",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.1590/s0104-59702021000400015",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/888934001198",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888934001198",
+            "title": "Graphique 8.5. Participación de las importaciones en el consumo de pescado para alimento por región",
+            "publicationDate": "2019-09-05",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/888934001198",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "2a7bf01a91181cf416b9",
+    "slug": "analisis-de-la-sensibilidad-conductual-en-grupos-de-animales-acuaticos-m",
+    "title": "Análisis de la sensibilidad conductual en grupos de animales acuáticos mediante modelos de distribución",
+    "excerpt": "Un estudio basado en la base de datos USEPA Ecotox examina las variaciones en la respuesta conductual de crustáceos, peces y moluscos ante la exposición química, identificando diferencias en la sensibilidad y sesgos taxonómicos.",
+    "category": "naturaleza",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-26T01:05:02.357Z",
+    "tags": [
+      "naturaleza",
+      "environmental-science",
+      "environmental-toxicology-and-ecotoxicology",
+      "crustacean-biology-and-ecology",
+      "animal-testing-and-alternatives"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Metodología y enfoque de la investigación",
+        "paragraphs": [
+          "El estudio emplea un enfoque comparativo para evaluar la sensibilidad conductual de crustáceos, peces y moluscos frente a un espectro de compuestos químicos. Mediante la consulta de la base de datos USEPA Ecotox, se seleccionaron los valores EC50 y LOEC como indicadores de efectos adversos. La investigación utiliza modelos de distribución de toxicidad química (CTD) para modelar dicha sensibilidad, buscando abordar el desafío que supone la diversidad de respuestas conductuales en los bioensayos ecotoxicológicos actuales."
+        ]
+      },
+      {
+        "heading": "Diferencias en sensibilidad y patrones de comportamiento",
+        "paragraphs": [
+          "Los datos indican que los crustáceos muestran la menor concentración de peligro (HC50) con 0.029 mg/L, cifra que representa casi la mitad de la concentración observada en peces. Se observaron patrones distintos según el grupo: el consumo de alimento fue el comportamiento predominante en crustáceos (48.5%), la natación en peces (23.7%) y la tasa de filtración en moluscos (23.2%). Además, se detectó que los metales y compuestos organometálicos tienen mayor presencia en moluscos y crustáceos, a diferencia de los peces."
+        ]
+      },
+      {
+        "heading": "Limitaciones y sesgos taxonómicos identificados",
+        "paragraphs": [
+          "El análisis revela un sesgo taxonómico significativo en los estudios de comportamiento. Tres especies concentran la mitad de todos los estudios realizados: Danio rerio y Pimephales promelas en peces (62.6% de sus casos), Daphnia magna en crustáceos (41.2%) y Dreissena polymorpha en moluscos (17%). Esta concentración de datos en un número reducido de organismos limita la representatividad de los hallazgos, lo que lleva a los autores a recomendar una expansión en la diversidad de especies evaluadas en la ecotoxicología conductual."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio establece que los crustáceos poseen una mayor sensibilidad conductual ante químicos que los peces y moluscos, basándose en modelos CTD. No obstante, la validez de estas generalizaciones está condicionada por un fuerte sesgo hacia especies específicas, lo que sugiere que los resultados actuales reflejan más la respuesta de organismos modelo que la diversidad biológica total de los ecosistemas acuáticos."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Are there differences in behavioural sensitivity among aquatic animal groups? An approach through sensitivity distribution models",
+        "url": "https://doi.org/10.21203/rs.3.rs-11537624/v1"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
