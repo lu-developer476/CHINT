@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T12:58:16.312Z",
+  "updatedAt": "2026-12-27T19:34:45.954Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -12101,6 +12101,206 @@
       ],
       "proposalPath": "editorial/proposals/e6fc692656cdbeab20a5.json",
       "proposalCommittedAt": "2026-12-27T12:58:16.312Z"
+    },
+    {
+      "id": "eb32cfe74ca6c3709b81",
+      "candidateTitle": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+      "generatedAt": "2026-12-27T19:33:53.544Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de MateriAl: Un agente de IA para la caracterización de compuestos reforzados",
+        "dek": "Evaluación de una arquitectura de inteligencia artificial local que integra modelos de lenguaje con capas de física para la ingeniería de materiales.",
+        "summary": "El documento presenta MateriAl, un sistema diseñado para la caracterización de compuestos con fibras cortas. A diferencia de los modelos basados en la nube, este enfoque utiliza un despliegue local para cumplir con normativas de seguridad y delega la inferencia científica a una capa de física especializada.",
+        "category": "inteligencia-artificial",
+        "sections": [
+          {
+            "heading": "Arquitectura y despliegue local",
+            "paragraph": "El trabajo propone MateriAl como una respuesta a las limitaciones impuestas por las regulaciones ITAR/EAR, que restringen el uso de modelos en la nube debido a la sensibilidad de los datos en la comunidad de compuestos. El sistema emplea un modelo de lenguaje de mezcla de expertos (MoE) desplegado de forma local, lo que permite operar sin realizar llamadas a APIs externas. Esta configuración busca demostrar la hipótesis de que el valor de los agentes de IA en este campo puede derivarse de la integración con la física en lugar de depender exclusivamente de la escala del modelo de lenguaje.",
+            "source_ids": [
+              "primary:eb32cfe74ca6c3709b81"
+            ]
+          },
+          {
+            "heading": "Mecanismos de inferencia científica",
+            "paragraph": "La metodología de MateriAl establece una separación funcional entre la gestión de herramientas y el razonamiento científico. Mientras que el modelo de lenguaje se limita a la selección de herramientas y al reporte de resultados, la inferencia técnica es ejecutada por una capa de física. Esta capa integra sustitutos de micromecánica diferenciables, un resolvedor inverso con restricciones físicas por etapas y un análisis de identificabilidad basado en la Matriz de Información de Fisher. Este diseño pretende asegurar que los procesos de estimación mantengan el rigor físico necesario.",
+            "source_ids": [
+              "primary:eb32cfe74ca6c3709b81"
+            ]
+          },
+          {
+            "heading": "Capacidades de estimación y trazabilidad",
+            "paragraph": "El sistema está diseñado para procesar datos experimentales limitados con el fin de estimar propiedades microestructurales y de materiales faltantes. Además de recomendar el siguiente experimento óptimo, MateriAl genera tarjetas de materiales que almacenan cada valor con metadatos de procedencia para garantizar la trazabilidad. Aunque el extracto menciona un rendimiento del 100% en la precisión de la ruta de herramientas en pruebas de referencia, la eficacia completa de la estimación de propiedades queda sujeta a la capacidad de los modelos de sustitución y al análisis de identificabilidad implementado.",
+            "source_ids": [
+              "primary:eb32cfe74ca6c3709b81"
+            ]
+          }
+        ],
+        "conclusion": "MateriAl plantea un modelo de agente de IA donde la inteligencia lingüística se subordina a la precisión de la física. Sus principales hallazgos sugieren que la descentralización y la integración de modelos micromecánicos pueden mitigar riesgos de seguridad de datos, aunque su éxito depende de la capacidad de la capa física para realizar inferencias precisas a partir de datos limitados."
+      },
+      "references": [
+        {
+          "recordId": "primary:eb32cfe74ca6c3709b81",
+          "provider": "Fuente primaria",
+          "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+          "abstract": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can derive most of its agentic value from physics rather than from model scale, and we test this by presenting MateriAl, a virtual characterization engineer for short fiber-reinforced composites. MateriAl pairs a locally deployed mixture-of-experts language model with differentiable micromechanics surrogates, a staged physics-constrained inverse solver, and a Fisher Information Matrix-based identifiability analysis. The language model only selects tools and reports results, while all scientific inference is carried out by the physics layer. MateriAl takes in limited experimental data, estimates the missing microstructural and material properties, recommends the next best experiment, and stores every value with provenance metadata in a traceable material card, with no external API calls. Across forward and inverse benchmarks, MateriAl achieved 100 percent tool routing accuracy, with mean absolut",
+          "publicationDate": "2026-12-25T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.39837",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "eb109f786a936a753b6d",
+      "candidateTitle": "Rethinking Multimodal Assessment of Anxiety: A Pilot Study on Binaural Beats Embedded in Classical Music",
+      "generatedAt": "2026-12-27T19:34:10.915Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la evaluación multimodal de la ansiedad mediante pulsos binaurales y música clásica",
+        "dek": "Un estudio piloto explora la discrepancia entre medidas subjetivas, conductuales y fisiológicas al utilizar pulsos binaurales de 10 Hz integrados en música para la reducción de la ansiedad.",
+        "summary": "Este borrador analiza un estudio exploratorio con 24 participantes que investiga la eficacia de los pulsos binaurales de 10 Hz combinados con música clásica. El trabajo examina cómo diferentes métricas de evaluación —subjetivas, conductuales y fisiológicas— ofrecen resultados divergentes sobre el impacto de la intervención en la ansiedad estatal.",
+        "category": "tecnologia",
+        "sections": [
+          {
+            "heading": "Enfoque metodológico y diseño del estudio",
+            "paragraph": "La investigación se presenta como un estudio piloto de carácter exploratorio con un diseño entre sujetos (n=24). El objetivo principal es evaluar el impacto de la estimulación mediante pulsos binaurales de 10 Hz integrados en piezas de música clásica, comparando este estímulo con dos condiciones de control: la escucha de música sola y la ausencia total de intervención auditiva. El estudio busca abordar la complejidad de interpretar resultados cuando las medidas subjetivas, conductuales y fisiológicas no muestran una concordancia uniforme ante una misma intervención auditiva.",
+            "source_ids": [
+              "primary:eb109f786a936a753b6d"
+            ]
+          },
+          {
+            "heading": "Divergencia en los indicadores de ansiedad",
+            "paragraph": "Los resultados obtenidos revelan una falta de consistencia entre los distintos parámetros evaluados. Si bien la combinación de música con pulsos binaurales registró las mayores reducciones en la ansiedad autoinformada mediante el Profile of Mood States (POMS) y en la frecuencia de parpadeo, la significancia estadística varía. Solo la tasa de parpadeo proporcionó evidencia emergente de un beneficio adicional de los pulsos sobre la música sola (p=0.021). En contraste, el autoinforme de ansiedad no alcanzó significancia estadística (p=0.317), lo que sugiere una discrepancia entre la percepción del sujeto y su respuesta fisiológica.",
+            "source_ids": [
+              "primary:eb109f786a936a753b6d"
+            ]
+          },
+          {
+            "heading": "Limitaciones y métricas sin cambios significativos",
+            "paragraph": "El estudio identifica limitaciones importantes en la capacidad de las métricas para capturar efectos sutiles. Indicadores como el tiempo de reacción y la intensidad del estirador de labios (AU20) no presentaron diferencias significativas entre los grupos evaluados. El trabajo subraya que, dado que el beneficio de añadir pulsos a la música puede ser tenue, la interpretación de los hallazgos debe considerar la naturaleza de cada medida. Se menciona que patrones similares han sido observados en otros tres estudios con diseños comparables, lo que refuerza la necesidad de una evaluación multimodal cuidadosa.",
+            "source_ids": [
+              "primary:eb109f786a936a753b6d"
+            ]
+          }
+        ],
+        "conclusion": "El estudio concluye que la integración de pulsos binaurales en la música clásica muestra efectos diferenciados según la métrica utilizada. Mientras que la frecuencia de parpadeo sugiere un beneficio potencial, la falta de significancia en el autoinforme y en otras medidas conductuales resalta la dificultad de validar estas intervenciones mediante un único tipo de evaluación. Los hallazgos subrayan la importancia de considerar la divergencia entre datos fisiológicos y subjetivos en estudios de ansiedad."
+      },
+      "references": [
+        {
+          "recordId": "primary:eb109f786a936a753b6d",
+          "provider": "Fuente primaria",
+          "title": "Rethinking Multimodal Assessment of Anxiety: A Pilot Study on Binaural Beats Embedded in Classical Music",
+          "abstract": "arXiv:2612.41333v1 Announce Type: cross Abstract: Low-cost, non-invasive auditory interventions such as music listening and binaural beat stimulation have been widely explored for their potential to alleviate state anxiety, and a growing number of studies combine the two. Given that the benefit of adding beats to music is likely to be subtle, an important question is how to interpret the findings when subjective, behavioural and physiological measures of the same intervention show different results. Here, we report an exploratory pilot study ($n=24$, between-subject) on 10 Hz binaural beats embedded in classical music, compared with the same music alone and with no intervention, and examine how far the different measures agreed. Music with beats showed the largest reductions in self-reported anxiety (Profile of Mood States) and eye-blink rate, followed by music alone. However, only blink rate offered emerging evidence that beats add to music ($p=0.021$), whereas self-report did not ($p=0.317$), and reaction time and lip stretcher (AU20) intensity did not differ significantly between the groups. Three existing studies with a comparable design show a similar pattern, as the measure t",
+          "publicationDate": "2026-12-25T05:00:00.000Z",
+          "source": "arXiv — Neuroscience",
+          "url": "https://arxiv.org/abs/2612.41333",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "b616f86289f491fffed6",
+      "candidateTitle": "POPULATION GENETIC ANALYSIS OF QTL-ASSOCIATED SNPS FOR ECONOMICALLY IMPORTANT TRAITS IN KUSHUM HORSES",
+      "generatedAt": "2026-12-27T19:34:30.005Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis genético de polimorfismos asociados a rasgos económicos en la raza de caballos Kushum",
+        "dek": "Un estudio de asociación de genoma completo (GWAS) identifica marcadores moleculares vinculados a la conformación corporal, aunque con limitaciones significativas en la detección de variantes para el peso.",
+        "summary": "La investigación analiza la estructura genética de 287 caballos Kushum mediante un modelo de regresión de un solo locus para identificar polimorfismos de nucleótido único (SNPs). El estudio examina la relación entre estos marcadores y rasgos físicos clave, evaluando además la frecuencia alélica y el equilibrio de Hardy-Weinberg.",
+        "category": "biotecnologia",
+        "sections": [
+          {
+            "heading": "Identificación de marcadores y rasgos fenotípicos",
+            "paragraph": "El estudio empleó un enfoque de GWAS para localizar SNPs relacionados con medidas corporales. Los resultados muestran una disparidad en la significancia estadística según el rasgo: para el peso corporal, ningún SNP alcanzó el umbral de p ≤ 0.0000001, registrándose únicamente 11 asociaciones con p ≤ 0.001. En contraste, se hallaron 23 SNPs para la longitud oblicua, todos de carácter raro con efectos negativos, y 26 SNPs para la altura a la cruz, que presentaron efectos tanto positivos como negativos. Estos datos sugieren que la arquitectura genética de estos rasgos varía considerablemente en la población analizada.",
+            "source_ids": [
+              "primary:b616f86289f491fffed6"
+            ]
+          },
+          {
+            "heading": "Análisis de la circunferencia y variabilidad genética",
+            "paragraph": "Respecto a la morfología del tórax y las extremidades, se identificaron 17 SNPs asociados al perímetro torácico, destacando alelos con efectos positivos y negativos pronunciados. Asimismo, se detectaron 11 SNPs para la circunferencia del hueso metacarpiano con p ≤ 0.0001, aunque cada uno explica una fracción reducida de la variación (R² entre 0.058 y 0.072). El análisis de las frecuencias alélicas y la distribución de genotipos permitió caracterizar la influencia de estos marcadores en la conformación física, proporcionando una base para la selección genómica en la raza.",
+            "source_ids": [
+              "primary:b616f86289f491fffed6"
+            ]
+          },
+          {
+            "heading": "Estructura poblacional y equilibrio genético",
+            "paragraph": "La evaluación de la estructura genética indica que la mayoría de los loci analizados mantienen una distribución consistente con el equilibrio de Hardy-Weinberg (HWE), lo que sugiere una población panmíctica estable. No obstante, se observaron desviaciones significativas en ciertos marcadores, caracterizadas por un déficit de heterocigotos. El estudio plantea que estas anomalías podrían derivar de procesos de selección, estratificación poblacional o artefactos durante el genotipado. Estas desviaciones requieren investigaciones adicionales para determinar su origen exacto y su impacto en la interpretación de los datos.",
+            "source_ids": [
+              "primary:b616f86289f491fffed6"
+            ]
+          }
+        ],
+        "conclusion": "El estudio demuestra el potencial genético de la raza Kushum para la mejora de su conformación mediante el uso de SNPs como marcadores moleculares. Sin embargo, la ausencia de asociaciones significativas para el peso corporal y las desviaciones observadas en el equilibrio de Hardy-Weinberg en ciertos marcadores establecen límites que deben ser abordados en futuras investigaciones para validar la eficacia de estos indicadores en programas de cría."
+      },
+      "references": [
+        {
+          "recordId": "primary:b616f86289f491fffed6",
+          "provider": "Fuente primaria",
+          "title": "POPULATION GENETIC ANALYSIS OF QTL-ASSOCIATED SNPS FOR ECONOMICALLY IMPORTANT TRAITS IN KUSHUM HORSES",
+          "abstract": "The aim of this study was to identify single nucleotide polymorphisms (SNPs) associated with body weight and body measurements in Kushum horses and to assess the genetic structure of the population at these loci. A genome-wide association study (GWAS) was performed on 287 Kushum horses using a single-locus SNP regression model. For each associated SNP, allele frequencies, minor allele frequency (MAF), genotype distribution and agreement with Hardy–Weinberg equilibrium (HWE) were determined. No SNPs associated with body weight reached the significance level of p ≤ 0.0000001; the 11 strongest associations were found at p ≤ 0.001. For oblique body length, 23 SNPs were identified (13 at p ≤ 0.0000001 and 10 at p ≤ 0.000001); all of them were rare (MAF 0.0105–0.1132) and had a negative effect on the trait. For height at withers, 26 SNPs were found (5 at p ≤ 0.00001 and 21 at p ≤ 0.0001), with both positive and negative effects. Seventeen SNPs were associated with chest girth, including alleles with a strong positive (BIEC2_925525, β = +32.98) and a strong negative (BIEC2_713408, β = −38.41) effect. For cannon bone circumference, 11 SNPs were identified at p ≤ 0.0001, each explaining a small share of the variation (R² 0.058–0.072). For most associated loci, the genotype distribution was consistent with HWE, indicating a genetically stable, panmictic population. Significant deviations, mainly caused by a deficit of heterozygotes, were found for several markers, including some with the largest effects; these may reflect selection, population stratification or genotyping artifacts. The results show that the Kushum breed has considerable genetic potential for improving body conformation. The identified SNPs, especially rare alleles with large favourable effects, can be used as molecular markers in genomic selection and DNA-based breeding programmes, while markers deviating from HWE require further study.",
+          "publicationDate": "2026-12-25T00:00:00.000Z",
+          "source": "OpenAlex — Veterinary",
+          "url": "https://doi.org/10.52578/3134-8572-2026-4-164-182",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "0ab32b92d87038452057",
+      "candidateTitle": "The mummy’s curse may be real, but it’s not supernatural",
+      "generatedAt": "2026-12-27T19:34:45.954Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de riesgos biológicos y químicos en la comercialización de restos momificados",
+        "dek": "Un estudio advierte que la supuesta maldición de las momias podría derivar de peligros tangibles como esporas fúngicas y químicos tóxicos presentes en la venta de restos en línea.",
+        "summary": "El análisis examina la hipótesis de que los riesgos asociados a las momias no son sobrenaturales, sino que residen en la exposición a agentes biológicos y sustancias químicas de embalsamamiento durante su comercio internacional.",
+        "category": "ciencia",
+        "sections": [
+          {
+            "heading": "Naturaleza de los riesgos identificados",
+            "paragraph": "La investigación plantea que el fenómeno conocido como la maldición de la momia podría tener una explicación física en lugar de sobrenatural. Según el informe, los restos momificados que se comercializan a través de plataformas digitales pueden albergar esporas fúngicas peligrosas para la salud. Además, se señala la presencia de productos químicos tóxicos utilizados en los procesos de embalsamamiento antiguos, los cuales representan un riesgo latente para quienes manipulan estos objetos sin la protección adecuada.",
+            "source_ids": [
+              "primary:0ab32b92d87038452057"
+            ]
+          },
+          {
+            "heading": "Vulnerabilidades en la cadena de suministro",
+            "paragraph": "El estudio destaca que la exposición del público a estos peligros se ve agravada por deficiencias estructurales en la logística de comercio. Se menciona que las prácticas de envío internacional carecen de una regulación estricta, lo que facilita la circulación de estos restos sin controles sanitarios. Esta falta de supervisión, sumada a la implementación de medidas de seguridad insuficientes, incrementa la probabilidad de que personas ajenas al ámbito científico entren en contacto con agentes biológicos y químicos ocultos.",
+            "source_ids": [
+              "primary:0ab32b92d87038452057"
+            ]
+          },
+          {
+            "heading": "Limitaciones y contexto de la advertencia",
+            "paragraph": "El enfoque del trabajo se centra en la advertencia sobre los peligros inherentes a la venta de restos arqueológicos en línea, vinculando la salud pública con la gestión de materiales antiguos. Es importante notar que la premisa se basa en la posibilidad de que estos riesgos existan en los objetos vendidos, sin detallar la frecuencia de los casos de exposición. El análisis subraya que la falta de regulaciones es un factor determinante que permite la persistencia de estos riesgos biológicos y químicos en el mercado global.",
+            "source_ids": [
+              "primary:0ab32b92d87038452057"
+            ]
+          }
+        ],
+        "conclusion": "El documento concluye que la supuesta maldición de las momias puede explicarse mediante la presencia de esporas fúngicas y químicos de embalsamamiento. El riesgo principal reside en la comercialización digital y la falta de regulación en el transporte internacional, factores que exponen al público a peligros físicos reales."
+      },
+      "references": [
+        {
+          "recordId": "primary:0ab32b92d87038452057",
+          "provider": "Fuente primaria",
+          "title": "The mummy’s curse may be real, but it’s not supernatural",
+          "abstract": "The mummy’s curse may be more than an ancient legend, as scientists warn that mummified remains sold online could harbor dangerous fungal spores and toxic embalming chemicals. Inadequate safety precautions and largely unregulated international shipping practices could expose unsuspecting members of the public to these hidden hazards.",
+          "publicationDate": "2026-12-27T15:58:36.000Z",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
