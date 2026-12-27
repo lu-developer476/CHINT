@@ -1,0 +1,670 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "089d575270cd66dcfce4",
+  "createdAt": "2026-12-27T05:06:03.188Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "science-daily",
+    "name": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+    "publishedAt": "2026-12-24T05:33:48.000Z"
+  },
+  "researchBrief": {
+    "summary": "Investigadores de Stanford han identificado que las bacterias intestinales asociadas al envejecimiento interrumpen una vía de comunicación crítica entre el intestino y el cerebro, lo que provoca el deterioro de la memoria en modelos de ratones. El estudio revela que la restauración de esta conexión permite revertir la pérdida de memoria, lo que abre una nueva vía potencial para combatir el envejecimiento cognitivo mediante la modulación del eje intestino-cerebro.",
+    "research_questions": [
+      "¿De qué manera específica las bacterias intestinales envejecidas interrumpen la comunicación entre el intestino y el cerebro?",
+      "¿Qué mecanismos biológicos permiten la reversión de la pérdida de memoria tras restaurar la conexión intestino-cerebro?",
+      "¿Son los resultados obtenidos en modelos de ratones extrapolables a procesos de envejecimiento cognitivo en humanos?"
+    ],
+    "claims_to_verify": [
+      "Las bacterias intestinales envejecidas causan el deterioro de la memoria en ratones.",
+      "La restauración de la vía de comunicación intestino-cerebro revierte la pérdida de memoria en los sujetos de estudio.",
+      "Existe una interrupción de una vía de comunicación crítica entre el intestino y el cerebro debido a la microbiota envejecida."
+    ],
+    "limitations": [
+      "El estudio se realizó exclusivamente en ratones, lo que limita la aplicabilidad inmediata en humanos.",
+      "Falta información sobre los mecanismos moleculares exactos de la interrupción de la comunicación.",
+      "No se especifican los métodos utilizados para restaurar la conexión intestinal."
+    ],
+    "suggested_angle": "El potencial terapéutico de la modulación de la microbiota intestinal para revertir el deterioro cognitivo relacionado con la edad.",
+    "confidence": "medium"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-25T01:14:38.887Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "Las bacterias intestinales envejecidas causan el deterioro de la memoria en ratones.",
+        "searchedAt": "2026-12-25T01:14:10.203Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7135256049",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7135256049",
+            "doi": null,
+            "title": "Rol de la Microbiota Intestinal en la Función Cognitiva de los Adultos Mayores",
+            "publicationDate": "2024-05-27",
+            "workType": "dissertation",
+            "authors": [
+              "Josué Alberto López Espinoza"
+            ],
+            "source": "Investigative News in Education (Universidad de Costa Rica)",
+            "abstract": "La microbiota intestinal, una comunidad compleja de microorganismos que reside en el tracto gastrointestinal, ha emergido como un factor crucial en la salud humana, influyendo no solo en la digestión y el metabolismo, sino también en la función cognitiva. En los adultos mayores, el equilibrio de esta microbiota puede desempeñar un papel significativo en el mantenimiento de la salud cerebral y la prevención del deterioro cognitivo. Diversos estudios han demostrado que la microbiota intestinal se comunica con el cerebro a través del eje intestino-cerebro, un sistema bidireccional que incluye vías neurales, endocrinas e inmunológicas. Esta interacción puede afectar la neuroinflamación, la neurogénesis y la integridad de la barrera hematoencefálica, todos factores cruciales para la función cognitiva. El envejecimiento está asociado con cambios en la composición y diversidad de la microbiota intestinal. Estas alteraciones pueden resultar en un aumento de bacterias patógenas y una disminución de bacterias beneficiosas, lo que contribuye a un estado inflamatorio crónico de bajo grado, conocido como “inflammaging”. Esta inflamación sistémica puede afectar negativamente la función cognitiva",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W7135256049",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7135348176",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7135348176",
+            "doi": null,
+            "title": "Comparación de la respuesta neuroinflamatoria asociada a la microglía en modelos de roedores de la enfermedad de Parkinson en ambos sexos: una revisión sistemática",
+            "publicationDate": "2025-05-01",
+            "workType": "dissertation",
+            "authors": [
+              "Yarina Carrera Rengifo"
+            ],
+            "source": "Investigative News in Education (Universidad de Costa Rica)",
+            "abstract": "El objetivo de este estudio fue comparar la respuesta neuroinflamatoria asociada a la microglía entre hembras y machos en modelos de roedores de la enfermedad de Parkinson (EP) mediante una revisión sistemática basada en la metodología PRISMA. Se analizaron tres variables: la expresión génica, los perfiles de citoquinas y la activación microglial. Los resultados de los estudios seleccionados revelaron que en los machos la activación microglial fue más localizada e intensa, acompañada de una menor regulación de genes inflamatorios, lo que podría aumentar su susceptibilidad a procesos neurodegenerativos. En las hembras, los niveles elevados de estrógenos parecen conferir un efecto protector, modulando la activación microglial y atenuando la inflamación a través de vías como NF-κB y TLR4. Asimismo, las citoquinas proinflamatorias mostraron comportamientos diferenciados entre sexos, destacándose respuestas más localizadas en los machos y más reguladas en las hembras. Estos resultados resaltan la importancia de integrar el dimorfismo sexual en el diseño de estrategias terapéuticas personalizadas, considerando las diferencias hormonales y moleculares que influyen en la progresión de la E",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7135348176",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4387036814",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4387036814",
+            "doi": "https://doi.org/10.24275/uami.pc289j378",
+            "title": "Efecto de la restricción calórica sobre la conducta sexual masculina, la calidad espermática y las hormonas metabólicas en la rata Wistar longeva",
+            "publicationDate": "2023-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Pablo López de Jesús"
+            ],
+            "source": null,
+            "abstract": "siempre me han guiado por el camino correcto en busca del éxito y la felicidad con valores, carisma, empatía y humildad; porque a pesar de los momentos difíciles de la vida siempre han respondido con una sonrisa, porque son el mejor ejemplo de perseverancia, amor y sabiduría.A mis hermanos que siempre han estado para apoyarme en los momentos difíciles de la vida, sin su apoyo no podría haber llegado hasta aquí, me enseñaron todo lo que sé de unión, apoyo, perseverancia, paciencia, porque cada uno me ha brindado una experiencia y aprendizaje que no cambiaría por nada, porque contar con ellos es una gran bendición de la vida, no cambiaría por nada la infancia y vida que he tenido con ellos, los amo como a nadie.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.pc289j378",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3169664080",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3169664080",
+            "doi": "https://doi.org/10.35537/10915/111870",
+            "title": "Estudio de las propiedades tecnológicas, antimicrobianas, antifúngicas y secuestrantes de aflatoxina de los subproductos de la industria cervecera artesanal y su potencial como aditivo en la alimentación para aves",
+            "publicationDate": "2020-11-24",
+            "workType": "dissertation",
+            "authors": [
+              "Sofía Sampaolesi"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "La cerveza es la bebida alcohólica más consumida a nivel mundial. En Argentina, su consumo se ha intensificado en las últimas décadas y diversificado en años recientes, de la mano del fenómeno de las cervecerías artesanales de pequeña y mediana escala, que se distribuyen a lo largo y ancho de nuestro país. Los cerveceros artesanales buscan mejorar su proceso de elaboración de forma permanente y ampliar la variedad de estilos de cerveza y de ingredientes incorporados a sus recetas. Desde las inquietudes suscitadas en su quehacer artesanal en la cervecería, una cooperativa de productores locales platenses acudió a la Universidad en busca de asistencia técnica. Nuestro grupo de investigación adoptó el desafío de caracterizar starters cerveceros y sus levaduras aisladas respecto de sus propiedades tecnológicas y de estudiar la estabilidad de los starters mixtos con el objetivo de asesorar a los cerveceros respecto de su manipulación. Por otro lado, la elaboración de esta bebida apareja la generación de residuos sólidos, como el bagazo de malta y las levaduras floculadas, que suponen un problema de descarte para los cerveceros artesanales. Los elevados costos de procesamiento que requie",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.35537/10915/111870",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7242550861",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7242550861",
+            "doi": null,
+            "title": "Disfunción mitocondrial en la enfermedad de Parkinson: fisiopatología y nuevas estrategias terapeúticas",
+            "publicationDate": "2024-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Alejandro Cano Plasencia"
+            ],
+            "source": "Deposito de Investigacion Universidad de Sevilla (University of Seville)",
+            "abstract": "La enfermedad de Parkinson (EP) constituye la segunda enfermedad neurodegenerativa más frecuente en el mundo. Este trabajo aborda la compleja interacción entre la disfunción mitocondrial y la EP, desde sus mecanismos subyacentes, hasta las estrategias terapéuticas emergentes. Se examina en detalle cómo la disfunción mitocondrial desempeña un papel central en la patogénesis de la EP, tanto en la EP esporádica como monogénica, contribuyendo a la neurodegeneración y al deterioro clínico. Además, se discuten varias estrategias terapéuticas prometedoras, como el trasplante y la terapia génica mitocondrial, así como el uso de antioxidantes y nuevas terapias farmacológicas. Se destaca la importancia de abordar la disfunción mitocondrial como un objetivo terapéutico clave en la EP y se subraya la necesidad de investigaciones adicionales para mejorar la comprensión acerca de su fisiopatología.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7242550861",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "crossref:10.64628/aao.wue67ygse",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.wue67ygse",
+            "title": "El influjo de las bacterias intestinales (y la dieta) en los síntomas del alzhéimer",
+            "publicationDate": "2023-12-05",
+            "workType": "posted-content",
+            "authors": [
+              "José Castillo"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.wue67ygse",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.54114/ingeniosv11i1.13169",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.54114/ingeniosv11i1.13169",
+            "title": "El impacto del consumo de azúcar en la composición y la función de las bacterias intestinales",
+            "publicationDate": "2024-12",
+            "workType": "journal-article",
+            "authors": [
+              "Lynna T. Caballero Álvarez"
+            ],
+            "source": "[in]genios revista de investigación y labor creativa",
+            "abstract": "Este estudio se enfocó en analizar investigaciones literarias relacionadas con los efectos del azúcar en la función de las bacterias intestinales. Se realizó a través de artículos científicos de revisión obtenidos de la base de datos de la Biblioteca de la Universidad de Puerto Rico, ProQuest y Science Direct. Se analizaron diez investigaciones que ayudaron a evaluar el problema planteado, dando como resultado que el azúcar sí tiene efectos negativos sobre la microbiota intestinal.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.54114/ingeniosv11i1.13169",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1146/knowable-031424-1",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1146/knowable-031424-1",
+            "title": "La relación entre las bacterias intestinales y el párkinson",
+            "publicationDate": "2024-03-14",
+            "workType": "journal-article",
+            "authors": [
+              "David Levin"
+            ],
+            "source": "Knowable Magazine",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1146/knowable-031424-1",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.22523",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.22523",
+            "title": "Estudio de las características de la memoria autobiográfica en la vejez: la reminiscencia en sujetos sin deterioro cognitivo y en sujetos con Demencia tipo Alzheimer",
+            "publicationDate": "2019-07-24",
+            "workType": "dissertation",
+            "authors": [
+              "Mónica Salazar Villanea"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.22523",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvm7bdr7.29",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvm7bdr7.29",
+            "title": "De ratones, de hombres y de enfermedades mentales",
+            "publicationDate": "2007-02-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "En busca de la memoria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctvm7bdr7.29",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La restauración de la vía de comunicación intestino-cerebro revierte la pérdida de memoria en los sujetos de estudio.",
+        "searchedAt": "2026-12-25T01:14:14.676Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1586142582",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1586142582",
+            "doi": null,
+            "title": "Estudio de la situación de la mujer en Japón a partir de la literatura de Yasunari Kawabata",
+            "publicationDate": "2013-07-25",
+            "workType": "dissertation",
+            "authors": [
+              "Yomayra Rodríguez Mora"
+            ],
+            "source": "Repositorio Digital de la Universidad Central del Ecuador",
+            "abstract": "El escritor japonés Yasunari Kawabata manifiesta en su literatura la antigüedad de la cultura nipona, dándole prioridad al contexto social, cultural y de género, que engloban tradiciones milenarias, las cuales, aún son desconocidas para la cultura de Occidente. Mediante las obras de Kawabata se descubre el deseo por regresar a periodos arcaicos de la historia del pueblo nipón, a los inicios de su identidad tan ambigua para Occidente. Kawabata explora las emociones y sensaciones del ser humano, busca los anhelos furtivos y el deseo es primacía. El ero guro nansensu (erotismo, grotesco y sin sentido o velocidad) es la rúbrica de este genio, pues, de esa forma devela la intimidad de su sociedad y su manera de vivir la sexualidad como fuente natural o proceso de vida. A través de la literatura de Kawabata la mujer en todos sus sentidos es apreciada, por su inteligencia, virtud para ser el baúl de las tradiciones de su pueblo, y por ser emblema de inspiración para crear las más bellas historias. La literatura de Kawabata muestra la idiosincrasia de un pueblo lleno de belleza, de tradiciones que construyen la identidad nacional de las nuevas generaciones, pero sobre todo, revela el equil",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W1586142582",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4388017427",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4388017427",
+            "doi": "https://doi.org/10.22533/at.ed.2422330106",
+            "title": "CONOCIMIENTO DE LOS MÉDICOS PASANTES SOBRE LA IMPLEMENTACIÓN DE LA TELEMEDICINA EN LAS INSTITUCIONES DE SALUD",
+            "publicationDate": "2023-10-30",
+            "workType": "book-chapter",
+            "authors": [
+              "Miriam Janet Cervantes López",
+              "Arturo Llanes Castillo",
+              "Jaime Cruz Casados",
+              "Raúl Sadrach Obando Carmona",
+              "Laura Nelly Cruz Casados"
+            ],
+            "source": null,
+            "abstract": "The focus of the implementation of the Kangaroo Plan protocol on the knowledge of professionals and students in the Health area, integrates the positioning, importance and its benefits for the newborn and the mother. The kangaroo plan consists of early skin-toskin contact between a woman and her baby, currently approximately 4% to 16% (WHO 2023) of births are premature and low birth weight children, figures that are worrying due to the repercussions they have on society and the family nucleus and the quality of life that these newborns could have taking into account the multiple risks and complications they face. The basic principles of the plan consider warmth, breastfeeding, and attachment position paramount in the management of infants. By applying a survey to a focus group of health personnel on the topic, an observational, transversal and quantitative study was carried out, which shows that at the beginning of the training provided the group has 40.08% of prior knowledge and at the end it performs a new measurement that denotes a 15.75% increase in knowledge, which reaches a total of 55.83% progress.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22533/at.ed.2422330106",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4388017313",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4388017313",
+            "doi": "https://doi.org/10.22533/at.ed.2422330105",
+            "title": "FRECUENCIA Y FACTORES DE RIESGO DE LAS LESIONES IATROGÉNICAS DE LA VÍA BILIAR",
+            "publicationDate": "2023-10-30",
+            "workType": "book-chapter",
+            "authors": [
+              "Betty Sarabia-Alcocer",
+              "Tomás Joel López-Gutiérrez",
+              "Baldemar Aké-Canché",
+              "Eduardo Jahir Gutiérrez Alcántara",
+              "Román Alberto PERÉZ-BALÁN",
+              "Ildefonso Velázquez-Sarabia"
+            ],
+            "source": null,
+            "abstract": "The focus of the implementation of the Kangaroo Plan protocol on the knowledge of professionals and students in the Health area, integrates the positioning, importance and its benefits for the newborn and the mother. The kangaroo plan consists of early skin-toskin contact between a woman and her baby, currently approximately 4% to 16% (WHO 2023) of births are premature and low birth weight children, figures that are worrying due to the repercussions they have on society and the family nucleus and the quality of life that these newborns could have taking into account the multiple risks and complications they face. The basic principles of the plan consider warmth, breastfeeding, and attachment position paramount in the management of infants. By applying a survey to a focus group of health personnel on the topic, an observational, transversal and quantitative study was carried out, which shows that at the beginning of the training provided the group has 40.08% of prior knowledge and at the end it performs a new measurement that denotes a 15.75% increase in knowledge, which reaches a total of 55.83% progress.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22533/at.ed.2422330105",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7135262268",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7135262268",
+            "doi": null,
+            "title": "Impacto de la nutrición trófica y soporte metabólico en la fisiopatología del choque séptico. Revisión bibliográfica y propuesta de manejo",
+            "publicationDate": "2024-11-18",
+            "workType": "dissertation",
+            "authors": [
+              "Carlos César Camargo Cárdenas"
+            ],
+            "source": "Investigative News in Education (Universidad de Costa Rica)",
+            "abstract": "El choque séptico representa una de las principales causas de mortalidad en pacientes críticos, caracterizado por disfunción orgánica, respuesta inflamatoria sistémica y un elevado riesgo de infecciones secundarias. En este contexto, la nutrición trófica surge como una estrategia de soporte nutricional que, al proporcionar pequeñas cantidades de nutrientes, busca mantener la integridad de la mucosa intestinal, reducir la translocación bacteriana y estabilizar hemodinámicamente al paciente. La presente revisión analiza el impacto de la nutrición trófica en pacientes con choque séptico, explorando sus beneficios en comparación con la nutrición enteral completa y la nutrición parenteral, sus efectos sobre la microbiota intestinal y la modulación de la respuesta inmune. A través de una revisión de literatura actualizada, se evaluó también el papel de los biomarcadores y de los métodos de monitorización de tolerancia y perfusión intestinal. Los hallazgos sugieren que la nutrición trófica no solo favorece la estabilización clínica temprana de estos pacientes, sino que también contribuye a reducir el riesgo de complicaciones hemodinámicas y gastrointestinales. Sin embargo, aún se requiere",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7135262268",
+            "primaryField": "Nursing"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2258553459",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2258553459",
+            "doi": null,
+            "title": "Papel de los neuroesteroides en la modulación de la vía glutamato-óxido nítrico-GMP cíclico. Alteraciones en hiperamonemia crónica. Papel en las alteraciones cognitivas y motoras en encefalopatía hepática. Mecanismos moleculares e implicaciones terapéuticas.",
+            "publicationDate": "2013-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Alba González‐Usano"
+            ],
+            "source": "Repository of Digital Objects for Teaching Research and Culture (University of Valencia)",
+            "abstract": "En el cerebelo de ratas hiperamonémicas existe un aumento del tono GABAérgico que está implicado en el deterioro de la función de la vía Glu-NO-GMPc y de las capacidades de aprendizaje y memoria moduladas por esta vía. Al aumento del tono GABAérgico contribuyen: • un aumento de la concentración extracelular de GABA en cerebelo. • un aumento de la cantidad de algunas subunidades de receptores GABAA. • un aumento de la concentración de neuroesteroides que modulan la activación de receptores GABAA. Los neuroesteroides pueden modular diversos receptores incluyendo el receptor GABAA, el NMDA y los receptores sigma. Esta tesis parte de las hipótesis de que: • algunos neuroesteroides modulan, a concentraciones fisiológicas, la función de la vía Glu-NO-GMPc a través de su acción sobre receptores GABAA, NMDA o sigma. • la hiperamonemia crónica puede alterar la modulación por neuroesteroides de los receptores mencionados y de la vía Glu-NO-GMPc. • algunos neuroesteroides que modulan la vía Glu-NO-GMPc pueden tener utilidad terapéutica para restaurar la función de la vía y la capacidad de aprendizaje modulada por la misma. Teniendo en cuenta estas hipótesis, los objetivos concretos de esta te",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2258553459",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "crossref:10.46613/congastro2023-84",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.46613/congastro2023-84",
+            "title": "#84 – PREVALENCIA DE TRASTORNOS DE LA COMUNICACIÓN INTESTINO CEREBRO EN PACIENTES CON FIBROMIALGIA",
+            "publicationDate": "2023",
+            "workType": "proceedings-article",
+            "authors": [],
+            "source": "Libro de Resúmenes",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.46613/congastro2023-84",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.jq085k217",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.jq085k217",
+            "title": "Efecto de la capsaicina en el eje intestino-cerebro y la toma de decisiones en humanos: un estudio de neuroeconomía",
+            "publicationDate": "2022-05-16",
+            "workType": "dissertation",
+            "authors": [
+              "Mario Gilberto Báez Yáñez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.jq085k217",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.22523",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.22523",
+            "title": "Estudio de las características de la memoria autobiográfica en la vejez: la reminiscencia en sujetos sin deterioro cognitivo y en sujetos con Demencia tipo Alzheimer",
+            "publicationDate": "2019-07-24",
+            "workType": "dissertation",
+            "authors": [
+              "Mónica Salazar Villanea"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.22523",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24875/ngl.m19000013",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24875/ngl.m19000013",
+            "title": "Alteraciones menores de la motilidad esofágica, gastroparesia en cirrosis hepática, ejercicio en síndrome de intestino irritable y una comunicación médica efectiva en los trastornos de la interacción intestino-cerebro",
+            "publicationDate": "2026-12-01",
+            "workType": "journal-article",
+            "authors": [
+              "Max J. Schmulson",
+              "Miguel Saps"
+            ],
+            "source": "NeuroGastroLATAM Reviews",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24875/ngl.m19000013",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.129777",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.129777",
+            "title": "Estudio de la memoria de trabajo en sujetos adultos portugueses",
+            "publicationDate": "2019-07-24",
+            "workType": "dissertation",
+            "authors": [
+              "Rui Miguel Espirito Santo Morais"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.129777",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Existe una interrupción de una vía de comunicación crítica entre el intestino y el cerebro debido a la microbiota envejecida.",
+        "searchedAt": "2026-12-25T01:14:30.170Z",
+        "resultCount": 9,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 4
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7247422471",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7247422471",
+            "doi": null,
+            "title": "Efecto de sucralosa y aspartame sobre la migración en el epitelio intestinal",
+            "publicationDate": "2025-08-01",
+            "workType": "dissertation",
+            "authors": [
+              "Melissa López Tirado"
+            ],
+            "source": "DSpace (Universidad Veracruzana)",
+            "abstract": "El intestino es un órgano dinámico y complejo que lleva a cabo diversas funciones cuya finalidad es la salud y homeostasis intestinal, su complejidad recae en la interacción con los componentes de la dieta y la influencia de éstos sobre el equilibrio en el órgano. Una de sus principales funciones es la migración celular, proceso fundamental para la regeneración y reparación del epitelio intestinal, regulado por múltiples vías de señalización y remodelación del citoesqueleto, si este proceso se ve interrumpido se asocia al desarrollo de enfermedades intestinales. Este proyecto se enfoca en evaluar el efecto de dos de los edulcorantes no nutritivos más utilizados en el mercado actual: sucralosa y aspartame, sobre la capacidad migratoria de la célula epitelial usando un modelo in vitro con células IEC-6, con el objetivo de dilucidar posibles mecanismos moleculares involucrados.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7247422471",
+            "primaryField": "Nursing"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7135256017",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7135256017",
+            "doi": null,
+            "title": "Revisión sistemática del impacto de los inhibidores de SGLT2 en el envejecimiento cardiovascular y sobre la mortalidad cardiovascular: mecanismos y beneficios terapéuticos.",
+            "publicationDate": "2024-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Daniela García Chaves"
+            ],
+            "source": "Investigative News in Education (Universidad de Costa Rica)",
+            "abstract": "El envejecimiento cardiovascular es un proceso multifactorial que contribuye significativamente a la morbilidad y mortalidad en poblaciones mayores. Con el incremento en la esperanza de vida a nivel mundial, las enfermedades cardiovasculares relacionadas con la edad se han convertido en uno de los desafíos más importantes de salud pública. El aumento de las morbilidad y mortalidad cardiovascular con la edad resalta la importancia de desarrollar intervenciones terapéuticas que no solo aborden factores de riesgo convencionales, sino que también actúen directamente sobre los mecanismos biológicos que subyacen al envejecimiento cardiovascular. En este contexto, los inhibidores del cotransportador de sodio-glucosa tipo 2, originalmente diseñados para el tratamiento de la diabetes mellitus tipo 2, han mostrado beneficios cardiovasculares inesperados y significativos. Diversos estudios clínicos han evidenciado que estos fármacos no solo mejoran el control glucémico, sino que también poseen efectos cardioprotectores y reno protectores. Sin embargo, aún existen interrogantes sobre los mecanismos precisos mediante los cuales los inhibidores de SGLT2 ejercen sus efectos beneficiosos, especial",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7135256017",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4403041723",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4403041723",
+            "doi": "https://doi.org/10.37536/riecs.2024.9.s2.436",
+            "title": "Trabajos Fin de Grado de Enfermería, G209 (2023/24) de la Universidad de Alcalá",
+            "publicationDate": "2024-09-30",
+            "workType": "article",
+            "authors": [
+              "Estudiantes y Tutores de Grado en Enfermería"
+            ],
+            "source": "Revista de Investigación y Educación en Ciencias de la Salud (RIECS)",
+            "abstract": "Trabajos Fin de Grado de Enfermería, G209 (2023/24) de la Universidad de Alcalá",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.37536/riecs.2024.9.s2.436",
+            "primaryField": null
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7217634710",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7217634710",
+            "doi": null,
+            "title": "Avances en Biomedicina Volumen 12(1), Enero-Junio 2023",
+            "publicationDate": "2023-08-09",
+            "workType": "article",
+            "authors": [
+              "-, -"
+            ],
+            "source": "Avances en Biomédicina",
+            "abstract": "órgano divulgativo oficial del Instituto de Inmunología Clínica, Facultad de Medicina -ULA.Esta publicación periódica busca la promoción, difusión y discusión del impacto de los trabajos realizados por los miembros de la comunidad científica regional, nacional e internacional. Pretende además fomentar la actividad científica de difusión de resultados en los investigadores noveles, tanto en el área de pregrado como de postgrado. Es una revista científica online, con una periodicidad semestral y cuenta con las siguientes secciones: Revisiones, artículos originales, casos clínicos, cartas al editor, comunicaciones rápidas;",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7217634710",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.43971959.9",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.43971959.9",
+            "title": "La propuesta de Paul Ricœur:",
+            "publicationDate": "2025-02-28",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Hacia una ética de la comunicación para la paz",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.43971959.9",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24875/imids.m23000032",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24875/imids.m23000032",
+            "title": "Eje intestino-cerebro-microbiota, ¿una vía para futuros tratamientos en la enfermedad inflamatoria intestinal?",
+            "publicationDate": "2023-08-01",
+            "workType": "journal-article",
+            "authors": [
+              "Elías A. San Vicente-Parada"
+            ],
+            "source": "Revista mexicana de enfermedades inflamatorias inmunomediadas",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24875/imids.m23000032",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5565/rev/athenea.3447",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5565/rev/athenea.3447",
+            "title": "Reseña de Sonia Reverter (2022). La diferencia sexual en el cerebro: una revisión crítica desde el feminismo. Comares.",
+            "publicationDate": "2023-11-03",
+            "workType": "journal-article",
+            "authors": [
+              "Konstantinos Argyriou"
+            ],
+            "source": "Athenea Digital. Revista de pensamiento e investigación social",
+            "abstract": "Reverter, Sonia (2022). La diferencia sexual en el cerebro: una revisión crítica desde el feminismo. Comares.ISBN: 9788413694115",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5565/rev/athenea.3447",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv86dg8c.11",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv86dg8c.11",
+            "title": "Jurisprudencia",
+            "publicationDate": "2018-11-29",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Entre el control de la criminalidad y el debido proceso",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv86dg8c.11",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv86dg8c.3",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv86dg8c.3",
+            "title": "Agradecimientos",
+            "publicationDate": "2018-11-29",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Entre el control de la criminalidad y el debido proceso",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv86dg8c.3",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "089d575270cd66dcfce4",
+    "slug": "analisis-de-la-relacion-entre-la-microbiota-intestinal-y-el-deterioro-co",
+    "title": "Análisis de la relación entre la microbiota intestinal y el deterioro cognitivo en modelos murinos",
+    "excerpt": "Investigadores de la Universidad de Stanford proponen que la alteración de la comunicación entre el intestino y el cerebro es un factor determinante en la pérdida de memoria asociada al envejecimiento.",
+    "category": "ciencia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-27T05:06:07.938Z",
+    "tags": [
+      "ciencia",
+      "biotecnologia",
+      "futuro"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Mecanismo de interrupción del eje intestino-cerebro",
+        "paragraphs": [
+          "La investigación realizada por científicos de Stanford se centra en cómo la composición de la microbiota intestinal cambia durante el proceso de envejecimiento. Según el estudio, estas bacterias envejecidas tienen la capacidad de interrumpir una vía de comunicación esencial que conecta el sistema digestivo con el cerebro. Esta disrupción se identifica como un factor que impulsa el declive de la memoria en modelos de ratones, estableciendo una correlación entre la salud intestinal y la función cognitiva."
+        ]
+      },
+      {
+        "heading": "Resultados de la restauración de la conexión",
+        "paragraphs": [
+          "El trabajo destaca que la intervención para restablecer la conexión entre el intestino y el cerebro produjo resultados notables en los sujetos de prueba. Al recuperar esta vía de comunicación, se observó una reversión de la pérdida de memoria en los ratones estudiados. Este hallazgo sugiere que la modulación del eje intestino-cerebro podría ser una estrategia viable para abordar el envejecimiento cognitivo, aunque los resultados se limitan estrictamente a lo observado en este modelo biológico específico."
+        ]
+      },
+      {
+        "heading": "Alcance y limitaciones del estudio",
+        "paragraphs": [
+          "Es fundamental señalar que las conclusiones presentadas se derivan de experimentos realizados en ratones, lo que establece un límite claro respecto a la aplicación inmediata en seres humanos. Si bien la restauración de la comunicación intestinal revirtió el deterioro en estos modelos, la investigación plantea una hipótesis sobre el combate al envejecimiento cognitivo que requiere validación adicional. El estudio identifica un mecanismo potencial, pero no establece una cura definitiva para la pérdida de memoria en humanos."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio identifica que la microbiota intestinal envejecida interrumpe la comunicación intestino-cerebro, causando pérdida de memoria en ratones. Aunque la restauración de esta vía revirtió el deterioro en el modelo animal, la aplicabilidad en humanos permanece como una hipótesis que requiere mayor investigación."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

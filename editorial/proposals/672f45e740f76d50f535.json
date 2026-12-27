@@ -1,0 +1,542 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "672f45e740f76d50f535",
+  "createdAt": "2026-12-27T05:05:50.710Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "openalex-field-https://openalex.org/fields/34",
+    "name": "OpenAlex — Veterinary",
+    "url": "https://doi.org/10.3389/fvets.2026.1961119",
+    "publishedAt": "2026-12-11T00:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio evaluó el impacto de la ovariectomía bilateral en el rendimiento de crecimiento, la utilización de nutrientes, la bioquímica sérica y la microbiota cecal de perritos de la sabana (raccoon dogs) hembras en crecimiento durante un ensayo de 60 días. Los resultados indicaron que los animales ovariectomizados (OVX) presentaron una mayor ganancia diaria promedio, un menor índice de conversión alimenticia y un peso corporal al día 60 significativamente superior al grupo de control (SHAM). Además, se observó un aumento en la proteína sérica total y cambios en la composición de la comunidad cecal. Sin embargo, no se hallaron diferencias significativas en la ingesta de alimento, la digestibilidad aparente o el metabolismo del nitrógeno tras las correcciones estadísticas.",
+    "research_questions": [
+      "¿Cómo afecta la ovariectomía bilateral al rendimiento de crecimiento y la eficiencia alimenticia en perritos de la sabana hembras?",
+      "¿Qué cambios se producen en la bioquímica sérica y la utilización de nutrientes tras la ovariectomía?",
+      "¿De qué manera influye la ovariectomía en la composición de la microbiota cecal de estos animales?"
+    ],
+    "claims_to_verify": [
+      "La ovariectomía se asocia con una mayor ganancia diaria promedio y un menor índice de conversión alimenticia.",
+      "Los animales ovariectomizados muestran niveles de proteína sérica total significativamente más altos.",
+      "La ovariectomía altera la composición de la comunidad de la microbiota cecal según los análisis de Bray-Curtis y weighted UniFrac.",
+      "La ovariectomía no afecta significativamente la digestibilidad aparente ni el metabolismo del nitrógeno bajo los umbrales de significación ajustados."
+    ],
+    "limitations": [
+      "El subconjunto utilizado para el análisis de la microbiota fue pequeño (n=5 por grupo).",
+      "Los hallazgos sobre la composición funcional microbiana (PICRUSt2) fueron sensibles a la configuración analítica y no establecieron una actividad microbiana alterada.",
+      "Los resultados sobre la microbiota se consideran exploratorios y requieren confirmación en estudios más grandes.",
+      "No se establecieron cambios definitivos en la actividad microbiana funcional."
+    ],
+    "suggested_angle": "Impacto de la ovariectomía en el crecimiento y la composición de la microbiota cecal en perritos de la sabana hembras.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-13T05:57:54.586Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "La ovariectomía se asocia con una mayor ganancia diaria promedio y un menor índice de conversión alimenticia.",
+        "searchedAt": "2026-12-13T05:57:36.700Z",
+        "resultCount": 6,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 1
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7216063267",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7216063267",
+            "doi": null,
+            "title": "II JORNADAS INTERNACIONALES INCLIVET",
+            "publicationDate": "2023-12-29",
+            "workType": "article",
+            "authors": [
+              "Instituto de Investigaciones Clínicas Veterinarias FCV UBA"
+            ],
+            "source": "InVet (Investigación Veterinaria)",
+            "abstract": "Instituto de Investigaciones Clínicas Veterinarias - FCV UBAAugust 31 - September 1, 2023",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7216063267",
+            "primaryField": "Veterinary"
+          },
+          {
+            "recordId": "crossref:10.1016/s1130-8621(03)73828-5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/s1130-8621(03)73828-5",
+            "title": "Una mayor ratio de pacientes quirúrgicos por enfermera se asocia con un incremento de la mortalidad y con un mayor burnout e insatisfacción laboral",
+            "publicationDate": "2003-01",
+            "workType": "journal-article",
+            "authors": [
+              "María Teresa Icart",
+              "Ramona Bernat"
+            ],
+            "source": "Enfermería Clínica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/s1130-8621(03)73828-5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.25237/revchilanestv47s01.16",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.25237/revchilanestv47s01.16",
+            "title": "Una menor razón alfa/delta en la señal electroencefalográfica intraoperatoria se asocia con un menor rendimiento cognitivo preoperatorio en pacientes mayores de 60 años",
+            "publicationDate": "2018-12-10",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Revista Chilena de Anestesia",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.25237/revchilanestv47s01.16",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.51987/evidencia.v8i3.5363",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.51987/evidencia.v8i3.5363",
+            "title": "Un intervalo intergestacional menor a seis meses se asocia con mayor riesgo de parto pretérmino y muerte neonatal",
+            "publicationDate": "2005-07-01",
+            "workType": "journal-article",
+            "authors": [
+              "Hugo Krupitzky"
+            ],
+            "source": "Evidencia, actualizacion en la práctica ambulatoria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.51987/evidencia.v8i3.5363",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/s0210-5705(26)00594-7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/s0210-5705(26)00594-7",
+            "title": "168 - LA RETIRADA DE LA INMUNOSUPRESIÓN EN RECEPTORES DE TRASPLANTE HEPÁTICO CON TOLERANCIA OPERACIONAL SE ASOCIA CON UNA MAYOR SUPERVIVENCIA GLOBAL Y UNA MENOR INCIDENCIA DE INFECCIONES MAYORES",
+            "publicationDate": "2026-02",
+            "workType": "journal-article",
+            "authors": [
+              "María Pascual Coloma",
+              "Miguel Sogbe",
+              "Mercedes Iñarrairaegui",
+              "Juana M. Merino",
+              "Fernando Rotellar",
+              "Antonio Toral",
+              "José A. Pons",
+              "Ignacio Herrero"
+            ],
+            "source": "Gastroenterología y Hepatología",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/s0210-5705(26)00594-7",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.51987/evidencia.v14i4.6047",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.51987/evidencia.v14i4.6047",
+            "title": "El uso de anticonceptivos con drospirenona se asocia con una mayor probabilidad de tromboembolismo en comparación con el uso de levonorgestrel",
+            "publicationDate": "2012-01-01",
+            "workType": "journal-article",
+            "authors": [
+              "Nadia Musarella"
+            ],
+            "source": "Evidencia, actualizacion en la práctica ambulatoria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.51987/evidencia.v14i4.6047",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Los animales ovariectomizados muestran niveles de proteína sérica total significativamente más altos.",
+        "searchedAt": "2026-12-13T05:57:41.622Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W87217894",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W87217894",
+            "doi": null,
+            "title": "Modulación por estradiol de la respuesta adrenérgica en pineal de rata hembra: caracterización de los mecanismos de acción e identificación de los receptores estrogénicos implicados",
+            "publicationDate": "2002-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Sánchez Sánchez",
+              "Juan Carlos Muñoz San José"
+            ],
+            "source": "RIULL (Universidad de La Laguna)",
+            "abstract": "La glándula pineal es un órgano neuroendocrino que sintetiza la hormona melatonina y la secreta a la circulación con arreglo a un patrón circadiano, siendo máxima su producción y secreción durante la fase de oscuridad (Reiter, 1991). En la rata hembra, la oscilación cíclica de los niveles circulantes de estradiol (E2), son acompañados por cambios en la tasa de secreción de melatonina al torrente sanguineo (Alonso et al., 1993). Estudios previos de nuestro laboratorio han demostrado, in vitro, que concentraciones de estradiol de 10 -1 M durante 48 horas de exposición, producen una reducción en la actividad del enzima sNAT y la secreción de melatonina, así como de la acumulación de AMPc en respuesta a la estimulación adrenérgica (Sánchez 1999). El estradiol, a las mismas dosis e idénticas condiciones experimentales, no afectó el aumento en la producción de AMPc inducido por forskolina (activador de la AC), lo que implicaría que, las acciones estrogénicas en relación con esta vía se ejercen a algún nivel previo a la AC (Hernández et al, 2001). A lo largo del presente estudio hemos determinado la acción del E2 sobre diferentes puntos de la cadena de segundos mensajeros asociados a los ",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W87217894",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4245866799",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4245866799",
+            "doi": "https://doi.org/10.24275/uami.bk128b035",
+            "title": "Evaluación de la participación del 17ß-estradiol y el receptor 5-HT1A en las alteraciones conductuales en un modelo animal de depresión",
+            "publicationDate": "2015-01-12",
+            "workType": "dissertation",
+            "authors": [
+              "Ofelia Limón‐Morales"
+            ],
+            "source": null,
+            "abstract": "Currently depression is one of the most common and debilitating mental illness, a serious health problem worldwide. Neonatal treatment with clomipramine (CMI) in rats has been considered a model of depression, as in adulthood produces alterations that resemble signs of depression in humans. Such alterations have been attributed to deficiencies in neurotransmitter systems such as; noradrenergic and serotonergic caused by treatment at critical stages of development. Among the changes in the serotonergic system are decreased levels of serotonin (5-HT) in limbic areas, increased immobility behavior accompanied by decreased swim in forced swimming test (FST) and alterations in mRNA expression of the 5-HT1A receptor in raphe nucleus, hypothalamus and hippocampus. On the other hand rats treated with CMI show a deterioration of male sexual behavior (MSB), whose deployment is controlled by hormones such as testosterone (T), which is metabolized to dihydrotestosterone (DHT) and 17-β estradiol (E2), the latter has been linked to the central effects of T on the copula, as well as regulating physiological processes such as mood. The interest of this study was to analyze the role of the 5-HT1A a",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.bk128b035",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2786148329",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2786148329",
+            "doi": null,
+            "title": "Naringina y sus efectos a nivel densitométrico sobre la regeneración guiada con extracto de uva y colágeno de origen porcino: estudio en modelo experimental con conejos albinos de Nueva Zelanda",
+            "publicationDate": "2018-02-02",
+            "workType": "dissertation",
+            "authors": [
+              "Sergi Lozano"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "El propósito principal de este estudio experimental ha consistido en calibrar y comprender, desde el punto de vista densitométrico a nivel óseo, la efectividad de los biomateriales que aplicamos en nuestros animales, en este caso, conejos, con el fin de valorar su extrapolación a seres humanos en futuros ensayos clínicos en el ámbito de la implantología. Se depositaron los biomateriales (naringina sola, naringina con colágeno y naringina con extracto de uva) en lechos de las tibias, maxilares y mandíbulas de 7 conejos albinos de Nueva Zelanda. Se realizó, tras su sacrificio y obtención de los resultados en unidades Hounsfield a través del micro-TC, un análisis densitométrico, 6 meses después de la implantación del biomaterial. Objetivos. -Estudiar los cambios densitométricos que se producen durante la curación de defectos óseos creados en tibia, maxilar y mandíbula de conejos albinos de Nueva Zelanda, mediante densitometría. -Estudiar el efecto del relleno de dichos defectos con naringina, sola y en combinación con extracto de uva y/o colágeno. -Determinar la correlación anatómica en términos de densidad, en tibia, maxilar y mandíbula, mediante el estudio con micro-tomografía compu",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2786148329",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1527066360",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1527066360",
+            "doi": null,
+            "title": "Estudio del efecto de la eritropoyetina sobre la lesión por isquemia-reperfusión en un modelo experimental de enterocolitis necrotizante.",
+            "publicationDate": "2010-04-26",
+            "workType": "dissertation",
+            "authors": [
+              "Lerena Rodríguez",
+              "Óscar Javier"
+            ],
+            "source": "Dipòsit Digital de la Universitat de Barcelona (Universitat de Barcelona)",
+            "abstract": "INTRODUCCIÓN La enterocolitis necrotizante (ECN) es una grave enfermedad digestiva que afecta a recién nacidos prematuros y de bajo peso, y que se caracteriza por la aparición de lesiones isquémicas en el intestino delgado y colon que en ocasiones pueden progresar hacia la necrosis transmural y perforación intestinal. Es una de las urgencias quirúrgicas mas frecuentes durante el periodo neonatal. La Eritropoyetina (Epo) es la principal hormona que induce la formación de los eritrocitos previniendo la muerte por apoptosis de los precursores eritroides y estimulando su proliferación y diferenciación. Además esta hormona estimula la angiogénesis, que es la formación de nuevos vasos a partir de vasos preexistentes. Una de las citoquinas más potentes capaces de inducir la angiogénesis es el factor de crecimiento del endotelio vascular (VEGF). Se ha demostrado en varios estudios la presencia de Epo y su receptor durante el desarrollo fetal en numerosos órganos, incluido el intestino. Además se ha sugerido que podría tener un efecto protector sobre las lesiones intestinales como las de la ECN. MÉTODOS La ECN fue inducida en ratas de 15 días de vida recién destetadas mediante oclusión de l",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W1527066360",
+            "primaryField": "Nursing"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2135765750",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2135765750",
+            "doi": null,
+            "title": "Cultivo primario para el estudio de la función osteoblástica",
+            "publicationDate": "2006-07-18",
+            "workType": "dissertation",
+            "authors": [
+              "Sílvia Ruiz-Gaspà"
+            ],
+            "source": "Dipòsit Digital de Documents de la UAB (Universitat Autònoma de Barcelona)",
+            "abstract": "Introducción: Los cultivos de osteoblastos humanos obtenidos de explantes óseos son un buen modelo de estudio de la funcionalidad osteoblástica. Existe una elevada correlación entre la actividad celular que presentan los osteoblastos in vitro e in vivo (biopsias óseas). El cultivo primario de osteoblastos derivados de hueso trabecular es el mejor modelo para el estudio de anomalías intrínsecas de las células de pacientes con enfermedades metabólicas óseas. Las estatinas o inhibidores específicos del enzima HMG-CoA reductasa actúan inhibiendo la síntesis hepática de colesterol. Las estatinas son utilizadas para disminuir los niveles de colesterol y proporcionar una importante vía de abordaje en el tratamiento de la hiperlipidemia y arteriosclerosis. En los últimos años se ha visto que pueden tener efectos pleiotrópicos en el hueso. El objetivo del trabajo fue analizar la implicación de la funcionalidad osteoblástica en el metabolismo del hueso mediante cultivo primario de osteoblastos humanos. De esta manera el trabajo se ha separado en cuatro subestudios diferentes que tienen como columna vertebral el cultivo primario para el estudio de la función osteoblástica. Objetivos: Subestud",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2135765750",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "crossref:10.69980/redvet.v26i2.2135",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.69980/redvet.v26i2.2135",
+            "title": "Niveles de proteína total sérica en caballos peruano de paso en pre y post ejercicio",
+            "publicationDate": "2025-02-26",
+            "workType": "journal-article",
+            "authors": [
+              "María Flavia Melgar Velásquez"
+            ],
+            "source": "Revista Electronica De Veterinaria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.69980/redvet.v26i2.2135",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/888934093861",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888934093861",
+            "title": "Gráfico 1.5. Con niveles más altos de corrupción, los incentivos para invertir en innovación son más bajos en países de la OCDE, ALC y el G20, 2017-18",
+            "publicationDate": "2020-03-17",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/888934093861",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5546/aap.2018.192",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5546/aap.2018.192",
+            "title": "Virus más frecuentemente aislados en la exacerbación de asma y su correlación con niveles de eosinófilos e inmunoglobulina E sérica total",
+            "publicationDate": "2018-06-01",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Archivos Argentinos de Pediatria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5546/aap.2018.192",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.rumc7vvp3",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.rumc7vvp3",
+            "title": "¿Cuánto más ejercicio, más sanos? Los adolescentes inactivos muestran peor calidad de vida",
+            "publicationDate": "2025-10-28",
+            "workType": "posted-content",
+            "authors": [
+              "Alejandro Arrese",
+              "Joaquin Masia",
+              "Sebastian Sarna",
+              "Carmen Mayolas-Pi",
+              "Isaac Laval"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.rumc7vvp3",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/888934094070",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888934094070",
+            "title": "Gráfico 1.24. Los países con entidades fiscalizadoras superiores más fuertes tienden a experimentar niveles más bajos de percepción de corrupción (países de la OCDE y ALC), 2017",
+            "publicationDate": "2020-03-17",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/888934094070",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La ovariectomía altera la composición de la comunidad de la microbiota cecal según los análisis de Bray-Curtis y weighted UniFrac.",
+        "searchedAt": "2026-12-13T05:57:49.630Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.24215/27187470e027",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24215/27187470e027",
+            "title": "Análisis preliminar de la composición de los ejércitos españoles durante la Batalla de Chupas según la narración de José de la Riva Agüero en Paisajes Peruanos con Voyant Tools",
+            "publicationDate": "2021-12-15",
+            "workType": "journal-article",
+            "authors": [
+              "Enrique Napoleón Urteaga Araujo"
+            ],
+            "source": "Publicaciones de la Asociación Argentina de Humanidades Digitales",
+            "abstract": "La presente investigación preliminar tiene por objetivo analizar la composición del ejército español en la batalla de Chupas (1542) según el relato del polígrafo peruano José de la Riva-Agüero (1885-1944) en su libro póstumo de viajes Paisajes peruanos (1955). Asimismo, mediante la herramienta digital Voyant Tools, este estudio analiza las palabras relacionadas con las unidades militares que emplea Riva Agüero. Los resultados de este análisis nos permitirán apreciar la semejanza entre el relato de Riva Agüero y el uso real de estas unidades militares en aquella época. Además, en el futuro, nos servirá para analizar el paisaje en el discurso de Paisajes peruano pues evaluamos la relación entre el relato de la batalla expuesto por el autor y las fuentes documentales que utilizó.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24215/27187470e027",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4995/thesis/10251/60823",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/thesis/10251/60823",
+            "title": "Análisis de la eficiencia de los hospitales públicos de la Comunidad Valenciana",
+            "publicationDate": "2016-02-12",
+            "workType": "dissertation",
+            "authors": [
+              "WILSON NICOLAS JIMENEZ AMEZQUITA"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4995/thesis/10251/60823",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4272/978-84-9745-516-9.ch3",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4272/978-84-9745-516-9.ch3",
+            "title": "Ética, transparencia y participacion; Análisis territorial de los servicios de informacion y atencion al ciudadano de la Administracion de la Comunidad Autonoma de Andalucia; Análisis territorial de los servicios de informacion y atencion al ciudadano de la administracion de la Comunidad de Castilla y Leon; Bibliografia y documentacion; Anexos",
+            "publicationDate": "2012-01-18",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Crisis y reforma de la Administracion Publica",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.4272/978-84-9745-516-9.ch3",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.11144/javeriana.10554.1562",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.11144/javeriana.10554.1562",
+            "title": "Estudio de la composición de la comunidad bacteriana de manantiales salinos ubicados en los departamentos de Risaralda y Boyacá",
+            "publicationDate": "2022-07-25",
+            "workType": "dissertation",
+            "authors": [
+              "Carolina Díaz Cárdenas"
+            ],
+            "source": null,
+            "abstract": "En este estudio se determinó la composición de las comunidades bacterianas de dos manantiales salinos ubicados en el departamento de Risaralda, el Salado de Consotá y La Cristalina y uno ubicado en el departamento de Boyacá, denominado Salpa. Los tres manantiales, importantes desde una perspectiva histórica y económica, fluyen a partir de aguas subterráneas con más de 50 años antigüedad y pueden diferenciarse a partir de sus características fisicoquímicas. Aunque no se detectó diferencias significativas en la abundancia y composición de organismos del dominio Bacteria entre los tres manantiales a lo largo del tiempo, la composición de la comunidad bacteriana sí presentó variaciones espaciales, indicando que cada manantial alberga una comunidad bacteriana diferente, esta variación fue explicada en parte por los parámetros fisicoquímicos estudiados y principalmente por la concentración del ion calcio y de la temperatura. A pesar de las diferencias al interior de la comunidad bacteriana de cada manantial, se observó predominio de OTUs relacionadas con organismos de las clases y ?-Proteobacteria, ampliamente reportadas en hábitats salinos incluyendo ambientes marinos, aunque en el mana",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.11144/javeriana.10554.1562",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35537/10915/105845",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/105845",
+            "title": "Para una perspectiva del debate naturaleza/cultura desde los medios de comunicación",
+            "publicationDate": "2020-10-01",
+            "workType": "dissertation",
+            "authors": [
+              "Norma Liliana Lizondo"
+            ],
+            "source": null,
+            "abstract": "El tratamiento periodístico de los desastres naturales responde a los criterios que los medios establecen para esa cobertura específica, ello no presupone un análisis de los conceptos acerca de la naturaleza. Se ha observado que, más allá de la perspectiva de “noticiabilidad” que despliegan los medios de comunicación, las categorías ontológicas puestas en juego en los productos periodísticos no están siendo objeto de análisis por parte de quienes la enuncian. De allí que la investigación desarrollada en este documento se ocupara de indagar cómo se presenta la relación naturaleza-cultura en los diarios Clarín, La Nación y El Tribuno, y en la Radio Comunitaria La Voz Indígena al momento de informar sobre las inundaciones del río Pilcomayo (Provincia de Salta) que ocurrieron en el verano del año 2018. El objetivo de este estudio ha sido conocer las causas y las consecuencias de las inundaciones de acuerdo con la información que han brindado los diarios, versión digital, y la radio indígena. La tesis se inscribe en el marco de la emergencia climática por la que atraviesa el mundo, las singularidades que se desprenden del relato de los medios masivos, el tránsito por el “Antropoceno”, y",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/105845",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "672f45e740f76d50f535",
+    "slug": "impacto-de-la-ovariectomia-en-el-desarrollo-y-la-microbiota-de-perritos",
+    "title": "Impacto de la ovariectomía en el desarrollo y la microbiota de perritos de la sabana hembras",
+    "excerpt": "Un estudio experimental analiza cómo la ovariectomía bilateral altera el rendimiento de crecimiento, la bioquímica sérica y la composición de la microbiota cecal en ejemplares en crecimiento.",
+    "category": "naturaleza",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-27T05:06:07.937Z",
+    "tags": [
+      "naturaleza",
+      "agricultural-and-biological-sciences",
+      "animal-nutrition-and-physiology",
+      "veterinary-medicine-and-surgery",
+      "gut-microbiota-and-health"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Parámetros de crecimiento y rendimiento nutricional",
+        "paragraphs": [
+          "El estudio comparó un grupo de animales ovariectomizados (OVX) con un grupo de control (SHAM) durante un periodo de 60 días. Los datos indican que los ejemplares OVX presentaron una mayor ganancia diaria promedio y un índice de conversión alimenticia más bajo en comparación con el grupo SHAM. Asimismo, el peso corporal al día 60 fue significativamente superior en el grupo intervenido. No obstante, es importante señalar que la ingesta diaria de alimento, la digestibilidad aparente y los indicadores de metabolismo del nitrógeno no alcanzaron los umbrales de significancia tras las correcciones estadísticas aplicadas."
+        ]
+      },
+      {
+        "heading": "Alteraciones en la bioquímica sérica",
+        "paragraphs": [
+          "En el análisis de la bioquímica sanguínea, se identificó una diferencia notable en los niveles de proteína sérica total, la cual resultó ser 10.60 g/L superior en los animales sometidos a la ovariectomía. Este hallazgo se presenta como un dato diferenciador entre ambos grupos de estudio. Sin embargo, el diseño experimental limitó el tamaño de la muestra para los análisis bioquímicos a ocho animales por grupo, lo que debe considerarse al interpretar la magnitud y la representatividad de estas variaciones en la composición proteica de la sangre de la especie."
+        ]
+      },
+      {
+        "heading": "Composición y funcionalidad de la microbiota cecal",
+        "paragraphs": [
+          "El análisis de la microbiota cecal reveló diferencias en la composición de la comunidad bajo los métodos de Bray-Curtis y weighted UniFrac. A pesar de estas variaciones en la estructura de la comunidad, las comparaciones de diversidad alfa y los niveles taxonómicos de phylum y género no mostraron diferencias significativas tras la corrección de Benjamini-Hochberg. Aunque las predicciones funcionales de PICRUSt2 sugirieron variaciones, los autores advierten que estos resultados son sensibles a la configuración analítica y no permiten establecer cambios reales en la actividad microbiana."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "La ovariectomía en perritos de la sabana hembras se asocia con un mayor crecimiento corporal y cambios en la estructura de la microbiota cecal. Sin embargo, la evidencia sobre el metabolismo de nutrientes y la actividad funcional microbiana es limitada o no significativa, por lo que los hallazlos se consideran exploratorios y requieren validación en estudios de mayor escala."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Effects of ovariectomy on growth performance, nutrient utilization, serum biochemistry, and cecal microbiota in growing female raccoon dogs",
+        "url": "https://doi.org/10.3389/fvets.2026.1961119"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

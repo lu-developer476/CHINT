@@ -1,0 +1,516 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "b4732e0b1467e047fcb7",
+  "createdAt": "2026-12-27T05:05:35.866Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "nasa-breaking",
+    "name": "NASA Breaking News",
+    "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts",
+    "publishedAt": "2026-12-18T15:42:24.000Z"
+  },
+  "researchBrief": {
+    "summary": "La NASA ha seleccionado 11 proyectos a través de su programa Innovative Advanced Concepts (NIAC) para recibir apoyo continuo en investigación. Estos proyectos abarcan diversas áreas tecnológicas con potencial para transformar futuras misiones espaciales, incluyendo desde terapias de protección contra la radiación para astronautas en misiones de espacio profundo hasta el desarrollo de robots saltadores diseñados para explorar lunas de Saturno. El programa NIAC se enfoca en financiar ideas en etapas tempranas que puedan generar avances significativos en la exploración aeroespacial.",
+    "research_questions": [
+      "¿Cuáles son los 11 proyectos específicos seleccionados por el programa NIAC?",
+      "¿Qué tecnologías de protección contra la radiación se están investigando para misiones de espacio profundo?",
+      "¿Cómo funcionará la tecnología de los robots saltadores para la exploración de las lunas de Saturno?"
+    ],
+    "claims_to_verify": [
+      "El programa NIAC financia ideas en etapas tempranas para misiones futuras de la NASA.",
+      "Existen investigaciones en curso sobre terapias de protección contra la radiación para astronautas.",
+      "Se están desarrollando robots saltadores para la exploración de lunas de Saturno."
+    ],
+    "limitations": [
+      "No se enumeran los nombres de los 11 proyectos seleccionados.",
+      "No se detallan los autores o instituciones de los proyectos.",
+      "No se especifica el monto de la financiación o la duración de las fases.",
+      "Falta información técnica detallada sobre el funcionamiento de las tecnologías mencionadas."
+    ],
+    "suggested_angle": "Explorar el impacto potencial de las tecnologías de vanguardia financiadas por NIAC en la viabilidad de la exploración humana y robótica del sistema solar profundo.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-20T04:23:28.384Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "El programa NIAC financia ideas en etapas tempranas para misiones futuras de la NASA.",
+        "searchedAt": "2026-12-20T04:23:23.067Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.24254/cnib.21.62",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24254/cnib.21.62",
+            "title": "Comparativa de modelos multivariados basados en aprendizaje automático para la predicción del riesgo de diabetes en etapas tempranas",
+            "publicationDate": "2021-12-11",
+            "workType": "dissertation",
+            "authors": [
+              "Zayra Ramírez Gaytán"
+            ],
+            "source": null,
+            "abstract": "Diabetes is one of the fastest-growing, life-threatening, chronic degenerative diseases. According to the World Health Organization (WHO), it has affected 422 million people worldwide in 2018. Approximately 50% of all people who suffer diabetes are not diagnosed due to the asymptomatic phase which usually lasts a long time. In this work, a data set of 520 instances has been used. The data set has been analyzed with the next three algorithms: logistic regression algorithm, decision trees and random forest. The results show that the decision tree algorithm had better performance with an AUC of 98%. Also, it was found the most common symptoms that a person with a risk of diabetes presents are polyuria, polydipsia and sudden weight loss.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24254/cnib.21.62",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.19083/tesis/684588",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.19083/tesis/684588",
+            "title": "Modelo analítico basado en Machine Learning, para el diagnóstico de melanoma en etapas tempranas, en Cusco, Perú​",
+            "publicationDate": "2025-08-22",
+            "workType": "dissertation",
+            "authors": [
+              "Natalia Valeria Villanueva Zárate",
+              "Flavia Pardo Valdivia"
+            ],
+            "source": null,
+            "abstract": "\"En el presente trabajo, se identificaron una serie de causas que provocan diagnósticos erróneos o tardíos, lo que deriva en una probabilidad más baja de superación de este cáncer. Entre las causas tenemos al desconocimiento de la enfermedad, a los recursos médicos insuficientes, a la abstención de atención médica debido a los bajos recursos económicos y al personal médico limitado en ciertos sectores y/o regiones del país, en especial Cusco. Con el objetivo de contribuir a la solución de este problema, se propuso la implementación de un modelo analítico basado en Machine Learning, diseñado para la detección temprana del melanoma. Este modelo no pretende reemplazar la experiencia de un dermatólogo, sino actuar como una herramienta de apoyo para el diagnóstico inicial, lo que permitiría un inicio de tratamiento más rápido y aumentaría las posibilidades de recuperación completa. El desarrollo fue llevado a cabo utilizando el algoritmo Support Vector Machine (SVM), el lenguaje de programación Python, conjuntos de datos de los repositorios \"\"ISIC 2019\"\" e \"\"ISIC 2020\"\", además de los servicios de la nube de Amazon Web Services. En síntesis, este proyecto busca mejorar la detección temp",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.19083/tesis/684588",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5867/medwave.2010.01.4339",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5867/medwave.2010.01.4339",
+            "title": "Revisión de la literatura para terapia sistémica del cáncer de mama en etapas tempranas",
+            "publicationDate": "2010-01-01",
+            "workType": "journal-article",
+            "authors": [
+              "Jorge Gutiérrez"
+            ],
+            "source": "Medwave",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5867/medwave.2010.01.4339",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18235/0007600",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18235/0007600",
+            "title": "Índice de elegibilidad para selección de proyecto en etapas tempranas y análisis multicriterio para selección de una modalidad de contratación",
+            "publicationDate": "2011-02-18",
+            "workType": "report",
+            "authors": [
+              "Sergio Alejandro Hinojosa"
+            ],
+            "source": null,
+            "abstract": "Presentación expuesta en el Cuarto Encuentro Técnico en Materia de Estructuración de Proyectos de Asociación Público Privada, llevado a cabo en Tuxtla Gutiérrez, Chiapas, México, el 16, 17 y 18 de febrero de 2011. El objetivo de esta presentación es analizar el proceso por medio del cual se eligen los proyectos más adecuados para una Asociación Público Privada. Asimismo, se enfoca en los procedimientos que se efectúan después de esta elección, para seleccionar qué modalidad de contratación se va a emplear en cada caso específico.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18235/0007600",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1344/ridas2019.8.7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1344/ridas2019.8.7",
+            "title": "Aprendiendo a través de la enseñanza: programa enfocado a la enseñanza de la lógica de programación desde etapas tempranas en escuelas públicas apoyado por aprendizaje-servicio.",
+            "publicationDate": "2019",
+            "workType": "journal-article",
+            "authors": [
+              "Consuelo Jiménez"
+            ],
+            "source": "RIDAS Revista Iberoamericana de Aprendizaje y Servicio",
+            "abstract": "Teachers’own experiences allows them to select appropriate strategies and learning methodologies to design activities that would allow students to stay motivated and achieve the learning objectives of the course. This represents a challenge with the new generation of students that are easily distracted, have little tolerance and patience , and are used to solving problems quickly by simply looking up the information required through an internet search. Before starting the academic year, teachers have to take into account the necessary technological resources to use, in addition to having r edesigned a course according to the institutional pedagogical model, without ignoring their experience in the subject matter. Incorporating the paradigm of learning through teaching, linking it with the service learning methodology and various challenging activities, has an impact not only on technical training but also on the all around education of the students. Better results are achieved in terms of efficiency, effectiveness and quality, as well as boosting students’ commitment and well being, thus esta blishing a good correlation between the student's interests and what we expect them to lea",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1344/ridas2019.8.7",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Existen investigaciones en curso sobre terapias de protección contra la radiación para astronautas.",
+        "searchedAt": "2026-12-20T04:23:24.954Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4398200677",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4398200677",
+            "doi": "https://doi.org/10.35537/10915/166305",
+            "title": "Protección radiológica en medicina: Apuntes para estudiantes de física médica",
+            "publicationDate": "2024-01-01",
+            "workType": "book",
+            "authors": [
+              "Sánchez, Gustavo Daniel"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "En el presente libro se exponen las bases físicas y biológicas de los efectos de las radiaciones, los criterios de protección radiológica, el marco normativo, así como la dosimetría en exposición externa e incorporación. Se hace hincapié en la implementación práctica de la protección radiológica (protección del paciente y de los trabajadores en radiología, medicina nuclear y radioterapia).",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.35537/10915/166305",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7139455588",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7139455588",
+            "doi": null,
+            "title": "Workit : cuidate & relájate: elementos para la prevención de TME en miembro superior en los operarios de la industria manufacturera italiana",
+            "publicationDate": "2013-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Laura Andrea Gutiérrez Serpa"
+            ],
+            "source": "Univalle Digital Repository (University of Valle)",
+            "abstract": "La problemática en relación al aumento de los trastornos músculo esqueléticos (TME) por movimientos repetitivos en los operarios de la industria manufacturera italiana tienen en alerta a importantes organizaciones como la Fundación europea para la mejora de las condiciones de vida y de trabajo y la Agencia europea para la seguridad y salud en el trabajo, que cada año realizan un esfuerzo colectivo y de colaboración con la industria en general. Cada uno de los Estados miembros de la Unión Europea, y la sociedad como tal, se enfrentan a un gran reto desde el punto de vista de la economía, el empleo y la protección social. El enfoque de este proyecto está dado por el análisis de la prevención de los TME desde la realización de las pausas activas en la industria manufacturera. Se analizaron los factores de riesgo físicos, ambientales e individuales que influyen en el comportamiento de los operarios los cuales pueden incrementar los TME, las patologías que este acarrea y las actitudes de los operarios al momento de enfrentar la situación, concluyendo que la realización de las pausas activas y el diseño de experiencias son dos conceptos importantes en este campo para lograr la motivación",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7139455588",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7210236933",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7210236933",
+            "doi": null,
+            "title": "El Escéptico : la revista para el fomento de la razón y la ciencia: Número 34 - en-abr. 2011",
+            "publicationDate": "2011-03-21",
+            "workType": "article",
+            "authors": [
+              "ARP - Sociedad para el Avance del Pensamiento Crítico"
+            ],
+            "source": "La Biblioteca Virtual de Aragón (Gobierno de Aragon)",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7210236933",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2724667847",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2724667847",
+            "doi": null,
+            "title": "Estudio comparativo del efecto de la fisioterapia en piscina vs. suelo en pacientes con enfermedad de parkinson",
+            "publicationDate": "2008-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Jamile Vivas Costa"
+            ],
+            "source": "RUC (Universidade Da Coruña)",
+            "abstract": "[Resumen] La enfermedad de Parkinson (EP) es un desorden neurodegenerativo y progresivo caracterizado por un gran número de síntomas motores y no-motores que causan diferentes grados de afectación funcional en los pacientes. La incidencia de la enfermedad ha crecido dramáticamente en los últimos 25 años, esto demuestra que el Parkinson es una patología de gran impacto social en todo el mundo. A pesar de que las terapias existentes presentan un buen resultado en el manejo de algunos de los síntomas, el control de la progresión de la enfermedad todavía no se ha conseguido. Se sugiere que la intervención fisioterapéutica puede actuar en la prevención y en la atenuación de los síntomas del Parkinson mejorando las habilidades motoras. Hay una amplia diversidad de programas de rehabilitación y entre los enfoques más actuales se encuentra la utilización de la piscina terapéutica. El objetivo central de este trabajo ha sido diseñar y evaluar de forma rigurosa un programa de fisioterapia en piscina, para mejorar la sintomatología de los enfermos de Parkinson y comparar su efectividad con un protocolo sistematizado en suelo. Métodos: Participaron 12 sujetos, con diagnóstico de EP idiopática,",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2724667847",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1523526345",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1523526345",
+            "doi": null,
+            "title": "Influencia del mantenimiento higiénico-preventivo de las instalaciones con riesgo de desarrollo de Legionella pneumophila en la provincia de Málaga",
+            "publicationDate": "2008-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Enrique Gea–Izquierdo"
+            ],
+            "source": "Repositorio Institucional de la Universidad de Málaga (University of Málaga)",
+            "abstract": "Objetivo: Investigar la relación entre el cumplimiento del Real Decreto 865/ 2003 y el Decreto 287/ 2002, por los que se establecen los criterios higiénico-sanitarios para la prevención y control de la legionelosis, y el riesgo debido a un deficiente mantenimiento higiénico- preventivo de las instalaciones de agua. Metodología: Estudio descriptivo realizado en la provincia de Málaga (España) sobre una muestra correspondiente a 214 edificios públicos, 83 variables e interpretación sobre el porcentaje de cumplimiento de la normativa. Medida del riesgo, definición de clusters (tipificación del riesgo), estimadores clásicos y robustos, estimación jackknife e intervalos de confianza bootstrap. Resultados: Riesgo por incumplimiento parcial entre el 11,11 (riego, Centros Privados de ESO) y 85,71 % (AFS, Institutos de Educación Secundaria). 82 edificios cumplen la normativa, 130 la incumplen y 2 no presentan instalaciones de riesgo. Cumplimiento total 38 %. Estimación para el cumplimiento parámetros de localización 0,33- 0,36 (33- 36 %) y de escala 0,11- 0,16. Estimador jackknife del sesgo reducido 0,35071 (estimación media). Intervalos de confianza bootstrap con extremos",
+            "citedByCount": 4,
+            "url": "https://openalex.org/W1523526345",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "crossref:10.59590/upsjb/ep.mder.prpe/tesis/6010",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.59590/upsjb/ep.mder.prpe/tesis/6010",
+            "title": "Protección efectiva de la victima y criterios para la determinación de medidas de protección, en procesos de violencia contra la mujer en Cañete 2020-2022",
+            "publicationDate": "2025-11-20",
+            "workType": "dissertation",
+            "authors": [
+              "Cinthya Rivera Montalvan",
+              "Rosalin Roman Salas"
+            ],
+            "source": null,
+            "abstract": "La presente investigación se refirió a la problemática existente entorno a la eficacia que viene teniendo las medidas de protección dictadas en casos de violencia contra la mujer en la Corte Superior de Justicia de Cañete, así como la idoneidad de las mismas y, la necesidad o no de añadir nuevos criterios para la emisión de estas, ello en aras de cautelar la protección efectiva de la víctima. Frente a ello, se ha señalado como objetivo general, determinar de qué manera la aplicación de nuevos criterios para la determinación de medidas de protección contribuyen a garantizar la protección de la víctima en procesos de violencia contra la mujer e integrantes del grupo familiar en Cañete 2020 – 2022 y como objetivos específicos: i) Determinar de qué manera la verificación de denuncias anteriores y/o a antecedentes del presunto agresor influye en la protección de la víctima en procesos de violencia contra la mujer en Cañete 2020 – 2022; ii) Determinar de qué manera la modificación de la ficha de valoración de riesgo influye en la idoneidad de las medidas de protección en procesos de violencia contra la mujer en Cañete 2020 – 2022. Para el presente trabajo hemos optado el tipo de investig",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.59590/upsjb/ep.mder.prpe/tesis/6010",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.62659/cf0903303",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.62659/cf0903303",
+            "title": "El Registro Central para la Protección de las Víctimas de la Violencia Doméstica: aspectos prácticos",
+            "publicationDate": "2010",
+            "workType": "book-part",
+            "authors": [
+              "María Socorro Aguado Ramo"
+            ],
+            "source": "Ley Orgánica 1/2004, de medidas de protección integral contra la violencia de género: criterios de interpretación en sede de Juzgados de Violencia sobre la Mujer",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.62659/cf0903303",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv2zp4tzp.10",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv2zp4tzp.10",
+            "title": "LA PROTECCIÓN DE DATOS DE CARÁCTER PERSONAL",
+            "publicationDate": "2022-09-30",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Estudio sobre la ley orgánica de lucha contra el dopaje en el deporte.",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv2zp4tzp.10",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4995/reinad.2011.855",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/reinad.2011.855",
+            "title": "Un nuevo paso en la lucha contra la explotación sexual infantil: el Convenio del Consejo de Europa para la protección de los niños contra la explotación y el abuso sexual",
+            "publicationDate": "2011-09-06",
+            "workType": "journal-article",
+            "authors": [
+              "Teresa Marcos Martín"
+            ],
+            "source": "Revista sobre la infancia y la adolescencia",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.4995/reinad.2011.855",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18356/9789211073355c002",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18356/9789211073355c002",
+            "title": "Definición de desaparición forzada en la Declaración sobre la Protección de Todas las Personas contra las Desapariciones Forzadas y en la Convención Internacional para la Protección de Todas las Personas contra las Desapariciones Forzadas",
+            "publicationDate": "2023-03-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Derechos humanos folleto informativo",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18356/9789211073355c002",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Se están desarrollando robots saltadores para la exploración de lunas de Saturno.",
+        "searchedAt": "2026-12-20T04:23:26.762Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.48102/riber.v1i2.54",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.48102/riber.v1i2.54",
+            "title": "Acciones específicas de mejora que se están desarrollando para fortalecer la educación rural",
+            "publicationDate": "2024-02-08",
+            "workType": "journal-article",
+            "authors": [
+              "José de Jesús Castilla Pérez"
+            ],
+            "source": "Revista Iberoamericana de Educación Rural",
+            "abstract": "El artículo describe un proyecto de asesoría y acompañamiento a las Escuelas Multigrado en el Estado de México, diseñado para fortalecer el trabajo pedagógico en este contexto educativo con acciones implementadas para apoyar a los docentes multigrado, como reuniones de trabajo, asesorías, seguimiento y acompañamiento, así como la evaluación de las estrategias empleadas. El proyecto se inició en el ciclo escolar 2017-2018 y se enfoca en mejorar los aprendizajes de los alumnos en escuelas multigrado, que atienden a más de un grado escolar simultáneamente. Se detallan los materiales utilizados y las líneas de acción del proyecto, incluyendo la participación de autoridades educativas en su implementación. Así como también resalta la importancia del diálogo entre pares, el intercambio de experiencias y la cercanía de las autoridades educativas para fortalecer las competencias profesionales de los docentes multigrado.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.48102/riber.v1i2.54",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.30552/ejihpe.v3i3.50",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.30552/ejihpe.v3i3.50",
+            "title": "¿Qué medidas para la mejora de la convivencia se están desarrollando en los centros educativos?: una perspectiva desde dentro",
+            "publicationDate": "2015-10-22",
+            "workType": "journal-article",
+            "authors": [
+              "Alejandra Dobarro González",
+              "Trinidad García Fernández",
+              "David Álvarez García"
+            ],
+            "source": "European Journal of Investigation in Health, Psychology and Education",
+            "abstract": "El objetivo de este trabajo es analizar qué medidas para la mejora de la convivencia son las que el alumnado percibe que se están desarrollando más en los centros educativos. Para ello se aplicó a una muestra de 2.597 estudiantes de Educación Secundaria Obligatoria del Principado de Asturias una prueba, el Cuestionario M-ESO, con el que se evalúa la opinión del alumnado respecto a aspectos organizativos del centro y del aula relacionados con la convivencia; la resolución de conflictos en el centro; el trabajo y la metodología en el aula; la relación entre los estudiantes; y la relación entre las familias y el centro. Los resultados obtenidos muestran que de las medidas desarrolladas en su centro educativo para la mejora de la convivencia, las estrategias de difusión de normas y sanciones son las que el alumnado percibe como más habituales, seguidas de aquellas que se refieren a la educación en valores y resolución de conflictos. Contrario a lo que sería deseable, las estrategias relativas al consenso de normas son las que el alumnado de ESO percibe como menos habituales en su centro.",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.30552/ejihpe.v3i3.50",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.9806",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.9806",
+            "title": "Modelado de entornos con técnicas basadas en redes de petri borrosas para la exploración y planificación de robots autónomos",
+            "publicationDate": "2022-10-10",
+            "workType": "dissertation",
+            "authors": [
+              "Javier de Lope Asiaín"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.9806",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26640/cecoldo.articulo_00166",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26640/cecoldo.articulo_00166",
+            "title": "Información batimétrica para la exploración de hidrocarburos",
+            "publicationDate": "2024-12-18",
+            "workType": "database",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26640/cecoldo.articulo_00166",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aai.xvq6vaea4",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aai.xvq6vaea4",
+            "title": "¿Qué tipo de vacunas están desarrollando los laboratorios contra el coronavirus?",
+            "publicationDate": "2020-04-07",
+            "workType": "posted-content",
+            "authors": [
+              "Jean Peccoud"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aai.xvq6vaea4",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "b4732e0b1467e047fcb7",
+    "slug": "analisis-de-la-seleccion-de-proyectos-del-programa-niac-de-la-nasa",
+    "title": "Análisis de la selección de proyectos del programa NIAC de la NASA",
+    "excerpt": "Evaluación de los nuevos fondos destinados a conceptos aeroespaciales de etapa temprana para la exploración espacial profunda.",
+    "category": "futuro",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-27T05:06:07.936Z",
+    "tags": [
+      "futuro",
+      "ciencia",
+      "tecnologia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Objetivo y alcance del programa NIAC",
+        "paragraphs": [
+          "El programa Innovative Advanced Concepts (NIAC) de la NASA ha formalizado la selección de 11 nuevos adjudicatarios para recibir apoyo continuo en sus investigaciones. Este programa se caracteriza por financiar ideas en etapas tempranas, buscando conceptos que posean el potencial de generar avances significativos en el sector aeroespacial. El enfoque principal reside en la promoción de proyectos que podrían transformar la naturaleza de las misiones espaciales de la agencia en el futuro."
+        ]
+      },
+      {
+        "heading": "Diversidad de las líneas de investigación",
+        "paragraphs": [
+          "Las propuestas seleccionadas presentan una amplia gama de aplicaciones tecnológicas y científicas. Entre los campos de estudio se identifican desde el desarrollo de terapias de protección contra la radiación para astronautas destinados a misiones de espacio profundo, hasta la ingeniería de robots saltadores diseñados específicamente para la exploración de una de las lunas de Saturno. Estas líneas de investigación buscan abordar retos críticos para la supervivencia y la movilidad en entornos extraterrestres."
+        ]
+      },
+      {
+        "heading": "Naturaleza de la financiación y limitaciones",
+        "paragraphs": [
+          "El apoyo financiero se estructura bajo un modelo de fases múltiples, lo que permite el desarrollo progresivo de los conceptos propuestos. Es importante señalar que el documento describe estas iniciativas como proyectos con potencial para lograr avances, lo que implica que se encuentran en una fase de investigación y no constituyen resultados tecnológicos probados. La efectividad de estas tecnologías para misiones reales sigue siendo una hipótesis sujeta al desarrollo de las fases de investigación."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "La selección de los 11 proyectos por parte de la NASA mediante el programa NIAC busca impulsar la innovación en etapas iniciales. Aunque los conceptos propuestos, como la protección radiológica y la robótica lunar, ofrecen vías prometedoras para la exploración espacial, su éxito y viabilidad técnica dependen del desarrollo de las fases de investigación posteriores."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+        "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
