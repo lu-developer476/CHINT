@@ -1,0 +1,614 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "eb32cfe74ca6c3709b81",
+  "createdAt": "2026-12-27T19:33:53.544Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.39837",
+    "publishedAt": "2026-12-25T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "MateriAl es un agente de inteligencia artificial diseñado para la caracterización de compuestos reforzados con fibras cortas. El sistema utiliza un modelo de lenguaje de mezcla de expertos (MoE) desplegado localmente para evitar restricciones de seguridad (ITAR/EAR) y evitar llamadas a APIs externas. La arquitectura separa la gestión de herramientas del razonamiento científico, delegando la inferencia a una capa de física que incluye sustitutos de micromecánica diferenciables, un resolvedor inverso con restricciones físicas y análisis de identificabilidad basado en la Matriz de Información de Fisher. MateriAl estima propiedades microestructurales a partir de datos experimentales limitados, recomienda experimentos y genera tarjetas de materiales con metadatos de procedencia.",
+    "research_questions": [
+      "¿Cómo puede un modelo de lenguaje local con herramientas de física mejorar la caracterización de materiales sin depender de modelos en la nube?",
+      "¿Es posible lograr una alta precisión en la ruta de herramientas (tool routing) mediante la separación de la gestión de lenguaje y la inferencia física?",
+      "¿Qué eficacia tiene el uso de sustitutos de micromecánica diferenciables para la estimación de propiedades en compuestos de fibra corta?"
+    ],
+    "claims_to_verify": [
+      "MateriAl alcanzó un 100% de precisión en la ruta de herramientas (tool routing accuracy).",
+      "El sistema permite realizar inferencia científica completa sin llamadas a APIs externas.",
+      "La arquitectura permite el uso de datos sujetos a regulaciones ITAR/EAR mediante despliegue local.",
+      "El uso de una capa de física permite derivar valor de agentes sin necesidad de escalar el tamaño del modelo de lenguaje."
+    ],
+    "limitations": [
+      "El extracto de la evidencia está incompleto (se corta en 'mean absolut').",
+      "No se detallan los resultados específicos de los benchmarks de inferencia más allá de la precisión de la ruta de herramientas.",
+      "La evidencia no especifica el tamaño o la arquitectura exacta del modelo de lenguaje MoE utilizado."
+    ],
+    "suggested_angle": "La transición de modelos de lenguaje generalistas a agentes especializados con capas de física local para la ciencia de materiales bajo restricciones de seguridad.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-26T09:38:26.146Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "MateriAl alcanzó un 100% de precisión en la ruta de herramientas (tool routing accuracy).",
+        "searchedAt": "2026-12-26T09:37:49.330Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7202205934",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7202205934",
+            "doi": "https://doi.org/10.48209/978-65-5417-789-4",
+            "title": "AGRICULTURA DE PRECISIÓN: ESTRATEGIA DE MEJORA PARA LA SOSTENIBILIDAD DE LA FRUTICULTURA",
+            "publicationDate": "2026-01-01",
+            "workType": "book",
+            "authors": [
+              "José Antonio Orellana Pardavé",
+              "Jaime Eduardo Vasquez Caceres",
+              "Luis Alberto Altamirano Chunga",
+              "Manuel Reátegui-Inga",
+              "María de los Ángeles Custodio Gamarra"
+            ],
+            "source": null,
+            "abstract": "Modern agriculture faces challenges such as climate change, water scarcity, and the need for sustainable systems, which has driven the adoption of new alternatives, such as the use of drones in fruit growing. The objective of this chapter was to synthesize recent scientific evidence on the use of drones within the framework of precision agriculture applied to fruit growing. Through a systematic search in Scopus, Springer, and Redalyc (2015-2026), following the PRISMA 2020 guidelines, 16 studies that met the inclusion criteria were selected. The results show that drones, combined with artificial intelligence (especially YOLO models) and multispectral or thermal sensors, improve the accuracy of detecting and counting fruits, flowers, and trees. Additionally, they enable the automation of tasks such as pollination, smart spraying, precision irrigation, and autonomous route planning, thereby reducing the use of inputs and labor. However, limitations persist, including low accuracy in estimating underground biomass, dependence on environmental conditions, loss of GPS signal in dense crops, irregular droplet distribution, high costs, regulatory barriers, and the need for trained operator",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.48209/978-65-5417-789-4",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7199511561",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7199511561",
+            "doi": null,
+            "title": "Análisis del comportamiento de la actividad autonómica y el efecto de un programa de entrenamiento cardiovagal en personas con obesidad",
+            "publicationDate": "2022-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Alexis Espinoza-Salinas"
+            ],
+            "source": "RIO (Universidad Pablo de Olavide)",
+            "abstract": "Programa de Doctorado en Ciencias de la Actividad Física y del Deporte",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7199511561",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1608738061",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1608738061",
+            "doi": null,
+            "title": "Aplicación de la cromatografía líquida acoplada a la espectrometría de masas simple y en tandem a la determinación de derivados anfetamínicos y otras drogas de abuso en medios biológicos",
+            "publicationDate": "2013-12-19",
+            "workType": "dissertation",
+            "authors": [
+              "Marta Concheiro"
+            ],
+            "source": "Repositorio institucional da Universidade de Santiago de Compostela (University of Santiago de Compostela)",
+            "abstract": "El objetivo de esta memoria, que constituye la Tesis Doctoral, ha sido el desarrollo de metodos de determinacion de derivados anfetaminicos y otras drogas de abuso, como la cocaina y los opiaceos, en matrices biologicas, que permitan una adecuada interpretacion de la situacion en que se enmarcan los casos de caracter medico-legal. Se ha utilizado la tecnica cromatografia liquida acoplada a la espectrometria de masas simple o en tandem, aplicandola a casos reales, y prestando especial atencion a las muertes por accidentes de trafico, y a las muertes de significacion medico-legal relacionadas con el consumo de los derivados anfetaminicos. Se han desarrollado y validado completamente cuatro metodos analiticos distintos. Uno de ellos permitia la determinacion simultanea de la anfetamina, la metanfetamina, la MDA, la MDMA, la MDEA, la MBDB, la morfina, la 6-monoacetilmorfina, la cocaina y la benzoilecgonina, en 0.2 mL de plasma, llegando a un limite de cuantificacion de 2 ng/mL, aplicando una extraccion en fase solida automatizada, y una separacion cromatografica en fase reversa. Los otros tres, orientados a los derivados anfetaminicos, permitieron la determinacion simultanea de la anfe",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W1608738061",
+            "primaryField": "Pharmacology, Toxicology and Pharmaceutics"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7221236876",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7221236876",
+            "doi": null,
+            "title": "Uso de captura de realidad y machine learning para estimar parámetros de vulnerabilidad contra incendios en barrio La Chimba",
+            "publicationDate": "2025-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Ignacia Beatriz Ojeda Vilches"
+            ],
+            "source": "Repositorio Institucional Académico , Sistema de Bibliotecas Universidad Andrés Bello (UNAB) (Universidad Andrés Bello (UNAB))",
+            "abstract": "Fires represent one of the main threats to the preservation of built heritage, as they generate irreversible damage to structures of high historical, social, and architectural value. In the La Chimba neighborhood, an area characterized by its heritage value and high urban density, this threat is intensified due to conditions such as the age of the buildings, social vulnerability, limited access routes, and deficient preventive infrastructure. This research explores the application of reality capture techniques and machine learning models to evaluate visual parameters of fire vulnerability in heritage buildings on La Chimba neighborhood in Santiago, Chile. La Chimba has 1,539 buildings, and 765 have high heritage value and present high-risk conditions in the event of fire. Our aim was to develop an objective, automated, and well documented methodology capable of overcoming the limitations of traditional assessments, which are characterized by subjectivity, slow execution, and the absence of visual documentation. The fire risk methodology we applied is based on the Fire Risk Index (FRI), which is divided into four main categories: Ignition (SPI), Propagation (SPP), Evacuation (SPE), ",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7221236876",
+            "primaryField": "Earth and Planetary Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7135358292",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7135358292",
+            "doi": null,
+            "title": "Levantamiento arquitectónico y desarrollo de planos As-built de la Institución Educativa Gabriela Mistral mediante medición in situ y herramientas digitales de diseño y modelado.",
+            "publicationDate": "2025-01-01",
+            "workType": "article",
+            "authors": [
+              "Isabel Cristina Flor García",
+              "Juan Sebastián Vásquez Muñoz"
+            ],
+            "source": "Repositorio Institucional UNIMAYOR",
+            "abstract": "This thesis project aims to carry out the architectural survey of the Gabriela Mistral Educational Institution in Popayán, Colombia, in order to generate As-built plans, a three-dimensional model, and an evacuation route, due to the lack of updated documentation at the institution. Through a structured and detailed methodological approach, the survey was conducted in situ using digital tools such as AutoCAD, SketchUp, among others, along with laser measuring technologies, ensuring accuracy in data collection. The methodological process was divided into three key stages: recognition and planning, fieldwork, and the preparation of graphic and three-dimensional products. These stages were directly linked to the project objectives, ensuring the quality and reliability of the information obtained. In addition, a portfolio was created as an additional product with the purpose of storing all the generated information and extending its useful life, facilitating its consultation and long-term use. As a result, the products generated will serve as a basis for future technical interventions and as support for the institution’s safety management. This work not only responds to an immediate nee",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7135358292",
+            "primaryField": "Earth and Planetary Sciences"
+          },
+          {
+            "recordId": "crossref:10.23857/dc.v9i3.3515",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.23857/dc.v9i3.3515",
+            "title": "Avances en el diagnóstico molecular de enfermedades genéticas pediátricas: herramientas de precisión para una atención personalizada en la niñez",
+            "publicationDate": "2023-08-18",
+            "workType": "database",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.23857/dc.v9i3.3515",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.22201/fcpys.2448492xe.1999.175.49117",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22201/fcpys.2448492xe.1999.175.49117",
+            "title": "La construcción de las nociones de legalidad y justicia en los trabajadores de Ruta 100. Un estudio de caso",
+            "publicationDate": "2015-04-24",
+            "workType": "journal-article",
+            "authors": [
+              "Angélica Cuéllar"
+            ],
+            "source": "Revista Mexicana de Ciencias Políticas y Sociales",
+            "abstract": "This paper reflects upon the way in which the workers of the Ruta-100 company built the notions of legality and justice in a particular context. This case is analyzed because the bankruptcy of the company, and the disappearance of the syndicate in 1995, animated by a political conflict, violated the juridical normativity in every way. The construction of these notions in the worker's symbolic world, did not respond to the juridical process that took place, but to the mediation of the labor relationship built between the syndicate and the company, and to the patrimonial relationships between leaders and workers. The analysis rest upon first hand sources, such as interviews and testimonies.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22201/fcpys.2448492xe.1999.175.49117",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvn5tw5p.11",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvn5tw5p.11",
+            "title": "La ruta del cliente y herramientas utilizadas en la gestión de la calidad y el servicio",
+            "publicationDate": "2014-04-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Calidad y servicio",
+            "abstract": "",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.2307/j.ctvn5tw5p.11",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.57899",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.57899",
+            "title": "Desarrollo e implantación de herramientas para el registro y análisis de datos y el soporte a la decisión como base para la medicina de precisión en Oncología",
+            "publicationDate": "2020-02-10",
+            "workType": "dissertation",
+            "authors": [
+              "Juan Luis Cruz Bermúdez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.57899",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.37811/cl_rcm.v8i1.9484",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.37811/cl_rcm.v8i1.9484",
+            "title": "Análisis de Calidad y Precisión de Contenidos para la Formación en Administración Utilizando Herramientas de Inteligencia Artificial Generativa un Estudio Exploratorio",
+            "publicationDate": "2024-02-05",
+            "workType": "journal-article",
+            "authors": [
+              "Noé Chávez Hernández"
+            ],
+            "source": "Ciencia Latina Revista Científica Multidisciplinar",
+            "abstract": "La inteligencia artificial generativa ofrece posibilidades de optimizar actividades e innovar en las tareas operativas de una organización. En el campo educativo puede emplearse para potenciar el proceso de enseñanza y aprendizaje a través de su uso eficiente. El objetivo de este estudio fue comparar la calidad y precisión del contenido generado por herramientas de inteligencia artificial generativa con los argumentos científicos publicados por investigadores para comprender la capacidad crítica e interpretativa de las herramientas. Mediante una metodología de autorreflexión se exploraron tres herramientas generadoras de textos: ChatGPT, Bard y Bing Chat a fin de reflexionar sobre la calidad y eficiencia de contenidos orientados al ejercicio docente en el campo formativo en administración en tres bloques: 1) Formación en administración, 2) Estrategias pedagógicas, 3) Actividades de investigación. Las tres herramientas mostraron su capacidad para emular respuestas humanas de forma sorprendente, sin embargo, la información generada carece de detalles y perspectivas técnicas que respalden un contenido más sólido en las respuestas. También se identificó que los argumentos generados por",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.37811/cl_rcm.v8i1.9484",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El sistema permite realizar inferencia científica completa sin llamadas a APIs externas.",
+        "searchedAt": "2026-12-26T09:38:05.415Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2122546864",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2122546864",
+            "doi": null,
+            "title": "Maskana. Revista Científica",
+            "publicationDate": "2014-01-01",
+            "workType": "article",
+            "authors": [
+              "J. Avila",
+              "Riofrío, X.",
+              "Palacio Baus, Kenneth Samuel",
+              "Espinoza Mejía, M.",
+              "Saquicela, V.",
+              "Universidad de Cuenca",
+              "Dirección de Investigación de la Universidad de Cuenca",
+              "DIUC"
+            ],
+            "source": "Repositorio Institucional (Universidad de Cuenca)",
+            "abstract": "Este artículo presenta el análisis de un Algoritmo de Inferencia Semántica utilizado en un Sistema de Recomendación de Contenidos Audiovisuales en el contexto de la Televisión Digital. Los resultados obtenidos muestran que la inclusión de diferentes propiedades semánticas y sus combinaciones, influye directamente en la reducción del error absoluto promedio obtenido en la predicción de la calificación otorgada por un usuario a un ítem determinado. Además se ha determinado que la propiedad Actor tiene un impacto mayor con respecto a otras propiedades analizadas.",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2122546864",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7113489160",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7113489160",
+            "doi": null,
+            "title": "Desarrollo e integración de un sistema basado en IA, para la consulta de información en el sector asegurador",
+            "publicationDate": "2025-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Cubino Cubino, Hugo"
+            ],
+            "source": "UVaDOC UVaDOC University of Valladolid Documentary Repository (University of Valladolid)",
+            "abstract": "Motivación: Durante unas prácticas en una entidad tecnológica del sector asegurador, se evidenció el retraso digital en la gestión documental, caracterizada por procesos manuales, lentos y propensos a errores, lo que motivó la búsqueda de soluciones inteligentes que mejoren la eficiencia y precisión en la consulta de información. Objetivo: Diseñar, desarrollar e integrar un sistema basado en inteligencia artificial, utilizando la técnica de Generación Aumentada por Recuperación (RAG), que permita realizar consultas precisas y en lenguaje natural sobre documentación técnica aseguradora. Tareas: El proyecto ha implicado la planificación y análisis del problema, la investigación de tecnologías RAG, el diseño arquitectónico del sistema en microservicios, el desarrollo de una API REST con backend FastAPI y frontend React, la integración de modelos de lenguaje y bases vectoriales (FAISS), y la implementación de funcionalidades de consulta y gestión documental con pruebas comparativas. Resultados: El sistema desarrollado permite realizar consultas semánticas rápidas y fiables, demostrando un rendimiento superior en precisión, trazabilidad y tiempo de respuesta frente a métodos tradicional",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7113489160",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2898522660",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2898522660",
+            "doi": null,
+            "title": "Desarrollo de un prototipo de sistema experto para el diagnóstico de una enfermedad ginecológica",
+            "publicationDate": "2012-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Melchor Espinoza",
+              "Víctor Andrés"
+            ],
+            "source": "Universidad Nacional de Ingeniería",
+            "abstract": "Este trabajo de investigación presenta el desarrollo de un prototipo de Sistema Experto para el diagnóstico de patologías que corresponden al síndrome de flujo vaginal. El software utiliza en su base de conocimiento tanto las probabilidades a priori de las patologías de estudio como las verosimilitudes de los síntomas asociados a cada enfermedad, las mismas que han sido determinadas por el especialista de acuerdo con su experiencia profesional. Durante la ejecución, el prototipo permite realizar una serie de iteraciones en las cuales se va alimentando la base de hechos mediante el ingreso de los hallazgos obtenidos en la consulta médica como son los síntomas, signos y pruebas de laboratorio; luego de suministrados estos datos el motor de inferencia utiliza la técnica de propagación de probabilidades para emitir un diagnóstico diferencial en el que se presentan las posibles enfermedades clasificadas según la probabilidad obtenida. En cada iteración, mientras se sigan detectando más hallazgos en el paciente las probabilidades se irán mejorando hasta llegar a un punto en el que el diagnóstico se hace evidente. PALABRAS CLAVE: Inteligencia Artificial. Sistemas Expertos Probabilísticos.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2898522660",
+            "primaryField": "Health Professions"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4210449562",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4210449562",
+            "doi": "https://doi.org/10.20868/upm.thesis.68000",
+            "title": "Marco de referencia para sistemas inteligentes de telecuidado en el hogar",
+            "publicationDate": "2021-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Laura Vadillo"
+            ],
+            "source": null,
+            "abstract": "----------ABSTRACT---------- In the last years, we found many social concerns about the patient and relatives’ healthcare. The current world population is getting older and older. Besides, most elderly people live alone at home, the current pandemic situation and all trends about the health metrics interest and their control, give us the requirement for increasing the socio-sanitary resources and services. Therefore, a best healthcare is needed by the people. For that purpose, specific systems and services are needed, as well as keep them along the time and consider the protection and people attending as main targets. ICT offers important opportunities in this way. Digital home, services and apps are based on personal devices, IoT paradigm and processing data tools provide us there are bigger with the best infrastructure for creating intelligent healthcare services which are embedded in people’s lives. However, the technology availability doesn’t imply its use. The telecare system has to satisfy the involved users. For that reason, user satisfaction and sustainability for defining the conceptualization and healthcare system provision must be considered as targets. In that way, the ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.68000",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7126296708",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7126296708",
+            "doi": null,
+            "title": "La garantía de motivación en el sistema de justicia de España y Ecuador",
+            "publicationDate": "2025-05-16",
+            "workType": "dissertation",
+            "authors": [
+              "Cristian Adrian Bustamante-Segovia"
+            ],
+            "source": "Rovira & Virgili repository",
+            "abstract": "Aquesta investigació té com a finalitat l'estudi de la garantia de motivació, així com conèixer, determinar i desenvolupar els mecanismes idonis perquè es configuri materialment la motivació de la decisió judicial. Tenint en compte que la motivació que es plasma a la sentència judicial és el resultat de la prossecució del procés judicial en el qual s'ha d'haver complert amb totes les garanties processals del degut procés. En aquest sentit, entrarem a examinar la doctrina científica i judicial de la garantia de motivació a Espanya i l'Equador. Determinarem els elements constitutius en la construcció de la sentència judicial motivada. Seguidament, aclarirem els vicis motivacionals que afligeixen les sentències que vulneren la garantia de motivació, identificant els vicis que es troben reconeguts a la doctrina judicial equatoriana com a espanyola, així com els que encara no s'han identificat. Finalment, comparar dogmàticament el compliment de la garantia de motivació de les sentències emeses per jutges d'Espanya i l'Equador en el marc de la raó suficient.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7126296708",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.35487/rius.v6i30.2012.42",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35487/rius.v6i30.2012.42",
+            "title": "¿Cómo realizar elecciones inauténticas sin morir en el intento? El caso de México y su sistema electoral*",
+            "publicationDate": "2016-11-23",
+            "workType": "journal-article",
+            "authors": [
+              "César Cansino"
+            ],
+            "source": "REVISTA IUS",
+            "abstract": "Si hay un caso en el mundo que por sí solo haya implementado y perfeccionado todas las modalidades posibles e imposibles de elecciones inauténticas, ese caso es sin duda México. Parte de la explicación de ello se encuentra en el sistema electoral mexicano, diseñado para que reine la discrecionalidad sobre el imperio de la ley. En este estudio se analiza el fenómeno con los fallos que al cobijo de la ley realizó el Tribunal Electoral del Poder Judicial de la Federación en ocasión de los comicios federales de 2009. Pero el ejercicio aplica perfectamente para los comicios de 2012, pues a final de cuentas la ley electoral sigue siendo la misma.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35487/rius.v6i30.2012.42",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/j.carcor.2017.11.001",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/j.carcor.2017.11.001",
+            "title": "¿Se debe realizar revascularización completa en el contexto de un IAM?",
+            "publicationDate": "2018-01",
+            "workType": "journal-article",
+            "authors": [
+              "Manuel Almendro-Delia",
+              "Tania Seoane-García"
+            ],
+            "source": "Cardiocore",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.1016/j.carcor.2017.11.001",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.32870/ce.vi11.550",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.32870/ce.vi11.550",
+            "title": "La llave y el candado: lo que permite al cáncer de próstata evadir al sistema inmune",
+            "publicationDate": "2026-07-01",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Con Evidencia",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.32870/ce.vi11.550",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18041/1909-2458/ingeniare.33.9735",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18041/1909-2458/ingeniare.33.9735",
+            "title": "Sistema de inferencia difuso para determinar el perfil de riesgo de los inversionistas en el sistema financiero colombiano",
+            "publicationDate": "2022-08-11",
+            "workType": "journal-article",
+            "authors": [
+              "Milton Samuel Camelo Rincón",
+              "Mónica Patricia Enciso Pulido"
+            ],
+            "source": "Ingeniare",
+            "abstract": "Las entidades financieras determinan el perfil de riesgo de los inversionistas mediante encuestas que simplifican en exceso la complejidad en las preferencias del individuo, lo que limita la oferta de sus portafolios hacia sus clientes. De ahí surge la necesidad de emplear métodos alternativos para brindar una mayor pertinencia en los portafolios que ofrecen estas entidades. En ese sentido, se parte de la siguiente pregunta: ¿cómo estructurar un sistema para determinar de forma más adecuada el perfil de riesgo de los inversionistas? Como respuesta, esta investigación desarrolla una propuesta metodológica basada en la lógica difusa, según la cual los inversionistas se categorizan en escalas no discretas de riesgo, considerando la vaguedad y heterogeneidad en las características de cada individuo. Los resultados muestran que el sistema de inferencia difuso propuesto mejora potencialmente la clasificación del perfil de riesgo, capturando las particularidades del inversionista.",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.18041/1909-2458/ingeniare.33.9735",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4321/s1137-66272004000100014",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4321/s1137-66272004000100014",
+            "title": "El tratamiento de la osteoporosis: ¿heterogéneo, ineficaz y sin evidencia científica?",
+            "publicationDate": "2004-04",
+            "workType": "journal-article",
+            "authors": [
+              "R. Ibáñez"
+            ],
+            "source": "Anales del Sistema Sanitario de Navarra",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4321/s1137-66272004000100014",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La arquitectura permite el uso de datos sujetos a regulaciones ITAR/EAR mediante despliegue local.",
+        "searchedAt": "2026-12-26T09:38:20.620Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.20868/upm.thesis.29177",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.29177",
+            "title": "Predicción de la velocidad crítica de flameo mediante el uso de modelos aeroelásticos extrapolados en tiempo real con datos de vuelo",
+            "publicationDate": "2022-05-11",
+            "workType": "dissertation",
+            "authors": [
+              "José Casado Corpas"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.29177",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.149389",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.149389",
+            "title": "Arquitectura para robots de búsqueda y rescate urbano mediante el uso de algoritmos de anti-feromonas",
+            "publicationDate": "2023-06-13",
+            "workType": "dissertation",
+            "authors": [
+              "Rubén Martín García"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.149389",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35381/cm.v11i1.1557",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35381/cm.v11i1.1557",
+            "title": "La ética en el uso de datos personales: nuevas regulaciones y su impacto en el marketing digital",
+            "publicationDate": "2025-04-01",
+            "workType": "journal-article",
+            "authors": [
+              "Ana Cristina López-Cruz",
+              "Diego Marcelo Cordero-Guzmán",
+              "Katina Vanessa Bermeo-Pazmiño"
+            ],
+            "source": "CIENCIAMATRIA",
+            "abstract": "El uso de datos personales en marketing digital permite personalizar campañas, mejorar la segmentación y alcanzar eficientemente al público objetivo. El objetivo de este estudio es analizar cómo las nuevas regulaciones sobre el uso ético de datos personales impactan en el marketing digital. Se empleó una metodología descriptiva no experimental. Los resultados revelan que, aunque la mayoría de los consumidores está familiarizada con la Ley de Protección de Datos Personales, existe una baja frecuencia en la revisión de políticas de privacidad. Aproximadamente el 80% de los encuestados indica que las regulaciones influyen significativamente en su confianza hacia las empresas. Se concluye que la transparencia en el manejo de datos personales es crucial para fomentar la confianza del consumidor, sugiriendo la necesidad de campañas de concienciación y la mejora en la comunicación de políticas de privacidad.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35381/cm.v11i1.1557",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.11103004.9",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.11103004.9",
+            "title": "IDENTIFICACIÓN DE LOS RESTOS HISTÓRICOS DE LA ACECA, LA ISABELA Y FUENFRÍA MEDIANTE EL USO Y TRATAMIENTO DE DATOS LIDAR",
+            "publicationDate": "2023-10-18",
+            "workType": "book-chapter",
+            "authors": [
+              "Minerva Centeno Peña"
+            ],
+            "source": "Presentar, divulgar, conocer y valorar el patrimonio: Propuestas de trabajo transdisciplinares.",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.11103004.9",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.3145/epi.2020.ene.17",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3145/epi.2020.ene.17",
+            "title": "Comunicación de datos presupuestarios de administraciones públicas mediante visualización: uso de la aplicación “Dónde van mis impuestos”",
+            "publicationDate": "2020-02-28",
+            "workType": "journal-article",
+            "authors": [
+              "Jesús García-García",
+              "María-Isabel Alonso-Magdaleno"
+            ],
+            "source": "El Profesional de la Información",
+            "abstract": "",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.3145/epi.2020.ene.17",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "eb32cfe74ca6c3709b81",
+    "slug": "analisis-de-material-un-agente-de-ia-para-la-caracterizacion-de-compuest",
+    "title": "Análisis de MateriAl: Un agente de IA para la caracterización de compuestos reforzados",
+    "excerpt": "Evaluación de una arquitectura de inteligencia artificial local que integra modelos de lenguaje con capas de física para la ingeniería de materiales.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-27T19:34:50.714Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Arquitectura y despliegue local",
+        "paragraphs": [
+          "El trabajo propone MateriAl como una respuesta a las limitaciones impuestas por las regulaciones ITAR/EAR, que restringen el uso de modelos en la nube debido a la sensibilidad de los datos en la comunidad de compuestos. El sistema emplea un modelo de lenguaje de mezcla de expertos (MoE) desplegado de forma local, lo que permite operar sin realizar llamadas a APIs externas. Esta configuración busca demostrar la hipótesis de que el valor de los agentes de IA en este campo puede derivarse de la integración con la física en lugar de depender exclusivamente de la escala del modelo de lenguaje."
+        ]
+      },
+      {
+        "heading": "Mecanismos de inferencia científica",
+        "paragraphs": [
+          "La metodología de MateriAl establece una separación funcional entre la gestión de herramientas y el razonamiento científico. Mientras que el modelo de lenguaje se limita a la selección de herramientas y al reporte de resultados, la inferencia técnica es ejecutada por una capa de física. Esta capa integra sustitutos de micromecánica diferenciables, un resolvedor inverso con restricciones físicas por etapas y un análisis de identificabilidad basado en la Matriz de Información de Fisher. Este diseño pretende asegurar que los procesos de estimación mantengan el rigor físico necesario."
+        ]
+      },
+      {
+        "heading": "Capacidades de estimación y trazabilidad",
+        "paragraphs": [
+          "El sistema está diseñado para procesar datos experimentales limitados con el fin de estimar propiedades microestructurales y de materiales faltantes. Además de recomendar el siguiente experimento óptimo, MateriAl genera tarjetas de materiales que almacenan cada valor con metadatos de procedencia para garantizar la trazabilidad. Aunque el extracto menciona un rendimiento del 100% en la precisión de la ruta de herramientas en pruebas de referencia, la eficacia completa de la estimación de propiedades queda sujeta a la capacidad de los modelos de sustitución y al análisis de identificabilidad implementado."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "MateriAl plantea un modelo de agente de IA donde la inteligencia lingüística se subordina a la precisión de la física. Sus principales hallazgos sugieren que la descentralización y la integración de modelos micromecánicos pueden mitigar riesgos de seguridad de datos, aunque su éxito depende de la capacidad de la capa física para realizar inferencias precisas a partir de datos limitados."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+        "url": "https://arxiv.org/abs/2612.39837"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

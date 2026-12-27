@@ -1,0 +1,710 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "b616f86289f491fffed6",
+  "createdAt": "2026-12-27T19:34:30.005Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "openalex-field-https://openalex.org/fields/34",
+    "name": "OpenAlex — Veterinary",
+    "url": "https://doi.org/10.52578/3134-8572-2026-4-164-182",
+    "publishedAt": "2026-12-25T00:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio realizó un GWAS en 287 caballos Kushum para identificar SNPs asociados con rasgos económicos. No se hallaron SNPs significativos para el peso corporal (p ≤ 0.0000001). Sin embargo, se identificaron asociaciones para la longitud oblicua (23 SNPs raros con efecto negativo), la altura a la cruz (26 SNPs con efectos positivos y negativos), el perímetro torácico (17 SNPs) y la circunferencia del hueso metacarpiano (11 SNPs). La mayoría de los loci mostraron concordancia con el equilibrio de Hardy-Weinberg, aunque algunas desviaciones sugieren selección o estratificación poblacional. Los resultados indican potencial genético para mejorar la conformación corporal mediante selección genómica.",
+    "research_questions": [
+      "¿Qué SNPs están asociados con los rasgos de conformación corporal en la raza de caballos Kushum?",
+      "¿Cuál es la estructura genética y el equilibrio de Hardy-Weinberg de la población en los loci identificados?",
+      "¿Qué efecto tienen los alelos identificados sobre rasgos específicos como la longitud oblicua y la altura a la cruz?"
+    ],
+    "claims_to_verify": [
+      "Los 23 SNPs asociados con la longitud oblicua son alelos raros con efecto negativo.",
+      "Se identificaron 17 SNPs asociados con el perímetro torácico, incluyendo efectos positivos y negativos significativos.",
+      "La población muestra una estructura genética mayoritariamente panmíctica según el equilibrio de Hardy-Weinberg.",
+      "No se encontraron SNPs significativos para el peso corporal bajo el umbral de p ≤ 0.0000001."
+    ],
+    "limitations": [
+      "No se alcanzaron niveles de significancia estadística para el peso corporal.",
+      "Algunos marcadores presentan desviaciones de HWE que podrían deberse a artefactos de genotipado o estratificación.",
+      "Los SNPs para la circunferencia del hueso metacarpiano explican una proporción pequeña de la variación (R² 0.058–0.072)."
+    ],
+    "suggested_angle": "Identificación de marcadores moleculares clave para la mejora de la conformación corporal en la raza Kushum mediante selección genómica.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-27T05:04:07.718Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "Los 23 SNPs asociados con la longitud oblicua son alelos raros con efecto negativo.",
+        "searchedAt": "2026-12-27T05:03:55.294Z",
+        "resultCount": 11,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 1
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7167433160",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7167433160",
+            "doi": "https://doi.org/10.5281/zenodo.21202623",
+            "title": "Dermatología clínica y su relación con la genética",
+            "publicationDate": "2025-01-01",
+            "workType": "book",
+            "authors": [
+              "Yordania Velázquez Ávila"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "Este es un libro concebido para profundizar los conocimientos sobre la dermatología, siendo enfermedades muy frecuentes, que pretende comprender desde la óptica de la genética la patogenia de las diferentes dermatosis, desde las llamadas genodermatosis, dermatosis mitocondriales, cromosómicas, defectos congénitos cutáneos, hasta un grupo importante de enfermedades multifactoriales, incluyendo las dermatosis infecciosas.",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.5281/zenodo.21202623",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2905033080",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2905033080",
+            "doi": null,
+            "title": "Identificación de determinantes genéticos de susceptibilidad a la toxicidad de plaguicidas",
+            "publicationDate": "2017-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Antonio Gómez‐Martín"
+            ],
+            "source": "Institutional Repository of the University of Granada (University of Granada)",
+            "abstract": "Los plaguicidas son sustancias químicas ampliamente utilizadas para el control de plagas y aumentar la producción agrícola. Su uso intensivo contribuye a la contaminación del medio ambiente que, junto a los residuos presentes en la dieta, incrementa la exposición de la población general a dosis bajas. Sin embargo, los trabajadores de invernadero en zonas de agricultura intensiva, como ocurre en la costa de Andalucía y especialmente en Almería, presentan una exposición más acusada debido al uso regular que hacen de estos productos a lo largo de su vida laboral. Aunque la toxicidad aguda por exposición a dosis altas se conoce bien y es fácil de detectar y diagnosticar, la toxicidad crónica por exposición a largo plazo a dosis bajas es difícil de evaluar y sigue siendo objeto de debate científico. En los países desarrollados existe una preocupación creciente acerca de los riesgos crónicos que pueden presentar estos compuestos sobre la salud. Cada vez hay más evidencias de que la exposición crónica a plaguicidas se asocia a diversos efectos adversos en salud, como neurotoxicidad, carcinogénesis, inmunotoxicidad y alteraciones de la reproducción y el desarrollo. Sin embargo, dada su baj",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2905033080",
+            "primaryField": "Pharmacology, Toxicology and Pharmaceutics"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2504055402",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2504055402",
+            "doi": null,
+            "title": "Estudio genético de muerte súbita en la Región de Murcia",
+            "publicationDate": "2015-07-17",
+            "workType": "dissertation",
+            "authors": [
+              "Caricia Pérez Ruescas"
+            ],
+            "source": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+            "abstract": "Objetivos 1) Estudiar las causas de MS no isquémica en la Región de Murcia. 2) Describir desde el punto de vista histopatológico los casos de MS con sospecha o evidencia de miocardiopatía. 3) Evaluar el funcionamiento de un protocolo de estudio patológico, genético y familiar de los casos de MS no isquémica. 4) Identificar las alteraciones genéticas asociadas a las causas de MS con sospecha de cardiopatía hereditaria. 5) Estudiar mediante el uso de herramientas bioinformáticas la causalidad de las variantes encontradas y estimar su patogenicidad, mediante la relación entre el tipo de variante y las manifestaciones clínicas (correlación genotipo-fenotipo). 6) Estudiar la segregación de la enfermedad con el genotipo y su penetrancia a partir del estudio de familiares de primer grado de los afectados. Metodología 1. Autopsia Se realizó un estudio necrópsico completo con disección reglada del corazón por especialistas del IMLRM. Se procedió a la recogida, conservación y almacenamiento de muestras sanguíneas (2 tubos EDTA, 4 ml), para la realización del estudio molecular, dichas muestras de sangre fueron tratadas, siguiendo procedimiento habitual para purificación y amplificación del DN",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2504055402",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1595640382",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1595640382",
+            "doi": null,
+            "title": "Memorias del Congreso de Genética",
+            "publicationDate": "2012-12-31",
+            "workType": "article",
+            "authors": [
+              "Vários Autores"
+            ],
+            "source": "Revista Ciencias de la Salud",
+            "abstract": "Introducción: una de las características del sistema HLA es su gran polimorfismo, propiedad que le confiere un papel importante cuando se pretende estudiar la variabilidad genética humana, útil en estudios de antropología biológica, de asociación a susceptibilidad y/o resistencia a enfermedades, así como la selección de donantes-receptores en el trasplante de órganos. Objetivo: determinar las frecuencias alélicas y haplotípicas del HLA-A* B* DRB*1 en una muestra de la población colombiana. Materiales y métodos: se incluyeron 1368 pacientes que ingresan entre enero de 2004 y julio de 2010 a la lista de trasplante renal, pertenecientes a la Red Colombiana de Trasplantes, a los cuales se les realizó la tipificación HLA-A-B y DRB1 por PCR-SSP (single specific primerpolymerase chain reaction) de mediana resolución. Las frecuencias alélicas fueron estimadas por conteo directo, las frecuencias haplotípicas fueron determinadas usando el algoritmo de máxima verosimilitud, así como el desequilibrio de ligamiento mediante el software ARLEQUIN 2000. Resultados: se observó 19,35 y 14 alelos para los loci HLA-A, B y DRB1, respectivamente, representando el 89.6% de la diversidad alélica mundial a",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W1595640382",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7134351499",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7134351499",
+            "doi": null,
+            "title": "Genomic defects in congenital heart defects",
+            "publicationDate": "2023-12-19",
+            "workType": "dissertation",
+            "authors": [
+              "Marisol Delea"
+            ],
+            "source": "Repositorio Digital Institucional de la Universidad de Buenos Aires (Universidad de Buenos Aires)",
+            "abstract": "Es sabido que en la actualidad las enfermedades con base total o parcialmente genética constituyen un problema para la salud pública y ocupan en nuestros días un lugar cada vez más preponderante en la agenda sanitaria mundial y nacional. De hecho, las anomalías congénitas (AC) en nuestro país presentan una prevalencia de 1.82% según datos de la Red Nacional de Anomalías Congénitas (RENAC). En esta prevalencia no se incluyen los impedimentos fisiológicos y mentales de aparición más tardía, aunque se estima que la prevalencia asciende al 8% a los 5 años de edad. Las AC en la Argentina representan la segunda causa de mortalidad infantil y explican el 27.94% de las defunciones al nacimiento. Dentro de las AC, las cardiopatías congénitas (CC) son las más frecuentes y constituyen un tercio de estas entidades. Las CC abarcan un amplio espectro de entidades que poseen anomalías en la estructura del corazón y los grandes vasos, poseen una prevalencia mundial que oscila entre 6 y 9 de cada 1000 nacimientos y se destacan como causa de muerte prenatal, neonatal e infantil y de morbilidad en edad pediátrica. En el periodo comprendido entre 2009 - 2018, fueron reportados al Registro Nacional de ",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7134351499",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.124198",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.124198",
+            "title": "Aplicación de la longitud telomérica y los polimorfismos de la telomerasa en el estudio de los pacientes con síndrome coronario agudo",
+            "publicationDate": "2019-07-24",
+            "workType": "dissertation",
+            "authors": [
+              "José Ángel Pérez Rivera"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.124198",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.59590/upsjb/fcs.med.hum/tesis/4826",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.59590/upsjb/fcs.med.hum/tesis/4826",
+            "title": "Factores asociados a la progresión durante el tratamiento de pacientes con cáncer de mama triple negativo durante el periodo 2016 – 2019 en la Clínica Oncosalud, AUNA",
+            "publicationDate": "2023-12-31",
+            "workType": "dissertation",
+            "authors": [
+              "Carolina Calderón Jacinto"
+            ],
+            "source": null,
+            "abstract": "Objetivo: Determinar los factores asociados a la progresión durante el tratamiento de pacientes con cáncer de mama triple negativo durante el periodo 2016 – 2019 en la Clínica Oncosalud, AUNA. Materiales y métodos: Estudio observacional, transversal de enfoque cuantitativo, retrospectivo y nivel explicativo, diseño casos y controles dirigido a una muestra de 116 mujeres (39 casos de progresión, 77 controles). Para la recolección de información se utilizó una ficha de datos elaborada por el propio investigador. Resultados: Se encontró que no existe asociación entre la progresión durante el tratamiento de pacientes con cáncer de mama triple negativo y los factores sociodemográficos edad, estado menopaúsico, paridad, menarquia y antecedente familiar. Por otra parte, se encontró asociación entre la progresión durante el tratamiento de pacientes con cáncer de mama triple negativo y los factores clínicos estadio 3 - 4 (p&lt; 0.001) y ganglios linfáticos axilar afectados (p&lt;0.001) presentando este último 8.6 veces más riesgo de manifestar progresión (OR=8.6). Asimismo, se encontró asociación con el sobrepeso (p=0.024), las personas obesas tienen 3.018 veces más riesgo de progresión. Co",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.59590/upsjb/fcs.med.hum/tesis/4826",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.44558d75j",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.44558d75j",
+            "title": "Efecto de Tagetes lucida Cav sobre parámetros asociados con la esquizofrenia experimental en diferentes modelos de psicosis en ratón",
+            "publicationDate": "2023-09-26",
+            "workType": "dissertation",
+            "authors": [
+              "Sandra Liliana Porras Dávila"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.44558d75j",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.32870/ce.vi4.174",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.32870/ce.vi4.174",
+            "title": "Amenaza oculta: efecto de los plaguicidas en la salud humana",
+            "publicationDate": "2024-10-01",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Con Evidencia",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.32870/ce.vi4.174",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.dr753ps5w",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.dr753ps5w",
+            "title": "Efecto Narciso: la explicación científica de nuestra obsesión con los ‘selfis’",
+            "publicationDate": "2020-09-22",
+            "workType": "posted-content",
+            "authors": [
+              "Elisabet Alzueta"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.dr753ps5w",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:PMC6187869",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LX Congreso Nacional de la Sociedad Española de Hematología y Hemoterapia Granada, España, 11-13 de octubre, 2018",
+            "publicationDate": "2018-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC6187869",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      },
+      {
+        "claim": "Se identificaron 17 SNPs asociados con el perímetro torácico, incluyendo efectos positivos y negativos significativos.",
+        "searchedAt": "2026-12-27T05:03:58.596Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1543452459",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1543452459",
+            "doi": "https://doi.org/10.35537/10915/40703",
+            "title": "Caracterización de genes vinculados al crecimiento y al color de capa en la Llama (Lama glama)",
+            "publicationDate": "2014-09-26",
+            "workType": "dissertation",
+            "authors": [
+              "María Silvana Daverio"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "La Llama es el Camélido doméstico más abundante de Argentina. La cría de Llamas constituye una actividad económica de gran importancia debido a que es una especie poliproductora de carne, fibra, cuero y transporte. Actualmente existe interés creciente por mejorar el rendimiento y calidad de estos productos. El estudio de genes candidatos permite vincular las variaciones de un carácter y la manera en que éste se manifiesta en el fenotipo del individuo. En ese contexto la hormona de crecimiento (GH), producto del gen GH1 y secretada por la glándula pituitaria, estimula el crecimiento de huesos y músculos. Por otra parte, es bien conocido el interés que existe en la producción de fibras por determinados colores con mayor valor comercial. La determinación del color de capa en mamíferos se debe a la interacción de los genes MC1R (receptor 1 de melanocortina) y ASIP (péptido de señalización Agouti). Ambos controlan el tipo y localización de pigmento eumelánico (negro-marrón oscuro o sepia) o feomelánico (rojoamarillento) producido. Esta Tesis tuvo por objetivo caracterizar y analizar la diversidad genética del gen GH1 y realizar la caracterización molecular de las variantes alélicas de M",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.35537/10915/40703",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1595296878",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1595296878",
+            "doi": null,
+            "title": "Estudio de un modelo catecolaminérgico del sistema nervioso periférico y su relación con la enfermedad de parkinson y las disfunciones simpáticas derivadas.",
+            "publicationDate": "2007-07-17",
+            "workType": "dissertation",
+            "authors": [
+              "Mª Felicidad Cano Jaimez"
+            ],
+            "source": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+            "abstract": "La enfermedad de Parkinson es una enfermedad neurodegenerativa caracterizada por desórdenes motores debido a la afectación del sistema nervioso central. En esta enfermedad, por un lado se pierden neuronas de la substantia nigra produciendo, en consecuencia, un déficit en dopamina a los núcleos que proyecta, y por otro lado, las neuronas que quedan pueden presentar los característicos cuerpos de Lewy. Además de la afectación central, el sistema nervioso periférico también está afectado en estos enfermos. Entre los síntomas derivados se dan la hipotensión ortostática, problemas de sudoración, disminución en la salivación, problemas urinarios y/o de estreñimiento e impotencia. Hasta el momento, se conocen tanto razones ambientales como genéticas causantes de la aparición de la enfermedad. Entre los genes, el de la alfa-sinucleína, aparece como gen central en la enfermedad ya que su mutación produce su aparición y su producto es el constituyente mayoritario en los cuerpos de Lewy. Para tratar de entender la enfermedad se utilizan modelos tóxicos y/o genéticos. En la presente tesis doctoral se ha estudiado la afectación periférica en distintos modelos de enfermedad de Parkinson mediante",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W1595296878",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7214877339",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7214877339",
+            "doi": null,
+            "title": "Prevalencia de mastitis subclínica en búfalas y vacas usando prueba de conductividad eléctrica, Arauca, Colombia",
+            "publicationDate": "2024-01-01",
+            "workType": "book-chapter",
+            "authors": [
+              "Paula Andrea Cisneros Reyea",
+              "Arcesio Salamanca Carreño"
+            ],
+            "source": "Repositorio Institucional Universidad Cooperativa de Colombia",
+            "abstract": "La mastitis es la inflamación de la ubre producto de la influencia de múltiples factores. Las sabanas inundables de Arauca se localizan al oriente de Colombia y su economía se basa en la ganadería extensiva y actualmente está en auge la bufalina. La principal actividad es el ordeño con presencia del ternero, el cual se realiza en “vaqueras” (establos) cubiertas o libres al ambiente. Se reportan pocos estudios sobre prevalencia de mastitis en los sistemas de ordeño. Dadas las condiciones de manejo y distancias de los centros urbanos, se dificulta la realización de pruebas microbiológicas para la detección de mastitis subclínica (MSC). Una alternativa para la detección de MSC es la prueba de conductividad eléctrica que mide la cantidad de iones de cloro y sodio presentes en la leche e informa una posible afección de MSC. El objetivo fue evaluar la prevalencia de MSC en vacas y búfalas en una explotación ganadera localizada en sabanas inundables del municipio de Arauca, mediante la prueba de campo de conductividad eléctrica. El estudio fue realizado en la Finca Santa María, Vereda El Socorro en Arauca (Arauca, Colombia). El ordeño se hace a mano en el horario matutino y las vacas y bú",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7214877339",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4322750863",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4322750863",
+            "doi": "https://doi.org/10.35407/bag.2022.33.02.suppl.13",
+            "title": "GEDU. GENÉTICA Y EDUCACIÓN",
+            "publicationDate": "2022-12-01",
+            "workType": "article",
+            "authors": [],
+            "source": "Journal of Basic and Applied Genetics",
+            "abstract": "El Dr. Mendel hizo descubrimientos que ni él siquiera imaginó la trascendencia",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35407/bag.2022.33.02.suppl.13",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4322750847",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4322750847",
+            "doi": "https://doi.org/10.35407/bag.2022.33.02.suppl.14",
+            "title": "GMA. GENÉTICA Y MEJORAMIENTO ANIMAL",
+            "publicationDate": "2022-12-01",
+            "workType": "article",
+            "authors": [],
+            "source": "Journal of Basic and Applied Genetics",
+            "abstract": "El Dr. Mendel hizo descubrimientos que ni él siquiera imaginó la trascendencia",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35407/bag.2022.33.02.suppl.14",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "crossref:10.64628/aao.jw3txge3g",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.jw3txge3g",
+            "title": "Efectos negativos (y positivos) de la COVID-19 en las ciudades",
+            "publicationDate": "2020-10-06",
+            "workType": "posted-content",
+            "authors": [
+              "Gustavo Arroyo"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.jw3txge3g",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24310/riuma.38142",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24310/riuma.38142",
+            "title": "Dataset de afectos positivos y negativos en pacientes con cáncer de mama.",
+            "publicationDate": "2025",
+            "workType": "dataset",
+            "authors": [
+              "María Victoria Cerezo-Guzmán"
+            ],
+            "source": "Datasets",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24310/riuma.38142",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5944/rppc.27569",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5944/rppc.27569",
+            "title": "Impacto psicológico de la pandemia de COVID-19: Efectos negativos y positivos en población española asociados al periodo de confinamiento nacional",
+            "publicationDate": "2020-09-01",
+            "workType": "journal-article",
+            "authors": [
+              "Bonifacio Sandín",
+              "Rosa M. Valiente",
+              "Julia García-Escalera",
+              "Paloma Chorot"
+            ],
+            "source": "Revista de Psicopatología y Psicología Clínica",
+            "abstract": "Abstract: The COVID-19 pandemic has been spreading rapidly in Spain. The objective of this work was to examine the psychological impact of the pandemic and the Spanish national quarantine that took place during March and April 2020. We investigated the prevalence of fear of coronavirus, emotional symptoms and sleep problems. We also examined possible positive effects. A sample of 1,161 participants (aged 19 to 84 years) completed online the Coronavirus Psychological Impact Questionnaire, the Intolerance to Uncertainty Scale–12, and the Positive and Negative Affect Schedule. Results indicated that the most common fears pertain to the domains of contagion/disease/death, social isolation, and employment/income issues. We found high levels of emotional impact reflected in fear of coronavirus, sleep problems, and emotional symptoms (preoccupation, distress, hopelessness, depression, anxiety, nervousness, and restlessness). Regression analyses revealed that intolerance to uncertainty and social media exposure are strong predictors of the impact. We also found some effects of the COVID-19 quarantine favoring positive personal experiences. A new self-report instrument to assess psychologic",
+            "citedByCount": 138,
+            "url": "https://doi.org/10.5944/rppc.27569",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.21503/hamu.v8i1.2233",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.21503/hamu.v8i1.2233",
+            "title": "Los efectos positivos y negativos en el uso de las Tecnologías de la Información y Comunicación en educación",
+            "publicationDate": "2021-05-11",
+            "workType": "journal-article",
+            "authors": [
+              "María Elena Rumiche Valdez",
+              "Beymar Pedro Solis Trujillo"
+            ],
+            "source": "HAMUT'AY",
+            "abstract": "El uso de las Tecnologías de la información y comunicación (TIC) en la enseñanza aprendizaje de los estudiantes de diferentes niveles del sistema educativo, se encuentra en pleno proceso de adaptación. A ello, debemos agregar como un hecho trascendental la llegada de la COVID – 19 y su acelerada propagación, lo que ha generado que muchos países implanten diversas medidas con la finalidad de dar continuidad a la educación sin necesidad de salir de casa.",
+            "citedByCount": 8,
+            "url": "https://doi.org/10.21503/hamu.v8i1.2233",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/j.psiq.2019.04.001",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/j.psiq.2019.04.001",
+            "title": "Estudio de una nueva técnica psicoterapéutica grupal en esquizofrenia basada en el cine de ficción: efectos sobre síntomas positivos y negativos",
+            "publicationDate": "2019-05",
+            "workType": "journal-article",
+            "authors": [
+              "Inés García del Castillo",
+              "Mónica Magariños López",
+              "Luis Caballero Martínez"
+            ],
+            "source": "Psiquiatría Biológica",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.1016/j.psiq.2019.04.001",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La población muestra una estructura genética mayoritariamente panmíctica según el equilibrio de Hardy-Weinberg.",
+        "searchedAt": "2026-12-27T05:04:02.476Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2133318967",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2133318967",
+            "doi": null,
+            "title": "La conservación genética de las especies vegetales amenazadas",
+            "publicationDate": "2002-01-01",
+            "workType": "article",
+            "authors": [
+              "Pedro A. Sosa",
+              "Francisco Batista Hernández",
+              "Miguel Ángel González Pérez",
+              "Nieves Bouza"
+            ],
+            "source": "Acceda (Universidad de Las Palmas de Gran Canaria)",
+            "abstract": "Paralelamente al incremento en importancia que están adquiriendo los programas de conservación biológica y los planes de recuperación de especies amenazadas, se ha generado una gran controversia respecto al peso específico que cada una de las disciplinas implicadas deben tener en los esfuerzos de conservación. Con respecto al área de la Genética, diversos autores (FALK & HOLSLNGER, 1991) sugieren que la distribución de la variabilidad genética en las especies vegetales es un aspecto clave y fundamental en las estrategias de conservación, mientras que otros (HOLSINGER & GOTTLIEB, 1991; LANDE, 1988) consideran que esa importancia es relativa sobretodo en poblaciones de gran tamaño y donde el manejo activo de las mismas considerando la estructura genética requeriría un enorme esfuerzo, elevados costes y gran experiencia para poder llevarse a cabo. No es objetivo del presente capítulo aumentar y avivar esta discusión, ya que se han argumentado abundantemente ias principales razones por ias cuaies ia conservación genéuca sigue siendo un aspecto considerablemente importante en la Biología de la conservación de especies amenazadas (FRANKEL et al., 1995; AVISE & HAMMCK, 1996; FRANCISCO-ORT",
+            "citedByCount": 23,
+            "url": "https://openalex.org/W2133318967",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1581053302",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1581053302",
+            "doi": null,
+            "title": "Caracterización de la Estructura Genética Poblacional de Fasciola hepatica Mediante Marcadores Alozímicos y Microsatélites",
+            "publicationDate": "2012-10-03",
+            "workType": "dissertation",
+            "authors": [
+              "Severo Vázquez Prieto"
+            ],
+            "source": "Repositorio institucional da Universidade de Santiago de Compostela (University of Santiago de Compostela)",
+            "abstract": "Doce marcadores genéticos polimórficos, ocho loci alozímicos y cuatro microsatélites, fueron utilizados para caracterizar 20 infrapoblaciones de Fasciola hepatica (los ejemplares fueron recolectados a partir de 10 vacas y 10 ovejas) procedentes de 11 granjas situadas en el noroeste de España. Los resultados sugieren diferentes patrones de estructura genética poblacional en función de la especie hospedadora. Los individuos identificados como clones fueron mucho más frecuentes en el ganado ovino. La frecuente presencia de clones y la distribución no aleatoria de estos en los individuos hospedadores sugieren la transmisión agregada de F. hepatica en ovejas. Después de reducir los genotipos multilocus repetidos significativos a un único ejemplar en cada infrapoblación, los resultados muestran niveles relativamente elevados de diversidad genética en las infrapoblaciones de vacas y ovejas (0,411 y 0,360 de media, respectivamente). Sin embargo, los parásitos del ganado ovino parecen mostrar una variación significativamente más estructurada a nivel infrapoblacional (FST estandarizado = 0,087 y 0,170 para los parásitos de vacas y ovejas, respectivamente). A diferencia de los parásitos del g",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W1581053302",
+            "primaryField": "Immunology and Microbiology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7218317671",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7218317671",
+            "doi": null,
+            "title": "Efectos de la pérdida y fragmentación de hábitat en la estructura genética de las poblaciones de dos predadores tope: El Jaguar (Panthera onca) y el puma (Puma concolor) en el norte argentino",
+            "publicationDate": "2022-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Facundo Robino"
+            ],
+            "source": "Repositorio Digital de la UNC (National University of Cordoba)",
+            "abstract": "Fil: Robino, Facundo. Universidad Nacional de Córdoba. Facultad de Ciencias Exactas, Físicas y Naturales. Doctorado en Ciencias Biológicas; Argentina.",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W7218317671",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1752996306",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1752996306",
+            "doi": null,
+            "title": "Análisis de 15 Loci Tipo Short Tamden Repeats (STR) en la población de Paraguay para su uso en identificación forense",
+            "publicationDate": "2011-04-13",
+            "workType": "dissertation",
+            "authors": [
+              "Francisco Fernández Rosado"
+            ],
+            "source": "Institutional Repository of the University of Granada (University of Granada)",
+            "abstract": "Tesis Univ. Granada. Departamento de Medicina Legal, Toxicología y Psiquiatría. Leída el 30 de junio de 2008",
+            "citedByCount": 4,
+            "url": "https://openalex.org/W1752996306",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1664021994",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1664021994",
+            "doi": "https://doi.org/10.14201/gredos.123022",
+            "title": "Caracterización fisiológica y genética de las poblaciones naturales de Botrytis cinerea de los viñedos de Castilla y León",
+            "publicationDate": "2013-06-01",
+            "workType": "dissertation",
+            "authors": [
+              "Thais Martins Marques Costa"
+            ],
+            "source": "Gredos (University of Salamanca)",
+            "abstract": "[EN] In this thesis we have proposed to deepen the characterization of populations of B. cinerea in vineyards of Castilla y León, in particular assessing the physiological and genetic diversity existing in them and determining how this genetic diversity is structured. To collect samples we selected important and great wine tradition of our region producing areas . This is the O.D. Ribera del Duero, Toro, Rueda and Cigales . We have also included two areas located in our immediate surroundings , in the province of Salamanca, in which the vine cultivation are deriving a significant local economic activity and in some varieties of native grapes are kept , used very little , and often cultivated by hand : the OJ Arrive of the Duero and Area Wines of Sierra de Salamanca. Within these growing areas we have selected a number of municipalities and representative vineyards.",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.14201/gredos.123022",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "crossref:10.2307/jj.22246959.10",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.22246959.10",
+            "title": "LA ENCUESTA «A UNA MUESTRA DE LA POBLACIÓN ADULTA RESIDENTE EN ESPAÑA» (2):",
+            "publicationDate": "2024-08-29",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Un estudio sobre el informe del defensor del pueblo. Una respuesta necesaria",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.2307/jj.22246959.10",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.127985",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.127985",
+            "title": "La población española. Aproximación a la estructura biológica, genética y poblacional a partir de los apellidos",
+            "publicationDate": "2019-07-24",
+            "workType": "dissertation",
+            "authors": [
+              "Roberto Rodríguez Díaz"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.127985",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.22592/ode2022n40e220",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22592/ode2022n40e220",
+            "title": "Distribución Morfológica de las Clases II según su naturaleza esqueletal en una muestra de población adulta de la Facultad de Odontología de la Universidad de Chile",
+            "publicationDate": "2023-03-15",
+            "workType": "journal-article",
+            "authors": [
+              "Francisca Vidaurre Latorre"
+            ],
+            "source": "Odontoestomatología",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22592/ode2022n40e220",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.25260/ea.18.28.3.0.604",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.25260/ea.18.28.3.0.604",
+            "title": "Estructura genética espacial y diversidad genética de una población natural de Ramorinoa girolae en la provincia de San Juan (Argentina): Un análisis exploratorio",
+            "publicationDate": "2018-12",
+            "workType": "journal-article",
+            "authors": [
+              "Noelia R. Ortiz",
+              "Stella M. Giannoni",
+              "Rosalía C. Paz"
+            ],
+            "source": "Ecología Austral",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.25260/ea.18.28.3.0.604",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18002/analesdeveterinaria.v29.8049",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18002/analesdeveterinaria.v29.8049",
+            "title": "Estructura genética de una población caprina del alto Bierzo leonés",
+            "publicationDate": "1983-01-02",
+            "workType": "journal-article",
+            "authors": [
+              "María Jesús Tuñón González",
+              "Miguel Vallejo Vicente"
+            ],
+            "source": "Anales de la Facultad de Veterinaria de León",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18002/analesdeveterinaria.v29.8049",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "b616f86289f491fffed6",
+    "slug": "analisis-genetico-de-polimorfismos-asociados-a-rasgos-economicos-en-la-r",
+    "title": "Análisis genético de polimorfismos asociados a rasgos económicos en la raza de caballos Kushum",
+    "excerpt": "Un estudio de asociación de genoma completo (GWAS) identifica marcadores moleculares vinculados a la conformación corporal, aunque con limitaciones significativas en la detección de variantes para el peso.",
+    "category": "biotecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-27T19:34:50.716Z",
+    "tags": [
+      "biotecnologia",
+      "biochemistry-genetics-and-molecular-biology",
+      "genetic-and-phenotypic-traits-in-livestock",
+      "genetic-mapping-and-diversity-in-plants-and-animals",
+      "veterinary-equine-medical-research"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Identificación de marcadores y rasgos fenotípicos",
+        "paragraphs": [
+          "El estudio empleó un enfoque de GWAS para localizar SNPs relacionados con medidas corporales. Los resultados muestran una disparidad en la significancia estadística según el rasgo: para el peso corporal, ningún SNP alcanzó el umbral de p ≤ 0.0000001, registrándose únicamente 11 asociaciones con p ≤ 0.001. En contraste, se hallaron 23 SNPs para la longitud oblicua, todos de carácter raro con efectos negativos, y 26 SNPs para la altura a la cruz, que presentaron efectos tanto positivos como negativos. Estos datos sugieren que la arquitectura genética de estos rasgos varía considerablemente en la población analizada."
+        ]
+      },
+      {
+        "heading": "Análisis de la circunferencia y variabilidad genética",
+        "paragraphs": [
+          "Respecto a la morfología del tórax y las extremidades, se identificaron 17 SNPs asociados al perímetro torácico, destacando alelos con efectos positivos y negativos pronunciados. Asimismo, se detectaron 11 SNPs para la circunferencia del hueso metacarpiano con p ≤ 0.0001, aunque cada uno explica una fracción reducida de la variación (R² entre 0.058 y 0.072). El análisis de las frecuencias alélicas y la distribución de genotipos permitió caracterizar la influencia de estos marcadores en la conformación física, proporcionando una base para la selección genómica en la raza."
+        ]
+      },
+      {
+        "heading": "Estructura poblacional y equilibrio genético",
+        "paragraphs": [
+          "La evaluación de la estructura genética indica que la mayoría de los loci analizados mantienen una distribución consistente con el equilibrio de Hardy-Weinberg (HWE), lo que sugiere una población panmíctica estable. No obstante, se observaron desviaciones significativas en ciertos marcadores, caracterizadas por un déficit de heterocigotos. El estudio plantea que estas anomalías podrían derivar de procesos de selección, estratificación poblacional o artefactos durante el genotipado. Estas desviaciones requieren investigaciones adicionales para determinar su origen exacto y su impacto en la interpretación de los datos."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio demuestra el potencial genético de la raza Kushum para la mejora de su conformación mediante el uso de SNPs como marcadores moleculares. Sin embargo, la ausencia de asociaciones significativas para el peso corporal y las desviaciones observadas en el equilibrio de Hardy-Weinberg en ciertos marcadores establecen límites que deben ser abordados en futuras investigaciones para validar la eficacia de estos indicadores en programas de cría."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "POPULATION GENETIC ANALYSIS OF QTL-ASSOCIATED SNPS FOR ECONOMICALLY IMPORTANT TRAITS IN KUSHUM HORSES",
+        "url": "https://doi.org/10.52578/3134-8572-2026-4-164-182"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
