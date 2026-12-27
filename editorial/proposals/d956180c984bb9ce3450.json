@@ -1,0 +1,521 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "d956180c984bb9ce3450",
+  "createdAt": "2026-12-27T12:57:19.587Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-neuro",
+    "name": "arXiv — Neuroscience",
+    "url": "https://arxiv.org/abs/2612.40896",
+    "publishedAt": "2026-12-25T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio investiga la relación entre la alineación representacional y la invariancia conductual. El autor establece qué relaciones geométricas entre representaciones permiten que dos sistemas produzcan las mismas probabilidades de respuesta en tareas de identificación. El marco se aplica al fenómeno del 'representational drift' en neurociencia, analizando cómo los cambios en la actividad neural redistribuyen las probabilidades de respuesta. Además, el trabajo distingue entre la capacidad de un 'readout' reajustado para recuperar el comportamiento original tras un cambio en la actividad neural y la capacidad del 'readout' original para compensar los efectos iniciales del drift, aclarando el significado de los procesos de reajuste exitosos entre sesiones.",
+    "research_questions": [
+      "¿Qué relaciones geométricas entre representaciones permiten que dos sistemas produzcan respuestas idénticas en tareas de identificación?",
+      "¿Cómo afecta el 'representational drift' a la redistribución de las probabilidades de respuesta?",
+      "¿Cuál es la distinción entre la recuperación del comportamiento mediante un 'readout' reajustado y la compensación del drift por parte del 'readout' original?"
+    ],
+    "claims_to_verify": [
+      "Ciertas relaciones geométricas permiten la identidad en las probabilidades de respuesta a pesar de diferencias en la alineación representacional.",
+      "El 'representational drift' puede entenderse como un problema de alineación temporal.",
+      "Un 'readout' reajustado puede recuperar el comportamiento original tras cambios en la actividad neural.",
+      "El 'readout' original puede compensar los efectos iniciales del drift."
+    ],
+    "limitations": [
+      "El texto se interrumpe al final del abstract, dejando incompleta la conclusión sobre lo que demuestra el reajuste exitoso.",
+      "No se detallan los métodos matemáticos o geométricos específicos utilizados para establecer el marco."
+    ],
+    "suggested_angle": "Explorar la conexión geométrica entre la estructura de las representaciones neuronales y la estabilidad de la conducta frente al drift representacional.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-27T05:03:55.294Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "Ciertas relaciones geométricas permiten la identidad en las probabilidades de respuesta a pesar de diferencias en la alineación representacional.",
+        "searchedAt": "2026-12-27T05:03:43.167Z",
+        "resultCount": 9,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 4
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7135072032",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7135072032",
+            "doi": "https://doi.org/10.66136/nv0seh16",
+            "title": "Los paradigmas en el pensamiento filosófico moderno contemporáneo",
+            "publicationDate": "2026-03-12",
+            "workType": "article",
+            "authors": [
+              "Santo Adolfo Anglada De Paula"
+            ],
+            "source": "Revista Interdisciplinaria de Ciencias de la Educación, Salud y Sociología (RICESO)",
+            "abstract": "The study analyzes the historical evolution of the concept of paradigm and its importance in different areas of knowledge. Over time, the term has gained relevance in disciplines such as philosophy, science, and the social sciences, reflecting changes in the way human beings understand reality. From its earliest uses in Greek thought to its development in contemporary epistemology, the paradigm is understood as a model or pattern that guides the beliefs, practices, and forms of interpretation within a society. The research addresses three main stages. First, it examines the historical evolution of paradigms, understood as models that guide thought and that change when a new paradigm provides better answers to the problems of reality. Second, it analyzes the modern paradigm, characterized by the predominance of reason as the foundation of knowledge and by the rejection of medieval theocentrism. Finally, it studies contemporary paradigms, which question the absolute dominance of reason and propose a plurality of philosophical approaches focused on the concrete problems of human life. Overall, the work shows how paradigms reflect the historical changes in thought and knowledge within ",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.66136/nv0seh16",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7224150766",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7224150766",
+            "doi": null,
+            "title": "Schema phanta noumena",
+            "publicationDate": "2026-08-10",
+            "workType": "dissertation",
+            "authors": [
+              "John Jairo Velásquez Benítez"
+            ],
+            "source": "Repositorio Universidad Distrital",
+            "abstract": "Schema Phanta Noumena es el proyecto de grado de John Velásquez en Artes Plásticas y Visuales. La investigación indaga en la ontología material de la imagen ciencia, la pregunta por la técnica y lo digital, así como su contexto dentro de prácticas artísticas como el tactical media art, el circuit bending y otras recientes asociadas con los modelos de lenguaje largo (LLM). Para ello, establece conexiones con la filosofía marxista, el realismo especulativo, la producción teórica del Cybernetic Culture Research Unit (CCRU), la obra de Sadie Plant, la etapa inicial de Nick Land y, el neomaterialismo con autores como Karen Barad y Gilbert Simondon. Desde una lectura poshumana e inhumanista, examina la agencia material y sus cualidades de transducción e intracción, que atraviesan registros como lo mineral, lo orgánico, lo artificial, la percepción, el pensamiento y la cultura. El proyecto se propone analizar cómo estas categorías permiten repensar la materialidad de la imagen y de los dispositivos técnicos sin reducirla a una dimensión representacional o instrumental.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7224150766",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7160580622",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7160580622",
+            "doi": null,
+            "title": "Development of Mathematical Thinking in Fifth-Grade Students at Los Comuneros Oswaldo Guayasamín IED School Through Minecraft Education as a Teaching Strategy",
+            "publicationDate": "2026-02-01",
+            "workType": "article",
+            "authors": [
+              "John Mario Chica Rodríguez"
+            ],
+            "source": "Repositorio Institucional FULL",
+            "abstract": "El presente proyecto de investigación busca fortalecer el desarrollo del pensamiento matemático en estudiantes de quinto grado del Colegio Los Comuneros Oswaldo Guayasamín IED mediante el uso de Minecraft Education como estrategia pedagógica. Ante la desmotivación que suele generar la enseñanza tradicional de las matemáticas, se implementó la investigación acción pedagógica como enfoque metodológico, con el propósito de transformar la práctica educativa a través de procesos reflexivos, participativos y contextualizados. La intervención se centró en explorar cómo un entorno gamificado puede promover el razonamiento lógico, la visualización espacial, la resolución de problemas y la motivación hacia el aprendizaje matemático. Los resultados evidenciaron que Minecraft Education propicia una experiencia de aprendizaje significativa, colaborativa y creativa, en la que los estudiantes asumen un rol activo en la construcción del conocimiento. Asimismo, se observó un incremento en la motivación, la comprensión conceptual y el compromiso con las actividades. Este estudio concluye que la integración de herramientas digitales y lúdicas en el aula puede transformar positivamente la percepción d",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7160580622",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7214646087",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7214646087",
+            "doi": "https://doi.org/10.5281/zenodo.23020533",
+            "title": "Fimes. Ontología especial.",
+            "publicationDate": "2026-09-28",
+            "workType": "book",
+            "authors": [
+              "Jesús Salvador Castro Fuentes"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "Este tomo no se ha diseñado para realizar una cronología pasiva o anecdótica del pasado científico. Su enfoque es estrictamente deconstructivo. El estudiante aprenderá a identificar el instante exacto en que la intuición física real de un genio —su captación natural del orden del cosmos— es sacrificada y sepultada bajo la tiranía de parches predictivos y abstracciones matemáticas desprovistas de referente real. A través de esta auditoría forense, el alumno comprenderá que la crisis contemporánea de la física (la incompatibilidad entre el macrocosmos relativista y el microcosmos cuántico) no es un problema de falta de datos empíricos o de potencia de cálculo; es una patología hereditaria que infectó el tejido de la ciencia en sus mismos orígenes y que sólo un paradigma granular puede superar.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.23020533",
+            "primaryField": "Physics and Astronomy"
+          },
+          {
+            "recordId": "crossref:10.6035/14116.2016.452207",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.6035/14116.2016.452207",
+            "title": "Análisis de las diferencias de género en las relaciones de pareja en estudiantes de bachillerato: la situación en Mallorca",
+            "publicationDate": "2017-02-22",
+            "workType": "dissertation",
+            "authors": [
+              "Gabriella Cerretti"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.6035/14116.2016.452207",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.22533/at.ed.2602319043",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22533/at.ed.2602319043",
+            "title": "APORTES METODOLÓGICOS DE LA SOCIOLOGÍA VISUAL EN LA COMPRENSIÓN REPRESENTACIONAL DE LA IDENTIDAD EN LA INFANCIA",
+            "publicationDate": "2023-04-19",
+            "workType": "book-chapter",
+            "authors": [
+              "Adriana Carolina Camelo Moreno"
+            ],
+            "source": "Las ciencias humanas y el análisis sobre fenómenos sociales y culturales 3",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22533/at.ed.2602319043",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1017/9781846154614.009",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1017/9781846154614.009",
+            "title": "Indumentaria y resistencia en las relaciones del poder sexual en La Pícara Justina",
+            "publicationDate": "2006-03-23",
+            "workType": "other",
+            "authors": [],
+            "source": "El cuerpo vestido y la construcción de la identidad en las narrativas autobiográficas del Siglo de Oro",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1017/9781846154614.009",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.29393/tmudec-119vl1as119",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.29393/tmudec-119vl1as119",
+            "title": "Acción intersectorial: estrategia de intervención en respuesta a la violencia en las relaciones íntimas.",
+            "publicationDate": "2024-11-25",
+            "workType": "dissertation",
+            "authors": [
+              "LISSETTE ELIZABETH VALENZUELA FUENTES"
+            ],
+            "source": null,
+            "abstract": "El presente estudio se enmarcó en los procesos de acción intersectorial (AI) en materia de violencia en las relaciones íntimas (VRI), siendo su objetivo general, conocer los procesos de acción intersectorial en respuesta a la problemática de VRI en la comuna de Talcahuano. El marco teórico se construyó en base a la Teoría del Actor Red, también conocida como Teoría de la Traducción. La metodología fue de carácter cualitativa, utilizando dos métodos de recolección de información, entrevista semiestructura y grupo de discusión. Los resultados dan cuenta de la participación de actores y actrices de diversos sectores. A través de la Red por la No Violencia de Talcahuano, fue posible conocer sus roles, liderazgo, la manera de problematizar la VRI, los niveles de acción intersectorial presentes, la evolución e historia de esta red, estrategias, factores facilitadores y obstaculizadores de la AI en el abordaje de la VRI. Los principales hallazgos dan cuenta que La Red por la No Violencia está compuesta por una diversidad de actores locales del sector público y privado, con una amplia experiencia de trabajo colaborativo de más de 25 años. En sus inicios, la red mantenía un funcionamiento a",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.29393/tmudec-119vl1as119",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.32457/ep0nn479",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.32457/ep0nn479",
+            "title": "Relaciones sanas: Programa educativo para la prevención de la violencia en las relaciones de pareja joven",
+            "publicationDate": "2025-11-11",
+            "workType": "edited-book",
+            "authors": [
+              "Laura Lara"
+            ],
+            "source": null,
+            "abstract": "Las relaciones de pareja son una parte fundamental en la vida de la mayoría de las personas. Sin embargo, como sucede con otros temas afectivos, raramente recibimos orientación o apoyo adecuados. Durante la adolescencia, cuando vivimos nuestras primeras relaciones, solemos tomar como referencia los comportamientos que observamos en nuestro entorno: las parejas cercanas o las que nos muestran los medios de comunicación. Lamentablemente, estas representaciones no siempre son apropiadas y, en algunos casos, pueden fomentar patrones violentos. Hoy, es creciente la preocupación por evitar la violencia en las relaciones de pareja. Educadores, educadoras y profesionales que trabajan con adolescentes están dispuestos a brindar apoyo, pero a menudo carecen del tiempo, los conocimientos o los recursos para planificar programas preventivos efectivos. Este programa se ha creado para ofrecer, a la comunidad educativa y a las organizaciones que trabajan con adolescentes, una herramienta práctica y accesible. Su objetivo es permitir que los centros educativos implementen de manera autónoma actividades de prevención de la violencia en las relaciones jóvenes, promoviendo interacciones saludables y ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.32457/ep0nn479",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El 'representational drift' puede entenderse como un problema de alineación temporal.",
+        "searchedAt": "2026-12-27T05:03:47.286Z",
+        "resultCount": 6,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 1
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2432273635",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2432273635",
+            "doi": "https://doi.org/10.20868/upm.thesis.41038",
+            "title": "Gestión intelectual de las prácticas comunicativas en arquitectura : S, M, L, XL, el gran evento",
+            "publicationDate": "2015-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Verónica Meléndez Valoria"
+            ],
+            "source": null,
+            "abstract": "The dissertation argues the possibility to understand that the practice of architecture can find an instrumental support in the practices of communication, overcoming any classical simplification of the use of media, generally reduced to superficial treatments or promotional efforts. Thus some cases of the last decades of the 20th century are presented. Some threats detected, such as the risk of triviality, the saturation of the public image or the foreseeable wrong association among individuals when they are introduced as part of thematic groups, might have encouraged a noticeable increase of command taken by architects when there is chance to intervene in a media environment. In other words, it can be argued that architecture has started to overcome and optimize the inevitable, the fact that exhibition formulas and publications, or simply the practice of (self)exhibition or (self)publication, are tools at our disposal for the activation of any kind of intellectual management of communication and circulating information about itself. This practice of “self-edition” is analyzed in a specific timeframe of OMA’s trajectory, an office that is considered as a ground-breaking actor in t",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.20868/upm.thesis.41038",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvtxw3n1.13",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvtxw3n1.13",
+            "title": "“DEBE ENTENDERSE POR SOCIOLOGÍA…” GEORG SIMMEL Y MAX WEBER:",
+            "publicationDate": "2019-11-01",
+            "workType": "book-chapter",
+            "authors": [
+              "Eduardo Weisz"
+            ],
+            "source": "Georg Simmel, un siglo después",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.2307/j.ctvtxw3n1.13",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.5yxkwf4av",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.5yxkwf4av",
+            "title": "El agua es un problema global en el que la nanotecnología puede ayudar",
+            "publicationDate": "2025-03-20",
+            "workType": "posted-content",
+            "authors": [
+              "Jordi Marcos"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.5yxkwf4av",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.fsmdugxxm",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.fsmdugxxm",
+            "title": "Los contaminantes persistentes en el agua de consumo, un problema difícil de eliminar que puede afectar a nuestra salud",
+            "publicationDate": "2026-06-08",
+            "workType": "posted-content",
+            "authors": [
+              "Yolanda Cortés",
+              "Patricia Horcajada",
+              "Guillermo Navarrete"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.fsmdugxxm",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.22201/pued.9786073052696e.2021.c2",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22201/pued.9786073052696e.2021.c2",
+            "title": "La recesión democrática como un problema de estatalidad",
+            "publicationDate": "2021",
+            "workType": "book-chapter",
+            "authors": [
+              "Mariano Sánchez Talanquer"
+            ],
+            "source": "Coordenadas para el debate del desarrollo",
+            "abstract": "Hace algunas décadas, el binomio democracia-capitalismo parecía la solución definitiva para el bienestar en sociedades modernas. Por un lado, la democracia y el capitalismo, aunque prevalentes, no han logrado garantizar la igualdad ni la justicia social, lo que ha generado desigualdades y descontento. Por otro lado, el mercado global y las débiles instituciones estatales profundizan estas brechas, poniendo en riesgo la estabilidad democrática. En el siguiente capítulo se plantean algunas situaciones multidimensionales que afectan al desarrollo del Estado.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22201/pued.9786073052696e.2021.c2",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26422/mat.a.2001.4.gil",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26422/mat.a.2001.4.gil",
+            "title": "El problema de Hele-Shaw como un problema límite para la ecuación de los medios porosos",
+            "publicationDate": "2001-09",
+            "workType": "journal-article",
+            "authors": [
+              "Omar Gil"
+            ],
+            "source": "MAT Serie A",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26422/mat.a.2001.4.gil",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Un 'readout' reajustado puede recuperar el comportamiento original tras cambios en la actividad neural.",
+        "searchedAt": "2026-12-27T05:03:51.832Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.64628/aao.dtcej44es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.dtcej44es",
+            "title": "Pequeños cambios para recuperar el pensamiento profundo en la universidad",
+            "publicationDate": "2026-04-21",
+            "workType": "posted-content",
+            "authors": [
+              "José García"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.dtcej44es",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24309/recta.2022.23.1.03",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24309/recta.2022.23.1.03",
+            "title": "Cambios en el comportamiento turístico tras la COVID-19: hacia un nuevo perfil del turista y del viaje de ocio en España",
+            "publicationDate": "2022-12-31",
+            "workType": "journal-article",
+            "authors": [
+              "Adrián Mendieta-Aragón"
+            ],
+            "source": "Revista Electrónica de Comunicaciones y Trabajos de ASEPUMA",
+            "abstract": "",
+            "citedByCount": 5,
+            "url": "https://doi.org/10.24309/recta.2022.23.1.03",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24310/recta.23.1.2022.19868",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24310/recta.23.1.2022.19868",
+            "title": "Cambios en el comportamiento turístico tras la COVID-19: hacia un nuevo perfil del turista y del viaje de ocio en España.",
+            "publicationDate": "2022-06-30",
+            "workType": "journal-article",
+            "authors": [
+              "Adrián Mendieta-Aragón"
+            ],
+            "source": "Revista Electrónica de Comunicaciones y Trabajos de ASEPUMA",
+            "abstract": "El efecto disruptivo de la COVID-19 en la industria turística ha generado nuevas necesidades y motivaciones en los viajes turísticos. Este estudio evalúa los efectos de la pandemia en el perfil y características de los viajes de ocio realizados por los residentes en España. A partir de los microdatos de la Encuesta de Turismo de Residentes del INE, se utiliza el modelo de regresión logística para examinar la relación entre el perfil socioeconómico y demográfico del viajero y las características del viaje con el tipo de destino (internacional o doméstico) para los años 2019-2021. La comparación de los resultados estimados en cada año revela que la motivación del viaje al extranjero difiere significativamente entre los diferentes perfiles de turistas, excepto por razón de género. Los resultados también constatan que las características del viaje fueron significativamente diferentes antes y después de la pandemia. Además, se confirma un cambio significativo en las preferencias del tipo de alojamiento y transporte, junto con una reducción de las diferencias de duración de los viajes a destinos nacionales e internacionales.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24310/recta.23.1.2022.19868",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/s1138-0322(09)72445-9",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/s1138-0322(09)72445-9",
+            "title": "La educación diabetológica en la infancia puede mejorar el control de la glucemia y evitar el retraso ponderoestatural: un caso clínico",
+            "publicationDate": "2009-07",
+            "workType": "journal-article",
+            "authors": [
+              "M. Cristina Anguita",
+              "Ana Gómez",
+              "Marina Llobet",
+              "Carmen Yoldi"
+            ],
+            "source": "Actividad Dietética",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/s1138-0322(09)72445-9",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.33960/issn-e.1885-9119.dt75",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.33960/issn-e.1885-9119.dt75",
+            "title": "El lugar de América Latina en el tablero geopolítico ruso: ¿cambios en la ecuación estratégica tras el 24-F?",
+            "publicationDate": "2023-01-19",
+            "workType": "report",
+            "authors": [
+              "Sonia Marmeladova"
+            ],
+            "source": null,
+            "abstract": "La influencia de Rusia en América Latina y el Caribe (ALC) desde la aplicación de las sanciones por la anexión de Crimea en 2014 se enfrenta a serios retos. Las restricciones económicas y el incremento de las tarifas de transporte marítimo impuestos a Moscú afectaron negativamente la competitividad de sus productos de defensa en el mercado latinoamericano. El comercio bilateral, en sus mejores momentos, se situó alrededor del 2,4% en la estructura de las exportaciones de Rusia. Además, la cooperación en materia económica con Moscú está empeorando debido a la agresiva competencia de las empresas chi- nas y estadounidenses en la región. La diplomacia de vacunas debía abrir al Kremlin una ventana de oportunidades para redescubrir Latinoamérica, pero su alcance ha quedado mermado a causa de los daños reputacionales tras el 24-F. Sin embargo, la respuesta de ALC frente a la invasión, es una muestra de la escasa coherencia política regional: algunos países condenan los actos de Rusia (Argentina, Co- lombia, Chile, Paraguay y Uruguay), otros defienden la postura de que el Kremlin fue provocado (Cuba, Nicaragua, Venezuela y Bolivia), y en Brasil y México se ha producido una actitud ambival",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.33960/issn-e.1885-9119.dt75",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "d956180c984bb9ce3450",
+    "slug": "analisis-de-la-geometria-de-la-invariancia-conductual-y-el-drift-represe",
+    "title": "Análisis de la geometría de la invariancia conductual y el drift representacional",
+    "excerpt": "Un estudio propone un marco geométrico para entender cómo sistemas con representaciones distintas pueden mantener respuestas conductuales idénticas.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-27T12:58:16.111Z",
+    "tags": [
+      "tecnologia",
+      "biotecnologia",
+      "ciencia",
+      "humanidad"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Alineación representacional y respuesta conductual",
+        "paragraphs": [
+          "El estudio aborda una limitación crítica en las medidas actuales de alineación representacional: la capacidad de dos sistemas para representar estímulos de forma similar no garantiza que sus respuestas sean equivalentes. El autor plantea que para comprender la relación entre alineación y comportamiento, es necesario analizar cómo cada sistema utiliza sus representaciones para responder. Se establece un marco geométrico que identifica qué relaciones específicas permiten que dos sistemas produzcan probabilidades de respuesta idénticas en tareas de identificación, abarcando tanto aciertos como errores de confusión."
+        ]
+      },
+      {
+        "heading": "El fenómeno del drift representacional",
+        "paragraphs": [
+          "El marco propuesto se aplica al problema de la estabilidad conductual frente a cambios en la actividad neural, conocido como representational drift. El trabajo trata este fenómeno como un problema de alineación temporal, describiendo cómo las variaciones en las representaciones redistribuyen las probabilidades de respuesta de un sistema. Este enfoque permite analizar cómo la conducta puede permanecer constante a pesar de que los patrones de actividad neuronal cambien con el tiempo, proporcionando una estructura para evaluar la consistencia de los sistemas biológicos o artificiales."
+        ]
+      },
+      {
+        "heading": "Capacidad de recuperación y compensación del readout",
+        "paragraphs": [
+          "Una contribución central del texto es la distinción entre la recuperación del comportamiento mediante un readout reajustado y la compensación realizada por el readout original ante el drift. El autor establece las condiciones bajo las cuales un reajuste puede recuperar la conducta tras un cambio en la actividad neural y cuándo el mecanismo de lectura inicial es capaz de mitigar los efectos del drift. Esta distinción es fundamental para interpretar qué demuestran realmente los procesos de reajuste exitosos entre sesiones de observación en estudios de neurociencia."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio establece un marco geométrico para vincular la alineación de representaciones con la estabilidad conductual, permitiendo distinguir entre la recuperación de la conducta mediante reajustes y la compensación natural del sistema ante el drift representacional."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "The geometry of behavioural invariance in representational alignment and drift",
+        "url": "https://arxiv.org/abs/2612.40896"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
