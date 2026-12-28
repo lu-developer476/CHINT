@@ -1,6 +1,6 @@
 # Análisis del registro APOD: Meteoros Gemínidas sobre la cascada Mangyu
 
-> Propuesta editorial pendiente de aprobación humana. No está publicada.
+> Artículo publicado tras aprobación editorial manual.
 
 Examen de la entrada del archivo Astronomy Picture of the Day referente a la observación astronómica de las Gemínidas en diciembre de 2026.
 
