@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "414a4d63c284aeb3e4d7",
+  "createdAt": "2026-12-28T22:14:41.043Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.39856",
+    "publishedAt": "2026-12-25T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El documento presenta BV-SALA, un SDK y gateway de código abierto diseñado para la medición verificable de ahorros de costes en aplicaciones de modelos de lenguaje extensos (LLM). El sistema integra mecanismos de optimización con una contabilidad de uso que distingue entre costes observados y contrafácticos estimados. Según los resultados obtenidos al recomputar artefactos de septiembre de 2026, se reportó una reducción de costes de lista de precio del 31.50% en gpt-4o-mini y del 75.08% en claude-sonnet-5. El estudio diferencia entre efectos causales identificados y contrastes descriptivos de precios de caché, además de señalar que ciertas optimizaciones como el reordenamiento de prefijos y el uso de cascadas de modelos son exploratorias.",
+    "research_questions": [
+      "¿Cómo puede BV-SALA proporcionar una medición verificable y contrafáctica de los ahorros de costes en aplicaciones de LLM?",
+      "¿Cuál es la diferencia entre la reducción de costes basada en la mediana (percentile family) y la media (equal-family means) en los modelos probados?",
+      "¿En qué medida los ahorros reportados en modelos de Anthropic se deben a efectos causales frente a contrastes descriptivos de precios de caché?"
+    ],
+    "claims_to_verify": [
+      "La reducción de costes de lista de precio en gpt-4o-mini es del 31.50% (intervalo 25.74-36.75%).",
+      "La reducción de costes de lista de precio en claude-sonnet-5 es del 75.08% (intervalo 69.31-79.60%).",
+      "Aproximadamente 41.08 puntos porcentuales del resultado de Anthropic corresponden a un contraste descriptivo de precios de caché y no a un efecto causal.",
+      "Las optimizaciones de reordenamiento de prefijos, reutilización de respuestas y cascada de modelos son de carácter exploratorio.",
+      "Las optimizaciones mencionadas no establecen la no-inferioridad en la calidad de las respuestas."
+    ],
+    "limitations": [
+      "Las optimizaciones de reordenamiento de prefijos, reutilización de respuestas y cascada de modelos son exploratorias.",
+      "No se establece la no-inferioridad de la calidad mediante los métodos exploratorios presentados.",
+      "Se identifican límites explícitos en el reordenamiento de prefijos basado en líneas.",
+      "Parte de los resultados de ahorro en Anthropic no son efectos causales independientes, sino contrastes de precios de caché."
+    ],
+    "suggested_angle": "Análisis técnico de la metodología BV-SALA para la auditoría de costes y la distinción entre ahorros causales y cambios en la estructura de precios de los proveedores de LLM.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-26T09:40:30.091Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "La reducción de costes de lista de precio en gpt-4o-mini es del 31.50% (intervalo 25.74-36.75%).",
+        "searchedAt": "2026-12-26T09:40:08.831Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.32995/s0718-80722014142",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.32995/s0718-80722014142",
+            "title": "¿ES CORRECTA LA ELECCIÓN DEL MÉTODO DE CÁLCULO DE LA REDUCCIÓN DEL PRECIO EN LOS PRINCIPIOS LATINOAMERICANOS DE CONTRATOS?",
+            "publicationDate": "2019-09-20",
+            "workType": "journal-article",
+            "authors": [
+              "Alfredo Ferrante"
+            ],
+            "source": "Revista Chilena de Derecho Privado",
+            "abstract": "El proyecto de Principios Latinoamericanos de Derecho de Contratos incorpora la reducción del precio como un medio de tutela del acreedor aplicable a cualquier contrato, lo que, sin duda, constituye un aspecto loable. No obstante, este instrumento adopta un método de cálculo de reducción que retoma aquél contenido en el art. 50 de la Convención de Viena. Las páginas que siguen, luego de presentar una introducción sobre el proceso de unificación del Derecho Latinoamericano de Contratos, se centran en analizar críticamente esta elección, intentando demostrar por qué ella no sería la más adecuada.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.32995/s0718-80722014142",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4067/s0718-80722014000100001",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4067/s0718-80722014000100001",
+            "title": "¿ES CORRECTA LA ELECCIÓN DEL MÉTODO DE CÁLCULO DE LA REDUCCIÓN DEL PRECIO EN LOS PRINCIPIOS LATINOAMERICANOS DE CONTRATOS?",
+            "publicationDate": "2014-07",
+            "workType": "journal-article",
+            "authors": [
+              "Alfredo Ferrante"
+            ],
+            "source": "Revista chilena de derecho privado",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.4067/s0718-80722014000100001",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18356/479ca7ea-es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18356/479ca7ea-es",
+            "title": "¿Cuál es la importancia del precio como variable considerada en la decisión de adquisición de los clientes?",
+            "publicationDate": "2001-04-23",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.18356/479ca7ea-es",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.58842/xnix3840",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.58842/xnix3840",
+            "title": "Estrategias de gestión efectiva en unidades de ensayos clínicos: un enfoque en la reducción de costes y mejora del reclutamiento",
+            "publicationDate": "2024",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Revista Ocronos",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.58842/xnix3840",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/s1130-6343(07)75371-0",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/s1130-6343(07)75371-0",
+            "title": "Reducción de costes del tratamiento de la enfermedad de Gaucher",
+            "publicationDate": "2007",
+            "workType": "journal-article",
+            "authors": [
+              "P. García Salom",
+              "A. Acedo"
+            ],
+            "source": "Farmacia Hospitalaria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/s1130-6343(07)75371-0",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La reducción de costes de lista de precio en claude-sonnet-5 es del 75.08% (intervalo 69.31-79.60%).",
+        "searchedAt": "2026-12-26T09:40:12.462Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.32995/s0718-80722014142",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.32995/s0718-80722014142",
+            "title": "¿ES CORRECTA LA ELECCIÓN DEL MÉTODO DE CÁLCULO DE LA REDUCCIÓN DEL PRECIO EN LOS PRINCIPIOS LATINOAMERICANOS DE CONTRATOS?",
+            "publicationDate": "2019-09-20",
+            "workType": "journal-article",
+            "authors": [
+              "Alfredo Ferrante"
+            ],
+            "source": "Revista Chilena de Derecho Privado",
+            "abstract": "El proyecto de Principios Latinoamericanos de Derecho de Contratos incorpora la reducción del precio como un medio de tutela del acreedor aplicable a cualquier contrato, lo que, sin duda, constituye un aspecto loable. No obstante, este instrumento adopta un método de cálculo de reducción que retoma aquél contenido en el art. 50 de la Convención de Viena. Las páginas que siguen, luego de presentar una introducción sobre el proceso de unificación del Derecho Latinoamericano de Contratos, se centran en analizar críticamente esta elección, intentando demostrar por qué ella no sería la más adecuada.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.32995/s0718-80722014142",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4067/s0718-80722014000100001",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4067/s0718-80722014000100001",
+            "title": "¿ES CORRECTA LA ELECCIÓN DEL MÉTODO DE CÁLCULO DE LA REDUCCIÓN DEL PRECIO EN LOS PRINCIPIOS LATINOAMERICANOS DE CONTRATOS?",
+            "publicationDate": "2014-07",
+            "workType": "journal-article",
+            "authors": [
+              "Alfredo Ferrante"
+            ],
+            "source": "Revista chilena de derecho privado",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.4067/s0718-80722014000100001",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18356/479ca7ea-es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18356/479ca7ea-es",
+            "title": "¿Cuál es la importancia del precio como variable considerada en la decisión de adquisición de los clientes?",
+            "publicationDate": "2001-04-23",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.18356/479ca7ea-es",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.58842/xnix3840",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.58842/xnix3840",
+            "title": "Estrategias de gestión efectiva en unidades de ensayos clínicos: un enfoque en la reducción de costes y mejora del reclutamiento",
+            "publicationDate": "2024",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Revista Ocronos",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.58842/xnix3840",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/s1130-6343(07)75371-0",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/s1130-6343(07)75371-0",
+            "title": "Reducción de costes del tratamiento de la enfermedad de Gaucher",
+            "publicationDate": "2007",
+            "workType": "journal-article",
+            "authors": [
+              "P. García Salom",
+              "A. Acedo"
+            ],
+            "source": "Farmacia Hospitalaria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/s1130-6343(07)75371-0",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Aproximadamente 41.08 puntos porcentuales del resultado de Anthropic corresponden a un contraste descriptivo de precios de caché y no a un efecto causal.",
+        "searchedAt": "2026-12-26T09:40:21.390Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.2307/jj.35297707.7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.35297707.7",
+            "title": "Un resultado significativo",
+            "publicationDate": "2023-08-29",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Aguas profundas",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.35297707.7",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.11144/javeriana.10554.45026",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.11144/javeriana.10554.45026",
+            "title": "¿Es el efecto de las ventas en corto un factor determinante en la formación de precios? : el caso del Bitcoin",
+            "publicationDate": "2022-07-25",
+            "workType": "dissertation",
+            "authors": [
+              "Guido Felipe Valderrama Herrera",
+              "Leonardo Garcia Sanchez"
+            ],
+            "source": null,
+            "abstract": "Este trabajo analiza la relación que tienen las ventas en corto, los sesgos de los agentes junto la interacción de los fundamentales de oferta y demanda respecto la formación de precios en el mercado del Bitcoin. Dentro del análisis encontramos que las tendencias aportadas en la literatura se mantienen en cuanto a las ventas en corto y sus restricciones a pesar de no encontrar evidencia estadística.",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.11144/javeriana.10554.45026",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/888933462503",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888933462503",
+            "title": "Gráfico 1.2. Cambio en los ratios de ingresos tributarios y PIB en 2015 (puntos porcentuales del PIB).",
+            "publicationDate": "2017-03-14",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.1787/888933462503",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/888934295508",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888934295508",
+            "title": "Graphique 2.4. Efecto, expresado en puntos porcentuales, sobre la disposición a aceptar una reforma que eleve la edad de jubilación uno o dos años",
+            "publicationDate": "2021-12-20",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/888934295508",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/888933406896",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888933406896",
+            "title": "Figura 1.19. Variabilidad anual del Índice de precios al productor e Índice de precios al consumidor en México bajo un análisis estocástico",
+            "publicationDate": "2016-08-18",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.1787/888933406896",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "414a4d63c284aeb3e4d7",
+    "slug": "analisis-del-framework-bv-sala-para-la-medicion-de-costes-en-aplicacione",
+    "title": "Análisis del framework BV-SALA para la medición de costes en aplicaciones de LLM",
+    "excerpt": "El estudio presenta un SDK de código abierto diseñado para establecer una metodología rigurosa en la cuantificación de ahorros operativos mediante la distinción entre costes observados y contrafácticos.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-28T22:14:58.409Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Metodología de medición y arquitectura de BV-SALA",
+        "paragraphs": [
+          "El trabajo propone BV-SALA como un SDK y gateway de código abierto que busca resolver la falta de rigor en las afirmaciones de ahorro de costes en aplicaciones de LLM. Para ello, el sistema requiere la definición explícita de una carga de trabajo, una base de costes y un escenario contrafáctico. La arquitectura permite especificar el uso de los proveedores mediante categorías facturables disjuntas, logrando diferenciar los costes observados de los valores de referencia y los contrafácticos estimados, separando así la atribución experimental de los diagnósticos de los mecanismos aplicados."
+        ]
+      },
+      {
+        "heading": "Resultados de la recomputación de artefactos",
+        "paragraphs": [
+          "Al recomputar artefactos públicos de septiembre de 2026, el estudio reporta reducciones de costes de lista de precio del 31.50% para gpt-4o-mini y del 75.08% para claude-sonnet-5. No obstante, el autor advierte que las medias de familia iguales (22.88% y 70.71% respectivamente) responden a interrogantes distintos. Es crucial notar que, en el caso de Anthropic, aproximadamente 41.08 puntos porcentuales del resultado agrupado corresponden a un contraste descriptivo de precios de caché neto, lo cual no debe confundirse con un efecto causal identificado de forma independiente."
+        ]
+      },
+      {
+        "heading": "Limitaciones y carácter exploratorio de las optimizaciones",
+        "paragraphs": [
+          "El documento identifica límites específicos en técnicas como el reordenamiento de prefijos basado en líneas. Asimismo, menciona que otros resúmenes públicos de noviembre que reportan ahorros mediante el reordenamiento de prefijos, la reutilización de respuestas y el uso de cascadas de modelos poseen un carácter estrictamente exploratorio. El trabajo subraya que estas metodologías no establecen una no-inferioridad en términos de calidad, por lo que los beneficios económicos reportados no garantizan la preservación del rendimiento del modelo original."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "BV-SALA ofrece un marco para la contabilidad de costes en LLM, diferenciando entre ahorros causales y contrastes descriptivos de precios. Sin embargo, el estudio establece que las optimizaciones de cascada y reordenamiento son exploratorias y no aseguran la calidad del modelo, señalando la necesidad de cautela al interpretar los resultados económicos."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+        "url": "https://arxiv.org/abs/2612.39856"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
