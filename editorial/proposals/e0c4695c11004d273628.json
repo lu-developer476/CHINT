@@ -1,0 +1,615 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "e0c4695c11004d273628",
+  "createdAt": "2026-12-28T00:51:25.184Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "openalex-field-https://openalex.org/fields/34",
+    "name": "OpenAlex — Veterinary",
+    "url": "https://doi.org/10.5281/zenodo.25087578",
+    "publishedAt": "2026-12-11T00:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "BEATOX 1.0.0 es un toolkit de análisis de endpoints bioquímicos diseñado para la ecotoxicología. El software permite procesar módulos de ensayos como proteínas, catalasa, superóxido dismutasa, glutatión S-transferasa, acetilcolinesterasa e hidroperóxidos lipídicos. Ofrece capacidades de importación de datos desde diversos lectores de placas (formatos .csv, .txt, .xlsx, .xls), gestión de curvas de calibración con controles de calidad y normalización de datos. Incluye módulos estadísticos univariados (pruebas de normalidad, homogeneidad, outliers y comparaciones globales/pareadas), modelos lineales generalizados mixtos (glmmTMB) y análisis multivariados (PCA, matrices de correlación, PERMANOVA e índice IBR-T).",
+    "research_questions": [
+      "¿Qué capacidades de procesamiento de datos y módulos de ensayos bioquímicos ofrece la versión 1.0.0 de BEATOX?",
+      "¿Cómo integra BEATOX los análisis estadísticos univariados, modelos mixtos y técnicas multivariadas en el flujo de trabajo ecotoxicológico?",
+      "¿Qué compatibilidad de formatos y dispositivos de lectura de placas permite el toolkit?"
+    ],
+    "claims_to_verify": [
+      "BEATOX permite la normalización de resultados mediante concentraciones de proteínas.",
+      "El software incluye modelos lineales generalizados mixtos con la capacidad de tratar el tanque como efecto aleatorio.",
+      "El toolkit permite la exportación de tablas intermedias y parámetros de análisis a Excel.",
+      "BEATOX integra el índice IBR-T adaptado de Catteau et al. (2023).",
+      "El software ofrece herramientas para la detección y documentación de valores atípicos (outliers) sin eliminación automática."
+    ],
+    "limitations": [
+      "La evidencia no especifica la compatibilidad con sistemas operativos específicos.",
+      "No se detallan los requisitos de hardware para la ejecución de los modelos glmmTMB.",
+      "El registro indica una fecha de publicación futura (2026), lo que requiere verificar la vigencia de la versión.",
+      "No se proporciona información sobre la interfaz de usuario (GUI vs. línea de comandos)."
+    ],
+    "suggested_angle": "Evaluación de las capacidades analíticas y estadísticas de BEATOX 1.0.0 como herramienta integral para el procesamiento de datos bioquímicos en estudios ecotoxicológicos.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-13T21:16:24.415Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "BEATOX permite la normalización de resultados mediante concentraciones de proteínas.",
+        "searchedAt": "2026-12-13T21:15:28.635Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.36443/10259/11602",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36443/10259/11602",
+            "title": "Valorización sostenible de subproductos agroindustriales para la extracción de proteínas mediante fluidos subcríticos",
+            "publicationDate": "2026-05-11",
+            "workType": "dissertation",
+            "authors": [
+              "Pedro Barea Gómez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.36443/10259/11602",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.39299",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.39299",
+            "title": "Potenciación de la respuesta productiva en rumiantes mediante el empleo de proteínas protegidas",
+            "publicationDate": "2017-03-30",
+            "workType": "dissertation",
+            "authors": [
+              "Fernando Diaz Royon"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.39299",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35537/10915/52757",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/52757",
+            "title": "Estudio de la desnaturalización en frío de proteínas mediante simulaciones computacionales",
+            "publicationDate": "2019-08-20",
+            "workType": "dissertation",
+            "authors": [
+              "Yanis Ricardo Espinosa Silva"
+            ],
+            "source": null,
+            "abstract": "El presente trabajo de tesis aborda la problemática de plegamiento proteico desde las interacciones no covalentes, especialmente en aquella dependiente de los cambios en la entropía del sistema como lo es el efecto hidrofóbico. Por tanto, el lector encontrará el desarrollo de tres sistemas, dos de ellos altamente dependientes de la interacción hidrofóbica, como lo son los agregados micelares. Una vez, establecidos los modelos moleculares, se desarrollaron simulaciones por Dinámica Molecular y los resultados obtenidos en estos sistemas fueron extrapolados y comparados con un sistema proteico, usando para esto el modelo Frataxina, Yfh1, el cual es hasta ahora la única proteína capaz de desnaturalizarse totalmente al rededor de los 0°C en condiciones fisiológicas. Dentro de los parámetros de desnaturalización, usamos las dos posibles formas de desnaturalización, las bajas temperaturas a presión atmosférica y la alta presión a temperatura ambiente. Observando de que los sistemas micelares a pesar de no presentar desnaturalización, son sistemas con una sensibilidad tal capaz de mostrar cambios en el limite de las fases. Así, cambios en la estructura del agua, i.e. perdida de la estructu",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/52757",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.7764/tesisuc/ing/48402",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/tesisuc/ing/48402",
+            "title": "Aumento de la termoestabilidad de una xilanasa activa en frío mediante ingeniería de proteínas.",
+            "publicationDate": "2023-03-14",
+            "workType": "dissertation",
+            "authors": [
+              "Luis Andrés Pinuer Pinuer"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/tesisuc/ing/48402",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.135788",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.135788",
+            "title": "Desarrollo y validación de soportes macroporosos para la separación de proteínas mediante cromatografía IMAC",
+            "publicationDate": "2023-06-13",
+            "workType": "dissertation",
+            "authors": [
+              "Montaña Elviro Pérez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.135788",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El software incluye modelos lineales generalizados mixtos con la capacidad de tratar el tanque como efecto aleatorio.",
+        "searchedAt": "2026-12-13T21:16:18.131Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1566075898",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1566075898",
+            "doi": "https://doi.org/10.35537/10915/4080",
+            "title": "Modelo de análisis orientado a objetos aplicados en el dominio aeronáutico: Modelos y patrones de diseño",
+            "publicationDate": "2006-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Daniel Monserrat"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "La simulación en el campo aeronáutico constituye una herramienta importante, a tal punto que el primer simulador, como se conocen actualmente, ha sido desarrollado en el dominio aeronáutico. La importancia como herramienta radica en que tanto en el ámbito Universitario como en la industria Aeronáutica es necesario contrastar los resultados teóricos con la práctica; pero lamentablemente, en los aspectos relacionados con la aerodinámica aplicada y la estabilidad y control, la única posibilidad sería la de construir los prototipos de aeronaves en estudio. Es aquí donde la simulación se constituye una herramienta invaluable en la evaluación y determinación de los comportamientos reales sin la necesidad de arriesgar vidas y aeronaves. Para dar un ejemplo que aclare estos conceptos, podemos mencionar la situación de detención de motores en el despegue, que sería riesgosa o catastrófica, en una aeronave real, pero no pasará de un momento de tensión si se simulara correctamente en un dispositivo en tierra. Es importante considerar también que las aeronaves requieren permanentes controles y verificación, que en algunos casos cambia las recomendaciones operativas aún después de 30 años de pr",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.35537/10915/4080",
+            "primaryField": "Mathematics"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2626223620",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2626223620",
+            "doi": null,
+            "title": "Atributos y criterios de diseño sustentable para el desarrollo de un módulo de azotea verde extensivo / mixto en Zapopan",
+            "publicationDate": "2016-05-01",
+            "workType": "dissertation",
+            "authors": [
+              "Kenneth Kasten-Paredes"
+            ],
+            "source": "ITESO Institutional Repository (ReI) (Western Institute of Technology and Higher Education)",
+            "abstract": "Uno de los principales objetivos de este estudio es diseñar un sistema modular de azotea verde sustentable con materiales resistentes pero ligeros y que a su vez tenga un sistema de irrigación sencillo, que cualquier persona puede montar y llevar a cabo su instalación, y claro sin perder de vista el factor económico que esto conlleva y el nivel estético para fomentar y contribuir a la limpieza del aire, a que la gente coseche sus propios alimentos, a la captura de polvo y CO2, entre otras contribuciones que las áreas verdes tienen.",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2626223620",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1543226757",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1543226757",
+            "doi": "https://doi.org/10.20868/upm.thesis.715",
+            "title": "Efectos ambientales del tráfico urbano : la evaluación de la contaminación atmosférica en Madrid",
+            "publicationDate": "2000-04-01",
+            "workType": "dissertation",
+            "authors": [
+              "M T Alcaide Lopez Manzanara"
+            ],
+            "source": null,
+            "abstract": "La contaminación atmosférica es uno de los mayores problemas ambientales de las grandes ciudades y son numerosos los recursos que se dedican a la vigilancia y control de la misma(inventarios de emisiones, redes de vigilancia atmosférica, investigación tecnica, etc.) Tambien es necesario realizar una cuantificación adecuada y un estudio detallado de cada uno de los procesos, para hacer eficaces las medias de control. En esta línea se desarrollan los modelos de calidad del aire, que pueden analizar, por ejemplo, las emisiones generadas o la dispersión de la misma. En la tesis se analizan los fenómenos de la emisión y la dispersión para el caso concreto del trafico, incorporando numerosas variables: las propias de los vehiculos y las relativas a las condiciones atmosféricas en las que tienen lugar esas emisiones y su posterior dispersión. El objetivo ha sido, en primer lugar, establecer una metodología sistemática y asequible para realizar el cálculo delas emisiones para un día de trafico medio; en segundo lugar se ha seleccionado un modelo de dispersión sencillo, de manera que se pueda evaluar la contribución de este sector de actividad en el ambito urbano. La metodologia que se prop",
+            "citedByCount": 11,
+            "url": "https://doi.org/10.20868/upm.thesis.715",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7225537350",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7225537350",
+            "doi": null,
+            "title": "El sistema de park and ride en el entorno urbano de una ciudad media",
+            "publicationDate": "2024-01-01",
+            "workType": "book-chapter",
+            "authors": [
+              "Martín Eduardo Ortega Ortega"
+            ],
+            "source": "Repositorio Institucional (Universidad de Cuenca)",
+            "abstract": "El sistema de P&R permite a las personas aparcar sus vehículos en una ubicación conveniente y luego tomar un medio de transporte público para llegar a su destino final en el centro de la ciudad reduciendo así la congestión del tráfico y la contaminación en las zonas urbanas; La planificación de un sistema de P&R en ciudades medias requiere un análisis cuidadoso de las necesidades y demandas de transporte de la población local así como la identificación de ubicaciones adecuadas para los P&Rs y la integración con el transporte público existente",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7225537350",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1524693601",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1524693601",
+            "doi": "https://doi.org/10.20868/upm.thesis.9869",
+            "title": "Investigación sobre metodologías para el control de depuradoras",
+            "publicationDate": "2002-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Arturo Trapote Jaume"
+            ],
+            "source": null,
+            "abstract": "En la presente Tesis Doctoral se lleva a cabo una investigación sobre metodologías para el control de depuradoras biológicas urbanas, con el objetivo de obtener alternativas a las mismas o introducir variaciones que supongan una mejora de los procedimientos habituales. Con carácter preliminar, se ha realizado un estudio sobre los sistemas de tratamiento existentes en el marco territorial de la Comunidad Valenciana -ámbito espacial de estudio-, a fin de determinar y centrar la investigación en las tipologías de tratamiento más generalizadas. De dicho estudio se desprende que el 73% de las depuradoras biológicas urbanas en servicio gestionadas por la Entidad de Saneamiento de la Generalitat son del tipo de cultivo en suspensión (fangos activos convencional y sus variantes); el 10% son de diversos sistemas de cultivo fijo (lechos bacterianos, biodiscos y biocilindros); el 12% tienen sistemas de baj o coste o tecnologías blandas (laguna es y lechos de turbas); y el 5% restante cuentan únicamente con un tratamiento parcial (pretratamiento, decantación, físicoquímico, etc.). Este estudio preliminar permite constatar que las depuradoras basadas en procesos de fangos activos son, con mucha",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.9869",
+            "primaryField": "Environmental Science"
+          },
+          {
+            "recordId": "crossref:10.15332/2422474x.3267",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15332/2422474x.3267",
+            "title": "El impacto de especificar incorrectamente la distribución de los efectos aleatorios en las estimaciones de modelos lineales generalizados mixtos",
+            "publicationDate": "2017-12-23",
+            "workType": "journal-article",
+            "authors": [
+              "Diana María Arango Botero",
+              "Freddy Hernández Barajas"
+            ],
+            "source": "Comunicaciones en Estadística",
+            "abstract": "La inferencia en modelos lineales generalizados mixtos está basada principalmente en la teoría de máxima verosimilitud, la cual asume que las estructuras tanto para la parte de los efectos fijos como de los efectos aleatorios están correctamente especificadas. Algunos autores han mostrado la sensibilidad de las estimaciones de los efectos fijos a especificaciones incorrectas de los efectos aleatorios. El objetivo de esta investigación es identificar, vía simulación, el impacto de la especificación incorrecta de la distribución de los efectos aleatorios en los modelos lineales generalizados mixtos, específicamente para los casos de las distribuciones Poisson y Binomial Negativa",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.15332/2422474x.3267",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.36095/banxico/di.1987.61",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36095/banxico/di.1987.61",
+            "title": "Análisis de cruces fronterizos con modelos lineales generalizados",
+            "publicationDate": "1987-04",
+            "workType": "monograph",
+            "authors": [
+              "Lorenzo Moreno Navarro"
+            ],
+            "source": null,
+            "abstract": "Utilizando dos tipos de modelos lineales generalizados, se analizan diversos aspectos del fenómeno de \"cruces fronterizos\" obtenidos del proceso de generación del marco de referencia de la encuesta de transacciones fronterizas del Banco de México. Se discute la influencia que varios factores explicativos, como el lugar de residencia habitual o el día de la semana, tienen sobre el comportamiento a través del tiempo de la estructura de fenómeno. Se ensayan modelos con variables ordinales, que son más parsimoniosos que los submodelos saturados de un orden específico.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.36095/banxico/di.1987.61",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.9880vq990",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.9880vq990",
+            "title": "Modelado de distribuciones conjuntas para modelos lineales generalizados con datos faltantes",
+            "publicationDate": "2018-09-24",
+            "workType": "dissertation",
+            "authors": [
+              "Luis Carlos Pérez Ruiz"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.24275/uami.9880vq990",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26754/c_agroing.2019.com.3346",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26754/c_agroing.2019.com.3346",
+            "title": "Utilización de modelos mixtos lineales generalizados en el análisis de la velocidad del fluido en el interior de un pulverizador agrícola",
+            "publicationDate": "2019",
+            "workType": "proceedings-article",
+            "authors": [
+              "Ángel Javier Aguirre de Juana",
+              "Guillermo Guevara Viera",
+              "Carlos Santiago Torres Inga",
+              "Raúl Guevara Viera",
+              "Jorge Badules",
+              "Antonio Boné",
+              "Mariano Vidal",
+              "Francisco Javier García Ramos"
+            ],
+            "source": "Congreso Ibérico de Agroingeniería",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26754/c_agroing.2019.com.3346",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.21704/ac.v70i3.516",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.21704/ac.v70i3.516",
+            "title": "Modelos Lineales Mixtos con estructura de correlación en el Análisis de Datos Longitudinales. Un caso aplicado",
+            "publicationDate": "2009-09-30",
+            "workType": "journal-article",
+            "authors": [
+              "Ana Vargas P."
+            ],
+            "source": "Anales Científicos",
+            "abstract": "Objetivo. Identificar variables relevantes del entorno de la UNALM para caracterizar diversas tendencias que Es usual que los resultados de un experimento con medidas repetidas a través del tiempo en una misma unidad experimental sea analizado utilizando el análisis de varianza de parcelas divididas (análisis clásico), pese a que en la mayoría de los casos no siempre es posible asumir independencia entre las mediciones porque los datos longitudinales normalmente presentan correlación entre las medidas hechas a una misma unidad experimental. Una alternativa de análisis, con datos provenientes de un diseño longitudinal, es utilizar un modelo lineal mixto, que incluya una estructura de correlación entre las mediciones de cada unidad experimental. En este trabajo se aplican el análisis de varianza de parcelas dividas y modelos lineales mixtos con estructura de correlación entre las mediciones, para el análisis de muestras de leche tomadas con el fin de determinar si existe diferencias en el nivel de acidez entre muestras de leche tomadas en cuatro localidades distintas a través del tiempo. Para la estimación del modelo lineal mixto se eligió como estructura de correlación entre las med",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.21704/ac.v70i3.516",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El toolkit permite la exportación de tablas intermedias y parámetros de análisis a Excel.",
+        "searchedAt": "2026-12-13T21:16:23.081Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2787793132",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2787793132",
+            "doi": null,
+            "title": "Análisis y diseño de software en la aplicación de TDABC para el sector productivo mediante el uso de metodologías ágiles",
+            "publicationDate": "2018-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Eduardo Patricio Merchán Sempértegui"
+            ],
+            "source": "Repositorio Institucional (Universidad de Cuenca)",
+            "abstract": "Un correcto manejo de los costos y la gestión estratégica de procesos son herramientas indispensables hoy en día en el normal desenvolvimiento de las industrias debido a su impacto directo en los objetivos de toda empresa, estando entre los primordiales, el minimizar costos y maximizar utilidades. Por un lado, el manejo de los costos nos ayudara a controlar que los insumos estén siendo utilizados de una manera eficiente, lo mismo sucede con la gestión estratégica de los procesos brindando las directrices necesarias para mejorar la gestión empresarial. En este sentido, un sistema de costos nos facilitará información adecuada, precisa y detallada para una mejor toma de decisiones. El presente trabajo consiste en documentar el análisis y diseño de una plataforma informática para el apoyo a la gestión de costos y procesos en una industria del sector productivo, específicamente el de ensamblaje mediante la aplicación del sistema de costes basados en el tiempo invertido por actividad (TDABC), mediante el uso de metodologías ágiles se busca verificar si el desarrollo de la plataforma permite superar algunas de las limitaciones del sistema de costeo, así como acentuar sus ventajas. Para es",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2787793132",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4416855145",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4416855145",
+            "doi": "https://doi.org/10.14201/0mu0103",
+            "title": "Innovación y eficiencia en el análisis de datos cualitativos con NVivo",
+            "publicationDate": "2025-11-01",
+            "workType": "book",
+            "authors": [
+              "Juan Luis Cabanillas-García",
+              "María Cruz Sánchez Gómez",
+              "Irene del Brío-Alonso",
+              "Raúl Sánchez Prieto"
+            ],
+            "source": "Ediciones Universidad de Salamanca eBooks",
+            "abstract": "Los sistemas de IA se han introducido en una gran variedad de campos de la investigación, como en la investigación médica, donde facilita el análisis y la interpretación de datos, mejorando tanto la eficiencia como la precisión al generar conocimientos, aunque es necesario verificar cuidadosamente la información generada para evitar resultados engañosos. En el campo de la auditoría financiera, la IA permite un análisis más exhaustivo de los datos, detectando anomalías y fraudes con mayor eficacia que los métodos tradicionales. Además, mejora la previsión financiera al procesar datos complejos para generar predicciones más precisas. En el campo de la educación, la integración de la IA está transformando los entornos de aprendizaje tradicionales al mejorar la personalización, la eficiencia y la inclusión. Este libro ofrece un recorrido exhaustivo por el uso del software de análisis cualitativo asistido por ordenador y la integración de la inteligencia artificial generativa en estos procesos. A lo largo de sus capítulos, se aborda desde los conceptos fundamentales hasta las aplicaciones prácticas de herramientas como NVivo para la codificación y análisis de datos cualitativos. Se enco",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.14201/0mu0103",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2988163023",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2988163023",
+            "doi": null,
+            "title": "Desarrollo de un pipeline para el análisis de datos metabólicos",
+            "publicationDate": "2019-06-01",
+            "workType": "dissertation",
+            "authors": [
+              "Aina Fernández Bargalló"
+            ],
+            "source": "Dipòsit Digital de la Universitat de Barcelona (Universitat de Barcelona)",
+            "abstract": "El trabajo que se presenta consiste en el desarrollo de un procedimiento para analizar datos metabólicos utilizando el software estadístico R. Concretamente, consta de la definición de los pasos necesarios en la fase de preprocesado de los datos y de las técnicas estadísticas más habituales para hacer análisis univariante y multivariante, y concluyendo con la integración de los datos metabólicos con otro tipo de datos. Dicho procedimiento se ha verificado con unos datos reales obtenidos de un repositorio de la red, de forma que se ha estudiado como se pueden describir distintas variedades de vino blanco des del punto de vista metabolómico.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2988163023",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2996295857",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2996295857",
+            "doi": null,
+            "title": "Aplicación de Business Intelligence para el Proceso de Toma de Decisiones en la Oficina de Administración de la AATE",
+            "publicationDate": "2018-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Ronald Alex Vasquez Guerra"
+            ],
+            "source": "renati",
+            "abstract": "La presente investigación tiene por objetivo la aplicación de inteligencia de negocios, que permita al usuario mejor toma de decisiones dentro de la Oficina de Administración de la Autoridad Autónoma del Sistema Eléctrico de Transporte Masivo de Lima y Callao – AATE, Institución adscrita al Ministerio de Transportes y Comunicaciones del Perú. Actualmente los almacenes que contienen datos (data warehouses en el idioma inglés) van tomando mucho más interés en las empresas e instituciones, esto debido a la necesidad de explotar toda la información histórica con la que cuentan, permitiendo de esta manera desarrollar proyecciones a largo plazo en función a el rubro de la empresa. Las Entidades del Estado no podrían ser ajenas ante esta ola de análisis de datos, puesto que hoy en día las herramientas brindadas por los entes rectores no ofrecen tal manejo de la información, es decir nos encontramos ante sistemas solamente de tipo transaccional, en la cual registramos el día a día toda la ejecución del gasto. Para la elaboración de este proyecto se utilizó el diseño y construcción de almacenes de datos de Kimball, como base de datos, el ETL y Cubo OLAP serán implementados con las herramien",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2996295857",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2235167654",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2235167654",
+            "doi": null,
+            "title": "Análisis, diseño y desarrollo de una aplicación Web que permita gestionar pedidos e importaciones de accesorios y repuestos automotrices, y el acceso de dispositivos móviles con el sistema operativo ANDROID en los departamentos de importación y ventas para la empresa Gamapartes.",
+            "publicationDate": "2013-07-01",
+            "workType": "dissertation",
+            "authors": [
+              "Edison Santiago Pérez Mujica",
+              "Marco Jhonatan Quelal Peralta"
+            ],
+            "source": "Universidad Politécnica Salesiana Repositorio Digital (Universidad Politécnica Salesiana)",
+            "abstract": "Consciente de las necesidades de la empresa el proyecto de tesis consiste en el análisis, diseño y desarrollo de una aplicación web que permite gestionar pedidos e importaciones de accesorios y repuestos automotrices, con el acceso de dispositivos móviles con el sistema operativo Android, para el registro de las diferentes órdenes de pedido realizadas a nivel nacional por los vendedores de la empresa Gamapartes, además de tener un registro de todos los trámites y valores que comprenden una importación. Para la realización del proyecto es necesario apoyarse en una metodología, en nuestro caso nos guiamos con la metodología RUP (Proceso Unificado Racional), el cual es un proceso de desarrollo de software para el análisis, desarrollo y documentación de sistemas. No es un sistema con pasos establecidos, sino un conjunto de metodologías adaptables al contexto y necesidades de cada organización.",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W2235167654",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "crossref:10.55411/2023.55",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.55411/2023.55",
+            "title": "Análisis Bibliométrico. El análisis de tópicos tendenciales permite identificar temas persistentes en la ventana de observación relacionada con las publicaciones.",
+            "publicationDate": "2022",
+            "workType": "report",
+            "authors": [
+              "Camilo Alejandro Corchuelo Rodriguez"
+            ],
+            "source": null,
+            "abstract": "El análisis de tópicos tendenciales permite identificar temas persistentes en la ventana de observación relacionada con las publicaciones. Se destacan las investigaciones en energías alternativas y eficiencia energética.",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.55411/2023.55",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.21142/tl.2011.396",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.21142/tl.2011.396",
+            "title": "Estimación econométrica de la Fundación Baumoliana de demanda de dinero en el Perú: Un análisis de estabilidad de parámetros",
+            "publicationDate": "2025-10-13",
+            "workType": "dissertation",
+            "authors": [
+              "Arturo Giovanni Derteano Bravo"
+            ],
+            "source": null,
+            "abstract": "La finalidad de la presente investigación es la estimación de la Función de Demanda de Dinero en el Perú bajo la teoría postulada por William Baumol y James Tobin (1958) durante el horizonte temporal de enero del año 2000 y abril del año 2010. Es precisamente el interés de la investigación mostrar que tan “estable“ puede resultar una función de demanda de dinero, manteniéndose un lapso de transición entre cada uno de ellos.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.21142/tl.2011.396",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35537/10915/131232",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/131232",
+            "title": "Competitividad de productos exportables en el marco de una relación bilateral",
+            "publicationDate": "2022-02-17",
+            "workType": "dissertation",
+            "authors": [
+              "Carlos Augusto Pérsico"
+            ],
+            "source": null,
+            "abstract": "Tesis de MBA que consiste en el estudio de la competitividad del cuero argentino exportado y vendido en el marco de una relación bilateral al mercado Italiano.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/131232",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31876/rcs.v30i.42329",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31876/rcs.v30i.42329",
+            "title": "Análisis estadístico de parámetros de calidad del agua del Estero El Macho en la ciudad de Machala-Ecuador",
+            "publicationDate": "2024",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Revista de Ciencias Sociales",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31876/rcs.v30i.42329",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.5329345.11",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.5329345.11",
+            "title": "LISTA DE TABLAS",
+            "publicationDate": "2019-10-09",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El agua o el oro",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.2307/jj.5329345.11",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "e0c4695c11004d273628",
+    "slug": "analisis-tecnico-del-toolkit-beatox-para-el-procesamiento-de-endpoints-b",
+    "title": "Análisis técnico del toolkit BEATOX para el procesamiento de endpoints bioquímicos",
+    "excerpt": "Evaluación de las capacidades funcionales y el alcance estadístico de la versión 1.0.0 de BEATOX en el ámbito de la ecotoxicología.",
+    "category": "naturaleza",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-28T00:51:30.157Z",
+    "tags": [
+      "naturaleza",
+      "environmental-science",
+      "environmental-toxicology-and-ecotoxicology",
+      "carcinogens-and-genotoxicity-assessment",
+      "animal-testing-and-alternatives"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Capacidades de procesamiento de ensayos bioquímicos",
+        "paragraphs": [
+          "BEATOX 1.0.0 se presenta como un conjunto de módulos destinados al análisis de endpoints bioquímicos específicos, tales como proteínas, catalasa, superóxido dismutasa, glutatión S-transferasa, acetilcolinesterasa e hidroperóxidos lipídicos. El software permite la gestión de hasta seis placas de 96 pocillos, facilitando la importación de datos desde diversos lectores de placas mediante formatos genéricos como .csv, .txt o .xlsx. El sistema incluye funciones para la corrección de blancos, regresiones cinéticas y la normalización de resultados respecto a la concentración de proteínas, integrando además controles de calidad mediante flags de R² y detección de valores fuera de rango."
+        ]
+      },
+      {
+        "heading": "Arquitectura de los módulos estadísticos",
+        "paragraphs": [
+          "La herramienta implementa un esquema estadístico que abarca desde pruebas univariadas hasta modelos complejos. En el nivel univariado, el software permite evaluar la normalidad de residuos mediante Shapiro-Wilk y la homogeneidad de varianzas con Brown-Forsythe Levene. Para el análisis de grupos, ofrece opciones como Student, Welch o Wilcoxon-Mann-Whitney, además de comparaciones pareadas. Asimismo, integra modelos lineales generalizados mixtos (glmmTMB) que permiten considerar efectos aleatorios, como el tanque, y realizar análisis de sensibilidad ante la posible eliminación de valores atípicos documentados."
+        ]
+      },
+      {
+        "heading": "Análisis multivariado e integración de índices",
+        "paragraphs": [
+          "El toolkit extiende su funcionalidad hacia el análisis multivariado, permitiendo la ejecución de análisis de componentes principales (PCA), matrices de correlación y mapas de calor con agrupamiento jerárquico. El software también incorpora pruebas de PERMANOVA con PERMDISP para la comparación de grupos. Un aspecto relevante es la capacidad de calcular índices integrados, específicamente el IBR-T, adaptado de metodologías previas. Estas funciones buscan proporcionar una visión multidimensional de los datos ecotoxicológicos, aunque su aplicación depende de la correcta selección de variables y grupos por parte del usuario."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "BEATOX ofrece una solución integral para el procesamiento de datos bioquímicos, combinando la gestión de ensayos con un robusto marco estadístico que incluye modelos mixtos y análisis multivariados. No obstante, su eficacia está supeditada a la correcta configuración de los parámetros de entrada y a la interpretación de los controles de calidad y la eliminación de valores atípicos, los cuales deben ser siempre documentados por el investigador."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "BEATOX: Biochemical Endpoint Analysis toolkit for Ecotoxicology",
+        "url": "https://doi.org/10.5281/zenodo.25087578"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
