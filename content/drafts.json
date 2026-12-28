@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T00:51:30.364Z",
+  "updatedAt": "2026-12-28T11:07:32.222Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -12517,6 +12517,206 @@
       ],
       "proposalPath": "editorial/proposals/e0c4695c11004d273628.json",
       "proposalCommittedAt": "2026-12-28T00:51:30.364Z"
+    },
+    {
+      "id": "bcc0d9051f53ce9a3619",
+      "candidateTitle": "Large-scale assessment of animal-to-human drug translation using natural language processing: a retrospective meta-research study",
+      "generatedAt": "2026-12-28T11:06:32.421Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la traducción de fármacos de modelos animales a humanos mediante procesamiento de lenguaje natural",
+        "dek": "Un estudio de meta-investigación retrospectiva utiliza técnicas de NLP para evaluar la eficacia de la transición desde la investigación preclínica en neurociencia hacia el desarrollo clínico avanzado.",
+        "summary": "La investigación analiza más de 500,000 estudios de fármacos en neurociencia para cuantificar la tasa de éxito en la traducción clínica. Mediante el uso de procesamiento de lenguaje natural (NLP), el estudio vincula evidencia preclínica con datos regulatorios, identificando factores asociados al éxito y deficiencias en el reporte de metodologías experimentales.",
+        "category": "biotecnologia",
+        "sections": [
+          {
+            "heading": "Metodología de procesamiento de lenguaje natural a gran escala",
+            "paragraph": "El estudio implementa un flujo de trabajo basado en procesamiento de lenguaje natural (NLP) para superar las limitaciones de los conjuntos de datos curados manualmente. El enfoque consistió en analizar más de 500,000 estudios de fármacos relacionados con la neurociencia en PubMed, extrayendo características de fármacos, enfermedades y diseños experimentales de resúmenes y textos completos. Este método permitió vincular la evidencia preclínica con datos de ensayos clínicos y aprobaciones regulatorias para cuantificar la traducción de fármacos.",
+            "source_ids": [
+              "primary:bcc0d9051f53ce9a3619"
+            ]
+          },
+          {
+            "heading": "Tasas de traducción y éxito en el desarrollo clínico",
+            "paragraph": "Los resultados indican que, de 300,178 entidades de fármacos identificadas en estudios animales, solo el 6.6% inició el desarrollo clínico y un 3.1% alcanzó fases III/IV o aprobación regulatoria. Al analizar el nivel fármaco-enfermedad, la tasa de traducción descendió al 1.8%. Es importante notar que las estimaciones variaron al restringir el análisis a entidades ontológicas vinculadas con éxito, alcanzando un 11.3% en desarrollo clínico y un 4.0% en traducción efectiva según el modelo aplicado.",
+            "source_ids": [
+              "primary:bcc0d9051f53ce9a3619"
+            ]
+          },
+          {
+            "heading": "Factores asociados y limitaciones en el reporte experimental",
+            "paragraph": "Mediante regresión logística, se identificó que el uso de múltiples especies y la implementación de cegamiento (blinding) se asocian con mayores probabilidades de éxito en la traducción. No obstante, el estudio señala deficiencias críticas en la práctica investigativa: predominan los estudios en machos y existe un reporte limitado de aleatorización, cegamiento y cálculos de tamaño de muestra. Estos hallazgos sugieren que la estandarización de prácticas experimentales podría ser un factor modificable para mejorar la eficiencia.",
+            "source_ids": [
+              "primary:bcc0d9051f53ce9a3619"
+            ]
+          }
+        ],
+        "conclusion": "La investigación demuestra que una minoría de las intervenciones probadas en animales logra alcanzar el desarrollo clínico avanzado. Si bien el uso de NLP permite una evaluación escalable, el éxito de la traducción parece estar vinculado a la diversidad de especies y al rigor en el cegamiento, contrastando con la actual escasez de reportes sobre metodologías de control y tamaño de muestra en la literatura preclínica."
+      },
+      "references": [
+        {
+          "recordId": "primary:bcc0d9051f53ce9a3619",
+          "provider": "Fuente primaria",
+          "title": "Large-scale assessment of animal-to-human drug translation using natural language processing: a retrospective meta-research study",
+          "abstract": "Background Better understanding the factors associated with successful animal-to-human drug translation can improve preclinical research and make drug development more efficient. Previous studies have focused on specific diseases or manually curated datasets. This limits large-scale assessment of translational success and associated factors. Here, we aimed to develop a natural language processing (NLP) pipeline to link preclinical and clinical evidence at scale, quantify drug translation, and investigate preclinical study characteristics associated with successful translation. Methods In this retrospective meta-research study, we analysed more than 500,000 neuroscience-related animal drug studies from PubMed and linked them to clinical trial and regulatory approval data. We developed and evaluated NLP methods to extract drug, disease, and experimental design characteristics from abstracts and full texts. Translation was defined as progression to at least one completed phase III trial, any phase IV trial, or regulatory approval, capturing late-stage clinical development. We used logistic regression to assess associations between preclinical study characteristics and successful translation. Findings Among 300,178 drug entities identified in animal studies, 6.6% entered clinical development and 3.1% reached phase III/IV trials and/or regulatory approval. At the drug–disease level, 4.3% entered clinical development and 1.8% achieved translation. Restricting analyses to successfully linked ontology entities increased estimates to 11.3% and 4.0%, respectively. Male-only animal studies predominated, whereas reporting of randomisation, blinding, and sample size calculations remained limited. Testing across multiple species and reporting blinding were associated with higher odds of successful translation. Interpretation NLP-based evidence synthesis may support scalable evaluation of translational research and identification of potentially modifiable research practices. Only a minority of interventions tested in animals progress to advanced clinical development or regulatory approval. Greater species diversity and blinding were associated with higher odds of successful development. Funding Swiss National Science Foundation, UZH Digital Entrepreneurship Fellowship, Universities Federation for Animal Welfare.",
+          "publicationDate": "2026-12-26T00:00:00.000Z",
+          "source": "OpenAlex — Veterinary",
+          "url": "https://doi.org/10.1016/j.ebiom.2026.106617",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "9dcdfda1981da978047f",
+      "candidateTitle": "Nonlinear shift along the sensorimotor-association-axis in brain responses to task performance",
+      "generatedAt": "2026-12-28T11:06:49.284Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la relación no lineal entre la activación cerebral y el rendimiento cognitivo",
+        "dek": "Un estudio basado en el Human Connectome Project cuestiona la linealidad tradicional en la neurociencia cognitiva al identificar patrones de respuesta variables según el tipo de estímulo.",
+        "summary": "La investigación examina si existe una relación no lineal entre los niveles de activación cerebral (valores beta) y el desempeño en tareas de memoria de trabajo. Utilizando el conjunto de datos HCP, el trabajo analiza cómo la respuesta neuronal varía a lo largo del eje sensorimotor-asociación (S-A) en cuatro condiciones distintas: rostros, partes del cuerpo, herramientas y lugares.",
+        "category": "tecnologia",
+        "sections": [
+          {
+            "heading": "Desafío al paradigma de linealidad",
+            "paragraph": "La literatura convencional en neurociencia cognitiva suele asumir que existe una relación lineal entre el nivel de activación cerebral y el rendimiento en una tarea específica. No obstante, este estudio señala que existen hallazgos contradictorios en investigaciones previas que sugieren la necesidad de reconsiderar este modelo. Los autores plantean la hipótesis de que, al considerar un rango completo de desempeño, la relación entre la activación y la ejecución podría ser de naturaleza no lineal, dependiendo de la organización funcional de las regiones cerebrales involucradas.",
+            "source_ids": [
+              "primary:9dcdfda1981da978047f"
+            ]
+          },
+          {
+            "heading": "Variaciones según el eje sensorimotor-asociación",
+            "paragraph": "Al analizar las condiciones de rostros y partes del cuerpo, los resultados indican un cambio gradual a lo largo del eje sensorimotor-asociación (S-A). Se observó que las regiones de mayor rango presentan una mayor concavidad, manifestada como una curva en forma de U invertida, en comparación con las regiones de menor rango. Este comportamiento sugiere que la respuesta neuronal no es uniforme y que la jerarquía de las regiones cerebrales influye en la forma en que la activación se vincula con la capacidad de memoria de trabajo durante estas tareas específicas.",
+            "source_ids": [
+              "primary:9dcdfda1981da978047f"
+            ]
+          },
+          {
+            "heading": "Divergencias en estímulos de herramientas y lugares",
+            "paragraph": "El estudio revela limitaciones en la aplicación del modelo S-A para ciertos estímulos. En la condición de herramientas, se identificó una ausencia de asociación con el rango S-A, ya que muy pocas regiones de alto orden mostraron una relación con el desempeño. Por el contrario, en la condición de lugares, se detectó un patrón convexo en múltiples regiones. Además, se observó que el punto de inflexión en esta condición se sitúa por encima del rendimiento promedio, lo que diferencia significativamente este tipo de procesamiento de las condiciones de rostros o cuerpos.",
+            "source_ids": [
+              "primary:9dcdfda1981da978047f"
+            ]
+          }
+        ],
+        "conclusion": "El trabajo demuestra que la relación entre activación cerebral y rendimiento es compleja y dependiente del tipo de estímulo, identificando patrones tanto de concavidad como de convexidad. Sin embargo, la ausencia de una relación consistente en la condición de herramientas y la variabilidad de los puntos de inflexión subrayan que no existe un modelo único aplicable a todas las tareas cognitivas."
+      },
+      "references": [
+        {
+          "recordId": "primary:9dcdfda1981da978047f",
+          "provider": "Fuente primaria",
+          "title": "Nonlinear shift along the sensorimotor-association-axis in brain responses to task performance",
+          "abstract": "arXiv:2510.14601v2 Announce Type: replace Abstract: In the literature of cognitive neuroscience, researchers tend to assume a linear relationship between brain activation level and task performance; however, conflicting findings have been reported in different studies. Therefore, there may be a non-linear relationship between task performance and brain activation if a full range of task performance is considered. In the current study, using the Human Connectome Project (HCP) dataset, we examined the relationship between brain activation (i.e., beta values) and working memory performance in four conditions (i.e., faces, body parts, tools and places). We found a gradual change along the sensorimotor-association (S-A) axis, with the higher-rank regions showing greater concavity (an inverted U-shaped curve) than the lower-rank regions only in the face and body part conditions. In the tool and place condition, very few high-order regions show a relationship with performance; therefore, the association with S-A ranking is missing. Instead, in the place condition, many regions showed a convex pattern with task performance. Moreover, the inflection point is above the average performance in",
+          "publicationDate": "2026-12-25T05:00:00.000Z",
+          "source": "arXiv — Neuroscience",
+          "url": "https://arxiv.org/abs/2510.14601",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "89d9b73c543caae9af58",
+      "candidateTitle": "Hyperacute capture myopathy in an oriental stork (Ciconia boyciana) following transport for reintroduction: a case report",
+      "generatedAt": "2026-12-28T11:07:14.573Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de miopatía por captura hiperaguda en una cigüeña oriental tras transporte",
+        "dek": "Un reporte de caso documenta la muerte de un ejemplar de Ciconia boyciana tras un proceso de reintroducción, identificando lesiones musculares y cardíacas vinculadas al estrés por confinamiento.",
+        "summary": "El documento analiza un evento de mortalidad en un macho adulto de cigüeña oriental durante un programa de reintroducción. Tras dos horas de confinamiento en una caja de transporte, el ave presentó síntomas neurológicos y debilidad inmediata tras su liberación. El estudio postmortem sugiere un diagnóstico de miopatía por captura hiperaguda basado en la necrosis de miofibras y cardiomiocitos, aunque advierte sobre la presencia de artefactos de congelación en las muestras.",
+        "category": "naturaleza",
+        "sections": [
+          {
+            "heading": "Contexto del evento y sintomatología clínica",
+            "paragraph": "El reporte describe un incidente ocurrido durante un evento local de reintroducción de fauna silvestre. Un macho adulto de cigüeña oriental (Ciconia boyciana) fue sometido a un confinamiento individual en una caja de transporte durante aproximadamente dos horas, incluyendo un tránsito vehicular de 15 minutos. Tras la liberación, el ejemplar manifestó debilidad marcada, ataxia y recumbencia esternal en un intervalo de apenas uno a dos minutos, falleciendo durante el traslado para recibir atención de emergencia. El caso destaca la vulnerabilidad de las aves en programas de translocación.",
+            "source_ids": [
+              "primary:89d9b73c543caae9af58"
+            ]
+          },
+          {
+            "heading": "Hallazgos histopatológicos y diagnóstico diferencial",
+            "paragraph": "El examen postmortem reveló hemorragia intramuscular bilateral severa y necrosis aguda de las miofibras en los músculos supracoracoideos y tríceps braquiales. Asimismo, se observó necrosis multifocal de cardiomiocitos con degeneración hialina. Aunque los hallazgos apoyan el diagnóstico de miopatía por captura hiperaguda, el estudio señala la necesidad de interpretar estos resultados junto con posibles artefactos de congelación y descongelación postmortem. Las radiografías descartaron fracturas esqueléticas como causa de la condición.",
+            "source_ids": [
+              "primary:89d9b73c543caae9af58"
+            ]
+          },
+          {
+            "heading": "Implicaciones para la conservación de aves",
+            "paragraph": "La investigación subraya la importancia de la miopatía por captura como una causa no infecciosa de mortalidad en animales silvestres sometidos a manipulación. El estudio sugiere que la relación temporal entre el transporte y las lesiones musculares profundas es un indicador clave para el diagnóstico. Se plantea la necesidad de minimizar el estrés por confinamiento previo a la liberación en programas de conservación y realizar evaluaciones exhaustivas de la musculatura de vuelo profunda en casos de mortalidad tras traslados.",
+            "source_ids": [
+              "primary:89d9b73c543caae9af58"
+            ]
+          }
+        ],
+        "conclusion": "El caso clínico identifica la miopatía por captura hiperaguda en una cigüeña oriental tras un periodo de confinamiento. Los hallazgos patológicos en músculos de vuelo y tejido cardíaco sustentan la hipótesis, aunque la interpretación se ve limitada por posibles artefactos postmortem. El reporte enfatiza la relevancia de optimizar los protocolos de manejo para reducir el estrés en programas de reintroducción."
+      },
+      "references": [
+        {
+          "recordId": "primary:89d9b73c543caae9af58",
+          "provider": "Fuente primaria",
+          "title": "Hyperacute capture myopathy in an oriental stork (Ciconia boyciana) following transport for reintroduction: a case report",
+          "abstract": "Capture myopathy is an important noninfectious cause of morbidity and mortality in wild animals subjected to capture, restraint, handling, or transport. Wild birds involved in translocation and reintroduction programs are considered particularly vulnerable, but detailed clinicopathologic descriptions in storks remain limited. This case report describes hyperacute capture myopathy in an adult male Oriental stork (Ciconia boyciana) that died shortly after release from a transport crate during a local reintroduction event. Following approximately 2 h of individual crate confinement (with 15 min of smooth vehicular transit), the bird exhibited marked weakness, ataxia, and sternal recumbency within 1–2 min of release and died during transfer for emergency care. Postmortem examination revealed severe bilateral intramuscular hemorrhage and acute myofiber degeneration and necrosis within the deep flight (supracoracoideus) and triceps brachii muscles, as well as multifocal cardiomyocyte necrosis with hyaline degeneration and contraction band formation, interpreted alongside postmortem freeze–thaw artifacts. Radiographs confirmed the absence of skeletal fractures. The close temporal relationship with transport, characteristic deep muscle-predominant lesions, demonstration of clear histopathological boundaries between necrotic and viable myofibers, and exclusion of major differential diagnoses support a diagnosis of hyperacute capture myopathy. This report provides crucial pathology data for avian conservation programs and underscores the necessity of minimizing pre-release confinement stress and closely evaluating deep flight musculature in post-translocation fatalities.",
+          "publicationDate": "2026-12-11T00:00:00.000Z",
+          "source": "OpenAlex — Veterinary",
+          "url": "https://doi.org/10.3389/fvets.2026.1973146",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "0fff755a35aea9e0f503",
+      "candidateTitle": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
+      "generatedAt": "2026-12-28T11:07:32.222Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis sobre el inicio temprano de estatinas en adultos jóvenes de alto riesgo",
+        "dek": "Un estudio con casi 20,000 participantes menores de 40 años analiza la relación entre el uso regular de estatinas y la reducción de eventos cardiovasculares.",
+        "summary": "El presente borrador analiza un estudio realizado en una cohorte de aproximadamente 20,000 adultos jóvenes con factores de riesgo, el cual examina si la intervención temprana con estatinas influye en la prevención de eventos cardiovasculares mayores en un periodo de cinco años.",
+        "category": "ciencia",
+        "sections": [
+          {
+            "heading": "Enfoque y metodología del estudio",
+            "paragraph": "La investigación se centra en una población de casi 20,000 adultos menores de 40 años que presentan perfiles de alto riesgo cardiovascular. El estudio observa el impacto del uso regular de estatinas durante un intervalo de seguimiento de cinco años. El objetivo principal es determinar si la administración de estos fármacos para reducir el colesterol en etapas tempranas de la vida adulta puede influir en la incidencia de eventos cardiovasculares mayores en este grupo demográfico específico.",
+            "source_ids": [
+              "primary:0fff755a35aea9e0f503"
+            ]
+          },
+          {
+            "heading": "Hallazgos y asociaciones observadas",
+            "paragraph": "Los datos obtenidos vinculan el uso constante de estatinas con una disminución en el riesgo de sufrir eventos cardiovasculares de importancia en los sujetos estudiados. Según la información presentada, los resultados sugieren que iniciar el tratamiento para el control del colesterol a una edad más temprana podría ofrecer una protección significativa para la salud del corazón. No obstante, estos hallazgos se presentan como una asociación observada dentro del marco temporal del estudio.",
+            "source_ids": [
+              "primary:0fff755a35aea9e0f503"
+            ]
+          },
+          {
+            "heading": "Alcance y consideraciones del análisis",
+            "paragraph": "El estudio proporciona indicios sobre la eficacia de la intervención temprana, pero sus conclusiones están delimitadas por la naturaleza de la muestra y el periodo de observación de cinco años. Es importante señalar que los resultados sugieren una posible ruta de protección cardiovascular, pero la investigación se circunscribe a adultos jóvenes de alto riesgo, por lo que la generalización de estos efectos a otras poblaciones o periodos de tiempo más prolongados requiere una evaluación cuidadosa de los datos.",
+            "source_ids": [
+              "primary:0fff755a35aea9e0f503"
+            ]
+          }
+        ],
+        "conclusion": "El estudio identifica una asociación entre el uso regular de estatinas y un menor riesgo de eventos cardiovasculares en adultos menores de 40 años durante cinco años. Aunque los hallazgos sugieren que el tratamiento temprano podría ser una estrategia de protección, los resultados deben interpretarse dentro de los límites de la cohorte de alto riesgo analizada."
+      },
+      "references": [
+        {
+          "recordId": "primary:0fff755a35aea9e0f503",
+          "provider": "Fuente primaria",
+          "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
+          "abstract": "A study of nearly 20,000 high-risk adults under 40 linked regular statin use to a lower risk of major cardiovascular events over five years. The findings suggest that starting cholesterol-lowering treatment earlier in life could offer meaningful heart protection.",
+          "publicationDate": "2026-12-23T17:09:57.000Z",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
