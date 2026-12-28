@@ -1,0 +1,781 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "9dcdfda1981da978047f",
+  "createdAt": "2026-12-28T11:06:49.284Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-neuro",
+    "name": "arXiv — Neuroscience",
+    "url": "https://arxiv.org/abs/2510.14601",
+    "publishedAt": "2026-12-25T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio analiza la relación entre la activación cerebral (valores beta) y el rendimiento en la memoria de trabajo utilizando el conjunto de datos Human Connectome Project (HCP). Los investigadores cuestionan la suposición de una relación lineal entre la activación y el desempeño, proponiendo en su lugar un cambio no lineal a lo largo del eje sensorimotor-asociación (S-A). Los resultados muestran que las regiones de mayor rango presentan una mayor concavidad (curva en forma de U invertida) en condiciones de rostros y partes del cuerpo. En contraste, la condición de herramientas mostró poca relación en regiones de alto orden, mientras que la condición de lugares presentó un patrón convexo con un punto de inflexión por encima del rendimiento promedio.",
+    "research_questions": [
+      "¿Existe una relación lineal entre la activación cerebral y el rendimiento en tareas de memoria de trabajo?",
+      "¿Cómo varía la forma de la relación entre activación y desempeño a lo largo del eje sensorimotor-asociación (S-A)?",
+      "¿Cómo difiere la respuesta cerebral según el tipo de estímulo (rostros, partes del cuerpo, herramientas o lugares)?"
+    ],
+    "claims_to_verify": [
+      "Las regiones de mayor rango en el eje S-A muestran una curva en forma de U invertida en tareas de rostros y partes del cuerpo.",
+      "La relación entre activación y desempeño es no lineal cuando se considera todo el rango de rendimiento.",
+      "En la condición de lugares, muchas regiones muestran un patrón convexo respecto al rendimiento.",
+      "En la condición de herramientas, la asociación con el ranking S-A es inexistente o muy limitada en regiones de alto orden."
+    ],
+    "limitations": [
+      "El estudio se basa exclusivamente en el conjunto de datos Human Connectome Project (HCP).",
+      "La descripción del punto de inflexión en la condición de lugares está incompleta en el extracto proporcionado.",
+      "Los resultados varían significativamente según el tipo de estímulo, lo que dificulta una generalización única."
+    ],
+    "suggested_angle": "Desafío al paradigma de la linealidad en la neurociencia cognitiva mediante la identificación de patrones no lineales según el tipo de estímulo y la jerarquía regional.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-27T12:56:46.459Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "Las regiones de mayor rango en el eje S-A muestran una curva en forma de U invertida en tareas de rostros y partes del cuerpo.",
+        "searchedAt": "2026-12-27T12:56:37.959Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1556137890",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1556137890",
+            "doi": "https://doi.org/10.35537/10915/4473",
+            "title": "Recursos forestales y el proceso de diferenciación social en tiempos prehispánicos en el Valle de Ambato, Catamarca",
+            "publicationDate": "2005-04-04",
+            "workType": "dissertation",
+            "authors": [
+              "María Bernarda Marconetto"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "Uno de los temas de debate actual planteado a partir de los últimos años en la Arqueología del NOA, es el origen e institucionalización de la desigualdad social. En este contexto, se enmarca esta investigación dentro del Programa de Arqueología del valle de Ambato (Catamarca), cuyo objetivo principal es reconstruir desde distintas perspectivas específicas, los procesos sociales, económicos, y simbólicos que condujeron a la formación de una sociedad centrada en la diversidad y heterogeneidad social, caracterizada tradicionalmente en la arqueología argentina por la llamada Cultura Aguada. En relación con este objetivo, nuestro proyecto en particular apuntó a sumar elementos de análisis sobre estos procesos de diferenciación social a partir de investigaciones sobre el manejo de recursos en el pasado. Nos centramos puntualmente en la problemática de la explotación de recursos forestales en esta región, en un espacio acotado de tiempo entre el 0 y el 1000 AD. Durante ese período sucedieron determinados cambios que -por primera vez en la historia del Noroeste Argentino- dieron origen a una compleja y desigual configuración del poder entre los grupos que habitaban la región. Las investiga",
+            "citedByCount": 44,
+            "url": "https://doi.org/10.35537/10915/4473",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7198893741",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7198893741",
+            "doi": null,
+            "title": "Tres imágenes que hechizan en el arte rupestre de tradición Olmeca, en las cuevas del Estado de Guerrero, México",
+            "publicationDate": "2023-01-01",
+            "workType": "book-chapter",
+            "authors": [
+              "Martha Cabrera Guerrero"
+            ],
+            "source": "RIO (Universidad Pablo de Olavide)",
+            "abstract": "Las manifestaciones rupestres hoy por hoy se constituyen como las más antiguas formas de expresión del ser humano, pues se las encuentra desde épocas muy tempranas de la prehistoria, ya sea en forma de petrograbados, pinturas rupestres, o geoglifos. Lo cierto es que desde la simple impresión de una mano, quizá la más noble y genuina expresión del ser humano, hasta los meandros, diseños complejos y laberintos, bisontes, rinocerontes, caballos, camélidos y felinos, ballenas y peces, o escenas de caza, de ceremonias y danzas en donde son los humanos los actores, la gráfica rupestre es sin lugar a dudas reflejo de diversas maneras de ver y aprehender el mundo, de interactuar con él, de transformarlo, al menos en un plano simbólico e ideológico. Es por esto que, como bien ha señalado Rocchietti (2011), la gráfica rupestre es un tipo de expresión de una intención codificada, pretérita y prácticamente ininteligible, y por ello, los enfoques interpretativos resultan muy versátiles, pero a la vez poseen un alto grado de ambigüedad e incertidumbre.Y en efecto, sin lugar a dudas, la gráfica rupestre es un tópico que resulta sumamente atractivo para la investigación, pero también muy complicad",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7198893741",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7225536823",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7225536823",
+            "doi": null,
+            "title": "Reconocimiento de movimiento y semántica en una secuencia de imágenes",
+            "publicationDate": "2021-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "David Fernando Quinteros Pillajo"
+            ],
+            "source": "Repositorio Digital de la Universidad Central del Ecuador",
+            "abstract": "El reconocimiento de movimiento es uno de los campos más estudiados en el área de Visión por Computador, ya que puede ser aplicado en distintas actividades de la vida cotidiana, como por ejemplo videovigilancia, detección de acciones en deporte, entre otros. En este proyecto de titulación realizamos una investigación detallada del estado del arte referente a los métodos para la extracción de movimiento y semántica en una secuencia de imágenes, partiendo desde las bases es decir definiendo Inteligencia Artificial, Redes Neuronales, Aprendizaje Profundo, para después revisar los distintos métodos y algoritmos propuesto en los últimos años, desde el uso de flujo óptico, descriptores de movimientos, entre otros más que se describen a lo largo del documento, así mismo se da una completa revisión a los distintos datasets para el reconocimiento de movimiento, para finalmente poner a prueba una red basada en estos principios, que cumpla de manera eficiente el reconcomiendo de movimiento y semántica, realizando el respectivo entrenamiento, y experimentos para determinar la precisión de la red.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7225536823",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1443022986",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1443022986",
+            "doi": null,
+            "title": "Desarrollo de una aplicación para detección de líneas de carretera en el sistema operativo Android",
+            "publicationDate": "2015-07-31",
+            "workType": "dissertation",
+            "authors": [
+              "Julio Oswaldo Pucha Ortiz"
+            ],
+            "source": "Repositorio Digital (Escuela Politécnica Nacional)",
+            "abstract": "En este trabajo se explica el desarrollo de una aplicación para la detección de líneas de carretera, para ser utilizado en un dispositivo móvil con SO Android y con cámara posterior. La implementación de esta solución permite al conductor instalar el equipo inteligente en el parabrisas al interior del vehículo para de esta forma ser asistido y permanecer en su carril. La aplicación desarrollada en este proyecto, prácticamente es un sistema compuesto por varios subsistemas pertenecientes a la captura de la imagen, preparación de la imagen, aplicación de un filtro a la imagen, análisis de la imagen usando la Transformada de Hough, algoritmo de detección de líneas del carril, alertas visibles y alertas audibles. Conviene aclarar que las alertas visuales se presentan por medio de un dibujo estimado de las líneas del carril y la estimación porcentual de la distancia desde el vehículo hasta los extremos. Estas alertas permiten determinar la calidad y aceptación de la aplicación, es por eso que durante las pruebas en el campo o en ambiente real, se ha puesto atención en estos avisos. Las alertas audibles aparecen sobre la base de las alertas visuales.",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W1443022986",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4224245020",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4224245020",
+            "doi": "https://doi.org/10.24275/uami.8c97kq59w",
+            "title": "En busca del tiempo liberado: experiencias de autonomía y desigualdad de tiempo en jefas de hogar de la Ciudad de México",
+            "publicationDate": "2018-11-01",
+            "workType": "dissertation",
+            "authors": [
+              "Yazmín Soraya Pérez Haro"
+            ],
+            "source": null,
+            "abstract": "Ortega y Gasset, 2007), sino indagar en los procesos que generan desigualdades de tiempo, la experiencia vivida y las estrategias que las mujeres despliegan",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.24275/uami.8c97kq59w",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.36097/rsan.v0i31.601.s244",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36097/rsan.v0i31.601.s244",
+            "title": "Experiencia docente basada en el aula invertida: Una nueva forma de aprendizaje del estudiante actual",
+            "publicationDate": "2019-08-28",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.36097/rsan.v0i31.601.s244",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.3726/978-3-653-01607-9/2",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3726/978-3-653-01607-9/2",
+            "title": "Introducción",
+            "publicationDate": "2016-07-11",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Variación léxica en los nombres de las partes del cuerpo",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3726/978-3-653-01607-9/2",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.3726/978-3-653-01607-9/5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3726/978-3-653-01607-9/5",
+            "title": "Conclusión",
+            "publicationDate": "2016-07-11",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Variación léxica en los nombres de las partes del cuerpo",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3726/978-3-653-01607-9/5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.3726/978-3-653-01607-9/1",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3726/978-3-653-01607-9/1",
+            "title": "Índice",
+            "publicationDate": "2016-07-11",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Variación léxica en los nombres de las partes del cuerpo",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3726/978-3-653-01607-9/1",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.3726/978-3-653-01607-9/6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3726/978-3-653-01607-9/6",
+            "title": "Bibliografía",
+            "publicationDate": "2016-07-11",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Variación léxica en los nombres de las partes del cuerpo",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3726/978-3-653-01607-9/6",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La relación entre activación y desempeño es no lineal cuando se considera todo el rango de rendimiento.",
+        "searchedAt": "2026-12-27T12:56:40.780Z",
+        "resultCount": 15,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 5
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7225543872",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7225543872",
+            "doi": null,
+            "title": "Relación entre la ansiedad y rendimiento deportivo: revisión sistemática",
+            "publicationDate": "2023-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Dankya Maytee Andrade Moromenacho"
+            ],
+            "source": "Repositorio Digital de la Universidad Central del Ecuador",
+            "abstract": "La ansiedad y su relación con el rendimiento deportivo es un tema controversial dentro de la psicología del deporte, ya que es una de las sensaciones más frecuentes del ser humano, especialmente en deportistas, es por ello que se tiene la idea de que la ansiedad influye de alguna manera en el rendimiento deportivo, normalmente de forma negativa. En el presente artículo se realiza una investigación sistemática utilizando el método prisma, con la contribución de cuatro bases de datos: Dialnet, Scielo, google académico y Redalyc, La búsqueda incluye artículos publicados desde 2000 hasta 2021, teniendo como resultado 18 artículos, de los cuales se tomaron 8 investigaciones únicamente las más relevantes para realizar la revisión, con el objetivo de conocer la relación que tiene la ansiedad y el rendimiento deportivo, las teorías que relacionan dichas variables y cómo influye la ansiedad en el rendimiento deportivo a través de investigaciones empíricas. Teniendo como resultado que efectivamente, si existe una relación entre estas dos variables, aunque depende mucho del tipo de ansiedad que se presente, en este caso, la ansiedad precompetitiva no se observa reflejada en el rendimiento a p",
+            "citedByCount": 3,
+            "url": "https://openalex.org/W7225543872",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7132143984",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7132143984",
+            "doi": null,
+            "title": "Relación entre la nomofobia y el rendimiento académico: una revisión sistemática",
+            "publicationDate": "2025-07-01",
+            "workType": "dissertation",
+            "authors": [
+              "Sara Girardi"
+            ],
+            "source": "TITULA",
+            "abstract": "Introducción: El uso del móvil es cada vez más difundido por las ventajas que conlleva. Sin embargo, comporta riesgos como el desarrollo de la nomofobia: miedo irracional a estar sin el móvil o sin alguna función de este. Esta investigación pretende aportar una visión global de la nomofobia y de las variables relacionadas. Se busca la reflexión y el cambio de hábitos tecnológicos, para ofrecer una mejor educación y contribuir en la prevención de la nomofobia. Metodología: El objetivo general es demostrar que la nomofobia afecta al rendimiento académico. Para ello, se lleva a cabo un metaanálisis de los artículos más relevantes. Se define la pregunta de investigación, se lleva a cabo una búsqueda en las bases de datos (Scopus, Dialnet, PuntoQ y Web of Science) teniendo en cuenta los criterios de inclusión y exclusión. Luego, se realiza una revisión y selección de estudios, y se extraen datos mediante un proceso de síntesis, para finalmente realizar un análisis crítico y reportar los resultados. Se emplea el diagrama de flujo publicado por el grupo PRISMA, indicando el proceso de selección de artículos. Resultados: El 90% de los estudios indican que la nomofobia repercute negativamen",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7132143984",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4417279124",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4417279124",
+            "doi": "https://doi.org/10.33776/euhu/amc.v51i189.9157",
+            "title": "Relación entre la capacidad de la memoria de trabajo y el rendimiento en tareas de aprendizaje escolar",
+            "publicationDate": "2025-12-11",
+            "workType": "article",
+            "authors": [
+              "Rocío Cáceres Gómez"
+            ],
+            "source": "Análisis y Modificación de Conducta",
+            "abstract": "El presente artículo analiza la relación entre la capacidad de la memoria de trabajo y el rendimiento en tareas de aprendizaje escolar. Mediante una revisión sistemática de estudios publicados entre 2019 y 2025, se identifican las principales teorías y modelos que explican la memoria de trabajo, destacando su papel crucial en el aprendizaje académico. El estudio examina cómo las diferencias individuales en la capacidad de la memoria de trabajo influyen en el desempeño escolar, diferenciando entre estudiantes con desarrollo normativo y aquellos con Trastorno por Déficit de Atención e Hiperactividad (TDAH). Además, se presentan estrategias pedagógicas basadas en evidencias para fortalecer esta capacidad cognitiva y mejorar el rendimiento académico.",
+            "citedByCount": 9,
+            "url": "https://doi.org/10.33776/euhu/amc.v51i189.9157",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1596769975",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1596769975",
+            "doi": null,
+            "title": "La Correlación entre Rendimiento Académico y Motivación de Logro: Elementos para la Discusión y Reflexión",
+            "publicationDate": "2008-01-01",
+            "workType": "article",
+            "authors": [
+              "Mercedes Colmenares",
+              "Flor Delgado"
+            ],
+            "source": "REDHECS: Revista electrónica de Humanidades, Educación y Comunicación Social",
+            "abstract": "Este artículo tiene como propósito presentar para la discusión y reflexión parte de los resultados de una investigación mayor ya culminada, referida a la propuesta de un programa institucional para la superación del bajo rendimiento académico de los estudiantes de Educación Superior, con base en el fomento de la motivación de logro. El trabajo en cuestión se fundamenta teóricamente en el análisis de los postulados de autores e investigadores seleccionados que tratan el tema y la determinación en la práctica de una correlación positiva entre ambas variables. La investigación se ubica en el marco del paradigma positivista y analítico de las ciencias sociales, con el método hipotético deductivo bajo la modalidad de investigación no experimental, descriptiva y correlacional.",
+            "citedByCount": 73,
+            "url": "https://openalex.org/W1596769975",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7223383253",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7223383253",
+            "doi": "https://doi.org/10.21703/rexe.v25i.3669",
+            "title": "El rol mediador de las dimensiones del engagement entre el rendimiento previo y el desempeño universitario actual",
+            "publicationDate": "2026-10-22",
+            "workType": "article",
+            "authors": [
+              "Jorge Ignacio Maluenda Albornoz",
+              "Felipe Andrés Moraga-Villablanca"
+            ],
+            "source": "Revista de Estudios y Experiencias en Educación",
+            "abstract": "El engagement es un factor académico predominante por su importancia en conducir hacia resultados de alta calidad. A pesar de lo anterior, la investigación realizada no esclarece las relaciones respecto del rendimiento previo y durante los estudios universitarios. Por ello, el objetivo del presente estudio fue evaluar las relaciones entre distintas medidas de desempeño previo y presente, utilizadas en el contexto universitario chileno, y el engagement académico en universitarios. Se realizó un estudio correlacional en un corte transversal de tiempo en una muestra de 707 estudiantes de primer año de una universidad chilena. Se midió el nivel de engagement de los estudiantes y se recogió información sobre el desempeño previo de los estudiantes y los resultados académicos que están obteniendo en la actualidad. A partir de estos datos, se realizó un análisis descriptivo de las variables, luego un análisis de correlaciones y finalmente, un análisis de regresión lineal múltiple. Los resultados mostraron la existencia de relaciones entre algunas de las variables de rendimiento académico previo y las diversas dimensiones del engagement. También, se observaron relaciones entre el engagement",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.21703/rexe.v25i.3669",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv2rcnqbn.5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv2rcnqbn.5",
+            "title": "“En el Centro se encuentra de todo”.",
+            "publicationDate": "2013-11-15",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El Centro de Bogotá: un lugar donde se encuentra de todo",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv2rcnqbn.5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.23913/ride.v12i23.1094",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.23913/ride.v12i23.1094",
+            "title": "Relación entre el desempeño del docente de matemáticas y el rendimiento académico: caso de estudio de un colegio militarizado",
+            "publicationDate": "2021-11-30",
+            "workType": "journal-article",
+            "authors": [
+              "David Fernando Lozano Treviño",
+              "Lauro Maldonado Maldonado"
+            ],
+            "source": "RIDE Revista Iberoamericana para la Investigación y el Desarrollo Educativo",
+            "abstract": "El objetivo de la presente investigación fue señalar la asociación que existe entre el constructo “Desempeño docente de matemáticas” y la variable “Rendimiento académico en matemáticas” con el factor “Aspectos positivos del estudiante”, caracterizado por la perseverancia, la resiliencia y el reconocimiento de la disciplina, en el Colegio de Bachilleres Militarizado General Mariano Escobedo del Estado de Nuevo León. El estudio fue transversal, no experimental, descriptivo y correlacional, con una prueba estandarizada aplicada de manera censal a 484 alumnos de cuarto, quinto y sexto semestre de los planteles Apodaca, San Bernabé y San Nicolás. Se corrió una técnica de regresión lineal múltiple entre el constructo y la variable exógenos y el factor latente. Se propuso un modelo teórico que refleja las variables comprendidas en los factores y un modelo empírico que muestra la relación entre estos. Los resultados arrojaron que existe asociación del trabajo que los profesores de matemáticas llevan a cabo en el aula y las calificaciones de los alumnos en esta materia con ciertas características personales de los bachilleres como la perseverancia, la resiliencia y el reconocimiento de la d",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.23913/ride.v12i23.1094",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.59590/upsjb/fcyca.contab/tesis/3966",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.59590/upsjb/fcyca.contab/tesis/3966",
+            "title": "Relación entre la selección de personal y el desempeño laboral en la empresa El Pescador S.R.L., distrito de Lurín, Lima 2021",
+            "publicationDate": "2023-08-23",
+            "workType": "dissertation",
+            "authors": [
+              "Herminia Ynes Julca Cahuana"
+            ],
+            "source": null,
+            "abstract": "La presente investigación “Relación entre la selección de personal y el desempeño laboral en la empresa El Pescador S.R.L., Distrito de Lurín, Lima 2021”, tuvo como objetivo principal determinar la relación que existe entre selección de personal y desempeño laboral dentro de la empresa tomada como objeto de estudio. La investigación está basada en un enfoque cuantitativo, de nivel correlacional, de diseño no experimental de corte transversal, la población de estudio ésta compuesto por 14 trabajadores del área de recursos humanos, y la muestra ésta compuesta por 5 mujeres y 9 hombres. Para la recolección de datos se ha desarrollado el cuestionario y se le ha entregado a cada uno de los trabajadores cuidando su identidad en anonimato. En la prueba de hipótesis se utilizó el coeficiente de correlación Rho de Spearman alcanzando un resultado de 0,645 y una significancia bilateral de 0,013, con dichos resultados se confirma que existe relación positiva entre la selección de personal y el desempeño laboral en la organización. Se concluyó que existe una relación directa entre las variables de estudio, por lo que si a los procesos de selección de personal de la compañía se incorporan los p",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.59590/upsjb/fcyca.contab/tesis/3966",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.48158/seed2026.p-255",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.48158/seed2026.p-255",
+            "title": "No todo LST es un adenoma: cuando el estómago se esconde en el recto.",
+            "publicationDate": "2026-07-07",
+            "workType": "proceedings-article",
+            "authors": [
+              "Carlos Rodríguez",
+              "Paula Rodríguez",
+              "Andrea Pérez",
+              "Maialen Goirigolzarri",
+              "Ángel José Calderón",
+              "Ainara Merino",
+              "Fidencio Bao"
+            ],
+            "source": "48 Congreso Nacional de la Sociedad Española de Endoscopia Digestiva Abstracts Publication",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.48158/seed2026.p-255",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.21028/caa.2018.05.12",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.21028/caa.2018.05.12",
+            "title": "Cuando y como se creó la corteza continental: Cuando el presente no es la clave del pasado",
+            "publicationDate": "2018-05-12",
+            "workType": "report",
+            "authors": [
+              "Cristina Aguera-Angel"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.21028/caa.2018.05.12",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:40613407",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31083/rn38514",
+            "title": "Comunicaciones LX Reunión Anual SENFC Barcelona, 2 a 4 de octubre de 2024.",
+            "publicationDate": "2025-06-01",
+            "workType": null,
+            "authors": [],
+            "source": "Revista de neurologia",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31083/rn38514",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:38648647",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24875/acm.m24000095",
+            "title": "Clinical practice guidelines for diagnostic and treatment of the chronic heart failure.",
+            "publicationDate": "2024-01-01",
+            "workType": null,
+            "authors": [
+              "Pavía-López AA",
+              "Magaña-Serrano JA",
+              "Cigarroa-López JA",
+              "Chávez-Mendoza A",
+              "Mayorga-Butrón JL",
+              "Araiza-Garaygordobil D",
+              "Ivey-Miranda JB",
+              "Méndez-Machado GF"
+            ],
+            "source": "Archivos de cardiologia de Mexico",
+            "abstract": "Chronic heart failure continues to be one of the main causes of impairment in the functioning and quality of life of people who suffer from it, as well as one of the main causes of mortality in our country and around the world. Mexico has a high prevalence of risk factors for developing heart failure, such as high blood pressure, diabetes, and obesity, which makes it essential to have an evidence-based document that provides recommendations to health professionals involved in the diagnosis and treatment of these patients. This document establishes the clinical practice guide (CPG) prepared at the initiative of the Mexican Society of Cardiology (SMC) in collaboration with the Iberic American Agency for the Development and Evaluation of Health Technologies, with the purpose of establishing recommendations based on the best available evidence and agreed upon by an interdisciplinary group of experts. This document complies with international quality standards, such as those described by the US Institute of Medicine (IOM), the National Institute of Clinical Excellence (NICE), the Intercollegiate Network for Scottish Guideline Development (SIGN) and the Guidelines International Network (",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.24875/acm.m24000095",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC7538131",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "Declaración consenso de la Asociación Colombiana de Medicina Crítica y Cuidados Intensivos (AMCI) para atención y manejo del paciente pediátrico con sospecha o confirmación de infección severa por SARS-CoV-2 Consensus statement of the Colombian Association of Critical Medicine and Intensive Care (AMCI) for the care and management of the paediatric ",
+            "publicationDate": "2020-10-06",
+            "workType": null,
+            "authors": [
+              "Torres Viñas V",
+              "Fernández Sarmiento J",
+              "Mulett Hoyos H",
+              "Acevedo Sedano L",
+              "Vásquez Hoyos P",
+              "Sarmiento M",
+              "Pardo R",
+              "Fernández Laverde M"
+            ],
+            "source": "Acta Colombiana de Cuidado Intensivo",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC7538131",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:33410315",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3324/haematol.2020.s3",
+            "title": "LXII Congreso Nacional de la SEHH, XXXVI Congreso Nacional de la SETH Virtual, 26-30 de octubre, 2020.",
+            "publicationDate": "2020-10-23",
+            "workType": null,
+            "authors": [
+              "The Authors"
+            ],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3324/haematol.2020.s3",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC6187869",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LX Congreso Nacional de la Sociedad Española de Hematología y Hemoterapia Granada, España, 11-13 de octubre, 2018",
+            "publicationDate": "2018-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC6187869",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      },
+      {
+        "claim": "En la condición de lugares, muchas regiones muestran un patrón convexo respecto al rendimiento.",
+        "searchedAt": "2026-12-27T12:56:43.901Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W195832289",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W195832289",
+            "doi": null,
+            "title": "Sistema de reconocimiento de personas mediante su patrón de Iris Basado en la Transformada Wavelet",
+            "publicationDate": "2006-05-26",
+            "workType": "dissertation",
+            "authors": [
+              "Rafael Coomonte Belmonte"
+            ],
+            "source": "Archivo Digital UPM (Universidad Politécnica de Madrid)",
+            "abstract": "En el presente proyecto se exponen los fundamentos de la biometría, una de las más novedosas tecnologías, desarrolladas con el objetivo de mejorar la seguridad a nivel general de diversos aspectos presentes en la sociedad actual. En particular, se centra en la técnica de reconocimiento biométrico de iris, quizás la que mayor proyección de futuro tiene, dentro de las numerosas existentes dentro de la biometría (huella, geometría de la mano, retina, cara,…), y que presenta unas prestaciones muy propicias para formar parte de un sistema de seguridad altamente fiable. Uno de los fundamentos en los que se basa el diseño de este sistema, es el uso de la transformada wavelet, que permite el análisis de las señales unidimensionales, obtenidas a partir de las imágenes del iris, y que precisan de una explicación exhaustiva para conocer sus fundamentos. A lo largo de la memoria aquí expuesta, se proponen diversos aspectos relacionados con este sistema, que permiten conocer, la base sobre la que se fundamentan así como, desarrollar aspectos relacionados directamente con el mismo, y dar una visión del estado del arte de esta tecnología",
+            "citedByCount": 7,
+            "url": "https://openalex.org/W195832289",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7135340506",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7135340506",
+            "doi": null,
+            "title": "Dolor inguinal en deportistas de alto rendimiento: revisión bibliográfica",
+            "publicationDate": "2024-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Andy Vactory Myers"
+            ],
+            "source": "Investigative News in Education (Universidad de Costa Rica)",
+            "abstract": "El objetivo de esta revisión es examinar de manera exhaustiva el dolor inguinal en deportistas de alto rendimiento desde un punto de vista ortopédico, en busca de una mejor comprensión de sus causas, diagnósticos diferenciales y estrategias efectivas de prevención. El dolor inguinal representa una afección multifactorial, puede tener un impacto significativo en la carrera atlética y la calidad de vida de los deportistas. Las lesiones en la cadera y la ingle son comunes en muchos deportes. Comprender los factores que diferencian a los atletas con dolor de cadera/ingle de aquellos que no tienen estas lesiones puede facilitar el manejo y la prevención.A través de unarevisión detallada de la anatomía y biomecánica de la región inguinal, se proporciona una base sólida para comprender las diversas etiologías de esta afección. El diagnóstico y la evaluación precisos se examinan en profundidad, empleando tanto evaluaciones clínicas como avanzadas técnicas de imagen. Esta revisión también aborda estrategias de tratamiento y rehabilitación específicamente adaptadas a deportistas élite, destacando la necesidad de enfoques individualizados. Se exploran las distintas etapas del proceso de recup",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7135340506",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3018852533",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3018852533",
+            "doi": "https://doi.org/10.35537/10915/93779",
+            "title": "Matemática en Arquitectura: Parte 1. Un aporte para la formación en Matemática de los estudiantes de la carrera de Arquitectura",
+            "publicationDate": "2020-01-01",
+            "workType": "book",
+            "authors": [
+              "Arrarás, Stella Maris",
+              "Julio Marañón Di Leo",
+              "Cappello, Viviana Beatriz"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "El libro propone una matemática contextualizada al perfil profesional de los estudiantes de Arquitectura y acompaña su trayectoria educativa con un material acorde a sus particularidades. La matemática y el lenguaje son áreas fundamentales en el desarrollo de los alumnos, que en forma especial ayudan a “aprender a aprender” y a aprender a pensar. Además, les aportan competencias básicas e indispensables para incorporarse al mercado laboral.",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.35537/10915/93779",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1515276613",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1515276613",
+            "doi": "https://doi.org/10.4995/thesis/10251/8363",
+            "title": "La Pintura de paisaje en la serie Al-boeira",
+            "publicationDate": "2010-05-19",
+            "workType": "dissertation",
+            "authors": [
+              "JOSÉ FRANCISCO PÉREZ SANLEÓN"
+            ],
+            "source": "RiuNet (Universitat Politècnica de València)",
+            "abstract": "La presente tesis surgió de la necesidad de analizar y teorizar un grupo de pinturas y dibujos realizados en los años 2005-06, pertenecientes a la serie denominada Al-boeira (Albufera en árabe). El Paisaje del lago es la geografía referencial en la que situamos el cuerpo fundamental de esta investigación, y sobre el que intentamos extraer cuestiones que nos parezcan relevantes para concretar nuestra tesis. En este estudio se han analizado principalmente el componente temático y su tratamiento representativo, la composición y los desarrollos estructurales, el empleo del color, y la línea y la forma como factores definidores de imágenes. Uno de los alicientes ligados a este trabajo ha sido volver a estudiar la historia del paisaje, y su evolución en el tiempo, así como algunos componentes de su vertiente cultural, social, filosófica y estética, algo que hemos hecho desde la experiencia que supuso el trabajo de creación inherente a la realización de Al-boeira. Escribir de todo ello ha supuesto un ejercicio de reflexión para clarificar en la medida de lo posible la parte de nuestro pensamiento que tiene que ver con aquello que aquí se dice, permitiéndonos entender mejor lo que otros ha",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.4995/thesis/10251/8363",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2902357949",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2902357949",
+            "doi": null,
+            "title": "Influencia de los patrones de laboreo sobre la respuesta erosiva durante episodios extremos de erosión en paisajes agrícolas de secano mediterráneo",
+            "publicationDate": "2017-05-19",
+            "workType": "dissertation",
+            "authors": [
+              "Fernando Ivón Cermeño Martín"
+            ],
+            "source": "Library Open Repository (Universidad Complutense Madrid)",
+            "abstract": "El suelo es un recurso natural no renovable a escala temporal humana y el soporte básico imprescindible para la existencia de ecosistemas terrestres. Son particularmente sensibles ante la degradación del suelo los ecosistemas agrícolas dado que su productividad depende, en última instancia, de las cualidades y estado de conservación del suelo. En la región mediterránea se da una combinación de características físicas y ambientales que potencia los procesos de erosión y la degradación del suelo. En este contexto, la erosión hídrica constituye uno de los principales procesos de degradación. Los resultados de este trabajo han revelado que cerca del 70% de las tasas anuales medias de pérdida de suelo corresponden a la erosión hídrica ligada al desarrollo de regueros y/o cárcavas que tiene lugar durante episodios erosivos que pueden ser clasificados como extremos. Por ello, estos episodios deben ser considerados claves a la hora de evaluar la eficacia de las distintas alternativas de prácticas agronómicas y planes de conservación del suelo, especialmente todas aquellas incluidas en la legislación derivada de la Política Agraria Común europea (PAC). El objetivo final de esta Tesis, titul",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2902357949",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "crossref:10.15332/tg.mae.2017.00372",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15332/tg.mae.2017.00372",
+            "title": "Efectos de un programa de actividad física polimotor sobre la condición física, el consumo máximo de oxígeno y la atención en relación al rendimiento académico en adolescentes escolares de Bogotá.",
+            "publicationDate": "2017",
+            "workType": "monograph",
+            "authors": [
+              "Ángela Bibiana Pardo Alfonso"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.15332/tg.mae.2017.00372",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.11144/javeriana.10554.45205",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.11144/javeriana.10554.45205",
+            "title": "Diferencias en la percepción de la calidad de vida en el trabajo que tiene un grupo de personas en condición de discapacidad física, con respecto a un grupo de personas sin discapacidad que laboran en diversas empresas de la ciudad de Bogotá",
+            "publicationDate": "2022-07-26",
+            "workType": "dissertation",
+            "authors": [
+              "Ramiro Alfredo Lascarro Gomez"
+            ],
+            "source": null,
+            "abstract": "Se realizó un estudio descriptivo de corte transversal bajo el enfoque cuantitativo para conocer la Calidad de Vida laboral de los empleados en condición de discapacidad física con respecto a un grupo de personas sin discapacidad contratadas de manera directa en diversas empresas de la ciudad de Bogotá. Se utilizó el instrumento CVT-GOHISALO que cuenta con los niveles de confiabilidad y consistencia para el cumplimiento del objetivo. La población estuvo conformada por 50 trabajadores: 25 que se encontraban en condición de discapacidad física y 25 sin condición de discapacidad que laboran ocupando cargos similares en empresas de diversos sectores económicos. El perfil global del riesgo para CVT obtenido para ambos grupos de estudio nos indica que la percepción de CVT es similar en seis dimensiones. A pesar de esto, en la dimensión Soporte Institucional para el Trabajo, uno de los ítems que la conforman (P.44) establece una diferencia estadísticamente significativa en el promedio obtenido en ambos grupos, por lo tanto las condiciones que se brindan en el lugar de trabajo y que son dadas por los superiores al igual que la percepción del trato recibido, son un elemento diferenciador en",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.11144/javeriana.10554.45205",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.5juhudys5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.5juhudys5",
+            "title": "La pérdida auditiva, una condición común presente en muchas enfermedades raras",
+            "publicationDate": "2026-04-16",
+            "workType": "posted-content",
+            "authors": [
+              "Silvia Cuesta"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.5juhudys5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4000/criticon.16616",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4000/criticon.16616",
+            "title": "Por caminos de bandoleros: algunas consideraciones al respecto",
+            "publicationDate": "2020",
+            "workType": "journal-article",
+            "authors": [
+              "Francisco Sáez Raposo"
+            ],
+            "source": "Criticón",
+            "abstract": "Partant d’une perspective historique, sociologique et culturelle, ce travail propose une réflexion sur l’incorporation du personnage historique du bandit de grand chemin dans la littérature espagnole et plus particulièrement dans le théâtre du Siècle d’or. Sont analysés ses traits distinctifs comme, par exemple, la vision positive qu’il produisit auprès du public, et de quelle façon les chemins qu’il parcourt constamment finirent par se transformer en une sorte d’épitomé de son idiosyncrasie. À l’appui des arguments présentés sont mobilisés des exemples tirés de El cordobés valeroso Pedro Carbonero, une comedia de Lope de Vega représentative de cette thématique.",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.4000/criticon.16616",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvpv504m.5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvpv504m.5",
+            "title": "Introducción:",
+            "publicationDate": "2014-03-27",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Territorios de diferencia: Lugar, movimientos, vida, redes",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctvpv504m.5",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "9dcdfda1981da978047f",
+    "slug": "analisis-de-la-relacion-no-lineal-entre-la-activacion-cerebral-y-el-rend",
+    "title": "Análisis de la relación no lineal entre la activación cerebral y el rendimiento cognitivo",
+    "excerpt": "Un estudio basado en el Human Connectome Project cuestiona la linealidad tradicional en la neurociencia cognitiva al identificar patrones de respuesta variables según el tipo de estímulo.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-28T11:07:37.120Z",
+    "tags": [
+      "tecnologia",
+      "biotecnologia",
+      "ciencia",
+      "humanidad"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Desafío al paradigma de linealidad",
+        "paragraphs": [
+          "La literatura convencional en neurociencia cognitiva suele asumir que existe una relación lineal entre el nivel de activación cerebral y el rendimiento en una tarea específica. No obstante, este estudio señala que existen hallazgos contradictorios en investigaciones previas que sugieren la necesidad de reconsiderar este modelo. Los autores plantean la hipótesis de que, al considerar un rango completo de desempeño, la relación entre la activación y la ejecución podría ser de naturaleza no lineal, dependiendo de la organización funcional de las regiones cerebrales involucradas."
+        ]
+      },
+      {
+        "heading": "Variaciones según el eje sensorimotor-asociación",
+        "paragraphs": [
+          "Al analizar las condiciones de rostros y partes del cuerpo, los resultados indican un cambio gradual a lo largo del eje sensorimotor-asociación (S-A). Se observó que las regiones de mayor rango presentan una mayor concavidad, manifestada como una curva en forma de U invertida, en comparación con las regiones de menor rango. Este comportamiento sugiere que la respuesta neuronal no es uniforme y que la jerarquía de las regiones cerebrales influye en la forma en que la activación se vincula con la capacidad de memoria de trabajo durante estas tareas específicas."
+        ]
+      },
+      {
+        "heading": "Divergencias en estímulos de herramientas y lugares",
+        "paragraphs": [
+          "El estudio revela limitaciones en la aplicación del modelo S-A para ciertos estímulos. En la condición de herramientas, se identificó una ausencia de asociación con el rango S-A, ya que muy pocas regiones de alto orden mostraron una relación con el desempeño. Por el contrario, en la condición de lugares, se detectó un patrón convexo en múltiples regiones. Además, se observó que el punto de inflexión en esta condición se sitúa por encima del rendimiento promedio, lo que diferencia significativamente este tipo de procesamiento de las condiciones de rostros o cuerpos."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El trabajo demuestra que la relación entre activación cerebral y rendimiento es compleja y dependiente del tipo de estímulo, identificando patrones tanto de concavidad como de convexidad. Sin embargo, la ausencia de una relación consistente en la condición de herramientas y la variabilidad de los puntos de inflexión subrayan que no existe un modelo único aplicable a todas las tareas cognitivas."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nonlinear shift along the sensorimotor-association-axis in brain responses to task performance",
+        "url": "https://arxiv.org/abs/2510.14601"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

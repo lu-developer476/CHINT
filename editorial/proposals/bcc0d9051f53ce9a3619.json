@@ -1,0 +1,623 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "bcc0d9051f53ce9a3619",
+  "createdAt": "2026-12-28T11:06:32.421Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "openalex-field-https://openalex.org/fields/34",
+    "name": "OpenAlex — Veterinary",
+    "url": "https://doi.org/10.1016/j.ebiom.2026.106617",
+    "publishedAt": "2026-12-26T00:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio de meta-investigación retrospectiva utilizó procesamiento de lenguaje natural (NLP) para analizar más de 500,000 estudios de fármacos en neurociencia de PubMed, vinculándolos con datos clínicos y regulatorios. Los resultados revelan que solo el 6.6% de las entidades de fármacos identificadas en estudios animales entraron en desarrollo clínico, y apenas un 3.1% alcanzó la fase III/IV o aprobación regulatoria. A nivel de fármaco-enfermedad, la tasa de traducción fue del 1.8%. El análisis mediante regresión logística identificó que la diversidad de especies y el uso de cegamiento (blinding) se asociaron con mayores probabilidades de éxito en la traducción, mientras que el reporte de aleatorización, cegamiento y cálculos de tamaño de muestra sigue siendo limitado.",
+    "research_questions": [
+      "¿Cuál es la tasa de éxito de la traducción de fármacos desde estudios animales a fases clínicas avanzadas o aprobación regulatoria en neurociencia?",
+      "¿Qué características del diseño experimental en estudios preclínicos están asociadas con una mayor probabilidad de éxito en la traducción clínica?",
+      "¿Cómo puede el procesamiento de lenguaje natural (NLP) facilitar la evaluación a gran escala de la investigación traslacional?"
+    ],
+    "claims_to_verify": [
+      "Solo el 3.1% de las entidades de fármacos en estudios animales alcanzan la fase III/IV o la aprobación regulatoria.",
+      "El uso de múltiples especies y el reporte de cegamiento se asocian con mayores probabilidades de éxito en la traducción.",
+      "Existe una baja frecuencia en el reporte de aleatorización, cegamiento y cálculos de tamaño de muestra en los estudios analizados.",
+      "La mayoría de los estudios animales analizados se centraron predominantemente en machos."
+    ],
+    "limitations": [
+      "El estudio se limita exclusivamente a investigaciones relacionadas con la neurociencia.",
+      "Los resultados de la asociación entre características del estudio y éxito clínico no implican causalidad.",
+      "Las estimaciones de éxito varían dependiendo de si se restringe el análisis a entidades ontológicas vinculadas con éxito."
+    ],
+    "suggested_angle": "La baja tasa de éxito en la traducción de fármacos de neurociencia y el impacto de las prácticas de investigación (cegamiento y diversidad de especies) en el desarrollo clínico.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-28T00:50:09.535Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "Solo el 3.1% de las entidades de fármacos en estudios animales alcanzan la fase III/IV o la aprobación regulatoria.",
+        "searchedAt": "2026-12-28T00:49:53.056Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7132107558",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7132107558",
+            "doi": null,
+            "title": "Diseño inicial del sistema de gestión de seguridad y salud en el trabajo de acuerdo con la norma ISO 45001:2018 en la empresa INSTRUCONT S.A.S",
+            "publicationDate": "2019-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Camila Andrea Ruiz Suarez",
+              "Lina Gissela Basto Quiñones",
+              "Ernst Volkmar Silva López"
+            ],
+            "source": "Repositorio Digital Universidad ECCI",
+            "abstract": ".Titulo 2. Problema de investigación 2.1 Descripción del problema 2.1.1 Información general de la empresa 2.2 Formulación del problema 2.3 Sistematización 3. Objetivos 3.1 Objetivo general 3.2 Objetivos específicos 4. Justificación y delimitación 4.1 Justificación 4.2 Delimitación 4.3 Limitaciones 5. Marco de referencia 5.1 Estado del arte 5.2 Marco teórico 5.3 Marco legal 6. Marco metodológico de la investigación 6.1 Recolección de la información 6.2 Análisis de la información 7. Resultados o propuestas de solución 8. Conclusiones y recomendaciones 8.1 Conclusiones 8.2 Recomendaciones 9. Bibliografía 10. Anexos .",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7132107558",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7114823094",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7114823094",
+            "doi": null,
+            "title": "Doble-Ciego controlado contra placebo sobre la eficacia y la seguridad de la L-Glutamina añadida al tratamiento de inicio con escitalopram para el trastorno de ansiedad generalizada",
+            "publicationDate": "2025-12-09",
+            "workType": "dissertation",
+            "authors": [
+              "Pérez Jalomo, Grecia Alejandra"
+            ],
+            "source": "El Repositorio Academico Digital de la UANL (Universidad Autónoma de Nuevo León)",
+            "abstract": "Introducción: El trastorno de ansiedad generalizada (TAG) es un problema frecuente y discapacitante. A pesar de que existen tratamientos eficaces, una proporción importante de pacientes no logra una remisión completa, lo que impulsa la búsqueda de nuevas estrategias farmacológicas. La L-glutamina participa en el ciclo glutamato/GABAglutamina y estudios preclínicos sugieren posibles efectos ansiolíticos. Antecedentes: La evidencia clínica sobre L-glutamina es limitada. El estudio previo más robusto utilizó creatina como placebo, lo que dificultó identificar el efecto específico de la L-glutamina. Este ensayo fue diseñado para superar dicha limitación mediante el uso de un placebo sin actividad psicotrópica (inulina). Objetivo general: Evaluar la eficacia y seguridad de la L-glutamina como coadyuvante del escitalopram en adultos con TAG. Hipótesis: En pacientes con trastorno de ansiedad generalizada, la administración oral de L-glutamina como coadyuvante al tratamiento con escitalopram es eficaz y segura, produciendo una mejoría clínica superior a la obtenida con placebo añadido al mismo tratamiento",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7114823094",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2805616505",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2805616505",
+            "doi": null,
+            "title": "Valoración de la eficacia de Infliximab biosimilar (CT-P13, remsima®) frente al Infliiximab original (Remicade®) en pacientes con enfermedad inflamatoria intestinal.",
+            "publicationDate": "2018-05-16",
+            "workType": "dissertation",
+            "authors": [
+              "María Fernanda Guerra Veloz"
+            ],
+            "source": "Deposito de Investigacion Universidad de Sevilla (University of Seville)",
+            "abstract": "Introducción: las terapias biológicas, particularmente agentes anti-TNF alfa, han revolucionado el enfoque terapéutico de la Enfermedad Inflamatoria Intestinal (EII) en pacientes con enfermedad grave o refractaria. Sin embargo, con la expiración de algunas patentes, se ha llevado a cabo el desarrollo de biosimilares de estos fármacos, con el objetivo de proporcionar importantes ahorros de costes y una mayor accesibilidad al tratamiento. En 2013, la Agencia de Medicamentos Europea (EMA) aprobó el primer biosimilar del Infliximab (CT-P13) con las mismas indicaciones del medicamento de referencia, basados en los análisis obtenidos de dos estudios realizados en pacientes con enfermedades reumatológicas. Esta extrapolación de resultados, así como la sustitución del medicamento original por el biosimilar generaron preocupación y alarma entre los especialistas de digestivo, acerca de la eficacia y seguridad de esta terapia en la EII. Objetivos: comparar la eficacia global y la pérdida de eficacia de los pacientes con EII en remisión en tratamiento Infliximab original (Remicade®) frente a Infliximab biosimilar (CT-P13) durante 12 meses, así como los eventos adversos y los costes de los tra",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2805616505",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2926781251",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2926781251",
+            "doi": null,
+            "title": "Elaboración de un edulcorante natural realizado a base de stevia mediante la extracción de glucósidos de esteviol",
+            "publicationDate": "2017-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "María del Carmen García Onsurbe"
+            ],
+            "source": "Digital Repository (Polytechnic University of Cartagena)",
+            "abstract": "Se trata de resolver la ingeniería del proceso industrial de elaboración de un edulcorante natural a bese de stevia, donde se contemplarán todas las etapas y proceso de elaboración del producto, asi como la realización de estudios preliminares y la realización del proyecto correspondiente.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2926781251",
+            "primaryField": "Nursing"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7153402334",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7153402334",
+            "doi": null,
+            "title": "Revisión sistemática del potencial de bioproducción de PSILOCIBINA a partir de PSILOCYBE CUBENSIS y sus coadyuvantes bioquímicos en terapias antidepresivas",
+            "publicationDate": "2026-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Melanie Jire Chávez Guanoluisa",
+              "Ariana Vanessa Torres Cedeño"
+            ],
+            "source": "Universidad Politécnica Salesiana Repositorio Digital (Universidad Politécnica Salesiana)",
+            "abstract": "El presente estudio tuvo como objetivo evaluar la viabilidad de la bioproducción de psilocibina a partir de Psilocybe cubensis, analizando estrategias biotecnológicas, mecanismos biosintéticos, metabolitos coadyuvantes y aplicaciones terapéuticas en depresión. La metodología consistió en una revisión sistemática siguiendo las directrices PRISMA 2020. Se consultaron artículos publicados en PubMed, ScienceDirect, Wiley y Scopus restringiendo la evaluación al periodo de 2020 a 2026. Tras la eliminación de duplicados, se analizaron 30 estudios empleando herramientas como VOSViewer para análisis bibliométrico. Los resultados establecieron que la fermentación sumergida alcanza rendimientos de 1.2-2.4 g/L de psilocibina en ciclos de 14-21 días, las cuales son cifras superiores a las de otros metabolitos fúngicos que incluyen lovastatina y taxol. La ingeniería metabólica logró incrementos reportados en producción de hasta 4.7 veces a través de la sobreexpresión enzimática. Por su parte, el análisis bibliométrico identificó cuatro dominios principales, los cuales revelaron que, aunque el término \"biosíntesis\" fue una columna en la búsqueda de documentos, su aparición fue prácticamente nula ",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7153402334",
+            "primaryField": "Immunology and Microbiology"
+          },
+          {
+            "recordId": "crossref:10.32796/ice.2019.907.6785",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.32796/ice.2019.907.6785",
+            "title": "La mejora regulatoria en el ámbito de las entidades locales",
+            "publicationDate": "2019-03-21",
+            "workType": "journal-article",
+            "authors": [
+              "Cayetano Prieto Romero"
+            ],
+            "source": "ICE, Revista de Economía",
+            "abstract": "El presente trabajo tiene por objeto el análisis del nuevo ciclo normativo aplicable al ejercicio de la potestad normativa por las entidades locales, en el marco de lo dispuesto en el título VI de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. Así, las entidades locales ejercerán sus potestades normativas a través del procedimiento establecido, conforme a los principios de buena regulación cuya motivación se plasmará en la memoria del análisis del impacto normativo, pudiéndose evaluar posteriormente el cumplimiento de sus objetivos y la realización de las políticas públicas implicadas.",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.32796/ice.2019.907.6785",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.61521/cuadernosderecholocal.68.1074",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.61521/cuadernosderecholocal.68.1074",
+            "title": "La potestad normativa de las entidades locales y el procedimiento para la aprobación de ordenanzas",
+            "publicationDate": "2025-07-04",
+            "workType": "journal-article",
+            "authors": [
+              "Cayetano Prieto Romero"
+            ],
+            "source": "Cuadernos de Derecho Local",
+            "abstract": "La potestad normativa de las entidades locales es una herramienta esencial para la dirección política de sus intereses, si bien la regulación del procedimiento para la tramitación y aprobación de normas locales se encuentra dispersa en la legislación de régimen local y en la sectorial, lo que dificulta su conocimiento y cumplimiento. La incorrecta aplicación de esta regulación desperdigada ha motivado la anulación por los tribunales, entre otras, de las ordenanzas reguladoras de zonas de bajas emisiones, que afectan a miles de personas, en las ciudades de Madrid y Barcelona.",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.61521/cuadernosderecholocal.68.1074",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv10rrbn6.9",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv10rrbn6.9",
+            "title": "LA AUTORIZACIÓN ADMINISTRATIVA Y LA INSCRIPCIÓN EN EL REGISTRO DE ENTIDADES DE SEGUROS",
+            "publicationDate": "2016-01-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Las condiciones de acceso al mercado de las entidades aseguradoras",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.2307/j.ctv10rrbn6.9",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv2s0j5tn.9",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv2s0j5tn.9",
+            "title": "LAS ENFERMEDADES INCURABLES Y LA AUTONOMÍA DEL PACIENTE EN EL CINE.",
+            "publicationDate": "2022-05-31",
+            "workType": "book-chapter",
+            "authors": [
+              "Pablo Fernández de Casadevante Mayordomo"
+            ],
+            "source": "Arte y ciencias sociales: estudios multidisciplinares.",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv2s0j5tn.9",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/87646191-es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/87646191-es",
+            "title": "El ABC de la Mejora Regulatoria para las Entidades Federativas y los Municipios",
+            "publicationDate": "2016-03-21",
+            "workType": "monograph",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/87646191-es",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El uso de múltiples especies y el reporte de cegamiento se asocian con mayores probabilidades de éxito en la traducción.",
+        "searchedAt": "2026-12-28T00:49:56.706Z",
+        "resultCount": 6,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 1
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7154874951",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7154874951",
+            "doi": null,
+            "title": "Efecto de la alimentación hematófaga y otros comportamientos alimenticios en la eficacia biológica en Triatominos Reduviidae Triatominae. Una revisión sistemática",
+            "publicationDate": "2021-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Andrés Camilo Rodríguez Ladino"
+            ],
+            "source": "Ciencia Unisalle (Universidad de La Salle)",
+            "abstract": "Antecedentes La Enfermedad de Chagas es una enfermedad parasitaria causada por Trypanosoma cruzi y es transmitida principalmente por vectores de la subfamilia Triatominae, los cuales evolutivamente se han considerado hematófagos obligados. Sin embargo, otras conductas alimenticias han sido reportadas en estos vectores. Los comportamientos alimenticios alternos en triatominos podrían cambiar la manera en que se crían estos insectos en laboratorio y favorecer el estudio de la transmisión vectorial de esta enfermedad. Por lo tanto, el presente estudio tiene como objetivo, evaluar el efecto de la alimentación hematófaga y el impacto de otras conductas alimenticias en la eficacia biológica en triatominos. Métodos Se realizó una revisión sistemática de literatura para seleccionar los estudios que tenían información acerca de la alimentación hematófaga y otras conductas alimenticias. Inicialmente, se realizó la recopilación de información en bases de datos con una estrategia de búsqueda previamente establecida. La información de los estudios fue analizada y seleccionada de una manera exhaustiva teniendo en cuenta el ámbito evolutivo, fisiológico, de supervivencia y reproductivo. Finalment",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W7154874951",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "crossref:10.15581/10171/63222",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15581/10171/63222",
+            "title": "Estudio de las variables que se asocian con el éxito y con el fracaso matrimonial en la Zona Metropolitana de Guadalajara (ZMG) en el Estado de Jalisco, México",
+            "publicationDate": "2022-03-15",
+            "workType": "dissertation",
+            "authors": [
+              "María Elena Anaya"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.15581/10171/63222",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5944/empiria.14.2007.1181",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5944/empiria.14.2007.1181",
+            "title": "Sobre el uso de la teoría de probabilidades en las estadísticas relacionadas con la sociedad (presentación José Mª Arribas ; traducción Julio A. del Pino y Beatriz Mañas Rámirez)",
+            "publicationDate": "2007-10-01",
+            "workType": "journal-article",
+            "authors": [
+              "Francis Y. Edgeworth"
+            ],
+            "source": "Empiria. Revista de metodología de ciencias sociales",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5944/empiria.14.2007.1181",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.51987/evidencia.v14i4.6047",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.51987/evidencia.v14i4.6047",
+            "title": "El uso de anticonceptivos con drospirenona se asocia con una mayor probabilidad de tromboembolismo en comparación con el uso de levonorgestrel",
+            "publicationDate": "2012-01-01",
+            "workType": "journal-article",
+            "authors": [
+              "Nadia Musarella"
+            ],
+            "source": "Evidencia, actualizacion en la práctica ambulatoria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.51987/evidencia.v14i4.6047",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.33620/fc.2173-9218.(2021).cgss.093",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.33620/fc.2173-9218.(2021).cgss.093",
+            "title": "Optimización en el uso de medicamentos en personas mayores con dificultad de acceso a la oficina de farmacia en zonas rurales aisladas de la isla de Tenerife",
+            "publicationDate": "2021-10-24",
+            "workType": "proceedings-article",
+            "authors": [],
+            "source": "III Congreso SEMERGEN-SEFAC: comunicaciones",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.33620/fc.2173-9218.(2021).cgss.093",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.51987/evidencia.v28i4.7180",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.51987/evidencia.v28i4.7180",
+            "title": "El uso de antipsicóticos en pacientes con demencia aumentaría el riesgo de múltiples eventos adversos",
+            "publicationDate": "2025-11-20",
+            "workType": "journal-article",
+            "authors": [
+              "Melina Muñoz"
+            ],
+            "source": "Evidencia actualizacion en la práctica ambulatoria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.51987/evidencia.v28i4.7180",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Existe una baja frecuencia en el reporte de aleatorización, cegamiento y cálculos de tamaño de muestra en los estudios analizados.",
+        "searchedAt": "2026-12-28T00:50:01.559Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7247487702",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7247487702",
+            "doi": null,
+            "title": "Impacto de los juegos de espacio reducido en el desarrollo técnico en futbolistas de etapa de formación: una revisión sistemática",
+            "publicationDate": null,
+            "workType": "dissertation",
+            "authors": [
+              "Santiago Alejandro Muñoz Mur"
+            ],
+            "source": "TITULA",
+            "abstract": "Los juegos de espacio reducido JER se han consolidado como una de las metodologías de entrenamiento más efectivas en el fútbol juvenil, gracias a su capacidad para integrar simultáneamente las exigencias técnicas, tácticas, físicas y cognitivas en contextos de juego representativos. A pesar de su uso generalizado en las academias de fútbol, los efectos específicos en el desarrollo técnico durante las etapas formativas siguen siendo heterogéneos en la literatura científica. Por lo tanto, el objetivo de esta revisión sistemática fue analizar la evidencia existente sobre el impacto de los JER en el rendimiento técnico de los jóvenes futbolistas e identificar las limitaciones de la tarea que potencian de forma más efectiva las acciones técnicas. Se realizó una revisión sistemática siguiendo las directrices PRISMA 2020. Se llevaron a cabo búsquedas electrónicas en Web of Science, Scopus, PubMed y Dialnet utilizando combinaciones booleanas relacionadas con fútbol, juegos reducidos, desarrollo técnico y jóvenes futbolistas. Tras la aplicación de los criterios de inclusión y exclusión basados en PICOS, se incluyeron 16 estudios publicados entre 2015 y 2025 en la síntesis cualitativa. La ca",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7247487702",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2390787034",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2390787034",
+            "doi": null,
+            "title": "Avances metodológicos en la evaluación de la calidad de la producción científica (investigaciones y tesis de pregrado y postgrado) en psicología desarrolladas en la región centro y noreste de México",
+            "publicationDate": "2016-02-08",
+            "workType": "dissertation",
+            "authors": [
+              "Ennio Héctor Carro Pérez"
+            ],
+            "source": "Deposito de Investigacion Universidad de Sevilla (University of Seville)",
+            "abstract": "El análisis de la producción científica constituye una actividad que permite dar cuenta de los procedimientos para la observación del objeto de estudio de un determinado campo disciplinar, de tal manera que puedan realizarse comparaciones entre los distintos mecanismos de apropiación del dato empírico y su empleo en el contraste de las hipótesis. La presente tesis tuvo como propósito dar cuenta del valor de la aproximación metaanalítica en el campo de las ciencias del comportamiento y en especial de la psicología, a través de la determinación de los rasgos teórico-metodológicos y de calidad de la producción científica en tres universidades del país, dos de ellas ubicadas en la región centro del país, en la Ciudad de México, y la tercera en el sur del estado de Tamaulipas, en el municipio de Tampico. Para ello se realizaron tres estudios empíricos, el primero de ellos consistió en una exploración de corte transversal de las características metodológicas de una muestra aleatoria de 210 artículos publicados entre el 2000 y 2014 en tres revistas científicas mexicanas con factor de impacto, indizadas en el Journal Citation Reports, se encontró que los estudios publicados de revisión y m",
+            "citedByCount": 3,
+            "url": "https://openalex.org/W2390787034",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2965865190",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2965865190",
+            "doi": "https://doi.org/10.48713/10336_19860",
+            "title": "Estilos de vida asociados a cáncer de seno en la premenopausia : un estudio de casos y controles en el Hospital Universitario Mayor de Méderi, Bogotá",
+            "publicationDate": "2019-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Silva Igua"
+            ],
+            "source": "Repositorio Institucional E-DocUR (Universidad Del Rosario)",
+            "abstract": "El cáncer de mama muestra aumento en las tasas de presentación a nivel global. En Colombia la incidencia para 2018 se encuentra en 44.1 por 100.000 mujeres (RAE) siendo el segundo cáncer con mayor número de casos nuevos para ese año en el país. (1) Son cada vez más las mujeres premenopáusicas que padecen esta patología, lo que genera gran impacto económico y social. (2) Con el fin de establecer las posibles asociaciones entre el estilo de vida y la enfermedad, se consideró el estudio de casos y controles por sus ventajas sobre otros diseños (3). Se conformo una población de estudio de 330 pacientes menores de 55 años premenopáusica con patología mamaria, atendidas entre los años 2013 y 2017, quienes bajo criterios de selección conformaron los dos grupos de comparación. Se realizó un análisis retrospectivo inicial de los registros clínicos, y luego la implementación de un instrumento vía telefónica. El análisis multivariado demuestra que las variables; mayor nivel educativo y consumo de alimentos integrales (trigo, arroz, maíz, avena, centeno y cebada, etc.) se asocian de manera inversa a la presencia de la enfermedad. (OR= 0.675 IC del 95%: 0.433,1.053 p=0.048 y OR= 0.579 IC del 95",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.48713/10336_19860",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7221041652",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7221041652",
+            "doi": "https://doi.org/10.5281/zenodo.23243714",
+            "title": "Persistencia de mionúcleos y recuperación del tamaño muscular después del desentrenamiento y el reentrenamiento en humanos. REVISIÓN",
+            "publicationDate": "2026-10-08",
+            "workType": "article",
+            "authors": [
+              "Juan Sixtos"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "Esta revisión crítica analiza la evidencia científica disponible sobre la persistencia de los mionúcleos y su posible participación en la memoria muscular humana durante el desentrenamiento y el reentrenamiento. Integra estudios longitudinales con biopsias musculares, examina los mecanismos celulares relacionados con la hipertrofia y evalúa las limitaciones metodológicas de la evidencia actual. Los hallazgos sugieren una retención mionuclear temporal dependiente del contexto, aunque todavía no se ha demostrado de manera concluyente su contribución causal a una recuperación muscular acelerada. El artículo identifica controversias científicas, implicaciones para el entrenamiento de fuerza y prioridades para futuras investigaciones.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.23243714",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4406956170",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4406956170",
+            "doi": "https://doi.org/10.29393/tdudec-14lm1ei14",
+            "title": "EFECTO DE UNA INTERVENCIÓN DE ENFERMERÍA EN LA CALIDAD DE VIDA, FUNCIÓN SEXUAL Y AUTOESTIMA EN MUJERES HISTERECTOMIZADAS: UN ENFOQUE DE MÉTODO MIXTO",
+            "publicationDate": "2022-11-30",
+            "workType": "dissertation",
+            "authors": [
+              "Indira López Izurieta"
+            ],
+            "source": null,
+            "abstract": "La histerectomía quirúrgica ocupa el segundo lugar después de la cesárea como procedimiento quirúrgico en la mujer, causando impacto en la función sexual, calidad de vida y autoestima, por lo que es necesario proveer una atención integral en busca del bienestar de la mujer. Objetivos: Conocer las necesidades educativas de las mujeres a partir del significado otorgado a la histerectomía durante el periodo perioperatorio, para desarrollar una intervención educativa de enfermería basada en el autocuidado y determinar su eficacia en el mejoramiento de la función sexual femenina, calidad de vida relacionada con salud y autoestima de las participantes. Sujetos y métodos: Estudio de método mixto, de tipo exploratorio secuencial. Para la fase cualitativa que tuvo como objetivo conocer las necesidades educativas de las mujeres a partir del significado otorgado a la histerectomía durante el periodo perioperatorio, se realizaron entrevistas individuales a mujeres (35 a 65 años) con indicación de histerectomía por patología benigna que asistían a la consulta de ginecología, las cuales fueron contactadas e invitadas a participar. Las entrevistas fueron analizadas utilizando análisis de contenid",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.29393/tdudec-14lm1ei14",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "crossref:10.1016/s1576-9887(11)70014-0",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/s1576-9887(11)70014-0",
+            "title": "Cálculo del tamaño de la muestra en los estudios epidemiológicos de evaluación de la efectividad vacunal",
+            "publicationDate": "2011-07",
+            "workType": "journal-article",
+            "authors": [
+              "N. Soldevila",
+              "L. Salleras"
+            ],
+            "source": "Vacunas",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.1016/s1576-9887(11)70014-0",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.7764/rcia.v1i4.499",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/rcia.v1i4.499",
+            "title": "Tamaño de la muestra de hojas en relación a la variabilidad de los nutrientes en un huerto de durazneros (Prunus Persica)",
+            "publicationDate": "1974-12-30",
+            "workType": "journal-article",
+            "authors": [
+              "J. Rodríguez",
+              "M. Cantín",
+              "H. Tejada",
+              "J. García-Huidobro"
+            ],
+            "source": "International Journal of Agriculture and Natural Resources",
+            "abstract": "NO PRESENTA RESUMEN",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/rcia.v1i4.499",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.76237",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.76237",
+            "title": "Estudio correlacional de las variables clínicas y demográficas, y el rendimiento en los test de función ejecutiva en una muestra de esclerósis múltiple",
+            "publicationDate": "2019-07-24",
+            "workType": "dissertation",
+            "authors": [
+              "Elena Fernández Lobato"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.76237",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35537/10915/202098",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/202098",
+            "title": "Los sonidos de baja frecuencia y el efecto seat-dip en grandes salas para música",
+            "publicationDate": "2026",
+            "workType": "book",
+            "authors": [
+              "Gustavo Jorge Basso"
+            ],
+            "source": null,
+            "abstract": "Este libro nace de la atracción que, desde muy joven, siento por los sonidos de baja frecuencia. Siempre me cautivaron los graves profundos en la música y los busqué tanto en los sistemas de reproducción electroacústicos como en los teatros y salas de concierto. Cuando, más tarde, pude analizar varias de las salas mejor calificadas en ese sentido y diseñar la acústica de algunas otras, comencé a reunir la información que aquí se presenta. Información siempre incompleta, como suele ocurrir en una disciplina en constante evolución como la acústica aplicada a la música. El objetivo principal de esta obra es el de acercar a los analistas, arquitectos y diseñadores acústicos algunos conceptos y herramientas que les permitan comprender las causas y las características de la generación, propagación y percepción de los sonidos de baja frecuencia en salas para música. Para abordar su lectura se presuponen conocimientos previos de acústica general y de acústica arquitectónica.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/202098",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15581/10171/65107",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15581/10171/65107",
+            "title": "Frecuencia del Trastorno por déficit de atención e hiperactividad del adulto en una muestra de pacientes diagnosticados de Trastorno de la conducta alimentaria en Guipúzcoa",
+            "publicationDate": "2023-01-24",
+            "workType": "dissertation",
+            "authors": [
+              "Miguel Ángel Ruiz"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.15581/10171/65107",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "bcc0d9051f53ce9a3619",
+    "slug": "analisis-de-la-traduccion-de-farmacos-de-modelos-animales-a-humanos-medi",
+    "title": "Análisis de la traducción de fármacos de modelos animales a humanos mediante procesamiento de lenguaje natural",
+    "excerpt": "Un estudio de meta-investigación retrospectiva utiliza técnicas de NLP para evaluar la eficacia de la transición desde la investigación preclínica en neurociencia hacia el desarrollo clínico avanzado.",
+    "category": "biotecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-28T11:07:37.118Z",
+    "tags": [
+      "biotecnologia",
+      "veterinary",
+      "animal-testing-and-alternatives",
+      "biomedical-text-mining-and-ontologies",
+      "meta-analysis-and-systematic-reviews"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Metodología de procesamiento de lenguaje natural a gran escala",
+        "paragraphs": [
+          "El estudio implementa un flujo de trabajo basado en procesamiento de lenguaje natural (NLP) para superar las limitaciones de los conjuntos de datos curados manualmente. El enfoque consistió en analizar más de 500,000 estudios de fármacos relacionados con la neurociencia en PubMed, extrayendo características de fármacos, enfermedades y diseños experimentales de resúmenes y textos completos. Este método permitió vincular la evidencia preclínica con datos de ensayos clínicos y aprobaciones regulatorias para cuantificar la traducción de fármacos."
+        ]
+      },
+      {
+        "heading": "Tasas de traducción y éxito en el desarrollo clínico",
+        "paragraphs": [
+          "Los resultados indican que, de 300,178 entidades de fármacos identificadas en estudios animales, solo el 6.6% inició el desarrollo clínico y un 3.1% alcanzó fases III/IV o aprobación regulatoria. Al analizar el nivel fármaco-enfermedad, la tasa de traducción descendió al 1.8%. Es importante notar que las estimaciones variaron al restringir el análisis a entidades ontológicas vinculadas con éxito, alcanzando un 11.3% en desarrollo clínico y un 4.0% en traducción efectiva según el modelo aplicado."
+        ]
+      },
+      {
+        "heading": "Factores asociados y limitaciones en el reporte experimental",
+        "paragraphs": [
+          "Mediante regresión logística, se identificó que el uso de múltiples especies y la implementación de cegamiento (blinding) se asocian con mayores probabilidades de éxito en la traducción. No obstante, el estudio señala deficiencias críticas en la práctica investigativa: predominan los estudios en machos y existe un reporte limitado de aleatorización, cegamiento y cálculos de tamaño de muestra. Estos hallazgos sugieren que la estandarización de prácticas experimentales podría ser un factor modificable para mejorar la eficiencia."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "La investigación demuestra que una minoría de las intervenciones probadas en animales logra alcanzar el desarrollo clínico avanzado. Si bien el uso de NLP permite una evaluación escalable, el éxito de la traducción parece estar vinculado a la diversidad de especies y al rigor en el cegamiento, contrastando con la actual escasez de reportes sobre metodologías de control y tamaño de muestra en la literatura preclínica."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Large-scale assessment of animal-to-human drug translation using natural language processing: a retrospective meta-research study",
+        "url": "https://doi.org/10.1016/j.ebiom.2026.106617"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
