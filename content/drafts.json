@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T17:06:57.956Z",
+  "updatedAt": "2026-12-29T17:07:03.313Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -10427,7 +10427,7 @@
       "candidateTitle": "Charting a new path for inhalation NAMs: integrating single-cell biology, legacy data, and human-relevant models",
       "generatedAt": "2026-12-29T17:06:57.956Z",
       "model": "@cf/google/gemma-4-26b-a4b-it",
-      "status": "draft_pending_editorial_review",
+      "status": "rejected_insufficient_relevant_evidence",
       "sourceMode": "multi_source_analysis",
       "draft": {
         "title": "Hacia un nuevo paradigma en la toxicología por inhalación: integración de biología de célula única y datos históricos",
@@ -10542,7 +10542,11 @@
           "rejectedAt": "2026-12-26T01:05:02.355Z",
           "reason": "Las referencias externas no superaron el filtro de coincidencia temática entre el tema del candidato y los títulos/resúmenes bibliográficos."
         }
-      ]
+      ],
+      "editorialRejection": {
+        "rejectedAt": "2026-12-29T17:07:03.100Z",
+        "reason": "Las referencias externas no superaron el filtro de coincidencia temática entre el tema del candidato y los títulos/resúmenes bibliográficos."
+      }
     },
     {
       "id": "c15a631aad3686bdbe1f",
@@ -13097,7 +13101,7 @@
       "candidateTitle": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
       "generatedAt": "2026-12-29T17:05:25.537Z",
       "model": "@cf/google/gemma-4-26b-a4b-it",
-      "status": "draft_pending_editorial_review",
+      "status": "proposal_committed_for_review",
       "sourceMode": "primary_source_explainer",
       "draft": {
         "title": "Análisis de ReBound: Optimización de la fase de prefill en modelos Mamba mediante poda de límites",
@@ -13140,14 +13144,16 @@
           "url": "https://arxiv.org/abs/2612.41482",
           "primarySource": true
         }
-      ]
+      ],
+      "proposalPath": "editorial/proposals/6792515fdd87e35fc127.json",
+      "proposalCommittedAt": "2026-12-29T17:07:03.313Z"
     },
     {
       "id": "d46fe6e71f0a3306de60",
       "candidateTitle": "What Prediction Error Leaves Out: Computational tractability and the representation of visual relations",
       "generatedAt": "2026-12-29T17:05:37.444Z",
       "model": "@cf/google/gemma-4-26b-a4b-it",
-      "status": "draft_pending_editorial_review",
+      "status": "proposal_committed_for_review",
       "sourceMode": "primary_source_explainer",
       "draft": {
         "title": "Análisis de la tractabilidad computacional en la representación de relaciones visuales",
@@ -13190,7 +13196,9 @@
           "url": "https://arxiv.org/abs/2612.42707",
           "primarySource": true
         }
-      ]
+      ],
+      "proposalPath": "editorial/proposals/d46fe6e71f0a3306de60.json",
+      "proposalCommittedAt": "2026-12-29T17:07:03.313Z"
     }
   ]
 }

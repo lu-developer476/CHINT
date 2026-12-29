@@ -1,0 +1,602 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "d46fe6e71f0a3306de60",
+  "createdAt": "2026-12-29T17:05:37.444Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-neuro",
+    "name": "arXiv — Neuroscience",
+    "url": "https://arxiv.org/abs/2612.42707",
+    "publishedAt": "2026-12-29T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio investiga cómo la tractabilidad computacional afecta la representación de relaciones visuales, específicamente la comparación de orientaciones de segmentos de línea. Utilizando un modelo jerárquico de selección visual, los autores analizan si la precisión en tareas de paridad varía según si los estímulos se seleccionan simultáneamente o secuencialmente. Los resultados demuestran que dos configuraciones de visualización pueden producir el mismo error de predicción y la misma energía libre variacional mínima, a pesar de presentar diferencias significativas en la precisión de la tarea (77.44% frente a 50%). El trabajo explora también las condiciones bajo las cuales se pierde la información sobre las orientaciones individuales al representar el resultado de una comparación.",
+    "research_questions": [
+      "¿Cómo afecta el método de selección de estímulos (simultáneo vs. secuencial) a la precisión en la comparación de orientaciones?",
+      "¿Es posible que diferentes configuraciones visuales produzcan el mismo error de predicción y energía libre variacional pero distintos niveles de precisión?",
+      "¿Bajo qué condiciones se pierde la información de las orientaciones individuales al representar el resultado de una comparación visual?"
+    ],
+    "claims_to_verify": [
+      "Dos configuraciones de visualización pueden generar el mismo error de predicción y energía libre variacional mínima con precisiones de tarea distintas (77.44% vs 50%).",
+      "La precisión en una tarea de paridad de cuatro elementos depende del número de estímulos señalizados en cada rama de la jerarquía de selección.",
+      "Es posible estar seguro de que dos estímulos tienen la misma orientación sin conocer la orientación individual de cada uno."
+    ],
+    "limitations": [
+      "El estudio utiliza un modelo jerárquico de selección visual simplificado.",
+      "La evidencia se limita a la comparación de orientaciones de segmentos de línea.",
+      "El abstract se corta abruptamente al final, omitiendo las conclusiones finales del estudio."
+    ],
+    "suggested_angle": "El impacto de la eficiencia computacional y la estructura jerárquica en la precisión de la percepción de relaciones visuales.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-29T17:04:05.317Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "Dos configuraciones de visualización pueden generar el mismo error de predicción y energía libre variacional mínima con precisiones de tarea distintas (77.44% vs 50%).",
+        "searchedAt": "2026-12-29T17:03:50.664Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.7764/tesisuc/ing/109621",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/tesisuc/ing/109621",
+            "title": "Análisis experimental de apoyos elastoméricos de puentes con distintas configuraciones de anclaje",
+            "publicationDate": "2026-07-23",
+            "workType": "dissertation",
+            "authors": [
+              "Angelo Giovanni Zirotti Lecaros"
+            ],
+            "source": null,
+            "abstract": "El terremoto del Maule de 2010 evidenció la vulnerabilidad sísmica de numerosos puentes en Chile. Este evento impulsó revisiones en los criterios de diseño del Manual de Carreteras, especialmente en lo relativo al desempeño de los apoyos elastoméricos. La presente tesis trata sobre el comportamiento sísmico de apoyos elastoméricos reforzados con acero en puentes. El objetivo principal es evaluar experimentalmente su respuesta bajo tres configuraciones de anclaje: simplemente apoyados (UB), parcialmente anclados (PB) y doblemente anclados (FB). Como objetivos específicos, se busca caracterizar su comportamiento histerético en términos de resistencia, coeficientes de roce, rigidez efectiva y amortiguamiento, así como determinar si existen diferencias relevantes entre configuraciones de anclaje que justifiquen su modelación diferenciada. Adicionalmente, se propone desarrollar un modelo numérico para representar el comportamiento de los apoyos deslizantes (UB y PB). Para cumplir estos objetivos, se llevó a cabo una campaña experimental con ensayos cíclicos bajo distintos niveles de tensión de compresión y para dos alturas de goma. Los resultados evidencian diferencias significativas en",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/tesisuc/ing/109621",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18002/10612/17420",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18002/10612/17420",
+            "title": "Análisis, descripción, comparación, predicción y desagregado inteligente de series temporales mediante el uso de redes neuronales artificiales (Deep-Learning) con aplicación a energía",
+            "publicationDate": "2023-11-17",
+            "workType": "dissertation",
+            "authors": [
+              "Iván de Paz Centeno"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18002/10612/17420",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31819/9783968698038-007",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31819/9783968698038-007",
+            "title": "La gran comedia El alcaide de sí mismo",
+            "publicationDate": "2025-12-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El alcaide de sí mismo",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31819/9783968698038-007",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/j.edumed.2016.11.002",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/j.edumed.2016.11.002",
+            "title": "Competencia diagnóstica de los médicos de atención primaria con distintas técnicas de visualización de radiografías",
+            "publicationDate": "2017-10",
+            "workType": "journal-article",
+            "authors": [
+              "Tamara Sigal",
+              "Eduardo Durante"
+            ],
+            "source": "Educación Médica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/j.edumed.2016.11.002",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.3989/redc.2016.2.1332",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3989/redc.2016.2.1332",
+            "title": "Cómo la Web of Science (WoS) de Thomson Reuters habría confundido dos revistas distintas con el mismo título durante años: el caso de “Journal of Public Relations Research”",
+            "publicationDate": "2016-06-30",
+            "workType": "journal-article",
+            "authors": [
+              "Kathy Matilla",
+              "Marc Compte-Pujol",
+              "Salvador Hernández"
+            ],
+            "source": "Revista Española de Documentación Científica",
+            "abstract": "Descripción del proceso mediante el cual se habría detectado una notable anomalía en la base de datos bibliográficos de la Web of Science (WoS). Concretamente, desde el año 2002 la WoS habría confundido y entremezclado aleatoriamente numerosos artículos de dos revistas distintas, ambas especializadas en relaciones públicas, una norteamericana y otra surcoreana, que comparten un mismo título: Journal of Public Relations Research. El caso es especialmente relevante al tratarse de dos publicaciones escritas en idiomas totalmente distintos (inglés y coreano), con diferentes números de ISSN y con distintas líneas editoriales, en cuyos respectivos volúmenes no coinciden ni autores, ni contenido.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3989/redc.2016.2.1332",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La precisión en una tarea de paridad de cuatro elementos depende del número de estímulos señalizados en cada rama de la jerarquía de selección.",
+        "searchedAt": "2026-12-29T17:03:54.052Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.5514/rmac.v48.i2.84463",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5514/rmac.v48.i2.84463",
+            "title": "Frecuencia y tipos de retroalimentación sobre la precisión del responder en una tarea de discriminación condicional",
+            "publicationDate": "2022-12-29",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Revista Mexicana de Análisis de la Conducta",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5514/rmac.v48.i2.84463",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5477/cis/ac.42.347-368",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5477/cis/ac.42.347-368",
+            "title": "La competición electoral en la Comunidad de Madrid (1983-2015): la anticipación de una nueva dimensión",
+            "publicationDate": "2019-05-01",
+            "workType": "book-chapter",
+            "authors": [
+              "José Rama Caamaño",
+              "Irene Isabel Martín Cortés"
+            ],
+            "source": "En busca del poder territorial: cuatro décadas de elecciones autonómicas en España",
+            "abstract": "Si algo diferencia a la Comunidad de Madrid de las demás comunidades autónomas es que alberga a la capital del Estado3. Esta singularidad lleva aparejadas toda una serie de diferencias demográficas, económicas e institucionales que llevaron a que la Constitución la reconociese como comunidad uniprovincial, después de barajarse otras opciones como la creación de un Estatuto especial del Área-Metropolitana o su inclusión en Castilla-La Mancha. Hasta entonces, la provincia de Madrid no había tenido entidad regional histórica sino que había formado parte de Castilla la Nueva.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5477/cis/ac.42.347-368",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5354/0719-0581.2019.55662",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5354/0719-0581.2019.55662",
+            "title": "El efecto de la preexposición alternada y en bloques a los estímulos en una tarea de identificación de estímulos visuales",
+            "publicationDate": "2019-12-31",
+            "workType": "journal-article",
+            "authors": [
+              "Rocío Angulo",
+              "Gumersinda Alonso"
+            ],
+            "source": "Revista de Psicología",
+            "abstract": "Se presentan dos experimentos dirigidos a comprobar los efectos de preexposición a dos estímulos visuales similares sobre su diferenciación posterior en una tarea de identificación de un estímulo muestra mediante juicios de igual/diferente. El objetivo general del trabajo fue comprobar si la preexposición alterna a los estímulos podría facilitar la actuación de los participantes en dicha tarea en mayor medida que su preexposición en bloques separados de ensayos. El Experimento 1 encontró que la preexposición, en general, mejoró la habilidad de los participantes para diferenciar los estímulos preexpuestos en la tarea posterior. Aparentemente, el efecto de la preexposición alterna y en bloques fue similar. En el Experimento 2 se utilizaron estímulos más complejos y similares (con más elementos en común), encontrándose evidencia de que la preexposición alterna a los estímulos, pero no su preexposición en bloques separados de ensayos, pudo facilitar la actuación inicial de los participantes en la tarea. Se estima que los participantes que recibieron preexposiciones en bloque pudieron mejorar a lo largo de la tarea, igualando su actuación a la de los participantes que recibieron el prog",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.5354/0719-0581.2019.55662",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.3145/ae-ic-epi.2020.e04",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3145/ae-ic-epi.2020.e04",
+            "title": "Competencia mediática en la Universidad: Comparativa de niveles en cuatro países iberoamericanos",
+            "publicationDate": "2020",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Comunicación y diversidad. Selección de comunicaciones del VII Congreso Internacional de la Asociación Española de Investigación de la Comunicación",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.3145/ae-ic-epi.2020.e04",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/727557072077",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/727557072077",
+            "title": "Gráfica 4.4 Entrada de remesas en una selección de países de la OCDE (Porcentaje del PIB)",
+            "publicationDate": "2009-10-14",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.1787/727557072077",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Es posible estar seguro de que dos estímulos tienen la misma orientación sin conocer la orientación individual de cada uno.",
+        "searchedAt": "2026-12-29T17:04:00.663Z",
+        "resultCount": 15,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 5
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2797767740",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2797767740",
+            "doi": null,
+            "title": "La intervención de la orientación familiar en la violencia de pareja",
+            "publicationDate": "2018-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "María Fernanda Huiracocha Panamá"
+            ],
+            "source": "Repositorio Institucional (Universidad de Cuenca)",
+            "abstract": "El propósito de esta investigación es conocer cuál es la Intervención de la Orientación Familiar en la violencia de pareja, analizar los diferentes procesos en lo que se desarrolla la violencia de pareja dentro del sistema familiar y proponer elementos a la orientación familiar desde la aplicación de técnicas de intervención, prevención, psi coeducación y asesoramiento para poder dar soluciones a los diferentes ciclos de violencia. La investigación sobre la violencia de pareja ha sido abordada, en la modalidad de monografía, dividida en tres temáticas: la violencia desde los diferentes ámbitos, la familia como núcleo y los procesos a utilizar en la Orientación Familiar, con propósito de conocer los factores más influyentes que expresa y genera la violencia de pareja. La investigación fortalecerá la intervención del Orientador familiar en los casos de violencia de pareja dentro del marco familiar con la finalidad de orientar las necesidades de las víctimas de violencia, cuando sus derechos sean vulnerados; además se brinda estrategia de prevención de tal modo que pueda generar los cambios en sus conducta, emocional y cognitiva de las personas involucradas mediante un enfoque sistémi",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2797767740",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2014118518",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2014118518",
+            "doi": "https://doi.org/10.15517/revedu.v35i1.25155",
+            "title": "Una revisión de la teoría de Análisis Transaccional y posibles aplicaciones en la educación desde Orientación",
+            "publicationDate": "2011-06-30",
+            "workType": "article",
+            "authors": [
+              "María Luisa Naranjo Pereira"
+            ],
+            "source": "Revista Educación",
+            "abstract": "Este artículo presenta una breve referencia biográfica del creador de la teoría de Análisis Transaccional, Eric Berne. Se analizan las características que distinguen esta teoría y su relación con otros enfoques teóricos. Se estudian los cuatro tipos de análisis que ella incluye: a) el análisis estructural y funcional de la personalidad y las patologías asocia- das a su estructura; b) el análisis de transacciones y la comunicación humana; c) el análisis de juegos psicológicos, los papeles que se desempeñan en estos, sus características y la fórmula que sigue el desarrollo de esos juegos; y d) el análisis de los guiones de vida, la importancia de mensajes y mandatos recibidos para la conformación del guión y del mito personal, los mensajes que impulsan el guión y formas para abandonarlo. Se abordan, además, otros temas relevantes en esta teoría como son: las posiciones existenciales que asumen las personas sobre sí mismas, las otras y la vida; el papel de las emociones y su clasificación y la necesidad de caricias positivas para la supervivencia biológica y psicológica del ser humano. Después del análisis teórico se presenta un apartado con apor- tes ba",
+            "citedByCount": 17,
+            "url": "https://doi.org/10.15517/revedu.v35i1.25155",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4288010114",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4288010114",
+            "doi": "https://doi.org/10.11144/javeriana.10554.15267",
+            "title": "Inicios de la orientación profesional en Colombia",
+            "publicationDate": "2020-04-16",
+            "workType": "dissertation",
+            "authors": [
+              "Diana Carolina González Osorio"
+            ],
+            "source": "Repositorio Institucional (Pontificia Universidad Javeriana)",
+            "abstract": "necesidad de crear un ideal de trabajador. Este ideal se vio influenciado por todo un nuevo compendio de ciencias nuevas y emergentes que procedían de Europa y Estados Unidos. Historicidad de la orientación profesional a nivel mundialHay autores que reseñan el origen de la O.P., remitiéndose a pasados tan remotos como el Paleolítico o la Edad Median encontrando abundantes relaciones de términos, y dinámicas que se asumieron como una manifestación de O.P. Por ejemplo; uno de los conceptos básicos de principios de fuerza, diferencia entre hombres y mujeres, etc. Aunque estas versiones son poco útiles para la comprensión histórica del problema, tienen una justificación en cuanto a que señalan el proceso de la llamada -división social del trabajo‖, como la problemática de fondo a la que quiere responder la O.P.Pero descartando esas versiones que resultan anacrónicas; es claro que es el siglo XIX, es el siglo en el que se encuentra su origen oficial. Los primeros indicios están en Estados Unidos y Europa, lugares donde se desarrollaron estos trabajos paralelamente, sin embargo esto no fue sinónimo de similitud, por el contrario difirieron en el desarrollo del programa como lo veremos má",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.11144/javeriana.10554.15267",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1500847545",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1500847545",
+            "doi": null,
+            "title": "La Orientación y la Tutoría universitaria como elementos de calidad e innovación en la Educación Superior. Modelo de Acción Tutorial",
+            "publicationDate": "2012-07-23",
+            "workType": "dissertation",
+            "authors": [
+              "María Isabel Amor Almedina"
+            ],
+            "source": "Universidad de Córdoba Insitutional Repository (Universidad de Córdoba)",
+            "abstract": "Todos somos conscientes de los cambios que de manera progresiva y más acusadamente en los últimos años, se están produciendo en la sociedad a nivel económico, político, social, educativo, etc. Cambios, que son consecuencia de los progresos alcanzados en diferentes campos científicos y que han dado lugar a la actual sociedad del conocimiento en la que nos encontramos. La educación, cómo es lógico y más concretamente la universidad, no es ajena a estos avances y progresos, al encontrarse sumergida plenamente en este contexto, por lo que deberá responder de forma eficaz a las demandas actuales que le exige la sociedad. De este modo, la orientación y la tutoría universitaria se convierte en uno de los instrumentos más idóneos para lograr los presupuestos que actualmente definen la Educación Superior, ya que a través de ella se aborda la formación del alumno en todas sus dimensiones: personal, académica y profesional; se fomenta la implicación y la autonomía en su proceso formativo y se promueve la orientación y el asesoramiento a lo largo de su itinerario formativo. De la importancia y pertinencia de profundizar en esta temática en el momento actual y del interés personal que nos susci",
+            "citedByCount": 54,
+            "url": "https://openalex.org/W1500847545",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7200594315",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7200594315",
+            "doi": null,
+            "title": "un estudio desde la disciplina de Orientación",
+            "publicationDate": "2019-05-01",
+            "workType": "dissertation",
+            "authors": [
+              "Katherine Herrera Ballestero",
+              "María Alejandra Salas Arce"
+            ],
+            "source": "Repositorio Académico Institucional de la Universidad Nacional",
+            "abstract": "Analiza la resiliencia en la toma de decisiones, para la continuidad en la Educación Universitaria, en madres solteras, de la provincia de Alajuela, año 2017. Un estudio desde la disciplina de la Orientación. En la investigación se utilizó el paradigma naturalista, el enfoque cualitativo, el método fenomenológico y las participantes son cuatro estudiantes universitarias madres solteras, entre los 17 y 35 años aproximadamente, estas se encuentran cursando actualmente sus respectivas carreras, todas ellas residen en la provincia de Alajuela. Entre los instrumentos aplicados se encuentran: entrevista e historia de vida.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7200594315",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.15765/wpmgem.v1i2.889.s101",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15765/wpmgem.v1i2.889.s101",
+            "title": "Sin títuloCuáles son los factores de la orientación de marca que caracterizan la gestión efectiva de las franquiciasen el mercado de restaurantes",
+            "publicationDate": "2017-03-27",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15765/wpmgem.v1i2.889.s101",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.54413/rco.v1i1.17",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.54413/rco.v1i1.17",
+            "title": "La teoría de construcción de carrera y diseño de vida, las críticas que se le hacen y su posible aplicación para la orientación vocacional de grupos en América Latina, complementándola con la pedagogía crítica de Freire",
+            "publicationDate": "2021-12-13",
+            "workType": "journal-article",
+            "authors": [
+              "Mauricio Navarro-Bulgarelli"
+            ],
+            "source": "Revista Costarricense de Orientación",
+            "abstract": "En este ensayo se presentan los principales postulados de la teoría de construcción de carrera y el paradigma de diseño de vida propuestos por Mark L. Savickas. Además, se comentan varias de las críticas que recibe este enfoque. Por ejemplo, el hecho de que responde a una realidad contextual diferente a la latinoamericana, con una lógica de capital humano que fomenta la individualización y que a su vez se plantea para ser utilizada en orientación individual únicamente. Posteriormente, se propone una manera de aplicar los principales postulados del paradigma del diseño de vida a la orientación vocacional de grupos en contextos latinoamericanos. Para ello, al discurso narrativo que presenta este paradigma se puede complementar con el discurso crítico y emancipador de la pedagogía crítica de Paulo Freire. De esta forma, la perspectiva individualista que caracteriza al mundo posmoderno puede ser contrarrestada por medio de un discurso solidario y de transformación social. Además, el promover experiencias culturales que amplíen la cosmovisión de las personas estudiantes colabora a configurar narrativas vocacionales positivas que pueden favorecer la vivencia de vocaciones que busquen ir ",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.54413/rco.v1i1.17",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.55104/rjl_00209",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.55104/rjl_00209",
+            "title": "Las familias monoparentales tienen derecho a la misma prestación por nacimiento y cuidado de hijos que las familias biparentales. Las normas deben velar por la protección del menor, lo que no cuadra con el diseño de un derecho individual e intransferible de cada progenitor",
+            "publicationDate": "2021-02-16",
+            "workType": "journal-article",
+            "authors": [
+              "Inmaculada Ballester Pastor"
+            ],
+            "source": "Revista de Jurisprudencia Laboral",
+            "abstract": "La reforma operada por el Real Decreto 6/2019, de 1 de marzo, sobre la prestación por nacimiento y cuidado de hijos trae consigo una previsión novedosa para fomentar la corresponsabilidad: el subsidio es de cada progenitor, y son prestaciones independientes e intransferibles. Tal previsión perjudica a las familias monoparentales, quienes no pueden adicionar su prestación a la que correspondería al otro progenitor. The reform operated by Royal Decree 6/2019, of March 1, on the benefit for birth and childcare brings with it a new provision, to promote joint responsibility: the subsidy is for each parent, and they are independent and non-transferable benefits. Such a provision harms single-parent families, who can,t add their benefit to that which would correspond to the other parent.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.55104/rjl_00209",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26439/ulima.tesis/11345",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26439/ulima.tesis/11345",
+            "title": "¿Es válida la sanción impuesta al contratista que dejó consentir la resolución contractual de la entidad sin analizar la validez de la misma?",
+            "publicationDate": "2020-08-11",
+            "workType": "dissertation",
+            "authors": [
+              "Gerson Andree Del Castillo Gamarra"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26439/ulima.tesis/11345",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.kmkwwfeve",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.kmkwwfeve",
+            "title": "¿Es posible correr un maratón en menos de dos horas sin ayuda de la tecnología?",
+            "publicationDate": "2019-12-11",
+            "workType": "posted-content",
+            "authors": [
+              "Xavier Jódar"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.kmkwwfeve",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:42052786",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31083/rn50865",
+            "title": "[Comunicaciones LXI Reunión Anual de la SENFC Granada, 29 a 31 de Octubre de 2025].",
+            "publicationDate": "2026-04-01",
+            "workType": null,
+            "authors": [],
+            "source": "Revista de neurologia",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31083/rn50865",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:40613407",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31083/rn38514",
+            "title": "Comunicaciones LX Reunión Anual SENFC Barcelona, 2 a 4 de octubre de 2024.",
+            "publicationDate": "2025-06-01",
+            "workType": null,
+            "authors": [],
+            "source": "Revista de neurologia",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31083/rn38514",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:39476141",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1590/1518-8345.7252.4383",
+            "title": "Smartphone use by older adult in the healthy ageing process: a theory based on data.",
+            "publicationDate": "2024-10-25",
+            "workType": null,
+            "authors": [
+              "Gallo AM",
+              "Araujo JP",
+              "Baccon WC",
+              "Marques FRDM",
+              "Salci MA",
+              "Carreira L"
+            ],
+            "source": "Revista latino-americana de enfermagem",
+            "abstract": "Background (1) Older adult are still segregated from young people when it comes to technology. Background (2) On a daily basis, older people recognize the need, usefulness and applicability of the smartphone. Background (3) Older adult are gradually moving towards digital skills. Background (4) Digital tools are means of enhancing healthy ageing. Background (5) WhatsApp ® groups help older people to engage virtually with peers.to understand the feelings and recognitions of older adults when they experience the use of smartphones in everyday life, as well as the implications for the healthy aging process.qualitative research, using the Unified Theory of Acceptance and Use of Technology; the Senior Technology Acceptance & Adoption Model and the methodological framework of Constructivist Grounded Theory. We intentionally recruited people aged 60+; smartphone users; participants for 6 months or more in an extension project, without cognitive impairment, determined by theoretical sampling. A semi-structured script guided data collection. Constant and concomitant comparative analysis followed the steps of initial and focused coding, supported by memos, until theoretical saturation. The S",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.1590/1518-8345.7252.4383",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:40115356",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15649/cuidarte.2435",
+            "title": "[The sense of coherence among university students: a resource for care in times of pandemicSenso de coerencia nos estudantes universitários: um recurso para o cuidado em tempos de pandemias].",
+            "publicationDate": "2022-09-01",
+            "workType": null,
+            "authors": [
+              "Vélez Álvarez C",
+              "Sánchez Palacio N",
+              "Betancurth Loaiza DP"
+            ],
+            "source": "Revista Cuidarte",
+            "abstract": "Introduction The construct of the sense of coherence, derived from the salutogenic model, allows people to cope with stressors through resources to maintain good health. Objective To describe the sense of coherence (SOC-29) among university students in the city of Manizales as a care resource in times of pandemic. Materials and methods A quantitative and descriptive study with an associative-comparative phase was conducted with 566 students enrolled in public and private universities in Manizales, Caldas, (Colombia), during the first semester of 2021. The data collection technique was online surveys. For the univariate analysis, frequency distribution and central tendency and dispersion measures were determined. For bivariate analysis, the Mann-Whitney U test, Kruskal-Wallis H test, and Chi-square test were used. Results The SOC-29 score ranged from 58 to 185 points (mean 133.6 ± 24.4 points), and 27% of the participants reported that the pandemic negatively affected their life, a statistically significant association (p Conclusions Consolidating the sense of coherence as an integral part of university students' mental health prepares them to cope with changes in their living condi",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.15649/cuidarte.2435",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:33410315",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3324/haematol.2020.s3",
+            "title": "LXII Congreso Nacional de la SEHH, XXXVI Congreso Nacional de la SETH Virtual, 26-30 de octubre, 2020.",
+            "publicationDate": "2020-10-23",
+            "workType": null,
+            "authors": [
+              "The Authors"
+            ],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3324/haematol.2020.s3",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "d46fe6e71f0a3306de60",
+    "slug": "analisis-de-la-tractabilidad-computacional-en-la-representacion-de-relac",
+    "title": "Análisis de la tractabilidad computacional en la representación de relaciones visuales",
+    "excerpt": "Un estudio mediante modelos jerárquicos de selección visual examina cómo la estructura de la información afecta la precisión en la comparación de orientaciones.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-29T17:07:03.102Z",
+    "tags": [
+      "tecnologia",
+      "biotecnologia",
+      "ciencia",
+      "humanidad"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Modelado de la selección visual jerárquica",
+        "paragraphs": [
+          "La investigación aborda la pregunta de si la precisión en la comparación de orientaciones de segmentos de línea varía según si los estímulos se seleccionan de forma simultánea o secuencial. Para ello, se emplea un modelo jerárquico de selección visual donde cada rama puede seleccionar un estímulo a la vez. El estudio introduce una variable crítica: el cambio de orientación del primer segmento mientras se realiza la selección del segundo, lo que permite evaluar cómo la estructura de la jerarquía influye en la captura de la información visual."
+        ]
+      },
+      {
+        "heading": "Discrepancias entre error de predicción y precisión",
+        "paragraphs": [
+          "Un hallazgo central del estudio es que dos configuraciones de visualización distintas pueden generar el mismo error de predicción global y la misma energía libre variacional mínima. Sin embargo, esto no se traduce en un desempeño equivalente en tareas prácticas. Los autores demuestran que, bajo estas condiciones de igualdad en los indicadores de error, la precisión en una tarea de paridad de cuatro elementos puede variar drásticamente, registrando un 77.44% en una condición frente a un 50% en la otra."
+        ]
+      },
+      {
+        "heading": "Representación de la información y pérdida de datos",
+        "paragraphs": [
+          "El análisis se extiende a la forma en que se representa el resultado de una comparación visual. Se plantea la posibilidad de que un observador determine con certeza que dos estímulos comparten la misma orientación sin conocer el valor individual de cada una. El trabajo deriva las condiciones matemáticas bajo las cuales esta información se pierde al intentar representar las orientaciones de forma independiente, sugiriendo que la representación de relaciones no siempre preserva los datos de los componentes individuales."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio revela que el error de predicción y la energía libre variacional no son indicadores suficientes para predecir la precisión en tareas de comparación visual. Se concluye que la tractabilidad computacional y la estructura de la jerarquía de selección pueden provocar una pérdida de información sobre las orientaciones individuales, afectando la capacidad de representar relaciones visuales de manera independiente."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "What Prediction Error Leaves Out: Computational tractability and the representation of visual relations",
+        "url": "https://arxiv.org/abs/2612.42707"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

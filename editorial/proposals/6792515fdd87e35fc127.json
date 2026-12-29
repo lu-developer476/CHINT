@@ -1,0 +1,449 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "6792515fdd87e35fc127",
+  "createdAt": "2026-12-29T17:05:25.537Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.41482",
+    "publishedAt": "2026-12-29T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio presenta ReBound, un método de poda de límites consciente de la lectura (readout-aware boundary pruning) diseñado para optimizar la fase de prefill en modelos de lenguaje Mamba. A diferencia de otros métodos, ReBound es libre de entrenamiento y funciona seleccionando una capa Mamba completa para luego eliminar representaciones de frontera de bajo impacto antes de las capas descendentes. Utiliza una puntuación combinada de $\\Delta$ de media de canal, energía de actualización selectiva y proximidad a la lectura autorregresiva final. En pruebas con Mamba-1 2.8B, una reducción del 10% en FLOPs resultó en una pérdida de precisión de solo 0.62 puntos en lm-evaluation-harness y un aumento mínimo en la perplejidad de WikiText-103.",
+    "research_questions": [
+      "¿Cómo puede el método ReBound reducir los FLOPs en la fase de prefill de los modelos Mamba sin requerir reentrenamiento?",
+      "¿De qué manera la combinación de métricas ($\\Delta$, energía y proximidad) mejora la preservación de la calidad en comparación con métodos de poda basados únicamente en $\\Delta$?",
+      "¿Cómo afecta la poda de límites a la capacidad de procesamiento de contextos largos en arquitecturas Mamba-1 y Mamba-2?"
+    ],
+    "claims_to_verify": [
+      "ReBound logra una reducción del 10% en FLOPs con una pérdida de precisión de solo 0.62 puntos en Mamba-1 2.8B.",
+      "El método es 'training-free' y utiliza un barrido KL de solo calibración para seleccionar la capa de poda segura.",
+      "La puntuación combinada $\\Delta+E+P$ es superior a las ablaciones de componentes individuales.",
+      "ReBound preserva mejor la calidad en tareas de LongBench que el método DTP basado solo en $\\Delta$.",
+      "La calibración de la capa segura se generaliza entre diferentes arquitecturas (Mamba-1 y Mamba-2)."
+    ],
+    "limitations": [
+      "El rendimiento de hardware medido se reporta de forma incompleta en el extracto (se menciona un 14.8% pero el texto se corta).",
+      "Los resultados de hardware se realizaron en un entorno separado.",
+      "El estudio se centra específicamente en arquitecturas Mamba, por lo que la generalización a otros modelos (como Transformers) no está probada."
+    ],
+    "suggested_angle": "Optimización de la eficiencia en la fase de prefill para modelos Mamba mediante poda de representaciones de frontera sin necesidad de reentrenamiento.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-29T17:03:50.664Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "ReBound logra una reducción del 10% en FLOPs con una pérdida de precisión de solo 0.62 puntos en Mamba-1 2.8B.",
+        "searchedAt": "2026-12-29T17:03:33.196Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.30827/digibug.59179",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.30827/digibug.59179",
+            "title": "Programa de ejercicio combinado con dieta hipocalórica para la pérdida de masa grasa en una mujer con depresión",
+            "publicationDate": "2020-12-03",
+            "workType": "dissertation",
+            "authors": [
+              "Alejandro Hernández Abreu"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.30827/digibug.59179",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.19083/tesis/671076",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.19083/tesis/671076",
+            "title": "Reducción del impacto ambiental mediante un modelo de estudio para la implementación de una escombrera integrada con una planta de valorización de RCD en la ciudad de Chimbote",
+            "publicationDate": "2024-05-15",
+            "workType": "dissertation",
+            "authors": [
+              "Christian Michael Valladares Guillen",
+              "Roselin del Carmen Perez Goycochea"
+            ],
+            "source": null,
+            "abstract": "La presente investigación plantea una alternativa de gestión de Residuos de Construcción y Demolición (RCD), para disminuir la contaminación ambiental y paisajística, a través de un modelo de estudio para la implementación de una escombrera integrada con una planta de valorización de RCD. La finalidad de dicha infraestructura no es sólo eliminar los residuos, si no también valorizarlos a través de distintos procesos y convertirlos en nuevas materias primas para la construcción, reduciendo así el volumen a depositar en la escombrera y el consumo innecesario de nuevos recursos. Esta investigación sirve como referencia para la creación de proyectos de infraestructura de disposición final similares, que deseen insertarse en un modelo de economía circular en pro de un desarrollo sostenible. Proyectos como éste, en donde se priorice y se promueva hábitos para la gestión de residuos, los cuales para ser efectivos necesitan del respaldo de los gobiernos. Para poder llevar a cabo la propuesta de infraestructura de disposición final, la metodología sugerida consta de cuatro etapas. La primera, el estudio de mercado, donde se analiza la oferta y la demanda de los RCD en la ciudad de Chimbote,",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.19083/tesis/671076",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4995/thesis/10251/16186",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/thesis/10251/16186",
+            "title": "Una estrategia para la reducción del consumo de potencia en redes de interconexión",
+            "publicationDate": "2015-08-10",
+            "workType": "dissertation",
+            "authors": [
+              "Marina Alonso Díaz"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4995/thesis/10251/16186",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26439/ulima.tesis/11231",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26439/ulima.tesis/11231",
+            "title": "Estudio de mejora para la reducción del gasto de destrucción en una empresa del sector cosmético",
+            "publicationDate": "2020-08-03",
+            "workType": "dissertation",
+            "authors": [
+              "Patty Shimabukuro Maehira"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26439/ulima.tesis/11231",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.39790",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.39790",
+            "title": "Aplicación de la metodología ISA al análisis de la secuencia de pérdida del sistema de agua de refrigeración de componentes en una central nuclear con reactor de agua a presión",
+            "publicationDate": "2022-09-30",
+            "workType": "dissertation",
+            "authors": [
+              "Luisa Ibáñez Hurtado"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.39790",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El método es 'training-free' y utiliza un barrido KL de solo calibración para seleccionar la capa de poda segura.",
+        "searchedAt": "2026-12-29T17:03:38.441Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.22201/dgpyfe.9786070253164e.2012",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22201/dgpyfe.9786070253164e.2012",
+            "title": "Método para la calibración de modelos estocásticos de flujo y transporte en aguas subterráneas, para el diseño de redes de monitoreo de calidad del agua",
+            "publicationDate": "2012",
+            "workType": "book",
+            "authors": [
+              "Jessica Vanessa Briseño Ruiz"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.22201/dgpyfe.9786070253164e.2012",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15517/ring.v20i1-2.7273",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15517/ring.v20i1-2.7273",
+            "title": "VALIDACIÓN DE LA ESTIMACIÓN DE INCERTIDUMBRE EN LA CALIBRACIÓN DE MATRACES PARA EL MÉTODO DE SUSTITUCIÓN SIMPLE SIN MASA DE SENSIBILIDAD MEDIANTE EL MÉTODO DE MONTE CARLO",
+            "publicationDate": "2011-07-18",
+            "workType": "journal-article",
+            "authors": [
+              "Johanna Méndez Arias",
+              "Lautaro Ramírez Varas"
+            ],
+            "source": "Revista Ingeniería",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15517/ring.v20i1-2.7273",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4067/s0718-07642024000300051",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4067/s0718-07642024000300051",
+            "title": "Diseño de un método que utiliza el portafolio digital para desarrollar la autorregulación del aprendizaje en estudiantes de ingeniería",
+            "publicationDate": "2024-06",
+            "workType": "journal-article",
+            "authors": [
+              "Carolina Zambrano",
+              "Miguel Friz",
+              "Jorge Valdivia"
+            ],
+            "source": "Información tecnológica",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.4067/s0718-07642024000300051",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/j.circv.2019.07.003",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/j.circv.2019.07.003",
+            "title": "La cirugía coronaria no es solo un método de revascularización miocárdica sino un método de «protección miocárdica» en comparación con el intervencionismo percutáneo",
+            "publicationDate": "2019-09",
+            "workType": "journal-article",
+            "authors": [
+              "Laura Varela Barca",
+              "José Ignacio Sáez de Ibarra S."
+            ],
+            "source": "Cirugía Cardiovascular",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/j.circv.2019.07.003",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.3989/ic.1997.v49.i452.924",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3989/ic.1997.v49.i452.924",
+            "title": "Un nuevo método de evaluación para seleccionar una tecnología \"apropiada\" en la producción masiva de viviendas",
+            "publicationDate": "1997-12-30",
+            "workType": "journal-article",
+            "authors": [
+              "M. Enet"
+            ],
+            "source": "Informes de la Construcción",
+            "abstract": "Se trata de un método de evaluación predeterminado para tomar decisiones racionalmente en la selección de la tecnología más adecuada para la producción masiva de viviendas. Permite, además, optimizar los puntos fuertes y prevenir los débiles en el proceso integral de fabricación, transporte, montaje, calidad resultante y mantenimiento final en relación a las necesidades de los distintos sectores que la utilizarán: usuarios, fabricantes, transportistas, constructores y vendedores inmobiliarios. También es una herramienta indispensable cuando se desea transferir una innovación tecnológica al medio productivo. La utilización de métodos sistemáticos en la selección de tecnologías mejora la calidad en los alojamientos y produce óptimos rendimientos económicos.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3989/ic.1997.v49.i452.924",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La puntuación combinada $\\Delta+E+P$ es superior a las ablaciones de componentes individuales.",
+        "searchedAt": "2026-12-29T17:03:43.749Z",
+        "resultCount": 6,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 1
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7135305054",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7135305054",
+            "doi": null,
+            "title": "Identificación de factores de riesgo y aplicación de medidas preventivas o correctivas para disminuir la incidencia de dolor crónico posterior a mastectomía en pacientes con cáncer de mama",
+            "publicationDate": "2025-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Luis Gerardo Castro Chaves"
+            ],
+            "source": "Investigative News in Education (Universidad de Costa Rica)",
+            "abstract": "Objetivo general: Investigar estrategias que pueda aplicar el anestesiólogo en el periodo perioperatorio para disminuir la probabilidad de dolor crónico, en pacientes que tengan factores de riesgo vinculados a su presentación, posterior a mastectomía por cáncer de mama. Objetivos específicos: 1. Explicar detalladamente la anatomía de la mama y la pared torácica, con énfasis en su inervación. 2. Describir la fisiopatología del dolor crónico, presentación clínica, etiología multifactorial y opciones terapéuticas para su manejo. 3. Identificar factores de riesgo que estén vinculados directamente en el desarrollo de dolor crónico posterior a mastectomía en pacientes con cáncer de mama. 4. Definir si existen medidas preventivas con evidencia científica confiable que se puedan realizar para disminuir el riesgo de dolor crónico posquirúrgico. 5. Detallar intervenciones terapéuticas que sean eficaces y aplicables en el perioperatorio por el anestesiólogo para reducir la incidencia de dolor crónico posquirúrgico.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7135305054",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "crossref:10.18356/46184e08-es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18356/46184e08-es",
+            "title": "¿Por qué la propiedad intelectual es importante para las PYME del sector de los componentes de automoción?",
+            "publicationDate": "2003-03-17",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.18356/46184e08-es",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.61203/2347-0658.v5.n1.14721",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.61203/2347-0658.v5.n1.14721",
+            "title": "La internacionalización es hoy parte indisoluble de las funciones de las instituciones de educación superior.",
+            "publicationDate": "2016-06-23",
+            "workType": "journal-article",
+            "authors": [
+              "Alberto Dibbern"
+            ],
+            "source": "Integración y Conocimiento",
+            "abstract": "Entrevista realizada por Estela M. Miranda",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.61203/2347-0658.v5.n1.14721",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.3726/b20270",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3726/b20270",
+            "title": "La puntuación en la prosa de Alfonso X. Los manuscritos regios de la General estoria",
+            "publicationDate": "2023-04-03",
+            "workType": "monograph",
+            "authors": [],
+            "source": null,
+            "abstract": "Esta obra analiza el uso de ciertos usos y valores de los signos de puntuación en la que posiblemente sea la obra más ambiciosa de Alfonso X el Sabio y uno de los proyectos enciclopédicos y traductológicos más vastos de la Europa medieval: la General estoria. En concreto, se ha abordado el examen de una selección de capítulos correspondientes a los dos manuscritos regios conservados, mediante una metodología enmarcada en el ámbito de las humanidades digitales, centrada en la función demarcativa de diversas unidades sintácticas de la oración compuesta y compleja.",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.3726/b20270",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv13vdg1q.7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv13vdg1q.7",
+            "title": "LA ACCIÓN COLECTIVA PARA LA PROTECCIÓN DE INTERESES INDIVIDUALES HOMOGÓNEOS",
+            "publicationDate": "2013-11-25",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Las acciones populares y de grupo frente a las acciones colectivas",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv13vdg1q.7",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1111/j.1752-1734.2011.01391.x",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1111/j.1752-1734.2011.01391.x",
+            "title": "Análisis macrofinanciero de las reformas de los sistemas de pensiones en los países emergentes de Europa: el rendimiento de las cuentas individuales de ahorro para la jubilación y las lecciones de políticas para Serbia",
+            "publicationDate": "2011-04",
+            "workType": "journal-article",
+            "authors": [
+              "Nikola Altiparmakov"
+            ],
+            "source": "Revista Internacional de Seguridad Social",
+            "abstract": "",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.1111/j.1752-1734.2011.01391.x",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "6792515fdd87e35fc127",
+    "slug": "analisis-de-rebound-optimizacion-de-la-fase-de-prefill-en-modelos-mamba",
+    "title": "Análisis de ReBound: Optimización de la fase de prefill en modelos Mamba mediante poda de límites",
+    "excerpt": "Un nuevo método de poda sin entrenamiento busca reducir la carga computacional en la fase de prefill de los modelos Mamba, manteniendo la precisión en tareas de contexto largo.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-29T17:07:03.100Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Mecanismo de poda y metodología ReBound",
+        "paragraphs": [
+          "El estudio aborda la ineficiencia en la fase de prefill de los modelos Mamba, donde cada token del prompt se procesa a través de todas las capas. ReBound propone un método de poda de límites que no requiere entrenamiento adicional. La técnica consiste en ejecutar una capa Mamba seleccionada en su longitud completa para luego eliminar las representaciones de frontera que presentan un bajo impacto antes de las capas descendentes. Para la selección, utiliza una puntuación compuesta por la media de canal delta, la energía de actualización selectiva y la proximidad a la lectura autorregresiva final."
+        ]
+      },
+      {
+        "heading": "Evaluación de rendimiento y métricas de precisión",
+        "paragraphs": [
+          "En las pruebas realizadas con el modelo Mamba-1 2.8B, una reducción del 10% en los FLOPs permitió alcanzar una precisión promedio de 68.0% en lm-evaluation-harness, situándose solo 0.62 puntos por debajo del modelo base. Asimismo, el aumento en la perplejidad de continuación en WikiText-103 fue de apenas un 0.61%. El análisis de ablación de siete vías indica que la combinación completa de las tres métricas de puntuación es la más efectiva. Además, se observaron transiciones nítidas en las capas seguras de poda para Mamba-1 2.8B en la capa L44 y para Mamba-2 2.7B en la L52."
+        ]
+      },
+      {
+        "heading": "Capacidad de contexto largo y comparativa",
+        "paragraphs": [
+          "El trabajo evalúa la eficacia de ReBound en cinco tareas de LongBench, donde los resultados sugieren que el método preserva la calidad del contexto largo de manera sustancialmente superior al método DTP basado únicamente en la métrica delta. Este comportamiento se observó en ambas arquitecturas evaluadas. El estudio también menciona mediciones de rendimiento de hardware, aunque los datos presentados en el extracto se limitan a una reducción aproximada del 14.8%, dejando abierta la caracterización completa de la eficiencia en sistemas físicos."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "ReBound se presenta como una alternativa eficiente para optimizar el prefill en modelos Mamba mediante una poda basada en la relevancia de las representaciones de frontera. Si bien los resultados muestran una degradación mínima en la precisión y la perplejidad con una reducción del 10% en FLOPs, la efectividad del método depende de una puntuación combinada específica y de la identificación precisa de capas seguras mediante calibración KL."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+        "url": "https://arxiv.org/abs/2612.41482"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
