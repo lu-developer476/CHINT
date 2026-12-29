@@ -1,0 +1,597 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "9b69900ab47a68e41a40",
+  "createdAt": "2026-12-29T23:20:58.027Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.41516",
+    "publishedAt": "2026-12-29T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El artículo presenta 'Penelope Chess', una variante de ajedrez introducida originalmente como 'Kiss Chess'. En este juego, las reinas intercambian posiciones iniciales, son invulnerables y no pueden capturar piezas; su movilidad depende de la distancia al rey contrario. Existen dos formas de victoria: el jaque mate convencional y el 'Kissmate', que ocurre al reunir al rey y la reina en casillas adyacentes. Un estudio computacional preliminar de 4,300 partidas mediante un motor alpha-beta de profundidad fija muestra que, bajo las reglas originales, el 80.33% de los juegos terminan en Kissmate, el 6.47% en jaque mate y el 13.21% en tablas. El estudio también analiza una versión con reglas relajadas y posiciona el juego frente a otras variantes.",
+    "research_questions": [
+      "¿Cómo influye la regla de movilidad de la reina basada en la distancia al rey opuesto en el equilibrio del juego?",
+      "¿Cuál es la diferencia en los resultados de victoria entre las reglas originales y las reglas relajadas de entrada en cautiverio?",
+      "¿Cómo se posiciona estratégicamente Penelope Chess en comparación con variantes como Chivalry o Kiss the Queen?"
+    ],
+    "claims_to_verify": [
+      "El 80.33% de las partidas bajo reglas originales terminan en Kissmate.",
+      "La movilidad de la reina está condicionada por su distancia al rey adversario.",
+      "Las reinas son piezas invulnerables y no pueden realizar capturas.",
+      "Un estudio piloto de 16 partidas con mayor presupuesto computacional confirma la viabilidad de las victorias por reunión.",
+      "Bajo las reglas relajadas, el porcentaje de Kissmate es del 79.58%."
+    ],
+    "limitations": [
+      "El estudio computacional es preliminar y utiliza un motor alpha-beta de profundidad fija.",
+      "El tamaño de la muestra para el estudio de mayor presupuesto es muy reducido (16 partidas).",
+      "Los resultados podrían variar con motores de búsqueda de mayor profundidad o diferentes parámetros de IA.",
+      "No se detallan las métricas específicas de 'game-balance research' mencionadas."
+    ],
+    "suggested_angle": "Análisis del impacto de las reglas de invulnerabilidad y movilidad de la reina en la prevalencia del Kissmate sobre el jaque mate tradicional.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-29T17:04:31.065Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "El 80.33% de las partidas bajo reglas originales terminan en Kissmate.",
+        "searchedAt": "2026-12-29T17:04:17.005Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.3989/hs.2017.005",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3989/hs.2017.005",
+            "title": "El Rey en las Partidas de Alfonso X: Su Vicariato Divino y su caracterización bajo esquemas de sacralidad",
+            "publicationDate": "2017-06-30",
+            "workType": "journal-article",
+            "authors": [
+              "Plácido Fernández-Viagas Escudero"
+            ],
+            "source": "Hispania Sacra",
+            "abstract": "El presente artículo puede ser caracterizado como un trabajo de historia cultural. Su objetivo es interpretar el vicariato divino del rey proclamado en las Partidas en el entramado jurídico y simbólico del que formaba parte, así como estudiar los esquemas de sacralidad bajo los que fue caracterizada su figura en este código. Para ello, aprovecharemos las aportaciones de sociólogos y antropólogos, que arrojan luz sobre un tema que divide a la historiografía.",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.3989/hs.2017.005",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv1grb9j3.5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv1grb9j3.5",
+            "title": "MARCO GENERAL DE LAS REGLAS DE ROTTERDAM",
+            "publicationDate": "2015-01-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El contrato de transporte internacional de mercancías puerta a puerta en las Reglas de Rotterdam",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv1grb9j3.5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv31zqcj7.5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv31zqcj7.5",
+            "title": "CONCEPTO Y ESTRUCTURA DE LAS REGLAS, PRINCIPIOS Y ELEMENTOS EN EL DERECHO",
+            "publicationDate": "2013-08-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El modelo de los principios del derecho",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv31zqcj7.5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.1866719.7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.1866719.7",
+            "title": "EL ESTILO SUASORIO DE LAS LEYES DE PARTIDAS",
+            "publicationDate": "2023-02-24",
+            "workType": "book-chapter",
+            "authors": [
+              "Manuel Batlle Vázquez"
+            ],
+            "source": "Libro Homenaje al inmarcesible jurista Jacobo De Las Leyes. Un jurista del siglo XXI en la época de las Partidas",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.1866719.7",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.22201/iij.24484873e.2009.125.4121",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22201/iij.24484873e.2009.125.4121",
+            "title": "El arbitraje del CIADI bajo las nuevas reglas de arbitraje en vigor a partir de abril de 2006",
+            "publicationDate": "2009-01-01",
+            "workType": "journal-article",
+            "authors": [
+              "Gabriela Álvarez Ávila"
+            ],
+            "source": "Boletín Mexicano de Derecho Comparado",
+            "abstract": "Número 125Mayo - Agosto 2009ISSN 0041 8633 EL ARBITRAJE DEL CIADI BAJO LAS NUEVAS REGLAS DE ARBITRAJE EN VIGOR A PARTIR DE ABRIL DE 2006* ICSID ARBITRATION UNDER THE NEW ICSID ARBITRATION RULES IN EFFECT AS FROM APRIL 2006 Gabriela ÁLVAREZ Á VILA** El arbitraje bajo los auspicios del Centro Internacional de Arreglo de Diferencias relativas a Inversiones (CIADI) ha tenido un impacto importante en los países de América Latina. El arbitraje CIADI no sólo requiere un consentimiento por escrito, sino también tiene condiciones ratione personae y ratione materiae que se tienen que cumplir. Este artículo aborda estos diferentes aspectos y tiene por objeto dar un panorama de las enmiendas a las Reglas de Arbitraje que entraron en vigor en abril de 2006. Palabras clave: arbitraje, inversiones, CIADI, enmiendas, inversión. * Artículo recibido el 18 de noviembre de 2008 y aceptado para su publicación el 16 de enero de 2009. El propósito de este ensayo es actualizar el trabajo publicado en 2002 en el Anuario Mexicano de Derecho Internacional, debido a las enmiendas a las Reglas de Arbitraje del CIADI que entraron en vigor en abril de 2006. ** Miembro de la representación de la República Bolivar",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22201/iij.24484873e.2009.125.4121",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La movilidad de la reina está condicionada por su distancia al rey adversario.",
+        "searchedAt": "2026-12-29T17:04:22.842Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7204678345",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7204678345",
+            "doi": null,
+            "title": "Las monedas de la bolsa del obispo de Málaga, Limosnero de la reina Isabel la Católica (1486-1487)",
+            "publicationDate": "2010-01-01",
+            "workType": "book-chapter",
+            "authors": [
+              "José María de Francisco Olmos"
+            ],
+            "source": "Docta Complutense (Universidad Complutense de Madrid)",
+            "abstract": "Estudio e identificación de las monedas mencionadas en el registro de Pedro de Toledo, obispo de Málaga, como limosnero de Isabel la Católica entre 1486 y 1487.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7204678345",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3203772337",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3203772337",
+            "doi": null,
+            "title": "El significado intelectual del Rey en la Monarquía parlamentaria: entre la democracia simulativa y la veracidad democrática",
+            "publicationDate": "2021-01-01",
+            "workType": "book-chapter",
+            "authors": [
+              "Eloy García López"
+            ],
+            "source": "Docta Complutense (Universidad Complutense de Madrid)",
+            "abstract": "En este nuevo marco reflexivo sobre la monarquía parlamentaria se hacen presentes también, desde luego, las razones que profundizan en el valor y en el significado contemporáneo de esta institución, traduciendo al momento presente la carga semántica de los conceptos clásicos en los que se ha resumido la función del monarca parlamentario: aconsejar, impulsar y advertir; y ubicando la institución en el contexto de un nuevo reinado, es decir, atendiendo al hecho de la propia novedad que incorpora siempre la sucesión en el trono. A este respecto, la sincronía entre la sucesión en la jefatura del Estado y la crisis territorial en Cataluña, donde a la postre el Rey Felipe VI adquiere un protagonismo específico con su discurso del 3 de octubre, obliga igualmente a replantearse el significado material y el propio encaje constitucional de su acción en defensa de la Constitución",
+            "citedByCount": 6,
+            "url": "https://openalex.org/W3203772337",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4387309463",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4387309463",
+            "doi": "https://doi.org/10.7203/puv-oa-593-1",
+            "title": "La tragedia de Mariam, la hermosa reina de los judíos / Elizabeth Cary. Edición bilingüe anotada, introducción y traducción",
+            "publicationDate": "2023-10-03",
+            "workType": "book",
+            "authors": [
+              "Víctor Huertas Martín"
+            ],
+            "source": "Universitat de València eBooks",
+            "abstract": "Annotated and bilingual edition, introduction and translation into Spanish by Víctor Huertas Martín of Elizabeth Cary's English tragedy THE TRAGEDY OF MARIAM, THE FAIR QUEEN OF JEWRY.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7203/puv-oa-593-1",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1584096375",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1584096375",
+            "doi": null,
+            "title": "La transición defensiva en el fútbol de élite: análisis de la Copa Mundial de la FIFA Sudáfrica 2010",
+            "publicationDate": "2015-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Miguel Ángel Andújar Casais"
+            ],
+            "source": "RUC (Universidade Da Coruña)",
+            "abstract": "Análisis de la Copa Mundial de la FIFA Sudáfrica 2010 Resumen La transición defensiva o ataque-defensa, es aquella que transcurre desde que el equipo pierde la posesión del balón en juego hasta que adopta un modelo táctico general defensivo. En este trabajo se ha pretendido analizar como finalizan, a efectos de resultado de la jugada, aquellas acciones que se inician con una transición defensiva. Consideramos que un equipo pierde la posesión del balón cuando en el equipo rival intervienen dos o más jugadores en contacto con el balón, un jugador adversario realiza dos o más toques al balón o finaliza la acción ofensiva por medio de un tiro con uno o más toques al balón A través de la metodología observacional y con un sistema de categorías hemos registrado 804 transiciones defensivas a partir de cuartos de final del Mundial de Fútbol Sudáfrica 2010. Después de realizar un análisis univariado hemos obtenido que las transiciones defensivas constituyen una casuística relativamente común, 100 por partido, lo que supone un promedio de 50 por equipo. Respecto a la eficacia, afirmamos que de cada 10 transiciones defensivas se recuperan en juego 4,28. La mayoría de los equipos de fútbol de ",
+            "citedByCount": 5,
+            "url": "https://openalex.org/W1584096375",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2740173226",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2740173226",
+            "doi": null,
+            "title": "La evolución de la propiedad de la tierra en Agaete",
+            "publicationDate": "2016-10-04",
+            "workType": "dissertation",
+            "authors": [
+              "María Del Pino Monzón García"
+            ],
+            "source": "Acceda (Universidad de Las Palmas de Gran Canaria)",
+            "abstract": "Programa de doctorado: Historiografía, Fuentes y Métodos de la Investigación Histórica, Bienio 2008/10. La fecha de publicación es la fecha de lectura",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2740173226",
+            "primaryField": "Economics, Econometrics and Finance"
+          },
+          {
+            "recordId": "crossref:10.19137/praxiseducativa-2017-210301",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.19137/praxiseducativa-2017-210301",
+            "title": "La calidad de la educación está condicionada por la calidad de nuestros profesores",
+            "publicationDate": "2017-12-01",
+            "workType": "journal-article",
+            "authors": [
+              "Maria Graciela Di Franco"
+            ],
+            "source": "Praxis Educativa",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.19137/praxiseducativa-2017-210301",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.22490/9789586518994.04",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22490/9789586518994.04",
+            "title": "Factores incidentes en la movilidad social y su impacto durante los primeros cinco años",
+            "publicationDate": "2022-11-04",
+            "workType": "book-chapter",
+            "authors": [
+              "Yarly Cecilia Reid García"
+            ],
+            "source": "Movilidad social de los egresados en una universidad a distancia: estudio longitudinal de tendencias en la universidad nacional abierta y a distancia",
+            "abstract": "Se entiende a la Movilidad Social como un ascenso, como el traslado que se de en una postura social a otra con mayor jerarquía, es además una expectativa de vida a la que se hace necesario trascender. Desde el aspecto educativo, la Movilidad Social es la que permite que se evalúe la efectividad de las Instituciones educativas en conjunto con los diversos programas académicos, averiguando sus efectos en sus estudiantes una vez que estos egresan. El presente capitulo tiene como objetivo conocer los factores que inciden en la movilidad social de los egresados y su impacto en los últimos cinco años. Los factores relacionados con la movilidad social son personales, sociales económicos que cuando se interacciones dan sentido y una buena dirección a los recorridos de vida que tiene cada persona.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22490/9789586518994.04",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.s5h9hxpj5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.s5h9hxpj5",
+            "title": "La mitad de la población está infectada por ‘Helicobacter pylori’: ¿podemos evitar su transmisión?",
+            "publicationDate": "2023-12-25",
+            "workType": "posted-content",
+            "authors": [
+              "Javier Montes"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.s5h9hxpj5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1590/s0104-12902019181104",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1590/s0104-12902019181104",
+            "title": "¿La información sobre salud está condicionada por la nacionalidad de los enfermos? El ébola como estudio de caso",
+            "publicationDate": "2019-09",
+            "workType": "journal-article",
+            "authors": [
+              "Alberto Peña Gómez",
+              "Raquel Rodríguez Díaz"
+            ],
+            "source": "Saúde e Sociedade",
+            "abstract": "Resumen La salud cada vez tiene más presencia en la prensa generalista, especialmente cuando los temas que se abordan afectan a países desarrollados. Esta investigación expone las diferencias que se generan en la cobertura periodista cuando ocurre un hecho relevante como pueda ser una epidemia y que afecta tanto a países occidentales como a países africanos subdesarrollados. El trabajo que presentamos evidencia que en la epidemia de Ébola, reconocida como tal por la Organización Mundial de la Salud en el año 2014, el volumen de las noticias sobre la epidemia solo aumentó la información relativa a esta enfermedad cuando hubo occidentales afectados directamente por la misma. Así se observa en los resultados que ofrece el análisis de contenido realizado en tres diarios de diferentes nacionalidades como son el español El País, el francés Le Figaro y el mexicano Reforma durante las fechas de marzo de 2014 a enero de 2015.",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.1590/s0104-12902019181104",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.8784612.17",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.8784612.17",
+            "title": "LA AUTONOMÍA DE LA VOLUNTAD EN LA EMPRESA MODERNA Y SU FUNCIONAMIENTO. ¿ESTÁ VULNERADA POR LA LEY DE SOCIEDADES?",
+            "publicationDate": "2023-01-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Lecciones jurídicas y económicas",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.8784612.17",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Las reinas son piezas invulnerables y no pueden realizar capturas.",
+        "searchedAt": "2026-12-29T17:04:26.010Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1930794269",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1930794269",
+            "doi": null,
+            "title": "Las metáforas de la melancolía: : un acercamiento desde la filosofía, la literatura y las artes plásticas",
+            "publicationDate": "2012-10-03",
+            "workType": "dissertation",
+            "authors": [
+              "Manuela Castro Santiago"
+            ],
+            "source": "Repositorio Institucional de la Universidad de Huelva (Universidad de Huelva)",
+            "abstract": "En el presente trabajo se exploran las distintas formas que adopta esta vaga e intensa propensión al desasosiego, territorio común de la filosofía, la literatura y el arte, que llamamos melancolía. Dicha experiencia se manifiesta lo largo de la historia de nuestra cultura a través de distintas manifestaciones artísticas y literarias, expresadas en metáforas como el dolor, el hastío, el vacío, la ironía, el anhelo por lo absoluto, la tendencia a perderse en laberintos, la preocupación por el tiempo y el gusto por expresarse mediante el aforismo como una forma de sublimación de la visión fragmentada de la realidad, entre otros",
+            "citedByCount": 3,
+            "url": "https://openalex.org/W1930794269",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2007625680",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2007625680",
+            "doi": "https://doi.org/10.5377/rpsp.v3i1.1333",
+            "title": "El Crimen Organizado en las Cárceles: Las Extorsiones desde los Centros Penales en El Salvador (2008-2009)",
+            "publicationDate": "2014-03-06",
+            "workType": "article",
+            "authors": [
+              "Juan Ricardo Gómez Hecht"
+            ],
+            "source": "Ventana Indiscreta",
+            "abstract": "Thisis an exploration of the crime of extortion in El Salvador, and the manner inwhich these illicit activities are planned, directed, and negotiated byorganized criminal groups from inside the different penitentiary facilitiesaround the country, and carried out through their networks. An in-depth studyof the literature, matched with empirical research brings to this paper ananalysis of the criminogenic conditions of a political, governmental, cultural-social,and economic nature, that come together in El Salvador to generate criminalorganizations operating from inside the correctional facilities, dedicated toextortion at the national and trans-national levels. The conclusion is that thestructures of organized crime inside the penitentiary centers are a threat tothe safety of the State. Illegal activities by these organizations underminethe State’s ability to provide services, protect individuals, and maintain thecitizens’ confidence in the government and the democratic system.DOI: http://dx.doi.org/10.5377/rpsp.v3i1.1333",
+            "citedByCount": 15,
+            "url": "https://doi.org/10.5377/rpsp.v3i1.1333",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4411236607",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4411236607",
+            "doi": "https://doi.org/10.20983/uacj-20242",
+            "title": "Las lecturas filosóficas de Jorge Luis Borges",
+            "publicationDate": "2025-01-01",
+            "workType": "book",
+            "authors": [
+              "Jorge Alan Flores Flores"
+            ],
+            "source": null,
+            "abstract": "Jorge Luis Borges hubiera leído con gozo y asombro este libro. Ya el hecho de la exhaustiva investigación bibliográfica de lo escrito por Borges y la clasificación de la totalidad de los “volúmenes desprendidos del corpus en cinco categorías”, junto con la creación consecuente de un modelo bibliográfico, cronológico y genérico, es extraordinario y encomiable. Las lecturas filosóficas de Jorge Luis Borges, es muchos libros con todo y su elegante economía y bella prosa.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20983/uacj-20242",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4309725670",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4309725670",
+            "doi": "https://doi.org/10.3726/b20027",
+            "title": "Mitos e identidades en las autoras hispánicas contemporáneas",
+            "publicationDate": "2022-11-23",
+            "workType": "book",
+            "authors": [
+              "Pilar Nieva de la Paz"
+            ],
+            "source": "Peter Lang eBooks",
+            "abstract": "Mitos e identidades en las autoras hispánicas contemporáneas Las revisiones de antiguos mitos y la formación de nuevos iconos en las creaciones de las autoras contemporáneas favorece la indagación en el proceso de construcción de la identidad colectiva y en la evolución de los roles de género en el siglo XX hasta la actualidad. Este volumen ofrece análisis de una selección de obras de narrativa, ensayo, poesía y teatro (con alguna incursión en danza, cómic y vídeo), que permiten comprender mejor procesos cruciales del acceso de las españolas a la Esfera pública (profesión, política, exilios…), y de su situación en la Esfera privada (conyugalidad, maternidad y responsabilidad en los cuidados). Se indaga también en las renovadoras técnicas que las autoras han empleado y en su recreación de modelos y estereotipos femeninos.",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.3726/b20027",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2040545510",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2040545510",
+            "doi": null,
+            "title": "La guerra en las sociedades primitivas: el caso de Irlanda céltica a través de sus mitos",
+            "publicationDate": "2001-01-01",
+            "workType": "article",
+            "authors": [
+              "Manuel de Miguel Ayala"
+            ],
+            "source": "Mayurqa: revista del Departament de Ciències Històriques i Teoria de les Arts",
+            "abstract": "En este artículo, analizaremos las causas que originan la guerra entre las sociedades de jefatura y las intentaremos aplicar sobre la sociedad celta y más concretamente en la sociedad de la Irlanda antigua. Para este tipo de análisis y su aplicación utilizaremos uno de tantos personajes heroicos: Cuchulain y sus ciclo mitológico e intentaremos saber sí un mito nos da la suficiente información para aplicar el estudio sobre los fundamentos de la guerra primitiva.",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W2040545510",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "crossref:10.5565/lib/9791388031328",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5565/lib/9791388031328",
+            "title": "Son las reinas",
+            "publicationDate": "2026-11-27",
+            "workType": "monograph",
+            "authors": [
+              "Jesús Piedrafita Arilla"
+            ],
+            "source": null,
+            "abstract": "El llibre sorgeix de la manca de bibliografia en castellà sobre la genètica i la millora de les abelles. Compendia la informació apareguda en la bibliografia científica internacional, sobretot la dels darrers vint anys, que no es troba a l'abast dels tècnics apícoles ni dels apicultors. Seguint l'esquema clàssic dels programes de millora, s'hi defineixen els objectius i criteris de selecció, les races que s'han d'utilitzar, els mètodes d'avaluació genètica i selecció, la depressió consanguínia i l'encreuament, i com s'estructuren els programes de millora. Per entendre el nucli central, el llibre recorda en uns capítols inicials la transmissió del material genètic, la genètica de les castes i del sexe, i els parentius de les abelles d'una colònia. Per acabar, s'hi presenten la conservació de recursos apícoles, en particular de l'abella negra ibèrica, així com el paper de la genètica en la lluita contra la varroosi i les funcions de la microbiota de les abelles.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5565/lib/9791388031328",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.996ad56ha",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.996ad56ha",
+            "title": "Las diferencias tributarias de las autonomías pueden parecer injustas pero son legales",
+            "publicationDate": "2021-09-20",
+            "workType": "posted-content",
+            "authors": [
+              "Benja Juanpere"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.996ad56ha",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18356/910adcae-es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18356/910adcae-es",
+            "title": "¿Qué son las indicaciones geográficas y cómo pueden protegerse?",
+            "publicationDate": "2004-03-08",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18356/910adcae-es",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.hey59agny",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.hey59agny",
+            "title": "Hacemos capturas de pantalla para no olvidar, pero pueden conseguir lo contrario",
+            "publicationDate": "2026-12-28",
+            "workType": "posted-content",
+            "authors": [
+              "Oliver León"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.hey59agny",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv1ddctw2.6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv1ddctw2.6",
+            "title": "¿PUEDEN RECONCILIARSE LAS AMNISTÍAS Y LA JUSTICIA INTERNACIONAL?",
+            "publicationDate": "2019-03-01",
+            "workType": "book-chapter",
+            "authors": [
+              "Louise Mallinder"
+            ],
+            "source": "??Son compatibles las amnist??as y la corte penal internacional?",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv1ddctw2.6",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "9b69900ab47a68e41a40",
+    "slug": "analisis-de-la-variante-penelope-chess-y-su-dinamica-de-victoria",
+    "title": "Análisis de la variante Penelope Chess y su dinámica de victoria",
+    "excerpt": "Un estudio computacional preliminar examina las reglas y los resultados de partidas en la variante de ajedrez Penelope Chess, destacando la prevalencia del Kissmate sobre el jaque mate convencional.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-29T23:21:47.058Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Mecánicas y reglas de Penelope Chess",
+        "paragraphs": [
+          "El trabajo define Penelope Chess como una variante donde las reinas intercambian sus posiciones iniciales, poseen invulnerabilidad y carecen de capacidad de captura. Un aspecto distintivo es que la movilidad de la reina está condicionada por su proximidad al rey adversario. El juego introduce el concepto de Kissmate, que permite la victoria al reunir al rey y la reina en casillas adyacentes, sumándose al jaque mate tradicional. El autor también propone una versión con reglas relajadas para la entrada en cautiverio, buscando diferenciar este sistema de otras variantes como Chivalry o Kiss the Queen."
+        ]
+      },
+      {
+        "heading": "Resultados del estudio computacional",
+        "paragraphs": [
+          "A través de un análisis de 4,300 partidas utilizando un motor de búsqueda alpha-beta de profundidad fija, el estudio reporta una clara predominancia del Kissmate. Bajo las reglas originales, este desenlace ocurrió en el 80.33% de los casos, frente a un 6.47% de jaques mate y un 13.21% de tablas. En la versión con reglas relajadas, los resultados muestran una tendencia similar con un 79.58% de Kissmates y un 14.37% de tablas. Los datos indican que las blancas obtuvieron una puntuación del 48.93% en el escenario original, considerando las tablas como medio punto."
+        ]
+      },
+      {
+        "heading": "Alcance y limitaciones de la investigación",
+        "paragraphs": [
+          "La investigación se presenta como un estudio computacional preliminar basado en un conjunto de datos limitado de 2,150 pares de partidas emparejadas. Aunque un piloto adicional de 16 partidas con mayor presupuesto de búsqueda sugiere que las victorias por reunión siguen siendo posibles con una búsqueda más profunda, los resultados actuales no permiten establecer conclusiones definitivas sobre el equilibrio total del juego. El análisis se centra en posicionar la variante dentro de la literatura de investigación sobre equilibrio de juegos, pero los hallazgos están sujetos a la profundidad de búsqueda del motor utilizado."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio identifica al Kissmate como el desenlace predominante en Penelope Chess, representando aproximadamente el 80% de las partidas analizadas. No obstante, los resultados se derivan de un estudio preliminar con motores de profundidad fija, lo que implica que la dinámica estratégica podría variar con capacidades de cómputo superiores."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Penelope Chess: Two Paths to Victory",
+        "url": "https://arxiv.org/abs/2612.41516"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
