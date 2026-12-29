@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T06:40:54.186Z",
+  "updatedAt": "2026-12-29T17:06:57.956Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -10425,26 +10425,26 @@
     {
       "id": "a822b26aca6afb40762f",
       "candidateTitle": "Charting a new path for inhalation NAMs: integrating single-cell biology, legacy data, and human-relevant models",
-      "generatedAt": "2026-12-26T01:04:15.945Z",
+      "generatedAt": "2026-12-29T17:06:57.956Z",
       "model": "@cf/google/gemma-4-26b-a4b-it",
-      "status": "rejected_insufficient_relevant_evidence",
+      "status": "draft_pending_editorial_review",
       "sourceMode": "multi_source_analysis",
       "draft": {
         "title": "Hacia un nuevo paradigma en la toxicología por inhalación: integración de biología de célula única y datos históricos",
-        "dek": "Propuesta de un marco metodológico basado en scRNA-seq y deconvolución computacional para mejorar la relevancia humana de los modelos de evaluación de seguridad respiratoria.",
-        "summary": "El desarrollo de Metodologías de Nuevo Enfoque (NAMs) busca reducir la experimentación animal en toxicología respiratoria. Sin embargo, los modelos actuales presentan dificultades para replicar la complejidad celular pulmonar y los mecanismos biológicos subyacentes, especialmente ante nanomateriales de carbono. Se propone un marco que integra la secuenciación de ARN de célula única (scRNA-seq) y la deconvolución de datos transcriptómicos heredados para establecer un atlas toxicológico con base mecánica.",
+        "dek": "Propuesta de un marco metodológico basado en scRNA-seq y deconvolución computacional para superar las limitaciones de los modelos actuales en la evaluación de nanomateriales.",
+        "summary": "El desarrollo de Metodologías de Nuevo Enfoque (NAMs) busca reducir la experimentación animal en toxicología respiratoria. Sin embargo, los modelos in vitro actuales presentan dificultades para replicar la complejidad celular pulmonar y los mecanismos biológicos subyacentes, especialmente ante nanomateriales de carbono. Se propone un marco que integre la secuenciación de ARN de célula única (scRNA-seq) y la deconvolución de datos transcriptómicos previos para establecer atlas toxicológicos con mayor relevancia humana.",
         "category": "biotecnologia",
         "sections": [
           {
             "heading": "Limitaciones de los modelos actuales en toxicología respiratoria",
-            "paragraph": "La toxicología por inhalación enfrenta desafíos críticos para lograr una evaluación de seguridad con alta relevancia humana. Según la fuente principal, los modelos in vitro actuales suelen reproducir resultados fenotípicos aislados sin capturar los mecanismos biológicos que impulsan los efectos adversos. Esta deficiencia es notable en el estudio de nanomateriales basados en carbono (CBNs), donde las interacciones entre propiedades fisicoquímicas y respuestas pulmonares regionales son aún complejas y difíciles de modelar con precisión mediante métodos convencionales.",
+            "paragraph": "La toxicología por inhalación enfrenta desafíos críticos en la evaluación de la exposición realista y la replicación de la complejidad celular del pulmón. Según la fuente principal, las NAMs actuales suelen reproducir resultados fenotípicos sin capturar los mecanismos biológicos que impulsan los efectos adversos. Esta deficiencia es notable en el estudio de nanomateriales basados en carbono (CBNs), donde las interacciones entre propiedades fisicoquímicas y respuestas regionales son aún inciertas, dificultando la validación de marcos mecánicos precisos.",
             "source_ids": [
               "openalex:https://openalex.org/W7254146417"
             ]
           },
           {
-            "heading": "Integración de scRNA-seq y herramientas computacionales",
-            "paragraph": "Para superar estas barreras, se propone utilizar la secuenciación de ARN de célula única (scRNA-seq) para identificar estados celulares dinámicos en poblaciones epiteliales, inmunes y mesenquimales. La literatura técnica sugiere que la integración de datos de diversas modalidades es un reto complejo; por ejemplo, el uso de modelos de aprendizaje profundo como scDART busca aprender relaciones entre scRNA-seq y scATAC-seq. Asimismo, herramientas como Monet permiten abordar la alta dimensionalidad y el ruido inherente a estos datos mediante espacios latentes basados en PCA, facilitando la integración de múltiples conjuntos de datos.",
+            "heading": "Integración de scRNA-seq y análisis computacional",
+            "paragraph": "Para mitigar estas brechas, se propone utilizar la secuenciación de ARN de célula única (scRNA-seq) para identificar estados celulares dinámicos en poblaciones epiteliales, inmunes y mesenquimales. La literatura técnica sugiere que la integración de datos de diversas modalidades, como scRNA-seq y scATAC-seq, requiere marcos de aprendizaje profundo para preservar las trayectorias celulares. Asimismo, el uso de herramientas de análisis de espacios latentes basados en PCA es fundamental para gestionar la naturaleza ruidosa y de alta dimensionalidad de estos datos transcriptómicos complejos.",
             "source_ids": [
               "crossref:10.1101/2021.04.16.440230",
               "crossref:10.1101/2020.06.08.140673"
@@ -10452,13 +10452,13 @@
           },
           {
             "heading": "Propuesta de un atlas toxicológico basado en mecanismos",
-            "paragraph": "El objetivo final es construir un atlas toxicológico anclado en mecanismos in vivo mediante la deconvolución computacional de conjuntos de datos transcriptómicos históricos. Al integrar estas firmas con marcos de Vías de Resultados Adversos (AOP), se busca que los estados celulares definidos sirvan como estándares de validación para las próximas generaciones de NAMs. Este enfoque permitiría estrategias de agrupación de materiales y lectura cruzada (read-across), maximizando el valor de los datos existentes bajo los principios de las 3R para reducir el uso de animales.",
+            "paragraph": "El objetivo final es construir un atlas toxicológico anclado en mecanismos in vivo mediante la deconvolución computacional de conjuntos de datos transcriptómicos heredados. Al integrar estas firmas con marcos de Rutas de Resultados Adversos (AOP), se busca facilitar estrategias de agrupación de materiales y lectura cruzada (read-across). Este enfoque pretende transformar los estados celulares definidos in vivo en puntos de referencia para la validación de las próximas generaciones de NAMs, maximizando el valor de los datos históricos bajo los principios de las 3R.",
             "source_ids": [
               "openalex:https://openalex.org/W7254146417"
             ]
           }
         ],
-        "conclusion": "La propuesta busca transicionar de modelos fenotípicos hacia modelos mecanísticos mediante la integración de biología de célula única y datos históricos. Si bien las herramientas computacionales para la integración de datos (como scDART o Monet) existen, la eficacia de este nuevo marco para predecir respuestas a nanomateriales de carbono depende de la capacidad de establecer estados celulares in vivo como referentes válidos. La investigación subraya la necesidad de conectar la complejidad celular con la toxicología predictiva."
+        "conclusion": "La propuesta busca transicionar de modelos fenotípicos hacia modelos mecanísticos mediante la integración de biología de célula única y datos históricos. Si bien la integración de datos multi-ómicos y la deconvolución computacional ofrecen una vía prometedora para crear atlas de toxicidad, la eficacia de este marco depende de la capacidad para capturar con precisión las interacciones celulares complejas y superar el ruido inherente a los datos de alta dimensionalidad."
       },
       "references": [
         {
@@ -10535,12 +10535,14 @@
           "generatedAt": "2026-12-25T18:37:22.182Z",
           "rejectedAt": "2026-12-25T18:37:40.172Z",
           "reason": "Las referencias externas no superaron el filtro de coincidencia temática entre el tema del candidato y los títulos/resúmenes bibliográficos."
+        },
+        {
+          "status": "rejected_insufficient_relevant_evidence",
+          "generatedAt": "2026-12-26T01:04:15.945Z",
+          "rejectedAt": "2026-12-26T01:05:02.355Z",
+          "reason": "Las referencias externas no superaron el filtro de coincidencia temática entre el tema del candidato y los títulos/resúmenes bibliográficos."
         }
-      ],
-      "editorialRejection": {
-        "rejectedAt": "2026-12-26T01:05:02.355Z",
-        "reason": "Las referencias externas no superaron el filtro de coincidencia temática entre el tema del candidato y los títulos/resúmenes bibliográficos."
-      }
+      ]
     },
     {
       "id": "c15a631aad3686bdbe1f",
@@ -13089,6 +13091,106 @@
       ],
       "proposalPath": "editorial/proposals/bdeaac427a2861f142fe.json",
       "proposalCommittedAt": "2026-12-29T06:40:54.186Z"
+    },
+    {
+      "id": "6792515fdd87e35fc127",
+      "candidateTitle": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+      "generatedAt": "2026-12-29T17:05:25.537Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de ReBound: Optimización de la fase de prefill en modelos Mamba mediante poda de límites",
+        "dek": "Un nuevo método de poda sin entrenamiento busca reducir la carga computacional en la fase de prefill de los modelos Mamba, manteniendo la precisión en tareas de contexto largo.",
+        "summary": "El documento presenta ReBound, una técnica de poda de límites consciente de la lectura diseñada para mejorar la eficiencia de los modelos de lenguaje Mamba durante la fase de prefill. El método propone eliminar representaciones de frontera de bajo impacto tras procesar una capa completa, utilizando una métrica combinada para identificar capas seguras sin necesidad de reentrenamiento.",
+        "category": "inteligencia-artificial",
+        "sections": [
+          {
+            "heading": "Mecanismo de poda y metodología ReBound",
+            "paragraph": "El estudio aborda la ineficiencia en la fase de prefill de los modelos Mamba, donde cada token del prompt se procesa a través de todas las capas. ReBound propone un método de poda de límites que no requiere entrenamiento adicional. La técnica consiste en ejecutar una capa Mamba seleccionada en su longitud completa para luego eliminar las representaciones de frontera que presentan un bajo impacto antes de las capas descendentes. Para la selección, utiliza una puntuación compuesta por la media de canal delta, la energía de actualización selectiva y la proximidad a la lectura autorregresiva final.",
+            "source_ids": [
+              "primary:6792515fdd87e35fc127"
+            ]
+          },
+          {
+            "heading": "Evaluación de rendimiento y métricas de precisión",
+            "paragraph": "En las pruebas realizadas con el modelo Mamba-1 2.8B, una reducción del 10% en los FLOPs permitió alcanzar una precisión promedio de 68.0% en lm-evaluation-harness, situándose solo 0.62 puntos por debajo del modelo base. Asimismo, el aumento en la perplejidad de continuación en WikiText-103 fue de apenas un 0.61%. El análisis de ablación de siete vías indica que la combinación completa de las tres métricas de puntuación es la más efectiva. Además, se observaron transiciones nítidas en las capas seguras de poda para Mamba-1 2.8B en la capa L44 y para Mamba-2 2.7B en la L52.",
+            "source_ids": [
+              "primary:6792515fdd87e35fc127"
+            ]
+          },
+          {
+            "heading": "Capacidad de contexto largo y comparativa",
+            "paragraph": "El trabajo evalúa la eficacia de ReBound en cinco tareas de LongBench, donde los resultados sugieren que el método preserva la calidad del contexto largo de manera sustancialmente superior al método DTP basado únicamente en la métrica delta. Este comportamiento se observó en ambas arquitecturas evaluadas. El estudio también menciona mediciones de rendimiento de hardware, aunque los datos presentados en el extracto se limitan a una reducción aproximada del 14.8%, dejando abierta la caracterización completa de la eficiencia en sistemas físicos.",
+            "source_ids": [
+              "primary:6792515fdd87e35fc127"
+            ]
+          }
+        ],
+        "conclusion": "ReBound se presenta como una alternativa eficiente para optimizar el prefill en modelos Mamba mediante una poda basada en la relevancia de las representaciones de frontera. Si bien los resultados muestran una degradación mínima en la precisión y la perplejidad con una reducción del 10% en FLOPs, la efectividad del método depende de una puntuación combinada específica y de la identificación precisa de capas seguras mediante calibración KL."
+      },
+      "references": [
+        {
+          "recordId": "primary:6792515fdd87e35fc127",
+          "provider": "Fuente primaria",
+          "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+          "abstract": "arXiv:2612.41482v1 Announce Type: new Abstract: Mamba language models make autoregressive decoding efficient, but prefill still processes every prompt token through every layer. We propose ReBound, a training-free readout-aware boundary pruning method that runs the selected Mamba layer at full length and then removes low-impact boundary representations before downstream layers. Its score combines channel-mean $\\Delta$, selective-update energy, and proximity to the final autoregressive readout, while a calibration-only KL sweep selects the earliest behaviorally safe pruning layer. At 10% FLOP reduction on Mamba-1 2.8B, ReBound reaches 68.0% average lm-evaluation-harness accuracy, only 0.62 points below baseline, and raises WikiText-103 continuation perplexity by only 0.61%. A complete seven-way score ablation shows that the full $\\Delta+E+P$ score is best, and calibration generalizes across architectures, with sharp safe-layer transitions at L44 for Mamba-1 2.8B and L52 for Mamba-2 2.7B. On five LongBench tasks, ReBound preserves long-context quality substantially better than $\\Delta$-only DTP on both architectures. Measured hardware performance at a separate, approximately 14.8% pr",
+          "publicationDate": "2026-12-29T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.41482",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "d46fe6e71f0a3306de60",
+      "candidateTitle": "What Prediction Error Leaves Out: Computational tractability and the representation of visual relations",
+      "generatedAt": "2026-12-29T17:05:37.444Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la tractabilidad computacional en la representación de relaciones visuales",
+        "dek": "Un estudio mediante modelos jerárquicos de selección visual examina cómo la estructura de la información afecta la precisión en la comparación de orientaciones.",
+        "summary": "El trabajo investiga la discrepancia entre el error de predicción y la precisión conductual en tareas de comparación visual, utilizando un modelo de selección jerárquica para analizar la representación de segmentos de línea.",
+        "category": "tecnologia",
+        "sections": [
+          {
+            "heading": "Modelado de la selección visual jerárquica",
+            "paragraph": "La investigación aborda la pregunta de si la precisión en la comparación de orientaciones de segmentos de línea varía según si los estímulos se seleccionan de forma simultánea o secuencial. Para ello, se emplea un modelo jerárquico de selección visual donde cada rama puede seleccionar un estímulo a la vez. El estudio introduce una variable crítica: el cambio de orientación del primer segmento mientras se realiza la selección del segundo, lo que permite evaluar cómo la estructura de la jerarquía influye en la captura de la información visual.",
+            "source_ids": [
+              "primary:d46fe6e71f0a3306de60"
+            ]
+          },
+          {
+            "heading": "Discrepancias entre error de predicción y precisión",
+            "paragraph": "Un hallazgo central del estudio es que dos configuraciones de visualización distintas pueden generar el mismo error de predicción global y la misma energía libre variacional mínima. Sin embargo, esto no se traduce en un desempeño equivalente en tareas prácticas. Los autores demuestran que, bajo estas condiciones de igualdad en los indicadores de error, la precisión en una tarea de paridad de cuatro elementos puede variar drásticamente, registrando un 77.44% en una condición frente a un 50% en la otra.",
+            "source_ids": [
+              "primary:d46fe6e71f0a3306de60"
+            ]
+          },
+          {
+            "heading": "Representación de la información y pérdida de datos",
+            "paragraph": "El análisis se extiende a la forma en que se representa el resultado de una comparación visual. Se plantea la posibilidad de que un observador determine con certeza que dos estímulos comparten la misma orientación sin conocer el valor individual de cada una. El trabajo deriva las condiciones matemáticas bajo las cuales esta información se pierde al intentar representar las orientaciones de forma independiente, sugiriendo que la representación de relaciones no siempre preserva los datos de los componentes individuales.",
+            "source_ids": [
+              "primary:d46fe6e71f0a3306de60"
+            ]
+          }
+        ],
+        "conclusion": "El estudio revela que el error de predicción y la energía libre variacional no son indicadores suficientes para predecir la precisión en tareas de comparación visual. Se concluye que la tractabilidad computacional y la estructura de la jerarquía de selección pueden provocar una pérdida de información sobre las orientaciones individuales, afectando la capacidad de representar relaciones visuales de manera independiente."
+      },
+      "references": [
+        {
+          "recordId": "primary:d46fe6e71f0a3306de60",
+          "provider": "Fuente primaria",
+          "title": "What Prediction Error Leaves Out: Computational tractability and the representation of visual relations",
+          "abstract": "arXiv:2612.42707v1 Announce Type: new Abstract: Two line segments may be tilted in the same or in opposite directions. Would an observer be equally accurate in comparing their orientations if the two line segments were selected simultaneously or one after the other? In the present work, we address this question using a simple hierarchical model of visual selection. We vary the number of cued stimuli associated with each branch of the hierarchy. Each branch can select one stimulus at a time. When the orientations change during a trial, the first line segment may have changed its orientation by the time the second one is selected. We show that two displays can give rise to the same overall prediction error and the same minimum variational free energy, although accuracy on a four-item parity task is 77.44% in one condition and 50% in the other. We further examine how the outcome of a comparison is represented. For instance, one can be fairly certain that two stimuli have the same orientation without knowing the orientation of either stimulus. We derive the conditions under which this information is lost on representing the two orientations independently. Our results suggest that in or",
+          "publicationDate": "2026-12-29T05:00:00.000Z",
+          "source": "arXiv — Neuroscience",
+          "url": "https://arxiv.org/abs/2612.42707",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
