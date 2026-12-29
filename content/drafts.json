@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T17:07:03.313Z",
+  "updatedAt": "2026-12-29T23:21:41.830Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -10425,40 +10425,41 @@
     {
       "id": "a822b26aca6afb40762f",
       "candidateTitle": "Charting a new path for inhalation NAMs: integrating single-cell biology, legacy data, and human-relevant models",
-      "generatedAt": "2026-12-29T17:06:57.956Z",
+      "generatedAt": "2026-12-29T23:21:19.822Z",
       "model": "@cf/google/gemma-4-26b-a4b-it",
-      "status": "rejected_insufficient_relevant_evidence",
+      "status": "draft_pending_editorial_review",
       "sourceMode": "multi_source_analysis",
       "draft": {
-        "title": "Hacia un nuevo paradigma en la toxicología por inhalación: integración de biología de célula única y datos históricos",
+        "title": "Hacia un nuevo paradigma en toxicología por inhalación: integración de biología de célula única y modelos humanos",
         "dek": "Propuesta de un marco metodológico basado en scRNA-seq y deconvolución computacional para superar las limitaciones de los modelos actuales en la evaluación de nanomateriales.",
-        "summary": "El desarrollo de Metodologías de Nuevo Enfoque (NAMs) busca reducir la experimentación animal en toxicología respiratoria. Sin embargo, los modelos in vitro actuales presentan dificultades para replicar la complejidad celular pulmonar y los mecanismos biológicos subyacentes, especialmente ante nanomateriales de carbono. Se propone un marco que integre la secuenciación de ARN de célula única (scRNA-seq) y la deconvolución de datos transcriptómicos previos para establecer atlas toxicológicos con mayor relevancia humana.",
+        "summary": "El desarrollo de Metodologías de Nuevo Enfoque (NAMs) busca reducir la experimentación animal en toxicología respiratoria. Sin embargo, los modelos in vitro actuales presentan dificultades para replicar la complejidad celular pulmonar y los mecanismos biológicos subyacentes, especialmente ante nanomateriales de carbono. Se propone un marco que integre la secuenciación de ARN de célula única (scRNA-seq) y datos transcriptómicos históricos para establecer atlas toxicológicos con mayor relevancia humana.",
         "category": "biotecnologia",
         "sections": [
           {
-            "heading": "Limitaciones de los modelos actuales en toxicología respiratoria",
-            "paragraph": "La toxicología por inhalación enfrenta desafíos críticos en la evaluación de la exposición realista y la replicación de la complejidad celular del pulmón. Según la fuente principal, las NAMs actuales suelen reproducir resultados fenotípicos sin capturar los mecanismos biológicos que impulsan los efectos adversos. Esta deficiencia es notable en el estudio de nanomateriales basados en carbono (CBNs), donde las interacciones entre propiedades fisicoquímicas y respuestas regionales son aún inciertas, dificultando la validación de marcos mecánicos precisos.",
+            "heading": "Desafíos en la evaluación de la toxicidad por inhalación",
+            "paragraph": "La toxicología respiratoria enfrenta retos críticos para lograr una evaluación de seguridad con relevancia humana, debido a la dificultad de replicar la complejidad celular del pulmón y realizar una exposición realista. Según la fuente principal, los modelos actuales de NAMs suelen reproducir resultados fenotípicos sin capturar los mecanismos biológicos que impulsan los efectos adversos. Esta limitación es notable en nanomateriales basados en carbono (CBNs), donde las interacciones entre propiedades fisicoquímicas y respuestas regionales del pulmón son aún insuficientes para su modelado preciso.",
             "source_ids": [
               "openalex:https://openalex.org/W7254146417"
             ]
           },
           {
-            "heading": "Integración de scRNA-seq y análisis computacional",
-            "paragraph": "Para mitigar estas brechas, se propone utilizar la secuenciación de ARN de célula única (scRNA-seq) para identificar estados celulares dinámicos en poblaciones epiteliales, inmunes y mesenquimales. La literatura técnica sugiere que la integración de datos de diversas modalidades, como scRNA-seq y scATAC-seq, requiere marcos de aprendizaje profundo para preservar las trayectorias celulares. Asimismo, el uso de herramientas de análisis de espacios latentes basados en PCA es fundamental para gestionar la naturaleza ruidosa y de alta dimensionalidad de estos datos transcriptómicos complejos.",
+            "heading": "Integración de scRNA-seq y datos transcriptómicos",
+            "paragraph": "Para mitigar estas deficiencias, se propone integrar la secuenciación de ARN de célula única (scRNA-seq) con la deconvolución computacional de conjuntos de datos históricos. La literatura técnica sugiere que el análisis de scRNA-seq permite identificar estados celulares dinámicos en poblaciones epiteliales, inmunes y mesenquimales. Aunque herramientas como Monet facilitan la integración de datos mediante espacios latentes basados en PCA (crossref:10.1101/2020.06.08.140673), la propuesta central radica en utilizar estos estados celulares definidos in vivo como puntos de referencia para validar las nuevas metodologías de evaluación.",
             "source_ids": [
-              "crossref:10.1101/2021.04.16.440230",
+              "openalex:https://openalex.org/W7254146417",
               "crossref:10.1101/2020.06.08.140673"
             ]
           },
           {
-            "heading": "Propuesta de un atlas toxicológico basado en mecanismos",
-            "paragraph": "El objetivo final es construir un atlas toxicológico anclado en mecanismos in vivo mediante la deconvolución computacional de conjuntos de datos transcriptómicos heredados. Al integrar estas firmas con marcos de Rutas de Resultados Adversos (AOP), se busca facilitar estrategias de agrupación de materiales y lectura cruzada (read-across). Este enfoque pretende transformar los estados celulares definidos in vivo en puntos de referencia para la validación de las próximas generaciones de NAMs, maximizando el valor de los datos históricos bajo los principios de las 3R.",
+            "heading": "Aplicación en nanomateriales y rutas de resultados adversos",
+            "paragraph": "La investigación destaca que las nanopartículas y los nanotubos de carbono, pese a su composición elemental similar, activan redes de comunicación intercelular y estados celulares distintos. El objetivo es construir un atlas toxicológico anclado mecánicamente mediante la integración de firmas celulares con marcos de Rutas de Resultados Adversos (AOP). Este enfoque busca maximizar el valor de los datos históricos bajo los principios de las 3R, permitiendo estrategias de agrupación de materiales y lectura cruzada (read-across) más robustas, aunque la eficacia total de esta integración sigue siendo un objetivo de desarrollo.",
             "source_ids": [
-              "openalex:https://openalex.org/W7254146417"
+              "openalex:https://openalex.org/W7254146417",
+              "crossref:10.1101/2021.04.16.440230"
             ]
           }
         ],
-        "conclusion": "La propuesta busca transicionar de modelos fenotípicos hacia modelos mecanísticos mediante la integración de biología de célula única y datos históricos. Si bien la integración de datos multi-ómicos y la deconvolución computacional ofrecen una vía prometedora para crear atlas de toxicidad, la eficacia de este marco depende de la capacidad para capturar con precisión las interacciones celulares complejas y superar el ruido inherente a los datos de alta dimensionalidad."
+        "conclusion": "La propuesta busca transicionar de modelos fenotípicos simples a marcos mecanísticos complejos mediante el uso de biología de célula única y herramientas computacionales. Si bien la integración de datos scRNA-seq y datasets históricos ofrece una ruta para crear atlas toxicológicos predictivos, la capacidad de estos modelos para replicar con exactitud la respuesta pulmonar ante nanomateriales sigue siendo un área de investigación activa y no un hecho plenamente consolidado."
       },
       "references": [
         {
@@ -10541,12 +10542,14 @@
           "generatedAt": "2026-12-26T01:04:15.945Z",
           "rejectedAt": "2026-12-26T01:05:02.355Z",
           "reason": "Las referencias externas no superaron el filtro de coincidencia temática entre el tema del candidato y los títulos/resúmenes bibliográficos."
+        },
+        {
+          "status": "rejected_insufficient_relevant_evidence",
+          "generatedAt": "2026-12-29T17:06:57.956Z",
+          "rejectedAt": "2026-12-29T17:07:03.100Z",
+          "reason": "Las referencias externas no superaron el filtro de coincidencia temática entre el tema del candidato y los títulos/resúmenes bibliográficos."
         }
-      ],
-      "editorialRejection": {
-        "rejectedAt": "2026-12-29T17:07:03.100Z",
-        "reason": "Las referencias externas no superaron el filtro de coincidencia temática entre el tema del candidato y los títulos/resúmenes bibliográficos."
-      }
+      ]
     },
     {
       "id": "c15a631aad3686bdbe1f",
@@ -13199,6 +13202,156 @@
       ],
       "proposalPath": "editorial/proposals/d46fe6e71f0a3306de60.json",
       "proposalCommittedAt": "2026-12-29T17:07:03.313Z"
+    },
+    {
+      "id": "34024320c2603d878de1",
+      "candidateTitle": "Moving academia towards its safe and just space: Reflections on activating scientists",
+      "generatedAt": "2026-12-29T23:20:24.464Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis del modelo Doughnut Academia para la transformación de la cultura universitaria",
+        "dek": "Un estudio reflexivo sobre cómo la transición de un modelo basado en la competitividad hacia un enfoque de límites planetarios podría catalizar la acción climática en la academia.",
+        "summary": "El ensayo de Urai y Kelly examina la desconexión entre el potencial de las universidades para liderar la acción climática y su desempeño actual, atribuido a una cultura académica centrada en métricas y comercialización. Las autoras proponen el marco 'Doughnut Academia' y evalúan la implementación de talleres participativos como método para fomentar el cambio cultural y la integración interdisciplinaria.",
+        "category": "naturaleza",
+        "sections": [
+          {
+            "heading": "Obstáculos culturales en la acción climática académica",
+            "paragraph": "El trabajo identifica que la cultura académica contemporánea actúa como un impedimento para la acción climática transformadora. Según las autoras, el enfoque predominante en la comercialización, el uso de métricas de rendimiento y la competitividad institucional limita la capacidad de las universidades para liderar cambios significativos. Este escenario plantea una contradicción entre el potencial de las instituciones educativas y su capacidad real de ejecución frente a la crisis climática global.",
+            "source_ids": [
+              "primary:34024320c2603d878de1"
+            ]
+          },
+          {
+            "heading": "El marco de la Doughnut Academia",
+            "paragraph": "Para abordar estas limitaciones, el ensayo propone el concepto de 'Doughnut Academia', una visión alternativa fundamentada en el marco de la 'Economía de la Rosquilla' de Kate Raworth. Este modelo busca orientar las prácticas académicas para que operen dentro de los límites humanos y planetarios. El objetivo central es iniciar un cambio cultural profundo dentro de las comunidades científicas, promoviendo una estructura que priorice la sostenibilidad sobre los modelos de competencia tradicionales.",
+            "source_ids": [
+              "primary:34024320c2603d878de1"
+            ]
+          },
+          {
+            "heading": "Implementación de metodologías participativas",
+            "paragraph": "La investigación reflexiona sobre el desarrollo de talleres participativos diseñados para catalizar dicho cambio cultural. Los participantes de estas sesiones reportaron impactos positivos en diversas áreas, incluyendo la investigación, la enseñanza, la incidencia institucional, el activismo y la comunicación científica. El texto destaca el valor de los enfoques de base (bottom-up) para facilitar el diálogo sobre la acción climática entre colegas de distintas disciplinas académicas.",
+            "source_ids": [
+              "primary:34024320c2603d878de1"
+            ]
+          }
+        ],
+        "conclusion": "El documento propone que la transición hacia una 'Doughnut Academia' requiere un cambio en la cultura institucional para superar la competitividad y las métricas actuales. Si bien los talleres participativos muestran resultados positivos en la motivación y el compromiso de los académicos, el éxito de este modelo depende de su capacidad para integrar diversas disciplinas en un diálogo efectivo sobre la acción climática."
+      },
+      "references": [
+        {
+          "recordId": "primary:34024320c2603d878de1",
+          "provider": "Fuente primaria",
+          "title": "Moving academia towards its safe and just space: Reflections on activating scientists",
+          "abstract": "by Anne E. Urai, Clare Kelly Universities have immense potential to lead transformative climate action, yet they are largely failing to do so. We previously identified academic culture—with its focus on commercialization, metrics, and competitiveness—as an impediment to academic climate action. Building on Kate Raworth’s Doughnut Economics framework, we proposed an alternative vision, Doughnut Academia, which offers lessons for staying within human and planetary boundaries and issues a call to action that starts with culture change in academic communities. In this essay, we reflect on the process of developing a participatory Doughnut Academia workshop, which aims to catalyze culture change and encourage people to find their own ways to engage. Participants report that the workshop had multiple positive, enabling impacts on their research, teaching, institutional advocacy, activism, and science communication. To encourage independent dissemination and wider engagement, we provide materials and advice for hosting the workshop. Finally, we reflect on the value of bottom-up approaches, such as our workshop, for bringing colleagues from all disciplines into dialogue about climate actio",
+          "publicationDate": "2026-12-29T14:00:00.000Z",
+          "source": "PLOS Climate",
+          "url": "https://journals.plos.org/climate/article?id=10.1371%2Fjournal.pclm.0001122",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "9b69900ab47a68e41a40",
+      "candidateTitle": "Penelope Chess: Two Paths to Victory",
+      "generatedAt": "2026-12-29T23:20:58.027Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la variante Penelope Chess y su dinámica de victoria",
+        "dek": "Un estudio computacional preliminar examina las reglas y los resultados de partidas en la variante de ajedrez Penelope Chess, destacando la prevalencia del Kissmate sobre el jaque mate convencional.",
+        "summary": "El documento analiza la variante de ajedrez denominada Penelope Chess, caracterizada por la invulnerabilidad de las reinas y la existencia de una condición de victoria alternativa llamada Kissmate. Mediante un estudio de 4,300 partidas con un motor alpha-beta, se evalúan las probabilidades de distintos desenlaces bajo reglas originales y relajadas.",
+        "category": "inteligencia-artificial",
+        "sections": [
+          {
+            "heading": "Mecánicas y reglas de Penelope Chess",
+            "paragraph": "El trabajo define Penelope Chess como una variante donde las reinas intercambian sus posiciones iniciales, poseen invulnerabilidad y carecen de capacidad de captura. Un aspecto distintivo es que la movilidad de la reina está condicionada por su proximidad al rey adversario. El juego introduce el concepto de Kissmate, que permite la victoria al reunir al rey y la reina en casillas adyacentes, sumándose al jaque mate tradicional. El autor también propone una versión con reglas relajadas para la entrada en cautiverio, buscando diferenciar este sistema de otras variantes como Chivalry o Kiss the Queen.",
+            "source_ids": [
+              "primary:9b69900ab47a68e41a40"
+            ]
+          },
+          {
+            "heading": "Resultados del estudio computacional",
+            "paragraph": "A través de un análisis de 4,300 partidas utilizando un motor de búsqueda alpha-beta de profundidad fija, el estudio reporta una clara predominancia del Kissmate. Bajo las reglas originales, este desenlace ocurrió en el 80.33% de los casos, frente a un 6.47% de jaques mate y un 13.21% de tablas. En la versión con reglas relajadas, los resultados muestran una tendencia similar con un 79.58% de Kissmates y un 14.37% de tablas. Los datos indican que las blancas obtuvieron una puntuación del 48.93% en el escenario original, considerando las tablas como medio punto.",
+            "source_ids": [
+              "primary:9b69900ab47a68e41a40"
+            ]
+          },
+          {
+            "heading": "Alcance y limitaciones de la investigación",
+            "paragraph": "La investigación se presenta como un estudio computacional preliminar basado en un conjunto de datos limitado de 2,150 pares de partidas emparejadas. Aunque un piloto adicional de 16 partidas con mayor presupuesto de búsqueda sugiere que las victorias por reunión siguen siendo posibles con una búsqueda más profunda, los resultados actuales no permiten establecer conclusiones definitivas sobre el equilibrio total del juego. El análisis se centra en posicionar la variante dentro de la literatura de investigación sobre equilibrio de juegos, pero los hallazgos están sujetos a la profundidad de búsqueda del motor utilizado.",
+            "source_ids": [
+              "primary:9b69900ab47a68e41a40"
+            ]
+          }
+        ],
+        "conclusion": "El estudio identifica al Kissmate como el desenlace predominante en Penelope Chess, representando aproximadamente el 80% de las partidas analizadas. No obstante, los resultados se derivan de un estudio preliminar con motores de profundidad fija, lo que implica que la dinámica estratégica podría variar con capacidades de cómputo superiores."
+      },
+      "references": [
+        {
+          "recordId": "primary:9b69900ab47a68e41a40",
+          "provider": "Fuente primaria",
+          "title": "Penelope Chess: Two Paths to Victory",
+          "abstract": "arXiv:2612.41516v1 Announce Type: new Abstract: Penelope Chess, originally introduced as Kiss Chess on 14 February 2013, is a chess variant in which the initial positions of the queens are exchanged, the queens are non-capturing and invulnerable, and a queen's mobility depends on its distance from the opposing king. In addition to ordinary checkmate, a player wins by legally reuniting their own king and queen on adjacent squares, an outcome called Kissmate. This paper specifies the original rules and a relaxed alternative for entry into captivity, and reports a preliminary computational study of 4,300 games (2,150 matched pairs) using a fixed-depth alpha-beta engine. Under the original rules, 80.33% of games ended in Kissmate, 6.47% in checkmate, and 13.21% in draws; White scored 48.93%, counting a draw as half a point. The relaxed rule produced 79.58% Kissmates, 6.05% checkmates, and 14.37% draws. We position the game relative to Chivalry, Kiss the Queen, and other related variants, and discuss its strategic mechanisms in light of published game-balance research. An additional 16-game higher-budget pilot confirms that reunion victories remain possible with deeper search. Exhaustiv",
+          "publicationDate": "2026-12-29T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.41516",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "31a462b7fe08cb98ad67",
+      "candidateTitle": "Comparative Evaluation of Storage Conditions for Equine Leucocyte-Poor Platelet-Rich Plasma (P-PRP)—Effects of Anticoagulants and Storage Temperatures on Platelet Count and Cytokine Profile",
+      "generatedAt": "2026-12-29T23:21:41.830Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Evaluación de las condiciones de almacenamiento en plasma rico en plaquetas equino (P-PRP)",
+        "dek": "Un estudio analiza cómo la temperatura y el tipo de anticoagulante afectan el recuento de plaquetas y el perfil de citoquinas en muestras de P-PRP durante siete días.",
+        "summary": "La investigación examina el impacto de dos anticoagulantes (ACD-A y SC) y dos temperaturas (4 °C y −20 °C) sobre la estabilidad del plasma rico en plaquetas leucocitario-pobre (P-PRP) en caballos. Los resultados indican variaciones significativas en el recuento plaquetario y en la concentración de la citoquina IFN-γ según las condiciones aplicadas.",
+        "category": "biotecnologia",
+        "sections": [
+          {
+            "heading": "Metodología y variables de estudio",
+            "paragraph": "El estudio se centró en investigar los efectos de diversas condiciones de almacenamiento a corto plazo en el plasma rico en plaquetas leucocitario-pobre (P-PRP) de origen equino. Para ello, se utilizaron muestras de sangre total de ocho caballos, procesando el P-PRP mediante dos tipos de anticoagulantes: solución de dextrosa de citrato ácido tipo A (ACD-A) y citrato de sodio (SC). Las muestras se sometieron a dos regímenes térmicos, 4 °C y −20 °C, durante un periodo de siete días, evaluando el recuento de plaquetas en los días 0, 3, 5 y 7, además de medir concentraciones de citoquinas mediante la técnica ELISA.",
+            "source_ids": [
+              "primary:31a462b7fe08cb98ad67"
+            ]
+          },
+          {
+            "heading": "Impacto en el recuento de plaquetas",
+            "paragraph": "Los datos revelaron una disminución significativa en el recuento de plaquetas para ambos anticoagulantes entre el día 0 y el día 3 de almacenamiento. Al comparar las condiciones, se observó que el almacenamiento a 4 °C mantuvo recuentos de plaquetas significativamente más altos que el almacenamiento a −20 °C durante los días 3, 5 y 7. Asimismo, el uso del anticoagulante ACD-A resultó en recuentos superiores en comparación con el citrato de sodio (SC) en todos los puntos temporales analizados, mostrando una diferencia estadística relevante en la preservación de estas células.",
+            "source_ids": [
+              "primary:31a462b7fe08cb98ad67"
+            ]
+          },
+          {
+            "heading": "Perfil de citoquinas y limitaciones",
+            "paragraph": "En cuanto al perfil de citoquinas, las concentraciones de IL-1β e IL-10 no mostraron efectos significativos derivados de las condiciones de almacenamiento. No obstante, la citoquina IFN-γ presentó variaciones: en el grupo con SC, las concentraciones fueron menores a −20 °C que a 4 °C, y también menores que en el grupo ACD-A en los días 0 y 7 bajo la temperatura de −20 °C. El estudio señala que, aunque se identificaron estas tendencias, aún es necesario esclarecer cómo estas características del P-PRP influyen directamente en su aplicación clínica efectiva.",
+            "source_ids": [
+              "primary:31a462b7fe08cb98ad67"
+            ]
+          }
+        ],
+        "conclusion": "El estudio demuestra que la temperatura de 4 °C y el uso de ACD-A favorecen un mayor recuento de plaquetas en comparación con el almacenamiento a −20 °C y el uso de SC. Aunque las citoquinas IL-1β e IL-10 permanecen estables, la IFN-γ se ve afectada por la combinación de anticoagulante y temperatura. Se concluye que la relación entre estos cambios biológicos y la eficacia clínica del producto requiere investigaciones adicionales."
+      },
+      "references": [
+        {
+          "recordId": "primary:31a462b7fe08cb98ad67",
+          "provider": "Fuente primaria",
+          "title": "Comparative Evaluation of Storage Conditions for Equine Leucocyte-Poor Platelet-Rich Plasma (P-PRP)—Effects of Anticoagulants and Storage Temperatures on Platelet Count and Cytokine Profile",
+          "abstract": "Platelet-rich plasma (PRP) is an autologous blood product, widely used in regenerative medicine. This study aimed to investigate the effects of different storage conditions on leucocyte-poor PRP (P-PRP) in short-term storage. Whole blood from eight horses was sampled. P-PRP was prepared using two anticoagulants—acid citrate dextrose solution-A (ACD-A) and sodium citrate (SC)—and stored at 4 °C and −20 °C for seven days. Platelet counts were analyzed on collection day (day 0) and on days 3, 5, and 7 after storage. Cytokine concentrations of P-PRP on days 0 and 7 (IFN-γ, IL-1β, and IL-10) were analyzed using sandwich ELISA. In P-PRP ACD-A and SC, a significant decrease in platelet counts was shown between days 0 and 3. Significantly higher platelet counts were observed at 4 °C compared to −20 °C on days 3, 5 and 7, and in ACD-A compared to SC at all time points (p < 0.001 for all comparisons). No significant effects of storage conditions were shown on IL-1β and IL-10 concentrations, whereas IFN-γ concentrations in P-PRP SC were lower at −20 °C vs. 4 °C, and lower than in P-PRP ACD-A at days 0 and 7 at −20 °C. However, how the characteristics of P-PRP influence the clinical application needs to be further elucidated.",
+          "publicationDate": "2026-12-17T00:00:00.000Z",
+          "source": "OpenAlex — Veterinary",
+          "url": "https://doi.org/10.3390/ani16244038",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
