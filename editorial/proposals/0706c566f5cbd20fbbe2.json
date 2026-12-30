@@ -1,0 +1,679 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "0706c566f5cbd20fbbe2",
+  "createdAt": "2026-12-30T21:10:41.434Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.45468",
+    "publishedAt": "2026-12-30T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio propone un nuevo enfoque en la ayuda a la decisión multicriterio mediante el uso de una red neuronal ajustada con datos previos (prior-data fitted network). A diferencia de los métodos tradicionales donde el método de decisión es fijo, esta propuesta permite inferir tanto el método como sus parámetros simultáneamente. La red se entrena con decisores simulados que responden con ruido o indiferencia. Los resultados muestran que, tras 10 preguntas, se identifica el método correcto para el 56% de los casos, alcanzando un 80% tras 25 preguntas. La precisión está limitada por la información de las respuestas y no por la capacidad de la red, según la comparación con Monte Carlo secuencial.",
+    "research_questions": [
+      "¿Es posible inferir simultáneamente el método de decisión y sus parámetros en procesos de elicitación multicriterio?",
+      "¿Cómo afecta el ruido y la incapacidad de comparación de los decisores a la precisión de la red neuronal propuesta?",
+      "¿Qué tan eficiente es la selección de preguntas informativas para identificar el método correcto en comparación con métodos de Monte Carlo secuencial?"
+    ],
+    "claims_to_verify": [
+      "La red neuronal puede identificar el método correcto para el 80% de los decisores simulados tras 25 respuestas.",
+      "El rendimiento de la red está limitado por la información contenida en las respuestas y no por la arquitectura de la red.",
+      "El sistema permite elegir la siguiente pregunta basándose en su capacidad informativa sobre el método o los parámetros.",
+      "La red devuelve una probabilidad posterior para seis métodos distintos y una distribución sobre sus parámetros."
+    ],
+    "limitations": [
+      "Los resultados se basan en decisores simulados, lo que podría no reflejar la complejidad de decisores humanos reales.",
+      "La precisión del 80% tras 25 preguntas podría ser insuficiente para aplicaciones de alta criticidad.",
+      "El estudio se limita a un conjunto de seis métodos predefinidos para la inferencia.",
+      "No se detalla la naturaleza de los seis métodos evaluados."
+    ],
+    "suggested_angle": "Un cambio de paradigma en la toma de decisiones multicriterio: de métodos predefinidos a la inferencia dinámica de modelos mediante redes neuronales.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-30T05:44:05.141Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "La red neuronal puede identificar el método correcto para el 80% de los decisores simulados tras 25 respuestas.",
+        "searchedAt": "2026-12-30T05:43:46.402Z",
+        "resultCount": 8,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 3
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2946721303",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2946721303",
+            "doi": null,
+            "title": "Aplicación de redes neuronales en la evaluación de la calidad de la información contable",
+            "publicationDate": "2019-02-01",
+            "workType": "dissertation",
+            "authors": [
+              "Javier Alejandro Cuartas Micieces"
+            ],
+            "source": "UCrea (University of Cantabria)",
+            "abstract": "RESUMEN: La calidad de la información contable se basa en su cumplimiento de ciertas cualidades. Las más importantes de estas son la relevancia o utilidad, y la fiabilidad, por eso, en el estudio del comportamiento de las empresas en un sector económico en general existen una serie de ellas que presentan comportamientos y/o valores anómalos con respecto al grupo principal, que denominamos outlier1. Su identificación es, a menudo, el punto de partida de muchos estudios. Los analistas y auditores necesitan conjuntos de compañías homogéneos y con poca variabilidad para estudiar el comportamiento general de sus sectores y buscan outliers para encontrar errores contables, fraudes, ventajas competitivas, etc. El objetivo de este trabajo es diseñar y utilizar una herramienta para automatizar esta tarea de detección de anomalías. Los clasificadores de redes neuronales son los elegidos aquí para tratar este problema. La red neuronal es alimentada con un conjunto de compañías cuyas ratios han sido etiquetadas previamente como outliers o normales. El resultado es un vector (modelo) con el que el usuario puede clasificar compañías distintas. Este tema fue elegido por tres razones. Primero, el ",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W2946721303",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2915353909",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2915353909",
+            "doi": null,
+            "title": "Inteligencia computacional en sistemas de teleasistencia en domicilios",
+            "publicationDate": "2018-06-15",
+            "workType": "dissertation",
+            "authors": [
+              "Aitor Moreno Fernández de Leceta"
+            ],
+            "source": "Communities in ADDI (Universidad del Pais Vasco)",
+            "abstract": "Este trabajo presenta un sistema inteligente de predicción del comportamiento de cara a prevenir situaciones de riesgo en el hogar, y que está orientado principalmente orientado a personas mayores. El sistema presenta una modelo híbrido basado en Reglas Heurísticas introducidas por expertos en el dominio, y un Módulo de Detección Automática de Patrones, conformado por un sistema combinado de clasificadores basados en técnicas de Inteligencia Artificial. El sistema ha sido probado en entornos reales y productivos en diversos domicilios. Para lograrlo, el sistema utiliza por un lado la información de sensores simples en el hogar, por otro el conocimiento de sus actividades físicas recopiladas por aplicaciones móviles y por último la información de salud personalizada basada en informes clínicos codificados en el sistema. Actualmente, se está implantando en condiciones reales, con una precisión superior al 81%.",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2915353909",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7155268504",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7155268504",
+            "doi": null,
+            "title": "Modelo ProLab: NEURALVISIO minero plataforma de asistencia remota en seguridad y eficiencia con integración de realidad aumentada y redes neuronales",
+            "publicationDate": "2024-12-01",
+            "workType": "dissertation",
+            "authors": [
+              "Ever Panchito Apolinario Villafan",
+              "Luis Ricardo Chuquillanqui Herrera",
+              "Guido Francisco Loayza Susanibar",
+              "Juan Lizandro Mancha Mulato"
+            ],
+            "source": "Communities in DSpace (Pontifical Catholic University of Peru)",
+            "abstract": "Neuravisio Minero, an innovative platform that integrates augmented reality and predictive analysis through neural networks, has been designed to reinforce safety and performance in mining operations. The development of this technology responds to the urgent need to reduce emergencies and accidents in mining work, which threaten the quality of life of workers and their own existence, as well as business productivity. This report provides a comprehensive assessment of the technical, financial and social feasibility of Neuravisio Minero, based on market research, usability testing and financial analysis. Its purpose is to inform stakeholders and potential investors about the benefits and return on investment offered by the implementation of this technological provision in the mining industry. Interviews with workers and operations managers have revealed a high demand for advanced accident prevention solutions. Studies indicate that 90% of technicians and engineers prefer Neuravisio Minero over traditional methods due to its effectiveness in preventing accidents, highlighting a potential increase of 30% in operational efficiency and a reduction of up to 50% in time. of inactivity. Usa",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W7155268504",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "crossref:10.32597/dmin/424/",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.32597/dmin/424/",
+            "title": "La Perfilación Como Método Para Identificar Las Necesidades De Los Inmigrantes",
+            "publicationDate": "2023-06-23",
+            "workType": "dissertation",
+            "authors": [
+              "Ruben Rivera"
+            ],
+            "source": null,
+            "abstract": "The Hispanic community is currently the largest minority group in the United States and its annual rate of growth continues to be significant. Hispanic immigrants, in particular, face very unique problems and challenges, Seventh-day Adventist pastors and churches need to develop effective strategies that may help them to fill the needs of this group as well as to obey the divine commission of bringing them to Christ. This dissertation seeks to contribute to the wealth of resources and strategies available to pastors by providing them with a valuable tool that may help them to effectively plan their outreach ministries to immigrant communities. To achieve this objective, this study consisted of developing a profile of the community where the ministry is intended, based on the identification of the actual needs of that population. The study integrated biblical teachings and principles as part of its basis for ministering to foreigners. It also included examining secular literature that presents the background of Hispanics in the United States. The methodology of this study comprised the design and selection of three instruments, the application of the surveys, and data analysis. The ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.32597/dmin/424/",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18356/bea7fc65-es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18356/bea7fc65-es",
+            "title": "¿Puede la OMC anular los acuerdos comerciales entre grupos de países que se conceden mutuamente otras condiciones preferentes, a fin de promover el comercio y el desarrollo económico de todos los miembros de la OMC?",
+            "publicationDate": "2003-03-17",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Exportación de Componentes de Automoción",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18356/bea7fc65-es",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4060/ca8979es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4060/ca8979es",
+            "title": "Respuestas políticas para mantener el funcionamiento de los mercados de insumos en tiempos de la COVID-19",
+            "publicationDate": "2020",
+            "workType": "edited-book",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.4060/ca8979es",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.359n3u75t",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.359n3u75t",
+            "title": "El potencial educativo de la IA: ChatGPT puede crear los mejores apuntes para los estudiantes",
+            "publicationDate": "2023-07-30",
+            "workType": "posted-content",
+            "authors": [
+              "Santiago Onzoño"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.359n3u75t",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.19724053.6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.19724053.6",
+            "title": "Las normas del patrimonio, el caso de los bienes y los parques arqueológicos",
+            "publicationDate": "2024-07-14",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Postureo y pixeles para develar el presente",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.2307/jj.19724053.6",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El rendimiento de la red está limitado por la información contenida en las respuestas y no por la arquitectura de la red.",
+        "searchedAt": "2026-12-30T05:43:52.859Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W3024437446",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3024437446",
+            "doi": "https://doi.org/10.14201/eks.23013",
+            "title": "La evaluación online en la educación superior en tiempos de la COVID-19",
+            "publicationDate": "2020-05-14",
+            "workType": "article",
+            "authors": [
+              "Francisco José García‐Peñalvo",
+              "Alfredo Corell",
+              "Victor Abella García",
+              "Mario Grande de Prado"
+            ],
+            "source": "Education in the Knowledge Society (EKS)",
+            "abstract": "La pandemia mundial de la COVID-19 ha llevado a la suspensión de la actividad docente en muchos países. En el ámbito universitario la transformación urgente de las clases presenciales a un formato online se ha llevado a cabo de una forma que se puede calificar como aceptable en términos generales, si bien las medidas tomadas se han ajustado a la urgencia y no a una planificación pensada a priori para impartir una asignatura con una metodología completamente online. Afrontar una evaluación online masiva es algo a lo que las universidades de corte presencial no se habían enfrentado nunca desde una perspectiva institucional. El profesorado y el estudiantado, por tanto, tienen que colaborar para dar una respuesta que integre decisiones metodológicas y tecnológicas, a la vez que garantice la equidad, la seguridad jurídica y la transparencia para todos los actores, internos y externos. El Grupo de Responsables de Docencia Online de las Universidades Públicas de Castilla y León ha elaborado una guía de recomendaciones para ayudar al profesorado y a las universidades en este proceso. La esencia de esta guía se presenta en este artículo para hacer llegar estas recomendaciones al gran número",
+            "citedByCount": 1080,
+            "url": "https://doi.org/10.14201/eks.23013",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7008909132",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7008909132",
+            "doi": null,
+            "title": "Definición de un procedimiento orientado a la evaluación técnica de la arquitectura de red IoT definida por software",
+            "publicationDate": "2022-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Vásquez Rodríguez, Jimmy Alexander"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "De cara al desarrollo alcanzado en los últimos años en el cual paradigmas como Internet de las Cosas plantean retos en diferentes niveles tecnológicos, las redes de datos evolucionaron, haciéndose programables, más autónomas y con la posibilidad de prescindir de infraestructuras de hardware dedicadas. Surgieron así las redes Definidas por Software, SDN´s, mostrando beneficios relevantes para el despliegue de diversas soluciones y en particular para entornos IoT. Los entornos IoT demandan redes, programables, interoperables, escalables, seguras y que garanticen el cumplimiento de estándares de calidad del servicio. Todas estas demandas representan desafíos para las redes de datos, que han sido abordados en modelos de SDN, con la capacidad de gestionar eficientemente la información de los objetos IoT, garantizando aspectos como la seguridad, la calidad en los datos y la interoperabilidad. Por tanto, la idea de desarrollar un procedimiento de evaluación técnica sensible a parámetros técnicos de las arquitecturas IoT es un método que enriquece la toma de estas decisiones. Esta propuesta provee un procedimiento para la selección estructurada, definido en cuatro etapas, a saber, el análi",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W7008909132",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3126146507",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3126146507",
+            "doi": null,
+            "title": "Balance de la privatización de la industria petrolera en Argentina y su impacto sobre las inversiones y la competencia en los mercados minoristas de combustibles",
+            "publicationDate": "2002-07-01",
+            "workType": "book",
+            "authors": [
+              "Roberto Kozulj"
+            ],
+            "source": "DIGITAL REPOSITORY Economic Commission for Latin America and the Caribbean (United Nations)",
+            "abstract": "Resumen El estudio analiza el impacto de las reformas del sector petrolero argentino iniciadas en los noventa, sobre las inversiones, la formación los precios y la competencia e intenta dar respuesta al interrogante acerca del grado en que se cumplieron las expectativas previas al proceso de privatización y desregulación. En el primer capítulo se analiza la modalidad de privatización de YPF. Se concluye que es necesario considerar el conjunto de articulaciones entre las privatizaciones, el sistema financiero, la concentración de la propiedad a escala nacional y regional y el Plan de Convertibilidad y lo que ello ha significado para la sociedad Argentina y para la región. Ello es así debido a que, los pasos previos de la reestructuración de YPF a través del desglose de activos, la compra de Maxus y la operación de compra de YPF por parte de Repsol puede ser vista ex post como una gigantesca operación de concentración de poder cuasi monopólico no sólo en Argentina sino en toda la región. Por su parte el mecanismo de la convertibilidad permitió en una primera etapa la captación de una renta extraordinaria a través de precios elevados en divisas logrados por un proceso de aguda aprecia",
+            "citedByCount": 137,
+            "url": "https://openalex.org/W3126146507",
+            "primaryField": "Economics, Econometrics and Finance"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2478012728",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2478012728",
+            "doi": null,
+            "title": "La integración de las tecnologías de la información y de la comunicación en el área de la educación física de secundaria: análisis sobre el uso, nivel de conocimientos y actitudes hacia las tic y de sus posibles aplicaciones educativas",
+            "publicationDate": "2011-07-22",
+            "workType": "dissertation",
+            "authors": [
+              "Carlos Ferreres Franco"
+            ],
+            "source": "Rovira & Virgili repository",
+            "abstract": "El objetivo fundamental del presente estudio de tesis se centra en conocer el tratamiento que han de recibir las TIC en el área de la Educación Física de Secundaria, profundizando en aquellos aspectos que pueden aportar mayores beneficios a la materia de la Educación Física de Secundaria, tanto desde la perspectiva del profesorado como del alumnado. Las denominadas Tecnologías de la Información y la Comunicación (TIC) están ejerciendo una creciente influencia en las diferentes esferas económicas, sociales y culturales de la sociedad actual y sus múltiples efectos se pueden apreciar claramente en gran parte de las actividades que desarrollan los estudiantes en su vida diaria. Como área incluida dentro del currículo educativo, la asignatura de la Educación Física de Secundaria, a pesar de poseer un carácter fundamentalmente motriz y vivencial, no puede permanecer impasible ante la nueva realidad social de las TIC y las enormes posibilidades que le ofrecen para la enseñanza de sus contenidos curriculares. Al objetivo general de la investigación se intenta dar respuesta a través de la información recogida por medio de técnicas cuantitativas (cuestionarios) y cualitativas (entrevistas a",
+            "citedByCount": 53,
+            "url": "https://openalex.org/W2478012728",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3092404931",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3092404931",
+            "doi": null,
+            "title": "Propuesta de diseño de una red de datos de área local bajo la arquitectura de redes definidas por software para la Red Telemática de la Universidad Nacional Mayor de San Marcos",
+            "publicationDate": "2018-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Joseph Daniel Chafloque Mejia"
+            ],
+            "source": "Cybertesis (National University of San Marcos)",
+            "abstract": "Brinda una propuesta de diseño de una red de datos de área local bajo una arquitectura de redes definidas por software (SDN – Software Defined Network en sus siglas en ingles) para mejorar la eficiencia de la gestión e interoperabilidad entre los diferentes dispositivos o equipos de red que conforman la red de datos de área local (LAN – Lan Area Network en sus siglas en ingles) de la Red Telemática de la Universidad Nacional Mayor de San Marcos (UNMSM). Se explicará el funcionamiento de la arquitectura de redes definidas por software, los protocolos y plataformas que son utilizadas para su desarrollo. Se presenta un análisis de la forma de gestión de la red LAN tradicionales, como lo es la Red Telemática, y la arquitectura de los dispositivos de red tradicionales. La propuesta del diseño de red se realizará de forma simulada bajo el software Mininet, se explicará la topología a diseñar, así como la descripción del controlador SDN a utilizar y finalmente se presentarán las pruebas y resultados obtenidos de la simulación. Con los resultados obtenidos se comparará los beneficios que brinda la arquitectura SDN con respecto a la red LAN actualmente implementada, presentando las conclusi",
+            "citedByCount": 5,
+            "url": "https://openalex.org/W3092404931",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "crossref:10.69592/979-13-7011-500-5-cap-69",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.69592/979-13-7011-500-5-cap-69",
+            "title": "La ley y las políticas públicas: ¿por qué la violencia contra las mujeres no está contenida en Brasil?",
+            "publicationDate": "2026-02-02",
+            "workType": "book-chapter",
+            "authors": [
+              "Tamer, Sergio Victor Tamer, Sergio Victor"
+            ],
+            "source": "El derecho de la igualdad y la libertad",
+            "abstract": "Esta obra constituye un compendio de saberes y disciplinas movilizadas al servicio de la construcción de una sociedad más libre, justa e igualitaria. Así, desde el Derecho Constitucional, Procesal, Administrativo, Financiero y Tributario, Civil, Laboral, Penal, Comparado, así como la Historia, Sociología, Educación o Filosofía, la Academia y el Foro, se rinde con sus contribuciones homenaje a la profesora Ángela Figueruelo Burrieza. Una trayectoria académica en la enseñanza y la investigación del Derecho Constitucional que ha supuesto un compromiso real para con la consecución de la igualdad y la efectividad de los derechos y libertades como elementos basilares de la ciudadanía democrática. La profesora Figueruelo no solo ha dejado una huella indeleble en el campo del saber constitucionalista, sino que también ha sido un faro de compromiso ético y sensibilidad humana en pro de la justicia, evidenciada por su pasión académica y personal por la igualdad real y efectiva de mujeres y hombre y su defensa ferviente de las libertades y la democracia, que nos inspiran a todos quienes creemos en un mundo más justo, igualitario y digno. A través de una selección de estudios elaborados por es",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.69592/979-13-7011-500-5-cap-69",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.19083/tesis/671741",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.19083/tesis/671741",
+            "title": "Diseño de una red de área local basada en la arquitectura de redes definidas por software para reducir el tiempo en las configuraciones de un campus universitario",
+            "publicationDate": "2024-05-27",
+            "workType": "dissertation",
+            "authors": [
+              "Alan Bagner Medina Sanchez"
+            ],
+            "source": null,
+            "abstract": "En la actualidad, todas las organizaciones son muy dinámicas y se expanden rápidamente, haciendo que constantemente requieran realizar cambios en sus procesos e infraestructura. Parte de los cambios que se realizan en las organizaciones están directamente relacionados a las Redes de Área Local (LAN por sus siglas en inglés), estas redes deben ser escalables, redundantes, altamente disponibles y con la capacidad de ser gestionadas de manera centralizada. Sin embargo, las redes LAN actuales no siempre cumplen todos estos requisitos; por un lado, son muy costosas y difíciles de gestionar de manera centralizada, además estas herramientas dedicadas para esta función solo gestionan a los conmutadores de su propio fabricante, lo cual no permite la posibilidad de tener conmutadores de otros fabricantes operando en la misma LAN debido a que la gestión se tornaría más complejo. Por otro lado, los tiempos para la gestión soy muy elevado, es decir, demandan bastante tiempo para realizar cambios en las configuraciones. En este sentido, este proyecto tiene como propósito hacer una investigación sobre las características y ventajas que brinda SDN para la red LAN de un campus universitario; y en f",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.19083/tesis/671741",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.7764/tesisuc/arq/62898",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/tesisuc/arq/62898",
+            "title": "La enseñanza del taller en las escuelas de arquitectura en Chile a la luz de los cambios surgidos por la incorporación de las tecnologías de información y comunicación",
+            "publicationDate": "2023-03-29",
+            "workType": "dissertation",
+            "authors": [
+              "María del Pilar Urrejola Dittborn"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/tesisuc/arq/62898",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4995/inred2018.2018.8554",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/inred2018.2018.8554",
+            "title": "Mejora de la autoeficacia, el nivel de ansiedad y el rendimiento en la redacción y la defensa oral del Trabajo Fin de Máster a través del uso de las Nuevas Tecnologías de la Información y la Comunicación",
+            "publicationDate": "2018-07-19",
+            "workType": "proceedings-article",
+            "authors": [
+              "Silvia Collado",
+              "Camino Fidalgo",
+              "Juan Senís"
+            ],
+            "source": "Libro de Actas IN-RED 2018: IV Congreso Nacional de Innovación Educativa y Docencia en Red",
+            "abstract": "Los alumnos de Máster se enfrentan a la redacción y la defensa oral del Trabajo Fin de Máster (TFM) con ansiedad, y con un nivel bajo de competencias necesarias para su correcta realización. El presente trabajo muestra los resultados de un proyecto de innovación docente que tiene por objetivo aumentar la autoeficacia y el rendimiento del alumnado en la redacción del TFM en la Universidad de Zaragoza. Para ello, se han diseñado cuatro seminarios y una asignatura específica que cubren las competencias clave a adquirir por el alumnado para la redacción del TFM, y se ha evaluado la autoeficacia, el nivel de ansiedad y el nivel de redimiento de los alumnos mediante un procedimiento experimental pre-post. El proyecto ha estado apoyado por la plataforma Moodle, de manera que todo el material era accesible a los alumnos a través de dicha plataforma y la evaluación y co-evaluación de los participantes se hizo a través de la misma. Los resultados muestran que existen diferencias estadísticamente significativas en la autoeficacia, el nivel de ansiedad y el rendimiento de los sujetos antes y después de participar en el programa. Así, los sujetos se consideran más eficaces en la redacción y def",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.4995/inred2018.2018.8554",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/j.psicod.2025.500164",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/j.psicod.2025.500164",
+            "title": "La influencia de la sobrecarga social y de información en el rendimiento académico: el rol de la fatiga provocada por las redes sociales, el agotamiento cognitivo y el autocontrol",
+            "publicationDate": "2025-07",
+            "workType": "journal-article",
+            "authors": [
+              "Xin Wang",
+              "Xuanzhu Zhao",
+              "Changsheng Yu"
+            ],
+            "source": "Revista de Psicodidáctica",
+            "abstract": "",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.1016/j.psicod.2025.500164",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El sistema permite elegir la siguiente pregunta basándose en su capacidad informativa sobre el método o los parámetros.",
+        "searchedAt": "2026-12-30T05:43:59.117Z",
+        "resultCount": 11,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 1
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1612218351",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1612218351",
+            "doi": null,
+            "title": "Localización de faltas en sistemas de distribución de energía eléctrica usando métodos basados en el modelo y métodos basados en el conocimiento",
+            "publicationDate": "2006-12-15",
+            "workType": "dissertation",
+            "authors": [
+              "Juan José Mora Florez"
+            ],
+            "source": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+            "abstract": "La calidad de energía eléctrica incluye la calidad del suministro y la calidad de la atención al cliente. La calidad del suministro a su vez se considera que la conforman dos partes, la forma de onda y la continuidad. En esta tesis se aborda la continuidad del suministro a través de la localización de faltas. Este problema se encuentra relativamente resuelto en los sistemas de transmisión, donde por las características homogéneas de la línea, la medición en ambos terminales y la disponibilidad de diversos equipos, se puede localizar el sitio de falta con una precisión relativamente alta. En sistemas de distribución, sin embargo, la localización de faltas es un problema complejo y aún no resuelto. La complejidad es debida principalmente a la presencia de conductores no homogéneos, cargas intermedias, derivaciones laterales y desbalances en el sistema y la carga. Además, normalmente, en estos sistemas sólo se cuenta con medidas en la subestación, y un modelo simplificado del circuito. Los principales esfuerzos en la localización han estado orientados al desarrollo de métodos que utilicen el fundamental de la tensión y de la corriente en la subestación, para estimar la reactancia hast",
+            "citedByCount": 73,
+            "url": "https://openalex.org/W1612218351",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3094887497",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3094887497",
+            "doi": null,
+            "title": "El derecho a la intimidad y su protección en el sistema jurídico peruano",
+            "publicationDate": "2018-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "July Soledad Espinoza Vilchez"
+            ],
+            "source": "Cybertesis (National University of San Marcos)",
+            "abstract": "Esta investigación se centra en la necesidad de analizar el derecho a la intimidad dentro del contexto de nuestra sociedad actual y los mecanismos de defensa que le son propios. Y es que no puede negarse que la intimidad es un derecho que se reclama constantemente, que sentimos muchas veces avasallado por la injerencia abrumadora de la tecnología, de las redes sociales, del uso de nuevas tecnologías de la información que ponen en riesgo nuestros derechos. Observamos que a través de la historia, se ha tratado de encontrar una tutela adecuada de este derecho tan vinculado con la dignidad humana. Reclamamos nuestra intimidad porque creemos tener acceso a ella, sin embargo, también vemos que un sector de la población vende su intimidad a los programas televisivos, de ahí que nos surge la inquietud de qué es lo que realmente se entiende por intimidad, cómo se encuentra regulado en nuestro ordenamiento jurídico, si es que efectivamente se protege o se abandona a la suerte del mercado o se sacrifica éste frente al derecho a la información o libertad de expresión. Sin duda muchas preguntas que buscan explicar qué existe detrás de las normas, qué bien jurídico se pretende proteger, a quién ",
+            "citedByCount": 10,
+            "url": "https://openalex.org/W3094887497",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2785851302",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2785851302",
+            "doi": "https://doi.org/10.18002/10612/619",
+            "title": "La argumentación en el discurso periodístico sobre la inmigración",
+            "publicationDate": "2006-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Mario de la Fuente García"
+            ],
+            "source": "Buleria (Universidad de León)",
+            "abstract": "En este trabajo se estudian los mecanismos argumentativos que los principales medios de comunicación españoles emplearon en la cobertura de los \"sucesos de El Ejido\" ocurridos en la localidad almeriense en febrero de 2000. Para ello, se utilizan dos herramientas fundamentales: el Análisis Crítico del Discurso, en tanto que marco metodológico general y la Teoría de la Argumentación en la Lengua, en tanto que instrumento de trabajo particular. El capítulo I está dedicado precisamente a presentar el marco metodológico. La finalidad de esta parte es la de comprender adecuadamente el lugar que ocupa el Análisis Crítico del Discurso en el seno de los estudios sobre el discurso. El capítulo II trata de analizar qué factores del contexto en el que los medios de comunicación desarrollan su labor tienen una influencia efectiva en las características discursivas de las noticias. Para ello se emplea como herramienta general el Modelo de Propaganda elaborado por Noam Chomsky y Edward S. Herman. El capítulo III estudia las características más generales del discurso mediático sobre la inmigración. El capítulo IV está dedicado a la argumentación. Se exponen los principios teóricos y la evolución d",
+            "citedByCount": 46,
+            "url": "https://doi.org/10.18002/10612/619",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1538118120",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1538118120",
+            "doi": "https://doi.org/10.71781/14956",
+            "title": "Los métodos de enseñanza en ELE : el método comunicativo revisado",
+            "publicationDate": "2011-04-01",
+            "workType": "dissertation",
+            "authors": [
+              "Sandra Paola Agudelo"
+            ],
+            "source": "Papyrus : Institutional Repository (Université de Montréal)",
+            "abstract": "Cette étude se focalise sur la révision de l’approche communicative des manuels d’enseignement de l’espagnol comme langue étrangère (ELE) et, plus particulièrement, sur celle des manuels utilisés dans les institutions scolaires du Québec. D’un point de vue historique, les premières inquiétudes liées à l’enseignement et à l’acquisition de langues secondes sont apparues dans l’Antiquité. Pendant des siècles, l’enseignement fondé sur la répétition de structures a prédominé, mais une fois le Moyen Âge passé, d’autres avancées pédagogiques sont nées. Par exemple, au XVIIe siècle, des études sur la question, inspirées de penseurs comme Montaigne et Locke, ont révélé que l’apprentissage formel de la langue n’était pas utile et que les apprenants avaient besoin d’une motivation pour apprendre. Le XXe siècle a été caractérisé par le déploiement de propositions méthodologiques à utiliser dans l’enseignement de langues secondes, et c’est ainsi que des méthodes telles que Directe, Audio-linguistique, Apprentissage communautaire de la langue et Approche naturelle ont surgi. Au milieu du XXe siècle s’est développée en Europe une proposition basée sur les besoins communicatifs des étudiants et ce",
+            "citedByCount": 31,
+            "url": "https://doi.org/10.71781/14956",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4280506724",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4280506724",
+            "doi": "https://doi.org/10.35622/inudi.b.016",
+            "title": "Metodología de la investigación: El método ARIAS para desarrollar un proyecto de tesis",
+            "publicationDate": "2022-05-17",
+            "workType": "book",
+            "authors": [
+              "José Arias",
+              "Julio Holgado Tisoc",
+              "Tania Luz Tafur Pittman",
+              "Mario José Vásquez-Pauca"
+            ],
+            "source": "Instituto Universitario de Innovación Ciencia y Tecnología Inudi Perú eBooks",
+            "abstract": "El libro que vas a leer a continuación te va a permitir reconocer las características teóricas y prácticas para desarrollar un proyecto de tesis tanto desde el enfoque cuantitativo, como del cualitativo. En el momento que decidas empezar a revisarlo, te darás cuenta que no necesitas nada más que este libro para empezar y terminar un proyecto de tesis correctamente. Es importante que además de leer los conceptos y ejemplos de cada apartado, revises también los comentarios en la parte derecha del documento porque allí te doy las claves y secretos para no estancarte en el camino y terminar tu proyecto de tesis. Si eres de educación, psicología, administración, ingeniería, medicina, enfermería, estudiante maestría o de doctorado, este libro será una de las fuentes de consulta más importantes para tu carrera.",
+            "citedByCount": 985,
+            "url": "https://doi.org/10.35622/inudi.b.016",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.40751",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.40751",
+            "title": "Metodología para la determinación de los parámetros de planificación de los nodos e infraestructuras logísticas en un territorio, considerando en su planificación el impacto sobre los diferentes componentes territoriales",
+            "publicationDate": "2017-03-30",
+            "workType": "dissertation",
+            "authors": [
+              "Jorge Quijada-Alarcón"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.20868/upm.thesis.40751",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/s1405-9193(14)70463-9",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/s1405-9193(14)70463-9",
+            "title": "Los derechos fundamentales y sus alcances en el sistema federal: análisis sobre el caso de la píldora del día siguiente en la controversia constitucional 54/2009",
+            "publicationDate": "2014-01",
+            "workType": "journal-article",
+            "authors": [
+              "Marcos Del Rosario Rodríguez",
+              "José Antonio Sánchez Barroso"
+            ],
+            "source": "Cuestiones Constitucionales",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/s1405-9193(14)70463-9",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14679/4692",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14679/4692",
+            "title": "La garantía de los derechos humanos en el constitucionalismo global. Sobre el valor de los dictámenes de los órganos de Tratados de Naciones Unidas y su implementación en el sistema jurídico español",
+            "publicationDate": "2026-03-06",
+            "workType": "monograph",
+            "authors": [
+              "Patricia Cuenca Gómez"
+            ],
+            "source": null,
+            "abstract": "Uno de los cambios paradigmáticos que se ha producido en el mundo jurídico a partir de la segunda mitad del siglo XX es el proceso de internacionalización de los derechos humanos, cristalizado en su positivación en textos supranacionales y en la articulación de mecanismos de protección superiores a los Estados. Sin embargo, la garantía internacional de los derechos humanos depende, paradójicamente, de los poderes nacionales quienes se han venido resistiendo a permitir la eficacia de las decisiones de los órganos internacionales en el Derecho interno, resistencia que persiste en el caso de los dictámenes de los órganos de Tratados de derechos humanos de Naciones Unidas. El presente trabajo, partiendo de una determinada comprensión en clave constitucional del Derecho Internacional de los Derechos Humanos, asumiendo una aproximación iusfilosófica y teniendo en cuenta el marco jurídico internacional y nacional, aborda la controvertida cuestión del valor y efectividad de los dictámenes defendiendo que no son meras recomendaciones y afirmando la obligación de los Estados de dotarles de efectos. Asimismo, plantea propuestas concretas para la implementación de estas decisiones en el sistem",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14679/4692",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5944/rduned.28.2021.32846",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5944/rduned.28.2021.32846",
+            "title": "El principio de capacidad económica en los rendimientos de actividades económicas determinados con el método de estimación directa en el Impuestos sobre la Renta de las Personas Físicas",
+            "publicationDate": "2022-01-31",
+            "workType": "journal-article",
+            "authors": [
+              "Verónica Arribas García"
+            ],
+            "source": "Revista de Derecho de la UNED (RDUNED)",
+            "abstract": "Este trabajo plantea un análisis sobre el cumplimiento del principio de capacidad económica contemplado en el artículo 31.1 de la Constitución Española en el ámbito de los rendimientos netos de actividades económicas determinados con el método de estimación directa en el Impuesto sobre la Renta de las Personas Físicas. Para ello, se ha efectuado un estudio del principio de capacidad económica tratando su fundamento, significado y contenido, considerando la jurisprudencia y la doctrina existente hasta el momento. La finalidad es demostrar las posibles lesiones que la normativa vigente y las resoluciones administrativas y judiciales pueden estar infringiendo al derecho de contribuir con arreglo a su capacidad económica de los contribuyentes de actividades económicas, cuyo rendimiento neto se determina con el método de estimación directa, en relación a la estimación de la deducibilidad de gastos de suministros y derivados de la utilización de uso de vehículo turismo.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5944/rduned.28.2021.32846",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4067/s0718-22012016000100014",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4067/s0718-22012016000100014",
+            "title": "ENFOQUES SOBRE LA FILOSOFÍA DE RODOLFO KUSCH: EL MÉTODO, LO POPULAR Y EL INDÍGENA COMO HORIZONTES DE PREGUNTA EN LA FILOSOFÍA AMERICANA",
+            "publicationDate": "2016-07",
+            "workType": "journal-article",
+            "authors": [
+              "Alejandro Viveros Espinosa"
+            ],
+            "source": "Alpha (Osorno)",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.4067/s0718-22012016000100014",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:33410315",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3324/haematol.2020.s3",
+            "title": "LXII Congreso Nacional de la SEHH, XXXVI Congreso Nacional de la SETH Virtual, 26-30 de octubre, 2020.",
+            "publicationDate": "2020-10-23",
+            "workType": null,
+            "authors": [
+              "The Authors"
+            ],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3324/haematol.2020.s3",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "0706c566f5cbd20fbbe2",
+    "slug": "inferencia-simultanea-de-metodos-y-parametros-en-la-ayuda-a-la-decision",
+    "title": "Inferencia simultánea de métodos y parámetros en la ayuda a la decisión multicriterio",
+    "excerpt": "Un nuevo enfoque mediante redes neuronales ajustadas con datos previos propone identificar el método de decisión y sus parámetros de forma conjunta, superando el paradigma de métodos preestablecidos.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-30T21:11:11.783Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Cambio de paradigma en la elicitación de preferencias",
+        "paragraphs": [
+          "Tradicionalmente, los procedimientos de elicitación en la ayuda a la decisión multicriterio operan bajo un esquema donde el método de decisión se define de forma fija antes de iniciar el proceso. En este modelo convencional, las respuestas del decisor se utilizan únicamente para ajustar los parámetros del método preseleccionado. El trabajo presentado propone una alternativa donde el método no es una constante, sino una variable que se infiere junto con sus parámetros mediante una red neuronal ajustada con datos previos (prior-data fitted network)."
+        ]
+      },
+      {
+        "heading": "Arquitectura de la red y gestión de la incertidumbre",
+        "paragraphs": [
+          "La red neuronal propuesta se entrena una única vez utilizando decisores simulados que presentan comportamientos complejos, como respuestas con ruido, indiferencia o incapacidad para realizar comparaciones. Al recibir las preguntas contestadas, la red devuelve, en una sola evaluación, la probabilidad posterior para cada uno de seis métodos posibles y una distribución sobre los parámetros de cada uno. Además, el sistema permite seleccionar la siguiente pregunta basándose en su capacidad informativa, ya sea para clarificar el método o sus parámetros."
+        ]
+      },
+      {
+        "heading": "Análisis de resultados y limitaciones de información",
+        "paragraphs": [
+          "En las simulaciones, la identificación del método correcto alcanzó una precisión del 56% tras 10 respuestas y del 80% tras 25 preguntas. El estudio señala que estos valores coinciden con las probabilidades posteriores calculadas mediante el método de Monte Carlo secuencial. Este hallazgo sugiere una limitación importante: la eficacia de la red no parece ser el factor restrictivo, sino que la precisión está condicionada por la cantidad de información contenida en las respuestas proporcionadas por los decisores simulados."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "La investigación presenta un método para inferir simultáneamente el modelo de decisión y sus parámetros mediante redes neuronales. Si bien los resultados muestran una progresión en la precisión según el número de preguntas, el estudio concluye que el rendimiento está limitado por la información disponible en las respuestas y no por la capacidad de la arquitectura de red empleada."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+        "url": "https://arxiv.org/abs/2612.45468"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

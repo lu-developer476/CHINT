@@ -1,0 +1,433 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "a3ed9e75351e88c08163",
+  "createdAt": "2026-12-30T21:10:49.775Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "plos-computational-biology",
+    "name": "PLOS Computational Biology",
+    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015026",
+    "publishedAt": "2026-12-30T14:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio presenta SPIC, un marco de aprendizaje profundo diseñado para recuperar el contexto espacial de células individuales en conjuntos de datos de scRNA-seq. Dado que la disociación de tejidos en scRNA-seq destruye la organización espacial, SPIC busca integrar estos datos con referencias de transcriptómica espacial (ST) para inferir coordenadas espaciales. El método utiliza geometría riemanniana y topología algebraica para la reconstrucción espacial mediante el alineamiento de variedades (manifolds) entre modalidades. El objetivo es superar las limitaciones de las tecnologías ST actuales, que a menudo enfrentan compromisos entre el rendimiento de genes y la resolución espacial.",
+    "research_questions": [
+      "¿Cómo puede el marco SPIC recuperar la organización espacial de células individuales a partir de datos de scRNA-seq disociados?",
+      "¿De qué manera la integración de geometría riemanniana y topología algebraica mejora el alineamiento de variedades entre scRNA-seq y ST?",
+      "¿Puede SPIC mitigar las limitaciones de resolución y rendimiento de las plataformas de transcriptómica espacial actuales?"
+    ],
+    "claims_to_verify": [
+      "SPIC permite la reconstrucción de la organización celular espacial a partir de datos de scRNA-seq disociados.",
+      "El uso de geometría riemanniana y topología algebraica es efectivo para el alineamiento de variedades cross-modal.",
+      "El método logra integrar datos de scRNA-seq con referencias de ST para inferir coordenadas espaciales."
+    ],
+    "limitations": [
+      "El extracto no detalla la precisión comparativa de SPIC frente a otros métodos existentes.",
+      "No se proporcionan resultados cuantitativos sobre la resolución espacial alcanzada.",
+      "La información sobre la escalabilidad del modelo en grandes conjuntos de datos es inexistente en el texto.",
+      "No se especifica el rendimiento de genes comparado con las tecnologías ST mencionadas."
+    ],
+    "suggested_angle": "Evaluación de la eficacia de SPIC como herramienta de aprendizaje profundo para la reconstrucción de la arquitectura tisular mediante la integración de datos transcriptómicos.",
+    "confidence": "medium"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-30T21:09:47.303Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "SPIC permite la reconstrucción de la organización celular espacial a partir de datos de scRNA-seq disociados.",
+        "searchedAt": "2026-12-30T21:09:40.765Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.2307/jj.17842156.8",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.17842156.8",
+            "title": "Señalización celular a partir de la membrana",
+            "publicationDate": "2024-07-09",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La piel de la vida",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.17842156.8",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14350/gsxxi.li.22",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14350/gsxxi.li.22",
+            "title": "Globalización, políticas neoliberales y transformaciones en la organización espacial de la economía mexicana a partir del decenio de 1980",
+            "publicationDate": "2018-04-23",
+            "workType": "edited-book",
+            "authors": [
+              "María Teresa Sánchez Salazar",
+              "María Teresa Gutiérrez  de  MacGregor"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14350/gsxxi.li.22",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31428/10317/10435",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31428/10317/10435",
+            "title": "De la red de información contable agraria a la red de sostenibilidad de datos agrarios. Organización de la recogida de datos en Navarra",
+            "publicationDate": "2022-01-14",
+            "workType": "proceedings-article",
+            "authors": [
+              "Bienzobas Jon",
+              "Preciado Beatriz",
+              "Intxaurrandieta Juan M.",
+              "Eguinoa Paola"
+            ],
+            "source": "XIII Congreso de Economía Agroalimentaria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31428/10317/10435",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.46744/bapl.202201.014",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.46744/bapl.202201.014",
+            "title": "Identificación de locutor a partir de la fonética forense: aplicación del software SplitsTree4 para una organización esquemática de los datos lingüísticos",
+            "publicationDate": "2022-06-15",
+            "workType": "journal-article",
+            "authors": [
+              "Jhon Jimenez Peña",
+              "Fernando Aaron Torres Castillo",
+              "Oscar Esaul Cueva Sanchez"
+            ],
+            "source": "Boletín de la Academia Peruana de la Lengua",
+            "abstract": "En este artículo se presenta una propuesta de interpretación y organización de las características fonéticas de muestras indubitadas y dubitadas a través del software SplitsTree4 con el propósito de esclarecer un presunto delito de cohecho pasivo propio en el ejercicio de la función policial en agravio del Estado. Las muestras dubitadas fueron proporcionadas por el Ministerio Público y las muestras indubitadas se obtuvieron mediante diligencias de toma de muestra de voz; asimismo, se optó por la anonimidad de los datos. Primero, se categorizaron los rasgos fonéticos pertinentes de las muestras; después, se les asignó un valor binario de existencia y no existencia; luego, la información binaria fue procesada por el software SplitsTree4 para reagrupar los rasgos de acuerdo con el universo de locutores y mostrar la compatibilidad entre las muestras indicadas. Finalmente, los resultados indican que el software SplitsTree4 cumple con el ordenamiento de los datos fonético-articulatorios para la identificación forense de voz.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.46744/bapl.202201.014",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.25267/rodin.41052",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.25267/rodin.41052",
+            "title": "Análisis de datos y datos construidos a partir de la ENAHO 2022 para la aplicación de un modelo difuso a la medición de la pobreza monetaria en la región de La Libertad, Perú",
+            "publicationDate": "2026",
+            "workType": "dataset",
+            "authors": [
+              "Edmundo Rubén Vergara Moreno"
+            ],
+            "source": "Datasets",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.25267/rodin.41052",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El uso de geometría riemanniana y topología algebraica es efectivo para el alineamiento de variedades cross-modal.",
+        "searchedAt": "2026-12-30T21:09:42.693Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.32826/cude.v43i121.107",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.32826/cude.v43i121.107",
+            "title": "¿Es la Eurozona un área óptima para suprimir el efectivo? Un análisis sobre la inclusión financiera y el uso de efectivo",
+            "publicationDate": "2019-05-28",
+            "workType": "journal-article",
+            "authors": [
+              "Nerea Gómez-Fernández",
+              "Juan-Francisco Albert"
+            ],
+            "source": "Revista de Economía y Finanzas",
+            "abstract": "En los últimos años la tecnología blockchain está revolucionando el actual sistema de pagos internacional. Este trabajo argumenta que la sustitución gradual del efectivo en la Eurozona por una criptomoneda basada en la tecnología blockchain, podría conllevar grandes ventajas microeconómicas y macroeconómicas. No obstante, para llevar a cabo una decisión política de esta envergadura, es necesario asegurarse de que todos los agentes dispondrán de los medios necesarios para poder realizar sus transacciones. Por ello, el presente trabajo analiza la inclusión financiera y el uso del efectivo en la Eurozona - empleando microdatos de la encuesta Global Findex del Banco Mundial - al objeto de discernir si una propuesta de sustitución del efectivo por dinero virtual sería oportuna o recomendable. Los resultados descriptivos y econométricos evidencian una menor inclusión financiera y un mayor uso del efectivo en la Eurozona que en áreas monetarias de similar nivel de desarrollo, aunque presentándose gran heterogeneidad entre países. Asimismo, se observa que la probabilidad de utilizar efectivo es mayor para individuos con niveles de renta y educación inferiores. En base a los resultados, se ",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.32826/cude.v43i121.107",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.51987/evidencia.v11i2.5909",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.51987/evidencia.v11i2.5909",
+            "title": "El uso de antiagregantes plaquetarios es efectivo para prevenir la preeclampsia",
+            "publicationDate": "2008-05-01",
+            "workType": "journal-article",
+            "authors": [
+              "Catalina Brosens",
+              "Natalia Basualdo"
+            ],
+            "source": "Evidencia, actualizacion en la práctica ambulatoria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.51987/evidencia.v11i2.5909",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.53673/th.v1i7.35",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.53673/th.v1i7.35",
+            "title": "Uso de Software de Gestion Integrada para el logro efectivo de las acitividades empresariales",
+            "publicationDate": "2021",
+            "workType": "journal-article",
+            "authors": [
+              "Cesar Loo Gil"
+            ],
+            "source": "TecnoHumanismo",
+            "abstract": "Los sistemas integrados de gestión SIG se usan como una nueva herramienta administrativa complementaria a los sistemas de calidad, medioambiente y seguridady salud ocupacional, al unificar algunos elementos comunes. Permitiendo que la interrelación de las empresas con sus entornos se lleve a cabo de manera más amigable y responsable. Los sistemas de planificación de recursos empresariales ERP permiten una mejora integral en el funcionamiento de la empresa. Principalmente se perfecciona el control sobre las operaciones administrativas y financieras, con el fin de mantener un registro actualizado de la facturación, visualizar desde cualquier sitio las facturas pendientes de clientes, monitorear liquidez, saber en línea cuánto se le adeudaa proveedores, controlar el inventario, remuneraciones y ver informes de gestión actualizados. El objetivo general de esta investigación es describir el uso de software de gestión integrada para el logro efectivo de las actividades empresariales. Los resultados que se determinaron fueron el aumento dela eficiencia de la organización, debido a que se disminuyen los problemas operacionales, se logra la optimización de recursos y se aumenta el valor den",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.53673/th.v1i7.35",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.56cdfwcqt",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.56cdfwcqt",
+            "title": "¿Qué es más efectivo para reducir el consumo de agua, la concienciación o un incremento de las tarifas?",
+            "publicationDate": "2025-02-09",
+            "workType": "posted-content",
+            "authors": [
+              "María Senante"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.56cdfwcqt",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.16925/greylit.1630",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.16925/greylit.1630",
+            "title": "Decisiones estratégicas para el uso adecuado del dinero a partir del análisis del presupuesto de efectivo",
+            "publicationDate": "2016",
+            "workType": "report",
+            "authors": [
+              "Carlos Augusto Pinilla-Moreno"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.16925/greylit.1630",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El método logra integrar datos de scRNA-seq con referencias de ST para inferir coordenadas espaciales.",
+        "searchedAt": "2026-12-30T21:09:44.290Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.25100/iyc.v15i2.2600",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.25100/iyc.v15i2.2600",
+            "title": "Método Tres-Pasos para integrar fuertemente tareas de minería de datos en un sistema de base de datos relacional",
+            "publicationDate": "1969-12-31",
+            "workType": "journal-article",
+            "authors": [
+              "Ricardo Timarán-Pereira Ricardo Timarán-Pereira"
+            ],
+            "source": "INGENIERÍA Y COMPETITIVIDAD",
+            "abstract": "En este artículo se presenta uno de los resultados del proyecto de investigación cuyo objetivo fue definir nuevosoperadores algebraicos y nuevas primitivas SQL para el Descubrimiento de Conocimiento en una arquitecturafuertemente acoplada con un Sistema Gestor de Bases de Datos Relacional (SGBDR). Se propone el método trespasoscon el fin de facilitar el acoplamiento fuerte y soportar tareas de minería de datos al interior del motor de unSGBDR. En el primer paso, se extiende el álgebra relacional con nuevos operadores algebraicos que faciliten losprocesos computacionales más costosos de las tareas de minería de datos. En el siguiente paso y con el fin de queel lenguaje SQL sea relacionalmente completo, estos operadores son definidos como nuevas primitivas SQL en lacláusula SELECT. En el último paso, estas primitivas son unificadas en un nuevo operador SQL que ejecuta unatarea específica de minería de datos. Aplicando este método, se definieron nuevos operadores algebraicos, nuevasprimitivas y operadores SQL para las tareas de Asociación y Clasificación y fueron implementados al interiordel motor del SGBD PostgreSQL, dotándolo de la capacidad para descubrir reglas de asociación y cla",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.25100/iyc.v15i2.2600",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4272/978-84-9745-256-4.ch1",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4272/978-84-9745-256-4.ch1",
+            "title": "Datos espaciales: ¿que son y como se tratan?",
+            "publicationDate": "2012-01-18",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Analisis de datos espacio-temporales para la Economia y el Geomarketing",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4272/978-84-9745-256-4.ch1",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26640/cecoldo.articulo_00226",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26640/cecoldo.articulo_00226",
+            "title": "Geografías del Galeón San José: generación y gestión de datos espaciales para el registro del patrimonio sumergido",
+            "publicationDate": "2025-09-29",
+            "workType": "database",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26640/cecoldo.articulo_00226",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26640/cecoldo.articulo_00040",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26640/cecoldo.articulo_00040",
+            "title": "Fortalecimiento de la Infraestructura de Datos Espaciales Marítima y Costera: datos abiertos para la toma de decisiones informadas.",
+            "publicationDate": "2023-10-10",
+            "workType": "database",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26640/cecoldo.articulo_00040",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.62611",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.62611",
+            "title": "Análisis de datos espaciales para la erradicación de la pobreza energética en la rehabilitación urbana : el caso de Madrid",
+            "publicationDate": "2020-05-21",
+            "workType": "dissertation",
+            "authors": [
+              "Fernando Martín-Consuegra Ávila"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.62611",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "a3ed9e75351e88c08163",
+    "slug": "analisis-de-spic-reconstruccion-del-contexto-espacial-en-datos-de-scrna",
+    "title": "Análisis de SPIC: Reconstrucción del contexto espacial en datos de scRNA-seq",
+    "excerpt": "Un nuevo marco de aprendizaje profundo busca mitigar la pérdida de información estructural causada por la disociación de tejidos en la secuenciación de ARN de célula única.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-30T21:11:11.784Z",
+    "tags": [
+      "tecnologia",
+      "biotecnologia",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "El desafío de la pérdida de contexto espacial",
+        "paragraphs": [
+          "La secuenciación de ARN de célula única (scRNA-seq) permite un análisis detallado de la heterogeneidad celular al capturar la variación transcriptómica individual. No obstante, el proceso de disociación de los tejidos conlleva la pérdida inherente del contexto espacial, lo que impide el estudio de la organización celular y la estructura del microambiente. Aunque las tecnologías de transcriptómica espacial (ST) ofrecen información posicional, estas presentan limitaciones técnicas relacionadas con el equilibrio entre la resolución espacial y el rendimiento de genes analizados."
+        ]
+      },
+      {
+        "heading": "Arquitectura y metodología de SPIC",
+        "paragraphs": [
+          "Para abordar la reconstrucción de la organización espacial, se propone SPIC, un marco de aprendizaje profundo diseñado para recuperar el contexto de células individuales dentro de conjuntos de datos de scRNA-seq. El enfoque metodológico de esta herramienta se fundamenta en el uso de la geometría riemanniana y la topología algebraica. El objetivo es realizar un alineamiento de variedades (manifolds) entre diferentes modalidades de datos, integrando la información de scRNA-seq con referencias de ST para inferir coordenadas espaciales precisas."
+        ]
+      },
+      {
+        "heading": "Alcance y limitaciones del enfoque computacional",
+        "paragraphs": [
+          "El trabajo identifica la integración de datos disociados con referencias espaciales como un desafío computacional crítico en la biología actual. SPIC se presenta como una estrategia para superar los compromisos prácticos de las plataformas ST existentes. Sin embargo, el extracto subraya que la eficacia del método depende de la capacidad de integrar correctamente estas modalidades mediante el alineamiento de variedades, planteando la necesidad de validar cómo este marco de aprendizaje profundo gestiona la complejidad de los datos biológicos reales."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "SPIC propone una solución basada en geometría avanzada para recuperar la arquitectura celular perdida en scRNA-seq. Aunque ofrece un camino para superar las limitaciones de resolución de las tecnologías ST, su éxito reside en la precisión del alineamiento de variedades entre modalidades distintas."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "SPIC: Spatial reconstruction of scRNA-seq data via cross-modal manifold alignment",
+        "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015026"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
