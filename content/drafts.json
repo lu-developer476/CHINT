@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T13:58:34.977Z",
+  "updatedAt": "2026-12-30T21:11:05.879Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -13732,6 +13732,206 @@
       ],
       "proposalPath": "editorial/proposals/0e3c0fe9d3f563f938e7.json",
       "proposalCommittedAt": "2026-12-30T13:58:34.977Z"
+    },
+    {
+      "id": "0706c566f5cbd20fbbe2",
+      "candidateTitle": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+      "generatedAt": "2026-12-30T21:10:41.434Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Inferencia simultánea de métodos y parámetros en la ayuda a la decisión multicriterio",
+        "dek": "Un nuevo enfoque mediante redes neuronales ajustadas con datos previos propone identificar el método de decisión y sus parámetros de forma conjunta, superando el paradigma de métodos preestablecidos.",
+        "summary": "El estudio analiza una propuesta para la elicitación de preferencias en la ayuda a la decisión multicriterio. Mediante una red neuronal entrenada con decisores simulados, el sistema busca inferir tanto el método de decisión como sus parámetros específicos a partir de un conjunto limitado de respuestas, gestionando la incertidumbre y el ruido en los datos.",
+        "category": "inteligencia-artificial",
+        "sections": [
+          {
+            "heading": "Cambio de paradigma en la elicitación de preferencias",
+            "paragraph": "Tradicionalmente, los procedimientos de elicitación en la ayuda a la decisión multicriterio operan bajo un esquema donde el método de decisión se define de forma fija antes de iniciar el proceso. En este modelo convencional, las respuestas del decisor se utilizan únicamente para ajustar los parámetros del método preseleccionado. El trabajo presentado propone una alternativa donde el método no es una constante, sino una variable que se infiere junto con sus parámetros mediante una red neuronal ajustada con datos previos (prior-data fitted network).",
+            "source_ids": [
+              "primary:0706c566f5cbd20fbbe2"
+            ]
+          },
+          {
+            "heading": "Arquitectura de la red y gestión de la incertidumbre",
+            "paragraph": "La red neuronal propuesta se entrena una única vez utilizando decisores simulados que presentan comportamientos complejos, como respuestas con ruido, indiferencia o incapacidad para realizar comparaciones. Al recibir las preguntas contestadas, la red devuelve, en una sola evaluación, la probabilidad posterior para cada uno de seis métodos posibles y una distribución sobre los parámetros de cada uno. Además, el sistema permite seleccionar la siguiente pregunta basándose en su capacidad informativa, ya sea para clarificar el método o sus parámetros.",
+            "source_ids": [
+              "primary:0706c566f5cbd20fbbe2"
+            ]
+          },
+          {
+            "heading": "Análisis de resultados y limitaciones de información",
+            "paragraph": "En las simulaciones, la identificación del método correcto alcanzó una precisión del 56% tras 10 respuestas y del 80% tras 25 preguntas. El estudio señala que estos valores coinciden con las probabilidades posteriores calculadas mediante el método de Monte Carlo secuencial. Este hallazgo sugiere una limitación importante: la eficacia de la red no parece ser el factor restrictivo, sino que la precisión está condicionada por la cantidad de información contenida en las respuestas proporcionadas por los decisores simulados.",
+            "source_ids": [
+              "primary:0706c566f5cbd20fbbe2"
+            ]
+          }
+        ],
+        "conclusion": "La investigación presenta un método para inferir simultáneamente el modelo de decisión y sus parámetros mediante redes neuronales. Si bien los resultados muestran una progresión en la precisión según el número de preguntas, el estudio concluye que el rendimiento está limitado por la información disponible en las respuestas y no por la capacidad de la arquitectura de red empleada."
+      },
+      "references": [
+        {
+          "recordId": "primary:0706c566f5cbd20fbbe2",
+          "provider": "Fuente primaria",
+          "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+          "abstract": "arXiv:2612.45468v1 Announce Type: new Abstract: Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed before the elicitation starts, and the answers serve only to set its parameters. We propose to infer the method together with its parameters. A prior-data fitted network is a neural network trained once on simulated decision makers. It receives the answered questions and returns, in a single evaluation, a posterior probability for each of six methods and a distribution over the parameters of each of them. The simulated decision makers answer with noise, and may be indifferent or unable to compare. The next question can be chosen as the most informative about the method or about its parameters. With chosen questions, the most probable method is the true one for 56% of simulated decision makers after 10 answers and for 80% after 25. These shares are those of the posterior computed by sequential Monte Carlo, which suggests that they are limited by the information in the answers and not by the network. The set of the most probable methods that gathers 80% of the probabi",
+          "publicationDate": "2026-12-30T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.45468",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "a3ed9e75351e88c08163",
+      "candidateTitle": "SPIC: Spatial reconstruction of scRNA-seq data via cross-modal manifold alignment",
+      "generatedAt": "2026-12-30T21:10:49.775Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de SPIC: Reconstrucción del contexto espacial en datos de scRNA-seq",
+        "dek": "Un nuevo marco de aprendizaje profundo busca mitigar la pérdida de información estructural causada por la disociación de tejidos en la secuenciación de ARN de célula única.",
+        "summary": "El estudio presenta SPIC, un método computacional basado en aprendizaje profundo que utiliza geometría riemanniana y topología algebraica para integrar datos de scRNA-seq con referencias de transcriptómica espacial (ST), permitiendo inferir la organización celular perdida.",
+        "category": "tecnologia",
+        "sections": [
+          {
+            "heading": "El desafío de la pérdida de contexto espacial",
+            "paragraph": "La secuenciación de ARN de célula única (scRNA-seq) permite un análisis detallado de la heterogeneidad celular al capturar la variación transcriptómica individual. No obstante, el proceso de disociación de los tejidos conlleva la pérdida inherente del contexto espacial, lo que impide el estudio de la organización celular y la estructura del microambiente. Aunque las tecnologías de transcriptómica espacial (ST) ofrecen información posicional, estas presentan limitaciones técnicas relacionadas con el equilibrio entre la resolución espacial y el rendimiento de genes analizados.",
+            "source_ids": [
+              "primary:a3ed9e75351e88c08163"
+            ]
+          },
+          {
+            "heading": "Arquitectura y metodología de SPIC",
+            "paragraph": "Para abordar la reconstrucción de la organización espacial, se propone SPIC, un marco de aprendizaje profundo diseñado para recuperar el contexto de células individuales dentro de conjuntos de datos de scRNA-seq. El enfoque metodológico de esta herramienta se fundamenta en el uso de la geometría riemanniana y la topología algebraica. El objetivo es realizar un alineamiento de variedades (manifolds) entre diferentes modalidades de datos, integrando la información de scRNA-seq con referencias de ST para inferir coordenadas espaciales precisas.",
+            "source_ids": [
+              "primary:a3ed9e75351e88c08163"
+            ]
+          },
+          {
+            "heading": "Alcance y limitaciones del enfoque computacional",
+            "paragraph": "El trabajo identifica la integración de datos disociados con referencias espaciales como un desafío computacional crítico en la biología actual. SPIC se presenta como una estrategia para superar los compromisos prácticos de las plataformas ST existentes. Sin embargo, el extracto subraya que la eficacia del método depende de la capacidad de integrar correctamente estas modalidades mediante el alineamiento de variedades, planteando la necesidad de validar cómo este marco de aprendizaje profundo gestiona la complejidad de los datos biológicos reales.",
+            "source_ids": [
+              "primary:a3ed9e75351e88c08163"
+            ]
+          }
+        ],
+        "conclusion": "SPIC propone una solución basada en geometría avanzada para recuperar la arquitectura celular perdida en scRNA-seq. Aunque ofrece un camino para superar las limitaciones de resolución de las tecnologías ST, su éxito reside en la precisión del alineamiento de variedades entre modalidades distintas."
+      },
+      "references": [
+        {
+          "recordId": "primary:a3ed9e75351e88c08163",
+          "provider": "Fuente primaria",
+          "title": "SPIC: Spatial reconstruction of scRNA-seq data via cross-modal manifold alignment",
+          "abstract": "by Hua Fan, Sixuan Wang, Guanghua Zhou, Quanhong Liu, Yang Zhou, Shuilin Jin Single-cell RNA sequencing (scRNA-seq) enables high-resolution dissection of cellular heterogeneity by capturing transcriptomic variation at the level of individual cells, facilitating the systematic identification of diverse cell types, states, and transitional phenotypes. However, tissue dissociation inherently disrupts spatial context, making it impossible to analyze cellular organization and microenvironment structure. Emerging spatial transcriptomics (ST) technologies introduce positional information, yet many platforms still face practical trade-offs between gene throughput and spatial resolution. These limitations motivate computational strategies that integrate dissociated scRNA-seq data with ST references to infer spatial coordinates for individual cells. Reconstructing cellular spatial organization from dissociated scRNA-seq data via integration with ST data remains a critical computational challenge. Here, we present SPIC, a deep learning framework designed to recover spatial context of single cells within scRNA-seq datasets. SPIC leverages Riemannian geometry and algebraic topology to construct",
+          "publicationDate": "2026-12-30T14:00:00.000Z",
+          "source": "PLOS Computational Biology",
+          "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015026",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "8e639e46de745e52a83b",
+      "candidateTitle": "The role of biosecurity in controlling intensive pig herd health",
+      "generatedAt": "2026-12-30T21:10:57.602Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la bioseguridad en la gestión sanitaria de la producción porcina intensiva",
+        "dek": "Un estudio examina la transición del cuidado individual hacia protocolos de salud a nivel de explotación para mitigar riesgos patógenos en entornos de alta densidad animal.",
+        "summary": "El documento analiza la relevancia de las medidas de bioseguridad en la producción intensiva de cerdos, proponiendo un enfoque de salud colectiva en lugar de individual. Se identifican factores de riesgo como la introducción de animales con estatus sanitario desconocido y la necesidad de integrar diagnósticos parasitológicos y programas de vacunación para mantener la rentabilidad y el rendimiento productivo.",
+        "category": "naturaleza",
+        "sections": [
+          {
+            "heading": "Cambio de paradigma en la gestión sanitaria",
+            "paragraph": "El trabajo plantea que, en los sistemas de producción porcina actuales, caracterizados por una alta concentración de animales en áreas reducidas, el cuidado individual de cada ejemplar pierde relevancia frente a la necesidad de gestionar la salud a nivel de toda la granja. Este cambio de enfoque busca establecer medidas de bioseguridad diseñadas específicamente para prevenir la entrada de patógenos y restringir la propagación de infecciones dentro de la explotación, abordando la problemática desde una perspectiva de conjunto.",
+            "source_ids": [
+              "primary:8e639e46de745e52a83b"
+            ]
+          },
+          {
+            "heading": "Factores de riesgo y componentes preventivos",
+            "paragraph": "La investigación identifica que las enfermedades bacterianas y virales impactan negativamente en el rendimiento productivo y la rentabilidad económica debido al aumento en el uso de medicamentos. Entre los factores de riesgo destacados se encuentra la introducción de cerdos, como machos o lechones, con un estado de salud desconocido. Para contrarrestar esto, el texto sugiere que los programas de protección deben integrar diagnósticos parasitológicos rutinarios y esquemas de vacunación para estabilizar la salud del rebaño.",
+            "source_ids": [
+              "primary:8e639e46de745e52a83b"
+            ]
+          },
+          {
+            "heading": "El factor humano en la implementación de protocolos",
+            "paragraph": "Un aspecto crítico señalado en el estudio es la dimensión humana en la aplicación de las medidas de bioseguridad. Se reconoce que la disposición y voluntad del personal de la granja para adoptar y seguir estos protocolos es un elemento determinante para lograr un nivel de protección efectivo contra la introducción y dispersión de patógenos. La implementación exitosa de estas estrategias preventivas requiere, por tanto, un conocimiento profundo del estado sanitario de los animales por parte de los operarios.",
+            "source_ids": [
+              "primary:8e639e46de745e52a83b"
+            ]
+          }
+        ],
+        "conclusion": "El estudio concluye que la bioseguridad en la producción porcina intensiva debe basarse en un sistema preventivo integral que combine el control de la introducción de animales, la vacunación y el monitoreo parasitológico. No obstante, el éxito de estas medidas depende estrictamente de la gestión a nivel de granja y de la adherencia del personal humano a los protocolos establecidos."
+      },
+      "references": [
+        {
+          "recordId": "primary:8e639e46de745e52a83b",
+          "provider": "Fuente primaria",
+          "title": "The role of biosecurity in controlling intensive pig herd health",
+          "abstract": "In an organized pig herd, individual animal health care is becoming increasingly less important. In today's environment, char-acterized by a large concentration of animals in a relatively small area, this situation necessitates health care at the farm level. It is commonly known that biosecurity measures are important in pig farming, as they are designed to prevent diseases from entering the farm and to restrict the spread of infections within it. The presence of various breeding diseases of bacterial or viral origin leads to decreased production performance and demands additional efforts from the farm's employees, resulting in higher medication usage and, consequently, reduced economic profit for the farmer. A health protection program in well-organized farming should also include regular parasitological checks, as parasitic infections considerably impact animal health. Thus, parasitological diagnostics must be a part of the routine health monitoring of pigs. It is acknowledged that the willingness of farm personnel to adopt biosecurity measures is crucial for achieving a high level of protection against patho-gen introduction and spread. Implementing these measures requires an understanding of the pigs’ health status. One of the most common risk factors is the introduction of acquiring boars, gilts, or weaned piglets with unknown health status. Along-side the aforementioned measures, vaccination programs also play an important role in stabilizing the health of pigs. Pro-moting good health in organized herds involves applying a system of preventive measures. This paper aims to provide an overview of our research on the importance of biosecurity practices in intensive pig production",
+          "publicationDate": "2026-12-30T00:00:00.000Z",
+          "source": "OpenAlex — Veterinary",
+          "url": "https://doi.org/10.59463/rjvs.2025.4.31",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "1ec0084f8e5abfd71f59",
+      "candidateTitle": "Successful Field Management of Severe Airway Obstruction in a Foal with Strangles: A Case Report",
+      "generatedAt": "2026-12-30T21:11:05.879Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Manejo de campo en obstrucción de vías respiratorias por faringitis estrangulante: reporte de caso",
+        "dek": "Análisis de la intervención quirúrgica de emergencia y el tratamiento médico en un potro de cuatro meses ante la imposibilidad de traslado hospitalario.",
+        "summary": "El documento describe el manejo clínico de un potro afectado por Streptococcus equi subsp. equi, donde se realizó una traqueotomía temporal en condiciones de campo para resolver una obstrucción respiratoria severa.",
+        "category": "biotecnologia",
+        "sections": [
+          {
+            "heading": "Contexto clínico de la infección",
+            "paragraph": "El reporte se centra en un caso de faringitis estrangulante, una enfermedad respiratoria superior altamente contagiosa en équidos causada por Streptococcus equi subsp. equi. Esta patología se manifiesta mediante linfadenitis supurativa en los ganglios linfáticos submandibulares y retrofaríngeos. En el caso analizado, un potro de cuatro meses presentó síntomas críticos como disnea aguda, estridor inspiratorio e inflamación cervical extensa, lo que derivó en una obstrucción de las vías respiratorias con riesgo vital para el animal.",
+            "source_ids": [
+              "primary:1ec0084f8e5abfd71f59"
+            ]
+          },
+          {
+            "heading": "Intervención quirúrgica y protocolo terapéutico",
+            "paragraph": "Debido a que el propietario rechazó el traslado a un hospital veterinario, se optó por realizar una traqueotomía temporal en el lugar bajo condiciones de campo. El objetivo de este procedimiento fue restablecer la permeabilidad de la vía aérea. El manejo postoperatorio consistió en una terapia sistémica con antimicrobianos y antiinflamatorios, complementada con el drenaje de la cavidad del absceso y cuidados locales diarios de la herida, buscando estabilizar la función respiratoria del ejemplar.",
+            "source_ids": [
+              "primary:1ec0084f8e5abfd71f59"
+            ]
+          },
+          {
+            "heading": "Resultados y viabilidad del manejo en campo",
+            "paragraph": "Tras la intervención, el potro mostró una mejoría clínica rápida, logrando una curación completa en un periodo de cuatro semanas. El trabajo sugiere que la cirugía de emergencia para casos obstructivos de faringitis estrangulante puede realizarse de forma segura en entornos no hospitalarios. No obstante, el éxito de esta maniobra está supeditado al cumplimiento estricto de condiciones asépticas, un manejo médico adecuado y un monitoreo postoperatorio constante por parte de profesionales.",
+            "source_ids": [
+              "primary:1ec0084f8e5abfd71f59"
+            ]
+          }
+        ],
+        "conclusion": "El reporte demuestra la efectividad de la traqueotomía de emergencia y el tratamiento médico en campo para resolver obstrucciones respiratorias severas por Streptococcus equi. Sin embargo, la viabilidad de este enfoque depende estrictamente de la capacidad de mantener la asepsia y el seguimiento clínico, limitando su aplicación general a situaciones donde la hospitalización no es una opción factible."
+      },
+      "references": [
+        {
+          "recordId": "primary:1ec0084f8e5abfd71f59",
+          "provider": "Fuente primaria",
+          "title": "Successful Field Management of Severe Airway Obstruction in a Foal with Strangles: A Case Report",
+          "abstract": "Strangles is a highly contagious upper respiratory disease of equids caused by Streptococcus equi subsp. equi, characterized by suppurative lymphadenitis of the submandibular and retropharyngeal lymph nodes and, in severe cases, by life-threatening upper airway obstruction. This case report describes the successful field management of a 4-month-old foal presenting with acute dyspnea, inspiratory stridor, and extensive cervical swelling consistent with strangles. As the owner declined referral to a veterinary hospital, a temporary tracheostomy was performed on-site under field conditions to re-establish airway patency. Postoperative management included systemic antimicrobial and anti-inflammatory therapy, daily local wound care, and drainage of the abscess cavity. The foal showed rapid clinical improvement following the procedure, with complete healing within four weeks. This case demonstrates that, when performed under strict aseptic conditions and accompanied by appropriate medical management and postoperative monitoring, emergency airway surgery for obstructive strangles can be successfully and safely performed in field settings where hospitalization is not feasible.",
+          "publicationDate": "2026-12-30T00:00:00.000Z",
+          "source": "OpenAlex — Veterinary",
+          "url": "https://doi.org/10.59463/rjvs.2025.4.04",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
