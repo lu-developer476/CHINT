@@ -1,0 +1,533 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "1bc68c6e48eaef8e28ef",
+  "createdAt": "2026-12-31T14:10:06.736Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-neuro",
+    "name": "arXiv — Neuroscience",
+    "url": "https://arxiv.org/abs/2612.47243",
+    "publishedAt": "2026-12-31T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio aborda los sesgos de sexo y género en los Modelos Fundacionales del Cerebro (BFMs), los cuales pueden distorsionar hallazgos científicos y perpetuar inequidades en la atención clínica. Se argumenta que el simple equilibrio de cohortes durante el preentrenamiento es insuficiente, ya que los modelos pueden suprimir patrones neurales que, aunque poco frecuentes en el entrenamiento, son cruciales para tareas específicas. Los autores proponen un marco experimental para evaluar cómo la cobertura poblacional y las fases de preentrenamiento y ajuste fino afectan el rendimiento diferencial entre sexos y géneros. Finalmente, presentan una hoja de ruta de cinco pilares que integra salvaguardas técnicas, neuroética y gobernanza de datos.",
+    "research_questions": [
+      "¿Cómo influyen la cobertura poblacional y las fases de preentrenamiento y ajuste fino en las disparidades de rendimiento por sexo y género en los BFMs?",
+      "¿En qué medida la supresión de patrones neurales poco frecuentes durante el preentrenamiento afecta la precisión predictiva en diferentes poblaciones?",
+      "¿Qué elementos debe integrar una hoja de ruta para prevenir, detectar y mitigar inequidades en los BFMs desde su desarrollo hasta su despliegue?"
+    ],
+    "claims_to_verify": [
+      "El equilibrio de cohortes en el preentrenamiento solo aborda parcialmente el riesgo de sesgo en los BFMs.",
+      "La supresión de patrones neurales durante el entrenamiento de un BFM puede impactar negativamente la precisión en tareas posteriores.",
+      "El impacto de la pérdida de información varía entre diferentes poblaciones.",
+      "Es necesaria una integración de salvaguardas técnicas, neuroética y gobernanza de datos para mitigar inequidades."
+    ],
+    "limitations": [
+      "El documento es un anuncio de tipo 'new' (arXiv) y no proporciona resultados experimentales detallados en el resumen.",
+      "No se especifican los métodos técnicos exactos de la propuesta de marco experimental en el extracto.",
+      "No se detallan los cinco pilares de la hoja de ruta propuesta."
+    ],
+    "suggested_angle": "Análisis de la insuficiencia del equilibrio de datos en el entrenamiento de modelos cerebrales y la necesidad de un enfoque multidimensional para evitar sesgos de género.",
+    "confidence": "medium"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-31T05:43:52.035Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "El equilibrio de cohortes en el preentrenamiento solo aborda parcialmente el riesgo de sesgo en los BFMs.",
+        "searchedAt": "2026-12-31T05:43:41.063Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "error",
+            "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.1590/scielopreprints.2511",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1590/scielopreprints.2511",
+            "title": "Riesgo de sesgo de publicación en intervenciones terapéuticas para el COVID-19",
+            "publicationDate": "2021-06-23",
+            "workType": "posted-content",
+            "authors": [
+              "Santiago Hasdeu",
+              "Fernando Tortosa"
+            ],
+            "source": null,
+            "abstract": "Las revisiones sistemáticas y meta-análisis son diseños de investigación secundaria que constituyen una referencia para guiar la toma de decisiones. Ante la pandemia, un gran número de investigaciones se publican a un ritmo acelerado, por lo que diversas organizaciones han propuesto mantenerlas actualizadas a través de “revisiones vivas”. Aun siendo desarrollados con gran rigor metodológico, el sesgo de publicación puede representar una amenaza a su validez. Se describen las características de los sesgos de publicación, las vías regulatorias para evitarlo y herramientas estadísticas para sospecharlo. Se define sesgo de publicación como el hecho de ocultar o retrasar la publicación y/o retener datos surgidos de los estudios de investigación. Hasta la mitad de los ensayos controlados que se realizan permanecen sin publicarse, a causa de diversos intereses. Un ejemplo reciente e impactante fue el acontecido con oseltamivir durante la pandemia H1N1. El ocultamiento y la demora en publicar resultados de estudios financiados por la industria llevó a comprar un medicamento que, luego se supo, no tenía efectos beneficiosos relevantes. Diversas iniciativas proponen regular la publicación y ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1590/scielopreprints.2511",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64239/pi-es-qt4901",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64239/pi-es-qt4901",
+            "title": "Asociaciones entre el uso de antipsicóticos, el consumo de sustancias y el riesgo de recaída en pacientes con esquizofrenia: evidencia del mundo real proveniente de 2 cohortes nacionales",
+            "publicationDate": "2023-03-28",
+            "workType": "report",
+            "authors": [
+              "James Phelps"
+            ],
+            "source": null,
+            "abstract": "• En un amplio estudio epidemiológico, en pacientes con diagnóstico de esquizofrenia, el tratamiento con clozapina se asoció también con una menor probabilidad de adquirir un diagnóstico de trastorno por uso de sustancias. • En un ensayo aleatorizado previo de pequeño tamaño muestral, entre pacientes consumidores habituales de cannabis, la clozapina parece suprimir el craving inducido por la visualización de imágenes relacionadas con el cannabis, en mayor medida que la risperidona.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64239/pi-es-qt4901",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.140334",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.140334",
+            "title": "Eficacia de un programa de ejercicios de control postural sobre el equilibrio y el riesgo de caídas en adultos mayores sedentarios",
+            "publicationDate": "2019-11-21",
+            "workType": "dissertation",
+            "authors": [
+              "Fátima Pérez Robledo"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.14201/gredos.140334",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1016/s1889-1837(08)71743-4",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/s1889-1837(08)71743-4",
+            "title": "El bloqueo de los receptores AT1 de la angiotensina II disminuye los niveles de proteína betaamiloide en el cerebro en un modelo experimental de enfermedad de Alzheimer en el ratón y mejora el deterioro espacial",
+            "publicationDate": "2008-01",
+            "workType": "journal-article",
+            "authors": [
+              "J.L. Tovar"
+            ],
+            "source": "Hipertensión y Riesgo Vascular",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/s1889-1837(08)71743-4",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.37417/derecho-de-la-neurotecnologia/22",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.37417/derecho-de-la-neurotecnologia/22",
+            "title": "El sesgo discriminatorio y el derecho a la igualdad en los sistemas de IA",
+            "publicationDate": "2026-04-29",
+            "workType": "book-chapter",
+            "authors": [
+              "Andrea Bravo Bolado"
+            ],
+            "source": "Derecho de la neurotecnología",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.37417/derecho-de-la-neurotecnologia/22",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La supresión de patrones neurales durante el entrenamiento de un BFM puede impactar negativamente la precisión en tareas posteriores.",
+        "searchedAt": "2026-12-31T05:43:43.317Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "error",
+            "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.36576/summa.166302",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36576/summa.166302",
+            "title": "Influencia de los patrones familiares en el desarrollo de la personalidad durante la adolescencia /",
+            "publicationDate": "2025-09-10",
+            "workType": "dissertation",
+            "authors": [
+              "Lucía Delgado Rodríguez"
+            ],
+            "source": null,
+            "abstract": "El presente trabajo analiza en profundidad la influencia de los patrones familiares en el desarrollo de la personalidad durante la adolescencia, una etapa crítica en la construcción de la identidad individual. Mediante una metodología de revisión sistemática de literatura científica publicada entre 2002 y 2023, el estudio identifica que los estilos parentales democráticos y la práctica de la parentalidad positiva se asocian con un mayor ajuste emocional, mayor autoestima, empatía y habilidades sociales. Por el contrario, contextos familiares disfuncionales, caracterizados por la negligencia, el autoritarismo o la falta de comunicación, tienden a favorecer el desarrollo de rasgos de inestabilidad emocional, baja autoestima y dificultades relacionales. Se concluye que la familia, como primer agente socializador, tiene un impacto determinante en la configuración de la personalidad adolescente y se proponen técnicas orientadas a fomentar entornos familiares protectores y facilitadores del desarrollo positivo.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.36576/summa.166302",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.28997/ruefd.v0i13.4",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.28997/ruefd.v0i13.4",
+            "title": "Efectos de 20 semanas de utilización de máscaras de entrenamiento en altura durante un programa de entrenamiento funcional",
+            "publicationDate": "2020-12-12",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Revista Universitaria de la Educación Física y el Deporte",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.28997/ruefd.v0i13.4",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.22352/magallania202452008",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22352/magallania202452008",
+            "title": "La Guerra y la Paz. Patrones de conflicto interpersonal en el noroeste de la Patagonia argentina durante el Holoceno",
+            "publicationDate": "2024-05-30",
+            "workType": "journal-article",
+            "authors": [
+              "Florencia Gordón"
+            ],
+            "source": "Magallania",
+            "abstract": "En este trabajo se analizan frecuencias de lesiones traumáticas en individuos procedentes de la provincia de Neuquén (N=37) correspondientes a distintos momentos del Holoceno (i.e., transición Holoceno medio-tardío, Holoceno tardío y momentos postcontacto). Asimismo, se analizan muestras de cráneos del área alojadas en diversas instituciones del mismo período (N=45). Los resultados indican niveles de violencia interpersonal desde comienzos de la secuencia temporal analizada que aumentan conforme se verifica un incremento demográfico (hacia los 2.000 años AP), particularmente en el área con mayor densidad poblacional estimada (i.e., centro-sur de Neuquén). Asimismo, se destaca la evidencia de violencia indirecta para momentos postcontacto con la sociedad colonial. En una escala espacial más amplia, se detecta que los niveles de conflicto en el NO de la Patagonia fueron mayores que aquellos registrados para el NE de la región. Para explicar la variación observada se propone la existencia de relaciones causales entre niveles de conflicto con factores demográficos y ecológicos. Finalmente, los resultados son interpretados a la luz de líneas de evidencia complementarias. Las relaciones ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22352/magallania202452008",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.33017/reveciperu2018.0008",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.33017/reveciperu2018.0008",
+            "title": "Uso de la Inteligencia Artificial para Incrementar la Autonomía de un Robot Móvil Mindstorms NXT en Tareas de Clasificación de Patrones",
+            "publicationDate": "2018-12-29",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Revista ECIPeru",
+            "abstract": "Uso de la Inteligencia Artificial para Incrementar la Autonomía de un Robot Móvil Mindstorms NXT en Tareas de Clasificación de Patrones Abraham Esteban Gamarra Moreno1, Juan Gamarra Moreno2, Job Daniel Gamarra Moreno3 1 Universidad Nacional del Centro del Perú, Av. Mariscal Castilla N° 3909, Huancayo, Perú 2 Universidad Nacional Mayor de San Marcos, Calle Germán Amézaga N° 375, Lima, Perú 3 Universidad Continental, Av. San Carlos 1980, Huancayo, Perú Recibido el 16 de junio del 2018. Aceptado el 5 de julio del 2018 Resumen La inteligencia artificial es un área que intenta dotar de inteligencia a las máquinas y entre los tópicos que desarrolla están los sistemas expertos, la lógica difusa, los sistemas de planificación, los algoritmos de búsqueda, la computación evolutiva, redes neuronales artificiales entre otros. Los tópicos de la inteligencia artificial que utiliza este artículo son la visión artificial y las redes neuronales artificiales; además utiliza el microbot o robot móvil Mindstorms NXT, que tiene una capacidad limitada en el procesamiento, así como en el almacenamiento de información. La limitación del robot móvil se da porque no tiene a bordo un computador potente para ",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.33017/reveciperu2018.0008",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.33017/reveciperu2018.0008/",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.33017/reveciperu2018.0008/",
+            "title": "Uso de la Inteligencia Artificial para Incrementar la Autonomía de un Robot Móvil Mindstorms NXT en Tareas de Clasificación de Patrones",
+            "publicationDate": "2018-12-29",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Revista ECIPeru",
+            "abstract": "Uso de la Inteligencia Artificial para Incrementar la Autonomía de un Robot Móvil Mindstorms NXT en Tareas de Clasificación de Patrones Abraham Esteban Gamarra Moreno1, Juan Gamarra Moreno2, Job Daniel Gamarra Moreno3 1 Universidad Nacional del Centro del Perú, Av. Mariscal Castilla N° 3909, Huancayo, Perú 2 Universidad Nacional Mayor de San Marcos, Calle Germán Amézaga N° 375, Lima, Perú 3 Universidad Continental, Av. San Carlos 1980, Huancayo, Perú Recibido el 16 de junio del 2018. Aceptado el 5 de julio del 2018 Resumen La inteligencia artificial es un área que intenta dotar de inteligencia a las máquinas y entre los tópicos que desarrolla están los sistemas expertos, la lógica difusa, los sistemas de planificación, los algoritmos de búsqueda, la computación evolutiva, redes neuronales artificiales entre otros. Los tópicos de la inteligencia artificial que utiliza este artículo son la visión artificial y las redes neuronales artificiales; además utiliza el microbot o robot móvil Mindstorms NXT, que tiene una capacidad limitada en el procesamiento, así como en el almacenamiento de información. La limitación del robot móvil se da porque no tiene a bordo un computador potente para ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.33017/reveciperu2018.0008/",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El impacto de la pérdida de información varía entre diferentes poblaciones.",
+        "searchedAt": "2026-12-31T05:43:46.857Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "error",
+            "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 5
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.31381/paideia.v4i5.907",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31381/paideia.v4i5.907",
+            "title": "Una medida de la incertidumbre basada en la entropía para cuantificar el impacto de la pérdida de información de los sistemas de gestión",
+            "publicationDate": "2017-09-16",
+            "workType": "journal-article",
+            "authors": [
+              "Max Guillermo Schwarz Díaz"
+            ],
+            "source": "Paideia",
+            "abstract": "El presente artículo plantea una medida para cuantiﬁcar la incertidumbre generada por la pérdida de información causada por la ausencia parcial de componentes en los sistemas de gestión en comparación con la existencia de un modelo ideal de información completa, haciendo uso de una estimación basada en la entropía de Shannon, de la teoría matemática de la información, que puede ser utilizada para medir la entropía de cualquier modelo de gestión. Este articulo abarca un aspecto del proceso de investigación doctoral del autor para la construcción de un modelo instrumental de sistema integrado de gestión de baja entropía que mejora la efectividad de la organización.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31381/paideia.v4i5.907",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15517/eci.v1i1.34168",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15517/eci.v1i1.34168",
+            "title": "Relación escalante entre el grado de centralidad de los países y el impacto de sus artículos sobre dirección estratégica",
+            "publicationDate": "2019-01-01",
+            "workType": "journal-article",
+            "authors": [
+              "Guillermo Armando Ronda-Pupo"
+            ],
+            "source": "e-Ciencias de la Información",
+            "abstract": "El objetivo del estudio es explorar la relación escalante entre el grado de centralidad de los países y el impacto de sus publicaciones sobre dirección estratégica. Los resultados muestran que el impacto de los artículos sobre Dirección Estratégica de los países ¿Cuáles países? ¿Europa? ¿América? se relaciona con su grado de centralidad, acorde a una ley potencial con un exponente 1,28 ± 0,07, lo cual sugiere que cada vez que un país duplica su grado de centralidad en la estructura de la red de colaboración en la que participa su impacto se incrementa 21,28 o 2,42 veces. Además, sugieren que el fomento de las redes de colaboración internacional es una estrategia positiva para incrementar la visibilidad y el impacto de los resultados de la investigación sobre dirección estratégica de los países.",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.15517/eci.v1i1.34168",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31234/osf.io/d7gn6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31234/osf.io/d7gn6",
+            "title": "El Impacto de la Pérdida Auditiva en las Habilidades de la Función Ejecutiva",
+            "publicationDate": "2023-12-04",
+            "workType": "posted-content",
+            "authors": [
+              "Elisa Marrodan",
+              "Beatriz de Diego-Lazaro"
+            ],
+            "source": null,
+            "abstract": "Background: Children with hearing loss who use cochlear implants show executive function (EF) difficulties (Boerrigter et al., 2022; Giacomo et al., 2021). However, it is unclear whether these challenges exist in children with lower degrees of hearing loss such as children who use hearing aids. The aims of this study were to investigate how the degree of hearing loss affects EF and identify predictive factors of EF. Method: Twenty-six hearing children, 16 children with hearing aids, and 15 with implants between 4 to 8 years old completed auditory, vocabulary, and direct and reported EF measures. Results: ANCOVAs revealed significant differences in the direct Stroop effect measure F (2,53) = 3.15, p &lt; .05 by auditory status. Children with implants showed poorer inhibitory control than normal hearing peers, but no differences were observed between children with implants and hearing aids. Regression analyses highlighted the unaided hearing threshold and the age at first-word production as predictors of EF measures. Conclusions: Children with implants showed poorer inhibitory control than hearing peers in direct measures of EF, but no differences were observed in indirect EF measure",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31234/osf.io/d7gn6",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.3145/thinkepi.2015.59",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3145/thinkepi.2015.59",
+            "title": "Visualización de la información: entre el impacto estético y la eficacia comunicativa",
+            "publicationDate": "2015-05-11",
+            "workType": "journal-article",
+            "authors": [
+              "Mario Pérez-Montoro"
+            ],
+            "source": "Anuario ThinkEPI",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.3145/thinkepi.2015.59",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15517/eci.v1i2.544",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15517/eci.v1i2.544",
+            "title": "América Latina: formulando políticas públicas para el acceso a Internet y la información. El caso de las poblaciones indígenas.",
+            "publicationDate": "2011-07-01",
+            "workType": "journal-article",
+            "authors": [
+              "Jurinette Barrantes Solano"
+            ],
+            "source": "e-Ciencias de la Información",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.15517/eci.v1i2.544",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:42378350",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31053/1853.0605.v83.n2.49462",
+            "title": "Traffic accident mortality in large urban areas, Argentina 2010-2016",
+            "publicationDate": "2026-06-10",
+            "workType": null,
+            "authors": [
+              "Yannone IJ",
+              "Alazraqui M"
+            ],
+            "source": "Revista de la Facultad de Ciencias Medicas (Cordoba, Argentina)",
+            "abstract": "Objectiveobjetivo to analyze traffic accident mortality in 33 cities in Argentina with a population of over 100,000 inhabitants during the period 2010-2016. Methods Ecological study in 33 Argentine cities with more than 100,000 inhabitants. Data from the Dirección de Estadísticas e Información de Salud, linked to the cities of the SALURBAL project, were used. Deaths due to traffic accidents were identified with ICD-10 codes. Specific rates were calculated by age, sex and type of user, and age-adjusted rates were calculated using the direct method. Results A total of 17,606 deaths were recorded. The crude rate was 8.65 per 100,000 population. Adjusted rates decreased in 2015 and 2016, with heterogeneity between cities. Males aged 20-24 years presented the highest risk. Automobile occupants had the highest rates in both sexes. Conclusions This study provides an important advancement in the analysis of traffic accident mortality focused on large urban agglomerations in Argentina. These results, together with other approaches, allow for a comprehensive and detailed understanding of this complex problem in order to obtain valuable information that leads to effective and sustainable solu",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31053/1853.0605.v83.n2.49462",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:42447484",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5281/zenodo.19076283",
+            "title": "[Genetic Susceptibility to Metabolic Syndrome: A Comparative Overview of the Mexican Population in a Global Context].",
+            "publicationDate": "2026-07-13",
+            "workType": null,
+            "authors": [
+              "Gallardo-Hernández CA",
+              "Díaz-Alberto J",
+              "Palma-Jacinto JA",
+              "Montero-Ruíz O",
+              "Ramírez-Franco U"
+            ],
+            "source": "Revista medica del Instituto Mexicano del Seguro Social",
+            "abstract": "Metabolic syndrome (MetS) is a multifactorial condition involving environmental factors, lifestyle behaviors, and genetic variants. The objective of this review was to analyze and compare the available evidence on genetic susceptibility to MetS in the Mexican population and in other regions of the world, in order to identify convergences and population-specific features. A narrative review of the scientific literature published between 2020 and 2025 was conducted using international databases. The methodological quality and scientific relevance of the studies were assessed using criteria adapted from the Q-Genie instrument. The results show that genetic variants involved in glucose and lipid metabolism, as well as in blood pressure regulation, are associated with MetS across diverse populations. However, relevant differences were identified in the frequency and phenotypic effects of these variants between the Mexican population and other regions worldwide. In conclusion, the evidence suggests that genetic susceptibility to MetS exhibits a population-specific component in Mexico. In this context, further investigation of genetic variants associated with MetS is warranted to contribu",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.19076283",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:43012311",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1590/1980-220x-reeusp-2026-0116en",
+            "title": "Lower urinary tract symptoms in people with prostate conditions: an exploratory, cross-sectional study.",
+            "publicationDate": "2026-10-26",
+            "workType": null,
+            "authors": [
+              "Viana PHS",
+              "Melo TS",
+              "Lino RLB",
+              "Eduardo AHA"
+            ],
+            "source": "Revista da Escola de Enfermagem da U S P",
+            "abstract": "Objetivo To analyze the specific characteristics and factors associated with lower urinary tract symptoms among individuals with prostate conditions. Method: An exploratory, cross-sectional study conducted between 2023 and 2025 at a university hospital in the interior of the state of São Paulo. Participants were men over 18 years of age with prostate conditions. Data were collected using a demographic questionnaire and the International Prostate Symptom Score and were analyzed using descriptive and inferential statistics, including exploratory analyses and negative binomial regression. Results A total of 68 participants were included, with a mean age of 66.7 years. Symptoms of moderate intensity predominated (47.1%); among the symptoms assessed, weak urine stream, urinary frequency, and nocturia were the most prevalent. Advanced age, higher educational attainment, high body weight, and black or brown skin color were associated with greater symptom severity, while alcohol consumption and employment showed a protective effect. Conclusion Storage and voiding symptoms predominated; the identification of factors that positively and negatively influence the severity of lower urinary trac",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1590/1980-220x-reeusp-2026-0116en",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:43203072",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1590/1518-8345.8314.5045",
+            "title": "Auriculotherapy for reducing stress among people living with HIV: a randomized clinical trial.",
+            "publicationDate": "2026-12-14",
+            "workType": null,
+            "authors": [
+              "Osório JCM",
+              "Galvão MTG",
+              "Chianca TCM",
+              "Farias OO",
+              "Cunha GHD",
+              "Maia ICVL",
+              "Lima RCRO"
+            ],
+            "source": "Revista latino-americana de enfermagem",
+            "abstract": "Objective to analyze the effectiveness of an auriculotherapy protocol in reducing stress among people living with HIV. Method a randomized, parallel, placebo-controlled clinical trial. Participants received two weekly auriculotherapy sessions for four weeks (eight sessions in total) using mustard seeds. The intervention group received treatment at specific therapeutic points (Shen Men, Sympathetic, Kidney, Neurasthenia, and Anxiety), while the control group received stimulation at sham points (Foot, Knee, Hand, Elbow, and Shoulder). Results of the 101 participants included, 52 were allocated to the intervention group and 49 to the control group. The intervention group showed a significantly lower mean perceived stress score (15.5) compared with the control group (21.5), with a statistically significant difference (p Conclusion these findings suggest that auriculotherapy is an effective and safe complementary strategy for reducing stress among people living with HIV. Brazilian Registry of Clinical Trials: RBR-2jwy9xf.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1590/1518-8345.8314.5045",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:41032429",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31053/1853.0605.v82.n3.45771",
+            "title": "[ Most prevalent oral diseases in patients with visual impairment]",
+            "publicationDate": "2025-09-29",
+            "workType": null,
+            "authors": [
+              "Maya Sierra J",
+              "Palencia Naranjo MJ",
+              "Morales Moreno Y",
+              "Benítez-Moreno LF",
+              "Tovío-Martínez E"
+            ],
+            "source": "Revista de la Facultad de Ciencias Medicas (Cordoba, Argentina)",
+            "abstract": "Objective To determine the most prevalent oral diseases in the visually impaired population. Methods: The search on oral diseases in the visually impaired was carried out in databases, web resources and the reference list of selected articles, including those in English and/or Spanish, published between 2000 and 2023 and all types of methodological studies of original articles. The information was synthesized using frequencies for country, year of study and type of research. Results 254 publications were found, of which 33 met the analysis criteria: 16 from India, three from Colombia, two from Iran, two from China, two from Kuwait and the remainder from different countries such as Yemen, Sudan, United Kingdom, Saudi Arabia, Thailand, Malaysia, Brazil and Mexico. Of the studies 72.73% (n = 24) evaluated prevalence of dental caries, another 33% (n = 11) dental trauma, 75.76% (n = 25) soft and hard bacterial plaque, 3.03% (n = 1) quality of life, 15.15% (n = 5) dental malocclusion, another 57.58% (n = 19) gingival and/or periodontal condition and 24.24% (n = 8) other lesions or clinical findings. The main pathology reported was periodontal disease and/or gingival involvement. Conclusi",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31053/1853.0605.v82.n3.45771",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "1bc68c6e48eaef8e28ef",
+    "slug": "analisis-de-la-equidad-de-sexo-y-genero-en-los-modelos-fundacionales-del",
+    "title": "Análisis de la equidad de sexo y género en los Modelos Fundacionales del Cerebro",
+    "excerpt": "Un estudio propone un marco experimental y una hoja de ruta para mitigar los sesgos de género en los modelos de representación cerebral, advirtiendo que el equilibrio de datos es insuficiente.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-31T14:10:39.158Z",
+    "tags": [
+      "tecnologia",
+      "biotecnologia",
+      "ciencia",
+      "humanidad"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "El riesgo de la propagación de sesgos en los BFM",
+        "paragraphs": [
+          "Los Modelos Fundacionales del Cerebro (BFMs) actúan como la infraestructura base para múltiples aplicaciones clínicas y científicas al aprender representaciones generales de la estructura y función cerebral. El trabajo advierte que los sesgos de sexo y género integrados durante la fase de preentrenamiento pueden propagarse ampliamente. Esto conlleva el riesgo de distorsionar los hallazgos de investigación y reforzar inequidades en la atención médica, dado que un solo modelo sirve como columna vertebral para diversas tareas posteriores."
+        ]
+      },
+      {
+        "heading": "Limitaciones del equilibrio de cohortes en el preentrenamiento",
+        "paragraphs": [
+          "El estudio sostiene que equilibrar las cohortes de preentrenamiento solo aborda una parte del riesgo de sesgo. Se identifica un fenómeno donde la construcción de un BFM puede suprimir patrones neurales que aportan poco durante el entrenamiento inicial, pero que resultan cruciales para predicciones en tareas nuevas. La investigación sugiere que la pérdida de esta información y su impacto en la precisión predictiva pueden variar significativamente entre diferentes poblaciones, lo que complica la estandarización de los modelos."
+        ]
+      },
+      {
+        "heading": "Propuesta de marco experimental y gobernanza",
+        "paragraphs": [
+          "Para enfrentar estas disparidades, los autores proponen un marco experimental diseñado para evaluar cómo la cobertura poblacional y las fases de preentrenamiento y ajuste fino (fine-tuning) moldean el rendimiento diferencial por sexo y género. Asimismo, se presenta una hoja de ruta de cinco pilares que busca integrar salvaguardas técnicas, neuroética y gobernanza de datos. El objetivo es establecer mecanismos para prevenir, detectar y mitigar las inequidades desde la fase de preentrenamiento hasta el despliegue final."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El trabajo identifica que la equidad en los BFM requiere ir más allá del simple balance de datos, debido al riesgo de suprimir características neurales esenciales para ciertas poblaciones. La propuesta se centra en un marco de evaluación y una hoja de ruta multidimensional que integra aspectos técnicos y éticos para mitigar la propagación de sesgos."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Towards Sex and Gender Equity in Brain Foundation Models: Going Beyond Data Balance",
+        "url": "https://arxiv.org/abs/2612.47243"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
