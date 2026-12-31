@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T05:45:07.342Z",
+  "updatedAt": "2026-12-31T14:10:33.464Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -14148,6 +14148,206 @@
       ],
       "proposalPath": "editorial/proposals/1fbb496de32b497736d6.json",
       "proposalCommittedAt": "2026-12-31T05:45:07.342Z"
+    },
+    {
+      "id": "1bc68c6e48eaef8e28ef",
+      "candidateTitle": "Towards Sex and Gender Equity in Brain Foundation Models: Going Beyond Data Balance",
+      "generatedAt": "2026-12-31T14:10:06.736Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la equidad de sexo y género en los Modelos Fundacionales del Cerebro",
+        "dek": "Un estudio propone un marco experimental y una hoja de ruta para mitigar los sesgos de género en los modelos de representación cerebral, advirtiendo que el equilibrio de datos es insuficiente.",
+        "summary": "El documento analiza los riesgos de los Modelos Fundacionales del Cerebro (BFMs) al propagar sesgos de sexo y género. Se plantea que la supresión de patrones neurales poco frecuentes durante el preentrenamiento puede afectar la precisión predictiva en diversas poblaciones, proponiendo una estrategia de cinco pilares para abordar esta problemática.",
+        "category": "tecnologia",
+        "sections": [
+          {
+            "heading": "El riesgo de la propagación de sesgos en los BFM",
+            "paragraph": "Los Modelos Fundacionales del Cerebro (BFMs) actúan como la infraestructura base para múltiples aplicaciones clínicas y científicas al aprender representaciones generales de la estructura y función cerebral. El trabajo advierte que los sesgos de sexo y género integrados durante la fase de preentrenamiento pueden propagarse ampliamente. Esto conlleva el riesgo de distorsionar los hallazgos de investigación y reforzar inequidades en la atención médica, dado que un solo modelo sirve como columna vertebral para diversas tareas posteriores.",
+            "source_ids": [
+              "primary:1bc68c6e48eaef8e28ef"
+            ]
+          },
+          {
+            "heading": "Limitaciones del equilibrio de cohortes en el preentrenamiento",
+            "paragraph": "El estudio sostiene que equilibrar las cohortes de preentrenamiento solo aborda una parte del riesgo de sesgo. Se identifica un fenómeno donde la construcción de un BFM puede suprimir patrones neurales que aportan poco durante el entrenamiento inicial, pero que resultan cruciales para predicciones en tareas nuevas. La investigación sugiere que la pérdida de esta información y su impacto en la precisión predictiva pueden variar significativamente entre diferentes poblaciones, lo que complica la estandarización de los modelos.",
+            "source_ids": [
+              "primary:1bc68c6e48eaef8e28ef"
+            ]
+          },
+          {
+            "heading": "Propuesta de marco experimental y gobernanza",
+            "paragraph": "Para enfrentar estas disparidades, los autores proponen un marco experimental diseñado para evaluar cómo la cobertura poblacional y las fases de preentrenamiento y ajuste fino (fine-tuning) moldean el rendimiento diferencial por sexo y género. Asimismo, se presenta una hoja de ruta de cinco pilares que busca integrar salvaguardas técnicas, neuroética y gobernanza de datos. El objetivo es establecer mecanismos para prevenir, detectar y mitigar las inequidades desde la fase de preentrenamiento hasta el despliegue final.",
+            "source_ids": [
+              "primary:1bc68c6e48eaef8e28ef"
+            ]
+          }
+        ],
+        "conclusion": "El trabajo identifica que la equidad en los BFM requiere ir más allá del simple balance de datos, debido al riesgo de suprimir características neurales esenciales para ciertas poblaciones. La propuesta se centra en un marco de evaluación y una hoja de ruta multidimensional que integra aspectos técnicos y éticos para mitigar la propagación de sesgos."
+      },
+      "references": [
+        {
+          "recordId": "primary:1bc68c6e48eaef8e28ef",
+          "provider": "Fuente primaria",
+          "title": "Towards Sex and Gender Equity in Brain Foundation Models: Going Beyond Data Balance",
+          "abstract": "arXiv:2612.47243v1 Announce Type: new Abstract: Brain foundation models (BFMs) learn general representations of brain structure and function from vast collections of scans and recordings. By design, a single BFM serves as the backbone of numerous scientific and clinical applications. Sex and gender biases embedded during pretraining can therefore propagate widely, distorting research findings and reinforcing inequities in care. Balancing pretraining cohorts addresses only part of this risk. Typically, building a BFM can suppress neural patterns that contribute little to its pretraining. Yet these features may turn out to be crucial for subsequent predictions in new tasks. Both the extent of this information loss and its impact on predictive accuracy may vary across populations. We propose an experimental framework to assess how population coverage, pretraining and fine-tuning shape sex and gender disparities in performance. As standards for BFMs take shape, we outline a five-pillar roadmap that integrates technical safeguards, neuroethics and data governance to prevent, detect and mitigate inequities from pretraining to deployment.",
+          "publicationDate": "2026-12-31T05:00:00.000Z",
+          "source": "arXiv — Neuroscience",
+          "url": "https://arxiv.org/abs/2612.47243",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "5fdff74759e2a7dfe9a4",
+      "candidateTitle": "Evaluating Welfare in Hospitalized Cats and Dogs",
+      "generatedAt": "2026-12-31T14:10:14.646Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis del comportamiento y bienestar en pacientes caninos y felinos hospitalizados",
+        "dek": "Un estudio clínico evalúa la evolución del bienestar y la respuesta conductual de 50 animales durante un periodo de hospitalización de cinco días.",
+        "summary": "La investigación analiza cómo cambian los patrones de comportamiento en perros y gatos durante su estancia en una facultad de medicina veterinaria, observando la relación entre el manejo del personal y la reducción de conductas de estrés.",
+        "category": "naturaleza",
+        "sections": [
+          {
+            "heading": "Metodología y alcance del estudio",
+            "paragraph": "El trabajo se centra en la observación del bienestar de 50 pacientes animales, desglosados en 34 perros y 16 gatos, dentro de las instalaciones clínicas de la Facultad de Medicina Veterinaria. El estudio establece un periodo de seguimiento de cinco días consecutivos para monitorizar las variaciones conductuales. La metodología se basa en la observación diaria del comportamiento individual y en la evaluación de la interacción directa entre los animales y el personal clínico encargado de su cuidado durante la estancia.",
+            "source_ids": [
+              "primary:5fdff74759e2a7dfe9a4"
+            ]
+          },
+          {
+            "heading": "Evolución de las conductas observadas",
+            "paragraph": "Los datos recopilados indican una transición en el comportamiento de los sujetos. Inicialmente, se registraron conductas no deseadas como la ansiedad, la agresividad y la evitación. Sin embargo, a partir del tercer día de hospitalización, se detectó la aparición de rasgos positivos, tales como lenguaje corporal relajado, hábitos normales de alimentación e hidratación, y la aceptación de medicación. Hacia el final del quinto día, la mayoría de los animales mostraron una mayor cooperación con el personal clínico.",
+            "source_ids": [
+              "primary:5fdff74759e2a7dfe9a4"
+            ]
+          },
+          {
+            "heading": "Influencia del manejo profesional en el bienestar",
+            "paragraph": "El estudio plantea una correlación entre la conducta del personal y la respuesta de los pacientes, sugiriendo que un manejo profesional y adecuado por parte de los cuidadores es un factor determinante. Según los hallazgos, la implementación de un trato apropiado contribuye a incrementar la cooperación de los animales y a disminuir sus niveles de estrés. Este enfoque subraya la importancia de la gestión del comportamiento humano en el entorno clínico para optimizar el bienestar animal.",
+            "source_ids": [
+              "primary:5fdff74759e2a7dfe9a4"
+            ]
+          }
+        ],
+        "conclusion": "El estudio documenta una mejora progresiva en el bienestar de perros y gatos hospitalizados tras tres días de observación, vinculando la reducción de la ansiedad y la agresividad con la calidad del manejo clínico. No obstante, los resultados se limitan a una muestra de 50 animales en un entorno académico específico durante un periodo breve de cinco días."
+      },
+      "references": [
+        {
+          "recordId": "primary:5fdff74759e2a7dfe9a4",
+          "provider": "Fuente primaria",
+          "title": "Evaluating Welfare in Hospitalized Cats and Dogs",
+          "abstract": "This study was set out to investigate the welfare of animal patients during the time of hospitalization, and how their behavior would change over the hospitalization period. We followed a total of 50 animals, of which 34 were dogs and 16 cats, over a hospitalization period of 5 days, within the Veterinary Medicine Faculty’s clinical accommodation. By observing their behavior daily and assessing their interaction with the clinic’s personnel, we were able to see a decrease in unwanted behaviors, like for example: avoidance, anxiety and aggressiveness; and an uptick in cooperation with the personnel, given proper and professional conduct by said personnel. Most desirable traits, including but not limited to initiating contact, relaxed body language, normal eating/drinking habits, accepting medication, started to appear from the third day of hospitalization, and by the end of the five-day observation period, a big majority of animals expressed those traits. These results put an emphasis on the importance of proper treatment and handling provided by the caretakers towards the hospitalized patients, showing that this both increases the welfare and cooperation of patients, and decreases the stress levels.",
+          "publicationDate": "2026-12-30T00:00:00.000Z",
+          "source": "OpenAlex — Veterinary",
+          "url": "https://doi.org/10.59463/rjvs.2025.4.09",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "d8e910afa378f8342483",
+      "candidateTitle": "A case report: bilateral transverse hemimelia of the hind limbs in a lamb",
+      "generatedAt": "2026-12-31T14:10:24.183Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de un caso de hemimelia transversa bilateral en un cordero",
+        "dek": "Un reporte de caso documenta la presencia de una malformación congénita de reducción de extremidades en un ejemplar de un año en Grecia, destacando su capacidad de adaptación motora.",
+        "summary": "El documento describe un caso clínico de hemimelia transversa bilateral en un cordero macho nacido en octubre de 2024. La condición se caracteriza por la agenesia congénita de las estructuras distales de los miembros posteriores, específicamente la ausencia de metatarsos y falanges. Aunque el animal mostró una notable capacidad de compensación mediante el uso de sus miembros anteriores, se observó un crecimiento reducido en comparación con el resto del rebaño.",
+        "category": "biotecnologia",
+        "sections": [
+          {
+            "heading": "Descripción de la malformación congénita",
+            "paragraph": "El reporte identifica un defecto de reducción de extremidades en un cordero mestizo, definido como hemimelia. Esta condición implica la agenesia congénita de la parte distal del miembro, una anomalía que, según el texto, ha sido documentada previamente en humanos y otras especies animales. En este ejemplar específico, la malformación se manifestó como una ausencia parcial de las estructuras distales de ambos miembros posteriores desde el nacimiento, clasificándose dentro de los defectos de reducción de extremidades.",
+            "source_ids": [
+              "primary:d8e910afa378f8342483"
+            ]
+          },
+          {
+            "heading": "Hallazgos clínicos y evaluación radiográfica",
+            "paragraph": "Mediante un examen clínico y evaluaciones radiográficas, se confirmó la ausencia completa de los huesos metatarsianos y las falanges en el animal afectado. El estudio radiográfico también reveló que la tibia presentaba un desarrollo normal; sin embargo, la porción distal de la extremidad mostraba un engrosamiento de los tejidos blandos y la formación de callos óseos. El autor sugiere que estos cambios podrían ser consecuencia de la fricción crónica producida por el contacto directo con el suelo durante la locomoción del ejemplar.",
+            "source_ids": [
+              "primary:d8e910afa378f8342483"
+            ]
+          },
+          {
+            "heading": "Contexto del rebaño y comportamiento adaptativo",
+            "paragraph": "El caso se sitúa en una explotación intensiva en Tesalónica, Grecia, con un rebaño de aproximadamente 100 animales de razas Chios y Pelagonia. El ejemplar es el único caso registrado de este tipo en la granja, donde no se habían reportado malformaciones previas. A pesar de la deficiencia física, el cordero demostró una capacidad de adaptación significativa, manteniendo un comportamiento social y alimentario normal y desplazándose mediante el uso de sus miembros anteriores, aunque con un crecimiento inferior al de sus pares.",
+            "source_ids": [
+              "primary:d8e910afa378f8342483"
+            ]
+          }
+        ],
+        "conclusion": "El estudio documenta un caso único de hemimelia transversa bilateral en un entorno de producción intensiva, subrayando la capacidad de compensación motora del animal. No obstante, el reporte señala que la condición impacta el desarrollo físico general, evidenciado por un crecimiento reducido, y se limita a la descripción de un solo individuo, lo que restringe la generalización de los hallazgos sobre la incidencia de este defecto en la población ovina."
+      },
+      "references": [
+        {
+          "recordId": "primary:d8e910afa378f8342483",
+          "provider": "Fuente primaria",
+          "title": "A case report: bilateral transverse hemimelia of the hind limbs in a lamb",
+          "abstract": "This case report describes a congenital limb defect observed in a crossbred lamb presenting hemimelia, defined as a congenital agenesis of the distal part of the limb, a condition previously reported in several animal species as well as in humans. This malformation belongs to the group of congenital limb reduction defects, characterized by partial or complete absence of distal limb structures. The case concerns a one-year-old male lamb born in October 2024. It belongs to an intensively reared sheep flock in Kolchiko, Thessaloniki, Greece. The flock includes approximately 100 animals of purebred Chios and Pelagonia breeds, managed under standard nutritional and breeding practices. No other congenital malformations have been previously recorded in the flock, and this lamb represents the only known case of such a defect on the farm. The lamb exhibited partial absence of both distal parts of the hind limbs since birth, yet showed remarkable adaptability, moving efficiently using its forelimbs and maintaining normal feeding and social behavior. Despite these compensatory abilities, the lamb presented reduced overall growth compared to flock mates. A clinical examination was performed, followed by additional radiographic assessment. Radiographs of the affected limb revealed the complete absence of the metatarsal bones and phalanges, consistent with distal transverse hemimelia. Tibia appeared normally developed, the distal portion of the limb showed soft tissue thickening and callus formation, likely resulting from chronic friction caused by ground contact during locomotion. This case contributes to the limited literature on congenital limb malformation in small ruminants and highlights the adaptive potential of affected animals under farm conditions.",
+          "publicationDate": "2026-12-30T00:00:00.000Z",
+          "source": "OpenAlex — Veterinary",
+          "url": "https://doi.org/10.59463/rjvs.2025.4.27",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "7740538aa82959d0082e",
+      "candidateTitle": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+      "generatedAt": "2026-12-31T14:10:33.464Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de inflamabilidad en tejidos para entornos de alta concentración de oxígeno",
+        "dek": "Evaluación técnica de un tejido de sarga comercial destinado a misiones lunares y marcianas según el informe TB 26-11 de la NASA.",
+        "summary": "El documento técnico TB 26-11 presenta los resultados de las pruebas de inflamabilidad realizadas a un tejido de sarga gris de origen comercial (COTS). El material, fabricado por Techs Santanderina, se analiza para determinar su viabilidad en entornos con niveles elevados de oxígeno, condiciones previstas en futuras exploraciones de la Luna y Marte.",
+        "category": "futuro",
+        "sections": [
+          {
+            "heading": "Objeto de la investigación y composición",
+            "paragraph": "El informe técnico se centra en la evaluación de las propiedades de inflamabilidad de un tejido de sarga gris, clasificado como un producto comercial disponible (COTS). Este material específico es producido por la empresa Techs Santanderina, ubicada en España. Según los datos proporcionados, la composición del tejido destaca por contener un 93% de Teijin Aramid Teijinconex®, un componente clave en la estructura del material analizado para su posible implementación en misiones espaciales.",
+            "source_ids": [
+              "primary:7740538aa82959d0082e"
+            ]
+          },
+          {
+            "heading": "Contexto de aplicación y entorno operativo",
+            "paragraph": "La investigación, coordinada por Kamili J. Shaw en el Langley Research Center, tiene como objetivo evaluar la seguridad del tejido en entornos caracterizados por una alta concentración de oxígeno. Este escenario es una condición técnica anticipada para las futuras misiones de exploración hacia la Luna y Marte. El estudio busca determinar cómo responde este tejido de sarga ante la presencia de niveles de oxígeno elevados, un factor crítico para la seguridad en hábitats o naves espaciales.",
+            "source_ids": [
+              "primary:7740538aa82959d0082e"
+            ]
+          },
+          {
+            "heading": "Alcance y limitaciones del reporte",
+            "paragraph": "El documento se limita a reportar los resultados de las pruebas de inflamabilidad realizadas sobre el tejido mencionado. Aunque el informe identifica el material y su composición, el extracto no detalla la metodología exhaustiva de las pruebas ni las conclusiones finales sobre la aprobación del material. La investigación se mantiene en el ámbito de la evaluación de componentes para misiones futuras, sin establecer una validación definitiva para su uso inmediato en entornos de exploración espacial.",
+            "source_ids": [
+              "primary:7740538aa82959d0082e"
+            ]
+          }
+        ],
+        "conclusion": "El informe TB 26-11 documenta la evaluación de un tejido de sarga con 93% de Teijinconex® para entornos de alto oxígeno en misiones lunares y marcianas. Si bien identifica el material y su propósito, el alcance del documento se restringe al reporte de resultados de inflamabilidad, dejando pendiente la interpretación completa de su viabilidad operativa."
+      },
+      "references": [
+        {
+          "recordId": "primary:7740538aa82959d0082e",
+          "provider": "Fuente primaria",
+          "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+          "abstract": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® […]",
+          "publicationDate": "2026-12-30T19:07:59.000Z",
+          "source": "NASA Breaking News",
+          "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
