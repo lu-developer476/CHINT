@@ -1,0 +1,436 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "12e4d3d67fda9f62f72b",
+  "createdAt": "2026-12-31T05:44:32.417Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.47203",
+    "publishedAt": "2026-12-31T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio investiga cómo el requisito de minimalidad semántica restringe la representación probabilística de los sistemas de decisión. Utilizando un modelo de decisión de recursos compartidos, el autor combina el principio 'tug-of-war' (TOW) para la toma de decisiones eficiente con la nocontextualidad generalizada y la teoría de la información. Se derivan dos funciones exactas de coste de información que cuantifican la información de preparación que una representación clásica debe retener para reproducir estadísticas de decisión. El estudio demuestra que preservar equivalencias operacionales puede obligar a una representación clásica a retener información sobre un eje de preparación invisible tras la aleatorización de signos, y analiza cómo la relajación de la equivalencia de medición reduce dicho coste.",
+    "research_questions": [
+      "¿Cómo restringe el requisito de minimalidad semántica la representación probabilística de los sistemas de decisión?",
+      "¿De qué manera la preservación de equivalencias operacionales obliga a una representación clásica a retener información invisible para las lecturas permitidas?",
+      "¿Cómo afecta la relajación de la equivalencia de medición al coste de información necesario para reproducir las estadísticas de decisión?"
+    ],
+    "claims_to_verify": [
+      "La combinación del principio TOW con la nocontextualidad generalizada permite derivar funciones exactas de coste de información.",
+      "Preservar equivalencias operacionales puede forzar la retención de información sobre un eje de preparación invisible tras la aleatorización de signos.",
+      "La relajación de la equivalencia de medición reduce el coste de información necesario para la representación.",
+      "Un protocolo de aprendizaje impulsado por recompensas demuestra la emergencia de la obstrucción representacional a través de la adaptación."
+    ],
+    "limitations": [
+      "La evidencia se limita a un modelo de decisión de recursos compartidos.",
+      "No se especifica la naturaleza exacta de la 'realización física' mencionada para la eliminación de distinciones redundantes.",
+      "El estudio se centra en la derivación teórica y modelos de aprendizaje, sin detallar aplicaciones prácticas fuera del marco de la teoría de la información."
+    ],
+    "suggested_angle": "Explorar la relación entre la eficiencia en la toma de decisiones y el coste de información necesario para mantener la coherencia semántica en representaciones clásicas.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-31T05:43:41.063Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "La combinación del principio TOW con la nocontextualidad generalizada permite derivar funciones exactas de coste de información.",
+        "searchedAt": "2026-12-31T05:43:29.639Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "error",
+            "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.35376/10324/75953",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35376/10324/75953",
+            "title": "Combinación de información biológica para la estratificación de la gravedad y predicción del pronóstico en la infección",
+            "publicationDate": "2025-06-13",
+            "workType": "dissertation",
+            "authors": [
+              "Amanda de la Fuente Vázquez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35376/10324/75953",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26820/recimundo/2.(3).julio.2018.680-693",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26820/recimundo/2.(3).julio.2018.680-693",
+            "title": "TIC: ¿Para qué? Funciones de las tecnologías de la información",
+            "publicationDate": "2018-08-28",
+            "workType": "database",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 7,
+            "url": "https://doi.org/10.26820/recimundo/2.(3).julio.2018.680-693",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.36576/summa.30368",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36576/summa.30368",
+            "title": "LA FINALIDAD ESTÉTICA Y SU SIGNIFICADO SISTEMÁTICO… 47 a priori por medio de una finalidad de la naturaleza”3. Este principio a priori permite pensar la concordancia de la naturaleza con los fines de la libertad; con ello se establece la condición de posibilidad de la realización de dichos fines en la primera.",
+            "publicationDate": "2011-01-01",
+            "workType": "journal-article",
+            "authors": [
+              "Ana María Andaluz Romanillos"
+            ],
+            "source": "Cuadernos Salmantinos de Filosofía",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.36576/summa.30368",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.2321932.13",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.2321932.13",
+            "title": "¿CUÁNDO CESA EL DEBER DE VERIFICAR LA LICITUD DE LA CONDUCTA?",
+            "publicationDate": "2012-02-02",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La evitabilidad del error de prohibición",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.2321932.13",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4067/s0718-07642008000200012",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4067/s0718-07642008000200012",
+            "title": "Comparación del Método del Principio de la Máxima Entropía en la Estimación de Parámetros de la Distribución de Valores Extremos Tipo I",
+            "publicationDate": "2008",
+            "workType": "journal-article",
+            "authors": [
+              "José A Raynal"
+            ],
+            "source": "Información tecnológica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4067/s0718-07642008000200012",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Preservar equivalencias operacionales puede forzar la retención de información sobre un eje de preparación invisible tras la aleatorización de signos.",
+        "searchedAt": "2026-12-31T05:43:33.469Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "error",
+            "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.14422/pen.v79.i302.y2023.003",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14422/pen.v79.i302.y2023.003",
+            "title": "¿Puede la resurrección de los muertos preservar la identidad personal?",
+            "publicationDate": "2023-07-10",
+            "workType": "journal-article",
+            "authors": [
+              "Enrique Romerales Espinosa"
+            ],
+            "source": "Pensamiento. Revista de Investigación e Información Filosófica",
+            "abstract": "La creencia en la resurrección de los muertos es central para las religiones abrahámicas. Al estar actualmente desacreditada la noción de alma, muchos filósofos cristianos materialistas se replantean la posibilidad de tal resurrección. Dos problemas fundamentales amenazan tal posibilidad: la discontinuidad espacio-temporal entre la muerte y la resurrección (que impediría esta última si fuera imposible una existencia intermitente para los seres humanos) y la degeneración, disgregación o incluso completa destrucción de los componentes materiales del cuerpo (que impediría la reconstrucción del cuerpo original). Ambas cuestiones ponen en peligro la identidad numérica entre la persona muerta y la resucitada. Tras examinar diversas hipótesis recientes que intentan superar estas dificultades, constato que, o bien recurren a ideas disparatadas para asegurar la identidad, o asumen directamente que el cuerpo resucitado es una mera copia del original. Así, concluyo que, supuesta una concepción puramente corporalista de la persona, no parece viable ninguna noción de resurrección que preserve la identidad personal.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14422/pen.v79.i302.y2023.003",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18356/e34fe5d7-es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18356/e34fe5d7-es",
+            "title": "¿Cómo puede beneficiar a la empresa la información obtenida de las bases de datos sobre patentes?",
+            "publicationDate": "2004-03-08",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.18356/e34fe5d7-es",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18356/9789213627891",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18356/9789213627891",
+            "title": "Informe sobre la economía de la información 2017",
+            "publicationDate": "2017-12-31",
+            "workType": "monograph",
+            "authors": [],
+            "source": "Informe sobre la Economía de la Información",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18356/9789213627891",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18356/9789211542592",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18356/9789211542592",
+            "title": "Informe sobre la Economía de la Información 2013",
+            "publicationDate": "2013-12-31",
+            "workType": "monograph",
+            "authors": [],
+            "source": "Informe sobre la Economía de la Información",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18356/9789211542592",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4067/s0718-07642005000200002",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4067/s0718-07642005000200002",
+            "title": "Principales Aspectos sobre la Preparación de un Artículo para ser Publicado en una Revista Internacional de Corriente Principal",
+            "publicationDate": "2005",
+            "workType": "journal-article",
+            "authors": [
+              "J. O. Valderrama"
+            ],
+            "source": "Información tecnológica",
+            "abstract": "",
+            "citedByCount": 7,
+            "url": "https://doi.org/10.4067/s0718-07642005000200002",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La relajación de la equivalencia de medición reduce el coste de información necesario para la representación.",
+        "searchedAt": "2026-12-31T05:43:37.248Z",
+        "resultCount": 6,
+        "providers": {
+          "OpenAlex": {
+            "status": "error",
+            "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 1
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.35537/10915/54371",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/54371",
+            "title": "Escalas de equivalencia en la medición de la pobreza",
+            "publicationDate": "2019-09-02",
+            "workType": "dissertation",
+            "authors": [
+              "Lucía Echeverría"
+            ],
+            "source": null,
+            "abstract": "Las escalas de equivalencia cumplen un rol central en las mediciones de pobreza monetaria, sin embargo no existe consenso acerca de cuál es la más adecuada para emplear. Este trabajo plantea un doble objetivo. Por un lado, se analiza la evolución y los niveles de pobreza monetaria en Argentina durante el período 1990-2015 empleando distintas escalas de equivalencia. Por otro lado, se explora cómo se modifica la composición demográfica de la población considerada pobre bajo las distintas escalas. Los resultados sugieren que las tasas de pobreza son sensibles a las escalas, mientras que la evolución de los indicadores es mayormente robusta. Se encuentra evidencia de cambios en el perfil de la pobreza a favor de ciertos tipos de hogares de acuerdo a la escala empleada, aunque la elección de la misma podría no necesariamente afectar de modo significativo la identificación y composición relativa de los beneficiarios de políticas sociales. Los resultados dependen fuertemente de cómo se defina la línea de pobreza.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/54371",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.3145/epi.2017.may.19",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3145/epi.2017.may.19",
+            "title": "Records in contexts: Un nuevo modelo para la representación de la información archivística en el entorno de la web semántica",
+            "publicationDate": "2017-06-11",
+            "workType": "journal-article",
+            "authors": [
+              "Dunia Llanes-Padrón",
+              "Manuela Moro-Cabero"
+            ],
+            "source": "El Profesional de la Información",
+            "abstract": "",
+            "citedByCount": 6,
+            "url": "https://doi.org/10.3145/epi.2017.may.19",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv2kjcwdp.4",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv2kjcwdp.4",
+            "title": "Las organizaciones e instituciones educativas en el marco de la sociedad de la información",
+            "publicationDate": "2021-09-30",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Gestión de la información",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv2kjcwdp.4",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv2kjcwdp.5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv2kjcwdp.5",
+            "title": "Entornos asociados a la gestión de información investigadora en el ámbito educativo",
+            "publicationDate": "2021-09-30",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Gestión de la información",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv2kjcwdp.5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.129298",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.129298",
+            "title": "IRS2 es necesario para el mantenimiento de la organización estructural de la retina",
+            "publicationDate": "2019-07-24",
+            "workType": "dissertation",
+            "authors": [
+              "Jesús Fraile Maya"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.14201/gredos.129298",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:23116901",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/s0300-2896(12)70044-3",
+            "title": "[Alveolar epithelial cell injury as an etiopathogenic factor in pulmonary fibrosis].",
+            "publicationDate": "2012-10-01",
+            "workType": null,
+            "authors": [
+              "Serrano-Mollar A"
+            ],
+            "source": "Archivos de bronconeumologia",
+            "abstract": "Idiopathic pulmonary fibrosis (IPF) is characterized by a progressive accumulation of extracellular matrix and an imbalance between profibrotic and antifibrotic mediators. In the last few years, understanding of the mechanisms of the biology of IPF has increased. One of the most significant discoveries is the finding that alveolar epithelial cell injury plays an important role in the pathogenesis of this disease. In this review, we describe some of the mechanisms involved in alveolar cell injury and their contribution to the development of IPF.",
+            "citedByCount": 12,
+            "url": "https://doi.org/10.1016/s0300-2896(12)70044-3",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "12e4d3d67fda9f62f72b",
+    "slug": "analisis-de-la-minimalidad-semantica-y-los-costes-de-informacion-en-sist",
+    "title": "Análisis de la minimalidad semántica y los costes de información en sistemas de decisión",
+    "excerpt": "Un estudio sobre cómo la necesidad de mantener equivalencias operacionales impone restricciones informacionales en las representaciones clásicas de modelos de decisión.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-31T05:45:07.199Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Marco teórico y modelo de decisión",
+        "paragraphs": [
+          "La investigación aborda la pregunta de cómo el requisito de minimalidad semántica restringe la representación probabilística de los sistemas de decisión. Para ello, se emplea un modelo de decisión basado en recursos compartidos, donde diversos procedimientos de preparación pueden poseer un significado operacional idéntico. El enfoque integra la estructura de puntuación relativa del principio 'tug-of-war' (TOW) para la toma de decisiones eficiente con conceptos de nocontextualidad generalizada y teoría de la información, buscando entender las limitaciones de las representaciones clásicas."
+        ]
+      },
+      {
+        "heading": "Funciones de coste y representaciones clásicas",
+        "paragraphs": [
+          "A partir de la combinación de los principios mencionados, el estudio deriva dos funciones exactas de coste de información. Estas funciones cuantifican la cantidad de información de preparación que una representación clásica debe conservar para ser capaz de reproducir las estadísticas de decisión observadas. El autor señala que mantener las equivalencias operacionales puede forzar a la representación a retener datos sobre un eje de preparación que resulta invisible para cualquier lectura permitida tras la aleatorización de signos, planteando un obstáculo representacional."
+        ]
+      },
+      {
+        "heading": "Adaptación y reducción de la redundancia",
+        "paragraphs": [
+          "El documento explora la emergencia de este obstáculo representacional mediante un protocolo de aprendizaje impulsado por recompensas, demostrando cómo surge a través de la adaptación. Asimismo, se presenta una realización física que ilustra la posibilidad de eliminar distinciones redundantes sin alterar las estadísticas de decisión finales. El estudio determina de manera exacta cómo la relajación de la equivalencia de medición permite reducir el coste de información, estableciendo una conexión entre la estructura semántica y la eficiencia del sistema."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio establece que la minimalidad semántica impone costes informacionales específicos en la modelización de decisiones. Los hallazgos sugieren que la preservación de equivalencias operacionales puede generar una retención de información innecesaria en modelos clásicos, aunque la relajación de dichas equivalencias ofrece una vía para reducir este coste sin comprometer la precisión estadística."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+        "url": "https://arxiv.org/abs/2612.47203"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
