@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T05:41:47.073Z",
+  "updatedAt": "2026-12-31T05:44:25.384Z",
   "candidates": [
     {
       "id": "12e4d3d67fda9f62f72b",
@@ -19,7 +19,372 @@
         "ciencia"
       ],
       "status": "new",
-      "priorityScore": 78
+      "priorityScore": 78,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-31T05:42:31.192Z",
+        "research": {
+          "summary": "El estudio investiga cómo el requisito de minimalidad semántica restringe la representación probabilística de los sistemas de decisión. Utilizando un modelo de decisión de recursos compartidos, el autor combina el principio 'tug-of-war' (TOW) para la toma de decisiones eficiente con la nocontextualidad generalizada y la teoría de la información. Se derivan dos funciones exactas de coste de información que cuantifican la información de preparación que una representación clásica debe retener para reproducir estadísticas de decisión. El estudio demuestra que preservar equivalencias operacionales puede obligar a una representación clásica a retener información sobre un eje de preparación invisible tras la aleatorización de signos, y analiza cómo la relajación de la equivalencia de medición reduce dicho coste.",
+          "research_questions": [
+            "¿Cómo restringe el requisito de minimalidad semántica la representación probabilística de los sistemas de decisión?",
+            "¿De qué manera la preservación de equivalencias operacionales obliga a una representación clásica a retener información invisible para las lecturas permitidas?",
+            "¿Cómo afecta la relajación de la equivalencia de medición al coste de información necesario para reproducir las estadísticas de decisión?"
+          ],
+          "claims_to_verify": [
+            "La combinación del principio TOW con la nocontextualidad generalizada permite derivar funciones exactas de coste de información.",
+            "Preservar equivalencias operacionales puede forzar la retención de información sobre un eje de preparación invisible tras la aleatorización de signos.",
+            "La relajación de la equivalencia de medición reduce el coste de información necesario para la representación.",
+            "Un protocolo de aprendizaje impulsado por recompensas demuestra la emergencia de la obstrucción representacional a través de la adaptación."
+          ],
+          "limitations": [
+            "La evidencia se limita a un modelo de decisión de recursos compartidos.",
+            "No se especifica la naturaleza exacta de la 'realización física' mencionada para la eliminación de distinciones redundantes.",
+            "El estudio se centra en la derivación teórica y modelos de aprendizaje, sin detallar aplicaciones prácticas fuera del marco de la teoría de la información."
+          ],
+          "suggested_angle": "Explorar la relación entre la eficiencia en la toma de decisiones y el coste de información necesario para mantener la coherencia semántica en representaciones clásicas.",
+          "confidence": "high"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-31T05:43:41.063Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "La combinación del principio TOW con la nocontextualidad generalizada permite derivar funciones exactas de coste de información.",
+            "searchedAt": "2026-12-31T05:43:29.639Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.35376/10324/75953",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.35376/10324/75953",
+                "title": "Combinación de información biológica para la estratificación de la gravedad y predicción del pronóstico en la infección",
+                "publicationDate": "2025-06-13",
+                "workType": "dissertation",
+                "authors": [
+                  "Amanda de la Fuente Vázquez"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.35376/10324/75953",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.26820/recimundo/2.(3).julio.2018.680-693",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.26820/recimundo/2.(3).julio.2018.680-693",
+                "title": "TIC: ¿Para qué? Funciones de las tecnologías de la información",
+                "publicationDate": "2018-08-28",
+                "workType": "database",
+                "authors": [],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 7,
+                "url": "https://doi.org/10.26820/recimundo/2.(3).julio.2018.680-693",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.36576/summa.30368",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.36576/summa.30368",
+                "title": "LA FINALIDAD ESTÉTICA Y SU SIGNIFICADO SISTEMÁTICO… 47 a priori por medio de una finalidad de la naturaleza”3. Este principio a priori permite pensar la concordancia de la naturaleza con los fines de la libertad; con ello se establece la condición de posibilidad de la realización de dichos fines en la primera.",
+                "publicationDate": "2011-01-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Ana María Andaluz Romanillos"
+                ],
+                "source": "Cuadernos Salmantinos de Filosofía",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.36576/summa.30368",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/jj.2321932.13",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/jj.2321932.13",
+                "title": "¿CUÁNDO CESA EL DEBER DE VERIFICAR LA LICITUD DE LA CONDUCTA?",
+                "publicationDate": "2012-02-02",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "La evitabilidad del error de prohibición",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/jj.2321932.13",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.4067/s0718-07642008000200012",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.4067/s0718-07642008000200012",
+                "title": "Comparación del Método del Principio de la Máxima Entropía en la Estimación de Parámetros de la Distribución de Valores Extremos Tipo I",
+                "publicationDate": "2008",
+                "workType": "journal-article",
+                "authors": [
+                  "José A Raynal"
+                ],
+                "source": "Información tecnológica",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.4067/s0718-07642008000200012",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "Preservar equivalencias operacionales puede forzar la retención de información sobre un eje de preparación invisible tras la aleatorización de signos.",
+            "searchedAt": "2026-12-31T05:43:33.469Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.14422/pen.v79.i302.y2023.003",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.14422/pen.v79.i302.y2023.003",
+                "title": "¿Puede la resurrección de los muertos preservar la identidad personal?",
+                "publicationDate": "2023-07-10",
+                "workType": "journal-article",
+                "authors": [
+                  "Enrique Romerales Espinosa"
+                ],
+                "source": "Pensamiento. Revista de Investigación e Información Filosófica",
+                "abstract": "La creencia en la resurrección de los muertos es central para las religiones abrahámicas. Al estar actualmente desacreditada la noción de alma, muchos filósofos cristianos materialistas se replantean la posibilidad de tal resurrección. Dos problemas fundamentales amenazan tal posibilidad: la discontinuidad espacio-temporal entre la muerte y la resurrección (que impediría esta última si fuera imposible una existencia intermitente para los seres humanos) y la degeneración, disgregación o incluso completa destrucción de los componentes materiales del cuerpo (que impediría la reconstrucción del cuerpo original). Ambas cuestiones ponen en peligro la identidad numérica entre la persona muerta y la resucitada. Tras examinar diversas hipótesis recientes que intentan superar estas dificultades, constato que, o bien recurren a ideas disparatadas para asegurar la identidad, o asumen directamente que el cuerpo resucitado es una mera copia del original. Así, concluyo que, supuesta una concepción puramente corporalista de la persona, no parece viable ninguna noción de resurrección que preserve la identidad personal.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.14422/pen.v79.i302.y2023.003",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.18356/e34fe5d7-es",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.18356/e34fe5d7-es",
+                "title": "¿Cómo puede beneficiar a la empresa la información obtenida de las bases de datos sobre patentes?",
+                "publicationDate": "2004-03-08",
+                "workType": "component",
+                "authors": [],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.18356/e34fe5d7-es",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.18356/9789213627891",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.18356/9789213627891",
+                "title": "Informe sobre la economía de la información 2017",
+                "publicationDate": "2017-12-31",
+                "workType": "monograph",
+                "authors": [],
+                "source": "Informe sobre la Economía de la Información",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.18356/9789213627891",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.18356/9789211542592",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.18356/9789211542592",
+                "title": "Informe sobre la Economía de la Información 2013",
+                "publicationDate": "2013-12-31",
+                "workType": "monograph",
+                "authors": [],
+                "source": "Informe sobre la Economía de la Información",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.18356/9789211542592",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.4067/s0718-07642005000200002",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.4067/s0718-07642005000200002",
+                "title": "Principales Aspectos sobre la Preparación de un Artículo para ser Publicado en una Revista Internacional de Corriente Principal",
+                "publicationDate": "2005",
+                "workType": "journal-article",
+                "authors": [
+                  "J. O. Valderrama"
+                ],
+                "source": "Información tecnológica",
+                "abstract": "",
+                "citedByCount": 7,
+                "url": "https://doi.org/10.4067/s0718-07642005000200002",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "La relajación de la equivalencia de medición reduce el coste de información necesario para la representación.",
+            "searchedAt": "2026-12-31T05:43:37.248Z",
+            "resultCount": 6,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 1
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.35537/10915/54371",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.35537/10915/54371",
+                "title": "Escalas de equivalencia en la medición de la pobreza",
+                "publicationDate": "2019-09-02",
+                "workType": "dissertation",
+                "authors": [
+                  "Lucía Echeverría"
+                ],
+                "source": null,
+                "abstract": "Las escalas de equivalencia cumplen un rol central en las mediciones de pobreza monetaria, sin embargo no existe consenso acerca de cuál es la más adecuada para emplear. Este trabajo plantea un doble objetivo. Por un lado, se analiza la evolución y los niveles de pobreza monetaria en Argentina durante el período 1990-2015 empleando distintas escalas de equivalencia. Por otro lado, se explora cómo se modifica la composición demográfica de la población considerada pobre bajo las distintas escalas. Los resultados sugieren que las tasas de pobreza son sensibles a las escalas, mientras que la evolución de los indicadores es mayormente robusta. Se encuentra evidencia de cambios en el perfil de la pobreza a favor de ciertos tipos de hogares de acuerdo a la escala empleada, aunque la elección de la misma podría no necesariamente afectar de modo significativo la identificación y composición relativa de los beneficiarios de políticas sociales. Los resultados dependen fuertemente de cómo se defina la línea de pobreza.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.35537/10915/54371",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.3145/epi.2017.may.19",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.3145/epi.2017.may.19",
+                "title": "Records in contexts: Un nuevo modelo para la representación de la información archivística en el entorno de la web semántica",
+                "publicationDate": "2017-06-11",
+                "workType": "journal-article",
+                "authors": [
+                  "Dunia Llanes-Padrón",
+                  "Manuela Moro-Cabero"
+                ],
+                "source": "El Profesional de la Información",
+                "abstract": "",
+                "citedByCount": 6,
+                "url": "https://doi.org/10.3145/epi.2017.may.19",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv2kjcwdp.4",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv2kjcwdp.4",
+                "title": "Las organizaciones e instituciones educativas en el marco de la sociedad de la información",
+                "publicationDate": "2021-09-30",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Gestión de la información",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctv2kjcwdp.4",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv2kjcwdp.5",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv2kjcwdp.5",
+                "title": "Entornos asociados a la gestión de información investigadora en el ámbito educativo",
+                "publicationDate": "2021-09-30",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Gestión de la información",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctv2kjcwdp.5",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.14201/gredos.129298",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.14201/gredos.129298",
+                "title": "IRS2 es necesario para el mantenimiento de la organización estructural de la retina",
+                "publicationDate": "2019-07-24",
+                "workType": "dissertation",
+                "authors": [
+                  "Jesús Fraile Maya"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.14201/gredos.129298",
+                "primaryField": null
+              },
+              {
+                "recordId": "europepmc:23116901",
+                "provider": "Europe PMC",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1016/s0300-2896(12)70044-3",
+                "title": "[Alveolar epithelial cell injury as an etiopathogenic factor in pulmonary fibrosis].",
+                "publicationDate": "2012-10-01",
+                "workType": null,
+                "authors": [
+                  "Serrano-Mollar A"
+                ],
+                "source": "Archivos de bronconeumologia",
+                "abstract": "Idiopathic pulmonary fibrosis (IPF) is characterized by a progressive accumulation of extracellular matrix and an imbalance between profibrotic and antifibrotic mediators. In the last few years, understanding of the mechanisms of the biology of IPF has increased. One of the most significant discoveries is the finding that alveolar epithelial cell injury plays an important role in the pathogenesis of this disease. In this review, we describe some of the mechanisms involved in alveolar cell injury and their contribution to the development of IPF.",
+                "citedByCount": 12,
+                "url": "https://doi.org/10.1016/s0300-2896(12)70044-3",
+                "primaryField": "Biomedicina"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "195eb7b34f7ba70247e8",
@@ -591,7 +956,467 @@
         "humanidad"
       ],
       "status": "new",
-      "priorityScore": 77
+      "priorityScore": 77,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-31T05:42:40.829Z",
+        "research": {
+          "summary": "El estudio aborda los sesgos de sexo y género en los Modelos Fundacionales del Cerebro (BFMs), los cuales pueden distorsionar hallazgos científicos y perpetuar inequidades en la atención clínica. Se argumenta que el simple equilibrio de cohortes durante el preentrenamiento es insuficiente, ya que los modelos pueden suprimir patrones neurales que, aunque poco frecuentes en el entrenamiento, son cruciales para tareas específicas. Los autores proponen un marco experimental para evaluar cómo la cobertura poblacional y las fases de preentrenamiento y ajuste fino afectan el rendimiento diferencial entre sexos y géneros. Finalmente, presentan una hoja de ruta de cinco pilares que integra salvaguardas técnicas, neuroética y gobernanza de datos.",
+          "research_questions": [
+            "¿Cómo influyen la cobertura poblacional y las fases de preentrenamiento y ajuste fino en las disparidades de rendimiento por sexo y género en los BFMs?",
+            "¿En qué medida la supresión de patrones neurales poco frecuentes durante el preentrenamiento afecta la precisión predictiva en diferentes poblaciones?",
+            "¿Qué elementos debe integrar una hoja de ruta para prevenir, detectar y mitigar inequidades en los BFMs desde su desarrollo hasta su despliegue?"
+          ],
+          "claims_to_verify": [
+            "El equilibrio de cohortes en el preentrenamiento solo aborda parcialmente el riesgo de sesgo en los BFMs.",
+            "La supresión de patrones neurales durante el entrenamiento de un BFM puede impactar negativamente la precisión en tareas posteriores.",
+            "El impacto de la pérdida de información varía entre diferentes poblaciones.",
+            "Es necesaria una integración de salvaguardas técnicas, neuroética y gobernanza de datos para mitigar inequidades."
+          ],
+          "limitations": [
+            "El documento es un anuncio de tipo 'new' (arXiv) y no proporciona resultados experimentales detallados en el resumen.",
+            "No se especifican los métodos técnicos exactos de la propuesta de marco experimental en el extracto.",
+            "No se detallan los cinco pilares de la hoja de ruta propuesta."
+          ],
+          "suggested_angle": "Análisis de la insuficiencia del equilibrio de datos en el entrenamiento de modelos cerebrales y la necesidad de un enfoque multidimensional para evitar sesgos de género.",
+          "confidence": "medium"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-31T05:43:52.035Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "El equilibrio de cohortes en el preentrenamiento solo aborda parcialmente el riesgo de sesgo en los BFMs.",
+            "searchedAt": "2026-12-31T05:43:41.063Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.1590/scielopreprints.2511",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1590/scielopreprints.2511",
+                "title": "Riesgo de sesgo de publicación en intervenciones terapéuticas para el COVID-19",
+                "publicationDate": "2021-06-23",
+                "workType": "posted-content",
+                "authors": [
+                  "Santiago Hasdeu",
+                  "Fernando Tortosa"
+                ],
+                "source": null,
+                "abstract": "Las revisiones sistemáticas y meta-análisis son diseños de investigación secundaria que constituyen una referencia para guiar la toma de decisiones. Ante la pandemia, un gran número de investigaciones se publican a un ritmo acelerado, por lo que diversas organizaciones han propuesto mantenerlas actualizadas a través de “revisiones vivas”. Aun siendo desarrollados con gran rigor metodológico, el sesgo de publicación puede representar una amenaza a su validez. Se describen las características de los sesgos de publicación, las vías regulatorias para evitarlo y herramientas estadísticas para sospecharlo. Se define sesgo de publicación como el hecho de ocultar o retrasar la publicación y/o retener datos surgidos de los estudios de investigación. Hasta la mitad de los ensayos controlados que se realizan permanecen sin publicarse, a causa de diversos intereses. Un ejemplo reciente e impactante fue el acontecido con oseltamivir durante la pandemia H1N1. El ocultamiento y la demora en publicar resultados de estudios financiados por la industria llevó a comprar un medicamento que, luego se supo, no tenía efectos beneficiosos relevantes. Diversas iniciativas proponen regular la publicación y ",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.1590/scielopreprints.2511",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.64239/pi-es-qt4901",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.64239/pi-es-qt4901",
+                "title": "Asociaciones entre el uso de antipsicóticos, el consumo de sustancias y el riesgo de recaída en pacientes con esquizofrenia: evidencia del mundo real proveniente de 2 cohortes nacionales",
+                "publicationDate": "2023-03-28",
+                "workType": "report",
+                "authors": [
+                  "James Phelps"
+                ],
+                "source": null,
+                "abstract": "• En un amplio estudio epidemiológico, en pacientes con diagnóstico de esquizofrenia, el tratamiento con clozapina se asoció también con una menor probabilidad de adquirir un diagnóstico de trastorno por uso de sustancias. • En un ensayo aleatorizado previo de pequeño tamaño muestral, entre pacientes consumidores habituales de cannabis, la clozapina parece suprimir el craving inducido por la visualización de imágenes relacionadas con el cannabis, en mayor medida que la risperidona.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.64239/pi-es-qt4901",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.14201/gredos.140334",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.14201/gredos.140334",
+                "title": "Eficacia de un programa de ejercicios de control postural sobre el equilibrio y el riesgo de caídas en adultos mayores sedentarios",
+                "publicationDate": "2019-11-21",
+                "workType": "dissertation",
+                "authors": [
+                  "Fátima Pérez Robledo"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 3,
+                "url": "https://doi.org/10.14201/gredos.140334",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.1016/s1889-1837(08)71743-4",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1016/s1889-1837(08)71743-4",
+                "title": "El bloqueo de los receptores AT1 de la angiotensina II disminuye los niveles de proteína betaamiloide en el cerebro en un modelo experimental de enfermedad de Alzheimer en el ratón y mejora el deterioro espacial",
+                "publicationDate": "2008-01",
+                "workType": "journal-article",
+                "authors": [
+                  "J.L. Tovar"
+                ],
+                "source": "Hipertensión y Riesgo Vascular",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.1016/s1889-1837(08)71743-4",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.37417/derecho-de-la-neurotecnologia/22",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.37417/derecho-de-la-neurotecnologia/22",
+                "title": "El sesgo discriminatorio y el derecho a la igualdad en los sistemas de IA",
+                "publicationDate": "2026-04-29",
+                "workType": "book-chapter",
+                "authors": [
+                  "Andrea Bravo Bolado"
+                ],
+                "source": "Derecho de la neurotecnología",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.37417/derecho-de-la-neurotecnologia/22",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "La supresión de patrones neurales durante el entrenamiento de un BFM puede impactar negativamente la precisión en tareas posteriores.",
+            "searchedAt": "2026-12-31T05:43:43.317Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.36576/summa.166302",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.36576/summa.166302",
+                "title": "Influencia de los patrones familiares en el desarrollo de la personalidad durante la adolescencia /",
+                "publicationDate": "2025-09-10",
+                "workType": "dissertation",
+                "authors": [
+                  "Lucía Delgado Rodríguez"
+                ],
+                "source": null,
+                "abstract": "El presente trabajo analiza en profundidad la influencia de los patrones familiares en el desarrollo de la personalidad durante la adolescencia, una etapa crítica en la construcción de la identidad individual. Mediante una metodología de revisión sistemática de literatura científica publicada entre 2002 y 2023, el estudio identifica que los estilos parentales democráticos y la práctica de la parentalidad positiva se asocian con un mayor ajuste emocional, mayor autoestima, empatía y habilidades sociales. Por el contrario, contextos familiares disfuncionales, caracterizados por la negligencia, el autoritarismo o la falta de comunicación, tienden a favorecer el desarrollo de rasgos de inestabilidad emocional, baja autoestima y dificultades relacionales. Se concluye que la familia, como primer agente socializador, tiene un impacto determinante en la configuración de la personalidad adolescente y se proponen técnicas orientadas a fomentar entornos familiares protectores y facilitadores del desarrollo positivo.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.36576/summa.166302",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.28997/ruefd.v0i13.4",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.28997/ruefd.v0i13.4",
+                "title": "Efectos de 20 semanas de utilización de máscaras de entrenamiento en altura durante un programa de entrenamiento funcional",
+                "publicationDate": "2020-12-12",
+                "workType": "journal-article",
+                "authors": [],
+                "source": "Revista Universitaria de la Educación Física y el Deporte",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.28997/ruefd.v0i13.4",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.22352/magallania202452008",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.22352/magallania202452008",
+                "title": "La Guerra y la Paz. Patrones de conflicto interpersonal en el noroeste de la Patagonia argentina durante el Holoceno",
+                "publicationDate": "2024-05-30",
+                "workType": "journal-article",
+                "authors": [
+                  "Florencia Gordón"
+                ],
+                "source": "Magallania",
+                "abstract": "En este trabajo se analizan frecuencias de lesiones traumáticas en individuos procedentes de la provincia de Neuquén (N=37) correspondientes a distintos momentos del Holoceno (i.e., transición Holoceno medio-tardío, Holoceno tardío y momentos postcontacto). Asimismo, se analizan muestras de cráneos del área alojadas en diversas instituciones del mismo período (N=45). Los resultados indican niveles de violencia interpersonal desde comienzos de la secuencia temporal analizada que aumentan conforme se verifica un incremento demográfico (hacia los 2.000 años AP), particularmente en el área con mayor densidad poblacional estimada (i.e., centro-sur de Neuquén). Asimismo, se destaca la evidencia de violencia indirecta para momentos postcontacto con la sociedad colonial. En una escala espacial más amplia, se detecta que los niveles de conflicto en el NO de la Patagonia fueron mayores que aquellos registrados para el NE de la región. Para explicar la variación observada se propone la existencia de relaciones causales entre niveles de conflicto con factores demográficos y ecológicos. Finalmente, los resultados son interpretados a la luz de líneas de evidencia complementarias. Las relaciones ",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.22352/magallania202452008",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.33017/reveciperu2018.0008",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.33017/reveciperu2018.0008",
+                "title": "Uso de la Inteligencia Artificial para Incrementar la Autonomía de un Robot Móvil Mindstorms NXT en Tareas de Clasificación de Patrones",
+                "publicationDate": "2018-12-29",
+                "workType": "journal-article",
+                "authors": [],
+                "source": "Revista ECIPeru",
+                "abstract": "Uso de la Inteligencia Artificial para Incrementar la Autonomía de un Robot Móvil Mindstorms NXT en Tareas de Clasificación de Patrones Abraham Esteban Gamarra Moreno1, Juan Gamarra Moreno2, Job Daniel Gamarra Moreno3 1 Universidad Nacional del Centro del Perú, Av. Mariscal Castilla N° 3909, Huancayo, Perú 2 Universidad Nacional Mayor de San Marcos, Calle Germán Amézaga N° 375, Lima, Perú 3 Universidad Continental, Av. San Carlos 1980, Huancayo, Perú Recibido el 16 de junio del 2018. Aceptado el 5 de julio del 2018 Resumen La inteligencia artificial es un área que intenta dotar de inteligencia a las máquinas y entre los tópicos que desarrolla están los sistemas expertos, la lógica difusa, los sistemas de planificación, los algoritmos de búsqueda, la computación evolutiva, redes neuronales artificiales entre otros. Los tópicos de la inteligencia artificial que utiliza este artículo son la visión artificial y las redes neuronales artificiales; además utiliza el microbot o robot móvil Mindstorms NXT, que tiene una capacidad limitada en el procesamiento, así como en el almacenamiento de información. La limitación del robot móvil se da porque no tiene a bordo un computador potente para ",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.33017/reveciperu2018.0008",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.33017/reveciperu2018.0008/",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.33017/reveciperu2018.0008/",
+                "title": "Uso de la Inteligencia Artificial para Incrementar la Autonomía de un Robot Móvil Mindstorms NXT en Tareas de Clasificación de Patrones",
+                "publicationDate": "2018-12-29",
+                "workType": "journal-article",
+                "authors": [],
+                "source": "Revista ECIPeru",
+                "abstract": "Uso de la Inteligencia Artificial para Incrementar la Autonomía de un Robot Móvil Mindstorms NXT en Tareas de Clasificación de Patrones Abraham Esteban Gamarra Moreno1, Juan Gamarra Moreno2, Job Daniel Gamarra Moreno3 1 Universidad Nacional del Centro del Perú, Av. Mariscal Castilla N° 3909, Huancayo, Perú 2 Universidad Nacional Mayor de San Marcos, Calle Germán Amézaga N° 375, Lima, Perú 3 Universidad Continental, Av. San Carlos 1980, Huancayo, Perú Recibido el 16 de junio del 2018. Aceptado el 5 de julio del 2018 Resumen La inteligencia artificial es un área que intenta dotar de inteligencia a las máquinas y entre los tópicos que desarrolla están los sistemas expertos, la lógica difusa, los sistemas de planificación, los algoritmos de búsqueda, la computación evolutiva, redes neuronales artificiales entre otros. Los tópicos de la inteligencia artificial que utiliza este artículo son la visión artificial y las redes neuronales artificiales; además utiliza el microbot o robot móvil Mindstorms NXT, que tiene una capacidad limitada en el procesamiento, así como en el almacenamiento de información. La limitación del robot móvil se da porque no tiene a bordo un computador potente para ",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.33017/reveciperu2018.0008/",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "El impacto de la pérdida de información varía entre diferentes poblaciones.",
+            "searchedAt": "2026-12-31T05:43:46.857Z",
+            "resultCount": 10,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 5
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.31381/paideia.v4i5.907",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.31381/paideia.v4i5.907",
+                "title": "Una medida de la incertidumbre basada en la entropía para cuantificar el impacto de la pérdida de información de los sistemas de gestión",
+                "publicationDate": "2017-09-16",
+                "workType": "journal-article",
+                "authors": [
+                  "Max Guillermo Schwarz Díaz"
+                ],
+                "source": "Paideia",
+                "abstract": "El presente artículo plantea una medida para cuantiﬁcar la incertidumbre generada por la pérdida de información causada por la ausencia parcial de componentes en los sistemas de gestión en comparación con la existencia de un modelo ideal de información completa, haciendo uso de una estimación basada en la entropía de Shannon, de la teoría matemática de la información, que puede ser utilizada para medir la entropía de cualquier modelo de gestión. Este articulo abarca un aspecto del proceso de investigación doctoral del autor para la construcción de un modelo instrumental de sistema integrado de gestión de baja entropía que mejora la efectividad de la organización.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.31381/paideia.v4i5.907",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.15517/eci.v1i1.34168",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.15517/eci.v1i1.34168",
+                "title": "Relación escalante entre el grado de centralidad de los países y el impacto de sus artículos sobre dirección estratégica",
+                "publicationDate": "2019-01-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Guillermo Armando Ronda-Pupo"
+                ],
+                "source": "e-Ciencias de la Información",
+                "abstract": "El objetivo del estudio es explorar la relación escalante entre el grado de centralidad de los países y el impacto de sus publicaciones sobre dirección estratégica. Los resultados muestran que el impacto de los artículos sobre Dirección Estratégica de los países ¿Cuáles países? ¿Europa? ¿América? se relaciona con su grado de centralidad, acorde a una ley potencial con un exponente 1,28 ± 0,07, lo cual sugiere que cada vez que un país duplica su grado de centralidad en la estructura de la red de colaboración en la que participa su impacto se incrementa 21,28 o 2,42 veces. Además, sugieren que el fomento de las redes de colaboración internacional es una estrategia positiva para incrementar la visibilidad y el impacto de los resultados de la investigación sobre dirección estratégica de los países.",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.15517/eci.v1i1.34168",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.31234/osf.io/d7gn6",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.31234/osf.io/d7gn6",
+                "title": "El Impacto de la Pérdida Auditiva en las Habilidades de la Función Ejecutiva",
+                "publicationDate": "2023-12-04",
+                "workType": "posted-content",
+                "authors": [
+                  "Elisa Marrodan",
+                  "Beatriz de Diego-Lazaro"
+                ],
+                "source": null,
+                "abstract": "Background: Children with hearing loss who use cochlear implants show executive function (EF) difficulties (Boerrigter et al., 2022; Giacomo et al., 2021). However, it is unclear whether these challenges exist in children with lower degrees of hearing loss such as children who use hearing aids. The aims of this study were to investigate how the degree of hearing loss affects EF and identify predictive factors of EF. Method: Twenty-six hearing children, 16 children with hearing aids, and 15 with implants between 4 to 8 years old completed auditory, vocabulary, and direct and reported EF measures. Results: ANCOVAs revealed significant differences in the direct Stroop effect measure F (2,53) = 3.15, p &lt; .05 by auditory status. Children with implants showed poorer inhibitory control than normal hearing peers, but no differences were observed between children with implants and hearing aids. Regression analyses highlighted the unaided hearing threshold and the age at first-word production as predictors of EF measures. Conclusions: Children with implants showed poorer inhibitory control than hearing peers in direct measures of EF, but no differences were observed in indirect EF measure",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.31234/osf.io/d7gn6",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.3145/thinkepi.2015.59",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.3145/thinkepi.2015.59",
+                "title": "Visualización de la información: entre el impacto estético y la eficacia comunicativa",
+                "publicationDate": "2015-05-11",
+                "workType": "journal-article",
+                "authors": [
+                  "Mario Pérez-Montoro"
+                ],
+                "source": "Anuario ThinkEPI",
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.3145/thinkepi.2015.59",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.15517/eci.v1i2.544",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.15517/eci.v1i2.544",
+                "title": "América Latina: formulando políticas públicas para el acceso a Internet y la información. El caso de las poblaciones indígenas.",
+                "publicationDate": "2011-07-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Jurinette Barrantes Solano"
+                ],
+                "source": "e-Ciencias de la Información",
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.15517/eci.v1i2.544",
+                "primaryField": null
+              },
+              {
+                "recordId": "europepmc:42378350",
+                "provider": "Europe PMC",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.31053/1853.0605.v83.n2.49462",
+                "title": "Traffic accident mortality in large urban areas, Argentina 2010-2016",
+                "publicationDate": "2026-06-10",
+                "workType": null,
+                "authors": [
+                  "Yannone IJ",
+                  "Alazraqui M"
+                ],
+                "source": "Revista de la Facultad de Ciencias Medicas (Cordoba, Argentina)",
+                "abstract": "Objectiveobjetivo to analyze traffic accident mortality in 33 cities in Argentina with a population of over 100,000 inhabitants during the period 2010-2016. Methods Ecological study in 33 Argentine cities with more than 100,000 inhabitants. Data from the Dirección de Estadísticas e Información de Salud, linked to the cities of the SALURBAL project, were used. Deaths due to traffic accidents were identified with ICD-10 codes. Specific rates were calculated by age, sex and type of user, and age-adjusted rates were calculated using the direct method. Results A total of 17,606 deaths were recorded. The crude rate was 8.65 per 100,000 population. Adjusted rates decreased in 2015 and 2016, with heterogeneity between cities. Males aged 20-24 years presented the highest risk. Automobile occupants had the highest rates in both sexes. Conclusions This study provides an important advancement in the analysis of traffic accident mortality focused on large urban agglomerations in Argentina. These results, together with other approaches, allow for a comprehensive and detailed understanding of this complex problem in order to obtain valuable information that leads to effective and sustainable solu",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.31053/1853.0605.v83.n2.49462",
+                "primaryField": "Biomedicina"
+              },
+              {
+                "recordId": "europepmc:42447484",
+                "provider": "Europe PMC",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.5281/zenodo.19076283",
+                "title": "[Genetic Susceptibility to Metabolic Syndrome: A Comparative Overview of the Mexican Population in a Global Context].",
+                "publicationDate": "2026-07-13",
+                "workType": null,
+                "authors": [
+                  "Gallardo-Hernández CA",
+                  "Díaz-Alberto J",
+                  "Palma-Jacinto JA",
+                  "Montero-Ruíz O",
+                  "Ramírez-Franco U"
+                ],
+                "source": "Revista medica del Instituto Mexicano del Seguro Social",
+                "abstract": "Metabolic syndrome (MetS) is a multifactorial condition involving environmental factors, lifestyle behaviors, and genetic variants. The objective of this review was to analyze and compare the available evidence on genetic susceptibility to MetS in the Mexican population and in other regions of the world, in order to identify convergences and population-specific features. A narrative review of the scientific literature published between 2020 and 2025 was conducted using international databases. The methodological quality and scientific relevance of the studies were assessed using criteria adapted from the Q-Genie instrument. The results show that genetic variants involved in glucose and lipid metabolism, as well as in blood pressure regulation, are associated with MetS across diverse populations. However, relevant differences were identified in the frequency and phenotypic effects of these variants between the Mexican population and other regions worldwide. In conclusion, the evidence suggests that genetic susceptibility to MetS exhibits a population-specific component in Mexico. In this context, further investigation of genetic variants associated with MetS is warranted to contribu",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5281/zenodo.19076283",
+                "primaryField": "Biomedicina"
+              },
+              {
+                "recordId": "europepmc:43012311",
+                "provider": "Europe PMC",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1590/1980-220x-reeusp-2026-0116en",
+                "title": "Lower urinary tract symptoms in people with prostate conditions: an exploratory, cross-sectional study.",
+                "publicationDate": "2026-10-26",
+                "workType": null,
+                "authors": [
+                  "Viana PHS",
+                  "Melo TS",
+                  "Lino RLB",
+                  "Eduardo AHA"
+                ],
+                "source": "Revista da Escola de Enfermagem da U S P",
+                "abstract": "Objetivo To analyze the specific characteristics and factors associated with lower urinary tract symptoms among individuals with prostate conditions. Method: An exploratory, cross-sectional study conducted between 2023 and 2025 at a university hospital in the interior of the state of São Paulo. Participants were men over 18 years of age with prostate conditions. Data were collected using a demographic questionnaire and the International Prostate Symptom Score and were analyzed using descriptive and inferential statistics, including exploratory analyses and negative binomial regression. Results A total of 68 participants were included, with a mean age of 66.7 years. Symptoms of moderate intensity predominated (47.1%); among the symptoms assessed, weak urine stream, urinary frequency, and nocturia were the most prevalent. Advanced age, higher educational attainment, high body weight, and black or brown skin color were associated with greater symptom severity, while alcohol consumption and employment showed a protective effect. Conclusion Storage and voiding symptoms predominated; the identification of factors that positively and negatively influence the severity of lower urinary trac",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.1590/1980-220x-reeusp-2026-0116en",
+                "primaryField": "Biomedicina"
+              },
+              {
+                "recordId": "europepmc:43203072",
+                "provider": "Europe PMC",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1590/1518-8345.8314.5045",
+                "title": "Auriculotherapy for reducing stress among people living with HIV: a randomized clinical trial.",
+                "publicationDate": "2026-12-14",
+                "workType": null,
+                "authors": [
+                  "Osório JCM",
+                  "Galvão MTG",
+                  "Chianca TCM",
+                  "Farias OO",
+                  "Cunha GHD",
+                  "Maia ICVL",
+                  "Lima RCRO"
+                ],
+                "source": "Revista latino-americana de enfermagem",
+                "abstract": "Objective to analyze the effectiveness of an auriculotherapy protocol in reducing stress among people living with HIV. Method a randomized, parallel, placebo-controlled clinical trial. Participants received two weekly auriculotherapy sessions for four weeks (eight sessions in total) using mustard seeds. The intervention group received treatment at specific therapeutic points (Shen Men, Sympathetic, Kidney, Neurasthenia, and Anxiety), while the control group received stimulation at sham points (Foot, Knee, Hand, Elbow, and Shoulder). Results of the 101 participants included, 52 were allocated to the intervention group and 49 to the control group. The intervention group showed a significantly lower mean perceived stress score (15.5) compared with the control group (21.5), with a statistically significant difference (p Conclusion these findings suggest that auriculotherapy is an effective and safe complementary strategy for reducing stress among people living with HIV. Brazilian Registry of Clinical Trials: RBR-2jwy9xf.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.1590/1518-8345.8314.5045",
+                "primaryField": "Biomedicina"
+              },
+              {
+                "recordId": "europepmc:41032429",
+                "provider": "Europe PMC",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.31053/1853.0605.v82.n3.45771",
+                "title": "[ Most prevalent oral diseases in patients with visual impairment]",
+                "publicationDate": "2025-09-29",
+                "workType": null,
+                "authors": [
+                  "Maya Sierra J",
+                  "Palencia Naranjo MJ",
+                  "Morales Moreno Y",
+                  "Benítez-Moreno LF",
+                  "Tovío-Martínez E"
+                ],
+                "source": "Revista de la Facultad de Ciencias Medicas (Cordoba, Argentina)",
+                "abstract": "Objective To determine the most prevalent oral diseases in the visually impaired population. Methods: The search on oral diseases in the visually impaired was carried out in databases, web resources and the reference list of selected articles, including those in English and/or Spanish, published between 2000 and 2023 and all types of methodological studies of original articles. The information was synthesized using frequencies for country, year of study and type of research. Results 254 publications were found, of which 33 met the analysis criteria: 16 from India, three from Colombia, two from Iran, two from China, two from Kuwait and the remainder from different countries such as Yemen, Sudan, United Kingdom, Saudi Arabia, Thailand, Malaysia, Brazil and Mexico. Of the studies 72.73% (n = 24) evaluated prevalence of dental caries, another 33% (n = 11) dental trauma, 75.76% (n = 25) soft and hard bacterial plaque, 3.03% (n = 1) quality of life, 15.15% (n = 5) dental malocclusion, another 57.58% (n = 19) gingival and/or periodontal condition and 24.24% (n = 8) other lesions or clinical findings. The main pathology reported was periodontal disease and/or gingival involvement. Conclusi",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.31053/1853.0605.v82.n3.45771",
+                "primaryField": "Biomedicina"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "1e8c8223cfe43a7d013c",
@@ -8263,7 +9088,361 @@
           "Veterinary Medicine and Surgery"
         ]
       },
-      "priorityScore": 77
+      "priorityScore": 77,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-31T05:42:46.146Z",
+        "research": {
+          "summary": "Este reporte de caso describe a un gato macho de un año diagnosticado con Cytauxzoon spp. que presentó síntomas de letargo y falta de apetito. Durante el tratamiento clínico, el paciente desarrolló signos de estrés conductual, incluyendo una psicosis por lamido. Tras trasladar el tratamiento de la clínica al entorno doméstico, el gato mostró mejoras tanto en su comportamiento como en sus signos clínicos tras dos semanas de manejo en casa. El estudio subraya la importancia de considerar el bienestar psicológico junto con el tratamiento físico para mejorar el éxito de los protocolos médicos en pacientes veterinarios.",
+          "research_questions": [
+            "¿Cómo influye el entorno de tratamiento (clínica vs. hogar) en la manifestación de síntomas conductuales en gatos con Cytauxzoonosis?",
+            "¿Puede el cambio de entorno clínico a doméstico mejorar la respuesta clínica en pacientes felinos con enfermedades infecciosas?",
+            "¿Qué impacto tiene el estrés ambiental en el desarrollo de psicosis por lamido durante tratamientos médicos veterinarios?"
+          ],
+          "claims_to_verify": [
+            "El cambio del entorno clínico al hogar se asoció con una mejora en los signos clínicos y conductuales del gato.",
+            "El paciente desarrolló signos de estrés conductual y psicosis por lamido durante el tratamiento en la clínica.",
+            "El manejo en casa permitió una mejora observable tras un periodo de 2 semanas.",
+            "El bienestar psicológico es un factor relevante para el éxito de los protocolos de tratamiento médico."
+          ],
+          "limitations": [
+            "Se trata de un único reporte de caso, lo que impide la generalización de los resultados.",
+            "No se establece una relación de causalidad definitiva entre el entorno y la mejora clínica.",
+            "Falta de un grupo de control para comparar los resultados del tratamiento en clínica frente al hogar.",
+            "La muestra es extremadamente pequeña (un solo paciente)."
+          ],
+          "suggested_angle": "El impacto del entorno y el bienestar psicológico en la recuperación de pacientes felinos con enfermedades infecciosas.",
+          "confidence": "medium"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-31T05:44:01.692Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "El cambio del entorno clínico al hogar se asoció con una mejora en los signos clínicos y conductuales del gato.",
+            "searchedAt": "2026-12-31T05:43:52.035Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.2307/j.ctvt9k1qj.11",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctvt9k1qj.11",
+                "title": "En las sandalias del pescador",
+                "publicationDate": "2011-09-06",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Luz del Mundo",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctvt9k1qj.11",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctvt9k1qj.18",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctvt9k1qj.18",
+                "title": "¿Cómo se da la renovación?",
+                "publicationDate": "2011-09-06",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Luz del Mundo",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctvt9k1qj.18",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv75d9g9.31",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv75d9g9.31",
+                "title": "Con una Metafísica del Género Humano se da en el gran Principio de la División de los Campos, y el primer Esbozo de los Reinos",
+                "publicationDate": "1960-01-01",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Principios de una ciencia nueva entorno a la naturaleza común de las naciones",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctv75d9g9.31",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.20868/upm.thesis.31042",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.20868/upm.thesis.31042",
+                "title": "Mejora de los modelos térmicos de las presas bóveda en explotación : aplicación al análisis del efecto del cambio climático",
+                "publicationDate": "2022-09-26",
+                "workType": "dissertation",
+                "authors": [
+                  "David Santillán Sánchez"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.20868/upm.thesis.31042",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctvt9k1qj.8",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctvt9k1qj.8",
+                "title": "Dictadura del relativismo",
+                "publicationDate": "2011-09-06",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Luz del Mundo",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctvt9k1qj.8",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "El paciente desarrolló signos de estrés conductual y psicosis por lamido durante el tratamiento en la clínica.",
+            "searchedAt": "2026-12-31T05:43:55.876Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.35537/10915/170141",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.35537/10915/170141",
+                "title": "El tratamiento psicoanalítico de las psicosis en el HZGA \"Gral. Manuel Belgrano\" y la Fundación Brizna",
+                "publicationDate": "2024-09-13",
+                "workType": "dissertation",
+                "authors": [
+                  "Jesuán Agrazar"
+                ],
+                "source": null,
+                "abstract": "El objetivo que nos orienta es recuperar y ofrecer una lectura acerca de la historia y la clínica del Hospital de Día del Hospital Zonal General de Agudos “Gral. Manuel Belgrano” y la posterior Fundación Brizna. Se trata de una misma experiencia, dedicada al tratamiento psicoanalítico de las psicosis en pacientes adultos, que se dio en dos tiempos institucionales: uno entre 1985 y 1994, en un hospital público de Villa Zagala, partido de San Martín, Provincia de Buenos Aires; y otro entre 1994 y 1999, en el partido (contiguo) de San Vicente, en el ámbito privado. La importancia de esta experiencia radica en el impacto que tuvo en el territorio bonaerense y en otras regiones del país, debido no sólo a la recepción de la demanda asistencial, sino también a la producción y la formación. Este dispositivo ofreció un lugar de encuentro para el trabajo de psicoanalistas –sobre todo- miembros de la Escuela Freudiana de Buenos Aires, pero también pertenecientes a otras instituciones analíticas (como la Escuela Sigmund Freud de Rosario), de formación (como el que se dio en el Centro de Salud Mental N°3 de Buenos Aires) y sanitarias (como el Instituto DITEM). Asimismo, recibió una importante a",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.35537/10915/170141",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.1016/j.medcli.2018.07.018",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1016/j.medcli.2018.07.018",
+                "title": "Fidaxomicina en el tratamiento de la infección por Clostridium difficile en el paciente oncohematológico",
+                "publicationDate": "2019-10",
+                "workType": "journal-article",
+                "authors": [
+                  "Lara Martín Rizo",
+                  "María Malpartida Flores",
+                  "Luis Carlos Fernández Lisón"
+                ],
+                "source": "Medicina Clínica",
+                "abstract": "",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.1016/j.medcli.2018.07.018",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.55414/jm5dr750",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.55414/jm5dr750",
+                "title": "El trabajo por objetivos con los diagnosticados de psicosis Un enfoque basado en las necesidades reconocidas por el paciente",
+                "publicationDate": "2006-10-04",
+                "workType": "journal-article",
+                "authors": [
+                  "Javier DÍAZ-ESTÉVEZ",
+                  "Berta STIEFEL GARCÍA-JUNCO"
+                ],
+                "source": "Apuntes de Psicología",
+                "abstract": "We left from the definition of the therapy like the result of the process that the patient in his relation with the therapist does. The technique of work by objectives allows to the integration of different theories and techniques; it works on the necessities recognized by the patient, . it considers that they are its capacities those that make their evolution possible, it respects its rate and it supposes a guide for the therapy. We defined thecharacteristics that must have an objective and we considered the possible difficulties which we can be faced. We analyzed the peculiarities of the communication with the diagnosed patient of psychosis. We specified the work on the delirium and the sense to make specific the objective in tasks, as well as the characteristics that these must have. Finally, we approached the subject of the breach and possible strategies befote the interruption of the treatment",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.55414/jm5dr750",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.1016/s0025-7753(10)70039-7",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1016/s0025-7753(10)70039-7",
+                "title": "Papel de la daptomicina en el tratamiento de las infecciones en el paciente oncohematológico",
+                "publicationDate": "2010-12",
+                "workType": "journal-article",
+                "authors": [
+                  "Miguel Salavert",
+                  "Eva Calabuig"
+                ],
+                "source": "Medicina Clínica",
+                "abstract": "",
+                "citedByCount": 3,
+                "url": "https://doi.org/10.1016/s0025-7753(10)70039-7",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.59590/upsjb/fcs.med.hum/tesis/4826",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.59590/upsjb/fcs.med.hum/tesis/4826",
+                "title": "Factores asociados a la progresión durante el tratamiento de pacientes con cáncer de mama triple negativo durante el periodo 2016 – 2019 en la Clínica Oncosalud, AUNA",
+                "publicationDate": "2023-12-31",
+                "workType": "dissertation",
+                "authors": [
+                  "Carolina Calderón Jacinto"
+                ],
+                "source": null,
+                "abstract": "Objetivo: Determinar los factores asociados a la progresión durante el tratamiento de pacientes con cáncer de mama triple negativo durante el periodo 2016 – 2019 en la Clínica Oncosalud, AUNA. Materiales y métodos: Estudio observacional, transversal de enfoque cuantitativo, retrospectivo y nivel explicativo, diseño casos y controles dirigido a una muestra de 116 mujeres (39 casos de progresión, 77 controles). Para la recolección de información se utilizó una ficha de datos elaborada por el propio investigador. Resultados: Se encontró que no existe asociación entre la progresión durante el tratamiento de pacientes con cáncer de mama triple negativo y los factores sociodemográficos edad, estado menopaúsico, paridad, menarquia y antecedente familiar. Por otra parte, se encontró asociación entre la progresión durante el tratamiento de pacientes con cáncer de mama triple negativo y los factores clínicos estadio 3 - 4 (p&lt; 0.001) y ganglios linfáticos axilar afectados (p&lt;0.001) presentando este último 8.6 veces más riesgo de manifestar progresión (OR=8.6). Asimismo, se encontró asociación con el sobrepeso (p=0.024), las personas obesas tienen 3.018 veces más riesgo de progresión. Co",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.59590/upsjb/fcs.med.hum/tesis/4826",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "El manejo en casa permitió una mejora observable tras un periodo de 2 semanas.",
+            "searchedAt": "2026-12-31T05:43:57.920Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.33620/fc.2173-9218.(2022).cmc.502",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.33620/fc.2173-9218.(2022).cmc.502",
+                "title": "Mejora del conocimiento acerca del manejo de inhaladores tras el taller impartido en las Jornadas SEFAC 2021",
+                "publicationDate": "2022-06-15",
+                "workType": "proceedings-article",
+                "authors": [],
+                "source": "X Congreso Nacional de Farmacéuticos Comunitarios: comunicaciones",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.33620/fc.2173-9218.(2022).cmc.502",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.21142/tl.2021.2063",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.21142/tl.2021.2063",
+                "title": "La mejora en la atención al cliente en el área de reclamos en una entidad financiera (en el Perú zona Lima-Sur en el periodo comprendido entre septiembre a diciembre 2020)",
+                "publicationDate": "2023-01-12",
+                "workType": "dissertation",
+                "authors": [
+                  "Alberto Mauricio Sáenz Bertrán"
+                ],
+                "source": null,
+                "abstract": "La actual indagación tuvo como finalidad determinar si la mejora en el área de atención al cliente de una entidad financiera en el Perú, tendría un impacto en la gestión del área de reclamos, para esto se revisó la información de clientes que formalizaron sus reclamaciones o quejas con diferentes motivaciones durante el último trimestre del año 2020. Se contempló un enfoque cuantitativo, un diseño explicativo no experimental y de tipo relacional puesto que se persigue evidenciar la relación que existe entre las variables a través de los resultados del uso de la herramienta SERVQUAL (Service Quality), validada por expertos y en una matriz de indicadores. Se consideró una muestra de 100 clientes y se aplicó una encuesta con las dimensiones: Calidad en la atención, Capacidad de respuesta en el servicio, Desempeño del personal y Gestión de reclamos; obteniéndose un resultado final de 0.892, concluyendo que se muestra consistencia (Alfa de Cronbach), corroborando lo advertido por algunos autores como Oviedo & Campo Arias (2005) que señalan que un valor entre 0.7 y 0.9 refleja consistencia y confirma las hipótesis realizadas sobre la investigación. Como conclusión, los hallazgos indican ",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.21142/tl.2021.2063",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.33960/issn-e.1885-9119.dt93",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.33960/issn-e.1885-9119.dt93",
+                "title": "El eterno resplandor de una Argentina sin recuerdos. Argentina en un nuevo periodo presidencial y una nueva crisis económica",
+                "publicationDate": "2024-01-22",
+                "workType": "report",
+                "authors": [
+                  "Matías Kulfas"
+                ],
+                "source": null,
+                "abstract": "Durante las últimas cinco décadas, Argentina experimentó un desempeño económico deficiente, marcado por múltiples crisis macroeconómicas y la incapacidad de mantener una estrategia productiva coherente. En el siglo XXI se observaron dos etapas diferentes. La primera se inició tras la severa crisis del régimen de convertibilidad, sobre fines de 2001, y permitió recuperar el crecimiento, la creación de empleo, la producción y mejorar la distribución el ingreso. Esa fase llegó a su fin en el año 2011, tras lo cual Argentina ya no pudo crecer de manera sostenida y experimentó un deterioro en sus indicadores sociales. En años recientes, los desequilibrios macroeconómicos se intensificaron, con la aceleración de la inflación como uno de los síntomas más evidentes. A diferencia de lo ocurrido en la década de 1980, los países de la región muestran, salvo excepciones puntuales, estabilidad y crecimiento, aunque a tasas relativamente bajas. La crisis argentina es específica y sus causas deben ser buscadas en la gestión de las políticas públicas y el funcionamiento del sistema político. En la campaña electoral de 2023, la polarización se ha intensificado y el hartazgo provocado por la crisis ",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.33960/issn-e.1885-9119.dt93",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.36015/cambios.v22.n1.2023.892",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.36015/cambios.v22.n1.2023.892",
+                "title": "Diagnóstico y Manejo de Hipertensión Pulmonar Persistente en el Periodo Neonatal en la Unidad Técnica de Neonatología",
+                "publicationDate": "2023-08-16",
+                "workType": "database",
+                "authors": [],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.36015/cambios.v22.n1.2023.892",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.64628/aao.x9au643a9",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.64628/aao.x9au643a9",
+                "title": "¿En quién se ha convertido el soldado que regresa a casa tras una guerra?",
+                "publicationDate": "2023-12-07",
+                "workType": "posted-content",
+                "authors": [
+                  "Alberto Carbonell"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.64628/aao.x9au643a9",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "cfb701143584f759c545",
@@ -9935,7 +11114,374 @@
           "Veterinary Medicine and Surgery"
         ]
       },
-      "priorityScore": 77
+      "priorityScore": 77,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-31T05:42:51.024Z",
+        "research": {
+          "summary": "Este estudio anatómico investigó la inervación de la articulación coxofemoral en perros mediante disección fina y técnicas microscópicas en 26 articulaciones de 13 cadáveres. Los resultados identifican un plexo lumbosacral complejo derivado de los plexos lumbar caudal (L3-L6) y sacral craneal (S1-S2). Los nervios principales involucrados son el femoral (cranioventral), obturador (caudoventral), glúteo craneal (craniolateral) e isquiático (dorsocaudal). Un hallazgo relevante es que el nervio glúteo caudal no se identificó como fuente de inervación de la cápsula articular, contradiciendo otros estudios. Estos datos son cruciales para mejorar la precisión en intervenciones quirúrgicas y bloqueos nerviosos para tratar la displasia de cadera y la artrosis.",
+          "research_questions": [
+            "¿Cuál es la distribución topográfica exacta de las fuentes de inervación de la articulación coxofemoral en el perro?",
+            "¿Qué nervios específicos contribuyen a la inervación de la cápsula articular en diferentes regiones?",
+            "¿Cómo difieren estos hallazgos respecto a la literatura previa sobre el papel del nervio glúteo caudal?"
+          ],
+          "claims_to_verify": [
+            "La inervación proviene de un complejo lumbosacral (L3-S2).",
+            "El N. femoralis inerva la cápsula de forma cranioventral.",
+            "El N. obturadorius proporciona fibras caudoventrales.",
+            "El N. gluteus caudalis no inerva la cápsula de la articulación coxofemoral en el perro.",
+            "Las fibras somáticas identificadas también cumplen una función vasomotora."
+          ],
+          "limitations": [
+            "Tamaño de muestra limitado (13 cadáveres).",
+            "Variabilidad de razas, edades y sexos no detallada cuantitativamente.",
+            "Estudio basado exclusivamente en cadáveres (estático)."
+          ],
+          "suggested_angle": "Optimización de la precisión quirúrgica y el manejo del dolor en patologías de cadera canina mediante el conocimiento detallado de la topografía nerviosa.",
+          "confidence": "high"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-31T05:44:15.016Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "La inervación proviene de un complejo lumbosacral (L3-S2).",
+            "searchedAt": "2026-12-31T05:44:01.692Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.32457/12728/9831202182",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.32457/12728/9831202182",
+                "title": "Confianza empresarial en La Araucanía: Después de un año complejo ¿Cómo seguimos?",
+                "publicationDate": "2021-01-30",
+                "workType": "report",
+                "authors": [
+                  "Humberto Salas"
+                ],
+                "source": null,
+                "abstract": "Artículo en prensa.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.32457/12728/9831202182",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.14201/gredos.150920",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.14201/gredos.150920",
+                "title": "El sistema eferente olivococlear en el trauma acústico. Un estudio inmunocitoquímico cuantitativo de la inervación colinérgica del órgano de Corti",
+                "publicationDate": "2022-10-29",
+                "workType": "dissertation",
+                "authors": [
+                  "Iván Díaz García"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.14201/gredos.150920",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.21501/16920945.2097",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.21501/16920945.2097",
+                "title": "¿Era Freud un chamán? ¿El psicoanálisis proviene de la brujería?",
+                "publicationDate": "2016-07-01",
+                "workType": "journal-article",
+                "authors": [
+                  "Nicolás Ignacio Uribe Aramburo"
+                ],
+                "source": "Poiésis",
+                "abstract": "Se describen brevemente los principales trabajos de S. Freud como médico neurólogo y se cuestiona la falta de fundamento de algunas críticas que suelen hacerse hacia este autor y su creación; el Psicoanálisis, por parte de docentes en los programas de psicología. Esto con el ánimo de mostrar una visión diferente del padre del psicoanálisis, de sus orígenes, sus intereses investigativos, su aportes a la ciencia y la humanidad, y así aportar elementos de reflexión a los estudiantes en formación, pues de ese modo podrán aproximarse al psicoanálisis desde una posición más objetiva y neutral.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.21501/16920945.2097",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.7764/tesisuc/edu/21551",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.7764/tesisuc/edu/21551",
+                "title": "La supervisión de prácticas docentes : hacia la reconstrucción de un dispositivo complejo de la intersubjetividad",
+                "publicationDate": "2023-03-09",
+                "workType": "dissertation",
+                "authors": [
+                  "Paola Andreucci Annunziata"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.7764/tesisuc/edu/21551",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.21840/siic/138086",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.21840/siic/138086",
+                "title": "La cirugía experimental es un paso firme en el sistema de formación de médicos residentes",
+                "publicationDate": "2014-10-01",
+                "workType": "report",
+                "authors": [
+                  "Miriam García González",
+                  "Jesús Caramés Bouzán",
+                  "Diego Vela Nieto",
+                  "Teresa Dargallo Carbonell"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.21840/siic/138086",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "El N. femoralis inerva la cápsula de forma cranioventral.",
+            "searchedAt": "2026-12-31T05:44:04.195Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.7764/tesisuc/art/85310",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.7764/tesisuc/art/85310",
+                "title": "Forma y contenido en la composición de ópera contemporánea: reflexiones, sistematizaciones y proyecciones de la Cápsula \"Federico Alcalde\" en la ópera serial \"Sucupira\"",
+                "publicationDate": "2024-04-30",
+                "workType": "dissertation",
+                "authors": [
+                  "Cristián Fernández Toro"
+                ],
+                "source": null,
+                "abstract": "El presente documento da cuenta del proceso de investigación-creación en torno a la composición de la ópera serial Sucupira a partir de la adaptación de la telenovela del mismo nombre, emitida por TVN el año 1996. A su vez, pretende exponer las diferentes interrogantes y sistematizaciones emergentes producto de la observación y reflexión en torno a mi práctica artística, teniendo en consideración lo propuesto por diferentes autores respecto a la práctica como investigación (en tanto metodología utilizada), con un aporte nuevo: pretendo defender una metodología basada en la práctica cuya cualidad eminentemente subjetiva no excluye el universo social, histórico, económico, cultural que envuelven y atraviesan al sujeto creador, permitiendo así problematizar diferentes ejes del conocimiento generado a partir del proceso creativo. El proyecto titulado “Forma y Contenido en la composición de ópera contemporánea: Reflexiones, sistematizaciones y proyecciones de la cápsula Federico Alcalde, en la Ópera Serial Sucupira” tiene como objetivo general comprender cómo pueden establecerse diversos vínculos entre forma y contenido a través de las estructuras sonoras y los materiales utilizados en ",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.7764/tesisuc/art/85310",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.48035/tesis/2454/44694",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.48035/tesis/2454/44694",
+                "title": "Impacto de la cápsula endoscópica en el abordaje de la enfermedad de Crohn",
+                "publicationDate": "2023-02-13",
+                "workType": "dissertation",
+                "authors": [
+                  "Alfonso Elosúa González"
+                ],
+                "source": null,
+                "abstract": "Nuestro trabajo trata de demostrar la hipótesis de que la información obtenida con el empleo de la enteroscopia con CEID en pacientes con enfermedad de Crohn en vida real es de utilidad en el manejo diagnóstico-terapéutico al caracterizar mejor la situación de su enfermedad. Puesto que la CEID ha demostrado ser una herramienta diagnóstica de primera línea en la evaluación del ID, si nuestra hipótesis fuera cierta, sus hallazgos en pacientes con EC tendrán un impacto diagnóstico (tanto en la valoración de la extensión y el fenotipo según la clasificación de Montreal como en la evaluación de la actividad inflamatoria en ID o la recurrencia postquirúrgica) así como un impacto terapéutico (permitiendo optimizar el tratamiento al guiar tanto la intensificación como la desescalada terapéutica en función de sus hallazgos).",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.48035/tesis/2454/44694",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.47892/rgp.2024.443.1804",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.47892/rgp.2024.443.1804",
+                "title": "Retención de cápsula endoscópica: ¿una complicación o una forma de hacer el diagnóstico?",
+                "publicationDate": "2024-09-30",
+                "workType": "journal-article",
+                "authors": [
+                  "Hugo Guillermo Cedrón Cheng"
+                ],
+                "source": "Revista de Gastroenterología del Perú",
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.47892/rgp.2024.443.1804",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.5962/bhl.title.63389",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.5962/bhl.title.63389",
+                "title": "El picudo ó gorgojo mexicano de la cápsula del algodón. (Anthonomus grandis Boh.)",
+                "publicationDate": "1895",
+                "workType": "monograph",
+                "authors": [
+                  "L. O. Howard"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5962/bhl.title.63389",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.48158/seed2024.p-136",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.48158/seed2024.p-136",
+                "title": "Factores Predictivos de retención de la Cápsula Agile Patency en pacientes candidatos a cápsula endoscópica.",
+                "publicationDate": "2024-07-15",
+                "workType": "proceedings-article",
+                "authors": [
+                  "Gherzon Casanova",
+                  "Miguel Urpí",
+                  "Andrés Arango",
+                  "Cautar El Maumouni",
+                  "Queralt Herms",
+                  "Mireia Ruíz",
+                  "Gloria Fernández",
+                  "Àngels Ginès"
+                ],
+                "source": "46 Congreso Nacional de la Sociedad Española de Endoscopia Digestiva Abstracts Publication",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.48158/seed2024.p-136",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "El N. obturadorius proporciona fibras caudoventrales.",
+            "searchedAt": "2026-12-31T05:44:09.780Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.1787/888934073531",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1787/888934073531",
+                "title": "Graphique 6.6. Asistencia que el CAD proporciona a las OSC (básica) y asistencia que proporciona a través de ellas (asignada) (2010-2017)",
+                "publicationDate": "2019-12-10",
+                "workType": "component",
+                "authors": [],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.1787/888934073531",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/jj.38979727.4",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/jj.38979727.4",
+                "title": "EL TECHO QUE PROPORCIONA SEGURIDAD",
+                "publicationDate": "2025-11-02",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Carlo Schmid",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/jj.38979727.4",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.1016/0172-2190(92)90101-n",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1016/0172-2190(92)90101-n",
+                "title": "¿El Sistema Chino de Patentes Proporciona Proteccion Adecuada Contra la Infracion?",
+                "publicationDate": "1992-08",
+                "workType": "journal-article",
+                "authors": [],
+                "source": "World Patent Information",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.1016/0172-2190(92)90101-n",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.64628/aao.hrfyktrfj",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.64628/aao.hrfyktrfj",
+                "title": "El medio rural no necesita más subvenciones, sino pagos justos por los servicios que proporciona",
+                "publicationDate": "2025-08-19",
+                "workType": "posted-content",
+                "authors": [
+                  "Víctor Rabanal"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.64628/aao.hrfyktrfj",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.1016/s0212-5382(10)70474-x",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1016/s0212-5382(10)70474-x",
+                "title": "La información que proporciona el hemograma completo",
+                "publicationDate": "2010-12",
+                "workType": "journal-article",
+                "authors": [
+                  "Julie Miller",
+                  "Brandi Starks"
+                ],
+                "source": "Nursing (Ed. española)",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.1016/s0212-5382(10)70474-x",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "fd6c33fc166d24e563a6",
@@ -10523,7 +12069,375 @@
         "futuro"
       ],
       "status": "new",
-      "priorityScore": 66
+      "priorityScore": 66,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-31T05:42:20.995Z",
+        "research": {
+          "summary": "El informe TB 26-11 detalla los resultados de pruebas de inflamabilidad realizados a un tejido de sarga gris de la empresa Techs Santanderina (España) para su uso en entornos de alto contenido de oxígeno. Este material comercial (COTS), compuesto en un 93% por Teijin Aramid Teijinconex®, se evalúa como posible componente para futuras misiones lunares y marcianas. La investigación fue coordinada por Kamili J. Shaw en el Langley Research Center de la NASA.",
+          "research_questions": [
+            "¿Cuál es el comportamiento de inflamabilidad del tejido de sarga de Techs Santanderina en entornos de oxígeno elevado?",
+            "¿Es este tejido comercial (COTS) apto para su implementación en misiones espaciales a la Luna y Marte?",
+            "¿Cómo influye la composición de 93% Teijin Aramid Teijinconex® en la resistencia al fuego del material?"
+          ],
+          "claims_to_verify": [
+            "El tejido de sarga de Techs Santanderina es apto para entornos de alto oxígeno.",
+            "La composición del tejido es de un 93% Teijin Aramid Teijinconex®.",
+            "Los resultados de las pruebas de inflamabilidad validan su uso en misiones lunares y marcianas."
+          ],
+          "limitations": [
+            "El extracto no proporciona los resultados específicos de las pruebas de inflamabilidad.",
+            "No se detallan las condiciones exactas de la atmósfera de oxígeno elevada utilizada en los tests.",
+            "Falta información sobre el rendimiento térmico completo más allá de la inflamabilidad.",
+            "No se especifica la metodología de las pruebas realizadas."
+          ],
+          "suggested_angle": "Evaluación de la viabilidad de textiles comerciales españoles para la seguridad contra incendios en misiones de exploración espacial profunda.",
+          "confidence": "medium"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-31T05:43:18.760Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "El tejido de sarga de Techs Santanderina es apto para entornos de alto oxígeno.",
+            "searchedAt": "2026-12-31T05:43:05.827Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.25054/01247905.388",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.25054/01247905.388",
+                "title": "Motricidad humana: Estrategia para construir tejido social en el sector de la media luna comuna diez de la ciudad de Neiva",
+                "publicationDate": "2008-09-30",
+                "workType": "journal-article",
+                "authors": [
+                  "Pablo Emilio Bahamón Cerquera"
+                ],
+                "source": "Entornos",
+                "abstract": "El presente artículo es producto del proceso de Investigación de enfoque de la complementariedad cuyo objetivo principal fue identificar los problemas relacionados con la construcción y reconstrucción de tejido social de los jóvenes del sector de la Media Luna en la comuna 10 de la ciudad de Neiva, teniendo como estrategia la motricidad humana, cuyo estudio permitió formular una propuesta alternativa a partir de las expresiones motricias, que conlleva a crear un desarrollo humano sostenible, mejorar la calidad de vida y la resignificación de los valores y hábitos. Es de notar que en el transcurso del texto se va enfatizando que la motricidad humana es un elemento emancipador y democratizador donde el hombre es un ser íntegro, protagonista, partícipe y constructor de su propia realidad.AbstractThe present article is a product of the research process, whose main objective was to identify the problems related to the building and rebuilding of social fabric. This research focuses on the youth of the so-called Sector de la Media Luna in the Comuna 10 of the city Neiva. The strategy used was human motricity, the study of which allowed the formulation of an alternative proposal from the h",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.25054/01247905.388",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.25054/01247905.2712",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.25054/01247905.2712",
+                "title": "Perspectivas conceptuales para el análisis de las Prácticas Logísticas de la Cadena de Valor de la Industria Turística y Hotelera del Alto Magdalena",
+                "publicationDate": "2019-07-30",
+                "workType": "journal-article",
+                "authors": [
+                  "Ulises Segura Barón",
+                  "Richard Fernando Gil Ospina",
+                  "Genaro Penagos Cruz"
+                ],
+                "source": "Entornos",
+                "abstract": "Introducción: Esta perspectiva conceptual de análisis se desarrolló en el marco del proyecto de investigación “Prácticas logísticas de la cadena de valor de la Industria Turística y Hotelera del Alto Magdalena”, como respuesta a la necesidad de aportar para en el análisis desde la perspectiva interdisciplinar. Propósito: El principal objetivo es generar una perspectiva conceptual y metodológica desde la administración logística, que oriente las relaciones de forma integral y consistente y desde una aproximación teórica y conceptual de la logística y redes de valor para que a partir de ellas se pueda establecer y caracterizar un marco metodológico de investigación en el proceso cohesionando los programas académicos que realizan este ejercicio de indagación. (Administración Logística, Administración Turística y Hotelera y Administración Ambiental). Metodología: Así las cosas, se abordó el entorno problémico particular, se precisaron los conceptos desde la Logística, se revisó el modelo referencial y finalmente: Conclusión: se visualiza la importancia del desarrollo competitivo del sector y se propone el modelo SCOR como marco de referencia para las practicas logísticas del sector.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.25054/01247905.2712",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.25054/01247905.417",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.25054/01247905.417",
+                "title": "La dirigencia cívica y deportiva como procesos de construcción de tejido social en el barrio las granjas",
+                "publicationDate": "2009-09-30",
+                "workType": "journal-article",
+                "authors": [
+                  "Jaime Monje Mahecha"
+                ],
+                "source": "Entornos",
+                "abstract": "El presente documento expone algunas de las realizaciones de los líderes deportivos y comunales del barrio Las Granjas de la ciudad de Neiva durante su proceso de construcción y consolidación, ilustrando cómo la comunidad “granjuna” a través de la organización cívica y deportiva creció social, cultural y deportivamente.AbstractThis document presents some of the undertakings of sport and communal leaders of the Granjas neighborhood during its building and consolidation processes. It illustrates the cultural and sport growth of this community through civil and sports-based organization.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.25054/01247905.417",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.1016/s1138-2074(13)70036-8",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1016/s1138-2074(13)70036-8",
+                "title": "Síndrome de Down con oído interno anómalo: ¿es apto para un implante coclear?",
+                "publicationDate": "2013-05",
+                "workType": "journal-article",
+                "authors": [
+                  "H. Eyzawiah",
+                  "A. Suraya",
+                  "A. Asma"
+                ],
+                "source": "Revista Médica Internacional sobre el Síndrome de Down",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.1016/s1138-2074(13)70036-8",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.64628/aao.9asnkh66r",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.64628/aao.9asnkh66r",
+                "title": "Cómo asegurar el abastecimiento de oxígeno para los pacientes de covid-19",
+                "publicationDate": "2021-05-07",
+                "workType": "posted-content",
+                "authors": [
+                  "Trevor Duke"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.64628/aao.9asnkh66r",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "La composición del tejido es de un 93% Teijin Aramid Teijinconex®.",
+            "searchedAt": "2026-12-31T05:43:11.681Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.20868/upm.thesis.39180",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.20868/upm.thesis.39180",
+                "title": "Análisis de la composición cromática en el tejido residencial de la ciudad de Madrid",
+                "publicationDate": "2022-05-11",
+                "workType": "dissertation",
+                "authors": [
+                  "Jordana Margarita Herrera Mejía"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.20868/upm.thesis.39180",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.3989/ris.2008.03.25",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.3989/ris.2008.03.25",
+                "title": "¿Es la inversión pública en educación una política redistributiva?. Un análisis de la composición del gasto por nivel de enseñanza",
+                "publicationDate": "2009-12-30",
+                "workType": "journal-article",
+                "authors": [
+                  "Dulce Manzano",
+                  "Leire Salazar"
+                ],
+                "source": "Revista Internacional de Sociología",
+                "abstract": "En este trabajo se discute y analiza la dimensión redistributiva del gasto público en educación mediante un examen comparado de una amplia muestra de países desarrollados entre 1960 y 1996. Los estudios existentes que examinan los determinantes de la financiación pública de la educación suelen suponer que ésta tiene un carácter progresivo. En nuestro análisis se cuestiona esta visión y, partiendo del supuesto de que es la composición del gasto entre los distintos niveles de enseñanza, y no el nivel de gasto total, lo que realmente tiene consecuencias distributivas, se aporta evidencia sobre el peso de la ideología del partido en el gobierno y la posición económica del votante mediano en la configuración de esta política.",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.3989/ris.2008.03.25",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.24175/sbd.2018.000013",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24175/sbd.2018.000013",
+                "title": "Amenorrea por Nexplanon® tratada con manipulación del tejido conectivo de Dicke: a propósito de un caso",
+                "publicationDate": "2018-05-07",
+                "workType": "journal-article",
+                "authors": [
+                  "Cristina Torres Pascual"
+                ],
+                "source": "Scientific Medical Data",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24175/sbd.2018.000013",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.3726/978-3-0351-0461-5/15",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.3726/978-3-0351-0461-5/15",
+                "title": "Los llamados adverbios de lugar desde un enfoque discursivo: René Lenarduzzi",
+                "publicationDate": "2016-07-11",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "De la estructura de la frase al tejido del discurso",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.3726/978-3-0351-0461-5/15",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.32796/cice.2015.89.6101",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.32796/cice.2015.89.6101",
+                "title": "Entorno tecnológico y composición cualitativa del tejido empresarial en la UE-15",
+                "publicationDate": "2015-06-30",
+                "workType": "journal-article",
+                "authors": [
+                  "Ana Millán",
+                  "José María Millán",
+                  "Concepción Román"
+                ],
+                "source": "Cuadernos Económicos de ICE",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.32796/cice.2015.89.6101",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "Los resultados de las pruebas de inflamabilidad validan su uso en misiones lunares y marcianas.",
+            "searchedAt": "2026-12-31T05:43:15.227Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.31819/9783964564023-017",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.31819/9783964564023-017",
+                "title": "Un testigo silencioso de la presencia alemana en América Latina: el uso del arte en las misiones de jesuitas",
+                "publicationDate": "2007-12-31",
+                "workType": "book-chapter",
+                "authors": [
+                  "Heinrich S. J. Pfeiffer"
+                ],
+                "source": "Desde los confines de los imperios ibéricos",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.31819/9783964564023-017",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.56048/mqr20225.7.1.2023.1407-1424",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.56048/mqr20225.7.1.2023.1407-1424",
+                "title": "Errores en la fase analítica y su repercusión en los resultados de las pruebas diagnósticas en los pacientes con COVID -19.",
+                "publicationDate": "2023-01-28",
+                "workType": "journal-article",
+                "authors": [
+                  "Admin Admin"
+                ],
+                "source": "MQRInvestigar",
+                "abstract": "El Coronavirus está estructurado por ARN sentido positivo no segmentados que pertenecen a la familia Coronaviridae y al orden Nidovirales, y se distribuyen ampliamente en humanos y otros mamíferos, originando múltiples afecciones que van desde una gripe hasta la muerte. A medida que el número de personas infectadas con COVID-19 continúa aumentando en todo el mundo y los sistemas de salud se exigen cada vez más, está claro que los laboratorios desempeñan un papel esencial, contribuyendo al diagnóstico del paciente, así como a la recuperación epidemiológica y vigilancia. Este estudio se basó en la fase analítica, con los objetivos de identificar cuál es el porcentaje de errores y especificar estrategias posibles donde permitan minimizar estos determinantes mismos que servirán de gran beneficio para los pacientes. El presente estudio es de diseño cualitativo de tipo revisión sistemática, ya que se realizó la búsqueda bibliográfica de diversas fuentes científicas. Se realizó una búsqueda bibliográfica en las bases de datos científicas Scielo, Elsevier, Science Direct, Redalyc, Dialnet, Medigraphic, Google académico, PubMed, entre otras. Utilizaron los términos MeSH: “errores”, “fase”, ",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.56048/mqr20225.7.1.2023.1407-1424",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.64239/pi-es-qt5304",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.64239/pi-es-qt5304",
+                "title": "Efecto de las pruebas farmacogenómicas sobre los resultados clínicos en el trastorno depresivo mayor",
+                "publicationDate": "2023-07-24",
+                "workType": "report",
+                "authors": [
+                  "Paul Zarkowski"
+                ],
+                "source": null,
+                "abstract": "El Dr. Paul Zarkowski presenta un metaanálisis de 11 estudios farmacogenómicos sobre depresión mayor, que encontró que el tratamiento guiado por pruebas farmacogenómicas mostró un beneficio significativo en términos de respuesta y remisión a las 8 y 12 semanas en comparación con la atención habitual, pero sin diferencias significativas a las 24 semanas.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.64239/pi-es-qt5304",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.11144/javeriana.10554.44379",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.11144/javeriana.10554.44379",
+                "title": "Aglomeración geográfica de colegios y su relación con los resultados en las pruebas académicas de estado : el caso de Bogotá D.C",
+                "publicationDate": "2022-07-25",
+                "workType": "dissertation",
+                "authors": [
+                  "Ana Yudy Vera Nieto",
+                  "Harrison Fernando Sandoval Ariza"
+                ],
+                "source": null,
+                "abstract": "En esta investigación se analiza si la alta concentración de colegios alrededor de otros está correlacionada con el desempeño académico de los mismos, diferenciando la relación por naturaleza de público o privado. Para calcular el número de colegios y pobladores en radios de 500 metros, se construyó una base georreferenciada junto con un mapa interactivo web de disposición pública, donde los padres pueden consultar tanto la ubicación como el rendimiento del colegio en escala de color, en Bogotá. Los resultados muestran que, el puntaje de las pruebas Saber11, está correlacionado negativamente con la presencia de un mayor número de establecimientos académicos alrededor. Esta relación negativa es dirigida por los colegios privados, lo cual resulta en oposición a la teoría de la competencia (a mayor número de colegios alrededor, mayor competencia y por tanto mejores resultados). Los colegios públicos en cambio no muestran relación alguna, posiblemente porque al tener la demanda por cupos educativos garantizada les es irrelevante mostrar mejores resultados para competir por estudiantes. Clasificación: E23, E37, E39",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.11144/javeriana.10554.44379",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.58265/pulso.4930",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.58265/pulso.4930",
+                "title": "Las pruebas de acceso a la universidad en la asignatura de Ciencias de la Tierra y del Medio Ambiente en la Comunidad de Madrid. Análisis de las pruebas y evaluación de los resultados de los alumnos y su incidencia en la mejora de la práctica docente y el",
+                "publicationDate": "2005-10-30",
+                "workType": "journal-article",
+                "authors": [
+                  "Luis F. Rebollo Ferreiro",
+                  "Juana Nieda Oterino"
+                ],
+                "source": "Pulso. Revista de educación",
+                "abstract": "En este trabajo se aborda el papel que pueden desempeñar las Pruebas de Acceso a los Estudios Universitarios como instrumento de actualización pedagógica. Por medio de un proyecto de investigación educativa llevado a cabo por los miembros de la Comisión Elaboradora de los exámenes de Ciencias de la Tierra y del Medio Ambiente en la Comunidad de Madrid se ha realizado el análisis del proceso de diseño de las pruebas correspondientes a esta asignatura, de su tipología, contenido y formato a lo largo de diez cursos, y de los resultados de la aplicación de las mismas a los alumnos de 2º curso de Bachillerato.La finalidad de la investigación es contrastar la coherencia de las pruebas con los elementos curriculares de la asignatura y con los postulados del aprendizaje significativo y de la educación ambiental, y, finalmente, evaluar el aprendizaje de los alumnos de esta materia y extraer conclusiones para trasladar a los profesores y mejorar la práctica docente.",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.58265/pulso.4930",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "44c7f2c662394730496c",
@@ -12345,7 +14259,392 @@
         "futuro"
       ],
       "status": "new",
-      "priorityScore": 66
+      "priorityScore": 66,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-31T05:43:05.460Z",
+        "research": {
+          "summary": "Una fotografía capturada desde la Estación Espacial Internacional el 16 de diciembre de 2026 muestra un paisaje invernal en Chicago, Illinois, específicamente en la orilla sur del Lago Michigan. La imagen, tomada a 259 millas de altura, destaca la presencia de nieve cubriendo el terreno y permite observar el curso del río Little Kankakee, el cual parece fracturar la superficie nevada.",
+          "research_questions": [
+            "¿Qué características geográficas específicas de la orilla sur del Lago Michigan son visibles en la imagen?",
+            "¿Cómo se manifiesta visualmente el río Little Kankakee en relación con la cobertura de nieve?",
+            "¿Cuál es la altitud exacta de la órbita de la ISS durante la captura de esta imagen?"
+          ],
+          "claims_to_verify": [
+            "La fotografía fue tomada el 16 de diciembre de 2026.",
+            "La ubicación corresponde a la orilla sur del Lago Michigan en Chicago.",
+            "La altitud de la captura fue de 259 millas.",
+            "El río Little Kankakee es visible en la imagen."
+          ],
+          "limitations": [
+            "La evidencia es puramente descriptiva de una fotografía y no ofrece datos climáticos cuantitativos.",
+            "No hay información sobre las condiciones meteorológicas exactas más allá de la presencia de nieve.",
+            "La fecha de publicación es posterior a la captura, lo que impide verificar la inmediatez del evento."
+          ],
+          "suggested_angle": "Análisis visual de la geografía de Chicago y el comportamiento de sus cuerpos de agua bajo condiciones de nieve extrema desde una perspectiva orbital.",
+          "confidence": "high"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-31T05:44:25.384Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "La fotografía fue tomada el 16 de diciembre de 2026.",
+            "searchedAt": "2026-12-31T05:44:15.016Z",
+            "resultCount": 7,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 2
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.2307/j.ctv262qsc7.87",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv262qsc7.87",
+                "title": "Sermón predicado que fue el día 25 de diciembre del año de 1819, y convocado que fue el vecindario el domingo antes para que asistiese, por el cura de Los Corrales, José Víctor Amaya",
+                "publicationDate": "2019-08-30",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Sermones patrióticos en el comienzo de la República de Colombia, 1819-1820",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctv262qsc7.87",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.29105/sillares1.1-7",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.29105/sillares1.1-7",
+                "title": "Fotografía, ciudad y sillares: el centro de Monterrey en la lente de Fausto Tovar Martínez",
+                "publicationDate": "2021-07-07",
+                "workType": "journal-article",
+                "authors": [
+                  "Jaime Sánchez-Macedo"
+                ],
+                "source": "Sillares",
+                "abstract": "Para inaugurar esta sección de la revista Sillares se eligió comenzar por la reseña de un documento fotográfico doblemente pertinente. Por un lado, se trata de una toma con el aura particular que identifica las fotografías del centro de Monterrey, capital del estado de Nuevo León en México, antes de la edificación del megaproyecto de espacio público conocido popularmente como Macroplaza.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.29105/sillares1.1-7",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.32870/ce.vi12.797",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.32870/ce.vi12.797",
+                "title": "3 de diciembre de 1967: el latido que cambió la historia de la medicina",
+                "publicationDate": "2026-10-01",
+                "workType": "journal-article",
+                "authors": [],
+                "source": "Con Evidencia",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.32870/ce.vi12.797",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.33064/uaa/978-607-2638-83-9",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.33064/uaa/978-607-2638-83-9",
+                "title": "El cuerpo revelado: Análisis de la fotografía familiar desde la Teoría de la Imagen",
+                "publicationDate": "2026-02-25",
+                "workType": "monograph",
+                "authors": [
+                  "Leticia Fuentes Franco"
+                ],
+                "source": null,
+                "abstract": "Esta investigación tiene como finalidad desarrollar una metodología de análisis de la imagen fotográfica desde la perspectiva de la teoría de la imagen. Nace de la experiencia de quince años de la autora como fotógrafa y como consecuencia de la percepción de necesidades particulares de clientes de la localidad. Lo anterior nos sitúa ante un suceso descentralizado de las artes, pero con una metodología que, gracias al enfoque de las teorías consultadas, puede ser aplicada a cualquier tipo de producción visual. Es un proyecto que nace de la periferia del arte, pero que puede ser utilizado para analizar o generar obras desde otras perspectivas artísticas o del diseño. Este trabajo establece el contexto sociohistórico del lugar en el que se analizan los álbumes de familia. En este caso, se estudió un corpus compuesto por 1,955 fotografías pertenecientes a álbumes familiares de San Francisco de los Romo, Aguascalientes, con documentos que abarcan desde la década de 1920 hasta el año 2019. Asimismo, esta investigación hace referencia al desarrollo histórico de la fotografía, tanto a nivel global como de manera específica en México y concretamente en el lugar de estudio, que es el estado ",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.33064/uaa/978-607-2638-83-9",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.18239/coe_2025_190.12",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.18239/coe_2025_190.12",
+                "title": "El fondo fotográfico Gordillo: 80 años de fotografía en el sur de Extremadura",
+                "publicationDate": "2025-01-01",
+                "workType": "book-chapter",
+                "authors": [
+                  "Carmen Rojas Gordillo"
+                ],
+                "source": "Fotoperiodismo. Encuentro de Historia de la Fotografía",
+                "abstract": "Desde la Fundación José Gordillo presentamos este fondo que les descubrirá un tesoro escondido, fuente de investigaciones esenciales para poner imágenes a un tiempo y espacio desaparecidos en la periferia española, fruto del trabajo de José Gordillo Sánchez (1888-1972) en Fuente del Maestre (Badajoz) y diez localidades vecinas más. Con este fondo podemos reconstruir y ejemplificar el aprendizaje y la práctica de un fotógrafo de pueblo muy especial: apodado “El Retratista” por sus esmeradas fotografías de indiscutible calidad gracias a su bagaje de pintor, cultiva también la fotografía ambulante y minutera en un amplio radio geográfico y colabora en la prensa provincial. El valor del fondo, que reside en el milagro de haber evitado la dispersión y disponer del legado íntegro, aumenta sustancialmente con la información recogida para su descripción gracias a la participación ciudadana. Así, las imágenes de la vida cotidiana tomadas por un fotógrafo desconocido están pasando del ámbito doméstico a la categoría de documentos históricos. Estamos en plena organización de un proyecto educativo de conservación de álbumes familiares con el propósito de perpetuar la memoria familiar de princi",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.18239/coe_2025_190.12",
+                "primaryField": null
+              },
+              {
+                "recordId": "europepmc:39724274",
+                "provider": "Europe PMC",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.18294/sc.2024.4899",
+                "title": "[Racial inequality in the production of fresh vegetables and cut flowers in Argentina: an analysis in Greater La Plata].",
+                "publicationDate": "2024-12-26",
+                "workType": null,
+                "authors": [
+                  "Caimmi N"
+                ],
+                "source": "Salud colectiva",
+                "abstract": "This study aims to analyze the configuration of inequalities in one of Argentina's most significant production zones for fresh vegetables and cut flowers, located in Greater La Plata, Buenos Aires Province. This ongoing anthropological research, initiated in 2021, employs methods such as participant observation, interviews, food mapping, and digital ethnography. Among the main findings, we highlight that this production zone exhibits, in both its origins and daily operations, certain racist dynamics that are not solely generated by the host society toward migrants but are disseminated throughout the social fabric, including by migrant producers themselves. Positive valuations of ultra-processed foods by those living and working in the area reflect the importance of belonging to the host society, running parallel to strategies for preserving food preparations from before migration. These include the recreation of a \"food identity\" and the proliferation of \"legumbrerías\" (legume shops) and \"paisano eateries\" (restaurants serving traditional food). These transformations are intertwined with the productive changes migrants have experienced, shifting from peasant economies in their plac",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.18294/sc.2024.4899",
+                "primaryField": "Biomedicina"
+              },
+              {
+                "recordId": "europepmc:40498934",
+                "provider": "Europe PMC",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.17843/rpmesp.2025.421.14281",
+                "title": "Perception and experience of obstetric violence in postpartum women at a public hospital in Peru: a mixed study.",
+                "publicationDate": "2025-06-09",
+                "workType": null,
+                "authors": [
+                  "Marcos-Garces PM",
+                  "Moran-Ruiz SM",
+                  "Santos-Rosales YR",
+                  "Correa-Lopez MY"
+                ],
+                "source": "Revista peruana de medicina experimental y salud publica",
+                "abstract": "Objectives. To determine the perception and experience of obstetric violence during childbirth among postpartum women in a public hospital in Peru. Materials and methods. Mixed, descriptive and cross-sectional study during the quantitative phase and with a phenomenological design during the qualitative phase. The population was 444 postpartum women, with a sample made up of 139 postpartum women who had vaginal delivery (surveys) and 21 postpartum women (semi-structured interviews). The study was carried out during the months of April to December 2023. Results. We identified that 25.2% of the surveyed women perceived obstetric violence during childbirth and the postpartum period; however, when asked about specific forms of obstetric violence, 100% of postpartum women reported having experienced some form of physical violence and 97.8% responded that they experienced some form of psychological obstetric violence and all the participants reported having suffered at least one form of obstetric violence. Regarding psychological violence, of the total number of puerperal women, 69.1% perceived that they were not informed about consent before signing and undergoing an intervention, 53.2% ",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.17843/rpmesp.2025.421.14281",
+                "primaryField": "Biomedicina"
+              }
+            ]
+          },
+          {
+            "claim": "La ubicación corresponde a la orilla sur del Lago Michigan en Chicago.",
+            "searchedAt": "2026-12-31T05:44:19.079Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.2307/j.ctv2vdbv82.4",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv2vdbv82.4",
+                "title": "TRAUMA Y REPRESIÓN EN LOS GOBIERNOS DE FACTO DEL CONO SUR",
+                "publicationDate": "2021-07-16",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Vivir en la otra orilla",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctv2vdbv82.4",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.59899/ges-cono-66-c5",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.59899/ges-cono-66-c5",
+                "title": "Capítulo 5: Recursos organizacionales utilizados para la gestión del conocimiento en la Universidad Nacional Experimental Sur del Lago “Jesús María Semprum” – Zulia - Venezuela",
+                "publicationDate": "2024-06-30",
+                "workType": "book-chapter",
+                "authors": [
+                  "Diliana Tapias",
+                  "Adriana Mora",
+                  "Marleni Apalmo",
+                  "Jesús Vargas"
+                ],
+                "source": "Gestión del conocimiento. Perspectiva multidisciplinaria (libro 66)",
+                "abstract": "El propósito principal de esta investigación fue de caracterizar los recursos organizacionales utilizados para la gestión del conocimiento en la universidad nacional experimental sur del lago “Jesús maría Semprúm” UNESUR. La presente investigación se enmarca dentro de lo que se denomina como una investigación de tipo descriptivo, en donde se toma como referencia una población de 61 sujetos como parte total de la población. Por otra parte, para la recopilación de los resultados se diseñó una encuesta con un cuestionario de 12 preguntas el cual fue validado y confirmado a través de juicio de expertos. En otro orden de ideas, los resultados obtenidos se les pudo dar respuesta a las interrogantes implícitas en los objetivos específicos y entre ellos se tienen: Los recursos organizacionales y el capital intelectual existentes en las instituciones, la estructura organizativa diseñada, y los tipos de innovación que predominan en las mismas.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.59899/ges-cono-66-c5",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.29375/21457190.2914",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.29375/21457190.2914",
+                "title": "La sexualidad presente en las diferentes culturas del Mediterráneo",
+                "publicationDate": "2015-12-15",
+                "workType": "journal-article",
+                "authors": [
+                  "María Fernanda Arenas"
+                ],
+                "source": "La Tercera Orilla",
+                "abstract": "El artículo de reflexión analiza el concepto de sexualidad desde diferentes manifestaciones culturales, especialmente las mediterráneas, se estudia cómo ha sido parte fundamental de la evolución de la humanidad y se demuestra por qué la sexualidad se ha convertido en el núcleo básico para la organización social y la formación de cultura. El artículo es resultado de los estudios en literatura de las Culturas Mediterráneas realizados por una de las estudiantes del pregrado en Literatura Unab, integrante del Semillero en Literatura del Estado Nación y el Conflicto Interno (Silencio).",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.29375/21457190.2914",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.29393/at119-282jdpo10282",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.29393/at119-282jdpo10282",
+                "title": "Los personajes a la orilla del lago",
+                "publicationDate": "1935-05",
+                "workType": "journal-article",
+                "authors": [
+                  "Joan De Selvas"
+                ],
+                "source": "Atenea (Concepción)",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.29393/at119-282jdpo10282",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.29393/at119-88jdpo10088",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.29393/at119-88jdpo10088",
+                "title": "Los personajes a la orilla del lago",
+                "publicationDate": "1935-05",
+                "workType": "journal-article",
+                "authors": [
+                  "Revista Atenea"
+                ],
+                "source": "Atenea (Concepción)",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.29393/at119-88jdpo10088",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "La altitud de la captura fue de 259 millas.",
+            "searchedAt": "2026-12-31T05:44:22.471Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.2307/j.ctv301h2c.15",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv301h2c.15",
+                "title": "La delimitación de la plataforma continental española hasta las doscientas millas marinas",
+                "publicationDate": "2018-07-05",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "La ampliación de la plataforma continental más allá de las doscientas millas marinas.Especial referencia a España",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctv301h2c.15",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.1787/888933407209",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1787/888933407209",
+                "title": "Figura 3.6. Producción de la acuicultura y de la pesca de captura",
+                "publicationDate": "2016-08-18",
+                "workType": "component",
+                "authors": [],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.1787/888933407209",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv301h2c.16",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv301h2c.16",
+                "title": "Reclamaciones de España más allá de las doscientas millas marinas",
+                "publicationDate": "2018-07-05",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "La ampliación de la plataforma continental más allá de las doscientas millas marinas.Especial referencia a España",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctv301h2c.16",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctvt9k48m.13",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctvt9k48m.13",
+                "title": "LA AMONESTACIÓN FRENTE AL JUICIO",
+                "publicationDate": "2013-11-15",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Jesús de Nazareth",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctvt9k48m.13",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.7195/ri14.v11i2.592.s462",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.7195/ri14.v11i2.592.s462",
+                "title": "Captura de pantalla de la web de Cadena Ser.",
+                "publicationDate": "2026-12-14",
+                "workType": "component",
+                "authors": [],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.7195/ri14.v11i2.592.s462",
+                "primaryField": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "abec78468f4c03c4972b",
@@ -41336,7 +43635,466 @@
         "futuro"
       ],
       "status": "new",
-      "priorityScore": 64
+      "priorityScore": 64,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-31T05:42:25.410Z",
+        "research": {
+          "summary": "Un nuevo análisis de sangre aprobado por la FDA ha demostrado capacidad para detectar un marcador característico de la enfermedad de Alzheimer. La prueba logró identificar el diagnóstico correcto en aproximadamente tres de cada cuatro casos en los que los médicos habían cometido un error inicial. Este avance podría permitir diagnósticos más tempranos, facilitando el acceso a tratamientos en etapas donde resultan más efectivos.",
+          "research_questions": [
+            "¿Cuál es el marcador biológico específico que detecta la prueba de sangre?",
+            "¿En qué contextos clínicos se producen los errores de diagnóstico inicial que la prueba logra corregir?",
+            "¿Cómo influye la detección temprana mediante esta prueba en la eficacia de los tratamientos actuales?"
+          ],
+          "claims_to_verify": [
+            "La prueba detecta con precisión un marcador distintivo de la enfermedad de Alzheimer.",
+            "La prueba corrige el diagnóstico en aproximadamente el 75% de los casos erróneos iniciales.",
+            "La prueba cuenta con la aprobación de la FDA."
+          ],
+          "limitations": [
+            "No se especifica el tipo de marcador biológico detectado.",
+            "No se detallan los criterios de la muestra o el estudio clínico que respalda la tasa de éxito.",
+            "Falta información sobre la sensibilidad y especificidad técnica de la prueba.",
+            "No se mencionan los autores ni la institución responsable de la investigación."
+          ],
+          "suggested_angle": "El impacto de las pruebas de sangre aprobadas por la FDA en la reducción de errores diagnósticos y la optimización de la ventana terapéutica en el Alzheimer.",
+          "confidence": "medium"
+        }
+      },
+      "evidenceDiscovery": {
+        "providers": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "discoveredAt": "2026-12-31T05:43:29.639Z",
+        "status": "discovery_only",
+        "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+        "checks": [
+          {
+            "claim": "La prueba detecta con precisión un marcador distintivo de la enfermedad de Alzheimer.",
+            "searchedAt": "2026-12-31T05:43:18.761Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.11144/javeriana.10554.37944",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.11144/javeriana.10554.37944",
+                "title": "La aceptabilidad de la solicitud de suicidio asistido de personas con enfermedad de Alzheimer. Un análisis desde la ética narrativa",
+                "publicationDate": "2022-07-26",
+                "workType": "dissertation",
+                "authors": [
+                  "Andrea Caballero Duque"
+                ],
+                "source": null,
+                "abstract": "La Enfermedad de Alzheimer -que es la más frecuente de las demencias- tiene una estrecha relación con la edad, por esto se puede anticipar que en los próximos años a medida que la expectativa de vida aumente también lo hará el número de personas con este diagnóstico. Esta enfermedad, para la cual aún no se ha descubierto un tratamiento curativo, produce un deterioro crónico, progresivo e irreversible de todas las funciones cognitivas y en etapas avanzadas termina produciendo una dependencia absoluta de terceros. Su curso resulta tan dramático para algunos, que en países donde no está penalizada la muerte asistida, se están recibiendo solicitudes de pacientes que desean morir dignamente, antes de que sea la enfermedad la que les produzca la muerte. Es mi intención con esta tesis exponer algunas reflexiones frente a la potencial solicitud de suicidio asistido de pacientes que se encuentran en etapas iniciales de la enfermedad y que desean la muerte digna antes de presentar un deterioro cognitivo que afecte su capacidad y que les imposibilite solicitar la eutanasia. Lo hago argumentando a partir de la ética narrativa, que el sufrimiento que se experimenta en estas etapas, es tan inten",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.11144/javeriana.10554.37944",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.14201/gredos.22486",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.14201/gredos.22486",
+                "title": "Evaluación comparativa de la función práxica en pacientes con enfermedad de Alzheimer versus pacientes con enfermedad de Parkinson",
+                "publicationDate": "2019-07-24",
+                "workType": "dissertation",
+                "authors": [
+                  "Yamisel Chong Espino"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.14201/gredos.22486",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.14201/gredos.139597",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.14201/gredos.139597",
+                "title": "Influencia de la reserva cognitiva en un modelo de estimulación cognitiva en sujetos con enfermedad de Alzheimer esporádica de inicio tardío",
+                "publicationDate": "2019-07-24",
+                "workType": "dissertation",
+                "authors": [
+                  "Carolina López de Luis"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.14201/gredos.139597",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.24275/uami.rx913q43b",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24275/uami.rx913q43b",
+                "title": "Caracterización de la microbiota intestinal de un modelo murino para la enfermedad de Alzheimer",
+                "publicationDate": "2024-01-30",
+                "workType": "dissertation",
+                "authors": [
+                  "Gabriela Bravo Ruiseco Sánchez"
+                ],
+                "source": null,
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24275/uami.rx913q43b",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.33588/rn.4706.2008148",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.33588/rn.4706.2008148",
+                "title": "Análisis de las intrusiones en una prueba de memoria como posible marcador preclínico de enfermedad de Alzheimer en portadores de la mutación E280A de la presenilina-1",
+                "publicationDate": "2008",
+                "workType": "journal-article",
+                "authors": [
+                  "Victoria Tirado Pérez",
+                  "Maribel Motta Artunduaga",
+                  "Daniel Camilo Aguirre Acevedo",
+                  "David Antonio Pineda Salazar",
+                  "Francisco Lopera Restrepo"
+                ],
+                "source": "Revista de Neurología",
+                "abstract": "",
+                "citedByCount": 2,
+                "url": "https://doi.org/10.33588/rn.4706.2008148",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "La prueba corrige el diagnóstico en aproximadamente el 75% de los casos erróneos iniciales.",
+            "searchedAt": "2026-12-31T05:43:22.799Z",
+            "resultCount": 5,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 0
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.2307/jj.35139462.7",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/jj.35139462.7",
+                "title": "PRUEBA TESTIMONIAL",
+                "publicationDate": "2025-04-30",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Desafíos de la rendición de los medios de prueba en el proceso y su valoración",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/jj.35139462.7",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctt21pxk13.7",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctt21pxk13.7",
+                "title": "LOS MEDIOS DE PRUEBA EN EL DERECHO DE AUTOR",
+                "publicationDate": "2018-03-18",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "La relevancia de la prueba en el derecho de autor de las obras plásticas",
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.2307/j.ctt21pxk13.7",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.62659/cf1802402",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.62659/cf1802402",
+                "title": "La prueba en el proceso civil. La prueba ilícita y la prueba generada en el seno de las nuevas tecnologías: Conclusiones",
+                "publicationDate": "2019",
+                "workType": "book-part",
+                "authors": [],
+                "source": "La prueba en el proceso civil. La prueba ilícita y la prueba generada en el seno de las nuevas tecnologías",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.62659/cf1802402",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/jj.2322004.3",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/jj.2322004.3",
+                "title": "EL CONOCIMIENTO DE LOS HECHOS",
+                "publicationDate": "2010-02-01",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Los hechos en el Derecho",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/jj.2322004.3",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/jj.20522961.9",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/jj.20522961.9",
+                "title": "PROTECCIÓN DE LOS DERECHOS DIGITALES DE LOS TRABAJADORES EN EL ENTORNO EMPRESARIAL",
+                "publicationDate": "2024-09-06",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "La prueba electrónica en el entorno digital de la empresa",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/jj.20522961.9",
+                "primaryField": null
+              }
+            ]
+          },
+          {
+            "claim": "La prueba cuenta con la aprobación de la FDA.",
+            "searchedAt": "2026-12-31T05:43:25.822Z",
+            "resultCount": 10,
+            "providers": {
+              "OpenAlex": {
+                "status": "error",
+                "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+              },
+              "Crossref": {
+                "status": "success",
+                "resultCount": 5
+              },
+              "Europe PMC": {
+                "status": "success",
+                "resultCount": 5
+              }
+            },
+            "assessment": "pending",
+            "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+            "records": [
+              {
+                "recordId": "crossref:10.22370/rcs.2018.73.2263",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.22370/rcs.2018.73.2263",
+                "title": "La colaboración de las partes y de terceros en la producción de la prueba, con énfasis en la prueba pericial",
+                "publicationDate": "2018-06-15",
+                "workType": "journal-article",
+                "authors": [
+                  "Ignacio M. Soba Bracesco"
+                ],
+                "source": "Revista de Ciencias Sociales",
+                "abstract": "La regulación de la colaboración ha merecido la atención de los sistemas legales-procesales que, poco a poco, han abandonado el paradigma clásico. Mientras que en algunos casos los litigantes se encuentran con la carga de colaborar, en otros, se les imponen verdaderos deberes de colaboración. La distinción resulta relevante, dada las distintas implicancias que podría tener la ausencia o falta de colaboración. Asimismo, se analizarán conductas específicas en las que se materializa la colaboración procesal de las partes y de terceros respecto de la prueba pericial.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.22370/rcs.2018.73.2263",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.2307/j.ctv261rc5c.9",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.2307/j.ctv261rc5c.9",
+                "title": "La hermosura cuenta menos que la ruta",
+                "publicationDate": "2021-09-25",
+                "workType": "book-chapter",
+                "authors": [],
+                "source": "Danzando con la Venus del Vacío. En la obra de José Balcells E.",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.2307/j.ctv261rc5c.9",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.5771/9789563920147-1",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.5771/9789563920147-1",
+                "title": "Prueba. Estudio sobre los medios de prueba y la apreciación de la prueba",
+                "publicationDate": "2017",
+                "workType": "book-chapter",
+                "authors": [
+                  "Otto Tschadek"
+                ],
+                "source": "Prueba. Estudio sobre los medios de prueba y la apreciación de la prueba",
+                "abstract": "",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5771/9789563920147-1",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.22395/9789585180338",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.22395/9789585180338",
+                "title": "Propuesta de integración de la presunción de inocencia: con la carga de la prueba y la configuración de los delitos de peligro abstracto",
+                "publicationDate": "2022-10-11",
+                "workType": "book",
+                "authors": [],
+                "source": null,
+                "abstract": "Propuesta de integración de la presunción de inocencia como regla de prueba con delitos de peligro abstracto, es un intento por buscar un punto de encuentro entre las garantías procesales y la teoría del delito. Es un mensaje a la comunidad jurídica, que tiene como fin analizar los estándares de prueba en aquellas conductas delictivas que desde el punto de vista objetivo, no encierran un resultado objetivo, pero aún así, ofrecen represión por comportar un peligro potencial para bienes jurídicos en la colectividad. Se busca a través de este libro, generar un escenario de reflexión sobre la necesidad de llevar al ámbito de la prueba el peligro potencial, abstracto o presunto de algunas conductas. Se quiere también mitigar los odiosos efectos que algunos comportamientos delictivos y sus fórmulas de imputación penal representan para la presunción de inocencia en su faceta de regla probatoria.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.22395/9789585180338",
+                "primaryField": null
+              },
+              {
+                "recordId": "crossref:10.62659/cf2205202",
+                "provider": "Crossref",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.62659/cf2205202",
+                "title": "Valoración de la prueba con perspectiva de género en el orden jurisdiccional social",
+                "publicationDate": "2022",
+                "workType": "book-part",
+                "authors": [
+                  "María Macarena Martínez Miranda"
+                ],
+                "source": "Estudio de la prueba: un enfoque transversal",
+                "abstract": "La obligada interpretación normativa con perspectiva de género en la forma proclamada por el artículo 4 de la Ley Orgánica 3/2007, de 22 de marzo, para la Igualdad Efectiva de Mujeres y Hombres implica, necesariamente, que las reglas sobre la valoración de la prueba sean integradas y aplicadas conforme a dicha ley para hacer efectiva la igualdad entre géneros. Esta imperiosa necesidad se evidencia particularmente en el ámbito social, pues las relaciones laborales constituyen un paradigma del impacto del ejercicio de los derechos fundamentales y esto hace necesaria la depuración del proceso lógico-deductivo de ponderación del acervo probatorio, con el fin de impedir que se vulnere la igualdad efectiva consagrada por los artículos 9.2 y 14 de la Constitución.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.62659/cf2205202",
+                "primaryField": null
+              },
+              {
+                "recordId": "europepmc:41337714",
+                "provider": "Europe PMC",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.24875/acm.25000099",
+                "title": "[Terapias dirigidas en amiloidosis cardíaca por transtiretina: una revisión del contexto clínico contemporáneo].",
+                "publicationDate": "2025-12-03",
+                "workType": null,
+                "authors": [
+                  "Costabel JP",
+                  "Suárez LL",
+                  "Escalante-Seyffert MC",
+                  "López-Ponce de León JD",
+                  "Fernándes F",
+                  "Berrios-Bárcenas EA"
+                ],
+                "source": "Archivos de cardiologia de Mexico",
+                "abstract": "Transthyretin cardiac amyloidosis is a recently recognized disease, still significantly underdiagnosed. It is characterized by infiltration of amyloid proteins resulting from the destabilization of the transthyretin protein produced in the liver. There are two predominant presentations, the hereditary form and the wild-type form, both with cardiac involvement leading to heart failure and reducing life expectancy. In recent years, multiple treatment options targeting the cause of the disease, known as disease-modifying therapies, have emerged, and the use of traditional heart failure treatments has become necessary. This review addresses traditional and disease-modifying therapies for this disease, addressing their mechanisms of action, efficacy, safety, and real-world implementation.",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.24875/acm.25000099",
+                "primaryField": "Biomedicina"
+              },
+              {
+                "recordId": "europepmc:43130170",
+                "provider": "Europe PMC",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.18294/sc.2026.6101",
+                "title": "[Glyphosate residues in foods distributed through social assistance programs for vulnerable populations in Peru and Uruguay].",
+                "publicationDate": "2026-07-07",
+                "workType": null,
+                "authors": [
+                  "Ramírez Hita S",
+                  "Martínez Debat C"
+                ],
+                "source": "Salud colectiva",
+                "abstract": "In a context of growing concern about food safety and the absence of specific mechanisms for monitoring pesticide residues in food assistance programs, this article analyzes the presence of glyphosate in foods distributed through the Qali Warma program in the Amazonas region of Peru and the Emergency Food Basket program in Maldonado, Uruguay. It also examines the institutional mechanisms for sanitary control and their implications for the food security of vulnerable populations. The study was designed as an exploratory investigation aimed at detecting and quantifying glyphosate residues in foods distributed through social food assistance programs in both countries, complemented by a documentary analysis of food policies and food safety regulations. Sixteen samples collected between June 2023 and February 2024 in the localities of Condorcanqui (Peru) and Maldonado (Uruguay) were analyzed using the Enzyme-Linked Immunosorbent Assay (ELISA) method. The results revealed the presence of glyphosate in three of the four samples associated with the Qali Warma program and in eight of the twelve samples linked to the Uruguayan program. In some cases, concentrations exceeded the maximum resid",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.18294/sc.2026.6101",
+                "primaryField": "Biomedicina"
+              },
+              {
+                "recordId": "europepmc:42241293",
+                "provider": "Europe PMC",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.5281/zenodo.19099403",
+                "title": "[Clinical profile of patients with secondary immunodeficiency on immunoglobulin replacement therapy].",
+                "publicationDate": "2026-06-01",
+                "workType": null,
+                "authors": [
+                  "Méndez-Gómez A",
+                  "Gómez-Hernández N",
+                  "Ortega-Cisneros M",
+                  "Gutiérrez-Zepeda BM",
+                  "Quintero-Rodríguez AJ",
+                  "Duran-Marín LA",
+                  "Rosaldo-Solís ML",
+                  "Quintero-Ramos A"
+                ],
+                "source": "Revista medica del Instituto Mexicano del Seguro Social",
+                "abstract": "Background Secondary immunodeficiency (SID) is a disorder in which the immune system is compromised by external or acquired factors, reducing the quantity or function of immunoglobulins. This condition increases the need for specialist consultation, follow-up, and replacement therapy, which in turn raises healthcare costs. To date, few studies have clinically characterized patients with SID; therefore, understanding their profile will enable improved management and treatment. Objective To describe the clinical profile of patients with SID receiving human immunoglobulin replacement therapy (IgG-RT). Material and methods A retrospective observational study was conducted through the review of 40 medical records of patients with SID undergoing IgG-RT. Risk factors and the benefits of replacement therapy were analyzed. Results The mean age was 48 years, with a predominance of women (62.5%). The most frequent conditions were rheumatologic diseases (38%), followed by hematologic disorders (31%) and protein-losing diseases (27%). All patients had received corticosteroids in combination with another immunosuppressant, and 77.5% had also been treated with rituximab. Infections were recorded ",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.5281/zenodo.19099403",
+                "primaryField": "Biomedicina"
+              },
+              {
+                "recordId": "europepmc:40977810",
+                "provider": "Europe PMC",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.1515/almed-2025-0093",
+                "title": "ADN tumoral circulante en pacientes con cáncer: perspectivas desde el laboratorio clínico.",
+                "publicationDate": "2025-08-19",
+                "workType": null,
+                "authors": [
+                  "Illana FJ",
+                  "Fernández-Galán E",
+                  "Muñoz-Bravo JL",
+                  "Amado LV",
+                  "García Martín C",
+                  "González-Fernández C",
+                  "Miró-Cañís S",
+                  "Trapé J"
+                ],
+                "source": "Advances in laboratory medicine",
+                "abstract": "",
+                "citedByCount": 1,
+                "url": "https://doi.org/10.1515/almed-2025-0093",
+                "primaryField": "Biomedicina"
+              },
+              {
+                "recordId": "europepmc:42183072",
+                "provider": "Europe PMC",
+                "openAlexId": null,
+                "doi": "https://doi.org/10.25100/cm.v56i4.7142",
+                "title": "Review on transdermal patches: optimization in drug administration.",
+                "publicationDate": "2025-10-01",
+                "workType": null,
+                "authors": [
+                  "Sarmiento Giraldo JJ",
+                  "Gonzalez Ospina J",
+                  "Moncada F",
+                  "Calad AM"
+                ],
+                "source": "Colombia medica (Cali, Colombia)",
+                "abstract": "Aim To synthesize technical, clinical, and regulatory knowledge on transdermal patches and identify persistent gaps that impact their safe and effective use. Methods Data sources and selection criteria were defined as follows. Sources consulted included PubMed, Scopus, ScienceDirect, and Google Scholar; regulatory agency websites (FDA, EMA, ANVISA, INVIMA); and official pharmacopeial and methodological documents (USP-NF, European Pharmacopoeia, OECD). English, Spanish, and Portuguese sources were considered, with no predefined time limits. The last search update was performed on September 9, 2025. Regarding study selection, the narrative approach includes published reviews, relevant primary studies, official regulatory guidance's/Q&A, and pharmacopeia standards related to design, release/permeation, bioavailability/bioequivalence, adhesion, and regulatory frameworks. Non-authoritative or commercial webpages and duplicates were excluded, with priority given to official and peer-reviewed sources. This review was appraised against the SANRA criteria, covering justification of the article's importance, statement of aims, description of the literature search, referencing, scientific rea",
+                "citedByCount": 0,
+                "url": "https://doi.org/10.25100/cm.v56i4.7142",
+                "primaryField": "Biomedicina"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "99cce7871b18142db0d6",
@@ -150216,7 +152974,27 @@
         "ciencia"
       ],
       "status": "new",
-      "priorityScore": 53
+      "priorityScore": 53,
+      "aiResearch": {
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "analyzedAt": "2026-12-31T05:42:27.872Z",
+        "research": {
+          "summary": "The provided record identifies a systematic review and meta-analysis titled 'Non-financial interventions targeting clinician behaviour and healthcare delivery in primary care settings'. Published in Nature Human Behaviour, the study focuses on non-financial methods used to influence clinician behavior and the delivery of healthcare within primary care environments. However, the abstract and specific findings are not provided in the source text.",
+          "research_questions": [
+            "What are the effects of non-financial interventions on clinician behavior in primary care?",
+            "How do non-financial interventions impact healthcare delivery in primary care settings?",
+            "What is the overall effectiveness of these interventions based on systematic review and meta-analysis data?"
+          ],
+          "claims_to_verify": [],
+          "limitations": [
+            "The abstract and excerpt are empty, preventing analysis of specific results or methodology.",
+            "No specific data regarding the types of interventions or their outcomes is available.",
+            "The publication date is listed in the future (2026), which may indicate a placeholder or error in the metadata."
+          ],
+          "suggested_angle": "An analysis of the efficacy of non-monetary strategies in shaping clinical practices and service delivery within primary care.",
+          "confidence": "low"
+        }
+      }
     },
     {
       "id": "fecd0ee5080311eadc5b",
