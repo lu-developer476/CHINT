@@ -1,0 +1,531 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "8aadc18b15564d0de876",
+  "createdAt": "2026-12-31T21:18:13.119Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "science-daily",
+    "name": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+    "publishedAt": "2026-12-30T12:56:44.000Z"
+  },
+  "researchBrief": {
+    "summary": "Un nuevo análisis de sangre aprobado por la FDA ha demostrado capacidad para detectar un marcador característico de la enfermedad de Alzheimer. La prueba logró identificar el diagnóstico correcto en aproximadamente tres de cada cuatro casos en los que los médicos habían cometido un error inicial. Este avance podría permitir diagnósticos más tempranos, facilitando el acceso a tratamientos en etapas donde resultan más efectivos.",
+    "research_questions": [
+      "¿Cuál es el marcador biológico específico que detecta la prueba de sangre?",
+      "¿En qué contextos clínicos se producen los errores de diagnóstico inicial que la prueba logra corregir?",
+      "¿Cómo influye la detección temprana mediante esta prueba en la eficacia de los tratamientos actuales?"
+    ],
+    "claims_to_verify": [
+      "La prueba detecta con precisión un marcador distintivo de la enfermedad de Alzheimer.",
+      "La prueba corrige el diagnóstico en aproximadamente el 75% de los casos erróneos iniciales.",
+      "La prueba cuenta con la aprobación de la FDA."
+    ],
+    "limitations": [
+      "No se especifica el tipo de marcador biológico detectado.",
+      "No se detallan los criterios de la muestra o el estudio clínico que respalda la tasa de éxito.",
+      "Falta información sobre la sensibilidad y especificidad técnica de la prueba.",
+      "No se mencionan los autores ni la institución responsable de la investigación."
+    ],
+    "suggested_angle": "El impacto de las pruebas de sangre aprobadas por la FDA en la reducción de errores diagnósticos y la optimización de la ventana terapéutica en el Alzheimer.",
+    "confidence": "medium"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-31T05:43:29.639Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "La prueba detecta con precisión un marcador distintivo de la enfermedad de Alzheimer.",
+        "searchedAt": "2026-12-31T05:43:18.761Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "error",
+            "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.11144/javeriana.10554.37944",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.11144/javeriana.10554.37944",
+            "title": "La aceptabilidad de la solicitud de suicidio asistido de personas con enfermedad de Alzheimer. Un análisis desde la ética narrativa",
+            "publicationDate": "2022-07-26",
+            "workType": "dissertation",
+            "authors": [
+              "Andrea Caballero Duque"
+            ],
+            "source": null,
+            "abstract": "La Enfermedad de Alzheimer -que es la más frecuente de las demencias- tiene una estrecha relación con la edad, por esto se puede anticipar que en los próximos años a medida que la expectativa de vida aumente también lo hará el número de personas con este diagnóstico. Esta enfermedad, para la cual aún no se ha descubierto un tratamiento curativo, produce un deterioro crónico, progresivo e irreversible de todas las funciones cognitivas y en etapas avanzadas termina produciendo una dependencia absoluta de terceros. Su curso resulta tan dramático para algunos, que en países donde no está penalizada la muerte asistida, se están recibiendo solicitudes de pacientes que desean morir dignamente, antes de que sea la enfermedad la que les produzca la muerte. Es mi intención con esta tesis exponer algunas reflexiones frente a la potencial solicitud de suicidio asistido de pacientes que se encuentran en etapas iniciales de la enfermedad y que desean la muerte digna antes de presentar un deterioro cognitivo que afecte su capacidad y que les imposibilite solicitar la eutanasia. Lo hago argumentando a partir de la ética narrativa, que el sufrimiento que se experimenta en estas etapas, es tan inten",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.11144/javeriana.10554.37944",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.22486",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.22486",
+            "title": "Evaluación comparativa de la función práxica en pacientes con enfermedad de Alzheimer versus pacientes con enfermedad de Parkinson",
+            "publicationDate": "2019-07-24",
+            "workType": "dissertation",
+            "authors": [
+              "Yamisel Chong Espino"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.22486",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.139597",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.139597",
+            "title": "Influencia de la reserva cognitiva en un modelo de estimulación cognitiva en sujetos con enfermedad de Alzheimer esporádica de inicio tardío",
+            "publicationDate": "2019-07-24",
+            "workType": "dissertation",
+            "authors": [
+              "Carolina López de Luis"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.139597",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.rx913q43b",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.rx913q43b",
+            "title": "Caracterización de la microbiota intestinal de un modelo murino para la enfermedad de Alzheimer",
+            "publicationDate": "2024-01-30",
+            "workType": "dissertation",
+            "authors": [
+              "Gabriela Bravo Ruiseco Sánchez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.rx913q43b",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.33588/rn.4706.2008148",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.33588/rn.4706.2008148",
+            "title": "Análisis de las intrusiones en una prueba de memoria como posible marcador preclínico de enfermedad de Alzheimer en portadores de la mutación E280A de la presenilina-1",
+            "publicationDate": "2008",
+            "workType": "journal-article",
+            "authors": [
+              "Victoria Tirado Pérez",
+              "Maribel Motta Artunduaga",
+              "Daniel Camilo Aguirre Acevedo",
+              "David Antonio Pineda Salazar",
+              "Francisco Lopera Restrepo"
+            ],
+            "source": "Revista de Neurología",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.33588/rn.4706.2008148",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La prueba corrige el diagnóstico en aproximadamente el 75% de los casos erróneos iniciales.",
+        "searchedAt": "2026-12-31T05:43:22.799Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "error",
+            "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.2307/jj.35139462.7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.35139462.7",
+            "title": "PRUEBA TESTIMONIAL",
+            "publicationDate": "2025-04-30",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Desafíos de la rendición de los medios de prueba en el proceso y su valoración",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.35139462.7",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctt21pxk13.7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctt21pxk13.7",
+            "title": "LOS MEDIOS DE PRUEBA EN EL DERECHO DE AUTOR",
+            "publicationDate": "2018-03-18",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La relevancia de la prueba en el derecho de autor de las obras plásticas",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.2307/j.ctt21pxk13.7",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.62659/cf1802402",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.62659/cf1802402",
+            "title": "La prueba en el proceso civil. La prueba ilícita y la prueba generada en el seno de las nuevas tecnologías: Conclusiones",
+            "publicationDate": "2019",
+            "workType": "book-part",
+            "authors": [],
+            "source": "La prueba en el proceso civil. La prueba ilícita y la prueba generada en el seno de las nuevas tecnologías",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.62659/cf1802402",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.2322004.3",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.2322004.3",
+            "title": "EL CONOCIMIENTO DE LOS HECHOS",
+            "publicationDate": "2010-02-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Los hechos en el Derecho",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.2322004.3",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.20522961.9",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.20522961.9",
+            "title": "PROTECCIÓN DE LOS DERECHOS DIGITALES DE LOS TRABAJADORES EN EL ENTORNO EMPRESARIAL",
+            "publicationDate": "2024-09-06",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La prueba electrónica en el entorno digital de la empresa",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.20522961.9",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La prueba cuenta con la aprobación de la FDA.",
+        "searchedAt": "2026-12-31T05:43:25.822Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "error",
+            "message": "OpenAlex respondió HTTP 429; Retry-After excede el presupuesto de espera de 30 segundos"
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 5
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.22370/rcs.2018.73.2263",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22370/rcs.2018.73.2263",
+            "title": "La colaboración de las partes y de terceros en la producción de la prueba, con énfasis en la prueba pericial",
+            "publicationDate": "2018-06-15",
+            "workType": "journal-article",
+            "authors": [
+              "Ignacio M. Soba Bracesco"
+            ],
+            "source": "Revista de Ciencias Sociales",
+            "abstract": "La regulación de la colaboración ha merecido la atención de los sistemas legales-procesales que, poco a poco, han abandonado el paradigma clásico. Mientras que en algunos casos los litigantes se encuentran con la carga de colaborar, en otros, se les imponen verdaderos deberes de colaboración. La distinción resulta relevante, dada las distintas implicancias que podría tener la ausencia o falta de colaboración. Asimismo, se analizarán conductas específicas en las que se materializa la colaboración procesal de las partes y de terceros respecto de la prueba pericial.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22370/rcs.2018.73.2263",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv261rc5c.9",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv261rc5c.9",
+            "title": "La hermosura cuenta menos que la ruta",
+            "publicationDate": "2021-09-25",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Danzando con la Venus del Vacío. En la obra de José Balcells E.",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv261rc5c.9",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5771/9789563920147-1",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5771/9789563920147-1",
+            "title": "Prueba. Estudio sobre los medios de prueba y la apreciación de la prueba",
+            "publicationDate": "2017",
+            "workType": "book-chapter",
+            "authors": [
+              "Otto Tschadek"
+            ],
+            "source": "Prueba. Estudio sobre los medios de prueba y la apreciación de la prueba",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5771/9789563920147-1",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.22395/9789585180338",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22395/9789585180338",
+            "title": "Propuesta de integración de la presunción de inocencia: con la carga de la prueba y la configuración de los delitos de peligro abstracto",
+            "publicationDate": "2022-10-11",
+            "workType": "book",
+            "authors": [],
+            "source": null,
+            "abstract": "Propuesta de integración de la presunción de inocencia como regla de prueba con delitos de peligro abstracto, es un intento por buscar un punto de encuentro entre las garantías procesales y la teoría del delito. Es un mensaje a la comunidad jurídica, que tiene como fin analizar los estándares de prueba en aquellas conductas delictivas que desde el punto de vista objetivo, no encierran un resultado objetivo, pero aún así, ofrecen represión por comportar un peligro potencial para bienes jurídicos en la colectividad. Se busca a través de este libro, generar un escenario de reflexión sobre la necesidad de llevar al ámbito de la prueba el peligro potencial, abstracto o presunto de algunas conductas. Se quiere también mitigar los odiosos efectos que algunos comportamientos delictivos y sus fórmulas de imputación penal representan para la presunción de inocencia en su faceta de regla probatoria.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22395/9789585180338",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.62659/cf2205202",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.62659/cf2205202",
+            "title": "Valoración de la prueba con perspectiva de género en el orden jurisdiccional social",
+            "publicationDate": "2022",
+            "workType": "book-part",
+            "authors": [
+              "María Macarena Martínez Miranda"
+            ],
+            "source": "Estudio de la prueba: un enfoque transversal",
+            "abstract": "La obligada interpretación normativa con perspectiva de género en la forma proclamada por el artículo 4 de la Ley Orgánica 3/2007, de 22 de marzo, para la Igualdad Efectiva de Mujeres y Hombres implica, necesariamente, que las reglas sobre la valoración de la prueba sean integradas y aplicadas conforme a dicha ley para hacer efectiva la igualdad entre géneros. Esta imperiosa necesidad se evidencia particularmente en el ámbito social, pues las relaciones laborales constituyen un paradigma del impacto del ejercicio de los derechos fundamentales y esto hace necesaria la depuración del proceso lógico-deductivo de ponderación del acervo probatorio, con el fin de impedir que se vulnere la igualdad efectiva consagrada por los artículos 9.2 y 14 de la Constitución.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.62659/cf2205202",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:41337714",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24875/acm.25000099",
+            "title": "[Terapias dirigidas en amiloidosis cardíaca por transtiretina: una revisión del contexto clínico contemporáneo].",
+            "publicationDate": "2025-12-03",
+            "workType": null,
+            "authors": [
+              "Costabel JP",
+              "Suárez LL",
+              "Escalante-Seyffert MC",
+              "López-Ponce de León JD",
+              "Fernándes F",
+              "Berrios-Bárcenas EA"
+            ],
+            "source": "Archivos de cardiologia de Mexico",
+            "abstract": "Transthyretin cardiac amyloidosis is a recently recognized disease, still significantly underdiagnosed. It is characterized by infiltration of amyloid proteins resulting from the destabilization of the transthyretin protein produced in the liver. There are two predominant presentations, the hereditary form and the wild-type form, both with cardiac involvement leading to heart failure and reducing life expectancy. In recent years, multiple treatment options targeting the cause of the disease, known as disease-modifying therapies, have emerged, and the use of traditional heart failure treatments has become necessary. This review addresses traditional and disease-modifying therapies for this disease, addressing their mechanisms of action, efficacy, safety, and real-world implementation.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24875/acm.25000099",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:43130170",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18294/sc.2026.6101",
+            "title": "[Glyphosate residues in foods distributed through social assistance programs for vulnerable populations in Peru and Uruguay].",
+            "publicationDate": "2026-07-07",
+            "workType": null,
+            "authors": [
+              "Ramírez Hita S",
+              "Martínez Debat C"
+            ],
+            "source": "Salud colectiva",
+            "abstract": "In a context of growing concern about food safety and the absence of specific mechanisms for monitoring pesticide residues in food assistance programs, this article analyzes the presence of glyphosate in foods distributed through the Qali Warma program in the Amazonas region of Peru and the Emergency Food Basket program in Maldonado, Uruguay. It also examines the institutional mechanisms for sanitary control and their implications for the food security of vulnerable populations. The study was designed as an exploratory investigation aimed at detecting and quantifying glyphosate residues in foods distributed through social food assistance programs in both countries, complemented by a documentary analysis of food policies and food safety regulations. Sixteen samples collected between June 2023 and February 2024 in the localities of Condorcanqui (Peru) and Maldonado (Uruguay) were analyzed using the Enzyme-Linked Immunosorbent Assay (ELISA) method. The results revealed the presence of glyphosate in three of the four samples associated with the Qali Warma program and in eight of the twelve samples linked to the Uruguayan program. In some cases, concentrations exceeded the maximum resid",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18294/sc.2026.6101",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:42241293",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5281/zenodo.19099403",
+            "title": "[Clinical profile of patients with secondary immunodeficiency on immunoglobulin replacement therapy].",
+            "publicationDate": "2026-06-01",
+            "workType": null,
+            "authors": [
+              "Méndez-Gómez A",
+              "Gómez-Hernández N",
+              "Ortega-Cisneros M",
+              "Gutiérrez-Zepeda BM",
+              "Quintero-Rodríguez AJ",
+              "Duran-Marín LA",
+              "Rosaldo-Solís ML",
+              "Quintero-Ramos A"
+            ],
+            "source": "Revista medica del Instituto Mexicano del Seguro Social",
+            "abstract": "Background Secondary immunodeficiency (SID) is a disorder in which the immune system is compromised by external or acquired factors, reducing the quantity or function of immunoglobulins. This condition increases the need for specialist consultation, follow-up, and replacement therapy, which in turn raises healthcare costs. To date, few studies have clinically characterized patients with SID; therefore, understanding their profile will enable improved management and treatment. Objective To describe the clinical profile of patients with SID receiving human immunoglobulin replacement therapy (IgG-RT). Material and methods A retrospective observational study was conducted through the review of 40 medical records of patients with SID undergoing IgG-RT. Risk factors and the benefits of replacement therapy were analyzed. Results The mean age was 48 years, with a predominance of women (62.5%). The most frequent conditions were rheumatologic diseases (38%), followed by hematologic disorders (31%) and protein-losing diseases (27%). All patients had received corticosteroids in combination with another immunosuppressant, and 77.5% had also been treated with rituximab. Infections were recorded ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.19099403",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:40977810",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1515/almed-2025-0093",
+            "title": "ADN tumoral circulante en pacientes con cáncer: perspectivas desde el laboratorio clínico.",
+            "publicationDate": "2025-08-19",
+            "workType": null,
+            "authors": [
+              "Illana FJ",
+              "Fernández-Galán E",
+              "Muñoz-Bravo JL",
+              "Amado LV",
+              "García Martín C",
+              "González-Fernández C",
+              "Miró-Cañís S",
+              "Trapé J"
+            ],
+            "source": "Advances in laboratory medicine",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.1515/almed-2025-0093",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:42183072",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.25100/cm.v56i4.7142",
+            "title": "Review on transdermal patches: optimization in drug administration.",
+            "publicationDate": "2025-10-01",
+            "workType": null,
+            "authors": [
+              "Sarmiento Giraldo JJ",
+              "Gonzalez Ospina J",
+              "Moncada F",
+              "Calad AM"
+            ],
+            "source": "Colombia medica (Cali, Colombia)",
+            "abstract": "Aim To synthesize technical, clinical, and regulatory knowledge on transdermal patches and identify persistent gaps that impact their safe and effective use. Methods Data sources and selection criteria were defined as follows. Sources consulted included PubMed, Scopus, ScienceDirect, and Google Scholar; regulatory agency websites (FDA, EMA, ANVISA, INVIMA); and official pharmacopeial and methodological documents (USP-NF, European Pharmacopoeia, OECD). English, Spanish, and Portuguese sources were considered, with no predefined time limits. The last search update was performed on September 9, 2025. Regarding study selection, the narrative approach includes published reviews, relevant primary studies, official regulatory guidance's/Q&A, and pharmacopeia standards related to design, release/permeation, bioavailability/bioequivalence, adhesion, and regulatory frameworks. Non-authoritative or commercial webpages and duplicates were excluded, with priority given to official and peer-reviewed sources. This review was appraised against the SANRA criteria, covering justification of the article's importance, statement of aims, description of the literature search, referencing, scientific rea",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.25100/cm.v56i4.7142",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "8aadc18b15564d0de876",
+    "slug": "analisis-de-la-eficacia-de-una-nueva-prueba-sanguinea-en-la-correccion-d",
+    "title": "Análisis de la eficacia de una nueva prueba sanguínea en la corrección de diagnósticos de Alzheimer",
+    "excerpt": "Un análisis de una prueba aprobada por la FDA revela su capacidad para identificar marcadores de la enfermedad de Alzheimer en casos de error clínico previo.",
+    "category": "ciencia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-31T21:18:30.633Z",
+    "tags": [
+      "ciencia",
+      "biotecnologia",
+      "futuro"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Capacidad de detección de marcadores biológicos",
+        "paragraphs": [
+          "El estudio reporta que una prueba de sangre, la cual cuenta con la aprobación de la FDA, tiene la capacidad de detectar con precisión un marcador característico de la enfermedad de Alzheimer. Según la información disponible, este método permite identificar indicadores biológicos específicos que son fundamentales para el diagnóstico de la patología, ofreciendo una alternativa técnica para la detección de la enfermedad mediante un procedimiento de análisis sanguíneo simple."
+        ]
+      },
+      {
+        "heading": "Eficacia en la corrección de errores diagnósticos",
+        "paragraphs": [
+          "Un aspecto central del informe es la capacidad de la prueba para rectificar diagnósticos previos. Se indica que el test logró señalar el diagnóstico correcto en aproximadamente tres de cada cuatro casos en los que los médicos habían cometido un error inicial. Este dato sugiere que la herramienta puede actuar como un mecanismo de verificación frente a las evaluaciones clínicas previas, proporcionando una base de datos más precisa sobre el estado del paciente."
+        ]
+      },
+      {
+        "heading": "Implicaciones para la intervención terapéutica",
+        "paragraphs": [
+          "La implementación de esta prueba podría facilitar que los pacientes obtengan respuestas diagnósticas en un periodo de tiempo más breve. El documento plantea la hipótesis de que una detección más temprana podría abrir la posibilidad de acceder a tratamientos en etapas donde estos resultan más efectivos. No obstante, la efectividad real de este impacto terapéutico depende de la rapidez con la que se integre la prueba en los protocolos clínicos de atención al paciente."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "La prueba sanguínea aprobada por la FDA demuestra una capacidad notable para detectar marcadores de Alzheimer y corregir el 75% de los errores diagnósticos iniciales. Si bien esto sugiere un potencial para mejorar la precocidad de la intervención médica, la utilidad clínica definitiva dependerá de la aplicación de tratamientos oportunos tras el diagnóstico."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

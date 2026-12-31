@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "56754c85d34fe5ae64a6",
+  "createdAt": "2026-12-31T21:18:06.291Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.47207",
+    "publishedAt": "2026-12-31T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio evalúa la capacidad de los modelos de lenguaje de gran tamaño (LLM) para traducir el conocimiento clínico en recomendaciones de gestión para la leucemia mieloide aguda (LMA). Se introdujeron AMLbench, un benchmark de 165 preguntas, y Guideline2Action, una herramienta de guías ejecutables que separa hallazgos clínicos, reglas de decisión y acciones. Los resultados muestran que la generación aumentada con Guideline2Action alcanzó una cobertura de afirmaciones del 70.6%, superando a la generación sin aumentar (50.2%) y a RAG (60.6%). Sin embargo, las afirmaciones de gestión mostraron la cobertura más baja, especialmente en casos complejos (38.9%).",
+    "research_questions": [
+      "¿Cómo mejora el uso de grafos de guías ejecutables la fidelidad de la transición del conocimiento a la acción en LLMs aplicados a la LMA?",
+      "¿Cuál es la diferencia en la cobertura de afirmaciones entre la generación aumentada con Guideline2Action, RAG y la generación estándar?",
+      "¿Cómo varía la precisión de las recomendaciones de gestión entre casos clínicos rutinarios y complejos?"
+    ],
+    "claims_to_verify": [
+      "Guideline2Action-augmented generation logra un 70.6% de cobertura de afirmaciones.",
+      "La cobertura de afirmaciones de gestión en casos complejos es significativamente menor (38.9%) que en casos rutinarios (64.2%).",
+      "La verificación aumentada con Guideline2Action alcanza un 67.7% frente al 50.5% de la autoverificación.",
+      "RAG proporciona una cobertura de afirmaciones (60.6%) inferior a Guideline2Action (70.6%)."
+    ],
+    "limitations": [
+      "La cobertura de las afirmaciones de gestión es notablemente baja en casos complejos.",
+      "El estudio se centra específicamente en la leucemia mieloide aguda (LMA).",
+      "La evidencia sobre la comparación con expertos se presenta de forma incompleta en el extracto (se corta en '89.8% of reference')."
+    ],
+    "suggested_angle": "Evaluación de la eficacia de los grafos de guías ejecutables frente a RAG para mejorar la precisión clínica de los LLM en oncología hematológica.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-31T14:09:50.134Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "Guideline2Action-augmented generation logra un 70.6% de cobertura de afirmaciones.",
+        "searchedAt": "2026-12-31T14:09:43.054Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.24875/gmm.17003340",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24875/gmm.17003340",
+            "title": "Validación de un cuestionario para medir la habilidad de la población general para evaluar afirmaciones acerca de tratamientos médicos",
+            "publicationDate": "2018-07-13",
+            "workType": "journal-article",
+            "authors": [
+              "Giordano Pérez-Gaxiola",
+              "Astrid Austvoll-Dahlgren"
+            ],
+            "source": "Gaceta Médica de México",
+            "abstract": "",
+            "citedByCount": 6,
+            "url": "https://doi.org/10.24875/gmm.17003340",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.48021/978-65-270-4967-8",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.48021/978-65-270-4967-8",
+            "title": "Algunas teorías, principios y afirmaciones ecológicas: Un aporte para el entendimiento de la ecología a nivel universitario",
+            "publicationDate": "2025",
+            "workType": "edited-book",
+            "authors": [
+              "J. V. M. ARÉVALO"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.48021/978-65-270-4967-8",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31899/pgy18.1003",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31899/pgy18.1003",
+            "title": "Cómo realizar un ejercicio de cobertura: una herramienta de evaluación rápida para programas y servicios",
+            "publicationDate": "2006",
+            "workType": "report",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31899/pgy18.1003",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.37002/biodiversidadebrasileira.v9i1.1308",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.37002/biodiversidadebrasileira.v9i1.1308",
+            "title": "Propuesta de un Índice de riesgo local de incendios superficiales de cobertura vegetal. Caso: cuenca media del río Cali, Colombia.",
+            "publicationDate": "2019-05-15",
+            "workType": "journal-article",
+            "authors": [
+              "Alvaro Del Campo Parra Lara"
+            ],
+            "source": "Biodiversidade Brasileira",
+            "abstract": "Â El trabajo se desarrolló en la cuenca media del río Cali, Colombia. Dada la alta dinámica de incendios de cobertura vegetal en la zona, se plantea como urgente contar con herramientas más efectivas para gestionar su riesgo. Objetivo: Proponer y validar un índice de pronóstico de incendios tomando como referente los combustibles finos superficiales por ser los desencadenantes del fuego. Metodología: El índice desarrollado tiene como factores estructurantes la vulnerabilidad, la dinámica espacio-temporal de los incendios y la peligrosidad de los combustibles. Para la dinámica espacio-temporal se analizó la variabilidad y tendencias diarias, semanales, mensuales, anuales y multianuales de 407 incendios en la serie 1999-2009. La vulnerabilidad social se estableció mediante regresiones entre 22 variables socioeconómicas y el promedio suavisado de incendios. Para la peligrosidad de los combustibles se determinó su carga/ha, la continuidad espacial (horizontal y vertical), la temperatura de auto-ignición, la temperatura máxima alcanzada durante la combustión y la consumibilidad, estas últimas tres variables establecidas mediante técnicas de análisis termogravimétrico (TGA) y Calorimetrí",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.37002/biodiversidadebrasileira.v9i1.1308",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15178/va.2011.115.52-70",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15178/va.2011.115.52-70",
+            "title": "La contribución de los lectores a la tematización de la cobertura periodística 2.0 en un contexto electoral: los comicios europeos de 2009 en Aragón",
+            "publicationDate": "2011-06-15",
+            "workType": "journal-article",
+            "authors": [
+              "Cristina Zurutuza Muñoz",
+              "Ricardo Zugasti Azagra"
+            ],
+            "source": "Vivat Academia. Revista de Comunicación",
+            "abstract": "Las contiendas electorales se batallan cada vez más a través de Internet. En este escenario, los ciudadanos disfrutan de unas posibilidades de participación e interacción que nunca antes habían tenido, con lo que resulta sugerente adentrarse en el estudio de la presencia y actividad de éstos en la cobertura 2.0 de los medios online. Este artículo estudia el contenido de los comentarios de los lectores a los artículos publicados en la prensa digital, concretamente los vertidos sobre aquellos publicados por la edición digital de El Periódico de Aragón durante los quince días de campaña previos a los comicios europeos de 2009. Mediante un análisis de contenido cuantitativo, la investigación se centra especialmente en el rol de los internautas como co-creadores de la temática en la cobertura informativa de este medio.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15178/va.2011.115.52-70",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La cobertura de afirmaciones de gestión en casos complejos es significativamente menor (38.9%) que en casos rutinarios (64.2%).",
+        "searchedAt": "2026-12-31T14:09:44.836Z",
+        "resultCount": 6,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 1
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2983090003",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2983090003",
+            "doi": null,
+            "title": "Diagnóstico general y propuestas técnicas de mejoras respecto a la geometría horizontal, el drenaje transversal, el señalamiento vial y posibles ampliaciones para la ruta 10 (Paraíso-Naranjo)",
+            "publicationDate": "2017-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Donald David Padilla-Rodríguez"
+            ],
+            "source": "TEC repository (Technological Institute of Costa Rica)",
+            "abstract": "Proyecto de Graduación (Licenciatura en Ingeniería en Construcción) Instituto Tecnológico de Costa Rica, Escuela de Ingeniería en Construcción, 2017.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2983090003",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "crossref:10.18235/0014446",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18235/0014446",
+            "title": "Gestión de conflicto de intereses en América Latina",
+            "publicationDate": "2026-08-13",
+            "workType": "monograph",
+            "authors": [
+              "Nicolás Dassen",
+              "Marcela Duque",
+              "Fernando Felipe Basch"
+            ],
+            "source": null,
+            "abstract": "Este documento examina cómo los órganos de integridad pública en América Latina pueden interpretar y aplicar las normas sobre conflictos de interés en contextos en los que los marcos normativos siguen siendo fragmentados, ambiguos u obsoletos. Aunque los países de la región han adoptado regímenes legales inspirados en estándares internacionales anticorrupción, la resolución práctica de casos de conflictos de interés continúa enfrentando desafíos significativos: definiciones legales heterogéneas, conceptos jurídicos indeterminados, jurisprudencia administrativa limitada e intereses privados cada vez más complejos entre los funcionarios públicos, incluyendo activos financieros, participaciones corporativas, vínculos sectoriales y riesgos asociados a las puertas giratorias. El documento sostiene que, en ausencia de una reforma legal integral, los criterios interpretativos pueden desempeñar un papel central para fortalecer la consistencia, previsibilidad y legitimidad de la toma de decisiones administrativas. A partir de casos seleccionados, principalmente de Argentina y Colombia, así como de referencias comparadas de Chile, Paraguay, Perú, Corea y la guía de la OCDE, el documento iden",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18235/0014446",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.32818/reccmi.a4n1a1",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.32818/reccmi.a4n1a1",
+            "title": "Enfermos egregios. Casos clínicos en que la historia es maestra",
+            "publicationDate": "2019-04",
+            "workType": "journal-article",
+            "authors": [
+              "Julio Montes-Santiago"
+            ],
+            "source": "Revista Española de Casos Clínicos en Medicina Interna",
+            "abstract": "Como se ha reiterado en este foro recientemente1, 2, la finalidad de los casos clínicos incluye la descripción de hallazgos infrecuentes o desconocidos de una enfermedad, presentaciones raras de entidades desconocidas, novedosas aproximaciones a procesos frecuentes, generación de hipótesis o información sobre efectos farmacológicos adversos no descritos o inusuales. Todo ello enmarcado en la educación médica continuada que mejora el entrenamiento de los profesionales de la salud, singularmente aquéllos en formación, para que proporcionen cuidados de calidad.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.32818/reccmi.a4n1a1",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64890/1.12",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64890/1.12",
+            "title": "La resignificación del patrimonio cultural en casos de desastre: el caso de Nurio, Michoacán",
+            "publicationDate": "2025-10-13",
+            "workType": "book-chapter",
+            "authors": [
+              "PATRICIA TERÁN ESCOBAR"
+            ],
+            "source": "Gestión del patrimonio(s) cultural(es) en la transformación social",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64890/1.12",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.59590/upsjb/fd.derecho/tesis/5300",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.59590/upsjb/fd.derecho/tesis/5300",
+            "title": "Análisis de la práctica de suspensión judicial en casos complejos, a priori del principio de continuidad",
+            "publicationDate": "2025-11-19",
+            "workType": "dissertation",
+            "authors": [
+              "Alexandra Ximena Enciso Dominguez"
+            ],
+            "source": null,
+            "abstract": "La presente investigación abordó el uso excesivo de la suspensión judicial en casos complejos, analizando el principio de continuidad. A partir de tal problema se logró como objetivo general describir como la práctica de suspensión judicial en casos complejos influye en el principio de continuidad; específicamente a través de la aplicación de las entrevistas y la revisión de casaciones se identificó el desarrollo de las diferentes perspectivas respecto a las prácticas de la suspensión judicial. Aquello diferenció a la investigación bajo un enfoque cualitativo, porque aborda un problema jurídico. De los hallazgos se rescató que existe una falta de flexibilidad en las causales de suspensión judicial reguladas en el Código Procesal Penal. Se concluyó que es necesario la regulación de la práctica de suspensión judicial en casos complejos para garantizar el principio de continuidad en las audiencias de juzgamiento.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.59590/upsjb/fd.derecho/tesis/5300",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.36015/cambios.v15.n2.2016.258",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36015/cambios.v15.n2.2016.258",
+            "title": "Cobertura de material de osteosíntesis interno expuesto en fracturas de pierna. Serie de casos",
+            "publicationDate": "2019-08-13",
+            "workType": null,
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.36015/cambios.v15.n2.2016.258",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La verificación aumentada con Guideline2Action alcanza un 67.7% frente al 50.5% de la autoverificación.",
+        "searchedAt": "2026-12-31T14:09:47.653Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.2307/jj.12865282.4",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.12865282.4",
+            "title": "Cuba:",
+            "publicationDate": "2021-01-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Las estrategias de la aurora",
+            "abstract": "",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.2307/jj.12865282.4",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.37774/9789275329283",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.37774/9789275329283",
+            "title": "Lista de verificación para la planificación de la preparación frente a pandemias causadas por agentes patógenos respiratorios",
+            "publicationDate": "2024",
+            "workType": "edited-book",
+            "authors": [],
+            "source": null,
+            "abstract": "Esta lista de verificación es una herramienta operativa diseñada para ayudar a las autoridades nacionales a elaborar o revisar los planes nacionales de preparación ante pandemias causadas por patógenos respiratorios, incluidos la gripe y los coronavirus. Presenta acciones prioritarias que los países pueden implementar de inmediato para mejorar su preparación ante una pandemia. La herramienta está alineada con la iniciativa de Preparación y Resiliencia frente a Amenazas Emergentes (PRET) y su enfoque innovador para mejorar la preparación ante emergencias de salud pública. El Módulo 1 de PRET, centrado en patógenos respiratorios, ofrece una herramienta esencial para que los países desarrollen o actualicen sus planes nacionales, reconociendo que los sistemas y capacidades establecidos para un patógeno pueden aplicarse a otros con modos de transmisión similares. Este enfoque multisectorial e integrado, promovido por la iniciativa PRET, incorpora las lecciones aprendidas de la pandemia de COVID-19 y otras emergencias recientes. Además, la lista destaca la importancia de la equidad y la inclusión, garantizando que los enfoques de preparación abarcan a toda la sociedad y estén alineados c",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.37774/9789275329283",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.55738/alaic.v15i29.506",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.55738/alaic.v15i29.506",
+            "title": "“YA NO ALCANZA CON LAS MATRICES LIGADAS AL PENSAMIENTO OCCIDENTAL”",
+            "publicationDate": "2019-04-10",
+            "workType": "journal-article",
+            "authors": [
+              "Daniel Badenes Badenes"
+            ],
+            "source": "Revista Latinoamericana de Ciencias de la Comunicación",
+            "abstract": "Fernando Reyes MattaFue uno de los fundadores del Instituto Latinoamericano de Estudios Transnacionales (ILET), que en los años ´70 aportó al análisis crítico de los procesos de comunicación transnacionales y organizó algunas de las primeras sistematizaciones sobre la comunicación alternativa. Se desempeñó como profesor invitado de numerosas universidades y asesor de organismos internacionales. Fue, además, una de las 12 personas que -además de las asociaciones nacionales que conﬂ uían- participaron de la reunión fundacional de ALAIC realizada en Caracas en 1978 -el único chileno en aquella reunión.Pionero en la preocupación por los ﬂ ujos informativos internacionales -que plasmó en trabajos como La información en el nuevo orden internacional (1977), aportó información y reﬂ exiones a la Comisión MacBride de la UNESCO, de la que fue consultor. Tras el ﬁ nal de la dictadura chilena, desde 1992 cumplió funciones vinculadas a la política exterior de su país. En 2000 se convirtió en el principal asesor del presidente Ricardo Lagos y luego se desempeñó como Embajador en la República Popular China. Actualmente, a los 80 años, dirige del Centro de Estudios Latinoamericanos sobre China de ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.55738/alaic.v15i29.506",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv36k5bvk.46",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv36k5bvk.46",
+            "title": "LA MOTIVACIÓN DEL ALUMNADO CON TRASTORNO DEL ESPECTRO AUTISTA FRENTE AL USO DE LA REALIDAD AUMENTADA A TRAVÉS DE UNA TABLETA",
+            "publicationDate": "2022-12-30",
+            "workType": "book-chapter",
+            "authors": [
+              "ALBA GILABERT CERDÁ",
+              "GONZALO LORENZO LLEDÓ",
+              "ALEJANDRO LORENZO LLEDÓ",
+              "ELENA PÉREZ VÁZQUEZ"
+            ],
+            "source": "Innovación Docente e Investigación en Educación: Experiencias de cambio en la Metodología Docente.",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv36k5bvk.46",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.29393/tmudec-153ry1dp153",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.29393/tmudec-153ry1dp153",
+            "title": "Desarrollo de un prototipo de plataforma de evaluación de moléculas con actividad potencial frente al cáncer de próstata resistente a la castración y resistente a la abiraterona.",
+            "publicationDate": "2024-12-02",
+            "workType": "dissertation",
+            "authors": [
+              "YERKO IGNACIO RIVAS MORALES"
+            ],
+            "source": null,
+            "abstract": "El cáncer es una de las principales causas de muerte en el mundo. En Chile, el cáncer de próstata (CaP) es la neoplasia maligna más prevalente y con mayor mortalidad en hombres, y el costo de tratamiento asociado a esta patología es elevado, lo que la convierte en un problema de salud pública. El tratamiento principal para el cáncer de próstata avanzado es la terapia hormonal o terapia de privación de andrógenos (ADT). Sin embargo, un porcentaje significativo de pacientes que recibe ADT desarrolla resistencia, evolucionando a cáncer de próstata resistente a la castración (CRPC). La alternativa terapéutica de última línea para el CRPC es la Abiraterona, un inhibidor selectivo de la enzima esteroidogénica CYP17A1, pero un tercio de los pacientes tratados con este fármaco también desarrollan resistencia, reduciendo su eficacia y limitando la sobrevida. Por lo tanto, es esencial encontrar nuevas estrategias y moléculas para tratar el CRPC resistente a Abiraterona. La evidencia científica actual indica que no existen herramientas celulares y moleculares comerciales o metodologías estandarizadas para evaluar compuestos con potencial terapéutico contra el CRPC resistente a la Abiraterona.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.29393/tmudec-153ry1dp153",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "56754c85d34fe5ae64a6",
+    "slug": "evaluacion-de-grafos-de-guias-ejecutables-en-la-toma-de-decisiones-de-ll",
+    "title": "Evaluación de grafos de guías ejecutables en la toma de decisiones de LLM para la leucemia mieloide aguda",
+    "excerpt": "Un estudio analiza cómo la herramienta Guideline2Action mejora la fidelidad en la traducción de conocimiento clínico a recomendaciones de gestión en modelos de lenguaje de gran tamaño.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2026-12-31T21:18:30.632Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Metodología y herramientas de evaluación",
+        "paragraphs": [
+          "El estudio propone un marco de evaluación para medir cómo los LLM transforman el conocimiento clínico en evaluaciones específicas de casos y recomendaciones de gestión. Para ello, se desarrollaron AMLbench, un benchmark compuesto por 165 preguntas basadas en guías clínicas, y Guideline2Action, una herramienta de guías ejecutables que desglosa hallazgos clínicos, reglas de decisión y acciones. Se analizaron siete modelos de lenguaje bajo cinco flujos de trabajo distintos, incluyendo la generación aumentada por recuperación (RAG) y dos condiciones potenciadas por Guideline2Action."
+        ]
+      },
+      {
+        "heading": "Análisis de cobertura y rendimiento de modelos",
+        "paragraphs": [
+          "Los resultados obtenidos en 106 casos de razonamiento indican que la generación aumentada con Guideline2Action alcanzó una cobertura de afirmaciones del 70.6%, superando tanto a la generación sin aumentos (50.2%) como al método RAG (60.6%). En términos de verificación, la técnica Guideline2Action-augmented logró un 67.7% frente al 50.5% de la autoverificación. El estudio empleó una puntuación por niveles de afirmación para diferenciar entre conocimiento, evaluación clínica, gestión y seguridad, permitiendo un análisis por etapas de las respuestas generadas."
+        ]
+      },
+      {
+        "heading": "Limitaciones en la gestión de casos complejos",
+        "paragraphs": [
+          "A pesar de las mejoras observadas, el estudio identifica una debilidad significativa en las afirmaciones relacionadas con la gestión clínica. Estas presentaron la cobertura más baja en comparación con otras categorías, registrando un 64.2% en casos rutinarios. La disparidad se acentúa notablemente en escenarios de mayor dificultad, donde la cobertura de las afirmaciones de gestión descendió hasta un 38.9%. Este hallazgo sugiere que la traducción de reglas clínicas a acciones de gestión sigue siendo un desafío crítico para la fidelidad de los modelos actuales."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El uso de grafos de guías ejecutables mediante Guideline2Action incrementa la cobertura de afirmaciones en los LLM frente a métodos estándar. No obstante, la eficacia disminuye drásticamente en la gestión de casos complejos, lo que establece un límite importante en la capacidad de estos modelos para ejecutar recomendaciones clínicas precisas en entornos de alta complejidad."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+        "url": "https://arxiv.org/abs/2612.47207"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
