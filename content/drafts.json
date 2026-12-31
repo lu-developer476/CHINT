@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T14:10:39.378Z",
+  "updatedAt": "2026-12-31T21:18:25.524Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -14356,6 +14356,206 @@
       ],
       "proposalPath": "editorial/proposals/7740538aa82959d0082e.json",
       "proposalCommittedAt": "2026-12-31T14:10:39.378Z"
+    },
+    {
+      "id": "392504f25bd0bfb5a131",
+      "candidateTitle": "Inferring a novel insecticide resistance metric and exposure variability in mosquito bioassays across Africa",
+      "generatedAt": "2026-12-31T21:17:57.077Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Modelado de la heterogeneidad en la resistencia a insecticidas en poblaciones de mosquitos africanos",
+        "dek": "Un nuevo enfoque predictivo busca integrar bioensayos de dosis de intensidad para mejorar la evaluación de la eficacia de los mosquiteros tratados con piretroides.",
+        "summary": "El estudio analiza la creciente resistencia de los mosquitos a los piretroides en África, proponiendo un modelo matemático que incorpora la variabilidad genética y la heterogeneidad de la resistencia mediante el uso de bioensayos de dosis de intensidad.",
+        "category": "tecnologia",
+        "sections": [
+          {
+            "heading": "Contexto de la resistencia a los piretroides",
+            "paragraph": "La malaria continúa representando un desafío de salud pública con aproximadamente 500,000 muertes anuales. Los mosquiteros tratados con insecticida (ITNs) son la intervención más eficaz, pero la resistencia de los mosquitos a los piretroides en África ha aumentado drásticamente. Este fenómeno dificulta la evaluación precisa del impacto de estas herramientas en la salud pública, ya que los modelos previos se centraban principalmente en la relación entre la susceptibilidad medida en bioensayos de dosis discriminatoria y la efectividad observada en ensayos de chozas experimentales.",
+            "source_ids": [
+              "primary:392504f25bd0bfb5a131"
+            ]
+          },
+          {
+            "heading": "Propuesta de un nuevo enfoque predictivo",
+            "paragraph": "Para abordar las limitaciones de los modelos anteriores, los investigadores introducen un enfoque predictivo diseñado para considerar la heterogeneidad de la resistencia en poblaciones silvestres. Este modelo integra datos provenientes de bioensayos de susceptibilidad de dosis de intensidad, una metodología recientemente recomendada. El objetivo es capturar la variabilidad, como la genética, que influye en cómo responden las poblaciones de mosquitos, permitiendo una estimación más compleja de la resistencia que los métodos de dosis discriminatoria tradicionales.",
+            "source_ids": [
+              "primary:392504f25bd0bfb5a131"
+            ]
+          },
+          {
+            "heading": "Metodología y aplicación del modelo",
+            "paragraph": "El modelo matemático se ajustó utilizando un conjunto de datos exhaustivo que combina bioensayos de dosis discriminatoria de diversas regiones de África con bioensayos de dosis de intensidad específicos de Burkina Faso. Además, se integraron datos de ensayos de chozas experimentales realizados de forma concurrente. A través de este análisis, el trabajo busca estimar la variación de la heterogeneidad de la resistencia tanto por ubicación geográfica como por tipo de insecticida, intentando modelar la complejidad de las poblaciones reales.",
+            "source_ids": [
+              "primary:392504f25bd0bfb5a131"
+            ]
+          }
+        ],
+        "conclusion": "El trabajo propone un modelo matemático que intenta mitigar la incertidumbre causada por la heterogeneidad genética en la resistencia a insecticidas. Aunque el enfoque integra datos de dosis de intensidad y ensayos experimentales para mejorar la precisión, su capacidad para reflejar la realidad de todas las poblaciones africanas depende de la representatividad de los datos de Burkina Faso y los bioensayos regionales utilizados."
+      },
+      "references": [
+        {
+          "recordId": "primary:392504f25bd0bfb5a131",
+          "provider": "Fuente primaria",
+          "title": "Inferring a novel insecticide resistance metric and exposure variability in mosquito bioassays across Africa",
+          "abstract": "by Adrian Denz, Mara D. Kont, Antoine Sanou, Thomas S. Churcher, Ben Lambert Malaria claims approximately 500,000 lives each year, and insecticide-treated nets (ITNs), which kill mosquitoes that transmit the disease, remain the most effective intervention. However, resistance to pyrethroids, the primary insecticide class used in ITNs, has risen dramatically in Africa, making it difficult to assess the current public health impact of pyrethroid-ITNs. Past work has modelled the relation between pyrethroid susceptibility measured in discriminating-dose susceptibility bioassays and ITN effectiveness in experimental hut trials. Here, we introduce a new predictive approach that accounts for heterogeneity in insecticide resistance within wild mosquito populations, for example, due to genetic variability, by incorporating data from newly recommended intensity-dose susceptibility bioassays. We fit our mathematical model to a comprehensive data set that combines discriminating dose bioassays from all over Africa, intensity dose bioassays from Burkina Faso, and concurrent experimental hut trials. Our analysis estimates location- and insecticide-specific variation in resistance heterogeneity i",
+          "publicationDate": "2026-12-31T14:00:00.000Z",
+          "source": "PLOS Computational Biology",
+          "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015048",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "56754c85d34fe5ae64a6",
+      "candidateTitle": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+      "generatedAt": "2026-12-31T21:18:06.291Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Evaluación de grafos de guías ejecutables en la toma de decisiones de LLM para la leucemia mieloide aguda",
+        "dek": "Un estudio analiza cómo la herramienta Guideline2Action mejora la fidelidad en la traducción de conocimiento clínico a recomendaciones de gestión en modelos de lenguaje de gran tamaño.",
+        "summary": "La investigación explora la capacidad de los modelos de lenguaje (LLM) para aplicar conocimientos clínicos en casos de leucemia mieloide aguda (LMA). Mediante el uso de AMLbench y la herramienta Guideline2Action, se evalúa si la estructuración de guías en grafos ejecutables optimiza la precisión de las recomendaciones médicas en comparación con métodos tradicionales como RAG.",
+        "category": "inteligencia-artificial",
+        "sections": [
+          {
+            "heading": "Metodología y herramientas de evaluación",
+            "paragraph": "El estudio propone un marco de evaluación para medir cómo los LLM transforman el conocimiento clínico en evaluaciones específicas de casos y recomendaciones de gestión. Para ello, se desarrollaron AMLbench, un benchmark compuesto por 165 preguntas basadas en guías clínicas, y Guideline2Action, una herramienta de guías ejecutables que desglosa hallazgos clínicos, reglas de decisión y acciones. Se analizaron siete modelos de lenguaje bajo cinco flujos de trabajo distintos, incluyendo la generación aumentada por recuperación (RAG) y dos condiciones potenciadas por Guideline2Action.",
+            "source_ids": [
+              "primary:56754c85d34fe5ae64a6"
+            ]
+          },
+          {
+            "heading": "Análisis de cobertura y rendimiento de modelos",
+            "paragraph": "Los resultados obtenidos en 106 casos de razonamiento indican que la generación aumentada con Guideline2Action alcanzó una cobertura de afirmaciones del 70.6%, superando tanto a la generación sin aumentos (50.2%) como al método RAG (60.6%). En términos de verificación, la técnica Guideline2Action-augmented logró un 67.7% frente al 50.5% de la autoverificación. El estudio empleó una puntuación por niveles de afirmación para diferenciar entre conocimiento, evaluación clínica, gestión y seguridad, permitiendo un análisis por etapas de las respuestas generadas.",
+            "source_ids": [
+              "primary:56754c85d34fe5ae64a6"
+            ]
+          },
+          {
+            "heading": "Limitaciones en la gestión de casos complejos",
+            "paragraph": "A pesar de las mejoras observadas, el estudio identifica una debilidad significativa en las afirmaciones relacionadas con la gestión clínica. Estas presentaron la cobertura más baja en comparación con otras categorías, registrando un 64.2% en casos rutinarios. La disparidad se acentúa notablemente en escenarios de mayor dificultad, donde la cobertura de las afirmaciones de gestión descendió hasta un 38.9%. Este hallazgo sugiere que la traducción de reglas clínicas a acciones de gestión sigue siendo un desafío crítico para la fidelidad de los modelos actuales.",
+            "source_ids": [
+              "primary:56754c85d34fe5ae64a6"
+            ]
+          }
+        ],
+        "conclusion": "El uso de grafos de guías ejecutables mediante Guideline2Action incrementa la cobertura de afirmaciones en los LLM frente a métodos estándar. No obstante, la eficacia disminuye drásticamente en la gestión de casos complejos, lo que establece un límite importante en la capacidad de estos modelos para ejecutar recomendaciones clínicas precisas en entornos de alta complejidad."
+      },
+      "references": [
+        {
+          "recordId": "primary:56754c85d34fe5ae64a6",
+          "provider": "Fuente primaria",
+          "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+          "abstract": "arXiv:2612.47207v1 Announce Type: new Abstract: Objective: To evaluate how large language models translate clinical knowledge into case-specific assessments and management recommendations, and whether executable guideline support improves this knowledge-to-action fidelity. Methods: We developed AMLbench, a 165-question guideline-grounded benchmark, and Guideline2Action, an executable guideline tool separating clinical findings, decision rules and actions. Seven large language models were studied under five workflows, including retrieval-augmented generation (RAG) and two Guideline2Action-augmented conditions. Claim-level scoring separated knowledge, clinical assessment, management and safety; stage-wise analyses compared model-derived and expert-annotated inputs, graph outputs and final responses. Results: Across 106 reasoning cases, Guideline2Action-augmented generation achieved 70.6% claim coverage versus 50.2% for unaugmented generation and 60.6% for RAG. Guideline2Action-augmented verification reached 67.7% versus 50.5% with self-verification. Management claims had the lowest coverage (routine cases: 64.2%; complex cases: 38.9%). With expert-annotated inputs, 89.8% of reference",
+          "publicationDate": "2026-12-31T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.47207",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "8aadc18b15564d0de876",
+      "candidateTitle": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
+      "generatedAt": "2026-12-31T21:18:13.119Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la eficacia de una nueva prueba sanguínea en la corrección de diagnósticos de Alzheimer",
+        "dek": "Un análisis de una prueba aprobada por la FDA revela su capacidad para identificar marcadores de la enfermedad de Alzheimer en casos de error clínico previo.",
+        "summary": "Este borrador editorial examina los resultados de una prueba de sangre autorizada por la FDA que detecta un marcador distintivo del Alzheimer, logrando corregir aproximadamente el 75% de los diagnósticos erróneos iniciales realizados por médicos.",
+        "category": "ciencia",
+        "sections": [
+          {
+            "heading": "Capacidad de detección de marcadores biológicos",
+            "paragraph": "El estudio reporta que una prueba de sangre, la cual cuenta con la aprobación de la FDA, tiene la capacidad de detectar con precisión un marcador característico de la enfermedad de Alzheimer. Según la información disponible, este método permite identificar indicadores biológicos específicos que son fundamentales para el diagnóstico de la patología, ofreciendo una alternativa técnica para la detección de la enfermedad mediante un procedimiento de análisis sanguíneo simple.",
+            "source_ids": [
+              "primary:8aadc18b15564d0de876"
+            ]
+          },
+          {
+            "heading": "Eficacia en la corrección de errores diagnósticos",
+            "paragraph": "Un aspecto central del informe es la capacidad de la prueba para rectificar diagnósticos previos. Se indica que el test logró señalar el diagnóstico correcto en aproximadamente tres de cada cuatro casos en los que los médicos habían cometido un error inicial. Este dato sugiere que la herramienta puede actuar como un mecanismo de verificación frente a las evaluaciones clínicas previas, proporcionando una base de datos más precisa sobre el estado del paciente.",
+            "source_ids": [
+              "primary:8aadc18b15564d0de876"
+            ]
+          },
+          {
+            "heading": "Implicaciones para la intervención terapéutica",
+            "paragraph": "La implementación de esta prueba podría facilitar que los pacientes obtengan respuestas diagnósticas en un periodo de tiempo más breve. El documento plantea la hipótesis de que una detección más temprana podría abrir la posibilidad de acceder a tratamientos en etapas donde estos resultan más efectivos. No obstante, la efectividad real de este impacto terapéutico depende de la rapidez con la que se integre la prueba en los protocolos clínicos de atención al paciente.",
+            "source_ids": [
+              "primary:8aadc18b15564d0de876"
+            ]
+          }
+        ],
+        "conclusion": "La prueba sanguínea aprobada por la FDA demuestra una capacidad notable para detectar marcadores de Alzheimer y corregir el 75% de los errores diagnósticos iniciales. Si bien esto sugiere un potencial para mejorar la precocidad de la intervención médica, la utilidad clínica definitiva dependerá de la aplicación de tratamientos oportunos tras el diagnóstico."
+      },
+      "references": [
+        {
+          "recordId": "primary:8aadc18b15564d0de876",
+          "provider": "Fuente primaria",
+          "title": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
+          "abstract": "A simple blood test accurately detected a hallmark of Alzheimer’s disease and pointed to the correct diagnosis in roughly three out of four cases that doctors initially got wrong. The FDA-cleared test could help patients get answers sooner, potentially opening the door to treatments when they are most effective.",
+          "publicationDate": "2026-12-30T12:56:44.000Z",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "ceb046aba4128a52aaac",
+      "candidateTitle": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+      "generatedAt": "2026-12-31T21:18:25.524Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la diversidad y posible declive de los crocodilianos en Australasia",
+        "dek": "Un estudio sobre la evolución y la posible influencia humana en la extinción de linajes antiguos de cocodrilos en la región australasiana.",
+        "summary": "El documento analiza la existencia de una familia de crocodilianos que dominó Australasia durante 50 millones de años, caracterizada por una notable diversidad morfológica, y plantea la hipótesis de la intervención humana en su desaparición.",
+        "category": "humanidad",
+        "sections": [
+          {
+            "heading": "Diversidad morfológica del linaje crocodiliano",
+            "paragraph": "La evidencia presentada describe una familia de crocodilianos que ejerció un dominio prolongado de 50 millones de años en la región de Australasia. Este grupo se distinguía por una heterogeneidad biológica significativa, que abarcaba desde depredadores acuáticos de gran tamaño hasta especies enanas adaptadas a entornos insulares. Asimismo, el registro destaca la existencia de cazadores terrestres capaces de acechar presas fuera del agua, lo que sugiere una especialización ecológica muy amplia dentro de este linaje antiguo.",
+            "source_ids": [
+              "primary:ceb046aba4128a52aaac"
+            ]
+          },
+          {
+            "heading": "Evidencia fósil y arqueológica",
+            "paragraph": "El análisis se fundamenta en el estudio de restos fósiles y hallazgos arqueológicos que permiten reconstruir la historia de estos reptiles. Estos registros proporcionan la base para comprender la presencia de estos animales en el ecosistema australasiano a lo largo de escalas temporales geológicas. No obstante, el enfoque del trabajo se centra en la reconstrucción de su pasado biológico y en la identificación de los factores que podrían haber alterado su trayectoria evolutiva y su supervivencia en los periodos finales de su existencia.",
+            "source_ids": [
+              "primary:ceb046aba4128a52aaac"
+            ]
+          },
+          {
+            "heading": "Hipótesis sobre la extinción y límites del estudio",
+            "paragraph": "El documento plantea la hipótesis de que la actividad humana pudo haber desempeñado un papel en la desaparición de algunos de los últimos supervivientes de este linaje. Es importante señalar que esta relación entre la presencia humana y la extinción de los crocodilianos se presenta como una posibilidad derivada de la evidencia disponible, y no como un hecho comprobado de forma definitiva. El estudio identifica esta conexión como un área de interés, pero requiere una distinción clara entre la observación de restos y la causalidad directa.",
+            "source_ids": [
+              "primary:ceb046aba4128a52aaac"
+            ]
+          }
+        ],
+        "conclusion": "El trabajo documenta la extraordinaria diversidad de los crocodilianos en Australasia, que incluyó formas acuáticas, terrestres y enanas. Si bien la evidencia fósil y arqueológica sugiere una posible correlación entre la llegada de los humanos y la extinción de ciertos ejemplares, esta permanece como una hipótesis que requiere mayor validación para establecer una causalidad concluyente."
+      },
+      "references": [
+        {
+          "recordId": "primary:ceb046aba4128a52aaac",
+          "provider": "Fuente primaria",
+          "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+          "abstract": "Australasia was once dominated by a bizarre family of crocodilians that included giant aquatic predators, dwarf island species, and formidable hunters that stalked prey on land. Fossil and archaeological evidence suggests humans may have played a role in wiping out some of the last survivors of this ancient lineage.",
+          "publicationDate": "2026-12-31T09:07:41.000Z",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
