@@ -8746,7 +8746,76 @@
         "editorialScore": 100,
         "approvalMethod": "manual_workflow_dispatch"
       }
+    },
+    {
+      "id": "ba0a228608fda3dd98ec",
+      "slug": "evaluacion-de-zizkadb-una-base-de-datos-nativa-para-el-cumplimiento-norm",
+      "title": "Evaluación de ZizkaDB: una base de datos nativa para el cumplimiento normativo de agentes de IA",
+      "excerpt": "Análisis del desempeño de ZizkaDB frente a las obligaciones de registro, integridad y borrado de datos exigidas por la Ley de IA de la UE, DORA y el RGPD.",
+      "category": "inteligencia-artificial",
+      "status": "published",
+      "editorialScore": 100,
+      "publishedAt": "2027-01-01T22:39:53.172Z",
+      "tags": [
+        "inteligencia-artificial",
+        "ciencia"
+      ],
+      "readingMinutes": 2,
+      "sections": [
+        {
+          "heading": "Marco de cumplimiento y verificación de integridad",
+          "paragraphs": [
+            "El estudio aborda la necesidad de que las organizaciones que operan agentes de IA mantengan registros automáticos y protegidos contra manipulaciones, conforme a la Ley de IA de la UE y DORA. Se evalúa ZizkaDB mediante once experimentos para medir su eficacia en la detección de cambios no autorizados. Los resultados indican que, de 17 clases de cambios realizados por un escritor, el servidor detectó 7, el verificador offline 9, y un auditor con acceso a exportaciones logró identificar 15. El documento también señala la existencia de dos tipos de ataques que ningún mecanismo de verificación actual puede detectar."
+          ]
+        },
+        {
+          "heading": "Gestión del borrado de datos y persistencia",
+          "paragraphs": [
+            "Un aspecto crítico analizado es el cumplimiento del Artículo 17 del RGPD relativo al borrado de datos personales. El experimento demuestra que una solicitud de borrado elimina la información de filas, índices, vectores, cachés, registros y exportaciones posteriores. No obstante, el estudio advierte que los bytes originales permanecen en los archivos de la base de datos hasta que se ejecuta un comando VACUUM FULL, así como en el registro de escritura anticipada (write-ahead log) y en copias de seguridad previas. El trabajo cuantifica esta persistencia para ofrecer una visión precisa de la eliminación de datos."
+          ]
+        },
+        {
+          "heading": "Control de agentes y latencia de supervisión",
+          "paragraphs": [
+            "La investigación también examina la capacidad de mantener el control humano sobre los agentes, requisito de la Ley de IA. Se evaluó la respuesta del sistema ante la suspensión de agentes y la revocación de accesos. En 50 ensayos, un agente suspendido no inició acciones adicionales, logrando una detención con una mediana de 5 ms. Asimismo, el acceso finalizó en un tiempo de 8 ms tras la desaprovisionación por parte de un proveedor de identidad. Además, se verificó la capacidad del sistema para reconstruir con exactitud cadenas causales y estados pasados en todos los casos muestreados."
+          ]
+        },
+        {
+          "heading": "Conclusión",
+          "paragraphs": [
+            "El estudio presenta a ZizkaDB como una herramienta capaz de reconstruir estados históricos y responder con baja latencia a medidas de control. Sin embargo, se identifican límites importantes: la persistencia de datos en archivos y backups tras un borrado, y la existencia de ataques de manipulación que escapan a la detección de los mecanismos de verificación actuales."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+          "url": "https://arxiv.org/abs/2612.49247"
+        }
+      ],
+      "editorialChecks": {
+        "criticalFailure": false,
+        "automatedScreening": {
+          "sourceEnabled": true,
+          "recentWithinThirtyDays": true,
+          "noFuturePublicationDate": true,
+          "sourceMode": "primary_source_explainer",
+          "primarySourceOnly": true,
+          "bibliographicProviders": [
+            "OpenAlex",
+            "Crossref",
+            "Europe PMC"
+          ],
+          "independentEvidenceProviders": []
+        }
+      },
+      "editorialApproval": {
+        "approvedBy": "lu-developer476",
+        "approvedAt": "2027-01-01T22:39:53.172Z",
+        "editorialScore": 100,
+        "approvalMethod": "manual_workflow_dispatch"
+      }
     }
   ],
-  "updatedAt": "2027-01-01T06:14:17.490Z"
+  "updatedAt": "2027-01-01T22:39:53.172Z"
 }
