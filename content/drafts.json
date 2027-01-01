@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T06:02:48.722Z",
+  "updatedAt": "2027-01-01T14:53:31.647Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -14772,6 +14772,206 @@
       ],
       "proposalPath": "editorial/proposals/c5557adf33f0384f5280.json",
       "proposalCommittedAt": "2027-01-01T06:02:48.722Z"
+    },
+    {
+      "id": "485af53fde999bc47125",
+      "candidateTitle": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "generatedAt": "2027-01-01T14:53:04.692Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de SLMCoach: Optimización de la inferencia en modelos de lenguaje pequeños mediante caché adaptativo",
+        "dek": "Un nuevo marco de trabajo propone aprovechar la continuidad contextual en diálogos de múltiples turnos para mitigar los cuellos de botella de memoria en la cabecera de modelado de lenguaje.",
+        "summary": "El documento presenta SLMCoach, un método diseñado para mejorar la eficiencia de los modelos de lenguaje pequeños (SLMs) en dispositivos de borde. El enfoque se centra en resolver la ineficiencia del movimiento de datos y la huella de memoria de la cabecera de modelado de lenguaje (LM-head) mediante un sistema de caché que reutiliza información entre turnos de conversación.",
+        "category": "inteligencia-artificial",
+        "sections": [
+          {
+            "heading": "El problema de la cabecera de modelado de lenguaje",
+            "paragraph": "La implementación de modelos de lenguaje pequeños (SLMs) en dispositivos de borde busca ofrecer baja latencia y privacidad. No obstante, la inferencia de estos modelos enfrenta restricciones críticas debido a la huella de memoria y la sobrecarga en el movimiento de datos. El estudio identifica que la cabecera de modelado de lenguaje (LM-head), dependiente del vocabulario, actúa como un cuello de botella sustancial. Los métodos actuales de reducción de vocabulario suelen tratar cada consulta de forma independiente, lo que impide aprovechar la localidad temporal presente en las interacciones de múltiples turnos.",
+            "source_ids": [
+              "primary:485af53fde999bc47125"
+            ]
+          },
+          {
+            "heading": "Propuesta técnica de SLMCoach",
+            "paragraph": "Para abordar estas limitaciones, el trabajo introduce SLMCoach, un marco de trabajo adaptativo al contexto para la inferencia eficiente de SLMs. La metodología se basa en la formulación del problema de caché de la LM-head entre turnos. El sistema explota la continuidad contextual de los diálogos para retener selectivamente las filas de la LM-head que poseen un alto potencial de reutilización. Mediante la actualización incremental de un caché con presupuesto limitado, el marco busca reducir el movimiento redundante de parámetros durante las consultas consecutivas en una sesión.",
+            "source_ids": [
+              "primary:485af53fde999bc47125"
+            ]
+          },
+          {
+            "heading": "Evaluación de rendimiento y métricas",
+            "paragraph": "Las evaluaciones empíricas realizadas en un benchmark de diálogos de múltiples turnos muestran resultados significativos en la reducción de recursos. Según el documento, SLMCoach logra disminuir la huella de la LM-head en un 99.2% y reduce el uso pico de memoria GPU en un 51.5%. Estos datos sugieren una mejora en la gestión de la memoria durante la ejecución de modelos en entornos de borde, aunque el extracto no detalla los mecanismos específicos para mantener la precisión del modelo durante este proceso de reducción de parámetros.",
+            "source_ids": [
+              "primary:485af53fde999bc47125"
+            ]
+          }
+        ],
+        "conclusion": "SLMCoach propone una solución al problema de la memoria en SLMs mediante el aprovechamiento de la continuidad contextual en diálogos. Si bien los datos indican una reducción drástica en la huella de la LM-head y el uso de memoria GPU, la eficacia total del sistema depende de la capacidad de gestionar un caché con presupuesto limitado sin comprometer la integridad de la inferencia."
+      },
+      "references": [
+        {
+          "recordId": "primary:485af53fde999bc47125",
+          "provider": "Fuente primaria",
+          "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+          "abstract": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck. Existing vocabulary-reduction methods reduce these costs but typically treat queries independently, overlooking the temporal locality inherent in multi-turn interactions and missing opportunities to reuse LM-head rows across turns. To address this limitation, we formulate the cross-turn LM-head caching problem and introduce SLMCoach, a context-adaptive framework for efficient multi-turn SLM inference. By exploiting contextual continuity across dialogue turns, SLMCoach selectively retains LM-head rows with high reuse potential and incrementally updates a budget-constrained cache, reducing redundant parameter movement across consecutive queries. Empirical evaluations on a multi-turn dialogue benchmark demonstrate that SLMCoach reduces the LM-head footprint by 99.2% and peak GPU memory by 51.5% while maintai",
+          "publicationDate": "2027-01-01T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.49216",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "205bf33ea8ea5df4f202",
+      "candidateTitle": "Should I Drill or Should I Scan? Optimal Visual Search Strategies in Volumetric Medical Images",
+      "generatedAt": "2027-01-01T14:53:16.815Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de estrategias de búsqueda visual en imágenes médicas volumétricas",
+        "dek": "Un estudio investiga la eficacia de los métodos de 'drilling' y 'scanning' en la localización de objetivos 3D mediante modelos computacionales y eye-tracking.",
+        "summary": "El trabajo analiza cómo los radiólogos optimizan la búsqueda de patologías en pilas de imágenes volumétricas. A través del desarrollo del modelo 3D Foveated Ideal Searcher (3D-FIS) y experimentos con observadores humanos, se evalúa la relación entre las propiedades del objetivo, el fondo y la precisión en la localización 3D.",
+        "category": "tecnologia",
+        "sections": [
+          {
+            "heading": "Dinámicas de la búsqueda visual en radiología",
+            "paragraph": "La investigación aborda la necesidad de eficiencia en la lectura de imágenes médicas volumétricas, donde los radiólogos emplean estrategias específicas para gestionar el tiempo limitado. Se identifican dos métodos principales: el 'drilling', que consiste en desplazarse por los cortes manteniendo la mirada fija, y el 'scanning', que implica múltiples movimientos oculares dentro de un mismo corte antes de avanzar. El estudio busca determinar si estas estrategias optimizan la precisión de la localización de objetivos en función de la interacción entre las propiedades del fondo y el procesamiento visual periférico humano.",
+            "source_ids": [
+              "primary:205bf33ea8ea5df4f202"
+            ]
+          },
+          {
+            "heading": "Metodología y el modelo 3D-FIS",
+            "paragraph": "Para evaluar la influencia causal de la estrategia de búsqueda, los autores instruyeron a observadores humanos para que aplicaran los métodos de drilling o scanning, verificando su comportamiento mediante eye-tracking. Como componente explicativo, se desarrolló el modelo computacional 3D Foveated Ideal Searcher (3D-FIS), un sistema basado en imágenes foveadas que permite analizar las estrategias emergentes. Este enfoque permite comparar la precisión humana con modelos computacionales restringidos a las mismas modalidades de búsqueda bajo distintas condiciones de contraste y tamaño de objetivo.",
+            "source_ids": [
+              "primary:205bf33ea8ea5df4f202"
+            ]
+          },
+          {
+            "heading": "Resultados preliminares y condiciones de eficacia",
+            "paragraph": "Los experimentos realizados arrojan datos sobre la efectividad diferencial de las técnicas empleadas. Se observa que la estrategia de 'drilling' supera al 'scanning' en escenarios específicos, particularmente cuando se trata de objetivos de gran tamaño, similares a masas, situados en fondos de bajo contraste, como el tejido graso. No obstante, el estudio plantea la interrogante sobre los mecanismos subyacentes que originan estas estrategias y si su implementación garantiza siempre la optimización de la precisión frente a la complejidad de las propiedades visuales del entorno médico.",
+            "source_ids": [
+              "primary:205bf33ea8ea5df4f202"
+            ]
+          }
+        ],
+        "conclusion": "El estudio identifica que la eficacia de la búsqueda visual en imágenes 3D depende de la interacción entre la estrategia (drilling vs. scanning) y las características del objetivo. Aunque el drilling muestra superioridad en objetivos grandes y fondos de bajo contraste, la investigación subraya la necesidad de comprender mejor cómo el procesamiento periférico y las propiedades del fondo dictan la optimización de la precisión."
+      },
+      "references": [
+        {
+          "recordId": "primary:205bf33ea8ea5df4f202",
+          "provider": "Fuente primaria",
+          "title": "Should I Drill or Should I Scan? Optimal Visual Search Strategies in Volumetric Medical Images",
+          "abstract": "arXiv:2612.49638v1 Announce Type: new Abstract: Radiologists search through volumetric stacks of image slices for signs of disease. Because reading time is limited, radiologists develop efficient strategies. They scroll through slices while maintaining gaze (drilling), make multiple eye movements within a slice before advancing (scanning), or combine both. In breast images, they fixate more often on regions with higher contrast and low-spatial-frequency content. Unknown is what gives rise to these strategies and whether they optimize accuracy given the interaction between target/background properties and human peripheral visual processing. We assess the causal influence of search strategy on 3D target localization accuracy by instructing human observers to drill or scan (verified with eye-tracking) while searching with different targets and backgrounds. For explanation, we compare human accuracy to image-computable foveated models constrained to drill or scan. Critically, we develop a 3D Foveated Ideal Searcher (3D-FIS) and analyze its emergent strategies. Two experiments show drilling outperforms scanning for large (mass-like) targets and low-contrast (fatty) backgrounds, in which",
+          "publicationDate": "2027-01-01T05:00:00.000Z",
+          "source": "arXiv — Neuroscience",
+          "url": "https://arxiv.org/abs/2612.49638",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "597ea97440c06caabff5",
+      "candidateTitle": "The role of essential oils in animal health: current uses and therapeutic potential in veterinary medicine",
+      "generatedAt": "2027-01-01T14:53:23.412Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis del potencial terapéutico de los aceites esenciales en medicina veterinaria",
+        "dek": "Una revisión sobre las propiedades bioactivas de los aceites esenciales y los desafíos técnicos para su integración en la práctica clínica animal.",
+        "summary": "El documento analiza el uso de aceites esenciales (AE) como alternativa a los fármacos sintéticos en veterinaria, destacando sus mecanismos de acción y las limitaciones críticas de seguridad y estandarización.",
+        "category": "naturaleza",
+        "sections": [
+          {
+            "heading": "Propiedades bioactivas y mecanismos de acción",
+            "paragraph": "El estudio identifica que los aceites esenciales poseen propiedades antimicrobianas, antiinflamatorias, antioxidantes y antiparasitarias. Estos compuestos naturales actúan principalmente mediante la disrupción de las membranas celulares microbianas, la modulación de las respuestas inflamatorias y el fortalecimiento de la función inmunológica. Se plantean como una alternativa ante la creciente preocupación por la resistencia antimicrobiana en el ámbito veterinario actual.",
+            "source_ids": [
+              "primary:597ea97440c06caabff5"
+            ]
+          },
+          {
+            "heading": "Aplicaciones clínicas y diversidad de uso",
+            "paragraph": "Las aplicaciones de estos compuestos abarcan un espectro diverso de condiciones en la salud animal, incluyendo el tratamiento de infecciones bacterianas y fúngicas, la cicatrización de heridas, el control de infestaciones parasitarias y el manejo conductual. El enfoque del trabajo busca analizar cómo estos elementos pueden integrarse en un modelo de cuidado veterinario holístico, sostenible y efectivo para el bienestar animal.",
+            "source_ids": [
+              "primary:597ea97440c06caabff5"
+            ]
+          },
+          {
+            "heading": "Limitaciones y desafíos de implementación",
+            "paragraph": "A pesar del potencial terapéutico, el texto advierte que su uso requiere precaución debido a riesgos de toxicidad y a las respuestas biológicas que varían según la especie. Se señala la ausencia de formulaciones estandarizadas como un obstáculo significativo. El trabajo concluye que es imperativo establecer protocolos rigurosos, evaluaciones científicas estrictas y marcos regulatorios para garantizar la seguridad y eficacia clínica.",
+            "source_ids": [
+              "primary:597ea97440c06caabff5"
+            ]
+          }
+        ],
+        "conclusion": "Los aceites esenciales presentan un potencial terapéutico significativo en veterinaria mediante diversos mecanismos biológicos, pero su transición de la hipótesis a la práctica clínica está limitada por la falta de estandarización, la variabilidad entre especies y la necesidad de marcos regulatorios que mitiguen riesgos de toxicidad."
+      },
+      "references": [
+        {
+          "recordId": "primary:597ea97440c06caabff5",
+          "provider": "Fuente primaria",
+          "title": "The role of essential oils in animal health: current uses and therapeutic potential in veterinary medicine",
+          "abstract": "The increasing interest in essential oils (EOs) in veterinary medicine stems from their wide-ranging bioactive properties, including antimicrobial, anti-inflammatory, antioxidant, and antiparasitic effects. These natural compounds, extracted from various plant sources, present a promising alternative to synthetic drugs, particularly in the context of growing concerns regarding antimicrobial resistance. Essential oils exert their therapeutic effects primarily by disrupting microbial cell membranes, modulating inflammatory responses, and enhancing immune function. Their applications in veterinary medicine encompass a diverse array of conditions, such as bacterial and fungal infections, wound healing, parasitic infestations, and behavioral management. Despite their benefits, the use of essential oils in veterinary practice requires a cautious approach due to potential toxicity, species-specific responses, and the absence of standardized formulations. This review aims to provide a comprehensive analysis of current knowledge on the mechanisms of action, therapeutic applications, and challenges associated with the integration of essential oils into veterinary healthcare. Future perspectives emphasize the need for rigorous scientific evaluation, standardized protocols, and regulatory frameworks to ensure their safe and effective use. By addressing these challenges, essential oils may become a viable component of holistic veterinary care, offering a natural, sustainable, and effective approach to animal health and welfare.",
+          "publicationDate": "2026-12-30T00:00:00.000Z",
+          "source": "OpenAlex — Veterinary",
+          "url": "https://doi.org/10.59463/rjvs.2025.4.37",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "bcb59f8b315bb606c8a5",
+      "candidateTitle": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
+      "generatedAt": "2027-01-01T14:53:31.646Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Identificación de moléculas de ADN para la detección de células senescentes",
+        "dek": "Un hallazgo basado en moléculas de ADN poco comunes permite identificar células vinculadas al envejecimiento, aunque su aplicación en humanos permanece como una posibilidad teórica.",
+        "summary": "Investigadores han detectado moléculas de ADN raras con la capacidad de señalar las denominadas 'células zombis', las cuales se asocian con procesos de envejecimiento y diversas patologías. El estudio, realizado inicialmente en modelos de células de ratón, plantea la hipótesis de que este mecanismo podría facilitar el desarrollo de terapias selectivas en el futuro.",
+        "category": "humanidad",
+        "sections": [
+          {
+            "heading": "Mecanismo de identificación celular",
+            "paragraph": "El núcleo de la investigación reside en el descubrimiento de moléculas de ADN poco comunes que actúan como marcadores para identificar células senescentes, descritas en el texto como 'células zombis'. Estas células están estrechamente vinculadas tanto al proceso de envejecimiento como al desarrollo de múltiples enfermedades. La capacidad de estas moléculas para localizar dichas células representa el eje central del avance reportado en el estudio científico actual.",
+            "source_ids": [
+              "primary:bcb59f8b315bb606c8a5"
+            ]
+          },
+          {
+            "heading": "Alcance del modelo experimental",
+            "paragraph": "Los resultados presentados en este trabajo se han obtenido mediante experimentos realizados específicamente en células de ratón. Este enfoque experimental permite observar la interacción de las moléculas de ADN con las células problemáticas en un entorno controlado. Es importante señalar que el éxito de este hallazgo en modelos animales constituye la base sobre la cual se fundamenta la propuesta de investigación, sin que esto implique una validación inmediata en organismos complejos.",
+            "source_ids": [
+              "primary:bcb59f8b315bb606c8a5"
+            ]
+          },
+          {
+            "heading": "Perspectivas y limitaciones terapéuticas",
+            "paragraph": "El descubrimiento abre una vía de investigación hacia la creación de terapias que busquen eliminar selectivamente estas células dañinas. No obstante, el documento establece que la transición de los resultados obtenidos en células de ratón hacia aplicaciones en seres humanos es todavía una posibilidad que requiere exploración. La eficacia de estas futuras intervenciones en humanos es una hipótesis derivada del éxito en el modelo celular y no un hecho comprobado actualmente.",
+            "source_ids": [
+              "primary:bcb59f8b315bb606c8a5"
+            ]
+          }
+        ],
+        "conclusion": "El estudio identifica moléculas de ADN capaces de señalar células senescentes vinculadas al envejecimiento. Si bien el avance es significativo en modelos de células de ratón, su aplicación terapéutica en humanos es una posibilidad teórica que aún requiere validación experimental extensa."
+      },
+      "references": [
+        {
+          "recordId": "primary:bcb59f8b315bb606c8a5",
+          "provider": "Fuente primaria",
+          "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
+          "abstract": "Scientists have discovered rare DNA molecules capable of identifying elusive “zombie cells” linked to aging and numerous diseases. The breakthrough in mouse cells could pave the way for therapies that selectively target these problematic cells in humans.",
+          "publicationDate": "2026-12-31T04:05:50.000Z",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
