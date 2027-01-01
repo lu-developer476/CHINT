@@ -1,0 +1,652 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "a439ac37f745f611b558",
+  "createdAt": "2027-01-01T21:40:43.279Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-neuro",
+    "name": "arXiv — Neuroscience",
+    "url": "https://arxiv.org/abs/2612.50854",
+    "publishedAt": "2027-01-01T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Un estudio basado en un modelo de 302 neuronas de C. elegans analiza la contribución del mapa de conexiones (conectoma) al comportamiento innato. Los resultados indican que la estructura de cableado original por sí sola no proporciona casi ningún comportamiento funcional, cumpliendo solo 1 o 2 de 15 marcas de prueba. Sin embargo, al añadir manualmente 42 conexiones adicionales denominadas 'líneas', que suministran entre el 79% y el 95% del impulso a los cinco tipos de células de comando, el modelo logra cumplir con 15 de las 17 marcas evaluadas. Esto sugiere que las conexiones adicionales son determinantes para la ejecución de habilidades motoras y respuestas a estímulos.",
+    "research_questions": [
+      "¿Qué proporción del comportamiento innato de C. elegans se deriva exclusivamente de su mapa de conexiones publicado?",
+      "¿Cómo influye la adición de conexiones manuales específicas en la funcionalidad de un modelo neuronal de 302 neuronas?",
+      "¿Cuál es el impacto de las 'líneas' adicionales en el impulso de los tipos de células de comando?"
+    ],
+    "claims_to_verify": [
+      "El cableado del conectoma adulto por sí solo no genera casi ningún comportamiento en el modelo.",
+      "La adición de 42 conexiones manuales permite cumplir con la mayoría de las marcas de comportamiento probadas.",
+      "Las conexiones añadidas suministran entre el 79% y el 95% del impulso a los cinco tipos de células de comando.",
+      "Incluso sin las conexiones mapeadas entre neuronas, 10 de las 17 habilidades aún pasan ciertas pruebas de semillas aleatorias."
+    ],
+    "limitations": [
+      "El estudio utiliza un modelo simulado en un cuerpo bidimensional, no un organismo vivo.",
+      "Las marcas de comportamiento fueron establecidas por los propios investigadores (marcas propias).",
+      "El modelo depende de un conjunto fijo de ocho parámetros relacionados para alcanzar los resultados.",
+      "El estudio se basa en la adición manual de conexiones, lo que plantea dudas sobre la replicabilidad biológica exacta."
+    ],
+    "suggested_angle": "La importancia crítica de las conexiones adicionales frente al conectoma estándar para la funcionalidad conductual en modelos neuronales.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2027-01-01T14:52:23.349Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "El cableado del conectoma adulto por sí solo no genera casi ningún comportamiento en el modelo.",
+        "searchedAt": "2027-01-01T14:52:17.841Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W3195358022",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3195358022",
+            "doi": "https://doi.org/10.35985/9789585147553",
+            "title": "Neurociencia, mente e innovación. : Una aproximación desde el desarrollo, el aprendizaje y la cognición",
+            "publicationDate": "2021-03-30",
+            "workType": "book",
+            "authors": [
+              "Álvaro Alexander Ocampo",
+              "Alba Lucero García Fajardo",
+              "Alfredo Sánchez",
+              "Escuela Nippon Budokai",
+              "Alfonsina del Cristo Martínez Gutiérrez",
+              "Amanda Astudillo Delgado",
+              "Ana Milena Sánchez Borrero",
+              "Andrés Gildardo Vanegas Yela"
+            ],
+            "source": "Editorial Universidad Santiago de Cali eBooks",
+            "abstract": "Hace aproximadamente 30 años se vienen llevando a cabo una serie de intentos materializados en estudios y artículos que, de manera individual, pretenden aproximarse al tema de la innovación1 a través desde la filosofía, la psicología, la pedagogía y las neurociencias. Particularmente, se resalta el trabajo presentado por Csikszentmihalyi en The Systems Model of Creativity (El modelo sistémico de la creatividad) en 2014, quien de manera magistral desarrolla el tema de la concepción sistémica y social relacionada con la cognición creativa, imprimiendo un énfasis particular a aspectos educativos y culturales en general.",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.35985/9789585147553",
+            "primaryField": "Psychology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2797759020",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2797759020",
+            "doi": null,
+            "title": "Saturación regional cerebral de oxígeno y APOE4 en el déficit cognitivo postoperatorio en cirugía cardiaca",
+            "publicationDate": "2016-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Eva María Aldana-Díaz"
+            ],
+            "source": "Repositorio Institucional de la Universidad de Málaga (University of Málaga)",
+            "abstract": "La cirugía cardiaca mejora la calidad de vida y la supervivencia de los pacientes con patología cardiaca. No obstante, se ha descrito la existencia de déficits cognitivos tanto en el postoperatorio (DCPO) inmediato como tardío. Las causas más relacionadas son los procesos de isquemia/reperfusión a nivel cerebral, las modificaciones del flujo de la microcirculación, las pérdidas sanguíneas e hipotensión periquirúrgicas, la activación de tromboxano secundaria a la activación plaquetaria y a la liberación de mediadores inflamatorios, entre otros. Como la edad media de los pacientes intervenidos se ha incrementado en las últimas décadas y la prevalencia de DCPO está directamente relacionada con la edad, cabe suponer que su incidencia se incremente en los próximos años. Se precisa, por tanto, de una estrategia de identificación y manejo perioperatorio que evite situaciones de alto riesgo. La apolipoproteína E (ApoE) es una proteína con una función destacada en la recuperación de las lesiones del sistema nervioso central. La isoforma E4 parece aumentar el riesgo de enfermedad de Alzheimer y parece ser un factor predisponerte para padecer DCPO en cirugía cardiaca. Por otra parte, la espec",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2797759020",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7240036952",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7240036952",
+            "doi": "https://doi.org/10.5281/zenodo.24571643",
+            "title": "El Ser como Ontología SNE. Genealogía somática del ser, ruptura y paradigma de la no-lucha (versión 1.2)",
+            "publicationDate": "2026-11-26",
+            "workType": "preprint",
+            "authors": [
+              "Eduardo Carril González"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "Nota de corrección (17 de diciembre de 2026) Los apartados II.22 y 0.3.1 de esta versión afirman que el corazón carece de término medio nervioso y que posee únicamente un marcapasos. Esa afirmación es falsa y debe darse por retirada. El sistema nervioso intrínseco cardíaco contiene neuronas aferentes, neuronas de circuito local (interconectoras) y neuronas eferentes posganglionares, de modo que los ganglios cardíacos intrínsecos no son estaciones de relevo sino un nivel de procesamiento propio (Armour, J. A., 1999, «Myocardial ischaemia and the cardiac nervous system», Cardiovascular Research 41(1), 41-54; Ardell, J. L. y Armour, J. A., 2016, «Neurocardiology: Structure-Based Function», Comprehensive Physiology 6(4), 1635-1653). El alcance del error no se limita a esos dos apartados: el corazón satisface el criterio de entrada que el texto utiliza para distinguir al sistema nervioso entérico, de modo que ese criterio, tal como está enunciado, no selecciona al intestino. La corrección se abordará en la próxima versión; mientras tanto, los pasajes que dependen de la premisa sobre el corazón deben leerse como no sostenidos. Cambios en la versión 1.2 (16 de diciembre de 2026) Revisión ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.24571643",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3011994771",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3011994771",
+            "doi": null,
+            "title": "Neurobiofísica: modelización en redes neuronales.",
+            "publicationDate": "2020-01-16",
+            "workType": "dissertation",
+            "authors": [
+              "Óscar Estévez Chasco"
+            ],
+            "source": "Communities in ADDI (Universidad del Pais Vasco)",
+            "abstract": "[ES] Desde su inicio, la aproximación computacional y los modelos de simulación han sido cruciales para el desarrollo de las neurociencias. Sólo hay que recordar la forma en que se estableció el modelo de Hodgkin-Huxley sobre la generación del impulso nervioso. Con el tiempo se ha aplicado al análisis de sistemas progresivamente más complejos incluyendo el estudio de redes neuronales. El conocimiento adquirido en este campo trasciende de su evidente aplicabilidad en neurofisiología y patología clínica llegando incluso a tener presencia en campos aparentemente tan dispares como las predicciones bursátiles,el entramado de redes sociales como YouTube o el desarrollo de la inteligencia artificial. Es por ello que su estudio refiere un evidente interés tanto teórico como práctico. El trabajo desarrollado consta de dos partes: una primera parte de sistematización y tratamiento de ciertos aspectos generales de la neurobiología desde una perspectiva física (anatomofisiología neuronal, biofísica de membranas y conectividad encefálica) que dará paso a una segunda parte en la que se estudiarán las generalidades y los diferentes sistemas de modelización de dinámicas neuronales. Esta segunda pa",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W3011994771",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4417278823",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4417278823",
+            "doi": "https://doi.org/10.22529/9789876266598",
+            "title": "Protección de los derechos fundamentales de las personas frente al avance de las neurotecnologías",
+            "publicationDate": "2025-12-12",
+            "workType": "book",
+            "authors": [
+              "María Virginia Cáceres",
+              "Enrique Alberto Majul",
+              "Virginia Palmero",
+              "Ana Inés Perea",
+              "Carolina Vicario"
+            ],
+            "source": null,
+            "abstract": "El presente trabajo se enmarca en una investigación interdisciplinaria llevada a cabo en el ámbito de la Universidad Católica de Córdoba. Los resultados de la primera etapa de dicha investigación fueron publicados oportunamente en el libro Una aproximación a las neuro tecnologías. Avances, ética y regulación de los neuroderechos (colección Ethos del Centro de Bioética, volumen 9, EDUCC, Córdoba, 2024). En esta ocasión, presentamos los avances obtenidos en la segunda etapa del trabajo investigativo. Consideramos indispensable reflexionar sobre qué aspectos novedosos de las tecnologías en desarrollo suponen riesgos para las personas que no encuentran debida tutela en la regulación y desarrollo actual de los derechos humanos.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22529/9789876266598",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "crossref:10.61283/11r5d779",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.61283/11r5d779",
+            "title": "Reseña del catálogo Conectoma. Red de redes en el Archivo de MediaLab MadridReseña del catálogo Conectoma. Red de redes en el Archivo de MediaLab MadridReseña del catálogo Conectoma. Red de redes en el Archivo de MediaLab MadridReseña del catálogo Conectoma. Red de redes en el Archivo de MediaLab Madrid",
+            "publicationDate": "2026-06-29",
+            "workType": "journal-article",
+            "authors": [
+              "Mónica Viñarás Abad"
+            ],
+            "source": "Revista Internacional de Investigación y Transferencia en Comunicación y Ciencias Sociales",
+            "abstract": "No tiene por ser reseña.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.61283/11r5d779",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/3466478",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/3466478",
+            "title": "Un modelo simple sobre el comportamiento macroeconómico argentino en el corto plazo",
+            "publicationDate": "1975-10",
+            "workType": "journal-article",
+            "authors": [
+              "Alberto Porto"
+            ],
+            "source": "Desarrollo Económico",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.2307/3466478",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.69592/978-84-1359-899-4-cap2",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.69592/978-84-1359-899-4-cap2",
+            "title": "UNA VUELTA ALREDEDOR DEL BIEN JURÍDICO PROTEGIDO EN EL TÍTULO VIII DEL LIBRO II DEL CÓDIGO PENAL RUBRICADO «DELITOS CONTRA LA LIBERTAD SEXUAL»",
+            "publicationDate": "2023-05-11",
+            "workType": "book-chapter",
+            "authors": [
+              "María González Tascón"
+            ],
+            "source": "La perspectiva de género en la ley del «solo sí es sí»",
+            "abstract": "La aprobación de la Ley Orgánica 10/2022, de 6 de septiembre, de Garantía Integral de la Libertad Sexual, conocida coloquialmente como la Ley del «solo sí es sí», responde, tal y como en su preámbulo se indica, a una serie de movilizaciones y acciones públicas promovidas por el movimiento feminista que, en consideración del legislador penal español, han dado mayor visibilidad a las violencias sexuales contra las mujeres. Esta ley ha supuesto una reforma en profundidad de los delitos sexuales, en la que resulta especialmente destacable la eliminación de la distinción entre abusos y agresiones sexuales. En esta obra, especialistas en la materia abordan los aspectos más trascendentales de las modificaciones realizadas y el cambio de perspectiva que las mismas representan. Así, entre otras cuestiones, se analiza la nueva configuración del consentimiento, la creación de los tipos cualificados de utilización de psicóticos y narcóticos y por la existencia de una relación de pareja entre los sujetos implicados. También son objeto de estudio las reformas implementadas para mejorar la protección de las víctimas de los delitos sexuales y las implicaciones que todas estas cuestiones tienen en ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.69592/978-84-1359-899-4-cap2",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5821/dissertation-2117-182130",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5821/dissertation-2117-182130",
+            "title": "Estudio del comportamiento del suelo en el rango de las pequeñas deformaciones y desarrollo del modelo constitutivo EPHYSS",
+            "publicationDate": "2023-07-20",
+            "workType": "dissertation",
+            "authors": [
+              "Javier Castellón López"
+            ],
+            "source": null,
+            "abstract": "Soil behavior in the range of small strains should be considered in the analysis of geotechnical problems when sensitive elements are affected, which is very common in urban environments. However, some of the tests that allow to determinate soil parameters in the range of small strains are still not sufficiently extended in geotechnical engineering professional practice, hindering its estimation and use in constitutive models. Nowadays, the constitutive model Hardening Soil with Small Strain Stiffness (HS-SS) of Plaxis is practically the only one with an extended use in the professional practice that considers such behavior, while the rest of this type of models are generally limited to an academic use. Despite its great advantages, some aspects of the HS-SS model that could be improved have been detected, as well as some inconsistencies whose effects can have a considerable influence on the numerical simulations of boundary problems, as these are cumulative. This thesis analyzes and classifies 48 soil constitutive models that consider soil behavior in the range of small strains, characterized by being nonlinear, hysteretic and dependent on recent history. For this, different class",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5821/dissertation-2117-182130",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.25577227.20",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.25577227.20",
+            "title": "LA RESPONSABILIDAD POR EL HECHO AJENO:",
+            "publicationDate": "2021-01-15",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Daño y responsabilidad extracontractual en la historia del derecho privado",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.25577227.20",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La adición de 42 conexiones manuales permite cumplir con la mayoría de las marcas de comportamiento probadas.",
+        "searchedAt": "2027-01-01T14:52:19.446Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2937819161",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2937819161",
+            "doi": "https://doi.org/10.7476/9789978104958",
+            "title": "La inclusión de las TIC en la educación de personas con discapacidad: relatos de experiencias",
+            "publicationDate": "2018-01-01",
+            "workType": "book",
+            "authors": [
+              "Miriam Mariana Gallegos Navas"
+            ],
+            "source": null,
+            "abstract": "“Las TIC constituyen un punto de partida y en muchas ocasiones supondrán la diferencia entre la exclusión y la inclusión. Desde esta perspectiva, si no utilizamos tecnologías inclusivas en las aulas, es probable que estemos contribuyendo a dicha exclusión” (Soto, 2013, p. 14). El presente texto ofrece a la comunidad educativa varias experiencias relacionadas al uso de las tecnologías de información y comunicación como recurso de apoyo en la educación de estudiantes con discapacidad, experiencias que surgen como, resultado del proyecto de investigación denominado “Estudio de la Aplicabilidad del Enfoque Ecológico Funcional en la Educación de Estudiantes con Discapacidad en el Ecuador”, ejecutado por el Grupo de Investigación de Educación Inclusiva (GEI) de la Universidad Politécnica Salesiana del Ecuador entre enero de 2016 y junio de 2017. El mencionado proyecto se desarrolló en el marco del curso de formación continua de “Diseño Curricular desde una perspectiva ecológica funcional”, auspiciado por CBM Internacional en el que participaron docentes y directivos de instituciones educativas de todo el país que brindaron su aporte al proyecto como informantes directos y recogiendo info",
+            "citedByCount": 30,
+            "url": "https://doi.org/10.7476/9789978104958",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2519611760",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2519611760",
+            "doi": null,
+            "title": "Estudio de la formación de trihalometranos en las fases de elaboración de transformados vegetales y en procesos auxiliares de la industria alimentaria",
+            "publicationDate": "2016-01-22",
+            "workType": "dissertation",
+            "authors": [
+              "Fuensanta Josefa Melendreras Ruiz"
+            ],
+            "source": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+            "abstract": "El agua es el recurso más importante de nuestro planeta. Apenas un 0,02% es agua dulce, qué además hay que extraer y potabilizar para su consumo. La disponibilidad de agua en Europa no es especialmente grave, no así en España y más concretamente en la Región de Murcia donde las sequías son cada vez más frecuentes. La industria consume una parte muy importante de este recurso, donde el sector de la alimentación gasta aproximadamente un 11% de él. Las industrias de transformados vegetales utilizan el agua en la mayoría de sus etapas de fabricación y auxiliares, lo cual da lugar a aguas residuales con elevada carga orgánica, que es necesario depurar para su vertido. Aproximadamente un 75% del agua consumida en la industria se transforma en agua residual, frente a un 25% que se incorpora de nuevo al producto o se evapora. Las aguas utilizadas en la industria conservera son reutilizadas sobre todo para procesos auxiliares, lo que implica una desinfección de las mismas. Actualmente, el método más usado para la desinfección de aguas es la cloración, debido a que además de efectivo es persistente y mantiene el agua protegida durante todo su transporte hasta el punto de consumo. Ahora bien,",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2519611760",
+            "primaryField": "Environmental Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W218661311",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W218661311",
+            "doi": null,
+            "title": "Diseño de una red inalámbrica para interconectar la matriz de la cadena de farmacias Pharmacy's con sus diferentes sucursales ubicadas en la ciudad de Quito",
+            "publicationDate": "2006-08-01",
+            "workType": "dissertation",
+            "authors": [
+              "Juan Pablo Quinapallo Morales"
+            ],
+            "source": "Repositorio Digital (Escuela Politécnica Nacional)",
+            "abstract": "En el presente proyecto inicialmente se realiza un análisis de la situación actual del sistema de comunicaciones que posee la empresa; posteriormente se realiza un análisis de tráfico de los diferentes servicios que se requieren como son voz, datos y video vigilancia, con la descripción de los distintos métodos de compresión aplicables. Una vez analizado el tipo y la cantidad de tráfico que se genera, se calcula el ancho de banda resultante para cada uno de los enlaces con una proyección de 10 años. En el capitulo 2 se realiza un análisis de la tecnología inalámbrica de banda ancha WiMAX y sus aspectos regulatorios en el país; este análisis incluye características de la arquitectura del estándar 802.16-2004 como Capa Física y Capa MAC, aplicaciones de la tecnología, calidad de servicio, bandas de frecuencias asignadas y un estudio de la \"NORMA PARA LA IMPLEMENTACIÓN Y OPERACIÓN DE SISTEMAS DE MODULACIÓN DIGITAL DE BANDA ANCHA\" que controla su funcionamiento en el país. Después de haber realizado el análisis de la tecnología inalámbrica propuesta para el presente proyecto, en el capitulo 3 se realiza los cálculos necesarios para obtener las características mínimas que deben cumplir ",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W218661311",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3018036296",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3018036296",
+            "doi": null,
+            "title": "Consideraciones Ambientales de la restauración de suelos con dos sustratos de origen biotecnológico en la cantera Soratama, Bogotá",
+            "publicationDate": "2019-07-03",
+            "workType": "dissertation",
+            "authors": [
+              "Andrés Vanegas Moller"
+            ],
+            "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+            "abstract": "En taludes desnudos de la cantera Soratama en Bogotá D.C. se evaluó ambientalmente la posibilidad de restauración de suelos en las condiciones actuales de los cerros nororientales a través de una prueba con dos sustratos de origen biotecnológico. Los resultados de la prueba piloto en 78 m2 de 6 celdas ubicadas en taludes de alta pendiente, durante 7 meses, demostraron la virtud técnica de comprender los procesos de formación de suelos (PFS) como eje del ejercicio de restauración de suelos previa a la restauración ecológica, opuesto al concepto de trasplante reciprocal de suelos que pretenden la mayor parte de las técnicas que se utilizan en Europa y Colombia actualmente. Dentro de las variables medidas se estableció que el promedio de adherencia de los sustratos en las celdas fue del 81,6% del área aplicada, debido a elementos de estabilidad estructural, superiores en un 146% a los de la tierra comercial y una germinación en laboratorio de un 110% superior a la misma. Se demostró que la organización de materia orgánica y el adhesivo coloidal microbiano produjeron un control de erosión en esta área, procesos de formación de suelos representados por horizontes y al final la germinaci",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W3018036296",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2945983589",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2945983589",
+            "doi": null,
+            "title": "Diseño de un modelo de control interno para hacer efectiva la administración de las asociaciones de desarrollo comunal del municipio de Yucuaiquin, departamento de La Unión",
+            "publicationDate": "2005-12-01",
+            "workType": "dissertation",
+            "authors": [
+              "Paula Elizabeth Álvarez Cálix",
+              "Carlos Vidal Barrera Fernández",
+              "Glenda Luz Villalta Cisneros"
+            ],
+            "source": "Institutional Repository of the University of El Salvador (University of El Salvador)",
+            "abstract": "Las Asociaciones de Desarrollo Comunal tienen como objetivo principal prestar un servicio a las comunidades que les rodean. En un diagnóstico previo elaborado a una Asociación en particular se determinó la carencia de controles internos administrativos que les permita detectar y corregir oportunamente de los planes de trabajo, lo que afecta de manera significativa la eficiencia esperada en el logro efectivo de los objetivos previstos. Ante ésta situación, se consideró pertinente elaborar un sistema de control interno que se adapte a las necesidades de ésta. Para la realización del trabajo se planearon y desarrollaron seis capítulos. El primer capitulo contiene el planteamiento del problema, la justificación, la delimitaciòn, los objetivos y el sistema de hipótesis. El capítulo dos, llamado fundamentación teórica contiene una descripción de los antecedentes del problema en estudio, es decir antecedentes de las Asociaciones de Desarrollo Comunal y antecedentes de control interno, además contiene los conceptos básicos utilizados en el desarrollo del trabajo de investigación. El capítulo tres, colecta y tratamiento de los datos trata de la metodología empleada para la investigación, in",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2945983589",
+            "primaryField": "Business, Management and Accounting"
+          },
+          {
+            "recordId": "crossref:10.51987/evidencia.v4i5.4930",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.51987/evidencia.v4i5.4930",
+            "title": "La adición de salmeterol permite reducir los corticoides inhalatorios en pacientes con asma persistente",
+            "publicationDate": "2001-11-01",
+            "workType": "journal-article",
+            "authors": [
+              "Alicia De La Canal"
+            ],
+            "source": "Evidencia, actualizacion en la práctica ambulatoria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.51987/evidencia.v4i5.4930",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.7238/c.n110.2132",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7238/c.n110.2132",
+            "title": "La mujer: decisora de compra, pero apenas identificada con la publicidad de las marcas",
+            "publicationDate": "2021-05-07",
+            "workType": "journal-article",
+            "authors": [
+              "Montse Lavilla"
+            ],
+            "source": "COMeIN",
+            "abstract": "Existe una desconexión entre la comunicación publicitaria de las marcas con las mujeres, a pesar de que estas representan un papel clave en la mayor parte de las decisiones de compra. Esta es una de las conclusiones más relevantes obtenidas de la presentación al mercado de Meaninguful Women el pasado 21 de abril.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7238/c.n110.2132",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.30411",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.30411",
+            "title": "Estudio de la utilización de las cenizas de cenicero de centrales termoeléctricas de carbón como adición del cemento portland : análisis comparativo con las cenizas volantes",
+            "publicationDate": "2022-09-26",
+            "workType": "dissertation",
+            "authors": [
+              "Cristina Gema Argiz Lucio"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.30411",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.51302/marketing.2021.804",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.51302/marketing.2021.804",
+            "title": "De las marcas desde el consumidor a las marcas desde el profesional de la comunicación: un pensamiento con la obligación de coincidir",
+            "publicationDate": "2022-01-11",
+            "workType": "journal-article",
+            "authors": [
+              "Francisco Oteo Soler",
+              "Pedro Aceituno Aceituno"
+            ],
+            "source": "Revista de Marketing y Publicidad",
+            "abstract": "Desde 2008, la empresa multinacional de publicidad Havas Media Group y la también multinacional de asesoría en comunicación audiovisual y producción Vivendi Brand Marketing, ambas de nacionalidad francesa, publican el estudio Meaningful Brands. Dicho estudio consiste, tal como manifiestan los creadores, en avanzar más allá del producto, explorando cómo las marcas mejoran la vida de las personas y su papel en la sociedad. Es un estudio de ámbito mundial, con entrevistas a 350.000 personas (38.000 en España), en 31 países, sobre 22 sectores y 1.800 marcas. Se trata de un estudio singular de amplio espectro, que pretende ayudar a las marcas a ver cómo son vistas por el consumidor o usuario. Dada la importancia de este estudio, el objetivo de esta investigación es, siguiendo su enfoque, aportar datos para la toma de decisiones de los gestores empresariales teniendo en cuenta el punto de vista de los directivos de marketing y comunicación de las marcas. A fin de cumplir con esta finalidad, se ha realizado una encuesta sobre este colectivo (n = 53) para analizar los factores dispositivos españoles que ponen en marcha proyectos de contenidos de las marcas. Los resultados alcanzados permit",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.51302/marketing.2021.804",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.3989/cyv.52014",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3989/cyv.52014",
+            "title": "Aplicación de la caracterización eléctrica al estudio de las fases hidratadas de cemento con adición de escorias de centrales térmicas",
+            "publicationDate": "2014-02-28",
+            "workType": "journal-article",
+            "authors": [
+              "E. Menéndez",
+              "J. De Frutos",
+              "A. M. Alvaro"
+            ],
+            "source": "Boletín de la Sociedad Española de Cerámica y Vidrio",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.3989/cyv.52014",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Las conexiones añadidas suministran entre el 79% y el 95% del impulso a los cinco tipos de células de comando.",
+        "searchedAt": "2027-01-01T14:52:21.451Z",
+        "resultCount": 7,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 2
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2613849351",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2613849351",
+            "doi": null,
+            "title": "Procesos de computación del color en la retina: Desarrollo de modelos. Teoría retinal y simulación. Implicaciones en sistemasartificiales",
+            "publicationDate": "1987-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Manuel González Rodríguez"
+            ],
+            "source": "Acceda (Universidad de Las Palmas de Gran Canaria)",
+            "abstract": "SE REALIZA UN ANALISIS DEL ASPECTO NEURONAL DEL COLOR HACIENDO UNA REVISION METODOLOGICA DE LAS TEORIAS PERCEPTUALES DEL COLOR Y DE LOS MODELOS DE VISION ENCOLOR. SE HACE UN ESTUDIO DE LAS DIFERENCIAS TANTO ANATOMICAS COMO NEUROFISIOLOGICAS DE LA CODIFICACION DEL COLOR ENTRE LAS RETINAS DE LOS VERTEBRADOS SUPERIORES E INFERIORES. SE PROPONE CIRCUITOS NEURONALES PARA LA CODIFICACION DEL COLOR DE LOS MISMOS. SE REALIZA UN ESTUDIO COMPLETO DE LAS CARACTERISTICAS GENERALES DE LA CODIFICACION DEL COLOR EN VARIAS ESPECIES. SE DESARROLLAN DISTINTOS PROCESOS CROMCATICOS INSPIRADOS EN TECNICAS DE INTELIGENCIA ARTIFICIAL REALIZANDO OPERACIONES DE SEGMENTACION Y CLUSTERIZACION EN ESPACIOS CROMATICOS. SE HA APLICADO LOS ALGORTIMOS DE INTERACCION LATERAL EN ESPACIOS DE COLOR. SE PLANTEA UN NUEVO PROCEDIMIENTO PARA EL LOGRO DE INVARIANTES ESPACIO-CROMATICO. SE PROPONE UNA ESTRUCTURA PARA EL USO DE LA INFORMACION CROMATICA EN PERCEPCION ARTIFICIAL. SE PROPONEN DOS MODELOS DE VISION EN COLOR EL MODELO ESPACIO-CROMATICO Y EL ESPACIO-TEMPORAL-CROMATICO QUE SIRVE DE MARCO PARA LA SIMULACION DE LAS PROPIEDADES CROMATICAS DE LAS CELULAS RETINALES. SE HA HECHO LA SIMULACION DE LOS MISMOS EN ORDENADOR.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2613849351",
+            "primaryField": "Neuroscience"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2948820350",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2948820350",
+            "doi": null,
+            "title": "Diseño e implementación de un sistema de adquisición y procesado digital de señales biomédicas",
+            "publicationDate": "2017-02-24",
+            "workType": "dissertation",
+            "authors": [
+              "David Medina de Andrés"
+            ],
+            "source": "Archivo Digital UPM (Universidad Politécnica de Madrid)",
+            "abstract": "El procesado digital de señales biomédicas está adquiriendo una importancia capital dentro del mundo de la bioingeniería, ya que permite, entre otras cosas, incrementar la capacidad de almacenamiento y transmisión de datos, eliminar ruido e interferencias, y detectar señales demasiado débiles para apreciarse a simple vista. Una de las utilidades, presentada a modo de ejemplo, es la del reconocimiento médico, en el que deben adquirirse múltiples señales que tienen que ser procesadas de manera conjunta, ya que pueden contener información complementaria de vital importancia para la detección de patologías. En este trabajo se pretende usar el dispositivo Raspberry Pi como plataforma física de adquisición de estas señales, ya que su estructura y su facilidad de acoplamiento a un Sistema Operativo lo hacen idóneo para funcionar como puente entre la toma física de datos y el posterior procesado vía software de los mismos. En resumen, la mecánica del Proyecto consistirá en el cumplimiento de los siguientes pasos: 1.-La toma física de los datos del usuario, mediante los terminales correspondientes conectados al dispositivo Raspberry Pi. 2.-El correcto almacenamiento de dichos datos en el di",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W2948820350",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "crossref:10.52278/3393",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.52278/3393",
+            "title": "Las prácticas en el primer ciclo del nivel inicial : entre el \"maternaje\" : la responsabilidad educativa y los diferentes tipos de familia",
+            "publicationDate": "2023-04-17",
+            "workType": "journal-article",
+            "authors": [
+              "Agustina Cepeda"
+            ],
+            "source": "RIDAA Tesis Unicen",
+            "abstract": "El siguiente Proyecto se encuentra enmarcado en la carrera de Posgrado Especialización en Nuevas Infancias y Juventudes dictada por la Facultad de Ciencias Humanas de la Universidad Nacional del Centro de la Provincia de Buenos Aires. Resulta necesario aclarar que en el presente escrito, se hará uso del Lenguaje Inclusivo, no solo por un posicionamiento personal sino también por estar fundamentado por la Facultad de Ciencias Humanas de la UNICEN. El mismo se posiciona ante la búsqueda de reconocimiento de los derechos de todas las personas que componen la sociedad y plantea que nombrarlas se torna imperioso y un acto de justicia. La perspectiva patriarcal siempre invisibilizó a las mujeres y a las disidencias sexuales, las ocultó y las negó, pero ahí han estado siempre (2019). El equipo de trabajo que elaboró dicha fundamentación sostiene que la lengua evoluciona y toma también un posicionamiento político, quienes somos hablantes hacemos la lengua y su construcción es previa a la institucionalización. La lengua es flexible y necesitamos de herramientas para poder entender a las personas, por eso necesitamos habilitar el uso de otras formas de lenguas vivas. La temática elegida surg",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.52278/3393",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv253f5h2.7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv253f5h2.7",
+            "title": "IMPACTO DEL RESTABLECIMIENTO DE LAS RELACIONES COMERCIALES ENTRE ESTADOS UNIDOS Y CUBA EN LAS EXPORTACIONES DE LOS PAÍSES DEL CARIBE.",
+            "publicationDate": "2017-01-01",
+            "workType": "book-chapter",
+            "authors": [
+              "Roberto Verrier Quiñones"
+            ],
+            "source": "Cuba en sus relaciones con el resto del Caribe",
+            "abstract": "",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.2307/j.ctv253f5h2.7",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.4908195.7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.4908195.7",
+            "title": "EL PROCESO DE PERMEABILIZACIÓN ENTRE EL DERECHO DE CONTRATOS Y EL DERECHO DE LA COMPETENCIA DESLEAL:",
+            "publicationDate": "2023-02-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Consecuencias negociales de las prácticas desleales contra los consumidores. Relaciones entre el Derecho contractual de consumo y el Derecho de la competencia desleal.",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.4908195.7",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.14530",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.14530",
+            "title": "Comportamiento mecánico de las conexiones en los elementos de bambú para estructuras ligeras : el caso de las especies del trópico de Veracruz",
+            "publicationDate": "2022-05-11",
+            "workType": "dissertation",
+            "authors": [
+              "Enrique Roberto Álvarez Castilla"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.14530",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.6035/diferents.6680",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.6035/diferents.6680",
+            "title": "El impulso del ego: la producción museística de los premios Pritzker en las últimas cinco décadas",
+            "publicationDate": "2022-11-25",
+            "workType": "journal-article",
+            "authors": [
+              "Héctor García-Diego Villarías",
+              "María Villanueva Fernández"
+            ],
+            "source": "Diferents. Revista de museus",
+            "abstract": "Durante los últimos cincuenta años el género museístico en arquitectura ha acaparado un importante protagonismo. Por sus singulares implicaciones, ha constituido un campo abonado para el trabajo de los llamados arquitectos estrella –en especial a partir de los años 90–, quienes, en gran medida, han concentrado el trabajo más relevante y espectacular de este periodo en el mudable ámbito de los equipamientos expositivos. En este singular grupo de arquitectos y arquitectas pueden incluirse aquellos que han sido distinguidos con el Pritzker, el más alto reconocimiento que un arquitecto puede recibir en vida. La investigación que sigue trata de evaluar el impacto y relevancia de la labor realizada por este elenco de arquitectos en relación con el diseño y construcción de museos, teniendo en cuenta la especial filiación de los organizadores del galardón con el mundo del arte, y lo representativo y significativo de la obra de estos arquitectos que han sido actores principales del periodo de estudio señalado. El trabajo incluye como fuente de investigación primaria un mapa inédito elaborado por los autores que reúne toda la producción museística a cargo de estos arquitectos y la ordena en ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.6035/diferents.6680",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "a439ac37f745f611b558",
+    "slug": "analisis-de-la-contribucion-del-conectoma-al-comportamiento-en-un-modelo",
+    "title": "Análisis de la contribución del conectoma al comportamiento en un modelo de 302 neuronas de C. elegans",
+    "excerpt": "Un estudio sobre la simulación del nematodo C. elegans sugiere que el mapa de conexiones original es insuficiente para replicar el comportamiento innato sin la adición de conexiones manuales.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2027-01-01T21:41:18.541Z",
+    "tags": [
+      "tecnologia",
+      "biotecnologia",
+      "ciencia",
+      "humanidad"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Limitaciones del conectoma original en la simulación",
+        "paragraphs": [
+          "La investigación utiliza un modelo de red de 302 neuronas basado en el conectoma adulto de C. elegans, situado en un cuerpo bidimensional sobre una placa simulada. Al evaluar el modelo basándose únicamente en el mapa de conexiones publicado, los resultados muestran una capacidad funcional mínima. El modelo no logra ejecutar la mayoría de las habilidades innatas, cumpliendo apenas con 1 o 2 de las 15 marcas de prueba establecidas por los investigadores, lo que plantea interrogantes sobre la suficiencia del mapa de cableado para explicar el comportamiento."
+        ]
+      },
+      {
+        "heading": "Impacto de las conexiones adicionales denominadas 'líneas'",
+        "paragraphs": [
+          "Para mejorar la funcionalidad, se introdujeron manualmente 42 conexiones adicionales, denominadas 'líneas', que aportan entre el 79% y el 95% del impulso a los cinco tipos de células de comando. Tras esta modificación, el modelo mostró un incremento significativo en el desempeño: 15 habilidades alcanzaron sus marcas en al menos 17 de 20 semillas aleatorias. Este cambio sugiere que estas conexiones adicionales son fundamentales para la transición de un modelo inactivo a uno que cumple con la mayoría de los parámetros de comportamiento evaluados."
+        ]
+      },
+      {
+        "heading": "Análisis de la dependencia de los parámetros y estímulos",
+        "paragraphs": [
+          "El estudio observa que los resultados dependen de una mezcla fija de ocho conjuntos de parámetros relacionados, donde el conjunto más débil mostró un desempeño inferior. Un hallazgo relevante es que, incluso al anular todas las conexiones mapeadas entre neuronas, 10 de las 17 habilidades evaluadas aún logran pasar en al menos cuatro de cinco semillas, incluyendo respuestas a estímulos individuales. Esto indica que las 'líneas' añadidas poseen una capacidad intrínseca para sostener parte del comportamiento motor del modelo."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio demuestra que el mapa de conexiones del conectoma de C. elegans, por sí solo, es insuficiente para generar el comportamiento innato en el modelo de 302 neuronas. La funcionalidad depende críticamente de la adición de conexiones manuales que impulsan las células de comando. Aunque el modelo mejora drásticamente con estas adiciones, la dependencia de conjuntos de parámetros específicos y la naturaleza de las conexiones añadidas marcan los límites de la simulación actual."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "How far the wiring goes: added connections carry most of the inborn behavior in a 302-neuron model of C. elegans",
+        "url": "https://arxiv.org/abs/2612.50854"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

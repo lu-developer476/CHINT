@@ -1,0 +1,657 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "e9e4e92779f4f8bcb3ad",
+  "createdAt": "2027-01-01T21:41:08.478Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "openalex-field-https://openalex.org/fields/15",
+    "name": "OpenAlex — Chemical Engineering",
+    "url": "https://doi.org/10.1039/d6dd00225k",
+    "publishedAt": "2027-01-01T00:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Investigadores han desarrollado un sistema basado en un reactor impreso en 3D y visión artificial para democratizar la medición de la cinética de reacción. El dispositivo utiliza una cámara para monitorizar cambios de color en indicadores de pH, permitiendo medir constantes de velocidad de segundo orden en paralelo. El estudio empleó 363 constantes de velocidad de acoplamiento de amidas, validadas mediante 19F NMR, para entrenar un modelo de dos etapas capaz de predecir la reactividad y la constante de velocidad. El trabajo se centra en la integración de hardware accesible y aprendizaje automático para la cinética química.",
+    "research_questions": [
+      "¿Puede un reactor impreso en 3D con visión artificial medir constantes de velocidad de segundo orden de forma precisa?",
+      "¿Es posible entrenar un modelo de aprendizaje automático de dos etapas para predecir la reactividad y la constante de velocidad basándose en datos de cambios de color de pH?",
+      "¿Cómo se comparan los resultados obtenidos mediante visión artificial con la validación por 19F NMR en reacciones de acoplamiento de amidas?"
+    ],
+    "claims_to_verify": [
+      "El reactor basado en cámara puede medir constantes de velocidad de segundo orden en paralelo.",
+      "El modelo de dos etapas entrenado con 363 constantes de velocidad puede predecir la reactividad y la constante de velocidad.",
+      "Los datos de las constantes de velocidad de acoplamiento de amidas fueron validados mediante 19F NMR.",
+      "El sistema utiliza cambios de color de indicadores de pH para la lectura de la cinética."
+    ],
+    "limitations": [
+      "La evidencia no especifica el rango de precisión o error del modelo de aprendizaje automático.",
+      "No se detalla la capacidad de generalización del modelo fuera de las reacciones de acoplamiento de amidas.",
+      "Falta información sobre la durabilidad o estabilidad del reactor impreso en 3D bajo condiciones experimentales prolongadas."
+    ],
+    "suggested_angle": "La democratización de la cinética química mediante la integración de hardware de bajo costo y modelos predictivos de aprendizaje automático.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2027-01-01T21:39:50.516Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "El reactor basado en cámara puede medir constantes de velocidad de segundo orden en paralelo.",
+        "searchedAt": "2027-01-01T21:39:46.494Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1495559802",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1495559802",
+            "doi": null,
+            "title": "Dispositivos fotónicos de medida basados en fibra óptica de polímero",
+            "publicationDate": "2013-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "María Concepción Pulido de Torres"
+            ],
+            "source": "e_Buah",
+            "abstract": "Este trabajo de tesis se realizó con el objetivo de evaluar la viabilidad de la fibra óptica polímero como elemento básico para la fabricación de dispositivos fotónicos de medida. Se ha investigado cómo tratamientos localizados en la fibra en forma de estrechamientos influyen en la capacidad de acoplamiento de luz externa al interior de la fibra. Se han estudiado y caracterizado dos técnicas para realizar dichos estrechamientos: tratamiento químico y tratamiento termomecánico. Por otra parte se ha estudiado la integración en el sistema óptico de la especie química, fluoróforo, que interacciona con el medio proporcionando la capacidad sensora. Se ha evaluado la inmovilización de diferentes fluoróforos en distintas matrices poliméricas. Se presenta por primera vez la inclusión de forma localizada de un fluoróforo en la fibra óptica polimérica. Como prueba de concepto se ha realizado un sensor de medida de concentración de oxígeno en fase gaseosa de una fibra estrechada localmente con un fluoróforo añadido.",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W1495559802",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2594791319",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2594791319",
+            "doi": null,
+            "title": "Caracterización fisicoquímica de diferentes adhesivos basados en cianoacrilato de etilo",
+            "publicationDate": "2015-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Gabriel Estañ-Cerezo"
+            ],
+            "source": "RUA, Repositorio Institucional de la Universidad de Alicante (Universidad de Alicante)",
+            "abstract": "En este trabajo se ha llevado a cabo el estudio de las propiedades fisicoquímicas de polímeros obtenidos mediante polimerización de cianoacrilato de etilo (ECN) empleando diferentes iniciadores y en diferentes medios de polimerización. Además, se ha estudiado el efecto de la realización de un tratamiento térmico posterior al proceso de polimerización del ECN y finalmente se ha estudiado el efecto de la adición al monómero de cianoacrilato de etilo de dos aditivos (sílice hidrofóbica y acrilato de 6-hidroxihexilo) en las propiedades fisicoquímicas de los polímeros obtenidos.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2594791319",
+            "primaryField": "Materials Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2948606845",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2948606845",
+            "doi": "https://doi.org/10.20868/upm.thesis.53173",
+            "title": "Análisis de las secuencias de ATWS en reactores PWR - Westinghouse",
+            "publicationDate": "2018-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "María José Rebollo Mena"
+            ],
+            "source": null,
+            "abstract": "----------ABSTRACT---------- The Anticipated Transient Without SCRAM (ATWS) sequences have been analyzed over the years since they are presented as possible questionable beyond-design-basis events in the 60s. The evolution of the ATWS sequences has gone through several interest phases, being 10 CFR 50.62 rule the most important. Currently, the sequence of ATWS is under the outlook of power uprate and Uncertainty Exposure Time reduction. This thesis offers an ATWS sequence analysis of a PWR reactor from the phenomenological perspective including safety analysis. The main objectives of the thesis are: (1) Detailed analysis of Loss of Normal Feedwater without SCRAM (LONF-ATWS) sequence including sensitivity analysis to human parameters, systems and actions. Damage Domain application of ISA met-hodology to obtain the impact of RCS pressure due to uprate and the optimization of the times of action of the AMSAC and analysis of importance of the different phenomena (2) Verification of success criteria of the generic event tree (GET) headings proposed, and quantification of the GET including the probabilities of failure obtained from headers and their minimum sets of failure (3) Analysis o",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.20868/upm.thesis.53173",
+            "primaryField": "Energy"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2605488542",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2605488542",
+            "doi": null,
+            "title": "Utilización del metano generado en un reactor anaerobio como fuente de energía en una industria de gaseosas",
+            "publicationDate": "2006-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Ary Mauricio Burbano Cendales"
+            ],
+            "source": "Ciencia Unisalle (Universidad de La Salle)",
+            "abstract": "El propósito de esta tesis fue demostrar la viabilidad de la utilización del biogás en el sector industrial, el proyecto se llevó a cabo en las instalaciones de la empresa Gaseosas Del Llano Postobon S.A, más exactamente en la planta de tratamiento de agua residual de la empresa. El caudal de vertimiento de agua azucarada era de 4m3 /h, con una carga orgánica de 204Kg DQO /día. La producción de biogás en la PTAR era de 15.2m3 /h. Para determinar su composición se llevó a cabo, una caracterización a la salida de la conducción, caracterizando metano, ácido sulfhídrico y dióxido de carbono. A partir de esta medición se propuso diseñar un sistema para la remoción de H2S ya que se encontraba con una concentración de 230 ppm, muy por arriba de la tolerable por el ser humano. Se decidió, diseñar tres torres de lecho fijo para comparar la eficiencia de cada uno. Estos se diferenciaron por su área y su posición vertical u horizontal. Como medio se utilizó óxido de hierro que se ubicó dentro de cada uno de las torres. El biogás fue conducido por manguera para gas de ½” el cual condujo el biogás a las torres para posteriormente utilizarlo como fuente de energía. A la salida de cada torre se m",
+            "citedByCount": 3,
+            "url": "https://openalex.org/W2605488542",
+            "primaryField": "Energy"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W3112327440",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3112327440",
+            "doi": null,
+            "title": "Método y procedimientos de clonación artificial de controladores basados en técnica de inteligencia artificial",
+            "publicationDate": "2006-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Javier Antonio Ballesteros Ricaurte",
+              "Alonso Guevara"
+            ],
+            "source": "Repositorio Institucional UNAB (Universidad Autónoma de Bucaramanga)",
+            "abstract": "Los Algoritmos Genéticos son procedimientos adaptativos para la búsqueda de soluciones en espacios complejos inspirados en la evolución biológica, con patrones de operaciones basados en el principio Darwiniano de reproducción y supervivencia de los individuos que mejor se adaptan al entorno en que viven. En este trabajo se presenta un estudio sobre los Algoritmos Genéticos y la Lógica Difusa, en el desarrollo una metodología propuesta para replicar las funciones de un controlador (desconociendo su Firmware), utilizando procedimientos de obtención del conjunto de reglas de inferencia, agrupamiento difuso, para después aplicar el desarrollo del algoritmo genético simple con algunas alteraciones, buscando el objetivo del trabajo propuesto.",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W3112327440",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "crossref:10.31428/10317/9347",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31428/10317/9347",
+            "title": "Gestión del riego basado en la velocidad de infiltración del agua en el suelo mediante lisimetría de pesada",
+            "publicationDate": "2021-05-04",
+            "workType": "dissertation",
+            "authors": [
+              "Laura Ávila Dávila"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31428/10317/9347",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.22370/sst.2025.13.5477",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.22370/sst.2025.13.5477",
+            "title": "Anemómetro para medir velocidad de fluidos Basado en Arduino",
+            "publicationDate": "2025-11-29",
+            "workType": "journal-article",
+            "authors": [
+              "Tatiana Duran",
+              "Facundo Olea",
+              "Rodolfo Dematte",
+              "Josefina Huespe",
+              "Raúl Pérez"
+            ],
+            "source": "Serie Selección de Textos",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.22370/sst.2025.13.5477",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.21528/cbrn2009-058",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.21528/cbrn2009-058",
+            "title": "CONTROL DE VELOCIDAD CON CONPENSACIÓN DE DESLIZAMIENTO EN LAS RUEDAS DE UNA BASE HOLONÓMICA USANDO UN NEUROCRONTROLADOR BASADO EN EL MODELO NARMA-L2",
+            "publicationDate": "2016-12-05",
+            "workType": "proceedings-article",
+            "authors": [
+              "César A. Peña F.",
+              "Jés J. F. Cerqueira"
+            ],
+            "source": "Anais do 9. Congresso Brasileiro de Redes Neurais",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.21528/cbrn2009-058",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.16192223.7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.16192223.7",
+            "title": "Gaitania:",
+            "publicationDate": "2018-10-30",
+            "workType": "book-chapter",
+            "authors": [
+              "Nicolás Torres Echeverry"
+            ],
+            "source": "El Estado en la periferia",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.16192223.7",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.32870/ac.v6i1.18240",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.32870/ac.v6i1.18240",
+            "title": "Interacción del tipo de entrenamiento y el tipo de respuesta de igualación en transferencia en una discriminación condicional de segundo orden",
+            "publicationDate": "1998-06-01",
+            "workType": "journal-article",
+            "authors": [
+              "Emilio Ribes-Iñesta",
+              "Adolfo Castillo"
+            ],
+            "source": "ACTA COMPORTAMENTALIA",
+            "abstract": "Se evaluó la interacción entre dos tipos de entrenamiento, observacional e instrumental, y el uso de respuestas verbales o no verbales en la transferencia y mantenimiento de una discriminación condicional de segundo orden. Participaron 16 estudiantes universitarios de ambos sexos que fueron asignados al azar a cuatro grupos experimentales distintos. Dos grupos fueron expuestos a dos fases de entrenamiento instrumental y a dos pruebas de transferencia, uno de ellos con respuesta verbal de igualación y otro con respuesta no verbal. Los otros dos grupos fueron expuestos a dos fases de entrenamiento observacional y a dos pruebas de transferencia, uno de ellos con respuesta verbal de igualación y otro con respuesta no verbal. Los resultados mostraron altos porcentajes de adquisición y mantenimiento en casi todos los sujetos. En cambio, solo los sujetos que emplearon respuesta de igualación verbal mostraron altos porcentajes de transferencia. Se examinan estos resultados en términos de la interacción de las respuestas verbales de descripción con las propiedades instruccionales de los estímulos de segundo orden.",
+            "citedByCount": 5,
+            "url": "https://doi.org/10.32870/ac.v6i1.18240",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El modelo de dos etapas entrenado con 363 constantes de velocidad puede predecir la reactividad y la constante de velocidad.",
+        "searchedAt": "2027-01-01T21:39:47.837Z",
+        "resultCount": 12,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 2
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2740213418",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2740213418",
+            "doi": null,
+            "title": "Desarrollo e integración de modelos mecanísticos de proceso para la evaluación de odorantes y GEI de una planta de tratamiento de aguas residuales urbanas",
+            "publicationDate": "2017-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Fabio Carrera-Chapela"
+            ],
+            "source": "Repositorio institucional da Universidade de Santiago de Compostela (University of Santiago de Compostela)",
+            "abstract": "Durante el proceso de depuración del agua residual urbana se produce la liberación de compuestos gaseosos (algunos olorosos) provocando diferentes tipos emisiones gaseosas a la atmósfera. El origen de los compuestos gaseosos emitidos puede deberse tanto a la desorción de sustancias contenidas en el seno del agua residual resultante de los efluentes de las actividades que la desechan, como a la generación de nuevas sustancias durante el proceso de depuración. En este trabajo de investigación se ha desarrollado un modelo dinámico mecanístico que describe el efecto de la microbiología en la generación y transferencia líquido-gas de metano y de sulfuro de hidrógeno en EDARs, siendo este último como principal sustancia odorante bajo condiciones de operación anaerobias. Los resultados alcanzados en este trabajo, se demuestra que la aplicación de modelos mecanísticos de emisiones a las EDARs resultaría factible y de gran utilidad para el control de dichas plantas, proporcionando además una mejora sustancial de la información de emisiones empleada en los modelos de dispersión atmosférica y en las regulaciones sobre calidad del aire que afectan a este tipo de plantas; con especial incidenci",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2740213418",
+            "primaryField": "Chemical Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4393095108",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4393095108",
+            "doi": "https://doi.org/10.35376/10324/66922",
+            "title": "La inteligencia artificial como herramienta para la detección de patrones de inmunodeficiencia en el lupus eritematoso sistémico",
+            "publicationDate": "2024-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Iciar Usategui‐Martín"
+            ],
+            "source": "UVaDOC UVaDOC University of Valladolid Documentary Repository (University of Valladolid)",
+            "abstract": "There is a link between autoimmune diseases such as SLE and primary immunodeficiency, with common genetic bases and shared clinical manifestations. Secondary immunodeficiency due to treatments is also a common problem. In addition, infections remain one of the main causes of early mortality in patients with SLE. Machine learning (ML), a branch of artificial intelligence, is capable of processing large amounts of data and identifying patterns, which is why it has been applied in different medical areas. This study proposes an ML system to help diagnose patients with SLE and immunodeficiency traits. The sample was taken from the group of patients diagnosed with SLE and being monitored by the Systemic Autoimmune Diseases Unit of the Internal Medicine Service of the University Clinical Hospital of Valladolid. After analyzing its characteristics, it was concluded that it was a solid sample for the study, in which the traits of immunodeficiency and its infectious complications were a reality. The main predictors of immunodeficiency were: weight loss, mucous ulcers, anti-MS antibodies and concurrent dose of hydroxychloroquine, with previous exposure to rituximab or corticosteroids being o",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35376/10324/66922",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2918582006",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2918582006",
+            "doi": null,
+            "title": "Biología molecular del virus de la Hepatitis C en la toma de decisiones clínicas",
+            "publicationDate": "2018-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Diego Rodríguez Cano"
+            ],
+            "source": "Universidad de Córdoba Insitutional Repository (Universidad de Córdoba)",
+            "abstract": "The search for markers that can predict this natural history of the disease facilitates clinical decision making. The identification of genetic markers facilitates the management of the information, due to they are markers that remain stable throughout the entire infectious process without alteration with the evolution of the disease. This fact is an improvement over the classic biochemical marker, which itself is influenced by the state of the disease in which it is determined. Immunological genetic markers are of great interest. Natural immunity is the main defense barrier against viruses. In addition, they are related to inflammatory processes, so they are in direct connection with some of the complications that result from infection with the hepatitis C virus (HCV). The aim of this work is to search for immunological genetic markers that can explain the natural evolution of hepatitis C virus infection in the patient coinfected with the human immunodeficiency virus (HIV), addressing three clinical points of especial interest, such liver fibrosis progression, identification of patients with high likelihood of experience spontaneous viral clearance, and early prediction of treatme",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2918582006",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2141773113",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2141773113",
+            "doi": null,
+            "title": "Creación de macros en VBA de CorelDRAW para mejorar los tiempos de desarrollo de un diseño gráfico aplicada a la imprenta Black Net",
+            "publicationDate": "2009-01-06",
+            "workType": "dissertation",
+            "authors": [
+              "Percy Yllanes Meza"
+            ],
+            "source": "renati",
+            "abstract": "The present work of application tries to emphasize the importance that is had on having chosen technologies of modern control that allow to produce in ideal form the milling plant Gold Mill of the Mining company Yanacocha S.R.L. For the correct recovery of the valuable mineral (Gold in solution). This Plant arises as need of the company to treat minerals with particular characteristics (Minerals with presence of sulfurated copper), very different from the already known ones for Miner Yanacocha in his other plants of golden recovery. The constant operation of the milling plant has allowed us to determine that independently of this mineralogy it specifies, inclusive for the same type of mineral, the response in the operation of the Grinding SAG has a moderate degree of complexity. Before this reality it is indispensable to adopt strategies of control to maximize the tried tonnage supporting an identical product to the requirements, for the later processes of golden recovery. The principal problem that is had nowadays in the operation of this plant is the variability of the recovery of the valuable mineral and the increase in the consumption of the reagent lixiviante (independently of",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2141773113",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W4368370117",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4368370117",
+            "doi": "https://doi.org/10.20868/upm.thesis.73589",
+            "title": "Tratamientos avanzados para la regeneración de aguas residuales",
+            "publicationDate": "2023-02-06",
+            "workType": "dissertation",
+            "authors": [
+              "Sonia Guerra Rodríguez"
+            ],
+            "source": null,
+            "abstract": "The current water crisis has led to an increased interest in the search for non-conventional resources in recent years, with the aim of reducing the stress to which freshwater bodies are subjected. In this context, the reuse of reclaimed wastewater is seen as an effective alternative to significantly increase the volume of water available, while promoting the circular economy in the sector. However, several studies have detected the presence of pollutants in the effluents of conventional wastewater treatment plants, which could be a handicap for their reuse. Among the undesirable compounds detected are numerous contaminants of emerging concern and biological contaminants (microorganisms and antibiotic resistance genes). To obtain higher quality water, tertiary treatments are frequently used, with chlorination being one of the most used techniques. However, this technology has a major drawback: the generation of potentially harmful disinfection by-products. In response to this problem, many non-conventional tertiary treatments have been developed, including advanced oxidation processes that generate highly reactive species capable of degrading organic pollutants and simultaneously i",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.20868/upm.thesis.73589",
+            "primaryField": "Environmental Science"
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.39978",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.39978",
+            "title": "La transformación de las grandes estaciones europeas con la llegada de la Alta Velocidad. El caso de Atocha",
+            "publicationDate": "2022-05-11",
+            "workType": "dissertation",
+            "authors": [
+              "Borja Aróstegui Chapa"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.39978",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.6299",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.6299",
+            "title": "Propuesta de modelo para elaborar la función intensidad–velocidad en tramos específicos de carreteras de dos carriles en la comunidad de Madrid",
+            "publicationDate": "2022-09-26",
+            "workType": "dissertation",
+            "authors": [
+              "Miguel Núñez Fernández"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.6299",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.dz010q391",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.dz010q391",
+            "title": "La dinámica atmosférica y el cálculo de campos de velocidad de mesoescala consistente con el balance de masa a través de la formulación variacional",
+            "publicationDate": "2023-03-28",
+            "workType": "dissertation",
+            "authors": [
+              "Ángel Martín Ramírez Rabelo"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.dz010q391",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.19083/tesis/650404",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.19083/tesis/650404",
+            "title": "Propuesta de un modelo con velocidad variable como mejora de la congestión vehicular en la vía expresa Javier Prado, entre el óvalo Monitor Huáscar y Paseo de la República",
+            "publicationDate": "2020-12-01",
+            "workType": "dissertation",
+            "authors": [
+              "Walter Fausto Assina Flores",
+              "Juan Diego Masías Saldarriaga"
+            ],
+            "source": null,
+            "abstract": "La congestión vehicular es uno de los problemas que más afecta la calidad de vida en la ciudad de Lima y demás ciudades del mundo, aumentando los tiempos de viajes, generando pérdidas económicas, y contaminando el planeta, ante ello es importante buscar soluciones que permitan mitigar dichos problemas mencionados anteriormente. El sistema de velocidad variable es una herramienta de gestión del tránsito enfocada disminuir los límites de velocidad permitidos en una vía analizando el flujo de vehículos que recorren la vía, principalmente en horas pico, para asegurar un flujo continuo y evitar la formación de cuellos de botella y colas a lo largo de la vía. El presente proyecto de tesis tiene como objetivo principal evaluar los beneficios que se obtienen al aplicar el sistema de velocidad variable en la vía expresa Javier Prado, entre el óvalo Monitor Huáscar y la avenida Paseo de la República en la ciudad de Lima. Para ello, se realizó una comparación del comportamiento del tráfico haciendo uso del sistema de velocidad variable y el comportamiento del tráfico bajo la situación actual. Comparando las densidades obtenidas durante los aforos realizados y la simulación, se obtuvo una redu",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.19083/tesis/650404",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.29177",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.29177",
+            "title": "Predicción de la velocidad crítica de flameo mediante el uso de modelos aeroelásticos extrapolados en tiempo real con datos de vuelo",
+            "publicationDate": "2022-05-11",
+            "workType": "dissertation",
+            "authors": [
+              "José Casado Corpas"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.29177",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:33410315",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3324/haematol.2020.s3",
+            "title": "LXII Congreso Nacional de la SEHH, XXXVI Congreso Nacional de la SETH Virtual, 26-30 de octubre, 2020.",
+            "publicationDate": "2020-10-23",
+            "workType": null,
+            "authors": [
+              "The Authors"
+            ],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3324/haematol.2020.s3",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC6187869",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LX Congreso Nacional de la Sociedad Española de Hematología y Hemoterapia Granada, España, 11-13 de octubre, 2018",
+            "publicationDate": "2018-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC6187869",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      },
+      {
+        "claim": "Los datos de las constantes de velocidad de acoplamiento de amidas fueron validados mediante 19F NMR.",
+        "searchedAt": "2027-01-01T21:39:49.430Z",
+        "resultCount": 6,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 1
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4281759659",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4281759659",
+            "doi": "https://doi.org/10.36443/10259/6692",
+            "title": "Arilglioxales en reacciones Passerini y Ugi. Síntesis de heterociclos",
+            "publicationDate": "2021-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Pablo Pertejo"
+            ],
+            "source": "Repositorio Institucional de la Universidad de Burgos (University of Burgos)",
+            "abstract": "Los compuestos heterocíclicos son núcleos muy importantes en el desarrollo de nuevos fármacos por la amplia variedad de propiedades farmacológicas que poseen. Esta tesis se ha centrado en el desarrollo de nuevas metodologías sintéticas de sistemas con un gran impacto como son los núcleos de benzodiazepina, quinazolinas, piperazinas o lactonas, utilizando como eje central las reacciones multicomponente. La tesis se ha dividido en cuatro capítulos: En el primero, “Tautomería cetoenólica en aductos Passerini y Ugi”, se hace un estudio de la tautomería y reactividad de las β-cetoamidas obtenidas en reacciones Passerini y Ugi utilizando arilglioxales como reactivos de partida, equilibrio que se ha estudiado desde el punto de vista teórico y experimental. Además, se ha abordado la síntesis de γ-lactonas y γ-lactamas, y de derivados del ácido 2-hidroxiglutárico. En el segundo, denominado “Síntesis de 1,4-benzodiazepinas”, se desarrolla la síntesis de dos familias de benzodiazepinas, 3H‐benzo[e][1,4]diazepin‐(4H)‐5‐onas y 4,5‐dihidro‐3H-benzo[e][1,4]diazepinas, sistemas de estabilidad muy diferente, lo que se ha estudiado a través de cálculos computacionales. Además, se ha abordado el estu",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.36443/10259/6692",
+            "primaryField": "Chemistry"
+          },
+          {
+            "recordId": "crossref:10.3997/2214-4609-pdb.111.93",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3997/2214-4609-pdb.111.93",
+            "title": "Identificación De Fallas Profundas Mediante Los Datos De Velocidad De Intervalo.",
+            "publicationDate": "2006",
+            "workType": "proceedings-article",
+            "authors": [
+              "J. Diaz",
+              "G. Miro"
+            ],
+            "source": "9th Simposio Bolivariano - Exploracion Petrolera en las Cuencas Subandinas",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3997/2214-4609-pdb.111.93",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.29177",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.29177",
+            "title": "Predicción de la velocidad crítica de flameo mediante el uso de modelos aeroelásticos extrapolados en tiempo real con datos de vuelo",
+            "publicationDate": "2022-05-11",
+            "workType": "dissertation",
+            "authors": [
+              "José Casado Corpas"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.29177",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4060/cd0366es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4060/cd0366es",
+            "title": "Preparación de los datos para alimentar los enfoques de evaluación y de gestión en las pesquerias con limitación de datos",
+            "publicationDate": "2024-09-23",
+            "workType": "edited-book",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4060/cd0366es",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26640/cecoldo.dataset_00222",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26640/cecoldo.dataset_00222",
+            "title": "Conjunto de datos de velocidad y dirección del viento obtenidos en los cruceros oceanográficos 'Golfo de Urabá' realizados en Colombia en 2010",
+            "publicationDate": "2022-10-19",
+            "workType": null,
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26640/cecoldo.dataset_00222",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv1xxvwr.35",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv1xxvwr.35",
+            "title": "¿Cuáles fueron las preferencias electorales de los pueblos indígenas en las elecciones de 1997 y 2000?",
+            "publicationDate": "2018-06-20",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Los pueblos indígenas de México",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.2307/j.ctv1xxvwr.35",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "e9e4e92779f4f8bcb3ad",
+    "slug": "democratizacion-de-la-cinetica-de-reaccion-mediante-vision-artificial-y",
+    "title": "Democratización de la cinética de reacción mediante visión artificial y aprendizaje automático",
+    "excerpt": "Un nuevo sistema integra reactores impresos en 3D y modelos de aprendizaje para la medición de constantes de velocidad en procesos de acoplamiento de amidas.",
+    "category": "humanidad",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2027-01-01T21:41:18.543Z",
+    "tags": [
+      "humanidad",
+      "social-sciences",
+      "various-chemistry-research-topics",
+      "physical-organic-chemistry-and-reaction-kinetics",
+      "innovative-microfluidic-and-catalytic-techniques-innovation"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Arquitectura del sistema de medición",
+        "paragraphs": [
+          "La investigación propone un dispositivo basado en un reactor impreso en 3D equipado con una cámara para la monitorización de procesos químicos. El sistema utiliza la lectura de cambios de color en indicadores de pH para determinar constantes de velocidad de segundo orden de manera paralela. Este enfoque busca integrar hardware de bajo coste con capacidades de visión artificial para facilitar el acceso a la medición cinética, desplazando la dependencia de equipos de monitorización más complejos hacia una configuración más automatizada y distribuida."
+        ]
+      },
+      {
+        "heading": "Entrenamiento del modelo predictivo",
+        "paragraphs": [
+          "Para el desarrollo de la capacidad predictiva, el trabajo emplea un conjunto de 363 constantes de velocidad de acoplamiento de amidas. Estos datos fueron validados mediante técnicas de RMN de 19F, asegurando la precisión de los valores utilizados para el entrenamiento. A partir de esta base de datos, se ha implementado un modelo de dos etapas diseñado para predecir tanto la reactividad como la constante de velocidad específica. El modelo busca establecer una correlación entre la información visual capturada y los parámetros cinéticos fundamentales."
+        ]
+      },
+      {
+        "heading": "Alcance y metodología de validación",
+        "paragraphs": [
+          "El enfoque metodológico se centra en la integración de la visión artificial con la cinética química tradicional. La validación de los datos de entrenamiento mediante RMN de 19F constituye un pilar central para la fiabilidad del modelo de dos etapas presentado. No obstante, el estudio se delimita al uso de constantes de velocidad de acoplamiento de amidas para el entrenamiento del algoritmo, lo que define el ámbito de aplicación de las predicciones actuales. El éxito del sistema reside en la capacidad de traducir cambios cromáticos en datos cinéticos cuantificables."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El trabajo demuestra la viabilidad de un sistema de bajo coste para la medición de cinética química mediante reactores 3D y visión artificial. Los hallazgos se basan en un modelo de dos etapas entrenado con 363 constantes de acoplamiento de amidas validadas por RMN, aunque su aplicación queda circunscrita a los parámetros de reactividad y velocidad analizados en el estudio original."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Democratizing reaction kinetics through machine vision and learning",
+        "url": "https://doi.org/10.1039/d6dd00225k"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "ba0a228608fda3dd98ec",
+  "createdAt": "2027-01-01T21:40:36.256Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.49247",
+    "publishedAt": "2027-01-01T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio evalúa ZizkaDB, una base de datos nativa para agentes de IA, frente a regulaciones como la Ley de IA de la UE, DORA y el RGPD. Mediante once experimentos, se analiza la capacidad del sistema para mantener registros verificables, prevenir la manipulación de datos y gestionar el borrado de información personal. Los resultados muestran que el verificador offline detectó 9 de 17 clases de cambios realizados por un escritor, mientras que un auditor con exportaciones detectó 15. El estudio también cuantifica la persistencia de datos tras una solicitud de borrado en archivos, logs y copias de seguridad, y mide la latencia en la suspensión de agentes y la revocación de acceso.",
+    "research_questions": [
+      "¿Cómo cumple ZizkaDB con las obligaciones de registro, integridad y supervisión de la Ley de IA de la UE, DORA y el RGPD?",
+      "¿Qué eficacia tienen los mecanismos de detección de cambios (servidor, verificador offline y auditor) frente a diferentes tipos de manipulación de datos?",
+      "¿Cuál es el alcance y la persistencia de los datos tras ejecutar un proceso de borrado según el RGPD?"
+    ],
+    "claims_to_verify": [
+      "ZizkaDB permite reconstruir cadenas causales y estados pasados de forma exacta.",
+      "El verificador offline detecta 9 de 17 clases de cambios realizados por un escritor de la base de datos.",
+      "El borrado de una persona elimina sus datos de filas, índices, vectores, cachés y logs, pero los bytes permanecen hasta un VACUUM FULL.",
+      "La suspensión de un agente detiene su acción en un tiempo mediano de 5 ms.",
+      "El acceso termina en un tiempo mediano de 8 ms tras la desaprovisionación en un proveedor de identidad."
+    ],
+    "limitations": [
+      "Se identifican dos tipos de ataques que ningún mecanismo de control puede detectar.",
+      "La persistencia de datos tras el borrado en archivos de la base de datos y logs requiere un proceso de VACUUM FULL para su eliminación total.",
+      "Los resultados de detección varían significativamente según si se usa el servidor, un verificador offline o un auditor con exportaciones."
+    ],
+    "suggested_angle": "Evaluación técnica de la eficacia de ZizkaDB para garantizar el cumplimiento normativo y la integridad de datos en entornos de agentes de IA regulados.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2027-01-01T14:52:17.840Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "ZizkaDB permite reconstruir cadenas causales y estados pasados de forma exacta.",
+        "searchedAt": "2027-01-01T14:52:09.822Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.15729/nanocellnews.2014.08.05.003",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15729/nanocellnews.2014.08.05.003",
+            "title": "PRODUÇÃO DE NANOMATERIAIS AUTO-ORGANIZÁVEIS: Novo método permite a produção de nanomateriais com forma de bolachas finas",
+            "publicationDate": "2014-08-04",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Nanocell News",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15729/nanocellnews.2014.08.05.003",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5585/exactaep.v13n2.5650",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5585/exactaep.v13n2.5650",
+            "title": "Utilizando a satisfação dos usuários como forma de avaliação de um enterprise resource planning",
+            "publicationDate": "2015-12-21",
+            "workType": "journal-article",
+            "authors": [
+              "Adriane Pedroso Dias Ferreira"
+            ],
+            "source": "Exacta",
+            "abstract": "O constante avanço da informática tem feito com que muitas O constante avanço da informática tem feito com que muitas instituições de ensino mudem radicalmente as suas estratégias de tecnologia da informação e invistam uma grande quantidade de recursos financeiros nesse setor. A avaliação de tais investimentos tem sido apontada na literatura como um dos pontos críticos e determinantes para o sucesso do investimento. Neste artigo, avaliaram-se os resultados da aplicação de um instrumento de pesquisa utilizado para medir a satisfação dos usuários por meio de uma pesquisa survey realizada em um Núcleo de Ensino em Natal/RN. A avaliação pelos usuários objetiva verificar se o sistema ERP adquirido atende as necessidades da empresa. Os resultados obtidos demonstraram que (i) o instrumento é aplicável na avaliação do sistema e (ii) os investimentos para aquisição de um sistema ERP produziram impactos positivos na produtividade, no controle gerencial e na satisfação dos usuários, segundo a percepção destes.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5585/exactaep.v13n2.5650",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv301gx0.13",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv301gx0.13",
+            "title": "La Unión Europea ante el espejo:",
+            "publicationDate": "2018-07-05",
+            "workType": "book-chapter",
+            "authors": [
+              "José Martín",
+              "Pérez de Nanclares"
+            ],
+            "source": "Nuevas narrativas para Europa",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv301gx0.13",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15729/nanocellnews.2014.06.03.006",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15729/nanocellnews.2014.06.03.006",
+            "title": "PRODUÇÃO DE NANOMATERIAIS AUTO-ORGANIZÁVEIS: Novo método permite a produção de nanomateriais com forma de bolachas finas",
+            "publicationDate": "2014-06-03",
+            "workType": "journal-article",
+            "authors": [
+              "Rebecca Vasconcellos Botelho de Medeiros",
+              "Rodrigo R. Resende"
+            ],
+            "source": "Nanocell News",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15729/nanocellnews.2014.06.03.006",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.f9cdjdvtr",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.f9cdjdvtr",
+            "title": "Un simple apretón de manos permite evaluar el estado de salud infantil",
+            "publicationDate": "2026-05-13",
+            "workType": "posted-content",
+            "authors": [
+              "Javier Brazo-Sayavera",
+              "Cristina Cadenas-Sanchez",
+              "Julio Pitti",
+              "Antonio Hermoso"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.f9cdjdvtr",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El verificador offline detecta 9 de 17 clases de cambios realizados por un escritor de la base de datos.",
+        "searchedAt": "2027-01-01T14:52:14.318Z",
+        "resultCount": 7,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 2
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W1551027388",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1551027388",
+            "doi": "https://doi.org/10.4995/thesis/10251/1832",
+            "title": "Aportaciones al reconocimiento automático de texto manuscrito",
+            "publicationDate": "2007-10-25",
+            "workType": "dissertation",
+            "authors": [
+              "Moisés Pastor Gadea"
+            ],
+            "source": "RiuNet (Universitat Politècnica de València)",
+            "abstract": "En esta tesis se estudia el problema de la robustez en los sistemas de reconocimiento automático de texto manuscrito off-line. Los sistemas de reconocimiento automático de texto manuscrito estarán maduros para su uso generalizado, cuando sean capaces de ofrecer a cualquier usuario, sin ningún tipo de preparación o adiestramiento para su utilización, una productividad razonable. Se hace necesario pues, construir sistemas flexibles y robustos en cuanto a la entrada, de tal manera que no se requiera del escritor ningún esfuerzo extra, que no haría si escribiese para ser leído por un humano. La intención del preproceso de la señal es hacer el sistema invariante a fuentes de variabilidad que no ayuden a la clasificación. En la actualidad no hay definida una solución general para conseguir invariabilidad al estilo de escritura, y cada sistema desarrolla la suya ad-hoc. En esta tesis se explorarán diferentes métodos de normalización de la señal de entrada off-line. Para ello se hace un amplio estudio de algoritmos de preproceso, tanto a nivel de toda la imagen: umbralización, reducción del ruido y corrección del desencuadre; como a nivel de texto: slope, slant y normalización del tamaño d",
+            "citedByCount": 16,
+            "url": "https://doi.org/10.4995/thesis/10251/1832",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7161250938",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7161250938",
+            "doi": "https://doi.org/10.5281/zenodo.20195539",
+            "title": "Inteligencia Relacional",
+            "publicationDate": "2026-05-15",
+            "workType": "article",
+            "authors": [
+              "Daniel Ricardo Novoa"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.20195539",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.128504",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.128504",
+            "title": "Efectos de la administración de un inhibidor de la recaptación de serotonina, Sertralina, sobre los cambios inducidos por el estrés prenatal",
+            "publicationDate": "2019-07-24",
+            "workType": "dissertation",
+            "authors": [
+              "Inês Pereira de Figueiredo"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.128504",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15446/ideasyvalores.v71n178.74066",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15446/ideasyvalores.v71n178.74066",
+            "title": "El papel de la Economía Política en el proyecto filosófico de Adam Smith. Su estudio a la luz de los principales cambios realizados por el autor en las reediciones de La Teoría de los Sentimientos Morales y de La Riqueza de las Naciones",
+            "publicationDate": "2022-01-31",
+            "workType": "journal-article",
+            "authors": [
+              "Pilar Piqué"
+            ],
+            "source": "Ideas y Valores",
+            "abstract": "Se discute el principio de simpatía que Smith desarrolla en la primera edición de La teoría de los sentimientos morales (TSM), enfatizando en qué sentido lo considera insuficiente para lograr cohesión en la sociedad comercial. Se argumenta que Smith concibe a La riqueza de las naciones como parte de su misión por desarrollar una teoría de la jurisprudencia, y que en dicha obra enfatiza los peligros que se engendran en la sociedad comercial y las consecuentes dificultades para que esta logre ser una sociedad civilizada. Se arguye que tales peligros y dificultades conducen a Smith a trabajar en el campo de la ética de la virtud, incorporando la Parte VI de la última edición de la TSM",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15446/ideasyvalores.v71n178.74066",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.7764/tesisuc/edu/47377",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/tesisuc/edu/47377",
+            "title": "Números, porcentajes y desviaciones : el desafío de los datos para la mejora escolar : un análisis local de la valoración y uso de datos educativos para la mejora escolar por parte de 13 directores de colegios particulares subvencionados",
+            "publicationDate": "2023-03-09",
+            "workType": "dissertation",
+            "authors": [
+              "Sonia Catalina Durán Jara"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/tesisuc/edu/47377",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31819/9783964565693-004",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31819/9783964565693-004",
+            "title": "CRITERIOS DE LA PRESENTE EDICIÓN",
+            "publicationDate": "2006-12-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Puig por Puig",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31819/9783964565693-004",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5944/aldaba.28.1996.20375",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5944/aldaba.28.1996.20375",
+            "title": "La partida de bautismo y otros datos inéditos para la biografía del poeta áureo sevillano Hernando de Soria Galvarro. (Un caso más de un escritor en el seno de una familia de comerciantes indianos)",
+            "publicationDate": "1996-10-01",
+            "workType": "journal-article",
+            "authors": [
+              "Mercedes Cobos"
+            ],
+            "source": "Aldaba",
+            "abstract": "-",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5944/aldaba.28.1996.20375",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El borrado de una persona elimina sus datos de filas, índices, vectores, cachés y logs, pero los bytes permanecen hasta un VACUUM FULL.",
+        "searchedAt": "2027-01-01T14:52:16.468Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.64628/aao.fk9agsfhd",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.fk9agsfhd",
+            "title": "¿Puede un algoritmo predecir el sexo de una persona a partir de los datos de su cerebro?",
+            "publicationDate": "2022-07-04",
+            "workType": "posted-content",
+            "authors": [
+              "Carla Segura"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.fk9agsfhd",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.s5dfxwuja",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.s5dfxwuja",
+            "title": "El viaje de un vial de Pfizer desde un laboratorio en Missouri hasta el brazo de una persona en Bangladesh",
+            "publicationDate": "2021-12-07",
+            "workType": "posted-content",
+            "authors": [
+              "Ravi Anupindi"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.s5dfxwuja",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.35139430.7",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.35139430.7",
+            "title": "Neurociencias, neurotecnologías y derecho:",
+            "publicationDate": "2025-07-17",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La protección de Datos Cerebrales o Neurodatos",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.35139430.7",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18800/9786123172749.033",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18800/9786123172749.033",
+            "title": "«Quizás no se puede crear una utopía, pero sí se puede cambiar hasta crear un país mejor, un país más justo, más igualitario, más equitativo, menos violento»",
+            "publicationDate": "2017",
+            "workType": "book-chapter",
+            "authors": [
+              "Jimena Ledgard"
+            ],
+            "source": "La ilusión de un país distinto: cambiar el Péru: de una generación a otra",
+            "abstract": "En mi caso —me imagino que no es lo mismo que pasa con otras personas—, no encuentro un momento definitorio que me haya hecho pensar que debo asumir una responsabilidad personal en la transformación del país. Creo que fue un proceso continuo. Y sigue siéndolo. La relación con el Perú, en general, es una relación compleja y que atraviesa por subibajas que determinan qué tanto uno quiere o no involucrarse en el desarrollo de su país. Porque es un país difícil.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18800/9786123172749.033",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.7238/o.n16.2115",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7238/o.n16.2115",
+            "title": "¿Es posible un desarrollo económico y social sostenible? Una nota crítica sobre el «valor» de los ODS",
+            "publicationDate": "2021-11-30",
+            "workType": "journal-article",
+            "authors": [
+              "Joan Torrent-Sellens"
+            ],
+            "source": "Oikonomics",
+            "abstract": "Este artículo analiza la conexión que ha realizado la economía científica entre el desarrollo económico y la sostenibilidad social. Partiendo de la idea clásica del valor en el capitalismo, el artículo revisa las principales aportaciones que la economía clásica, neoclásica, heterodoxa y las síntesis modernas han efectuado sobre la posibilidad de un desarrollo económico socialmente sostenible. A partir de esta revisión, se llega a la necesidad de construir una nueva economía del valor sostenible y se analizan sus principales dimensiones, en especial el papel que deberían jugar las empresas, los mercados y el gobierno. En la investigación sobre el encaje entre las nuevas formas sostenibles de generar valor y los objetivos de desarrollo sostenible (ODS), los resultados obtenidos son desfavorables. Los ODS deben modificar sustancialmente su aproximación y metodología para poder avanzar hacia un valor económico más socialmente sostenible.",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.7238/o.n16.2115",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "ba0a228608fda3dd98ec",
+    "slug": "evaluacion-de-zizkadb-una-base-de-datos-nativa-para-el-cumplimiento-norm",
+    "title": "Evaluación de ZizkaDB: una base de datos nativa para el cumplimiento normativo de agentes de IA",
+    "excerpt": "Análisis del desempeño de ZizkaDB frente a las obligaciones de registro, integridad y borrado de datos exigidas por la Ley de IA de la UE, DORA y el RGPD.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2027-01-01T21:41:18.540Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Marco de cumplimiento y verificación de integridad",
+        "paragraphs": [
+          "El estudio aborda la necesidad de que las organizaciones que operan agentes de IA mantengan registros automáticos y protegidos contra manipulaciones, conforme a la Ley de IA de la UE y DORA. Se evalúa ZizkaDB mediante once experimentos para medir su eficacia en la detección de cambios no autorizados. Los resultados indican que, de 17 clases de cambios realizados por un escritor, el servidor detectó 7, el verificador offline 9, y un auditor con acceso a exportaciones logró identificar 15. El documento también señala la existencia de dos tipos de ataques que ningún mecanismo de verificación actual puede detectar."
+        ]
+      },
+      {
+        "heading": "Gestión del borrado de datos y persistencia",
+        "paragraphs": [
+          "Un aspecto crítico analizado es el cumplimiento del Artículo 17 del RGPD relativo al borrado de datos personales. El experimento demuestra que una solicitud de borrado elimina la información de filas, índices, vectores, cachés, registros y exportaciones posteriores. No obstante, el estudio advierte que los bytes originales permanecen en los archivos de la base de datos hasta que se ejecuta un comando VACUUM FULL, así como en el registro de escritura anticipada (write-ahead log) y en copias de seguridad previas. El trabajo cuantifica esta persistencia para ofrecer una visión precisa de la eliminación de datos."
+        ]
+      },
+      {
+        "heading": "Control de agentes y latencia de supervisión",
+        "paragraphs": [
+          "La investigación también examina la capacidad de mantener el control humano sobre los agentes, requisito de la Ley de IA. Se evaluó la respuesta del sistema ante la suspensión de agentes y la revocación de accesos. En 50 ensayos, un agente suspendido no inició acciones adicionales, logrando una detención con una mediana de 5 ms. Asimismo, el acceso finalizó en un tiempo de 8 ms tras la desaprovisionación por parte de un proveedor de identidad. Además, se verificó la capacidad del sistema para reconstruir con exactitud cadenas causales y estados pasados en todos los casos muestreados."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio presenta a ZizkaDB como una herramienta capaz de reconstruir estados históricos y responder con baja latencia a medidas de control. Sin embargo, se identifican límites importantes: la persistencia de datos en archivos y backups tras un borrado, y la existencia de ataques de manipulación que escapan a la detección de los mecanismos de verificación actuales."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+        "url": "https://arxiv.org/abs/2612.49247"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
