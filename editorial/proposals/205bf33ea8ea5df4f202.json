@@ -1,0 +1,574 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "205bf33ea8ea5df4f202",
+  "createdAt": "2027-01-01T14:53:16.815Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-neuro",
+    "name": "arXiv — Neuroscience",
+    "url": "https://arxiv.org/abs/2612.49638",
+    "publishedAt": "2027-01-01T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio investiga las estrategias de búsqueda visual de los radiólogos en imágenes médicas volumétricas, comparando los métodos de 'drilling' (desplazamiento de cortes manteniendo la mirada) y 'scanning' (múltiples movimientos oculares por corte). Mediante experimentos con eye-tracking y el desarrollo de un modelo computacional denominado 3D Foveated Ideal Searcher (3D-FIS), los autores evalúan cómo la interacción entre las propiedades del objetivo/fondo y el procesamiento visual periférico influye en la precisión de la localización 3D. Los resultados preliminares indican que el 'drilling' es más efectivo para objetivos grandes (tipo masa) en fondos de bajo contraste (grasos).",
+    "research_questions": [
+      "¿Cómo influye la estrategia de búsqueda (drilling vs. scanning) en la precisión de la localización de objetivos en imágenes médicas 3D?",
+      "¿De qué manera interactúan las propiedades del objetivo y del fondo con el procesamiento visual periférico para determinar la estrategia óptima?",
+      "¿Puede un modelo computacional foveado (3D-FIS) replicar o explicar las estrategias de búsqueda emergentes en humanos?"
+    ],
+    "claims_to_verify": [
+      "El método de 'drilling' supera al de 'scanning' en la localización de objetivos grandes con fondos de bajo contraste.",
+      "Las estrategias de búsqueda de los radiólogos están influenciadas por la interacción entre las propiedades del objetivo y el procesamiento visual periférico.",
+      "El modelo 3D-FIS puede simular estrategias de búsqueda humanas basadas en restricciones de foveación.",
+      "En imágenes de mama, la fijación ocular es más frecuente en regiones con alto contraste y bajo contenido de frecuencia espacial."
+    ],
+    "limitations": [
+      "El estudio se basa en instrucciones dadas a los observadores para adoptar una estrategia, lo que podría diferir del comportamiento natural espontáneo.",
+      "La evidencia presentada se centra en tipos específicos de objetivos (masa) y fondos (grasos), sin detallar la efectividad en otros escenarios.",
+      "El registro indica una fecha de publicación futura (2027), lo que sugiere que el documento podría ser un pre-print o tener datos preliminares."
+    ],
+    "suggested_angle": "Análisis de la eficiencia de las estrategias de búsqueda visual humana frente a modelos computacionales foveados en la radiología volumétrica.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2027-01-01T06:02:04.017Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "El método de 'drilling' supera al de 'scanning' en la localización de objetivos grandes con fondos de bajo contraste.",
+        "searchedAt": "2027-01-01T06:01:59.065Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2907989234",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2907989234",
+            "doi": "https://doi.org/10.20868/upm.thesis.58152",
+            "title": "Estado geoquímico y ambiental de la Laguna de El Hito (Cuenca)",
+            "publicationDate": "2016-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Yolanda Sánchez‐Palencia González"
+            ],
+            "source": null,
+            "abstract": "----------ABSTRACT---------- This Ph.D. Thesis deals with the determination and evaluation of the environmental conditions of Lake El Hito and its hydrological catchment. For this purpose, a large sampling campaign to recover water, sediment and soil samples was performed to determine the concentration and distribution of organic compounds. These results allow the establishment of the organic geochemical baseline, before the construction of the High-Level Radioactive Waste Management Disposal of the Radioactive Waste Management Company of Spain (ENRESA). Lake El Hito is protected by some european, national and autonomic legislations. However, in spite of containing numerous faunal and plant species this area suffered intense anthropic influence linked to agriculture, and the presence of villages (El Hito and Montalbo), and roads and motorways. For this study, diverse water samples from the lake and piezometers in the area were picked (27 samples). During the dry season, 77 samples of sediment were picked; in the catchment 50 samples were recovered. This Thesis has focused on the determination and quantification of the most common organic pollutants in the environment: polycyclic ar",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.20868/upm.thesis.58152",
+            "primaryField": "Environmental Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2964952128",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2964952128",
+            "doi": "https://doi.org/10.22201/cgeo.20072902e.2019.2.1017",
+            "title": "Reconocimiento semiautomático de depresiones kársticas mediante análisis de agregados en sus distribuciones morfométricas. Aplicación al karst del Estado de Yucatán, México",
+            "publicationDate": "2019-07-28",
+            "workType": "article",
+            "authors": [
+              "Carlos Paredes",
+              "Hector Matos",
+              "Rogelio de la Vega Panizo",
+              "Eulogio Pardo‐Igúzquiza"
+            ],
+            "source": "Revista Mexicana de Ciencias Geológicas",
+            "abstract": "La Península del Yucatán, una de las cinco regiones en las que fisiográficamente se divide la República de México, se encuentra principalmente constituida por rocas carbonatadas de origen sedimentario, por lo que, debido a sus condiciones geológico estructurales, climáticas e hidrogeológicas, acoge importantes procesos de disolución, lo que da lugar a un paisaje en el que predominan las formaciones endo- y exo-kársticas. Entre estas segundas, las depresiones en forma de cenotes, dolinas, uvalas y poljes, han sido objeto de numerosos estudios, al tratarse de zonas de importancia tanto hidrogeológica como histórico sociocultural, muy sensibles a la alteración medioambiental. Actualmente hay unas 3000 depresiones catalogadas el Estado de Yucatán (EY), sin embargo, la cobertura vegetal dificulta su localización y clasificación, mermando la completitud del inventario. En este trabajo se presenta el procedimiento utilizado para construir y ampliar el catálogo de depresiones en el EY, agrupado por tipologías, mediante un sistema de clasificación semiautomática de tipo k-medias, utilizando los parámetros morfométricos más relevantes de las depresiones, identificados mediante una agrupación",
+            "citedByCount": 10,
+            "url": "https://doi.org/10.22201/cgeo.20072902e.2019.2.1017",
+            "primaryField": "Earth and Planetary Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7225535951",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7225535951",
+            "doi": null,
+            "title": "La planificación didáctica en la enseñanza de Inglés del estudiantado de los primeros años de bachillerato del Colegio Benito Juárez, en el año lectivo 2012-2013",
+            "publicationDate": "2013-09-04",
+            "workType": "dissertation",
+            "authors": [
+              "Daniel Fernando Tipán Cañaveral"
+            ],
+            "source": "Repositorio Digital de la Universidad Central del Ecuador",
+            "abstract": "La planificación de los aprendizajes en el aula requiere de acuerdos y consensos del personal docente a fin de que los estudiantes que ingresan a una institución educativa, se vean beneficiados de un proceso coherente, consensuado y claro de aprender. Que no tenga que cambiar de prioridades en cuanto a lo que aprende cada vez que cambia de grado o de docente. Por medio de esta investigación se pretende brindar a docentes herramientas de planificación didáctica que permitan que los estudiantes se involucren de manera autónoma en el proceso de aprendizaje del inglés y por ende incrementar los niveles de motivación intrínseca y extrínseca de docentes y estudiantes. Considerando que planificar no es sólo sentarse con el programa de estudio a llenar unos cuadros, sino que implica una preparación previa que puede hacerse de manera individual o en jornadas de trabajo en equipos interdisciplinarios. El diseño curricular propuesto por la Autoridad Educativa Nacional será posible de ser implementado solamente a través de un sistema de planificación didáctica coherente y práctico que se constituya en una herramienta de desarrollo y no en un mero trámite administrativo que lo realiza el docent",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7225535951",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2515450251",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2515450251",
+            "doi": null,
+            "title": "Adaptación del metabolismo central en el mantenimiento de la homeostasis en ambientes hipersalinos : caso del halófilo Chromohalobacter salexigens",
+            "publicationDate": "2016-02-09",
+            "workType": "dissertation",
+            "authors": [
+              "José María Pastor Hernández"
+            ],
+            "source": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+            "abstract": "Objetivos: (i) Esbozar una imagen general del metabolismo central de C. salexigens a partir de la información del genoma, (ii) determinar los principales flujos extracelulares (asimilación de carbono, excreción de subproductos) y de síntesis de sus solutos compatibles, las ectoínas, y analizar el efecto de la salinidad sobre dichos flujos empleando fuentes de carbono marcadas isotópicamente, (iii) estudiar el efecto de la composición del medio (en términos de ratio C/N y tipo de fuente de nitrógeno) sobre los flujos metabólicos, síntesis de ectoínas/biomasa y excreción de subproductos y aplicar esta información en el diseño de una estrategia de cultivo que maximice la producción de biomasa/ectoínas, (v) analizar el efecto del uso de fructosa como fuente de carbono sobre la fisiología de C. salexigens y (vi) identificar las rutas de consumo de fructosa y demostrarlas experimentalmente. Metodología: Se aplicó HPLC para identificación y cuantificación de metabolitos y ectoínas, 13C-RMN para cuantificación de ectoínas y rastreo de marcaje isotópico y 31P-RMN para medida de actividad enzimática en extractos crudos. Se usaron métodos espectrofotométricos para medida de actividades enzimá",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2515450251",
+            "primaryField": "Biochemistry, Genetics and Molecular Biology"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2951302593",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2951302593",
+            "doi": null,
+            "title": "Gestión de riesgos ambientales para oleoductos en Colombia",
+            "publicationDate": "2019-01-21",
+            "workType": "dissertation",
+            "authors": [
+              "Lina Marcela Bayona Moreno"
+            ],
+            "source": "Lumieres - Repositorio institucional Universidad de América",
+            "abstract": "In this monograph, the environmental risk was analyzed and evaluated in a section of the Caño Limón-Coveñas pipeline, between the first PS-1 pumping station and the community of San José de la Pesquera. Information was gathered on the immediate environment, the economic aspects of the project, the environmental and institutional aspects to advance in the identification of possible events with high potential to materialize, the causes and consequences related to possible events or incidents, to the existing risks in the pumping station, the section of the pipeline and the community.",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W2951302593",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "crossref:10.31819/9783954879403-001",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31819/9783954879403-001",
+            "title": "1. El Contraste De Lenguas En El Candelero",
+            "publicationDate": "2018-12-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El español en contraste con otras lenguas",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31819/9783954879403-001",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31819/9783954879403-005",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31819/9783954879403-005",
+            "title": "5. Figuras Y Fondos: La Gestalt",
+            "publicationDate": "2018-12-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El español en contraste con otras lenguas",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31819/9783954879403-005",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31819/9783954879403-008",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31819/9783954879403-008",
+            "title": "8. Bosquejo De Gramática Léxica: La Memoria",
+            "publicationDate": "2018-12-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El español en contraste con otras lenguas",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31819/9783954879403-008",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31819/9783954879403-007",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31819/9783954879403-007",
+            "title": "7. Bosquejo De Gramática Cognitiva: La Atención",
+            "publicationDate": "2018-12-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El español en contraste con otras lenguas",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31819/9783954879403-007",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31819/9783954879403-006",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31819/9783954879403-006",
+            "title": "6. Bosquejo De Gramática Comunicativa: La Intención Planificadora",
+            "publicationDate": "2018-12-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El español en contraste con otras lenguas",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31819/9783954879403-006",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Las estrategias de búsqueda de los radiólogos están influenciadas por la interacción entre las propiedades del objetivo y el procesamiento visual periférico.",
+        "searchedAt": "2027-01-01T06:02:01.101Z",
+        "resultCount": 9,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 4
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W3036229590",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W3036229590",
+            "doi": null,
+            "title": "Propuesta de diseño urbano y arquitectónico para un Centro de Atención Integral de Salud para el Cantón de la Unión de Cartago.",
+            "publicationDate": "2008-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Kenia García-Baltodano"
+            ],
+            "source": "TEC repository (Technological Institute of Costa Rica)",
+            "abstract": "Proyecto de graduación (Licenciatura en Arquitectura y Urbanismo) Instituto Tecnológico de Costa Rica, 2008.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W3036229590",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2112035953",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2112035953",
+            "doi": null,
+            "title": "Atrofia de la grasa facial en los pacientes VIH+. Tratamiento mediante inyección de tejido adiposo autólogo.",
+            "publicationDate": "2008-01-23",
+            "workType": "dissertation",
+            "authors": [
+              "Joan Xavier Fontdevila Font"
+            ],
+            "source": "Dipòsit Digital de la Universitat de Barcelona (Universitat de Barcelona)",
+            "abstract": "La atrofia facial (AF) en pacientes infectados por el VIH es la manifestación más visible de la lipoatrofia (LA) asociada al trastorno de lipodistrofia (LD). Su prevalencia se ha estimado en un 50% de pacientes bajo tratamiento antirretroviral y la etiología es desconocida aunque el tratamiento antirretroviral de gran actividad parece jugar un papel relevante en su patogénesis. El cambio de la fisonomía facial inducido por la LA en los pacientes VIH+ los delata, sintiéndose estigmatizados. Esto conlleva problemas psicológicos, ansiedad y depresión, problemas de relación social o una menor adherencia al tratamiento antirretroviral que aumenta el riesgo de fracaso del tratamiento. Dado que no es posible tratar la causa de la AF se ha intentado establecer un tratamiento paliativo de las alteraciones físicas. Los métodos invasivos de relleno, con implante de materiales autólogos o sintéticos, son los únicos que ofrecen una solución rápida y efectiva. HIPÓTESIS Y OBJETIVOS: Es necesario un tratamiento para la AF que sea efectivo, inocuo para el paciente y de resultados duraderos. Al no existir un tratamiento etiológico para la AF asociada al VIH podemos plantear la hipótesis que los inj",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W2112035953",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1586970245",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1586970245",
+            "doi": null,
+            "title": "Aportación del análisis semicuantitativo (SUV Máximo) de la imagen 18 F-FDG-PET como factor pronóstico en el carcinoma pulmonar no microcítico",
+            "publicationDate": "2011-04-13",
+            "workType": "dissertation",
+            "authors": [
+              "Celia Lacárcel Bautista"
+            ],
+            "source": "Institutional Repository of the University of Granada (University of Granada)",
+            "abstract": "como factor pronóstico en el Carcinoma Pulmonar No Microcítico.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W1586970245",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2755202179",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2755202179",
+            "doi": null,
+            "title": "Estudios biológicos in vitro de materiales utilizados en osteosíntesis",
+            "publicationDate": "2014-01-01",
+            "workType": "article",
+            "authors": [
+              "Daniel C. Castrogiovanni",
+              "Julieta Marcia Parisi",
+              "Miguel A. Reigosa"
+            ],
+            "source": "Revista de la Facultad de Ciencias Médicas (Quito)",
+            "abstract": "Contexto: diferentes materiales son utilizados para fabricar prótesis empleadas en medicina reparadora siendo el titanio, por sus características químicas, el más frecuentemente empleado. Propósito: en el presente trabajo se evalúa la biocompatibilidad de diferentes muestras de prótesis médicas fabricadas por la Empresa FICO S.A.Métodos: mediante técnicas de citotoxicidad y genotoxicidad se estudió su potencial capacidad de integrarse a los tejidos, empleándose en los bioensayos cultivos celulares de las líneas UMR-106 y L929. Por medio de las técnicas de rojo neutro, colorimétrico de MTT, contacto directo, difusión en agar y producción de colágeno se estudiaron los niveles de citotoxicidad. Además, a través de la técnica de naranja de acridina se determinó la viabilidad celular. El “ensayo cometa” se empleó para determinar la genotoxicidad. Resultados: los resultados de los bioensayos empleados mostraron una alta biocompatibilidad, y no se evidenciaron diferencias significativas con los controles negativos. Conclusión: las técnicas empleadas en el presente trabajo pueden constituirse en herramientas para el análisis de materiales de uso biomédico.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2755202179",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "crossref:10.1787/888934073626",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888934073626",
+            "title": "Graphique 7.5. Las mejoras en el aporte de información a la IATI están motivadas por los socios multilaterales",
+            "publicationDate": "2019-12-10",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/888934073626",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv2v88bs1.10",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv2v88bs1.10",
+            "title": "Injusticias territoriales y la búsqueda por la construcción de paz Colombia:",
+            "publicationDate": "2021-07-01",
+            "workType": "book-chapter",
+            "authors": [
+              "Carolina Jiménez Martín"
+            ],
+            "source": "Incertidumbres de la paz",
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.2307/j.ctv2v88bs1.10",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.1787/888934073132",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1787/888934073132",
+            "title": "Graphique 5.1. Las estrategias nacionales de los socios para el desarrollo están bastante alineadas con las prioridades nacionales, pero en menor medida con los MRP",
+            "publicationDate": "2019-12-10",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1787/888934073132",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.f4752g95x",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.f4752g95x",
+            "title": "Estudio sobre la interacción entre la β-Lactoglobulina y la β-Galactosidasa de Kluyveromyces lactis y el papel que juegan los aminoácidos de las proteínas en la interacción y el efecto activador sobre la enzima",
+            "publicationDate": "2022-02-17",
+            "workType": "dissertation",
+            "authors": [
+              "Elizabeth del Moral Ramírez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.f4752g95x",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.fq977t840",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.fq977t840",
+            "title": "Interacción entre las redes organizacionales y la identidad en las organizaciones del sector de la construcción: el caso Punta Museo",
+            "publicationDate": "2020-10-15",
+            "workType": "dissertation",
+            "authors": [
+              "Francisco Javier Gamiochipi Alonso"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.fq977t840",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El modelo 3D-FIS puede simular estrategias de búsqueda humanas basadas en restricciones de foveación.",
+        "searchedAt": "2027-01-01T06:02:02.781Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.2307/j.ctv2s0j7n1.8",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv2s0j7n1.8",
+            "title": "EL SUJETO INCAPAZ PARA EL MATRIMONIO PUEDE TAMBIÉN SIMULAR",
+            "publicationDate": "2022-05-30",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Connotaciones psicológicas de la simulación en el matrimonio canónico.",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv2s0j7n1.8",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.23857/dc.v11i4.4579",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.23857/dc.v11i4.4579",
+            "title": "Estrategias didácticas basadas en el Modelo Etnoeducativo Afroecuatoriano para la lectura de cuentos infantiles en quinto año",
+            "publicationDate": "2025-11-01",
+            "workType": "journal-article",
+            "authors": [
+              "Gabriela Alexandra Guerrero Viscarra"
+            ],
+            "source": "Dominio de las Ciencias",
+            "abstract": "El desarrollo de la comprensión lectora de cuentos infantiles, es un pilar crucial para el desarrollo de la personalidad de los estudiantes de quinto año de la Educación Básica, potenciando lo afectivo y cognitivo desde la literatura afroecuatoriana. Por tanto, el objetivo de esta investigación es diseñar estrategias didácticas basadas en el Modelo Etnoeducativo Afroecuatoriano (METAFE) para la lectura de cuentos infantiles en quinto año de la Unidad Educativa “Lizardo Goyes Benítez”. Se utilizaron métodos teóricos, empíricos y estadísticos matemáticos, con un enfoque mixto, descriptivo y como investigación de campo. Las principales dificultades se centraron en problemas en los niveles de comprensión, literal, inferencial y crítico reflexivo, así como el escaso hábito de la lectura de cuentos infantiles del acervo cultural afroecuatoriano. Por tanto, se diseñan estrategias didácticas basada con la siguiente estructura general: cuento infantil seleccionado, objetivo, orientaciones metodológicas, cierre y evaluación. El resultado científico se validó por introducción parcial en la práctica educativa y se demostró la factibilidad práctica de las estrategias didácticas diseñadas y su p",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.23857/dc.v11i4.4579",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4995/thesis/10251/86159",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/thesis/10251/86159",
+            "title": "SEGUIMIENTO DE PERSONAS APLICANDO RESTRICCIONES CINEMÁTICAS BASADAS EN MODELOS DE CUERPOS RÍGIDOS ARTICULADOS",
+            "publicationDate": "2017-09-01",
+            "workType": "dissertation",
+            "authors": [
+              "Enrique Martínez Berti"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4995/thesis/10251/86159",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35537/10915/65877",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/65877",
+            "title": "Estudio del sector de Higgs: violación de sabor leptónico y estrategias de búsqueda en el LHC",
+            "publicationDate": "2019-08-05",
+            "workType": "dissertation",
+            "authors": [
+              "Roberto Aníbal Morales"
+            ],
+            "source": null,
+            "abstract": "Presentamos en esta tesis diferentes estudios fenomenológicos de ciertas extensiones del Modelo Estándar de la Fı́sica de Partı́culas. En particular, estudiamos el sector de Higgs considerando también la posibilidad de incluir bosones más pesados que el único bosón escalar contenido en el Modelo Estándar. Más especı́ficamente, analizamos interacciones de Higgs con violación de sabor leptónico y también la posibilidad de observar en el LHC decaimientos de bosones de Higgs pesados en canales invisibles. El primer estudio lo realizamos en el contexto del Modelo Estándar Supersimétrico Mı́nimo y está centrado en el análisis de los decaimientos de bosones de Higgs neutros en dos leptones de distinto sabor. Consideramos como fuente de violación de sabor leptónico posibles mezclas en el sector de sleptones de modo que dichos procesos se producen radiativamente a un loop. Trabajamos bajo la “Aproximación de Inserción de Masa”, es decir, no tratamos los grados de libertad internos en los loops en la base fı́sica sino en la base de interacción electrodébil. De esta manera obtuvimos expresiones analı́ticas para las tasas de decaimiento y vértices efectivos facilitando su contrastación experim",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/65877",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.26640/cecoldo.articulo_00134",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26640/cecoldo.articulo_00134",
+            "title": "Aplicación operacional de un modelo de búsqueda y rescate: cuando el tiempo se traduce en vida",
+            "publicationDate": "2024-12-18",
+            "workType": "database",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26640/cecoldo.articulo_00134",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "205bf33ea8ea5df4f202",
+    "slug": "analisis-de-estrategias-de-busqueda-visual-en-imagenes-medicas-volumetri",
+    "title": "Análisis de estrategias de búsqueda visual en imágenes médicas volumétricas",
+    "excerpt": "Un estudio investiga la eficacia de los métodos de 'drilling' y 'scanning' en la localización de objetivos 3D mediante modelos computacionales y eye-tracking.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2027-01-01T14:53:36.807Z",
+    "tags": [
+      "tecnologia",
+      "biotecnologia",
+      "ciencia",
+      "humanidad"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Dinámicas de la búsqueda visual en radiología",
+        "paragraphs": [
+          "La investigación aborda la necesidad de eficiencia en la lectura de imágenes médicas volumétricas, donde los radiólogos emplean estrategias específicas para gestionar el tiempo limitado. Se identifican dos métodos principales: el 'drilling', que consiste en desplazarse por los cortes manteniendo la mirada fija, y el 'scanning', que implica múltiples movimientos oculares dentro de un mismo corte antes de avanzar. El estudio busca determinar si estas estrategias optimizan la precisión de la localización de objetivos en función de la interacción entre las propiedades del fondo y el procesamiento visual periférico humano."
+        ]
+      },
+      {
+        "heading": "Metodología y el modelo 3D-FIS",
+        "paragraphs": [
+          "Para evaluar la influencia causal de la estrategia de búsqueda, los autores instruyeron a observadores humanos para que aplicaran los métodos de drilling o scanning, verificando su comportamiento mediante eye-tracking. Como componente explicativo, se desarrolló el modelo computacional 3D Foveated Ideal Searcher (3D-FIS), un sistema basado en imágenes foveadas que permite analizar las estrategias emergentes. Este enfoque permite comparar la precisión humana con modelos computacionales restringidos a las mismas modalidades de búsqueda bajo distintas condiciones de contraste y tamaño de objetivo."
+        ]
+      },
+      {
+        "heading": "Resultados preliminares y condiciones de eficacia",
+        "paragraphs": [
+          "Los experimentos realizados arrojan datos sobre la efectividad diferencial de las técnicas empleadas. Se observa que la estrategia de 'drilling' supera al 'scanning' en escenarios específicos, particularmente cuando se trata de objetivos de gran tamaño, similares a masas, situados en fondos de bajo contraste, como el tejido graso. No obstante, el estudio plantea la interrogante sobre los mecanismos subyacentes que originan estas estrategias y si su implementación garantiza siempre la optimización de la precisión frente a la complejidad de las propiedades visuales del entorno médico."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio identifica que la eficacia de la búsqueda visual en imágenes 3D depende de la interacción entre la estrategia (drilling vs. scanning) y las características del objetivo. Aunque el drilling muestra superioridad en objetivos grandes y fondos de bajo contraste, la investigación subraya la necesidad de comprender mejor cómo el procesamiento periférico y las propiedades del fondo dictan la optimización de la precisión."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Should I Drill or Should I Scan? Optimal Visual Search Strategies in Volumetric Medical Images",
+        "url": "https://arxiv.org/abs/2612.49638"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

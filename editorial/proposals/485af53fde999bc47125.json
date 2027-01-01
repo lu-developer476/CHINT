@@ -1,0 +1,516 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "485af53fde999bc47125",
+  "createdAt": "2027-01-01T14:53:04.692Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "arxiv-ai",
+    "name": "arXiv — Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.49216",
+    "publishedAt": "2027-01-01T05:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio presenta SLMCoach, un marco de trabajo diseñado para optimizar la inferencia de modelos de lenguaje pequeños (SLMs) en dispositivos de borde. El problema central es el cuello de botella que representa la cabecera de modelado de lenguaje (LM-head) debido al movimiento de datos y la huella de memoria. A diferencia de los métodos de reducción de vocabulario existentes que tratan las consultas de forma independiente, SLMCoach aprovecha la continuidad contextual en interacciones de múltiples turnos. Mediante un almacenamiento en caché adaptativo al contexto, el sistema retiene filas de la LM-head con alto potencial de reutilización, reduciendo significativamente la huella de la LM-head y el uso de memoria GPU durante diálogos consecutivos.",
+    "research_questions": [
+      "¿Cómo puede el aprovechamiento de la continuidad contextual en diálogos de múltiples turnos reducir el movimiento de datos de la LM-head?",
+      "¿En qué medida el marco SLMCoach optimiza la huella de memoria y la eficiencia de la inferencia en SLMs comparado con métodos de reducción de vocabulario tradicionales?",
+      "¿Es posible mantener la eficiencia de la inferencia mediante un caché de la LM-head con restricciones de presupuesto?"
+    ],
+    "claims_to_verify": [
+      "SLMCoach reduce la huella de la LM-head en un 99.2%.",
+      "SLMCoach reduce el pico de memoria GPU en un 51.5%.",
+      "El método aprovecha la localidad temporal inherente en las interacciones de múltiples turnos.",
+      "El marco utiliza un caché de la LM-head que se actualiza incrementalmente bajo restricciones de presupuesto."
+    ],
+    "limitations": [
+      "El extracto no detalla la pérdida de precisión o degradación del modelo tras la reducción de la LM-head.",
+      "No se especifican los modelos de lenguaje pequeños (SLMs) exactos utilizados en las evaluaciones empíricas.",
+      "No se menciona el impacto en la latencia total de la inferencia, solo en la memoria y el movimiento de datos.",
+      "El texto se corta antes de completar la descripción de los resultados de las evaluaciones empíricas."
+    ],
+    "suggested_angle": "Optimización de la inferencia de SLMs mediante el aprovechamiento de la continuidad contextual en diálogos para reducir la carga de memoria de la LM-head.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2027-01-01T06:01:59.064Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "SLMCoach reduce la huella de la LM-head en un 99.2%.",
+        "searchedAt": "2027-01-01T06:01:54.826Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.31819/9783964562494-018",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31819/9783964562494-018",
+            "title": "Del diálogo en La aventura de un fotógrafo en La Plata. La huella de Hemingway",
+            "publicationDate": "1993-12-31",
+            "workType": "book-chapter",
+            "authors": [
+              "Noemí Ulla"
+            ],
+            "source": "La novela argentina de los años 80",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.31819/9783964562494-018",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31948/editorialunimar.258.c420",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31948/editorialunimar.258.c420",
+            "title": "Evaluación de la huella de carbono en un horno de ladrillo rojo",
+            "publicationDate": "2024",
+            "workType": "book-chapter",
+            "authors": [
+              "Alejandro Garza Galicia"
+            ],
+            "source": "Desafíos de la sostenibilidad en el desarrollo: un enfoque desde las ciencias ambientales",
+            "abstract": "Uno de los procesos más contaminantes en México es la producción de ladrillo rojo; su importancia radica en la economía y desarrollo de diferentes grupos marginados, siendo un pilar para el desarrollo de la industria de la construcción residencial; sin embargo, genera una significativa huella de carbono que, al mismo tiempo, ha provocado un problema toxicológico por la cantidad de enfermedades en la población dedicada a este sector. El presente trabajo tiene por objetivo, obtener la huella de carbono real mediante el monitoreo de las emisiones de monóxido y bióxido de carbono a la atmósfera, por la combustión abierta de un horno tradicional, al determinar las cantidades de carbono equivalente y comparar la huella obtenida por el monitoreo con la calculada por la metodología de factores equivalentes. Se identificó que la huella del monitoreo es 48 % mayor, lo que significa que, factores alusivos al proceso como la geometría, el tamaño y el acomodo de la leña, el régimen de flujo dentro de la cámara de combustión y las pérdidas por transferencia de calor, hacen que la combustión en este tipo de hornos funcione con una eficiencia muy baja, provocando serios efectos al cambio climático",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31948/editorialunimar.258.c420",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64628/aao.vvw6feqe4",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.vvw6feqe4",
+            "title": "Cómo influye la fabricación y el mantenimiento en la huella de carbono de un vehículo",
+            "publicationDate": "2022-02-08",
+            "workType": "posted-content",
+            "authors": [
+              "Javier Rodríguez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.vvw6feqe4",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.62688/edul/b9782384510634/24",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.62688/edul/b9782384510634/24",
+            "title": "Siguiendo la huella de Pedro Pan: Reconstrucciones memoriales de un rapto en La Habana",
+            "publicationDate": "2024",
+            "workType": "book-chapter",
+            "authors": [
+              "Michaëla Grevin",
+              "Frédéric Lefrançois"
+            ],
+            "source": "La Infancia desarraigada en tierras hispanohablantes",
+            "abstract": "Entre el 22 de diciembre de 1960 y el 22 de octubre de 1962 se produce uno de los mayores desplazamientos de niños de la historia contemporánea : 14.048 niños emigran a los Estados Unidos, enviados voluntariamente por sus padres – pero sin ellos – para escapar al adoctrinamiento comunista. En los Estados Unidos, estos niños cubanos, apodados los «Pedro Panes», se encuentran expulsados del paraíso de la infancia y condenados a vivir en un país extranjero, lejos de su familia y de su tierra natal. Dos décadas después, una franja significativa de los antiguos deportados que se convirtieron en artistas y escritores iniciaron, mediante sus obras, la reconstitución de la escena primitiva del rapto. Sus producciones toman el camino de vuelta y de la des-identificación. Este trabajo intenta buscar las huellas y las repercusiones de esta experiencia traumática en el arte cubano mostrando cómo participan en la construcción de una memoria otra.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.62688/edul/b9782384510634/24",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.7764/tesisuc/arq/47973",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/tesisuc/arq/47973",
+            "title": "Planificación de resiliencia en la Antártica : estrategias de manejo sustentable de la huella turística en un paisaje vulnerable",
+            "publicationDate": "2023-04-04",
+            "workType": "dissertation",
+            "authors": [
+              "Francesca Dalla Mora"
+            ],
+            "source": null,
+            "abstract": "La Antártica siempre ha sido percibida como uno de los lugares más misteriosos del mundo, atrayendo la atención de científicos y aventureros de todas las épocas, hasta la actualidad. Esta sed de aventura y conocimiento, que antes sólo era accesible a unos pocos, se ha convertido hoy en día en un fenómeno de masas que ya ha dado a conocer sus efectos en otras partes del mundo: el turismo. A diferencia de otros ecosistemas del planeta, que siempre han coexistido con la presencia humana y se han desarrollado y adaptado con ella a lo largo de milenios, la Antártica no reacciona con la misma flexibilidad al encuentro con el ser humano: su característico aislamiento ha hecho que se haya desarrollado un ecosistema extremo, aunque enormemente vulnerable a agentes que no pertenecen a su propio sistema. El desembarco del ser humano en el continente, y en particular el reciente aumento del turismo ha gatillado nuevas amenazas para la conservación del continente, el cual debe ser defendido de las consecuencias negativas que el Antropoceno ha traído consigo: bacterias, enfermedades, especies de plantas resistentes e invasoras, aumento de temperatura y deshielo, así como la presencia del ser hum",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/tesisuc/arq/47973",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "SLMCoach reduce el pico de memoria GPU en un 51.5%.",
+        "searchedAt": "2027-01-01T06:01:55.987Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.14198/pasado2019.19.02",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14198/pasado2019.19.02",
+            "title": "El “giro mediterráneo” de España en un mundo en tránsito",
+            "publicationDate": "2019-12-20",
+            "workType": "journal-article",
+            "authors": [
+              "José Luis Neila Hernández"
+            ],
+            "source": "Pasado y Memoria. Revista de Historia Contemporánea",
+            "abstract": "El Mediterráneo fue un eje determinante de la política exterior española desde comienzos del siglo XX, sin embargo, su vertiente mediterránea fue básicamente una política marroquí, con todos los componentes internacionales, coloniales y de seguridad. No sería hasta el tramo final del siglo –precisamente tras la normalización de la posición internacional de España desde sus anclajes atlánticos y europeos, entre 1982 y 1988, cuando realmente emergería una auténtica política mediterránea –el “giro mediterráneo” propiamente dicho. España ejerció como puente y como cabeza de puente desde su proyección hacia su frontera meridional, entonces también frontera geopolítica europea y atlántica. Asimismo, modelaría una política mediterránea con personalidad propia que cristalizó en el Proceso de Barcelona, y emprendió una ambiciosa rearticulación de la escala y las estrategias en sus relaciones con el Magreb.",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.14198/pasado2019.19.02",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35537/10915/33538",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/33538",
+            "title": "Memoria y recuerdo en el Reino Medio egipcio",
+            "publicationDate": "2019-08-20",
+            "workType": "dissertation",
+            "authors": [
+              "Leila Salem"
+            ],
+            "source": null,
+            "abstract": "En la tesis de doctorado en Historia titulada “Memoria y recuerdo en el Reino Medio egipcio. Acerca de un mito de origen en el papiro Westcar” los temas principales que se han analizado son la memoria y el recuerdo, y los mitos de origen del rey, en relación a los dos últimos relatos literarios del papiro Westcar. En ella se han analizado los diferentes aspectos míticos-literarios que están presentes en la narración, y de este modo hemos podido determinar que los dos últimos relatos del manuscrito son una narración mítico-literaria del mito de origen del rey, particularmente del origen de la dinastía V, siendo ésta la primera versión hasta ahora conocida del mito. Asimismo se han comprendido los rasgos que hacen del relato un relato de ficcional, su característica distintiva es que se narra desde un recuerdo profético, un futuro literario que se concreta también literariamente, pero que pasado y futuro literario son un pasado histórico. De este modo, hemos estudiado los elementos que forman una memoria cultural en el relato literario, y cómo ellos dan cuenta de la formación de una memoria mítica, en la cual se recuerda a la dinastía V como una dinastía solar, mitificándose los tres",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/33538",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.15581/001.26.001",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15581/001.26.001",
+            "title": "Muerte y ritual bajo el manto celeste: en torno a un concepto religioso de tradición osiriana en el Egipto romano",
+            "publicationDate": "2023-05-03",
+            "workType": "journal-article",
+            "authors": [
+              "Jónatan Ortiz-García",
+              "Raúl Sánchez-Casado"
+            ],
+            "source": "Memoria y Civilización",
+            "abstract": "En las sociedades antiguas donde convivían múltiples comunidades religiosas de antigua raigambre resulta de especial interés el estudio de la interacción producida en el plano de las creencias y prácticas funerarias. En este sentido, el presente trabajo pretende estudiar los orígenes de un motivo religioso que aparece en algunos de los ajuares funerarios de tradición osiriana en el Egipto romano, consistente en la momificación del difunto bajo el cielo como manto.",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.15581/001.26.001",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.64977/6j4s5r80",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64977/6j4s5r80",
+            "title": "«El artificio de un triunfo sobre una vida de derrotas en Memoria de mis putas tristes»",
+            "publicationDate": "2018-08-27",
+            "workType": "journal-article",
+            "authors": [
+              "Liliana Riaboff"
+            ],
+            "source": "Crisol",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64977/6j4s5r80",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvm7bdr7.13",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvm7bdr7.13",
+            "title": "En busca de un sistema ideal para estudiar la memoria",
+            "publicationDate": "2007-02-01",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "En busca de la memoria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctvm7bdr7.13",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "El método aprovecha la localidad temporal inherente en las interacciones de múltiples turnos.",
+        "searchedAt": "2027-01-01T06:01:57.135Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4385492642",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4385492642",
+            "doi": "https://doi.org/10.35537/10915/155744",
+            "title": "Derechos sexuales y reproductivos en contextos de vulnerabilidad social: Experiencias de mujeres que han accedido a la ligadura tubaria en la localidad de Toay, La Pampa",
+            "publicationDate": "2023-06-28",
+            "workType": "dissertation",
+            "authors": [
+              "Mónica Puifil"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "Esta tesis describe las experiencias y condiciones de vida de mujeres que tuvieron que sortear múltiples obstáculos para ejercer sus derechos sexuales y reproductivos, en una provincia del interior argentino, en condiciones de vulnerabilidad social. Tomar contacto con sus experiencias vitales posibilita generar un cúmulo de información que la práctica diaria en el Servicio Social hospitalario, nos ofrece como parte de la dinámica laboral. Reconstruir las historias a través de los relatos de sus vidas, desde el método cualitativo, permite articular las biografías individuales con las estructuras sociales. La categoría de género desde su perspectiva interseccional ofrece un marco interpretativo adecuado para ahondar en las posiciones de desventaja de las mujeres que se interrelacionan y potencian entre sí. Para las protagonistas de este estudio no fue fácil la decisión de acceder a la ligadura tubaria como método anticonceptivo. Tuvieron que enfrentar cuestionamientos familiares, sociales y diversos obstáculos administrativos del sistema de salud. Las tensiones presentes alrededor de una decisión sobre sus propios cuerpos y sus proyectos vitales, dejan al desnudo la situación de ineq",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/155744",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2619747251",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2619747251",
+            "doi": null,
+            "title": "Estrategias metodológicas que faciliten el aprendizaje en la enseñanza de las ciencias sociales a estudiantes de séptimo grado en educación secundaria a distancia en el campo, de la escuela mixta “la calera” del municipio de Palacagüina, departamento de Madriz, durante el segundo semestre del año lectivo 2014",
+            "publicationDate": "2014-12-01",
+            "workType": "dissertation",
+            "authors": [
+              "Freedman Mauricio Betanco Vindell",
+              "Ileana del Carmen González Villarreyna",
+              "Jenny Lisseth Pèrez Velàsquez"
+            ],
+            "source": "Repositorio Universidad Nacional Autonoma de Nicaragua-Managua (Universidad Nacional Autonoma de Nicaragua Managua)",
+            "abstract": "Con el objetivo de proponer nuevas estrategias metodológicas que faciliten un aprendizaje en la Enseñanza de las Ciencias Sociales a estudiantes de séptimo grado, en la modalidad Secundaria a Distancia en el Campo, se realizó la presente investigación con una metodología definida, basada en un diseño descriptivo, de tipo cualitativo. Los sujetos de investigación fueron 42 estudiantes (30 femeninos) y (12 masculinos) tres docentes del séptimo grado, un directivo, 42 padres, madres o tutores y un asesor pedagógico del Ministerio de Educación. Los instrumentos aplicados fueron valorados y aprobados por nuestra tutora y de forma indirecta por los participantes directos a través de un proceso de pilotaje. Se les aplicó un grupo focal a estudiantes, y docentes. Guía de observación realizada a la docente, entrevista por cuestionario a padres, madres y tutores, a asesores pedagógicos del MNED y directora de la Escuela, a docentes y estudiantes. Todos estos instrumentos fueron elaborados por los investigadores para la recolección de datos, los cuales permitieron contrastar la teoría con la práctica. El análisis de la información se realizó utilizando la técnica de la triangulación tomando e",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W2619747251",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2983483508",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2983483508",
+            "doi": null,
+            "title": "La difusión cultural en las facultades de la Universidad Autónoma De Nuevo León.",
+            "publicationDate": "2018-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Ana Laura Maltos Tamez"
+            ],
+            "source": "El Repositorio Academico Digital de la UANL (Universidad Autónoma de Nuevo León)",
+            "abstract": "LA DIFUSIÓN CULTURAL EN LAS FACULTADES DE LA UNIVERSIDAD AUTÓNOMA DE NUEVO LEÓN La Universidad es punto de referencia del desarrollo cultural de la sociedad. La función de difusión cultural como espacio de mediación entre la institución y los diversos públicos potenciales de su oferta cultural es parte determinante del proceso de transmisión de la cultura en el contexto universitario. Con el objetivo de identificar las fortalezas y áreas de oportunidad en el ejercicio de la difusión cultural en las Facultades de la UANL se realizó un estudio de alcance exploratorio-descriptivo, diseño no experimental y enfoque mixto con predominio cuantitativo, mediante la aplicación de un cuestionario entre los encargados de esta función entre los meses de septiembre y octubre de 2017, obteniendo las respuestas de 15 de las 26 posibles instituciones. El análisis de los hallazgos de este estudio permite destacar que en estas dependencias se realizan importantes esfuerzos encaminados a fortalecer la función de difusión cultural. Sin embargo, ésta se enfrenta a grandes retos, entre los que destacan el planteamiento de un proyecto cultural sólido dirigido a incrementar el impacto de la oferta cultural",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2983483508",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1541894534",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1541894534",
+            "doi": "https://doi.org/10.14201/gredos.18454",
+            "title": "El uso de las TICs en la Asesoría Técnica de Educación Especial en el Estado de Chihuahua (México) como estrategia de mejora y optimización del Servicio",
+            "publicationDate": "2008-11-01",
+            "workType": "dissertation",
+            "authors": [
+              "Magda Ofelia Longoria Gandara"
+            ],
+            "source": "Gredos (University of Salamanca)",
+            "abstract": "There is no doubt of the importance of Information and Communication Technology, (ICT) in the area of education. In this work, results from a qualitative and quantitative research about a proposal to improve and optimize the technical assistance to special education through the use of ICT are presented. The importance of the union between ICT and Special Education with specific proposals and activities related to the cover the needs in special education and disability is discussed. Information and Communication Technology have transformed our society in a huge manner and has produced important changes to improve the peopleŽs quality of life. ICT is vital for education and its implementation will contribute to use new didactic methods and strategies in special education. Results from this work show that ICT used in a network proved to be a very good strategy in training and for providing technical assistance for special education programs in the State of Chihuahua Mexico.",
+            "citedByCount": 3,
+            "url": "https://doi.org/10.14201/gredos.18454",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2625080223",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2625080223",
+            "doi": "https://doi.org/10.14201/gredos.128465",
+            "title": "Antropología y lenguaje en la correspondencia familiar. El contexto discursivo en las cartas de Antonia de Frutos García (1967-1986)",
+            "publicationDate": "2015-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "José Ignacio Monteagudo Robledo"
+            ],
+            "source": "Gredos (University of Salamanca)",
+            "abstract": "[ES]Cómo se configuran las identidades y las relaciones interpersonales en la correspondencia familiar de Antonia de Frutos García, una ama de casa de clase trabajadora en la España posfranquista, es el objetivo principal de la tesis. La construcción de ese objeto de investigación se justifica por la desatención mostrada hacia las prácticas ordinarias de escritura por la antropología lingüística y el análisis del discurso en sus intentos de explicar el papel del contexto en la producción e interpretación lingüística. Para su consecución se establecieron los siguientes objetivos específicos: determinar las características del contexto discursivo (poniendo a prueba el presupuesto de que el engranaje entre la realidad social y el discurso es contextual antes que textual), situar la práctica social de la correspondencia epistolar en su especificidad mediológica, examinar pragmáticamente las cartas como artefactos discursivos y analizar la articulación entre roles sociales y epistolares mediante la formación de campos y habitus discursivos. Se buscó construir una orientación interdisciplinar en las estrategias teórico-metodológicas de acercamiento (primordialmente antropológico) a esos ",
+            "citedByCount": 6,
+            "url": "https://doi.org/10.14201/gredos.128465",
+            "primaryField": "Social Sciences"
+          },
+          {
+            "recordId": "crossref:10.2307/jj.43971962.8",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.43971962.8",
+            "title": "LA LUZ BLANCA:",
+            "publicationDate": "2025-10-15",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La refracción en las interacciones entre adolescentes",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.43971962.8",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.24275/uami.dv13zt551",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.dv13zt551",
+            "title": "La naturaleza de las interacciones intermoleculares en el cristal de L-cistina",
+            "publicationDate": "2024-07-04",
+            "workType": "dissertation",
+            "authors": [
+              "Anaid Gabriela Flores Huerta"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.dv13zt551",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4995/thesis/10251/11229",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/thesis/10251/11229",
+            "title": "La transformación de la ciudad en la era de las múltiples pantallas: nueva configuración espacio temporal (1980-2010)",
+            "publicationDate": "2015-08-01",
+            "workType": "dissertation",
+            "authors": [
+              "MARÍA TERESA GARCÍA GARCÍA BESNÉ"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4995/thesis/10251/11229",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.32991/2237-2717.2020v10i1.p339-346",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.32991/2237-2717.2020v10i1.p339-346",
+            "title": "El Papel Fundamental de la Biología Activista y las Interacciones entre el Museo Nacional, Política y Construcción de Nación en Brasil",
+            "publicationDate": "2020-05-06",
+            "workType": "journal-article",
+            "authors": [
+              "Edwin De Jesús Bedoya Roqueme"
+            ],
+            "source": "Historia Ambiental Latinoamericana y Caribeña (HALAC) revista de la Solcha",
+            "abstract": "Book Review: Regina Horta Duarte, Activist Biology: The National Museum, Politics, and Nation Building in Brazil (Tucson, Arizona: University of Arizona Pres, 2016).",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.32991/2237-2717.2020v10i1.p339-346",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv2s0j6ff.6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv2s0j6ff.6",
+            "title": "INTELIGENCIA PARA LA SOLUCIÓN DE CONFLICTOS EN EL PROCEDIMIENTO DE MEDIACIÓN",
+            "publicationDate": "2022-06-20",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Las inteligencias múltiples en la persona mediadora.",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv2s0j6ff.6",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "485af53fde999bc47125",
+    "slug": "analisis-de-slmcoach-optimizacion-de-la-inferencia-en-modelos-de-lenguaj",
+    "title": "Análisis de SLMCoach: Optimización de la inferencia en modelos de lenguaje pequeños mediante caché adaptativo",
+    "excerpt": "Un nuevo marco de trabajo propone aprovechar la continuidad contextual en diálogos de múltiples turnos para mitigar los cuellos de botella de memoria en la cabecera de modelado de lenguaje.",
+    "category": "inteligencia-artificial",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2027-01-01T14:53:36.805Z",
+    "tags": [
+      "inteligencia-artificial",
+      "ciencia"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "El problema de la cabecera de modelado de lenguaje",
+        "paragraphs": [
+          "La implementación de modelos de lenguaje pequeños (SLMs) en dispositivos de borde busca ofrecer baja latencia y privacidad. No obstante, la inferencia de estos modelos enfrenta restricciones críticas debido a la huella de memoria y la sobrecarga en el movimiento de datos. El estudio identifica que la cabecera de modelado de lenguaje (LM-head), dependiente del vocabulario, actúa como un cuello de botella sustancial. Los métodos actuales de reducción de vocabulario suelen tratar cada consulta de forma independiente, lo que impide aprovechar la localidad temporal presente en las interacciones de múltiples turnos."
+        ]
+      },
+      {
+        "heading": "Propuesta técnica de SLMCoach",
+        "paragraphs": [
+          "Para abordar estas limitaciones, el trabajo introduce SLMCoach, un marco de trabajo adaptativo al contexto para la inferencia eficiente de SLMs. La metodología se basa en la formulación del problema de caché de la LM-head entre turnos. El sistema explota la continuidad contextual de los diálogos para retener selectivamente las filas de la LM-head que poseen un alto potencial de reutilización. Mediante la actualización incremental de un caché con presupuesto limitado, el marco busca reducir el movimiento redundante de parámetros durante las consultas consecutivas en una sesión."
+        ]
+      },
+      {
+        "heading": "Evaluación de rendimiento y métricas",
+        "paragraphs": [
+          "Las evaluaciones empíricas realizadas en un benchmark de diálogos de múltiples turnos muestran resultados significativos en la reducción de recursos. Según el documento, SLMCoach logra disminuir la huella de la LM-head en un 99.2% y reduce el uso pico de memoria GPU en un 51.5%. Estos datos sugieren una mejora en la gestión de la memoria durante la ejecución de modelos en entornos de borde, aunque el extracto no detalla los mecanismos específicos para mantener la precisión del modelo durante este proceso de reducción de parámetros."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "SLMCoach propone una solución al problema de la memoria en SLMs mediante el aprovechamiento de la continuidad contextual en diálogos. Si bien los datos indican una reducción drástica en la huella de la LM-head y el uso de memoria GPU, la eficacia total del sistema depende de la capacidad de gestionar un caché con presupuesto limitado sin comprometer la integridad de la inferencia."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+        "url": "https://arxiv.org/abs/2612.49216"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
