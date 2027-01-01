@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T14:53:37.011Z",
+  "updatedAt": "2027-01-01T21:41:08.478Z",
   "drafts": [
     {
       "id": "b311bd5eaa2dd7230d1d",
@@ -14980,6 +14980,206 @@
       ],
       "proposalPath": "editorial/proposals/bcb59f8b315bb606c8a5.json",
       "proposalCommittedAt": "2027-01-01T14:53:37.011Z"
+    },
+    {
+      "id": "ba0a228608fda3dd98ec",
+      "candidateTitle": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "generatedAt": "2027-01-01T21:40:36.256Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Evaluación de ZizkaDB: una base de datos nativa para el cumplimiento normativo de agentes de IA",
+        "dek": "Análisis del desempeño de ZizkaDB frente a las obligaciones de registro, integridad y borrado de datos exigidas por la Ley de IA de la UE, DORA y el RGPD.",
+        "summary": "Este borrador analiza el estudio sobre ZizkaDB, una base de datos diseñada para gestionar la trazabilidad y el cumplimiento de agentes de IA en entornos regulados. El trabajo evalúa mediante experimentos la capacidad del sistema para detectar alteraciones de datos, gestionar el derecho al olvido y garantizar la supervisión humana, identificando tanto sus alcances técnicos como las persistencias de datos tras procesos de borrado.",
+        "category": "inteligencia-artificial",
+        "sections": [
+          {
+            "heading": "Marco de cumplimiento y verificación de integridad",
+            "paragraph": "El estudio aborda la necesidad de que las organizaciones que operan agentes de IA mantengan registros automáticos y protegidos contra manipulaciones, conforme a la Ley de IA de la UE y DORA. Se evalúa ZizkaDB mediante once experimentos para medir su eficacia en la detección de cambios no autorizados. Los resultados indican que, de 17 clases de cambios realizados por un escritor, el servidor detectó 7, el verificador offline 9, y un auditor con acceso a exportaciones logró identificar 15. El documento también señala la existencia de dos tipos de ataques que ningún mecanismo de verificación actual puede detectar.",
+            "source_ids": [
+              "primary:ba0a228608fda3dd98ec"
+            ]
+          },
+          {
+            "heading": "Gestión del borrado de datos y persistencia",
+            "paragraph": "Un aspecto crítico analizado es el cumplimiento del Artículo 17 del RGPD relativo al borrado de datos personales. El experimento demuestra que una solicitud de borrado elimina la información de filas, índices, vectores, cachés, registros y exportaciones posteriores. No obstante, el estudio advierte que los bytes originales permanecen en los archivos de la base de datos hasta que se ejecuta un comando VACUUM FULL, así como en el registro de escritura anticipada (write-ahead log) y en copias de seguridad previas. El trabajo cuantifica esta persistencia para ofrecer una visión precisa de la eliminación de datos.",
+            "source_ids": [
+              "primary:ba0a228608fda3dd98ec"
+            ]
+          },
+          {
+            "heading": "Control de agentes y latencia de supervisión",
+            "paragraph": "La investigación también examina la capacidad de mantener el control humano sobre los agentes, requisito de la Ley de IA. Se evaluó la respuesta del sistema ante la suspensión de agentes y la revocación de accesos. En 50 ensayos, un agente suspendido no inició acciones adicionales, logrando una detención con una mediana de 5 ms. Asimismo, el acceso finalizó en un tiempo de 8 ms tras la desaprovisionación por parte de un proveedor de identidad. Además, se verificó la capacidad del sistema para reconstruir con exactitud cadenas causales y estados pasados en todos los casos muestreados.",
+            "source_ids": [
+              "primary:ba0a228608fda3dd98ec"
+            ]
+          }
+        ],
+        "conclusion": "El estudio presenta a ZizkaDB como una herramienta capaz de reconstruir estados históricos y responder con baja latencia a medidas de control. Sin embargo, se identifican límites importantes: la persistencia de datos en archivos y backups tras un borrado, y la existencia de ataques de manipulación que escapan a la detección de los mecanismos de verificación actuales."
+      },
+      "references": [
+        {
+          "recordId": "primary:ba0a228608fda3dd98ec",
+          "provider": "Fuente primaria",
+          "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+          "abstract": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native compliance database, against those obligations, with eleven experiments on the released software. Of 17 classes of change by a database writer, the server's own check caught 7, the offline verifier 9, and the offline verifier given an export the auditor kept 15; we state the two attacks no check can catch and why. An erasure removed a person from rows, indexes, vectors, caches, logs and later exports, while their bytes stayed in the database files until VACUUM FULL, in the write-ahead log and in earlier backups; we quantify each. Causal chains and past states were rebuilt exactly in all sampled cases. A suspended agent started no further action in 50 trials and stopped within 5 ms at the median; access ended within 8 ms of an identity provider's deprovisionin",
+          "publicationDate": "2027-01-01T05:00:00.000Z",
+          "source": "arXiv — Artificial Intelligence",
+          "url": "https://arxiv.org/abs/2612.49247",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "a439ac37f745f611b558",
+      "candidateTitle": "How far the wiring goes: added connections carry most of the inborn behavior in a 302-neuron model of C. elegans",
+      "generatedAt": "2027-01-01T21:40:43.279Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la contribución del conectoma al comportamiento en un modelo de 302 neuronas de C. elegans",
+        "dek": "Un estudio sobre la simulación del nematodo C. elegans sugiere que el mapa de conexiones original es insuficiente para replicar el comportamiento innato sin la adición de conexiones manuales.",
+        "summary": "El trabajo investiga la relación entre el mapa de cableado neuronal (conectoma) y la ejecución de comportamientos innatos mediante un modelo computacional de 302 neuronas. Los resultados indican que la estructura de conexiones mapeada por sí sola no logra replicar las habilidades motoras esperadas, requiriendo la integración de conexiones adicionales para alcanzar funcionalidad.",
+        "category": "tecnologia",
+        "sections": [
+          {
+            "heading": "Limitaciones del conectoma original en la simulación",
+            "paragraph": "La investigación utiliza un modelo de red de 302 neuronas basado en el conectoma adulto de C. elegans, situado en un cuerpo bidimensional sobre una placa simulada. Al evaluar el modelo basándose únicamente en el mapa de conexiones publicado, los resultados muestran una capacidad funcional mínima. El modelo no logra ejecutar la mayoría de las habilidades innatas, cumpliendo apenas con 1 o 2 de las 15 marcas de prueba establecidas por los investigadores, lo que plantea interrogantes sobre la suficiencia del mapa de cableado para explicar el comportamiento.",
+            "source_ids": [
+              "primary:a439ac37f745f611b558"
+            ]
+          },
+          {
+            "heading": "Impacto de las conexiones adicionales denominadas 'líneas'",
+            "paragraph": "Para mejorar la funcionalidad, se introdujeron manualmente 42 conexiones adicionales, denominadas 'líneas', que aportan entre el 79% y el 95% del impulso a los cinco tipos de células de comando. Tras esta modificación, el modelo mostró un incremento significativo en el desempeño: 15 habilidades alcanzaron sus marcas en al menos 17 de 20 semillas aleatorias. Este cambio sugiere que estas conexiones adicionales son fundamentales para la transición de un modelo inactivo a uno que cumple con la mayoría de los parámetros de comportamiento evaluados.",
+            "source_ids": [
+              "primary:a439ac37f745f611b558"
+            ]
+          },
+          {
+            "heading": "Análisis de la dependencia de los parámetros y estímulos",
+            "paragraph": "El estudio observa que los resultados dependen de una mezcla fija de ocho conjuntos de parámetros relacionados, donde el conjunto más débil mostró un desempeño inferior. Un hallazgo relevante es que, incluso al anular todas las conexiones mapeadas entre neuronas, 10 de las 17 habilidades evaluadas aún logran pasar en al menos cuatro de cinco semillas, incluyendo respuestas a estímulos individuales. Esto indica que las 'líneas' añadidas poseen una capacidad intrínseca para sostener parte del comportamiento motor del modelo.",
+            "source_ids": [
+              "primary:a439ac37f745f611b558"
+            ]
+          }
+        ],
+        "conclusion": "El estudio demuestra que el mapa de conexiones del conectoma de C. elegans, por sí solo, es insuficiente para generar el comportamiento innato en el modelo de 302 neuronas. La funcionalidad depende críticamente de la adición de conexiones manuales que impulsan las células de comando. Aunque el modelo mejora drásticamente con estas adiciones, la dependencia de conjuntos de parámetros específicos y la naturaleza de las conexiones añadidas marcan los límites de la simulación actual."
+      },
+      "references": [
+        {
+          "recordId": "primary:a439ac37f745f611b558",
+          "provider": "Fuente primaria",
+          "title": "How far the wiring goes: added connections carry most of the inborn behavior in a 302-neuron model of C. elegans",
+          "abstract": "arXiv:2612.50854v1 Announce Type: new Abstract: The roundworm C. elegans has 302 neurons and a published wiring map. We ask how much inborn behavior a simulated worm gets from that map. We wired a 302-neuron network from the adult connectome, put it in a two-dimensional body on a simulated plate, and scored it on 20 inborn abilities against marks that we set ourselves. In this model the wiring alone gives almost none of the behavior: the worm gets almost nowhere and meets 1 or 2 of the 15 marks we tested. With 42 connections that we added by hand, which we call lines and which supply 79 to 95% of the drive to the five command cell types, 15 abilities meet their marks on at least 17 of 20 fresh random seeds. The measures averaged over the seeds meet 17 marks. A single seed meets 15 to 17, and 6 seeds meet all 17. These scores belong to a fixed mix of eight closely related parameter sets: one of them, the weakest, did clearly worse alone. The lines do much of this by themselves. With every mapped connection between neurons set to zero, 10 of the 17 abilities still pass on at least four of five seeds, among them most answers to a single stimulus. Four of the ten need no net forward mo",
+          "publicationDate": "2027-01-01T05:00:00.000Z",
+          "source": "arXiv — Neuroscience",
+          "url": "https://arxiv.org/abs/2612.50854",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "c129d38e5779e9249273",
+      "candidateTitle": "Exploring the Functional Ecology of the Human Gut Microbiome Using In Vivo and In Vitro Models",
+      "generatedAt": "2027-01-01T21:40:52.250Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Análisis de la ecología funcional del microbioma intestinal: brechas entre composición y metabolismo",
+        "dek": "Un estudio sobre modelos in vivo e in vitro examina la discrepancia entre la composición taxonómica de la microbiota y su actividad metabólica real.",
+        "summary": "Esta investigación aborda la limitación de los métodos basados en ácidos nucleicos para medir la funcionalidad directa del microbioma intestinal. Mediante el uso de secuenciación 16S rRNA, HPLC-MS y NMR, el trabajo explora la relación entre la estructura de la comunidad microbiana y su output metabólico en diversos modelos experimentales.",
+        "category": "biotecnologia",
+        "sections": [
+          {
+            "heading": "Limitaciones de los enfoques basados en ácidos nucleicos",
+            "paragraph": "El campo de investigación del microbioma ha dependido predominantemente de enfoques basados en ácidos nucleicos, los cuales permiten identificar el potencial funcional de las comunidades microbianas. Sin embargo, el trabajo señala una brecha significativa en la comprensión de la ecología funcional, dado que estas técnicas infieren la funcionalidad sin realizar una medición directa de la misma. Esta distinción es crítica para entender cómo las alteraciones en la diversidad microbiana se vinculan con patologías como trastornos inflamatorios, diabetes o problemas neurológicos.",
+            "source_ids": [
+              "primary:c129d38e5779e9249273"
+            ]
+          },
+          {
+            "heading": "Metodología integrativa y modelos de estudio",
+            "paragraph": "Para investigar la relación entre composición y función, se emplearon modelos in vivo e in vitro que incluyen estudios de cohortes humanas, biorreactores, arreglos fenotípicos y cultivos fecales. La caracterización se realizó mediante una combinación de secuenciación de amplicones 16S rRNA y técnicas de perfilado metabólico como la cromatografía líquida de alta resolución acoplada a espectrometría de masas (HPLC-MS) y la espectroscopia de resonancia magnética nuclear (NMR). Estos métodos se aplicaron a muestras de suero, orina y heces para obtener un panorama integral.",
+            "source_ids": [
+              "primary:c129d38e5779e9249273"
+            ]
+          },
+          {
+            "heading": "Discrepancias taxonómicas y fenoconvergencia metabólica",
+            "paragraph": "Los hallazgos indican que la composición taxonómica no es un predictor absoluto del perfil metabólico; comunidades con taxonomías distintas pueden presentar outputs metabólicos similares y viceversa. Asimismo, se observa que los cultivos fecales pueden revelar rasgos ecológicos que no son evidentes en el análisis directo de muestras de heces. Un punto relevante es la identificación de la fenoconvergencia metabólica, un fenómeno donde el uso de antimicrobianos empuja a comunidades microbianas diversas hacia resultados metabólicos análogos.",
+            "source_ids": [
+              "primary:c129d38e5779e9249273"
+            ]
+          }
+        ],
+        "conclusion": "El estudio concluye que la ecología funcional del microbioma requiere enfoques integrativos que combinen la secuenciación con el perfilado metabólico directo. Se evidencia que la estructura taxonómica no garantiza una función metabólica predecible, destacando la importancia de considerar la fenoconvergencia inducida por agentes externos y la utilidad de los modelos in vitro para capturar dinámicas no detectables en muestras directas."
+      },
+      "references": [
+        {
+          "recordId": "primary:c129d38e5779e9249273",
+          "provider": "Fuente primaria",
+          "title": "Exploring the Functional Ecology of the Human Gut Microbiome Using In Vivo and In Vitro Models",
+          "abstract": "The evidence obtained during the last two decades has revealed the crucial role of the gut microbiome in human health. Disruptions in the composition and low diversity of the gut microbial community have been associated with various diseases, including inflammatory bowel conditions, diabetes, cancers and neurological disorders. Two key questions surround this research field: Who are the key microbes involved in these processes? And what are they doing? The microbiome research field has become dominated by nucleic-acid-based approaches that have provided valuable information on the functional potential of gut microbial communities. However, there is still a considerable gap in our understanding of the functional ecology of the gut ecosystem, because these approaches infer its functionality but do not measure it directly. This thesis contributes to filling this gap by exploring the relationship between microbiota composition and metabolic function using different in vivo and in vitro models, including human cohort studies, bioreactors, phenotypic arrays, and faecal cultures. A combination of 16S rRNA amplicon gene sequencing, along with High-Performance Liquid Chromatography Mass Spectrometry (HPLC-MS) and Nuclear Magnetic Resonance (NMR) spectroscopy, was used to characterise the microbiota composition and metabolic profiles of samples obtained from these models, which included human serum, urine, faeces, and faecal culture samples. The main findings of this thesis can be summarised in 3 key points: (i) faecal cultures can uncover features of the gut microbial ecology that are not apparent in the direct analysis of faecal samples. (ii) There is a degree of discrepancy between what would be expected from microbiota composition analyses and the actual metabolic output of the community. In other words, two communities with distinct taxonomic compositions can exhibit similar metabolic profiles and vice versa. (iii) Antimicrobials can induce a phenomenon of metabolic phenoconvergence, in which microbial communities with distinct taxonomic communities are pushed towards similar metabolic outputs. This thesis highlights the potential of integrative approaches using in vitro models, sequencing technologies, and metabolic profiling to provide insights into the functional ecology of the human gut microbiome and its potential impact on the human host.",
+          "publicationDate": "2027-01-01T00:00:00.000Z",
+          "source": "OpenAlex — Dentistry",
+          "url": "https://doi.org/10.60867/00000061",
+          "primarySource": true
+        }
+      ]
+    },
+    {
+      "id": "e9e4e92779f4f8bcb3ad",
+      "candidateTitle": "Democratizing reaction kinetics through machine vision and learning",
+      "generatedAt": "2027-01-01T21:41:08.478Z",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "status": "draft_pending_editorial_review",
+      "sourceMode": "primary_source_explainer",
+      "draft": {
+        "title": "Democratización de la cinética de reacción mediante visión artificial y aprendizaje automático",
+        "dek": "Un nuevo sistema integra reactores impresos en 3D y modelos de aprendizaje para la medición de constantes de velocidad en procesos de acoplamiento de amidas.",
+        "summary": "El estudio presenta un enfoque basado en hardware accesible y visión computacional para monitorizar cambios de color en indicadores de pH, permitiendo la obtención de constantes de velocidad de segundo orden mediante un modelo de dos etapas.",
+        "category": "humanidad",
+        "sections": [
+          {
+            "heading": "Arquitectura del sistema de medición",
+            "paragraph": "La investigación propone un dispositivo basado en un reactor impreso en 3D equipado con una cámara para la monitorización de procesos químicos. El sistema utiliza la lectura de cambios de color en indicadores de pH para determinar constantes de velocidad de segundo orden de manera paralela. Este enfoque busca integrar hardware de bajo coste con capacidades de visión artificial para facilitar el acceso a la medición cinética, desplazando la dependencia de equipos de monitorización más complejos hacia una configuración más automatizada y distribuida.",
+            "source_ids": [
+              "primary:e9e4e92779f4f8bcb3ad"
+            ]
+          },
+          {
+            "heading": "Entrenamiento del modelo predictivo",
+            "paragraph": "Para el desarrollo de la capacidad predictiva, el trabajo emplea un conjunto de 363 constantes de velocidad de acoplamiento de amidas. Estos datos fueron validados mediante técnicas de RMN de 19F, asegurando la precisión de los valores utilizados para el entrenamiento. A partir de esta base de datos, se ha implementado un modelo de dos etapas diseñado para predecir tanto la reactividad como la constante de velocidad específica. El modelo busca establecer una correlación entre la información visual capturada y los parámetros cinéticos fundamentales.",
+            "source_ids": [
+              "primary:e9e4e92779f4f8bcb3ad"
+            ]
+          },
+          {
+            "heading": "Alcance y metodología de validación",
+            "paragraph": "El enfoque metodológico se centra en la integración de la visión artificial con la cinética química tradicional. La validación de los datos de entrenamiento mediante RMN de 19F constituye un pilar central para la fiabilidad del modelo de dos etapas presentado. No obstante, el estudio se delimita al uso de constantes de velocidad de acoplamiento de amidas para el entrenamiento del algoritmo, lo que define el ámbito de aplicación de las predicciones actuales. El éxito del sistema reside en la capacidad de traducir cambios cromáticos en datos cinéticos cuantificables.",
+            "source_ids": [
+              "primary:e9e4e92779f4f8bcb3ad"
+            ]
+          }
+        ],
+        "conclusion": "El trabajo demuestra la viabilidad de un sistema de bajo coste para la medición de cinética química mediante reactores 3D y visión artificial. Los hallazgos se basan en un modelo de dos etapas entrenado con 363 constantes de acoplamiento de amidas validadas por RMN, aunque su aplicación queda circunscrita a los parámetros de reactividad y velocidad analizados en el estudio original."
+      },
+      "references": [
+        {
+          "recordId": "primary:e9e4e92779f4f8bcb3ad",
+          "provider": "Fuente primaria",
+          "title": "Democratizing reaction kinetics through machine vision and learning",
+          "abstract": "A 3D-printed, camera-based reactor reads pH-indicator color changes to measure second-order rate constants in parallel. The 363 amide-coupling rate constants, validated by 19 F NMR, train a two-stage model that predicts reactivity and rate constant.",
+          "publicationDate": "2027-01-01T00:00:00.000Z",
+          "source": "OpenAlex — Chemical Engineering",
+          "url": "https://doi.org/10.1039/d6dd00225k",
+          "primarySource": true
+        }
+      ]
     }
   ]
 }
