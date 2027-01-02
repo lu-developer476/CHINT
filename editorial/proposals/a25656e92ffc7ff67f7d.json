@@ -1,0 +1,461 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "a25656e92ffc7ff67f7d",
+  "createdAt": "2027-01-02T05:32:28.432Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "openalex-field-https://openalex.org/fields/29",
+    "name": "OpenAlex — Nursing",
+    "url": "https://doi.org/10.1039/d6ra11736h",
+    "publishedAt": "2027-01-01T00:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio investiga la interacción de selenenil sulfuros (RSeSG) derivados de miméticos de la enzima glutatión peroxidasa (GPx) basados en aminas con el sitio catalítico de la glutatión reductasa (GR). Debido a la falta de parámetros de campo de fuerza para compuestos con enlaces Se-S, los autores desarrollaron nuevos parámetros utilizando el General Amber Force Field (GAFF) para un esqueleto de fenil selenuro. Mediante simulaciones de dinámica molecular (MD), se determinó que el grupo amino y su sustituyente son fundamentales para la interacción con el sitio activo de la GR. Estos grupos permiten que el RSeSG se oriente correctamente hacia el par de cisteínas catalíticas, posicionando el enlace Se-S en una geometría apta para la reducción.",
+    "research_questions": [
+      "¿Cómo influye la presencia de un grupo amino en la orientación de los selenenil sulfuros dentro del sitio catalítico de la glutatión reductasa?",
+      "¿De qué manera el desarrollo de parámetros de campo de fuerza GAFF para enlaces Se-S mejora la comprensión de las interacciones moleculares en miméticos de GPx?",
+      "¿Qué diferencia la geometría de reducción de los RSeSG con grupos amino frente a sus análogos que carecen de ellos?"
+    ],
+    "claims_to_verify": [
+      "El grupo amino y su sustituyente son cruciales para la interacción de los miméticos de GPx con el sitio activo de la GR.",
+      "La presencia del grupo amino permite una orientación adecuada del RSeSG hacia el par de cisteínas catalíticas.",
+      "Los análogos sin grupo amino no logran posicionar el enlace Se-S en una geometría apta para la reducción.",
+      "Los parámetros de campo de fuerza desarrollados con GAFF son adecuados para modelar compuestos con enlaces Se-S."
+    ],
+    "limitations": [
+      "El estudio se basa en simulaciones de dinámica molecular y no proporciona evidencia experimental directa de la reducción.",
+      "Los parámetros de campo de fuerza se desarrollaron específicamente para un esqueleto de fenil selenuro.",
+      "No se detallan otros tipos de sustituyentes en el grupo amino más allá de su importancia estructural."
+    ],
+    "suggested_angle": "El papel crítico de la estructura química de los miméticos de GPx en su capacidad de ser procesados por la glutatión reductasa.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2027-01-02T05:31:42.971Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "El grupo amino y su sustituyente son cruciales para la interacción de los miméticos de GPx con el sitio activo de la GR.",
+        "searchedAt": "2027-01-02T05:31:36.503Z",
+        "resultCount": 6,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 1
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4396611772",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4396611772",
+            "doi": "https://doi.org/10.35537/10915/165602",
+            "title": "Obtención y estudio de complejos de coordinación con biometales y ligandos con actividad biológica: Determinación de actividades biológicas",
+            "publicationDate": "2024-04-23",
+            "workType": "dissertation",
+            "authors": [
+              "Gonzalo Restrepo-Guerrero"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "En este trabajo de tesis se presentó la síntesis, caracterización fisicoquímica y evaluación de algunas propiedades biológicas de complejos de coordinación obtenidos a partir de compuestos bioactivos con biometales. Los complejos fueron estudiados a partir de diferentes técnicas analiticas como: análisis elemental, espectrometría de absorción atómica, análisis termogravimétrico (TGA), espectroscopía infrarroja por transformada de Fourier (FTIR), espectroscopía paramagnética electrónica (EPR), espectrofotometría electrónica, resonancia magnética nuclear (RMN), conductividad molar y espectroscopía de fluorescencia. Respecto a la evaluación de su actividad biológica, en primer lugar, se presentaron tres complejos obtenidos a partir de la flavanona glicosilada naringina y el catión oxidovanadio(IV), para esta serie de complejos se evaluó su actividad antioxidante frente a radicales libres como superóxido, hidroxilo, peroxilo y DPPH, también se evaluó su actividad anticancerígena frente a células derivadas de adenocarcinoma de pulmón humano (A549) y sus mecanismos de acción a partir de la generación de especies reactivas de oxígeno (EROs), depleción del antioxidante endógeno glutatión (",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/165602",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "crossref:10.24275/uami.w6634452m",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.24275/uami.w6634452m",
+            "title": "Estudio sobre el papel de los grupos ε-amino de la β-lactoglobulina en su interacción con la β-galactosidasa de Kluyveromyces lactis",
+            "publicationDate": "2026-11-30",
+            "workType": "dissertation",
+            "authors": [
+              "Elizabeth del Moral Ramírez"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.24275/uami.w6634452m",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.16192229.9",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.16192229.9",
+            "title": "INTERACCIÓN DE LA OFICINA CON DIVERSOS ACTORES",
+            "publicationDate": "2020-10-30",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Proteger los derechos humanos en el terreno",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.16192229.9",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.1866793.4",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.1866793.4",
+            "title": "EL PAPEL ACTIVO DEL JUEZ EN LA APLICACIÓN DE LA LEY 8/2021, DE 2 DE JUNIO POR LA QUE SE REFORMA LA LEGISLACIÓN CIVIL Y PROCESAL PARA EL APOYO A LAS PERSONAS CON DISCAPACIDAD EN EL EJERCICIO DE SU CAPACIDAD JURÍDICA",
+            "publicationDate": "2022-12-30",
+            "workType": "book-chapter",
+            "authors": [
+              "Carlos Gómez Martínez"
+            ],
+            "source": "Reformas legislativas para el Apoyo a las Personas con Discapacidad. Estudio sistemático de la Ley 8/2021, de 2 de junio, al año de su entrada en vigor",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.2307/jj.1866793.4",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35537/10915/203041",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35537/10915/203041",
+            "title": "Evolución composicional y diagenética del Grupo La Providencia y su relación con la procedencia de los sedimentos durante el Ediacareano",
+            "publicationDate": "2026-12-10",
+            "workType": "dissertation",
+            "authors": [
+              "Victoria Penzo"
+            ],
+            "source": null,
+            "abstract": "Esta tesis doctoral aborda de manera integrada la evolución composicional y diagenética y la procedencia sedimentaria del Grupo La Providencia (GLP), unidad estratigráfica de edad ediacareana con exposición en el área de Olavarría-Sierras Bayas, provincia de Buenos Aires, perteneciente al Sistema de Tandilia. El GLP comprende, de base a techo, las formaciones Avellaneda, Alicia y Cerro Negro. Esta sucesión registra una sedimentación marina de grano fino excepcionalmente preservada, depositada durante el Ediacareano tardío-Cámbrico temprano, en un contexto marcado por la amalgamación final de Gondwana. Debido a su posición temporal y paleogeográfica, este registro constituye un caso de estudio relevante para comprender la interacción entre la dinámica sedimentaria, los cambios en las áreas fuente y las transformaciones diagenéticas en el margen suroccidental de Gondwana. Hasta el presente, ningún estudio había integrado sistemáticamente los análisis de procedencia y diagénesis para cada una de las formaciones del grupo. Para ello, se aplicó un enfoque multidisciplinario que combinó estudios sedimentológicos, petrográficos, mineralógicos, geoquímicos, isotópicos y geocronológicos, in",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/203041",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.32870/ce.vi10.420",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.32870/ce.vi10.420",
+            "title": "Adicciones: el rompecabezas de la interacción entre los genes y el exposoma",
+            "publicationDate": "2026-04-01",
+            "workType": "journal-article",
+            "authors": [],
+            "source": "Con Evidencia",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.32870/ce.vi10.420",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La presencia del grupo amino permite una orientación adecuada del RSeSG hacia el par de cisteínas catalíticas.",
+        "searchedAt": "2027-01-02T05:31:38.883Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.15332/tg.mae.2014.00238",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.15332/tg.mae.2014.00238",
+            "title": "Construcción Metodológica de la Jurisprudencia y el Precedente como fuente del Derecho Administrativo Colombiano: Hacia una Adecuada Aplicación Judicial.",
+            "publicationDate": "2014",
+            "workType": "monograph",
+            "authors": [
+              "Isnardo Jaimes Jaimes"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.15332/tg.mae.2014.00238",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.121331",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.121331",
+            "title": "Contacto interétnico en una comunicación mediada por ordenador: efectos del anonimato y de una conducta disconforme al estereotipo de grupo en la reducción del prejuicio y atracción hacia el exogrupo",
+            "publicationDate": "2019-07-24",
+            "workType": "dissertation",
+            "authors": [
+              "José Salvador Alvídrez Villegas"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.121331",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.34605959.12",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.34605959.12",
+            "title": "LA TEORÍA GENERAL DEL CONTRATO PERMITE PROPONER UNA SÍNTESIS DE LA DOGMÁTICA QUE ORIENTE LA CORRECCIÓN DEL DESEQUILIBRIO ECONÓMICO SOBREVIVIENTE DESDE UNA VISIÓN UNITARIA DEL CONTRATO:",
+            "publicationDate": "2025-09-05",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El equilibrio económico en el derecho privado y en el derecho público",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.34605959.12",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35383/ius-usat.v9i2.459",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35383/ius-usat.v9i2.459",
+            "title": "Hacia una adecuada regulación del derecho a la desconexión digital en el Perú y la actuación de la inspección del trabajo",
+            "publicationDate": "2020-12-29",
+            "workType": "journal-article",
+            "authors": [
+              "Guillermo Enrique Chira Rivero",
+              "Melissa Távara Romero"
+            ],
+            "source": "IUS: Revista de investigación de la Facultad de Derecho",
+            "abstract": "Una nueva “laboralidad tecnológica” nos ha irrumpido, la declaración del estado de emergencia terminó por evidenciar que nuestra normativa laboral no estaba “preparada” para enfrentar los problemas laborales suscitados a raíz de la pandemia; sin embargo, el Estado peruano, a través de diversos decretos de urgencia trató de paliar los escenarios ocasionados ante la imposibilidad de la realización de trabajo presencial. Es así que, mediante el Decreto de Urgencia 026-2020 de fecha 15 de marzo del año en curso, se instauró el trabajo remoto; posteriormente, el 01 de noviembre de 2020, el DU 127-2020, trajo consigo el reconocimiento del derecho a la desconexión digital; no obstante, al ser una medida de carácter excepcional y temporal, no es suficiente. Por ello, la presente investigación pretende brindar un alcance para la adecuada regulación del derecho a la desconexión digital, la cual vaya de la mano con la actuación de la Inspección del Trabajo.",
+            "citedByCount": 4,
+            "url": "https://doi.org/10.35383/ius-usat.v9i2.459",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.36576/summa.28306",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.36576/summa.28306",
+            "title": "El papel de la televisión en el desarrollo del niño desde una perspectiva construccionista. ¿hacia un adulto vídeo-niño?",
+            "publicationDate": "2000-01-01",
+            "workType": "journal-article",
+            "authors": [
+              "F.R. GARCÍA HERNÁNDEZ"
+            ],
+            "source": "Familia. Revista de Ciencias y Orientación Familiar",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.36576/summa.28306",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "Los análogos sin grupo amino no logran posicionar el enlace Se-S en una geometría apta para la reducción.",
+        "searchedAt": "2027-01-02T05:31:40.743Z",
+        "resultCount": 6,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 1
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2343712131",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2343712131",
+            "doi": "https://doi.org/10.35537/10915/51575",
+            "title": "Topología molecular aplicada a la búsqueda de nuevos fármacos para el tratamiento de la epilepsia refractaria",
+            "publicationDate": "2015-12-14",
+            "workType": "dissertation",
+            "authors": [
+              "Mauricio Emiliano Di Ianni"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "La epilepsia es un desorden crónico del cerebro que afecta a alrededor de 50 millones de personas en todo el mundo. Esta enfermedad no tiene una preferencia etaria, afectando a personas de cualquier edad, sino una regional: el 80% de los pacientes epilépticos pertenecen a países en vías de desarrollo (Organización Mundial de la Salud, 2015). La epilepsia en la mayoría de los casos se caracteriza por la presencia de convulsiones recurrentes, las cuales son breves episodios de contracciones musculares involuntarias de alguna parte del cuerpo (convulsión parcial) o del cuerpo entero (convulsión generalizada). Estos episodios en ocasiones se acompañan por perdida de la conciencia, así como también del control de esfínteres. Las convulsiones son el resultado de una descarga eléctrica excesiva de un grupo neuronal que puede situarse en partes del cerebro muy diversas. Estas cubren un rango de intensidad que va desde breves lapsos de pérdida de atención o espasmos musculares, a severos episodios de contracciones musculares de larga duración. La frecuencia con la que aparecen los episodios epilépticos también es variable, siendo en ocasiones menos de una por año hasta varias por día (Organ",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.35537/10915/51575",
+            "primaryField": "Pharmacology, Toxicology and Pharmaceutics"
+          },
+          {
+            "recordId": "crossref:10.1016/s1134-2072(07)71634-1",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.1016/s1134-2072(07)71634-1",
+            "title": "Los consejos telefónicos realizados por el farmacéutico para mejorar el cumplimiento terapéutico se asocian con una reducción de la mortalidad en pacientes polimedicados",
+            "publicationDate": "2007-05",
+            "workType": "journal-article",
+            "authors": [
+              "Rosa Madridejos Mora"
+            ],
+            "source": "FMC - Formación Médica Continuada en Atención Primaria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.1016/s1134-2072(07)71634-1",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18235/0007439",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18235/0007439",
+            "title": "Una Ronda Gratis: ¿Cómo Logran los Países Ricos un Cheque en Blanco de la OMC para Mantener Sus Subsidios Agrarios?",
+            "publicationDate": "2005-10-05",
+            "workType": "report",
+            "authors": [
+              "Liz Stuart",
+              "Gonzalo Fanjul"
+            ],
+            "source": null,
+            "abstract": "Este documento fue comisionado por la Red de Integración y Comercio del Diálogo Regional de Política para la VI Reunión Hemisférica celebrada los días 5 y 6 de octubre de 2005. El estudio es relevante en el tiempo de negociaciones de la Ronda de Doha para evitar el apoyo a las exportaciones subvencionadas de los países ricos que tienen un efecto devastador sobre los países pobres.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18235/0007439",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.25465140.9",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.25465140.9",
+            "title": "Una nueva forma de entender la naturaleza.",
+            "publicationDate": "2025-01-23",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El paisaje en el antiguo Egipto",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.25465140.9",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.14201/gredos.128276",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.14201/gredos.128276",
+            "title": "La geometría analítica en los libros de texto para secundaria y universidad en España en el siglo XIX",
+            "publicationDate": "2019-07-24",
+            "workType": "dissertation",
+            "authors": [
+              "Isabel María Sánchez Sierra"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.14201/gredos.128276",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.18356/aaeedbe2-es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18356/aaeedbe2-es",
+            "title": "Asistencia oficial para el desarrollo",
+            "publicationDate": "2010-12-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "Informes del Grupo de Tareas Sobre el Desfase en el Logro de los Objetivos de Desarrollo del Milenio",
+            "abstract": "",
+            "citedByCount": 5,
+            "url": "https://doi.org/10.18356/aaeedbe2-es",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "a25656e92ffc7ff67f7d",
+    "slug": "analisis-de-la-interaccion-de-selenenil-sulfuros-con-la-glutation-reduct",
+    "title": "Análisis de la interacción de selenenil sulfuros con la glutatión reductasa mediante dinámica molecular",
+    "excerpt": "Un estudio propone el desarrollo de nuevos parámetros de campo de fuerza para comprender cómo los miméticos de la enzima GPx interactúan con el sitio catalítico de la GR.",
+    "category": "ciencia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2027-01-02T05:33:07.663Z",
+    "tags": [
+      "ciencia",
+      "chemistry",
+      "organoselenium-and-organotellurium-chemistry",
+      "selenium-in-biological-systems",
+      "redox-biology-and-oxidative-stress"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Contexto y desarrollo de parámetros moleculares",
+        "paragraphs": [
+          "La búsqueda de miméticos de la enzima glutatión peroxidasa (GPx) basados en organoselenio ha identificado que los selenenil sulfuros (RSeSG) derivados de aminas pueden ser reducidos en el sitio catalítico de la glutatión reductasa (GR). No obstante, el estudio señala que existía una limitación técnica previa: la ausencia de parámetros de campo de fuerza específicos para compuestos que contienen enlaces Se-S. Para resolver este vacío, los autores desarrollaron nuevos parámetros para selenenil sulfuros con un esqueleto de fenil selenuro, empleando el General Amber Force Field (GAFF) como base metodológica."
+        ]
+      },
+      {
+        "heading": "Simulaciones de dinámica molecular y geometría de reducción",
+        "paragraphs": [
+          "Mediante la implementación de simulaciones de dinámica molecular (MD) con los parámetros recién desarrollados, el trabajo analiza la interacción de RSeSG en el sitio activo de la GR. Los resultados obtenidos sugieren que la presencia del grupo amino y su respectivo sustituyente en los miméticos de GPx basados en fenil selenuro es un factor determinante para la interacción con el sitio catalítico. El estudio indica que este grupo permite que el RSeSG adopte una orientación adecuada hacia el par de cisteínas catalíticas, posicionando el enlace Se-S en una geometría que resulta apta para el proceso de reducción."
+        ]
+      },
+      {
+        "heading": "Comparativa de análogos y observaciones estructurales",
+        "paragraphs": [
+          "El análisis comparativo realizado en la investigación permite distinguir el comportamiento de los miméticos según su estructura química. Mientras que los compuestos con grupos amino logran una disposición geométrica favorable para la reducción, el estudio observa que los análogos que carecen de dicho grupo no consiguen alcanzar esa orientación necesaria hacia el par de cisteínas. Esta diferencia estructural subraya la hipótesis de que el grupo amino es crucial para la eficiencia catalítica de estos miméticos en sistemas biológicos, aunque el alcance de estas observaciones se limita al modelo de fenil selenuro estudiado."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio logra superar la limitación de la falta de parámetros para enlaces Se-S mediante el uso de GAFF, demostrando que el grupo amino es esencial para la orientación geométrica del RSeSG hacia el sitio activo de la GR. Sin embargo, los hallazgos se centran específicamente en miméticos con esqueleto de fenil selenuro, lo que delimita la generalización de estos resultados a otros tipos de compuestos de organoselenio."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fate of amine-based selenenyl sulfides at the catalytic site of glutathione reductase: a molecular dynamics perspective",
+        "url": "https://doi.org/10.1039/d6ra11736h"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
