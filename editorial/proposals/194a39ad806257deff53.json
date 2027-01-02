@@ -1,0 +1,684 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "194a39ad806257deff53",
+  "createdAt": "2027-01-02T13:20:55.598Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "plos-climate",
+    "name": "PLOS Climate",
+    "url": "https://journals.plos.org/climate/article?id=10.1371%2Fjournal.pclm.0001055",
+    "publishedAt": "2026-12-28T14:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "El estudio presenta un enfoque de aprendizaje profundo mediante una arquitectura CNN-GRU para detectar puntos de inflexión (tipping points) inducidos por bifurcaciones. A diferencia de los métodos tradicionales que solo predicen el movimiento hacia el punto crítico, este modelo clasifica si un sistema se mueve hacia, se aleja o permanece constante respecto a la bifurcación, logrando una precisión general del 67%, que aumenta al 78% en series temporales largas. Además, el modelo predice el tiempo hasta el punto de inflexión con un error absoluto medio de 241 pasos temporales, superando en pruebas ROC a las señales de advertencia temprana tradicionales.",
+    "research_questions": [
+      "¿Puede una arquitectura CNN-GRU predecir la dirección y el tiempo hacia un punto de inflexión de forma más eficaz que las señales de advertencia tradicionales?",
+      "¿Cómo influye la longitud de la serie temporal en la precisión de la detección de bifurcaciones mediante aprendizaje profundo?",
+      "¿Es posible clasificar correctamente el comportamiento de un sistema (hacia, lejos o constante) respecto a un punto de bifurcación?"
+    ],
+    "claims_to_verify": [
+      "La arquitectura CNN-GRU alcanza una precisión del 67% en la clasificación de la dirección del movimiento hacia la bifurcación.",
+      "La precisión del modelo aumenta al 78% cuando se utilizan series temporales más largas.",
+      "El modelo supera a las señales de advertencia temprana tradicionales en diversas pruebas ROC.",
+      "El modelo predice el tiempo hasta el punto de inflexión con un error absoluto medio de 241 pasos temporales."
+    ],
+    "limitations": [
+      "El modelo fue entrenado utilizando únicamente 3 formas normales de bifurcación.",
+      "El entrenamiento se basó en forzamiento lineal, lo que podría no representar sistemas complejos reales.",
+      "La precisión depende de la longitud de la serie temporal disponible."
+    ],
+    "suggested_angle": "Evaluación de la eficacia de modelos híbridos CNN-GRU frente a métodos estadísticos tradicionales para la detección temprana de riesgos climáticos irreversibles.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2026-12-29T06:37:54.757Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "La arquitectura CNN-GRU alcanza una precisión del 67% en la clasificación de la dirección del movimiento hacia la bifurcación.",
+        "searchedAt": "2026-12-29T06:37:35.414Z",
+        "resultCount": 6,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 1
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W4404517396",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W4404517396",
+            "doi": "https://doi.org/10.35376/10324/71572",
+            "title": "Monitorización y reconocimiento de actividades de personas mayores en entornos residenciales",
+            "publicationDate": "2024-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Raúl Gómez Ramos"
+            ],
+            "source": "UVaDOC UVaDOC University of Valladolid Documentary Repository (University of Valladolid)",
+            "abstract": "This doctoral thesis presents a monitoring system for the main activities of daily living that older people can perform in their homes. This system has been developed using non-intrusive technology that does not capture personal information about the users. The techniques used to detect activities can be classified into two groups: supervised learning methods and unsupervised learning methods. The thesis begins with the analysis of information from the Milan public database by applying supervised learning methods using recurrent neural network models and different filtering and data quality improvement techniques, resulting in a system capable of real-time detection of activities performed by a user within their home with high precision. The thesis proposes the creation of a proprietary database, named SDHAR-HOME, which stores information collected from a household where two users residing simultaneously using three technological groups: a network of non-intrusive sensors, a user localization system within the home, and information provided by activity bracelets. This database collects information on a total of 18 different activities. A supervised learning method is proposed to an",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35376/10324/71572",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "crossref:10.7764/aa.2026.06",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.7764/aa.2026.06",
+            "title": "Paisajes en Movimiento",
+            "publicationDate": "2026-08-06",
+            "workType": "journal-article",
+            "authors": [
+              "Sylvana Quest Leyton"
+            ],
+            "source": "ANALES DE ARQUITECTURA UC",
+            "abstract": "El paradigma de conservación actual, anclado en la preservación de ecosistemas estáticos y delimitados, se enfrenta a su obsolescencia ante los rápidos cambios del Antropoceno, una nueva era geológica determinada por la actividad humana como principal agente de cambio en términos ambientales a nivel planetario. Este artículo propone un cambio conceptual fundamental de la perspectiva actual, argumentando que los paisajes y las especies que los habitan no son entidades fijas, sino sistemas inherentemente dinámicos y en constante movimiento. Para validar esta tesis, se analiza el caso de la Tillandsia tragophoba, una especie vegetal relicta del desierto de Atacama. A través de una investigación transdisciplinar que fusiona la historia evolutiva, la geología y la ecología, se reconstruye la trayectoria de esta especie desde su origen ancestral en el escudo guayanés hasta su actual refugio en los oasis de niebla chilenos. Los resultados revelan que la persistencia de la T. tragophoba a lo largo de millones de años no se debe a su inmovilidad, sino a su extraordinaria capacidad de adaptación y migración paisajística. Este hallazgo desafía la visión estática de la naturaleza y subraya la ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.7764/aa.2026.06",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.12795/astragalo.1995.i03.07",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.12795/astragalo.1995.i03.07",
+            "title": "La túnica de Venus: para una reconsideración del tiempo en la arquitectura contemporánea.",
+            "publicationDate": "1995",
+            "workType": "journal-article",
+            "authors": [
+              "Pancho Liernur"
+            ],
+            "source": "Astrágalo. Cultura de la arquitectura y la ciudad",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.12795/astragalo.1995.i03.07",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35376/10324/926",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35376/10324/926",
+            "title": "Análisis y aplicación de la teoría de Laban y del movimiento creativo en la dirección de conjuntos instrumentales en la formación del maestro en educación musical",
+            "publicationDate": "2019-06-13",
+            "workType": "dissertation",
+            "authors": [
+              "Riccardo Lombardo"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 2,
+            "url": "https://doi.org/10.35376/10324/926",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.43820",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.43820",
+            "title": "La arquitectura del trabajo. El entorno de la oficina en el siglo XX, hacia una organización informal",
+            "publicationDate": "2017-03-30",
+            "workType": "dissertation",
+            "authors": [
+              "Ángela Monje Pascual"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.43820",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.12795/astragalo.1995.i03.06",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.12795/astragalo.1995.i03.06",
+            "title": "La conservación de la ciudad y de la arquitectura del movimiento moderno.",
+            "publicationDate": "1995",
+            "workType": "journal-article",
+            "authors": [
+              "Javier Rivera Blanco"
+            ],
+            "source": "Astrágalo. Cultura de la arquitectura y la ciudad",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.12795/astragalo.1995.i03.06",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La precisión del modelo aumenta al 78% cuando se utilizan series temporales más largas.",
+        "searchedAt": "2026-12-29T06:37:43.208Z",
+        "resultCount": 14,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 4
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2277389829",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2277389829",
+            "doi": null,
+            "title": "Análisis de series temporales : modelos ARIMA",
+            "publicationDate": "2009-01-01",
+            "workType": "other",
+            "authors": [
+              "Pilar González",
+              "María Pilar"
+            ],
+            "source": "Communities in ADDI (University of the Basque Country)",
+            "abstract": "Este documento es de utilidad como material docente a cualquier estudiante o persona interesada que quiera introducirse en el estudio del análisis de series temporales. Puede ser utilizado como libro de texto en algunas de las asignaturas que se imparten en la licenciatura en Economía y en la licenciatura en Administración de Empresas. Los modelos de series temporales ARIMA constituyen el núcleo del contenido de este documento. Estos modelos se basan en la teoría de los procesos estocásticos que se desarrolla en el capítulo 2. Los modelos ARMA estacionarios se explican con detalle en el capítulo 3 y los modelos ARIMA no estacionarios en el capítulo 4. La metodología de modelización ARIMA con las fases de identificación, estimación y contraste de diagnósticos se explica detalladamente en el capítulo 5 y el capítulo 6 se dedica a la predicción. El capítulo 7 trata sobre la especificación de los modelos de series temporales adecuados a los datos estacionales. Por último, el capítulo 8 reúne una colección de ejercicios para el trabajo propio del lector.",
+            "citedByCount": 68,
+            "url": "https://openalex.org/W2277389829",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2183839727",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2183839727",
+            "doi": "https://doi.org/10.35537/10915/49453",
+            "title": "Perfeccionamiento del Modelo Ionosférico La Plata (LPIM)",
+            "publicationDate": "2015-10-15",
+            "workType": "dissertation",
+            "authors": [
+              "Juan Federico Conte"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "En esta Tesis Doctoral, se planteó el desafío de llevar a cabo una serie de estudios que permitieran perfeccionar el Modelo Ionosférico La Plata (LPIM) a través de: a) Un mejor conocimiento del nivel de exactitud del mismo. b) El desarrollo e implementación de técnicas mejor adaptadas para la estimación de parámetros fundamentales necesarios para la reconstrucción de perfiles verticales de densidad electrónica. c) La incorporación de mediciones propicias para mejorar la determinación de perfiles de densidad electrónica que hasta entonces no eran aprovechadas por el modelo. Detrás de esta serie de estudios había una clara necesidad: que el LPIM se mantenga en la vanguardia del estudio ionosférico, lo cual implica una constante actualización y optimización, de manera de poder aprovechar cada nuevo aporte, ya sea de tipo instrumental o de concepción teórica. Consecuentemente, teniendo en cuenta que este trabajo de investigación fue iniciado en épocas en que la densidad electrónica reemplazaba al vTEC de manera definitiva como cantidad esencial para la determinación de la variabilidad espacio-temporal de la ionosfera, el LPIM debió evolucionar hacia una nueva versión capaz de reconstru",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.35537/10915/49453",
+            "primaryField": "Earth and Planetary Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W183063119",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W183063119",
+            "doi": null,
+            "title": "Modelos estructurales y estacionalidad en series temporales económicas de alta frecuencia",
+            "publicationDate": "2002-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Carmen Gloria Martín Rodríguez"
+            ],
+            "source": "RIULL (Universidad de La Laguna)",
+            "abstract": "Diseña procedimientos útiles para modelar los comportamientos estacionales en series temporales económicas observadas con alta frecuencia, adaptados a las particularidades de este tipo de series, y en particular, mostrar la utilidad de las funciones splines para recoger estas especificidades en el seno metodológico de los modelos estructurales. Expone la metodología que será aplicada. Describe la racionalidad subyacente en los modelos estructurales, indica la forma en la que podrían ser empleados y señala aquellos aspectos en que su metodología difiere de enfoques alternativos. Se expone la representación más general en el espacio de los estados y se explica como se puede usar el filtro de Kalman para estimar el valor de las donominadas variables de estado. Por último, se indica el modo de obtener una estimación de los componentes de una serie temporal en cada uno de los instantes del tiempo a través del filtro de Kalman. En segundo lugar, se exponen con detalle las características de las funciones splines en el ámbito del análisis de series temporales, analiza los distintos procedimientos a través de los cuales estas funciones pueden, dentro de los modelos estructurales, utilizars",
+            "citedByCount": 9,
+            "url": "https://openalex.org/W183063119",
+            "primaryField": "Decision Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W1574170292",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W1574170292",
+            "doi": "https://doi.org/10.35537/10915/26681",
+            "title": "Del órgano al artefacto: Acerca de la dimensión biocultural de la técnica",
+            "publicationDate": "2010-01-01",
+            "workType": "book",
+            "authors": [
+              "Diego Parente"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "El presente volumen Del órgano al artefacto. Acerca de la dimensión biocultural de la técnica, de Diego Parente, aborda una temática todavía novedosa en nuestro medio. Se trata del resultado de una cuidadosa investigación doctoral realizada en la Universidad de Buenos Aires, trabajo que por su naturaleza representa un valioso aporte, tanto a la reflexión filosófica como a los posibles cruces interdisciplinarios. El autor parte de una firme intuición pragmatista ligada a una concepción de la filosofía según la cual esta evolucionaría de acuerdo a dos series. Una, la más visible para los filósofos involucrados en la tarea, tiene que ver con factores internos de desenvolvimiento, la búsqueda de sistematicidad, alcance, coherencia, etc. La otra, que se hace visible principalmente en los momentos de crisis, da cuenta del desacompasamiento relativo por el cual los marcos conceptuales o «vocabularios » filosóficos se revelan más o menos adecuados para enfrentar las transformaciones ocurridas en la serie de lo socio-histórico. Con esta intuición rectora, de la que hay que decir que tal vez en ninguna parte resulte más plausible que en relación al dominio de la técnica y la tecnología, el a",
+            "citedByCount": 67,
+            "url": "https://doi.org/10.35537/10915/26681",
+            "primaryField": "Arts and Humanities"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2885928235",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2885928235",
+            "doi": null,
+            "title": "Análisis de las variables influyentes en el modelo masa-muelle aplicado a la carrera de larga distancia",
+            "publicationDate": "2018-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Luis Enrique Roche Seruendo"
+            ],
+            "source": "Institutional Repository of the University of Granada (University of Granada)",
+            "abstract": "El estudio de las variables del modelo masa-muelle (spring mass model en su acepción inglesa) en la carrera han sido una gran fuente de información a la hora de conocer el comportamiento asociado a este modo de locomoción tanto de animales como de humanos. Los parámetros espacio-temporales han definido en gran medida el comportamiento del modelo con una gran capacidad de predicción y estimación de variables tanto cinemáticas como dinámicas. Aunque la bibliografía en este campo es amplia, todavía existe escaso conocimiento acerca de cuáles son todas las variables que predefinen el comportamiento del modelo masa-muelle en cada individuo. El objetivo principal de esta tesis ha sido conocer y ampliar el conocimiento de la implicación de diferentes variables (talla, masa, inclinación, velocidad, rigidez del pie, características neuromusculares de la extremidad inferior, nivel atlético) que influyen en dicho modelo y estudiar la posible implementación de herramientas para la aplicación del modelo de estudio en condiciones de campo. Para llevar a cabo este objetivo se realizaron una serie de estudios que culminaron en 6 artículos: i) Efecto de la variación de peso asistido por un tapiz ro",
+            "citedByCount": 2,
+            "url": "https://openalex.org/W2885928235",
+            "primaryField": "Engineering"
+          },
+          {
+            "recordId": "crossref:10.64628/aao.w3hxncr59",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.64628/aao.w3hxncr59",
+            "title": "Agricultura de precisión, cuando la IA llega al campo",
+            "publicationDate": "2026-05-21",
+            "workType": "posted-content",
+            "authors": [
+              "Luis Garrido"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64628/aao.w3hxncr59",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvpv4zvw.65",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvpv4zvw.65",
+            "title": "Se siente feliz el general cuando le dan buenas nuevas del camino a Buenaventura y del adelanto del edificio del Congreso Nacional",
+            "publicationDate": "2018-08-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El gran general",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctvpv4zvw.65",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctvpv4zvw.21",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctvpv4zvw.21",
+            "title": "¡Doña Manuela, llegaron los liberales! Es cuando ella toma la pistola, injuria, se agita, desgarra su blusa, y los aterrados campesinos se frenan ante el espectáculo de sus senos, que rendían al mismo Libertador",
+            "publicationDate": "2018-08-31",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "El gran general",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctvpv4zvw.21",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.51987/evidencia.v18i1.6334",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.51987/evidencia.v18i1.6334",
+            "title": "Las embarazadas no utilizan los servicios de control prenatal cuando los mismos no se adecuan al contexto estructural, socioeconómico y cultural local",
+            "publicationDate": "2015-04-01",
+            "workType": "journal-article",
+            "authors": [
+              "Adriana Dawidowski"
+            ],
+            "source": "Evidencia, actualizacion en la práctica ambulatoria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.51987/evidencia.v18i1.6334",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.33349/2025.116.5972",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.33349/2025.116.5972",
+            "title": "Cuando el folklore se disfraza: de la plaza al escenario",
+            "publicationDate": "2025-08-11",
+            "workType": "journal-article",
+            "authors": [
+              "Carlos Del Peso Taranco"
+            ],
+            "source": "revista PH",
+            "abstract": "La cultura tradicional, tal como la entendemos hoy, se configura principalmente a partir del siglo XIX, aunque incorpora elementos heredados de épocas anteriores. Especialmente en música y danza, fue una creación colectiva, participativa y adaptada localmente, transmitida por imitación. Su arraigo en las sociedades rurales comenzó a debilitarse con la urbanización y el éxodo rural de la segunda mitad del siglo XX, que desmanteló el tejido social que la sostenía. Paralelamente surgió el “folklorismo”, una corriente vinculada al romanticismo y al costumbrismo que transformó la tradición en espectáculo escénico, uniformizado y dirigido por coreógrafos. Este fenómeno se desarrolló de manera desigual según las regiones y fue manipulado políticamente, especialmente durante el franquismo. En la actualidad, el folklore se ha convertido en un concepto difuso, a menudo reducido a un producto para el turismo o el consumo global, con repertorios simplificados y desconectados de sus contextos originales. La pérdida de códigos tradicionales y el desconocimiento histórico en las propias comunidades agravan esta situación. Frente a ello, se hace urgente documentar, enseñar y practicar la tradición",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.33349/2025.116.5972",
+            "primaryField": null
+          },
+          {
+            "recordId": "europepmc:42052786",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31083/rn50865",
+            "title": "[Comunicaciones LXI Reunión Anual de la SENFC Granada, 29 a 31 de Octubre de 2025].",
+            "publicationDate": "2026-04-01",
+            "workType": null,
+            "authors": [],
+            "source": "Revista de neurologia",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.31083/rn50865",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:33410315",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3324/haematol.2020.s3",
+            "title": "LXII Congreso Nacional de la SEHH, XXXVI Congreso Nacional de la SETH Virtual, 26-30 de octubre, 2020.",
+            "publicationDate": "2020-10-23",
+            "workType": null,
+            "authors": [
+              "The Authors"
+            ],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3324/haematol.2020.s3",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC6187869",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LX Congreso Nacional de la Sociedad Española de Hematología y Hemoterapia Granada, España, 11-13 de octubre, 2018",
+            "publicationDate": "2018-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC6187869",
+            "primaryField": "Biomedicina"
+          },
+          {
+            "recordId": "europepmc:PMC6592539",
+            "provider": "Europe PMC",
+            "openAlexId": null,
+            "doi": null,
+            "title": "LIX Congreso Nacional de la Sociedad Española de Hematología y Hemoterapia : Málaga, España, 26–28 de octubre, 2017",
+            "publicationDate": "2017-10-01",
+            "workType": null,
+            "authors": [],
+            "source": "Haematologica",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://europepmc.org/articles/PMC6592539",
+            "primaryField": "Biomedicina"
+          }
+        ]
+      },
+      {
+        "claim": "El modelo supera a las señales de advertencia temprana tradicionales en diversas pruebas ROC.",
+        "searchedAt": "2026-12-29T06:37:49.716Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W7204513994",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7204513994",
+            "doi": null,
+            "title": "Análisis comparativo de modelos de reconocimiento de sonido para la clasificación de llantos de bebés:aplicaciones en el monitoreo y diagnóstico infantil",
+            "publicationDate": "2025-07-01",
+            "workType": "dissertation",
+            "authors": [
+              "Elena Goiria Anzuela"
+            ],
+            "source": "Gredos (University of Salamanca)",
+            "abstract": "[ES]El llanto infantil es clave para la monitorización del estado de salud de los bebés. La clasificación automática del llanto puede ayudar en la detección temprana de patologías y en la toma de decisiones clínicas, especialmente en entornos como las Unidades de Cuidados Intensivos Neonatales (UCIN). Este trabajo presenta un análisis comparativo de cinco modelos de clasificación (Máquina de vectores de soporte (SVM), Random Forest, redes neuronales convolucionales, redes neuronales recurrentes bidireccionales y Transformer) entrenados sobre espectrogramas de Mel para la categorización de cinco tipos de llanto (Hambre, Dolor, Asfixia, Normal y Sordo). Los resultados muestran que Transformer y SVM ofrecen las mejores prestaciones, con balanced accuracy superiores al 88%, seguidos de Random Forest. El estudio confirma la eficacia de las representaciones espectrales densas y destaca la necesidad de avanzar hacia sistemas robustos y explicables para su integración en entornos clínicos y domésticos.",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7204513994",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7226037561",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7226037561",
+            "doi": "https://doi.org/10.64230/924mf502",
+            "title": "EMPRENDIMIENTO PREDICTIVO: Uso de modelos de inteligencia artificial para anticipar el éxito empresarial",
+            "publicationDate": "2026-11-12",
+            "workType": "book",
+            "authors": [
+              "Adriana Yamilet Herrera Granizo",
+              "Gema Viviana Paula Alarcón",
+              "Lenin Rómulo Briones Borja",
+              "Rafael Fernando Carrera Zurita"
+            ],
+            "source": null,
+            "abstract": "Emprender es, en esencia, tomar decisiones bajo incertidumbre por lo que quien abre un negocio debe estimar cuántos clientes llegarán, cuánto estarán dispuestos a pagar, cuánto costará operar y cuánto tiempo podrá sostenerse antes de alcanzar el equilibrio. Durante generaciones, esas estimaciones se hicieron con intuición, experiencia y unos pocos datos al alcance de la mano. En el Ecuador y en buena parte de América Latina, donde emprender es para muchas familias la principal fuente de ingresos, el resultado es conocido: abundan las iniciativas, pero solo una parte logra consolidarse y crecer. Mejorar la calidad de esas decisiones es, por tanto, una tarea que interesa tanto a quienes emprenden como a la economía y a la sociedad en su conjunto. Este libro aparece en un momento en que esa tarea se ha vuelto, por primera vez, alcanzable a gran escala, hoy en día la inteligencia artificial ha reducido de manera notable el costo de predecir y herramientas que hace pocos años estaban reservadas a las grandes corporaciones y el pronóstico de la demanda, la segmentación de clientes, la evaluación del riesgo financiero o la simulación de escenarios se encuentran al alcance de los pequeños ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.64230/924mf502",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7237303990",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7237303990",
+            "doi": null,
+            "title": "Evaluación de Modelos de Aprendizaje Profundo y Series Temporales para la Detección de Amenazas en el Tráfico de Red",
+            "publicationDate": "2026-09-01",
+            "workType": "dissertation",
+            "authors": [
+              "Raimundo Jiménez Puerto"
+            ],
+            "source": "UNED repository",
+            "abstract": "Este trabajo aborda la detección de amenazas en el tráfico de red combinando modelos de aprendizaje profundo con técnicas de análisis de series temporales. El protocolo experimental comprueba si los registros de flujo incluidos en los datasets conservan su orden temporal y aplica un particionado temporal estricto al dataset seleccionado para la evaluación temporal de este trabajo, cuyos registros preservan dicho orden. La motivación principal surge de las limitaciones de los enfoques tradicionales basados en firmas y de la necesidad de detectar comportamientos maliciosos que no se manifiestan como eventos aislados, sino como patrones distribuidos en el tiempo. El estudio se apoya en una revisión del estado del arte sobre anomalías de red, representaciones de tráfico basadas en flujos, modelos de series temporales, arquitecturas de aprendizaje profundo y técnicas de explicabilidad. A partir de esta revisión, la metodología experimental evalúa detectores sobre tráfico NetFlow/IPFIX y presta especial atención a la fuga de información y a la preservación de la coherencia temporal durante el particionado de los datos. El trabajo evalúa comparativamente modelos clásicos y de aprendizaje ",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W7237303990",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7169598696",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7169598696",
+            "doi": "https://doi.org/10.5281/zenodo.21362367",
+            "title": "Inteligencia artificial explicable y modelos predictivos para la toma de decisiones en sistemas de recomendación de licitaciones públicas",
+            "publicationDate": "2026-07-17",
+            "workType": "book",
+            "authors": [
+              "Miguel Giovanny Molina Villacis",
+              "María Fernanda Miranda",
+              "Angel Cuenca-Ortega",
+              "Luis Arturo Espín Pazmiño",
+              "Renzo Rogelio Padilla Gómez"
+            ],
+            "source": "Zenodo (CERN European Organization for Nuclear Research)",
+            "abstract": "La presente obra analiza la convergencia entre inteligencia artificial explicable, modelos predictivos, sistemas de recomendación y toma de decisiones en el contexto de la contratación pública. Su propósito es fundamentar y documentar el diseño de un prototipo experimental de apoyo analítico capaz de procesar variables asociadas con perfiles sintéticos de proveedores tecnológicos, generar puntuaciones mediante modelos de clasificación y presentar información explicativa que facilite la revisión humana de los resultados. El libro se estructura en cuatro capítulos. El primero examina la contratación pública como un entorno complejo de decisión y desarrolla aspectos relacionados con transparencia, trazabilidad, calidad de la información y riesgos de la opacidad algorítmica. El segundo presenta los fundamentos de la inteligencia artificial, el aprendizaje automático, los modelos predictivos, los sistemas de recomendación y las principales técnicas de explicabilidad. El tercero describe el diseño metodológico, la gobernanza del conjunto sintético, la operacionalización de variables, el procesamiento de datos, la evaluación del modelo y la arquitectura funcional del prototipo. El cuarto ",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5281/zenodo.21362367",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7116217916",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7116217916",
+            "doi": null,
+            "title": "Modelos de Aprendizaje Profundo y Transformers para Series Temporales. Detección de anomalías",
+            "publicationDate": "2025-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Ignacio Aguilera-Martos"
+            ],
+            "source": "Institutional Repository of the University of Granada (University of Granada)",
+            "abstract": "Introducción al problema La detección de anomalías [NTND21] es una técnica utilizada para identificar patrones, comportamientos o datos que se desvían significativamente de lo esperado o considerado normal. Se trata, en la mayoría de los casos, de un problema no supervisado, ya que generalmente no se dispone de etiquetas que indiquen explícitamente qué instancias son anómalas y cuáles no, lo que exige que los modelos aprendan a distinguir lo inusual a partir de los datos disponibles. En aplicaciones prácticas, es fundamental que los algoritmos empleados no solo presenten un buen rendimiento en la detección de anomalías, sino que también sean lo suficientemente rápidos para operar en tiempo real o casi real, especialmente en entornos con grandes volúmenes de datos [SDSVC22]. Además, la interpretabilidad de los modelos es clave para garantizar que las decisiones tomadas por el sistema puedan ser comprendidas e interpretadas por expertos humanos, lo cual resulta especialmente importante en contextos críticos [LZVL23]. La detección de anomalías tiene aplicaciones muy amplias tanto en datos estáticos como en series temporales, permitiendo identificar comportamientos inusuales que pueden",
+            "citedByCount": 1,
+            "url": "https://openalex.org/W7116217916",
+            "primaryField": "Computer Science"
+          },
+          {
+            "recordId": "crossref:10.18356/458245cd-es",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.18356/458245cd-es",
+            "title": "Introducción general (Introducción, clases de peligro en la reglamentación modelo y en el SGA, orden de preponderancia de las características de peligro, estructura, seguridad, condiciones generales para las pruebas, pruebas recomendadas y presen",
+            "publicationDate": "2020-06-20",
+            "workType": "component",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.18356/458245cd-es",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.35869/11093/1675",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.35869/11093/1675",
+            "title": "Modelo predictivo de rendimiento en jóvenes deportistas en las pruebas de velocidad del atletismo",
+            "publicationDate": "2026-04-30",
+            "workType": "dissertation",
+            "authors": [
+              "José Fernando Arroyo Valencia"
+            ],
+            "source": null,
+            "abstract": "Desde el momento que el deporte alcanza unos niveles altos de rendimiento se hace necesario conocer y evaluar si existe la posibilidad de predecir con suficiente antelación si los deportistas son capaces de alcanzar las más altas prestaciones en ese deporte en concreto y en qué momento pudieran llevarlo a cabo. En este caso, el objeto de investigación es el atletismo y concretamente las pruebas de velocidad tanto en categoría masculina como femenina y si es posible establecer un modelo de predicción con el principal objetivo de ser considerados talentos en función de su rendimiento deportivo en esta especialidad atlética antes de que hayan llegado a la máxima categoría en rango de edad. Para ello sería interesante comprobar y analizar cuál ha sido el comportamiento de los principales países y de los atletas que dominan la especialidad de velocidad (100 y 200 metros) en el atletismo en los últimos años y en el análisis que se realice poder comparar el comportamiento de los resultados obtenidos. Desde el punto de vista científico es muy interesante tener la capacidad de predecir el futuro del rendimiento en el deporte y más concretamente en el atletismo, lo que supone que esta invest",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35869/11093/1675",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/jj.1866696.10",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/jj.1866696.10",
+            "title": "EFECTOS DE LAS PRUEBAS ESTANDARIZADAS EN EL APRENDIZAJE",
+            "publicationDate": "2022-12-30",
+            "workType": "book-chapter",
+            "authors": [
+              "Gloria Contreras"
+            ],
+            "source": "Las pruebas estandarizadas en educación ¿De qué estamos hablando?.",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/jj.1866696.10",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5771/9789564070742-1",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5771/9789564070742-1",
+            "title": "Régimen jurídico de las pruebas en el procedimiento administrativo tributario",
+            "publicationDate": "2022",
+            "workType": "book-chapter",
+            "authors": [
+              "Alberto Blanco-Uribe Quintero"
+            ],
+            "source": "Régimen jurídico de las pruebas en el procedimiento administrativo tributario",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5771/9789564070742-1",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.62659/cf2304601",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.62659/cf2304601",
+            "title": "Las pruebas personales en el proceso penal",
+            "publicationDate": "2023",
+            "workType": "book-part",
+            "authors": [
+              "Vicente Magro Servet"
+            ],
+            "source": "Pruebas personales en el proceso penal. Técnicas de interrogatorio",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.62659/cf2304601",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "194a39ad806257deff53",
+    "slug": "deteccion-de-puntos-de-inflexion-mediante-arquitecturas-de-aprendizaje-p",
+    "title": "Detección de puntos de inflexión mediante arquitecturas de aprendizaje profundo",
+    "excerpt": "Un estudio analiza el uso de modelos CNN-GRU para identificar la dirección y el tiempo hacia bifurcaciones en sistemas climáticos, superando en ciertos aspectos a las señales de advertencia tradicionales.",
+    "category": "naturaleza",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2027-01-02T13:21:01.362Z",
+    "tags": [
+      "naturaleza",
+      "ciencia",
+      "futuro"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Contexto de las señales de advertencia temprana",
+        "paragraphs": [
+          "Los sistemas climáticos pueden experimentar puntos de inflexión o bifurcaciones que conllevan riesgos irreversibles para la vida en la Tierra. Tradicionalmente, la detección de estos eventos se basa en el fenómeno de ralentización crítica, donde las propiedades estadísticas de una serie temporal, como la varianza o la autocorrelación de rezago 1, cambian al acercarse al punto crítico. Aunque el aprendizaje profundo ha ganado interés en este campo, la literatura previa se ha centrado mayoritariamente en predecir únicamente el movimiento hacia el punto de inflexión, dejando de lado la dirección del cambio."
+        ]
+      },
+      {
+        "heading": "Metodología y arquitectura CNN-GRU",
+        "paragraphs": [
+          "El trabajo propone una arquitectura combinada de redes neuronales convolucionales y recurrentes (CNN-GRU) entrenada con tres formas normales de bifurcación. El modelo evalúa tres escenarios: sistemas que se mueven hacia la bifurcación, sistemas que se alejan de ella o aquellos que mantienen una distancia constante. Los resultados muestran una precisión general del 67% en la clasificación de estas categorías, una cifra que asciende al 78% cuando se analizan series temporales de mayor duración, superando en diversas pruebas ROC a las señales de advertencia temprana convencionales."
+        ]
+      },
+      {
+        "heading": "Predicción temporal y precisión del modelo",
+        "paragraphs": [
+          "Además de la clasificación direccional, se presenta un modelo complementario diseñado para predecir el tiempo restante hasta el punto de inflexión, bajo la premisa de que la fuerza lineal se extrapole hacia la bifurcación. Este componente registró un error absoluto medio de 241 pasos temporales, observándose que dicho error disminuye conforme aumenta la longitud de la serie temporal analizada. El estudio plantea este enfoque como una alternativa para mejorar la capacidad de anticipación ante cambios sistémicos críticos en entornos climáticos complejos."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio demuestra que una arquitectura CNN-GRU puede clasificar la dirección de una bifurcación y estimar el tiempo hasta el punto crítico con una precisión superior a los métodos tradicionales en ciertos escenarios. No obstante, la eficacia del modelo de predicción temporal está condicionada a la longitud de las series de datos y a la extrapolación de la fuerza lineal, lo que delimita su aplicación práctica en sistemas reales no lineales."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Early warning signals of bifurcation-induced tipping points: A deep learning approach to direction and timing",
+        "url": "https://journals.plos.org/climate/article?id=10.1371%2Fjournal.pclm.0001055"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}

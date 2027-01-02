@@ -1,0 +1,522 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "6501fc4f63c211fd6e26",
+  "createdAt": "2027-01-02T13:20:19.257Z",
+  "reviewStatus": "pending_human_approval",
+  "source": {
+    "id": "openalex-field-https://openalex.org/fields/15",
+    "name": "OpenAlex — Chemical Engineering",
+    "url": "http://arxiv.org/abs/2509.00022",
+    "publishedAt": "2027-01-01T00:00:00.000Z"
+  },
+  "researchBrief": {
+    "summary": "Este estudio investiga el transporte de solventes en redes de polímeros lineales (LPN) y redes de elastómeros de cepillo de botella (BBN). Mediante experimentos de indentación de relajación poroelástica en tolueno, los autores analizaron cómo la arquitectura de la red influye en la permeabilidad. Los resultados indican que las BBN presentan un exponente de escalado de permeabilidad con la fracción de volumen del polímero menor que las LPN de química idéntica. Sin embargo, ambas redes muestran tendencias similares cuando la permeabilidad se grafica frente al módulo de cizalladura hinchado. El estudio concluye que la arquitectura molecular es un factor determinante para ajustar el transporte de solventes, posicionando a las BBN como plataformas prometedoras para membranas y sistemas microfluídicos.",
+    "research_questions": [
+      "¿Cómo influye la arquitectura de la red (lineal vs. cepillo de botella) en la permeabilidad de los polímeros hinchados?",
+      "¿De qué manera escala la permeabilidad con la densidad de entrecruzamiento y la fracción de volumen del polímero en redes BBN?",
+      "¿Existe una relación común entre la permeabilidad y el módulo de cizalladura hinchado para diferentes arquitecturas de red?"
+    ],
+    "claims_to_verify": [
+      "Las redes de elastómeros de cepillo de botella (BBN) exhiben un exponente de escalado de permeabilidad con la fracción de volumen del polímero más bajo que las redes de polímeros lineales (LPN).",
+      "La permeabilidad de ambas redes (LPN y BBN) sigue tendencias similares al compararse con el módulo de cizalladura hinchado.",
+      "La arquitectura de la red molecular influye significativamente en la permeabilidad del solvente.",
+      "Las BBN permiten un control sobre el hinchamiento y las propiedades mecánicas mediante la variación de la densidad de entrecruzamiento (nx)."
+    ],
+    "limitations": [
+      "El estudio se centra en el régimen de columna vertebral estirada (SBB) y no detalla otros regímenes.",
+      "Los experimentos se realizaron específicamente utilizando tolueno como solvente.",
+      "No se proporciona evidencia sobre el impacto de la longitud de las cadenas laterales (nsc) en la permeabilidad, indicándolo solo como un área para estudios futuros.",
+      "La comparación se limita a arquitecturas específicas (LPN vs. BBN) con parámetros controlados."
+    ],
+    "suggested_angle": "El impacto de la arquitectura molecular en la ingeniería de materiales permeables para aplicaciones en filtración y microfluídica.",
+    "confidence": "high"
+  },
+  "evidenceDiscovery": {
+    "providers": [
+      "OpenAlex",
+      "Crossref",
+      "Europe PMC"
+    ],
+    "discoveredAt": "2027-01-01T21:39:59.613Z",
+    "status": "discovery_only",
+    "notice": "Estos resultados son pistas bibliográficas de tres índices. No constituyen verificación, corroboración ni refutación de las afirmaciones.",
+    "checks": [
+      {
+        "claim": "Las redes de elastómeros de cepillo de botella (BBN) exhiben un exponente de escalado de permeabilidad con la fracción de volumen del polímero más bajo que las redes de polímeros lineales (LPN).",
+        "searchedAt": "2027-01-01T21:39:55.244Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.5962/bhl.title.5755",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5962/bhl.title.5755",
+            "title": "Ensayo de una historia de los peces y otras producciones marinas de la costa de Galicia : arreglado al sistema del caballero Carlos Linneo, con un tratado de las diversas pescas, y de las redes y aparejos con que se practican / por Don Joseph Cornide.",
+            "publicationDate": "1788",
+            "workType": "monograph",
+            "authors": [
+              "José Cornide"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 6,
+            "url": "https://doi.org/10.5962/bhl.title.5755",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.5565/rev/redes.887",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.5565/rev/redes.887",
+            "title": "Las élites económicas del Ecuador contemporáneo: análisis de las redes de accionistas de las 100 empresas con mayores ingresos, antes y al final del gobierno de Rafael Correa (2007-2016)",
+            "publicationDate": "2021-02-12",
+            "workType": "journal-article",
+            "authors": [
+              "Bernardo Villegas",
+              "Francisco Morales"
+            ],
+            "source": "Redes. Revista hispana para el análisis de redes sociales",
+            "abstract": "Este artículo introduce los resultados del análisis de redes comparativo realizado sobre los accionistas de las élites económicas del Ecuador contemporáneo, antes y al final del gobierno de Rafael Correa (2007 – 2016). Para ello, se consolidó una base de datos que se obtuvo al digitalizar la información de los accionistas de las empresas con mayores ingresos en cada año. Este periodo permite comprender el modo cómo se interrelacionaron ciertas élites empresariales al final del gobierno de Rafael Correa (pink tide government, en la literatura académica). Se encuentra que las redes de accionistas del sector financiero tienen una influencia decisiva en la economía del país desde el 2007 hasta el 2016, y se sugieren ciertas dinámicas de integración entre empresas relacionadas con la venta retail, seguros de vida e importadoras de automóviles en el 2016. Este trabajo abre nuevas vías de investigación sobre la relación de las élites económicas entre sí e, igualmente, sobre las manos y las redes de poder que se tejen en el país.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.5565/rev/redes.887",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.37774/9789275330692",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.37774/9789275330692",
+            "title": "Actualización del marco conceptual y operacional para las redes integradas de servicios de salud en las Américas: Consenso técnico del Banco Interamericano de Desarrollo, el Banco Mundial y la Organización Panamericana de la Salud para fortalecer las redes integradas de servicios de salud en la Región de las Américas",
+            "publicationDate": "2025",
+            "workType": "edited-book",
+            "authors": [],
+            "source": null,
+            "abstract": "Frente a la fragmentación de los sistemas de salud, las persistentes inequidades y los desafíos evidenciados durante la pandemia de COVID-19, avanzar hacia modelos más integrados y resilientes es una prioridad para los países de la Región. Las redes integradas de servicios de salud (RISS) ofrecen una estrategia concreta para reorganizar los servicios en torno a las personas, familias y comunidades, y garantizar el acceso efectivo, la continuidad del cuidado y la calidad en la atención, conforme a los principios de la atención primaria de salud. Esta publicación —elaborada por la Organización Panamericana de la Salud, el Banco Mundial y el Banco Interamericano de Desarrollo en el marco de la Alianza para la Atención Primaria de Salud en las Américas— sintetiza la actualización del marco conceptual y operacional para las RISS en la Región de las Américas. Resultado de un proceso colaborativo amplio y fundamentado en más de una década de experiencias y evidencia regional, la estrategia propone un marco renovado, flexible y adaptable a las diversas realidades institucionales y territoriales de los países. La actualización presenta innovaciones clave, como el fortalecimiento de la gober",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.37774/9789275330692",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.31819/9783954876846-006",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.31819/9783954876846-006",
+            "title": "Las cartas desde Roma: la importancia de las redes familiares",
+            "publicationDate": "2017-12-31",
+            "workType": "book-chapter",
+            "authors": [
+              "Isabella Iannuzzi"
+            ],
+            "source": "Más que negocios",
+            "abstract": "",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.31819/9783954876846-006",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.59760/5927633.05",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.59760/5927633.05",
+            "title": "La integración con el entorno rural, considerando factores como las redes de colaboración bajo un enfoque comunitario",
+            "publicationDate": "2025",
+            "workType": "book-chapter",
+            "authors": [
+              "Mónica Liliana Rivera-Obregón",
+              "Juan Miguel Ahumada-Cervantes",
+              "Mariana Rodríguez-Castro"
+            ],
+            "source": "EXPECTATIVAS DE INNOVACIÓN Y SUSTENTABILIDAD EN LAS ORGANIZACIONES DE MÉXICO",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.59760/5927633.05",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La permeabilidad de ambas redes (LPN y BBN) sigue tendencias similares al compararse con el módulo de cizalladura hinchado.",
+        "searchedAt": "2027-01-01T21:39:57.198Z",
+        "resultCount": 5,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 0
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "crossref:10.26640/cecoldo.articulo_00158",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.26640/cecoldo.articulo_00158",
+            "title": "Desde el fondo del mar el ARC \"Quindío\" sigue al servicio de la ciencia y la soberanía de Colombia",
+            "publicationDate": "2024-12-18",
+            "workType": "database",
+            "authors": [],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.26640/cecoldo.articulo_00158",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4995/thesis/10251/185790",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4995/thesis/10251/185790",
+            "title": "Efecto en el módulo dinámico de la mezcla asfáltica modificada con añadido de residuos triturados de la industria cerámica",
+            "publicationDate": "2022-09-12",
+            "workType": "dissertation",
+            "authors": [
+              "Norma Cristina Solarte Vanegas"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4995/thesis/10251/185790",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.51987/evidencia.v10i4.5640",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.51987/evidencia.v10i4.5640",
+            "title": "La cirugía precoz acelera el alivio de la ciática con resultados al año similares al tratamiento conservador",
+            "publicationDate": "2007-09-01",
+            "workType": "journal-article",
+            "authors": [
+              "Alejandra Rabadán"
+            ],
+            "source": "Evidencia, actualizacion en la práctica ambulatoria",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.51987/evidencia.v10i4.5640",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.4067/s0716-07202000000300008",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.4067/s0716-07202000000300008",
+            "title": "La coloración fluorescente con naranja de acridina y el PAP: validación de ambas técnicas para la detección de Trichomonas vaginalis",
+            "publicationDate": "2000-07",
+            "workType": "journal-article",
+            "authors": [
+              "SIXTO RAUL COSTAMAGNA",
+              "MARIA PRADO FIGUEROA",
+              "OSCAR SORIA",
+              "ALEJANDRO FUENTES",
+              "RICARDO FERREYRA"
+            ],
+            "source": "Parasitología al día",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.4067/s0716-07202000000300008",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.48160/18517072re61.906",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.48160/18517072re61.906",
+            "title": "Evaluación de la ciencia. Tendencias y heterogeneidades en el sistema universitario argentino",
+            "publicationDate": "2025-12-23",
+            "workType": "journal-article",
+            "authors": [
+              "Fabiana Bekerman",
+              "Carolina Monti"
+            ],
+            "source": "Redes. Revista de Estudios Sociales de la Ciencia y la Tecnología",
+            "abstract": "Existe un amplio consenso en la literatura acerca del predominio de un modelo de evaluación caracterizado por una concepción universalista de la noción de excelencia académica, asociada con un productivismo medido por cantidad de papers publicados en revistas de alto impacto, principalmente en inglés. Numerosos autores advierten que este paradigma de evaluación tiene consecuencias negativas especialmente para América Latina y tanto en la región como a nivel global ha sido fuertemente cuestionado. Ante este panorama nos preguntamos cómo se desarrolla la práctica evaluativa en las universidades nacionales argentinas, qué elementos del modelo hegemónico internacional se reproducen y qué particularidades presenta. Centramos nuestra atención en la evaluación de los proyectos o propuestas de investigación en el conjunto de universidades nacionales de gestión pública a partir de un estudio nacional cuya metodología incluyó la aplicación de una encuesta y la realización de entrevistas a funcionarios responsables de las áreas de investigación de las universidades. Entre los hallazgos destacamos la amplia diversidad del sistema universitario y el fuerte rol que cumple la autonomía institucio",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.48160/18517072re61.906",
+            "primaryField": null
+          }
+        ]
+      },
+      {
+        "claim": "La arquitectura de la red molecular influye significativamente en la permeabilidad del solvente.",
+        "searchedAt": "2027-01-01T21:39:58.352Z",
+        "resultCount": 10,
+        "providers": {
+          "OpenAlex": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Crossref": {
+            "status": "success",
+            "resultCount": 5
+          },
+          "Europe PMC": {
+            "status": "success",
+            "resultCount": 0
+          }
+        },
+        "assessment": "pending",
+        "interpretation": "Se encontraron publicaciones relacionadas en índices bibliográficos. La coincidencia de búsqueda no demuestra ni refuta la afirmación.",
+        "records": [
+          {
+            "recordId": "openalex:https://openalex.org/W2736435621",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2736435621",
+            "doi": null,
+            "title": "Reducir la permeabilidad relativa aplicando un gel polimérico para disminuir la producción de agua en los pozos de petróleo en la selva del Perú",
+            "publicationDate": "2014-01-01",
+            "workType": "dissertation",
+            "authors": [
+              "Alejos Bravo",
+              "David Alfredo"
+            ],
+            "source": "Universidad Nacional de Ingeniería",
+            "abstract": "Los campos petrolíferos de extracción de petróleo en la selva peruana poseen un gran potencial productivo de petróleo, sin embargo por el mecanismo de empuje que tienen estos campos (Wáter drive) también tienen una elevada producción de agua de formación que les genera problemas tanto en superficie (ya que debe ser reinyectada) Como en subsuelo, El agua producida en los campos de Petróleo de la selva del Perú, son reinyectados al 100% del agua de formación, con una producción promedio mensual de 31’162,898 bbls , con una producción promedia diaria de 1’054,232.9666 bbls de agua salada, con un corte promedio de 97.4%. Debido al incremento de agua en los últimos 06 años. Que originan elevado costo por inyección y tratamiento, se ha realizado la presente tesis experimentando la aplicación de inyectar un gel polimérico a los pozos, para reducir la producción de agua. La presente tesis se ejecutó por una metodología de análisis y experimentos en campo. Para lo cual se evaluó para poder identificar el problemas específico de tres maneras, seleccionando los pozos que podrían necesitar un sistema de control del agua, determinando el problema de entrada de agua para seleccionar un método de",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2736435621",
+            "primaryField": "Energy"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7150986329",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7150986329",
+            "doi": "https://doi.org/10.35537/10915/192689",
+            "title": "Impacto de la terapia de inmunosupresión en la dinámica del rechazo del injerto en un modelo experimental de trasplante intestinal",
+            "publicationDate": "2026-03-30",
+            "workType": "dissertation",
+            "authors": [
+              "Ivana Ivanoff Marinoff"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "El trasplante intestinal (TI) consiste en el reemplazo del intestino nativo no funcional por un intestino sano proveniente de un donante vivo o cadavérico. Aún representa uno de los procedimientos más complejos en el campo del trasplante de órganos sólidos, y se realiza en pacientes con insuficiencia intestinal crónica e irreversible que han presentado fallas en el tratamiento con nutrición parenteral total. Esta estrategia terapéutica ha transformado la medicina moderna, ya que los trasplantes han mejorado de forma significativa la supervivencia y la calidad de vida de pacientes con insuficiencia orgánica terminal. Estos avances se deben en parte a la optimización de las técnicas quirúrgicas, la estandarización de los procedimientos relacionados con el trasplante, el desarrollo de nuevos fármacos inmunosupresores y la ampliación de los criterios de donación. El TI se caracteriza por presentar una elevada inmunogenicidad y una alta incidencia de rechazo celular agudo en comparación con otros trasplantes de órganos sólidos. En esta tesis se evaluó cómo distintos esquemas de inmunosupresión basados en Tacrolimus modulan la dinámica celular, molecular y metabólica del rechazo en un mo",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.35537/10915/192689",
+            "primaryField": "Medicine"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2488610896",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2488610896",
+            "doi": null,
+            "title": "Nuevas perspectivas en la caracterización de la autólisis en vinos espumosos",
+            "publicationDate": "2016-02-03",
+            "workType": "dissertation",
+            "authors": [
+              "Rebeca Tudela"
+            ],
+            "source": "Dipòsit Digital de la Universitat de Barcelona (Universitat de Barcelona)",
+            "abstract": "Los elaboradores de los vinos espumosos con crianza biológica sobre lías (crianza surlie) disponen únicamente de su habilidad profesional en la descriptiva sensorial de vinos, para decidir sobre el estado organoléptico del producto que saldrá al mercado. Esta valoración es una opinión subjetiva sobre la calidad y sería de gran utilidad contar con indicadores químicos objetivos, que puedan relacionarse con el tiempo de crianza y que informen sobre su correcta evolución desde la segunda fermentación. Para alcanzar esta finalidad es necesario profundizar tanto en los cambios morfológicos de las lías a lo largo del tiempo de envejecimiento, como en las variaciones de composición química que se producen en los vinos espumosos en contacto con las células degradadas o lías. Los objetivos de este trabajo son dos, por un lado caracterizar los cambios ultraestructurales y morfológicos de las lías durante la larga crianza biológica del Cava, y por otro, definir posibles indicadores químicos en el vino que se relacionen con el tiempo de crianza y con el grado de degradación de las lías y que, por tanto, se puedan utilizar para controlar objetivamente el envejecimiento. Se ha realizado una desc",
+            "citedByCount": 0,
+            "url": "https://openalex.org/W2488610896",
+            "primaryField": "Agricultural and Biological Sciences"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W7225499442",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W7225499442",
+            "doi": null,
+            "title": "Estudio de alternativas de Recuperación Mejorada para la incorporación de nuevas reservas y Aumento de la Producción en la Formación Napo “T” Inferior del Campo Tiguino",
+            "publicationDate": "2013-04-01",
+            "workType": "dissertation",
+            "authors": [
+              "Luis Ricardo Herrera Silva"
+            ],
+            "source": "Repositorio Digital de la Universidad Central del Ecuador",
+            "abstract": "Tesis sobre Recuperación Mejorada de petróleo. Titulada: “ESTUDIO DE ALTERNATIVAS DE RECUPERACIÓN MEJORADA PARA LA INCORPORACIÓN DE NUEVAS RESERVAS Y AUMENTO DE LA PRODUCCIÓN EN LA FORMACIÓN NAPO “T” INFERIOR DEL CAMPO TIGUINO”, Objetivo: Seleccionar la mejor alternativa de recuperación mejorada aplicable para la formación Napo “T” Inferior del campo Tiguino para incorporar reservas recuperables y aumentar la producción de la formación en estudio. Hipótesis: La selección del método de recuperación mejorada va incorporar reservas de la formación Napo “T” Inferior del campo Tiguino; permitirá obtener un mejor factor de recobro y así tener una mejor producción. Marco Teórico: Métodos de Recuperación mejorada, Parámetros o criterios técnicos para cada uno de los diferentes métodos de recuperación mejorada, y criterios técnicos que se tiene en campo para la selección teórica del método idóneo para el campo en estudio.....",
+            "citedByCount": 7,
+            "url": "https://openalex.org/W7225499442",
+            "primaryField": "Energy"
+          },
+          {
+            "recordId": "openalex:https://openalex.org/W2343712131",
+            "provider": "OpenAlex",
+            "openAlexId": "https://openalex.org/W2343712131",
+            "doi": "https://doi.org/10.35537/10915/51575",
+            "title": "Topología molecular aplicada a la búsqueda de nuevos fármacos para el tratamiento de la epilepsia refractaria",
+            "publicationDate": "2015-12-14",
+            "workType": "dissertation",
+            "authors": [
+              "Mauricio Emiliano Di Ianni"
+            ],
+            "source": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+            "abstract": "La epilepsia es un desorden crónico del cerebro que afecta a alrededor de 50 millones de personas en todo el mundo. Esta enfermedad no tiene una preferencia etaria, afectando a personas de cualquier edad, sino una regional: el 80% de los pacientes epilépticos pertenecen a países en vías de desarrollo (Organización Mundial de la Salud, 2015). La epilepsia en la mayoría de los casos se caracteriza por la presencia de convulsiones recurrentes, las cuales son breves episodios de contracciones musculares involuntarias de alguna parte del cuerpo (convulsión parcial) o del cuerpo entero (convulsión generalizada). Estos episodios en ocasiones se acompañan por perdida de la conciencia, así como también del control de esfínteres. Las convulsiones son el resultado de una descarga eléctrica excesiva de un grupo neuronal que puede situarse en partes del cerebro muy diversas. Estas cubren un rango de intensidad que va desde breves lapsos de pérdida de atención o espasmos musculares, a severos episodios de contracciones musculares de larga duración. La frecuencia con la que aparecen los episodios epilépticos también es variable, siendo en ocasiones menos de una por año hasta varias por día (Organ",
+            "citedByCount": 1,
+            "url": "https://doi.org/10.35537/10915/51575",
+            "primaryField": "Pharmacology, Toxicology and Pharmaceutics"
+          },
+          {
+            "recordId": "crossref:10.3989/ic.1988.v40.i398.1579",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.3989/ic.1988.v40.i398.1579",
+            "title": "Permeabilidad del hormigón al aire. Efecto de la edad del hormigón en la permeabilidad",
+            "publicationDate": "1988-12-30",
+            "workType": "journal-article",
+            "authors": [
+              "Rafael Muñoz Martialay"
+            ],
+            "source": "Informes de la Construcción",
+            "abstract": "Se describen los resultados obtenidos sobre la evolución de la permeabilidad al aire de seis placas de hormigón durante un período de 23 años. Las medidas se han realizado a cuatro escalones de presión: 0,40; 0,95; 1,35 y 1,90 kp/cm2 y las placas de hormigón, de dimensiones 1 x 1 x 0,20 m; se han mantenido en una nave de ensayos. Los resultados de la permeabilidad que se presentan tienen un valor cualitativo, pues se desconoce el efecto de borde. En la bibliografía que se cita, la publicación (1) incluye resultados cuantitativos de ocho hormigones de distinta dosificación. Es de destacar las diferencias obtenidas entre las placas, aún teniendo la misma dosificación y estar igualmente conservadas. Después de 23 años de fabricado el hormigón y en las condiciones de conservación normales de una nave de ensayos, se observa que el valor de la permeabilidad tiende a estabilizarse, especialmente a la presión más baja, 0,40 kp/cm2.",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.3989/ic.1988.v40.i398.1579",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.12795/astragalo.1995.i03.07",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.12795/astragalo.1995.i03.07",
+            "title": "La túnica de Venus: para una reconsideración del tiempo en la arquitectura contemporánea.",
+            "publicationDate": "1995",
+            "workType": "journal-article",
+            "authors": [
+              "Pancho Liernur"
+            ],
+            "source": "Astrágalo. Cultura de la arquitectura y la ciudad",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.12795/astragalo.1995.i03.07",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.20868/upm.thesis.47781",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.20868/upm.thesis.47781",
+            "title": "Desarrollo de las grandes luces en la arquitectura actual : influencia de la evolución técnica en la producción e interpretación del reto gravitatorio de la arquitectura contemporánea",
+            "publicationDate": "2017-09-18",
+            "workType": "dissertation",
+            "authors": [
+              "Alberto Humanes Cisnal"
+            ],
+            "source": null,
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.20868/upm.thesis.47781",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv2175pwj.5",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv2175pwj.5",
+            "title": "La Arquitectura Del Teatro",
+            "publicationDate": "2011-01-02",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La arquitectura del teatro",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv2175pwj.5",
+            "primaryField": null
+          },
+          {
+            "recordId": "crossref:10.2307/j.ctv2175pwj.6",
+            "provider": "Crossref",
+            "openAlexId": null,
+            "doi": "https://doi.org/10.2307/j.ctv2175pwj.6",
+            "title": "La Arquitectura Del Teatro Local",
+            "publicationDate": "2011-01-02",
+            "workType": "book-chapter",
+            "authors": [],
+            "source": "La arquitectura del teatro",
+            "abstract": "",
+            "citedByCount": 0,
+            "url": "https://doi.org/10.2307/j.ctv2175pwj.6",
+            "primaryField": null
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "6501fc4f63c211fd6e26",
+    "slug": "analisis-de-la-poroelasticidad-en-redes-de-polimeros-lineales-y-de-cepil",
+    "title": "Análisis de la poroelasticidad en redes de polímeros lineales y de cepillo de botella",
+    "excerpt": "Un estudio investiga cómo la arquitectura molecular de las redes de polímeros influye en la permeabilidad y el transporte de solventes en sistemas hinchados.",
+    "category": "tecnologia",
+    "status": "draft",
+    "editorialScore": null,
+    "publishedAt": "2027-01-02T13:21:01.359Z",
+    "tags": [
+      "tecnologia",
+      "engineering",
+      "advanced-materials-and-mechanics",
+      "hydrogels-synthesis-properties-applications",
+      "membrane-separation-and-gas-transport"
+    ],
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Arquitectura de red y transporte de solventes",
+        "paragraphs": [
+          "La investigación se centra en el transporte de moléculas de solvente a través de redes blandas y expandidas, un fenómeno crítico en sistemas naturales e ingenieriles. El estudio aborda un vacío en el conocimiento actual: el efecto de la arquitectura de la red sobre la permeabilidad, un aspecto que ha sido poco explorado en comparación con los casos donde el tamaño de la malla es similar al del solvente. Para ello, se comparan las redes de polímeros lineales (LPN) con las redes de elastómeros de cepillo de botella (BBN), caracterizadas por cadenas laterales densamente injertadas que permiten controlar las propiedades mecánicas y el hinchamiento."
+        ]
+      },
+      {
+        "heading": "Metodología y respuesta poroelástica",
+        "paragraphs": [
+          "El enfoque experimental consistió en la síntesis de BBN con densidades de reticulación (nx) variadas sistemáticamente, manteniendo constantes la longitud de la cadena lateral (nsc) y la densidad de injerto (ng). Mediante experimentos de indentación de relajación poroelástica realizados en tolueno, se analizó cómo la permeabilidad escala con la densidad de reticulación y la fracción de volumen del polímero. Los resultados indican que, frente a las LPN con química idéntica, las BBN presentan un exponente de escalado de permeabilidad menor respecto a la fracción de volumen del polímero, aunque ambas redes muestran tendencias similares al graficar la permeabilidad frente al módulo de cizalladura hinchado."
+        ]
+      },
+      {
+        "heading": "Implicaciones y límites del estudio",
+        "paragraphs": [
+          "Los hallazgos sugieren que la arquitectura molecular de la red influye significativamente en la permeabilidad, lo que abre vías para personalizar el transporte de solventes en materiales blandos. El estudio posiciona a las BBN como una plataforma potencial para el desarrollo de sistemas microfluídicos, filtración y membranas permeables. No obstante, el alcance de este trabajo se limita a la observación de la respuesta en el régimen de columna vertebral estirada (SBB) y plantea la necesidad de investigaciones futuras para determinar cómo otros parámetros, como la longitud de las cadenas laterales, impactan la permeabilidad en estos materiales altamente ajustables."
+        ]
+      },
+      {
+        "heading": "Conclusión",
+        "paragraphs": [
+          "El estudio demuestra que la arquitectura de la red (LPN frente a BBN) altera el escalado de la permeabilidad, aunque mantiene similitudes bajo el módulo de cizalladura. Se establece la arquitectura molecular como un factor determinante para el control del transporte de solventes, aunque la caracterización completa requiere estudiar la influencia de la longitud de las cadenas laterales."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Poroelasticity of bottlebrush and linear polymer networks",
+        "url": "http://arxiv.org/abs/2509.00022"
+      }
+    ],
+    "editorialChecks": {
+      "criticalFailure": false,
+      "automatedScreening": {
+        "sourceEnabled": true,
+        "recentWithinThirtyDays": true,
+        "noFuturePublicationDate": true,
+        "sourceMode": "primary_source_explainer",
+        "primarySourceOnly": true,
+        "bibliographicProviders": [
+          "OpenAlex",
+          "Crossref",
+          "Europe PMC"
+        ],
+        "independentEvidenceProviders": []
+      }
+    }
+  }
+}
